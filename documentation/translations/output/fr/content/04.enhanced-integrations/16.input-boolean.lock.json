@@ -52,7 +52,7 @@
       "source": "648e055e0b28a9b9",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input boolean: Create an input boolean 👻": "Entrée logique: Créer une bascule 👻",
+        "Input boolean: Create an input boolean": "Entrée logique: Créer une bascule",
         "Name": "Nom",
         "Input boolean entity ID": "ID d'entité de la bascule",
         "Initial value": "Valeur initiale",
@@ -97,7 +97,7 @@
       "source": "2da9edc5f18393c5",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input boolean: Delete an input boolean 👻": "Entrée logique: Supprimer une bascule 👻",
+        "Input boolean: Delete an input boolean": "Entrée logique: Supprimer une bascule",
         "Entity ID": "ID d'entité",
         "Save": "Enregistrer",
         "Attribute": "Attribut",
@@ -141,7 +141,7 @@
       "source": "a634e3de880b83e5",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input boolean: Update an input boolean 👻": "Entrée logique: Mettre à jour une bascule 👻",
+        "Input boolean: Update an input boolean": "Entrée logique: Mettre à jour une bascule",
         "Targets": "Cibles",
         "Name": "Nom",
         "Initial value": "Valeur initiale",
@@ -187,7 +187,7 @@
       "source": "fe7bce3b726f79f9",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input boolean: Turn on for 👻": "Entrée logique: Activer pendant 👻",
+        "Input boolean: Turn on for": "Entrée logique: Activer pendant",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Save": "Enregistrer",
@@ -230,7 +230,7 @@
       "source": "948a23896d9891ba",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input boolean: Turn off for 👻": "Entrée logique: Désactiver pendant 👻",
+        "Input boolean: Turn off for": "Entrée logique: Désactiver pendant",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Save": "Enregistrer",

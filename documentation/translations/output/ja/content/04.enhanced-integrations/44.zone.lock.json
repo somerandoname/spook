@@ -49,7 +49,7 @@
       "source": "e98086016572884f",
       "glossary": {
         "Add action": "アクションを追加",
-        "Zone: Create a zone 👻": "Zone: ゾーンを作成 👻",
+        "Zone: Create a zone": "Zone: ゾーンを作成",
         "Name": "名前",
         "Latitude": "緯度",
         "Longitude": "経度",
@@ -97,7 +97,7 @@
       "source": "745bc50f98baac46",
       "glossary": {
         "Add action": "アクションを追加",
-        "Zone: Update a zone 👻": "Zone: ゾーンを更新 👻",
+        "Zone: Update a zone": "Zone: ゾーンを更新",
         "Entity ID": "エンティティ ID",
         "Latitude": "緯度",
         "Longitude": "経度",
@@ -144,7 +144,7 @@
       "source": "612717d00ca0d26b",
       "glossary": {
         "Add action": "アクションを追加",
-        "Zone: Delete a zone 👻": "Zone: ゾーンを削除 👻",
+        "Zone: Delete a zone": "Zone: ゾーンを削除",
         "Entity ID": "エンティティ ID",
         "Save": "保存",
         "Attribute": "属性",

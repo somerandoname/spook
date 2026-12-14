@@ -54,7 +54,7 @@
       "glossary": {
         "Disable": "禁用",
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Disable a device 👻": "Home Assistant Core Integration: 禁用设备 👻",
+        "Home Assistant Core Integration: Disable a device": "Home Assistant Core Integration: 禁用设备",
         "Device": "设备",
         "Save": "保存",
         "Attribute": "属性",
@@ -97,7 +97,7 @@
       "source": "d6ce118c9bd543fe",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Enable a device 👻": "Home Assistant Core Integration: 启用设备 👻",
+        "Home Assistant Core Integration: Enable a device": "Home Assistant Core Integration: 启用设备",
         "Device ID": "设备 ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -138,7 +138,7 @@
       "source": "07084dc8a4d86edc",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Update a device 👻": "Home Assistant Core Integration: 更新设备 👻",
+        "Home Assistant Core Integration: Update a device": "Home Assistant Core Integration: 更新设备",
         "Device ID": "设备 ID",
         "Name": "名称",
         "Area ID": "区域 ID",

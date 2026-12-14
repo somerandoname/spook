@@ -52,7 +52,7 @@
       "source": "ee785827005d9382",
       "glossary": {
         "Add action": "Ajouter une action",
-        "System log: List errors and warnings 👻": "System log: Lister les erreurs et avertissements 👻",
+        "System log: List errors and warnings": "System log: Lister les erreurs et avertissements",
         "Log level": "Niveau de journalisation",
         "Integration": "Intégration",
         "Response variable": "Variable de réponse",

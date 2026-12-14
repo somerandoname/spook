@@ -50,7 +50,7 @@
       "source": "ee785827005d9382",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "System log: List errors and warnings 👻": "System log: Fouten en waarschuwingen opsommen 👻",
+        "System log: List errors and warnings": "System log: Fouten en waarschuwingen opsommen",
         "Log level": "Logniveau",
         "Integration": "Integratie",
         "Response variable": "Antwoordvariabele",

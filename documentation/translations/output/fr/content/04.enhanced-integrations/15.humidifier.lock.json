@@ -39,7 +39,7 @@
       "source": "310fc99dc1ae3365",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Humidifier: Increase humidity 👻": "Humidificateur: Augmenter l'humidité 👻",
+        "Humidifier: Increase humidity": "Humidificateur: Augmenter l'humidité",
         "Targets": "Cibles",
         "Step": "Palier",
         "Save": "Enregistrer",
@@ -78,7 +78,7 @@
       "source": "0d02bd1420b969a9",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Humidifier: Decrease humidity 👻": "Humidificateur: Diminuer l'humidité 👻",
+        "Humidifier: Decrease humidity": "Humidificateur: Diminuer l'humidité",
         "Targets": "Cibles",
         "Step": "Palier",
         "Save": "Enregistrer",
@@ -118,7 +118,7 @@
       "source": "319cd5155855a236",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Humidifier: Turn on for 👻": "Humidificateur: Allumer pendant 👻",
+        "Humidifier: Turn on for": "Humidificateur: Allumer pendant",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Save": "Enregistrer",
@@ -160,7 +160,7 @@
       "source": "1653d854c86f979e",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Humidifier: Turn off for 👻": "Humidificateur: Éteindre pendant 👻",
+        "Humidifier: Turn off for": "Humidificateur: Éteindre pendant",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Save": "Enregistrer",
@@ -202,8 +202,8 @@
       "source": "5dfbcf026b9620f9",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Humidifier: Next mode 👻": "Humidificateur: Mode suivant 👻",
-        "Humidifier: Previous mode 👻": "Humidificateur: Mode précédent 👻",
+        "Humidifier: Next mode": "Humidificateur: Mode suivant",
+        "Humidifier: Previous mode": "Humidificateur: Mode précédent",
         "Targets": "Cibles",
         "Cycle": "Cyclique",
         "Options": "Options",

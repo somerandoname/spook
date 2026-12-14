@@ -13,7 +13,7 @@ menu:
   description: Kaarten, thema's en iconen. Geen YAML.
 
 hero:
-  headline: Gewoon op je dashboard 👻
+  headline: Gewoon op je dashboard
   title: Alles wat jou nodig heeft, op één pagina.
   description: Bijna lege batterijen, apparaten die wegvielen, een integratie die niet wilde starten, een gesnoozede automatisering. Het Spook-dashboard zet ze bij elkaar en vult zichzelf. Voeg het toe, en er is niets in te stellen. Een kaart die niets te melden heeft, staat er niet.
   screenshot: spook-dashboard
@@ -43,7 +43,7 @@ sections:
     alt: Een dashboard in Home Assistant met het Spook-thema, met de lampen van de woonkamer, de keuken en boven in tegels.
     features:
       - title: Snel gevonden
-        description: Ze eindigen allemaal op 👻, dus je vindt ze meteen in de themakiezer.
+        description: Ze eindigen allemaal op, dus je vindt ze meteen in de themakiezer.
         icon: i-mdi-palette-outline
       - title: Voor je ogen
         description: Versies met hoog contrast, voor kleurenblindheid, gedimd en voor middernacht, voor je ogen en je scherm.

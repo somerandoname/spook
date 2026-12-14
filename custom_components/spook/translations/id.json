@@ -579,10 +579,10 @@
     },
     "config": {
         "abort": {
-            "already_spooked": "Spook sudah menghantui tempat ini 👻\n\nSatu hantu per rumah sudah lebih dari cukup. Anda bisa menemukan Spook di [Perangkat & layanan](/config/integrations/integration/spook).",
-            "enabled_existing": "Spook sudah bangun lagi 👻\n\nBeri waktu sebentar untuk melihat-lihat. Apa pun yang ditemukannya akan muncul di [Perbaikan](/config/repairs).",
-            "enable_failed": "Spook tidak mau bangun 👻\n\nCoba nyalakan kembali sendiri di [Perangkat & layanan](/config/integrations/integration/spook).",
-            "kept_sleeping": "Spook tetap tidur 👻\n\nKangen? Anda bisa membangunkannya kapan saja di [Perangkat & layanan](/config/integrations/integration/spook).",
+            "already_spooked": "Spook sudah menghantui tempat ini\n\nSatu hantu per rumah sudah lebih dari cukup. Anda bisa menemukan Spook di [Perangkat & layanan](/config/integrations/integration/spook).",
+            "enabled_existing": "Spook sudah bangun lagi\n\nBeri waktu sebentar untuk melihat-lihat. Apa pun yang ditemukannya akan muncul di [Perbaikan](/config/repairs).",
+            "enable_failed": "Spook tidak mau bangun\n\nCoba nyalakan kembali sendiri di [Perangkat & layanan](/config/integrations/integration/spook).",
+            "kept_sleeping": "Spook tetap tidur\n\nKangen? Anda bisa membangunkannya kapan saja di [Perangkat & layanan](/config/integrations/integration/spook).",
             "not_needed": "Tidak ada lagi yang perlu disiapkan di sini: perangkat ini sudah ditangani oleh yang lain.",
             "handed_off": "Penyiapan {name} mengambil alih dari sini.",
             "not_accepted": "{name} sudah terinstal, tetapi tidak menerima perangkat ini: {reason}\n\nSpook tidak akan menyarankannya lagi untuk perangkat ini sampai Home Assistant dimulai ulang.",
@@ -599,11 +599,11 @@
         },
         "step": {
             "user": {
-                "title": "Boo! Saya Spook, sobat rumah Anda 👻",
+                "title": "Boo! Saya Spook, sobat rumah Anda",
                 "description": "Saya menelusuri Home Assistant Anda untuk mencari hantu: hal-hal yang masih digunakan otomasi, skrip, dan dasbor Anda, padahal sudah tidak ada. Juga sisa-sisa yang tidak pernah dibersihkan siapa pun. Apa yang saya temukan, Anda temukan di Perbaikan.\n\nSaya juga membawa aksi, pemicu, kondisi, dan pembantu tambahan untuk otomasi Anda.\n\nSatu hal yang jujur: saya bukan bagian dari Home Assistant itu sendiri. Kalau ada yang bertingkah aneh setelah Anda mengizinkan saya masuk, [beri tahu saya]({issue_tracker_url}).\n\nBoleh saya melayang masuk?"
             },
             "already_configured": {
-                "title": "Spook sedang tidur 👻",
+                "title": "Spook sedang tidur",
                 "description": "Spook sudah disiapkan, tetapi seseorang mematikannya. Bangunkan?",
                 "menu_options": {
                     "enable_existing": "Bangunkan Spook",
@@ -636,7 +636,7 @@
             }
         },
         "create_entry": {
-            "welcome": "Saya sudah masuk 👻\n\nBeri saya beberapa menit untuk melihat-lihat. Mungkin saya akan menemukan beberapa hal. Semuanya memang sudah ada sebelumnya. Tidak ada yang rusak hari ini. Anda bisa menemukannya di [Perbaikan](/config/repairs).\n\nIngin tahu bagaimana kondisi rumah Anda, lengkap dengan angka? [Buka panel saya](/spook). Nanti, Anda bisa menemukannya sebagai **Spook** di bilah samping. Tidak ada di sana? Buka **Pengaturan** > **Perangkat & layanan** > **Spook**, lalu pilih **Pengaturan Spook**.\n\nBaru mengenal saya? [Sepuluh menit pertama Anda]({documentation_url}/usage) mengajak Anda berkeliling."
+            "welcome": "Saya sudah masuk\n\nBeri saya beberapa menit untuk melihat-lihat. Mungkin saya akan menemukan beberapa hal. Semuanya memang sudah ada sebelumnya. Tidak ada yang rusak hari ini. Anda bisa menemukannya di [Perbaikan](/config/repairs).\n\nIngin tahu bagaimana kondisi rumah Anda, lengkap dengan angka? [Buka panel saya](/spook). Nanti, Anda bisa menemukannya sebagai **Spook** di bilah samping. Tidak ada di sana? Buka **Pengaturan** > **Perangkat & layanan** > **Spook**, lalu pilih **Pengaturan Spook**.\n\nBaru mengenal saya? [Sepuluh menit pertama Anda]({documentation_url}/usage) mengajak Anda berkeliling."
         },
         "error": {
             "not_installed": "{name} belum terinstal. Instal dulu di Marketplace, lalu pilih Lanjutkan."
@@ -1040,7 +1040,7 @@
             "message": "Berikan minimum, maksimum, atau langkah yang ingin diubah."
         },
         "spooked": {
-            "message": "Kena Spook! 👻"
+            "message": "Kena Spook!"
         },
         "timer_not_editable": {
             "message": "Timer ini tidak dapat diedit: {entity_id}."
@@ -1805,42 +1805,42 @@
     "issues": {
         "alert_unknown_entity_references": {
             "title": "{alert} memantau entitas yang sudah tidak ada",
-            "description": "{alert} (`{entity_id}`) memantau entitas yang tidak bisa saya temukan.\n\n{entities}\n\nPeringatan ini tetap diam, bahkan saat Anda mengharapkannya terpicu.\n\nDi bagian `alert:` konfigurasi Anda, arahkan peringatan ini ke entitas yang ingin dipantau.\n\nSpook 👻 Sobat Anda."
+            "description": "{alert} (`{entity_id}`) memantau entitas yang tidak bisa saya temukan.\n\n{entities}\n\nPeringatan ini tetap diam, bahkan saat Anda mengharapkannya terpicu.\n\nDi bagian `alert:` konfigurasi Anda, arahkan peringatan ini ke entitas yang ingin dipantau.\n\nSpook Sobat Anda."
         },
         "alert_unknown_notifiers": {
             "title": "{alert} mengirim notifikasi lewat aksi yang sudah tidak ada",
-            "description": "{alert} (`{entity_id}`) mengirim notifikasi lewat aksi yang tidak bisa saya temukan.\n\n{notifiers}\n\nPeringatannya tetap terpicu, tetapi notifikasi ini tidak pernah sampai.\n\nDi daftar `notifiers:` peringatan ini, pilih aksi notifikasi penggantinya atau keluarkan yang lama.\n\nSpook 👻 Sobat Anda."
+            "description": "{alert} (`{entity_id}`) mengirim notifikasi lewat aksi yang tidak bisa saya temukan.\n\n{notifiers}\n\nPeringatannya tetap terpicu, tetapi notifikasi ini tidak pernah sampai.\n\nDi daftar `notifiers:` peringatan ini, pilih aksi notifikasi penggantinya atau keluarkan yang lama.\n\nSpook Sobat Anda."
         },
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) menggunakan area yang tidak bisa saya temukan di rumah Anda.\n\n{areas}\n\nArea ini tidak lagi memberi tahu sebuah langkah perangkat mana yang harus digunakan.\n\n[Edit otomasi]({edit}) dan pilih area yang Anda maksud, atau hapus yang lama.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) menggunakan area yang tidak bisa saya temukan di rumah Anda.\n\n{areas}\n\nArea ini tidak lagi memberi tahu sebuah langkah perangkat mana yang harus digunakan.\n\n[Edit otomasi]({edit}) dan pilih area yang Anda maksud, atau hapus yang lama.\n\nSpook Sobat Anda.",
             "title": "{automation} menggunakan area yang sudah tidak ada"
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) menggunakan kondisi yang tidak bisa saya temukan.\n\n{conditions}\n\nHome Assistant tidak dapat memuat otomasi ini selama ada jenis kondisi yang hilang.\n\n[Edit otomasi]({edit}) dan pilih kondisi lain, atau pulihkan integrasi yang menyediakannya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) menggunakan kondisi yang tidak bisa saya temukan.\n\n{conditions}\n\nHome Assistant tidak dapat memuat otomasi ini selama ada jenis kondisi yang hilang.\n\n[Edit otomasi]({edit}) dan pilih kondisi lain, atau pulihkan integrasi yang menyediakannya.\n\nSpook Sobat Anda.",
             "title": "{automation} menggunakan kondisi yang tidak bisa saya temukan"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) menggunakan perangkat yang tidak bisa saya temukan di rumah Anda.\n\n{devices}\n\nLangkah yang menggunakan perangkat ini tidak bisa lagi menjangkaunya.\n\n[Edit otomasi]({edit}) dan pilih perangkat penggantinya, atau hapus langkah yang sudah tidak berlaku.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) menggunakan perangkat yang tidak bisa saya temukan di rumah Anda.\n\n{devices}\n\nLangkah yang menggunakan perangkat ini tidak bisa lagi menjangkaunya.\n\n[Edit otomasi]({edit}) dan pilih perangkat penggantinya, atau hapus langkah yang sudah tidak berlaku.\n\nSpook Sobat Anda.",
             "title": "{automation} menggunakan perangkat yang sudah tidak ada"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) masih menggunakan nama entitas yang tidak bisa saya temukan di rumah Anda.\n\n{entities}\n\nLangkah yang menggunakan nama ini tidak bisa lagi menjangkau targetnya.\n\n[Edit otomasi]({edit}) dan pilih penggantinya, atau hapus nama-nama ini dari langkah yang menggunakannya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) masih menggunakan nama entitas yang tidak bisa saya temukan di rumah Anda.\n\n{entities}\n\nLangkah yang menggunakan nama ini tidak bisa lagi menjangkau targetnya.\n\n[Edit otomasi]({edit}) dan pilih penggantinya, atau hapus nama-nama ini dari langkah yang menggunakannya.\n\nSpook Sobat Anda.",
             "title": "{automation} menggunakan hal-hal yang sudah tidak ada"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) menggunakan lantai yang tidak bisa saya temukan di rumah Anda.\n\n{floors}\n\nLantai ini tidak lagi memberi tahu sebuah langkah perangkat mana yang harus digunakan.\n\n[Edit otomasi]({edit}) dan pilih lantai yang Anda maksud, atau hapus yang lama.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) menggunakan lantai yang tidak bisa saya temukan di rumah Anda.\n\n{floors}\n\nLantai ini tidak lagi memberi tahu sebuah langkah perangkat mana yang harus digunakan.\n\n[Edit otomasi]({edit}) dan pilih lantai yang Anda maksud, atau hapus yang lama.\n\nSpook Sobat Anda.",
             "title": "{automation} menggunakan lantai yang sudah tidak ada"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) menggunakan label yang tidak bisa saya temukan di rumah Anda.\n\n{labels}\n\nLangkah yang menggunakan label ini tidak bisa lagi menemukan apa pun lewat label tersebut.\n\n[Edit otomasi]({edit}) dan pilih label yang Anda maksud, atau hapus yang lama.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) menggunakan label yang tidak bisa saya temukan di rumah Anda.\n\n{labels}\n\nLangkah yang menggunakan label ini tidak bisa lagi menemukan apa pun lewat label tersebut.\n\n[Edit otomasi]({edit}) dan pilih label yang Anda maksud, atau hapus yang lama.\n\nSpook Sobat Anda.",
             "title": "{automation} menggunakan label yang sudah tidak ada"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) memanggil aksi yang tidak bisa saya temukan di Home Assistant.\n\n{services}\n\nLangkah yang memanggil salah satu aksi ini tidak bisa menjalankannya.\n\n[Edit otomasi]({edit}) dan pilih aksi penggantinya, atau pulihkan integrasi yang menyediakannya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) memanggil aksi yang tidak bisa saya temukan di Home Assistant.\n\n{services}\n\nLangkah yang memanggil salah satu aksi ini tidak bisa menjalankannya.\n\n[Edit otomasi]({edit}) dan pilih aksi penggantinya, atau pulihkan integrasi yang menyediakannya.\n\nSpook Sobat Anda.",
             "title": "{automation} memanggil aksi yang sudah tidak ada"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) menggunakan pemicu yang tidak bisa saya temukan.\n\n{triggers}\n\nHome Assistant tidak dapat memuat otomasi ini selama ada jenis pemicu yang hilang.\n\n[Edit otomasi]({edit}) dan pilih pemicu lain, atau pulihkan integrasi yang menyediakannya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) menggunakan pemicu yang tidak bisa saya temukan.\n\n{triggers}\n\nHome Assistant tidak dapat memuat otomasi ini selama ada jenis pemicu yang hilang.\n\n[Edit otomasi]({edit}) dan pilih pemicu lain, atau pulihkan integrasi yang menyediakannya.\n\nSpook Sobat Anda.",
             "title": "{automation} menggunakan pemicu yang tidak bisa saya temukan"
         },
         "empty_areas": {
@@ -1849,7 +1849,7 @@
                 "step": {
                     "init": {
                         "title": "Area kosong: {area}",
-                        "description": "Area {area} tidak memiliki perangkat maupun entitas, dan tidak ada yang menyebutnya.\n\nHapus area ini, atau biarkan saja dan Spook akan berhenti mengungkitnya.\n\nSpook 👻 Sobat Anda.",
+                        "description": "Area {area} tidak memiliki perangkat maupun entitas, dan tidak ada yang menyebutnya.\n\nHapus area ini, atau biarkan saja dan Spook akan berhenti mengungkitnya.\n\nSpook Sobat Anda.",
                         "menu_options": {
                             "remove": "Hapus area kosong ini",
                             "ignore": "Biarkan saja, jangan beri tahu saya lagi",
@@ -1870,7 +1870,7 @@
                 "step": {
                     "init": {
                         "title": "Lantai kosong: {floor}",
-                        "description": "Lantai {floor} tidak memiliki area, dan tidak ada yang menyebutnya.\n\nHapus lantai ini, atau biarkan saja dan Spook akan berhenti mengungkitnya.\n\nSpook 👻 Sobat Anda.",
+                        "description": "Lantai {floor} tidak memiliki area, dan tidak ada yang menyebutnya.\n\nHapus lantai ini, atau biarkan saja dan Spook akan berhenti mengungkitnya.\n\nSpook Sobat Anda.",
                         "menu_options": {
                             "remove": "Hapus lantai kosong ini",
                             "ignore": "Biarkan saja, jangan beri tahu saya lagi",
@@ -1891,7 +1891,7 @@
                 "step": {
                     "init": {
                         "title": "Dasbor energi Anda menggunakan entitas yang tidak bisa saya temukan",
-                        "description": "Dasbor energi Anda menggunakan entitas yang tidak bisa saya temukan.\n\n{entities}\n\nDasbor tidak mendapat pembacaan baru darinya. Jika sebuah sensor diganti nama, pilih lagi sensornya di [pengaturan energi](/config/energy) agar riwayatnya tetap ada di dasbor.\n\nSaya bisa mengeluarkan entri yang ditandai sebagai dihapus. Menghapus sebuah meter akan mengeluarkan sumber atau perangkatnya dari dasbor, termasuk riwayatnya. Menghapus harga atau biaya hanya mengosongkan pengaturan itu. Statistiknya tetap tersimpan. Periksa sendiri entri lainnya, atau minta saya melewatinya.\n\nSpook 👻 Sobat Anda.",
+                        "description": "Dasbor energi Anda menggunakan entitas yang tidak bisa saya temukan.\n\n{entities}\n\nDasbor tidak mendapat pembacaan baru darinya. Jika sebuah sensor diganti nama, pilih lagi sensornya di [pengaturan energi](/config/energy) agar riwayatnya tetap ada di dasbor.\n\nSaya bisa mengeluarkan entri yang ditandai sebagai dihapus. Menghapus sebuah meter akan mengeluarkan sumber atau perangkatnya dari dasbor, termasuk riwayatnya. Menghapus harga atau biaya hanya mengosongkan pengaturan itu. Statistiknya tetap tersimpan. Periksa sendiri entri lainnya, atau minta saya melewatinya.\n\nSpook Sobat Anda.",
                         "menu_options": {
                             "remove": "Keluarkan yang dihapus dari konfigurasi energi",
                             "manage": "Biar saya lakukan sendiri",
@@ -1913,7 +1913,7 @@
                 "step": {
                     "init": {
                         "title": "{group} memiliki anggota yang hilang",
-                        "description": "{group} (`{entity_id}`) memiliki anggota yang tidak bisa saya temukan.\n\n{entities}\n\nAnggota yang hilang tidak bisa menyumbangkan statusnya ke grup.\n\nUntuk grup yang dibuat di UI, saya bisa mengganti anggota yang berganti nama dengan ID entitas barunya. Saya hanya menghapus anggota jika Home Assistant menandainya sebagai dihapus. Yang lain mungkin hanya belum ada, seperti entitas dari integrasi yang masih dalam proses mulai, jadi periksa sendiri yang itu. Atau minta saya melewatinya.\n\nSpook 👻 Sobat Anda.",
+                        "description": "{group} (`{entity_id}`) memiliki anggota yang tidak bisa saya temukan.\n\n{entities}\n\nAnggota yang hilang tidak bisa menyumbangkan statusnya ke grup.\n\nUntuk grup yang dibuat di UI, saya bisa mengganti anggota yang berganti nama dengan ID entitas barunya. Saya hanya menghapus anggota jika Home Assistant menandainya sebagai dihapus. Yang lain mungkin hanya belum ada, seperti entitas dari integrasi yang masih dalam proses mulai, jadi periksa sendiri yang itu. Atau minta saya melewatinya.\n\nSpook Sobat Anda.",
                         "menu_options": {
                             "remove": "Hapus anggota yang sudah dihapus",
                             "manage": "Biar saya perbaiki sendiri",
@@ -1932,19 +1932,19 @@
             }
         },
         "homekit_unknown_entity_references": {
-            "description": "{bridge} menggunakan filter dengan nama entitas yang tidak bisa saya temukan.\n\n{entities}\n\nEntitas yang disertakan dengan nama lamanya menghilang dari aplikasi Home. Yang disembunyikan dengan nama lamanya bisa muncul lagi. Sensor yang ditautkan ke aksesori, seperti baterai atau bel pintunya, ikut membawa bagian aksesori itu saat hilang.\n\nBuka [HomeKit Bridge](/config/integrations/integration/homekit), pilih **Konfigurasikan** pada bridge ini, dan pilih lagi entitasnya. HomeKit menautkan sensor ke aksesori dengan sendirinya, dan **Konfigurasikan** tidak menampilkan tautan itu: kembalikan ID entitas lama sensornya, atau hapus bridge ini dan tambahkan lagi.\n\nSpook 👻 Sobat Anda.",
+            "description": "{bridge} menggunakan filter dengan nama entitas yang tidak bisa saya temukan.\n\n{entities}\n\nEntitas yang disertakan dengan nama lamanya menghilang dari aplikasi Home. Yang disembunyikan dengan nama lamanya bisa muncul lagi. Sensor yang ditautkan ke aksesori, seperti baterai atau bel pintunya, ikut membawa bagian aksesori itu saat hilang.\n\nBuka [HomeKit Bridge](/config/integrations/integration/homekit), pilih **Konfigurasikan** pada bridge ini, dan pilih lagi entitasnya. HomeKit menautkan sensor ke aksesori dengan sendirinya, dan **Konfigurasikan** tidak menampilkan tautan itu: kembalikan ID entitas lama sensornya, atau hapus bridge ini dan tambahkan lagi.\n\nSpook Sobat Anda.",
             "title": "{bridge} menyebut entitas yang sudah tidak ada"
         },
         "homekit_unknown_entity_references_yaml": {
-            "description": "{bridge} menggunakan filter dengan nama entitas yang tidak bisa saya temukan.\n\n{entities}\n\nEntitas yang disertakan dengan nama lamanya menghilang dari aplikasi Home. Yang disembunyikan dengan nama lamanya bisa muncul lagi. Sensor yang ditautkan ke aksesori, seperti baterai atau bel pintunya, ikut membawa bagian aksesori itu saat hilang.\n\nEdit `filter` bridge ini di bawah `homekit:` di konfigurasi YAML Anda. Ganti nama-nama lama atau keluarkan. Sensor yang ditautkan ada di `entity_config` milik aksesori yang ditautkan dengannya.\n\nSpook 👻 Sobat Anda.",
+            "description": "{bridge} menggunakan filter dengan nama entitas yang tidak bisa saya temukan.\n\n{entities}\n\nEntitas yang disertakan dengan nama lamanya menghilang dari aplikasi Home. Yang disembunyikan dengan nama lamanya bisa muncul lagi. Sensor yang ditautkan ke aksesori, seperti baterai atau bel pintunya, ikut membawa bagian aksesori itu saat hilang.\n\nEdit `filter` bridge ini di bawah `homekit:` di konfigurasi YAML Anda. Ganti nama-nama lama atau keluarkan. Sensor yang ditautkan ada di `entity_config` milik aksesori yang ditautkan dengannya.\n\nSpook Sobat Anda.",
             "title": "{bridge} menyebut entitas yang sudah tidak ada"
         },
         "lovelace_missing_resources": {
-            "description": "Sumber daya dasbor ini menunjuk ke file yang tidak bisa saya temukan.\n\n{resources}\n\nKartu yang memerlukan salah satunya tidak dimuat. Biasanya kartu kustomnya sudah dihapus, dan sumber dayanya tertinggal.\n\nBuka [halaman Sumber daya](/config/lovelace/resources) dan perbaiki atau hapus sumber daya ini. Letaknya di balik tiga titik, kanan atas, di halaman Dasbor.\n\nSpook 👻 Sobat Anda.",
+            "description": "Sumber daya dasbor ini menunjuk ke file yang tidak bisa saya temukan.\n\n{resources}\n\nKartu yang memerlukan salah satunya tidak dimuat. Biasanya kartu kustomnya sudah dihapus, dan sumber dayanya tertinggal.\n\nBuka [halaman Sumber daya](/config/lovelace/resources) dan perbaiki atau hapus sumber daya ini. Letaknya di balik tiga titik, kanan atas, di halaman Dasbor.\n\nSpook Sobat Anda.",
             "title": "Sumber daya dasbor menunjuk ke file yang sudah tidak ada"
         },
         "lovelace_missing_resources_yaml": {
-            "description": "Sumber daya dasbor ini menunjuk ke file yang tidak bisa saya temukan.\n\n{resources}\n\nKartu yang memerlukan salah satunya tidak dimuat. Biasanya kartu kustomnya sudah dihapus, dan sumber dayanya tertinggal.\n\nSumber daya ini ada di konfigurasi YAML Anda. Di bagian `resources:` konfigurasi dasbor Anda, perbaiki atau hapus sumber daya ini.\n\nSpook 👻 Sobat Anda.",
+            "description": "Sumber daya dasbor ini menunjuk ke file yang tidak bisa saya temukan.\n\n{resources}\n\nKartu yang memerlukan salah satunya tidak dimuat. Biasanya kartu kustomnya sudah dihapus, dan sumber dayanya tertinggal.\n\nSumber daya ini ada di konfigurasi YAML Anda. Di bagian `resources:` konfigurasi dasbor Anda, perbaiki atau hapus sumber daya ini.\n\nSpook Sobat Anda.",
             "title": "Sumber daya dasbor menunjuk ke file yang sudah tidak ada"
         },
         "lovelace_duplicate_resources": {
@@ -1953,7 +1953,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} tercantum lebih dari sekali sebagai sumber daya dasbor",
-                        "description": "Sumber daya dasbor ini tercantum lebih dari sekali. Jumlah tercantum: {count}\n\n{resources}\n\nPeramban memuat semua salinannya. Kartu mendaftarkan dirinya pada salinan pertama, dan yang berikutnya gagal, sehingga terlihat seperti kartu yang rusak. Biasanya sumber daya untuk versi baru ditambahkan di samping yang lama.\n\nSaya bisa membersihkan salinan tambahannya dan menyimpan yang terakhir ditambahkan.\n\nSpook 👻 Sobat Anda.",
+                        "description": "Sumber daya dasbor ini tercantum lebih dari sekali. Jumlah tercantum: {count}\n\n{resources}\n\nPeramban memuat semua salinannya. Kartu mendaftarkan dirinya pada salinan pertama, dan yang berikutnya gagal, sehingga terlihat seperti kartu yang rusak. Biasanya sumber daya untuk versi baru ditambahkan di samping yang lama.\n\nSaya bisa membersihkan salinan tambahannya dan menyimpan yang terakhir ditambahkan.\n\nSpook Sobat Anda.",
                         "menu_options": {
                             "remove": "Bersihkan salinan tambahan, simpan yang terbaru",
                             "ignore": "Biarkan saja, jangan beri tahu saya lagi",
@@ -1969,15 +1969,15 @@
             }
         },
         "lovelace_unknown_area_references": {
-            "description": "{dashboard} menggunakan area yang tidak bisa saya temukan di rumah Anda.\n\n{areas}\n\nKartu yang menggunakan area ini tidak bisa menemukan perangkat di dalamnya.\n\n[Edit dasbor]({edit}) dan pilih area yang Anda maksud, atau hapus yang lama.\n\nSpook 👻 Sobat Anda.",
+            "description": "{dashboard} menggunakan area yang tidak bisa saya temukan di rumah Anda.\n\n{areas}\n\nKartu yang menggunakan area ini tidak bisa menemukan perangkat di dalamnya.\n\n[Edit dasbor]({edit}) dan pilih area yang Anda maksud, atau hapus yang lama.\n\nSpook Sobat Anda.",
             "title": "{dashboard} menggunakan area yang sudah tidak ada"
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) masih menggunakan nama entitas yang tidak bisa saya temukan di rumah Anda.\n\n{entities}\n\nKartu tidak bisa menampilkan nilai saat ini atau mengontrol apa pun dengan nama-nama ini.\n\n[Edit dasbor]({edit}) dan pilih entitas yang sekarang, atau hapus yang lama dari kartu yang menggunakannya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{dashboard}]({edit}) masih menggunakan nama entitas yang tidak bisa saya temukan di rumah Anda.\n\n{entities}\n\nKartu tidak bisa menampilkan nilai saat ini atau mengontrol apa pun dengan nama-nama ini.\n\n[Edit dasbor]({edit}) dan pilih entitas yang sekarang, atau hapus yang lama dari kartu yang menggunakannya.\n\nSpook Sobat Anda.",
             "title": "{dashboard} menggunakan hal-hal yang sudah tidak ada"
         },
         "lovelace_unknown_service_references": {
-            "description": "[{dashboard}]({edit}) memanggil aksi yang tidak bisa saya temukan di Home Assistant.\n\n{services}\n\nTombol yang memanggil salah satu aksi ini tidak melakukan apa-apa saat Anda memilihnya.\n\n[Edit dasbor]({edit}) dan pilih aksi penggantinya, atau pulihkan integrasi yang menyediakannya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{dashboard}]({edit}) memanggil aksi yang tidak bisa saya temukan di Home Assistant.\n\n{services}\n\nTombol yang memanggil salah satu aksi ini tidak melakukan apa-apa saat Anda memilihnya.\n\n[Edit dasbor]({edit}) dan pilih aksi penggantinya, atau pulihkan integrasi yang menyediakannya.\n\nSpook Sobat Anda.",
             "title": "{dashboard} memanggil aksi yang sudah tidak ada"
         },
         "min_max_unknown_sources": {
@@ -1986,7 +1986,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} menggunakan sensor yang tidak bisa saya temukan",
-                        "description": "{helper} (`{entity_id}`) menggabungkan pembacaan dari sensor yang tidak bisa saya temukan.\n\n{sources}\n\nSensor ini tidak menyumbangkan pembacaan ke hasilnya.\n\nPilih sensor pengganti di pengaturan pembantu, biarkan saya menghapus yang ditandai sebagai dihapus, atau minta saya melewatinya.\n\nSpook 👻 Sobat Anda.",
+                        "description": "{helper} (`{entity_id}`) menggabungkan pembacaan dari sensor yang tidak bisa saya temukan.\n\n{sources}\n\nSensor ini tidak menyumbangkan pembacaan ke hasilnya.\n\nPilih sensor pengganti di pengaturan pembantu, biarkan saya menghapus yang ditandai sebagai dihapus, atau minta saya melewatinya.\n\nSpook Sobat Anda.",
                         "menu_options": {
                             "remove": "Hapus anggota yang sudah dihapus",
                             "manage": "Biar saya perbaiki sendiri",
@@ -2003,7 +2003,7 @@
             }
         },
         "notify_unknown_group_members": {
-            "description": "Grup notifikasi `{group}` mengirim pesan lewat aksi yang tidak bisa saya temukan.\n\n{members}\n\nAnggota lainnya tetap mendapat notifikasi. Penerima ini tidak mendapat apa-apa.\n\nDi daftar `services:` grup ini, gunakan aksi notifikasi yang sekarang atau keluarkan yang lama.\n\nSpook 👻 Sobat Anda.",
+            "description": "Grup notifikasi `{group}` mengirim pesan lewat aksi yang tidak bisa saya temukan.\n\n{members}\n\nAnggota lainnya tetap mendapat notifikasi. Penerima ini tidak mendapat apa-apa.\n\nDi daftar `services:` grup ini, gunakan aksi notifikasi yang sekarang atau keluarkan yang lama.\n\nSpook Sobat Anda.",
             "title": "{group} mengirim notifikasi lewat aksi yang sudah tidak ada"
         },
         "orphaned_statistics": {
@@ -2012,7 +2012,7 @@
                 "step": {
                     "init": {
                         "title": "Statistik jangka panjang tanpa entitas",
-                        "description": "Home Assistant menyimpan statistik jangka panjang untuk yang berikut ini, dan sudah tidak ada entitas yang cocok dengannya.\n\n{statistics}\n\nBiasanya sebuah sensor dihapus dan riwayatnya tertinggal. Statistik ini memakan tempat di basis data Anda, dan muncul sebagai pilihan di grafik dan dasbor energi.\n\nSaya bisa membersihkannya. Itu membuang riwayatnya untuk selamanya, jadi saya memeriksa lagi dulu, dan membiarkan apa pun yang sudah kembali sementara itu.\n\nSpook 👻 Sobat Anda.",
+                        "description": "Home Assistant menyimpan statistik jangka panjang untuk yang berikut ini, dan sudah tidak ada entitas yang cocok dengannya.\n\n{statistics}\n\nBiasanya sebuah sensor dihapus dan riwayatnya tertinggal. Statistik ini memakan tempat di basis data Anda, dan muncul sebagai pilihan di grafik dan dasbor energi.\n\nSaya bisa membersihkannya. Itu membuang riwayatnya untuk selamanya, jadi saya memeriksa lagi dulu, dan membiarkan apa pun yang sudah kembali sementara itu.\n\nSpook Sobat Anda.",
                         "menu_options": {
                             "remove": "Bersihkan statistik ini",
                             "manage": "Biar saya lakukan sendiri",
@@ -2035,7 +2035,7 @@
                 "step": {
                     "init": {
                         "title": "{person} menggunakan pelacak yang tidak bisa saya temukan",
-                        "description": "{person} menggunakan pelacak perangkat yang tidak bisa saya temukan.\n\n{device_trackers}\n\nPelacak ini tidak bisa memperbarui lokasi orang ini.\n\nPerbarui sendiri pelacaknya, biarkan saya menghapus yang ditandai sebagai dihapus, atau minta saya melewatinya.\n\nSpook 👻 Sobat Anda.",
+                        "description": "{person} menggunakan pelacak perangkat yang tidak bisa saya temukan.\n\n{device_trackers}\n\nPelacak ini tidak bisa memperbarui lokasi orang ini.\n\nPerbarui sendiri pelacaknya, biarkan saya menghapus yang ditandai sebagai dihapus, atau minta saya melewatinya.\n\nSpook Sobat Anda.",
                         "menu_options": {
                             "remove": "Hapus pelacak perangkat yang sudah dihapus",
                             "ignore": "Biarkan saja, jangan beri tahu saya lagi",
@@ -2052,68 +2052,68 @@
             }
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name} diatur untuk melewati zona yang tidak bisa saya temukan.\n\n{zones}\n\nNama-nama ini tidak berpengaruh. Jika sebuah zona diganti nama, orang di dalamnya tidak lagi dilewati.\n\nEdit pengaturan proximity dan pilih zona yang ingin Anda lewati, atau keluarkan nama-nama lama.\n\nSpook 👻 Sobat Anda.",
+            "description": "{name} diatur untuk melewati zona yang tidak bisa saya temukan.\n\n{zones}\n\nNama-nama ini tidak berpengaruh. Jika sebuah zona diganti nama, orang di dalamnya tidak lagi dilewati.\n\nEdit pengaturan proximity dan pilih zona yang ingin Anda lewati, atau keluarkan nama-nama lama.\n\nSpook Sobat Anda.",
             "title": "{name} melewati zona yang sudah tidak ada"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name} melacak orang atau pelacak perangkat yang tidak bisa saya temukan.\n\n{entities}\n\nProximity tidak bisa memperbarui jarak untuknya.\n\nEdit pengaturan proximity dan pilih orang atau pelacak yang sekarang, atau keluarkan yang lama.\n\nSpook 👻 Sobat Anda.",
+            "description": "{name} melacak orang atau pelacak perangkat yang tidak bisa saya temukan.\n\n{entities}\n\nProximity tidak bisa memperbarui jarak untuknya.\n\nEdit pengaturan proximity dan pilih orang atau pelacak yang sekarang, atau keluarkan yang lama.\n\nSpook Sobat Anda.",
             "title": "{name} melacak orang atau perangkat yang sudah tidak ada"
         },
         "proximity_unknown_zone": {
-            "description": "{name} mengukur jarak ke zona yang tidak bisa saya temukan, `{zone}`.\n\nTanpa zona itu, Proximity tidak bisa mengetahui seberapa jauh siapa pun.\n\nZonanya ditetapkan saat Anda menyiapkan Proximity. Hapus penyiapan Proximity ini dan, jika masih memerlukannya, siapkan lagi dengan zona yang sekarang.\n\nSpook 👻 Sobat Anda.",
+            "description": "{name} mengukur jarak ke zona yang tidak bisa saya temukan, `{zone}`.\n\nTanpa zona itu, Proximity tidak bisa mengetahui seberapa jauh siapa pun.\n\nZonanya ditetapkan saat Anda menyiapkan Proximity. Hapus penyiapan Proximity ini dan, jika masih memerlukannya, siapkan lagi dengan zona yang sekarang.\n\nSpook Sobat Anda.",
             "title": "{zone} sudah tidak ada"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) masih menggunakan nama entitas yang tidak bisa saya temukan di rumah Anda.\n\n{entities}\n\nMengaktifkan skenario tidak bisa mengubah entitas ini.\n\n[Edit skenario]({edit}) dan pilih entitas penggantinya, atau keluarkan dari skenario.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{scene}]({edit}) masih menggunakan nama entitas yang tidak bisa saya temukan di rumah Anda.\n\n{entities}\n\nMengaktifkan skenario tidak bisa mengubah entitas ini.\n\n[Edit skenario]({edit}) dan pilih entitas penggantinya, atau keluarkan dari skenario.\n\nSpook Sobat Anda.",
             "title": "{scene} menggunakan hal-hal yang sudah tidak ada"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) menggunakan area yang tidak bisa saya temukan di rumah Anda.\n\n{areas}\n\nArea ini tidak lagi memberi tahu sebuah langkah perangkat mana yang harus digunakan.\n\n[Edit skrip]({edit}) dan pilih area yang Anda maksud, atau hapus yang lama.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{script}]({edit}) (`{entity_id}`) menggunakan area yang tidak bisa saya temukan di rumah Anda.\n\n{areas}\n\nArea ini tidak lagi memberi tahu sebuah langkah perangkat mana yang harus digunakan.\n\n[Edit skrip]({edit}) dan pilih area yang Anda maksud, atau hapus yang lama.\n\nSpook Sobat Anda.",
             "title": "{script} menggunakan area yang sudah tidak ada"
         },
         "script_unknown_condition_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) menggunakan kondisi yang tidak bisa saya temukan.\n\n{conditions}\n\nHome Assistant tidak dapat memuat skrip ini selama ada jenis kondisi yang hilang.\n\n[Edit skrip]({edit}) dan pilih kondisi lain, atau pulihkan integrasi yang menyediakannya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{script}]({edit}) (`{entity_id}`) menggunakan kondisi yang tidak bisa saya temukan.\n\n{conditions}\n\nHome Assistant tidak dapat memuat skrip ini selama ada jenis kondisi yang hilang.\n\n[Edit skrip]({edit}) dan pilih kondisi lain, atau pulihkan integrasi yang menyediakannya.\n\nSpook Sobat Anda.",
             "title": "{script} menggunakan kondisi yang tidak bisa saya temukan"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) menggunakan perangkat yang tidak bisa saya temukan di rumah Anda.\n\n{devices}\n\nLangkah yang menggunakan perangkat ini tidak bisa lagi menjangkaunya.\n\n[Edit skrip]({edit}) dan pilih perangkat penggantinya, atau hapus langkah yang sudah tidak berlaku.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{script}]({edit}) (`{entity_id}`) menggunakan perangkat yang tidak bisa saya temukan di rumah Anda.\n\n{devices}\n\nLangkah yang menggunakan perangkat ini tidak bisa lagi menjangkaunya.\n\n[Edit skrip]({edit}) dan pilih perangkat penggantinya, atau hapus langkah yang sudah tidak berlaku.\n\nSpook Sobat Anda.",
             "title": "{script} menggunakan perangkat yang sudah tidak ada"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) masih menggunakan nama entitas yang tidak bisa saya temukan di rumah Anda.\n\n{entities}\n\nLangkah yang menggunakan nama ini tidak bisa lagi menjangkau targetnya.\n\n[Edit skrip]({edit}) dan pilih penggantinya, atau hapus nama-nama ini dari langkah yang menggunakannya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{script}]({edit}) (`{entity_id}`) masih menggunakan nama entitas yang tidak bisa saya temukan di rumah Anda.\n\n{entities}\n\nLangkah yang menggunakan nama ini tidak bisa lagi menjangkau targetnya.\n\n[Edit skrip]({edit}) dan pilih penggantinya, atau hapus nama-nama ini dari langkah yang menggunakannya.\n\nSpook Sobat Anda.",
             "title": "{script} menggunakan hal-hal yang sudah tidak ada"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) menggunakan lantai yang tidak bisa saya temukan di rumah Anda.\n\n{floors}\n\nLantai ini tidak lagi memberi tahu sebuah langkah perangkat mana yang harus digunakan.\n\n[Edit skrip]({edit}) dan pilih lantai yang Anda maksud, atau hapus yang lama.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{script}]({edit}) (`{entity_id}`) menggunakan lantai yang tidak bisa saya temukan di rumah Anda.\n\n{floors}\n\nLantai ini tidak lagi memberi tahu sebuah langkah perangkat mana yang harus digunakan.\n\n[Edit skrip]({edit}) dan pilih lantai yang Anda maksud, atau hapus yang lama.\n\nSpook Sobat Anda.",
             "title": "{script} menggunakan lantai yang sudah tidak ada"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) menggunakan label yang tidak bisa saya temukan di rumah Anda.\n\n{labels}\n\nLangkah yang menggunakan label ini tidak bisa lagi menemukan apa pun lewat label tersebut.\n\n[Edit skrip]({edit}) dan pilih label yang Anda maksud, atau hapus yang lama.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{script}]({edit}) (`{entity_id}`) menggunakan label yang tidak bisa saya temukan di rumah Anda.\n\n{labels}\n\nLangkah yang menggunakan label ini tidak bisa lagi menemukan apa pun lewat label tersebut.\n\n[Edit skrip]({edit}) dan pilih label yang Anda maksud, atau hapus yang lama.\n\nSpook Sobat Anda.",
             "title": "{script} menggunakan label yang sudah tidak ada"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) memanggil aksi yang tidak bisa saya temukan di Home Assistant.\n\n{services}\n\nLangkah yang memanggil salah satu aksi ini tidak bisa menjalankannya.\n\n[Edit skrip]({edit}) dan pilih aksi penggantinya, atau pulihkan integrasi yang menyediakannya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{script}]({edit}) (`{entity_id}`) memanggil aksi yang tidak bisa saya temukan di Home Assistant.\n\n{services}\n\nLangkah yang memanggil salah satu aksi ini tidak bisa menjalankannya.\n\n[Edit skrip]({edit}) dan pilih aksi penggantinya, atau pulihkan integrasi yang menyediakannya.\n\nSpook Sobat Anda.",
             "title": "{script} memanggil aksi yang sudah tidak ada"
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) menggunakan pemicu yang tidak bisa saya temukan.\n\n{triggers}\n\nHome Assistant tidak dapat memuat skrip ini selama ada jenis pemicu yang hilang.\n\n[Edit skrip]({edit}) dan pilih pemicu lain, atau pulihkan integrasi yang menyediakannya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{script}]({edit}) (`{entity_id}`) menggunakan pemicu yang tidak bisa saya temukan.\n\n{triggers}\n\nHome Assistant tidak dapat memuat skrip ini selama ada jenis pemicu yang hilang.\n\n[Edit skrip]({edit}) dan pilih pemicu lain, atau pulihkan integrasi yang menyediakannya.\n\nSpook Sobat Anda.",
             "title": "{script} menggunakan pemicu yang tidak bisa saya temukan"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) masih menggunakan nama entitas yang tidak bisa saya temukan di rumah Anda.\n\n{entities}\n\nTemplat tidak bisa membaca nilai saat ini dari entitas ini.\n\nEdit pembantu templat dan gunakan ID entitas yang sekarang, atau hapus yang lama.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) masih menggunakan nama entitas yang tidak bisa saya temukan di rumah Anda.\n\n{entities}\n\nTemplat tidak bisa membaca nilai saat ini dari entitas ini.\n\nEdit pembantu templat dan gunakan ID entitas yang sekarang, atau hapus yang lama.\n\nSpook Sobat Anda.",
             "title": "{helper} menggunakan hal-hal yang sudah tidak ada"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) memanggil aksi yang tidak bisa saya temukan di Home Assistant.\n\n{services}\n\nTemplat tidak bisa menjalankan aksi ini.\n\nEdit pembantu templat dan pilih aksi pengganti, atau pulihkan integrasi yang menyediakannya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) memanggil aksi yang tidak bisa saya temukan di Home Assistant.\n\n{services}\n\nTemplat tidak bisa menjalankan aksi ini.\n\nEdit pembantu templat dan pilih aksi pengganti, atau pulihkan integrasi yang menyediakannya.\n\nSpook Sobat Anda.",
             "title": "{helper} memanggil aksi yang sudah tidak ada"
         },
         "unknown_customized_entities": {
-            "description": "Pengaturan `customize:` Anda menyebut entitas yang tidak bisa saya temukan.\n\n{entities}\n\nNama, ikon, atau pengaturan lain yang Anda pilih di sini tidak berlaku lagi untuk apa pun.\n\nEdit `customize:` di konfigurasi Anda. Pindahkan pengaturannya ke ID entitas yang sekarang, atau hapus entri yang tidak Anda perlukan lagi.\n\nSpook 👻 Sobat Anda.",
+            "description": "Pengaturan `customize:` Anda menyebut entitas yang tidak bisa saya temukan.\n\n{entities}\n\nNama, ikon, atau pengaturan lain yang Anda pilih di sini tidak berlaku lagi untuk apa pun.\n\nEdit `customize:` di konfigurasi Anda. Pindahkan pengaturannya ke ID entitas yang sekarang, atau hapus entri yang tidak Anda perlukan lagi.\n\nSpook Sobat Anda.",
             "title": "Kustomisasi Anda menyebut entitas yang sudah tidak ada"
         },
         "unknown_engines": {
             "title": "{pipeline} menggunakan mesin suara yang sudah tidak ada",
-            "description": "{pipeline} bergantung pada mesin suara yang tidak bisa saya temukan.\n\n{engines}\n\nPermintaan suara berhenti saat mencapai langkah yang membutuhkan salah satu mesin ini.\n\nBuka asisten ini di [Asisten suara](/config/voice-assistants/assistants) dan pilih pengganti untuk setiap mesin yang hilang.\n\nSpook 👻 Sobat Anda."
+            "description": "{pipeline} bergantung pada mesin suara yang tidak bisa saya temukan.\n\n{engines}\n\nPermintaan suara berhenti saat mencapai langkah yang membutuhkan salah satu mesin ini.\n\nBuka asisten ini di [Asisten suara](/config/voice-assistants/assistants) dan pilih pengganti untuk setiap mesin yang hilang.\n\nSpook Sobat Anda."
         },
         "unknown_helper_source_references": {
             "title": "{helper} menggunakan sumber yang tidak bisa saya temukan",
@@ -2121,7 +2121,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} menggunakan sumber yang tidak bisa saya temukan",
-                        "description": "{helper} (`{domain}`, `{entity_id}`) menggunakan sumber yang tidak bisa saya temukan.\n\n{sources}\n\nPembantu ini tidak bisa mendapat pembaruan dari sumber-sumber tersebut. {usage}\n\nPeriksa sendiri pengaturan sumbernya, atau minta saya melewati pembantu ini. Jika semua sumber yang hilang ditandai sebagai sudah dihapus, saya bisa menghapus seluruh pembantu ini.\n\nSpook 👻 Sobat Anda.",
+                        "description": "{helper} (`{domain}`, `{entity_id}`) menggunakan sumber yang tidak bisa saya temukan.\n\n{sources}\n\nPembantu ini tidak bisa mendapat pembaruan dari sumber-sumber tersebut. {usage}\n\nPeriksa sendiri pengaturan sumbernya, atau minta saya melewati pembantu ini. Jika semua sumber yang hilang ditandai sebagai sudah dihapus, saya bisa menghapus seluruh pembantu ini.\n\nSpook Sobat Anda.",
                         "menu_options": {
                             "remove": "Hapus pembantu ini",
                             "manage": "Biar saya perbaiki sendiri",
@@ -2142,7 +2142,7 @@
                 "step": {
                     "init": {
                         "title": "Blueprint tidak terpakai: {blueprint}",
-                        "description": "Blueprint {blueprint} tidak digunakan oleh {domain} mana pun.\n\nHapus blueprint ini, atau biarkan saja dan Spook akan berhenti mengungkitnya.\n\nSpook 👻 Sobat Anda.",
+                        "description": "Blueprint {blueprint} tidak digunakan oleh {domain} mana pun.\n\nHapus blueprint ini, atau biarkan saja dan Spook akan berhenti mengungkitnya.\n\nSpook Sobat Anda.",
                         "menu_options": {
                             "remove": "Hapus blueprint tidak terpakai ini",
                             "ignore": "Biarkan saja, jangan beri tahu saya lagi",
@@ -2162,7 +2162,7 @@
                 "step": {
                     "init": {
                         "title": "Label tidak terpakai: {label}",
-                        "description": "Label {label} tidak diterapkan pada entitas, perangkat, atau area mana pun, dan tidak ada yang menyebutnya.\n\nHapus label ini, atau biarkan saja dan Spook akan berhenti mengungkitnya.\n\nSpook 👻 Sobat Anda.",
+                        "description": "Label {label} tidak diterapkan pada entitas, perangkat, atau area mana pun, dan tidak ada yang menyebutnya.\n\nHapus label ini, atau biarkan saja dan Spook akan berhenti mengungkitnya.\n\nSpook Sobat Anda.",
                         "menu_options": {
                             "remove": "Hapus label tidak terpakai ini",
                             "ignore": "Biarkan saja, jangan beri tahu saya lagi",
@@ -2194,7 +2194,7 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Perlu dimulai ulang",
-                        "description": "Agar Spook 👻 dapat menyelesaikan penyiapan, Home Assistant perlu dimulai ulang.\n\nPilih kirim untuk memulai ulang Home Assistant sekarang.\n\nSpook 👻 Sobat Anda."
+                        "description": "Agar Spook dapat menyelesaikan penyiapan, Home Assistant perlu dimulai ulang.\n\nPilih kirim untuk memulai ulang Home Assistant sekarang.\n\nSpook Sobat Anda."
                     }
                 }
             }
@@ -2205,7 +2205,7 @@
                 "step": {
                     "init": {
                         "title": "{area} kehilangan sensor suhunya",
-                        "description": "{area} menggunakan sensor suhu yang tidak bisa saya temukan.\n\n{entities}\n\nAssist dan kartu area tidak bisa mendapat pembacaan suhu darinya.\n\nPilih sensor pengganti di pengaturan area, atau minta saya melewati yang ini. Saya bisa mengosongkan pengaturan jika sensornya ditandai sebagai sudah dihapus.\n\nSpook 👻 Sobat Anda.",
+                        "description": "{area} menggunakan sensor suhu yang tidak bisa saya temukan.\n\n{entities}\n\nAssist dan kartu area tidak bisa mendapat pembacaan suhu darinya.\n\nPilih sensor pengganti di pengaturan area, atau minta saya melewati yang ini. Saya bisa mengosongkan pengaturan jika sensornya ditandai sebagai sudah dihapus.\n\nSpook Sobat Anda.",
                         "menu_options": {
                             "remove": "Kosongkan pengaturan",
                             "manage": "Biar saya perbaiki sendiri",
@@ -2226,7 +2226,7 @@
                 "step": {
                     "init": {
                         "title": "{area} kehilangan sensor kelembapannya",
-                        "description": "{area} menggunakan sensor kelembapan yang tidak bisa saya temukan.\n\n{entities}\n\nAssist dan kartu area tidak bisa mendapat pembacaan kelembapan darinya.\n\nPilih sensor pengganti di pengaturan area, atau minta saya melewati ini. Saya bisa mengosongkan sebuah pengaturan jika sensornya ditandai sebagai dihapus.\n\nSpook 👻 Sobat Anda.",
+                        "description": "{area} menggunakan sensor kelembapan yang tidak bisa saya temukan.\n\n{entities}\n\nAssist dan kartu area tidak bisa mendapat pembacaan kelembapan darinya.\n\nPilih sensor pengganti di pengaturan area, atau minta saya melewati ini. Saya bisa mengosongkan sebuah pengaturan jika sensornya ditandai sebagai dihapus.\n\nSpook Sobat Anda.",
                         "menu_options": {
                             "remove": "Kosongkan pengaturan",
                             "manage": "Biar saya perbaiki sendiri",
@@ -2247,7 +2247,7 @@
                 "step": {
                     "init": {
                         "title": "{area} memiliki sensor suhu dan kelembapan yang hilang",
-                        "description": "{area} menggunakan sensor suhu dan kelembapan yang tidak bisa saya temukan.\n\n{entities}\n\nAssist dan kartu area tidak bisa mendapat pembacaan ini darinya.\n\nPilih sensor pengganti di pengaturan area, atau minta saya melewati ini. Saya bisa mengosongkan sebuah pengaturan jika sensornya ditandai sebagai dihapus.\n\nSpook 👻 Sobat Anda.",
+                        "description": "{area} menggunakan sensor suhu dan kelembapan yang tidak bisa saya temukan.\n\n{entities}\n\nAssist dan kartu area tidak bisa mendapat pembacaan ini darinya.\n\nPilih sensor pengganti di pengaturan area, atau minta saya melewati ini. Saya bisa mengosongkan sebuah pengaturan jika sensornya ditandai sebagai dihapus.\n\nSpook Sobat Anda.",
                         "menu_options": {
                             "remove": "Kosongkan pengaturan sensor yang dihapus",
                             "manage": "Biar saya perbaiki sendiri",
@@ -2264,130 +2264,130 @@
         },
         "script_unknown_attribute_references": {
             "title": "{script} membaca atribut yang tidak bisa saya temukan",
-            "description": "[{script}]({edit}) (`{entity_id}`) membaca atribut yang tidak bisa saya temukan.\n\n{attributes}\n\nPemeriksaan terhadap salah satu atribut ini bisa melewatkan perubahan. Templat yang membacanya tidak mendapat nilai.\n\n[Edit skrip]({edit}) dan gunakan atribut yang disediakan entitasnya.\n\nSpook 👻 Sobat Anda."
+            "description": "[{script}]({edit}) (`{entity_id}`) membaca atribut yang tidak bisa saya temukan.\n\n{attributes}\n\nPemeriksaan terhadap salah satu atribut ini bisa melewatkan perubahan. Templat yang membacanya tidak mendapat nilai.\n\n[Edit skrip]({edit}) dan gunakan atribut yang disediakan entitasnya.\n\nSpook Sobat Anda."
         },
         "template_unknown_attribute_references_yaml": {
-            "description": "{name} (`{entity_id}`) membaca atribut yang tidak bisa saya temukan.\n\n{attributes}\n\nTemplat tidak mendapat nilai saat membaca salah satu atribut ini.\n\nDi bagian `template:` konfigurasi YAML Anda, gunakan atribut yang disediakan entitasnya. Lalu muat ulang entitas templat Anda.\n\nSpook 👻 Sobat Anda.",
+            "description": "{name} (`{entity_id}`) membaca atribut yang tidak bisa saya temukan.\n\n{attributes}\n\nTemplat tidak mendapat nilai saat membaca salah satu atribut ini.\n\nDi bagian `template:` konfigurasi YAML Anda, gunakan atribut yang disediakan entitasnya. Lalu muat ulang entitas templat Anda.\n\nSpook Sobat Anda.",
             "title": "{name} membaca atribut yang tidak bisa saya temukan"
         },
         "automation_unknown_state_references": {
             "title": "{automation} memeriksa status yang belum pernah saya lihat",
-            "description": "[{automation}]({edit}) (`{entity_id}`) memeriksa status yang belum pernah saya lihat.\n\n{states}\n\nPemicu yang menunggu salah satu status ini mungkin tidak pernah terpicu. Kondisi yang mencarinya mungkin tidak pernah terpenuhi.\n\n[Edit otomasi]({edit}) dan cocokkan ejaannya dengan status entitas yang sebenarnya. `On` dan `on` itu berbeda.\n\nSpook 👻 Sobat Anda."
+            "description": "[{automation}]({edit}) (`{entity_id}`) memeriksa status yang belum pernah saya lihat.\n\n{states}\n\nPemicu yang menunggu salah satu status ini mungkin tidak pernah terpicu. Kondisi yang mencarinya mungkin tidak pernah terpenuhi.\n\n[Edit otomasi]({edit}) dan cocokkan ejaannya dengan status entitas yang sebenarnya. `On` dan `on` itu berbeda.\n\nSpook Sobat Anda."
         },
         "script_unknown_state_references": {
             "title": "{script} memeriksa status yang belum pernah saya lihat",
-            "description": "[{script}]({edit}) (`{entity_id}`) memeriksa status yang belum pernah saya lihat.\n\n{states}\n\nPemicu yang menunggu salah satu status ini mungkin tidak pernah terpicu. Kondisi yang mencarinya mungkin tidak pernah terpenuhi.\n\n[Edit skrip]({edit}) dan cocokkan ejaannya dengan status entitas yang sebenarnya. `On` dan `on` itu berbeda.\n\nSpook 👻 Sobat Anda."
+            "description": "[{script}]({edit}) (`{entity_id}`) memeriksa status yang belum pernah saya lihat.\n\n{states}\n\nPemicu yang menunggu salah satu status ini mungkin tidak pernah terpicu. Kondisi yang mencarinya mungkin tidak pernah terpenuhi.\n\n[Edit skrip]({edit}) dan cocokkan ejaannya dengan status entitas yang sebenarnya. `On` dan `on` itu berbeda.\n\nSpook Sobat Anda."
         },
         "lovelace_unknown_state_references": {
             "title": "{dashboard} memeriksa status yang belum pernah saya lihat",
-            "description": "[{dashboard}]({edit}) memeriksa status yang belum pernah saya lihat.\n\n{states}\n\nKondisi visibilitas yang mencari salah satu status ini mungkin tidak pernah cocok. Gambar yang dipilih untuk status itu mungkin tidak pernah muncul.\n\n[Edit dasbor]({edit}) dan cocokkan ejaannya dengan status entitas yang sebenarnya. `On` dan `on` itu berbeda.\n\nSpook 👻 Sobat Anda."
+            "description": "[{dashboard}]({edit}) memeriksa status yang belum pernah saya lihat.\n\n{states}\n\nKondisi visibilitas yang mencari salah satu status ini mungkin tidak pernah cocok. Gambar yang dipilih untuk status itu mungkin tidak pernah muncul.\n\n[Edit dasbor]({edit}) dan cocokkan ejaannya dengan status entitas yang sebenarnya. `On` dan `on` itu berbeda.\n\nSpook Sobat Anda."
         },
         "automation_unknown_trigger_id_references": {
             "title": "{automation} memeriksa ID pemicu yang tidak pernah dikirimnya",
-            "description": "[{automation}]({edit}) (`{entity_id}`) memeriksa ID yang tidak bisa saya temukan pada satu pun pemicunya.\n\n{trigger_ids}\n\nTidak ada pemicunya yang memiliki ID ini, jadi kondisi yang menunggu salah satunya tidak bisa cocok.\n\n[Edit otomasi]({edit}) dan gunakan ID dari pemicu yang ada, atau beri pemicu yang dimaksud ID yang cocok.\n\nSpook 👻 Sobat Anda."
+            "description": "[{automation}]({edit}) (`{entity_id}`) memeriksa ID yang tidak bisa saya temukan pada satu pun pemicunya.\n\n{trigger_ids}\n\nTidak ada pemicunya yang memiliki ID ini, jadi kondisi yang menunggu salah satunya tidak bisa cocok.\n\n[Edit otomasi]({edit}) dan gunakan ID dari pemicu yang ada, atau beri pemicu yang dimaksud ID yang cocok.\n\nSpook Sobat Anda."
         },
         "lovelace_unknown_view_references": {
-            "description": "[{dashboard}]({edit}) menautkan ke tampilan dasbor yang tidak bisa saya temukan.\n\n{paths}\n\nTautan ini malah membuka tampilan pertama dari dasbor tujuan.\n\n[Edit dasbor]({edit}) dan arahkan setiap tautan ke tampilan yang ingin Anda buka.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{dashboard}]({edit}) menautkan ke tampilan dasbor yang tidak bisa saya temukan.\n\n{paths}\n\nTautan ini malah membuka tampilan pertama dari dasbor tujuan.\n\n[Edit dasbor]({edit}) dan arahkan setiap tautan ke tampilan yang ingin Anda buka.\n\nSpook Sobat Anda.",
             "title": "{dashboard} menautkan ke tampilan yang sudah tidak ada"
         },
         "automation_never_true_templates": {
             "title": "{automation} memiliki templat yang tidak akan pernah terpenuhi",
-            "description": "[{automation}]({edit}) (`{entity_id}`) memiliki templat yang tidak akan pernah terpenuhi, apa pun yang terjadi di rumah Anda.\n\n{templates}\n\nDengan cara penulisannya sekarang, hasilnya tidak pernah `true`. Kondisi dengan templat seperti ini tidak pernah terpenuhi, pemicu tidak pernah terpicu, dan penantian hanya berakhir karena batas waktunya. Di `not_to` atau `not_from`, templat ini tidak mengecualikan apa pun.\n\nBiasanya penyebabnya tanda kutip di sekitar templat, kurung kurawal yang kurang, atau `on` di tempat kondisi memerlukan `true`. Semua penyebabnya tercantum di Pelajari lebih lanjut.\n\n[Edit otomasi]({edit}) dan buat setiap templat menghasilkan `true` saat seharusnya terpenuhi. Pemicu status atau kondisi status tidak pernah merender templat di `to`, `from`, `not_to`, `not_from`, atau `state`: gunakan pemicu templat atau kondisi templat di sana.\n\nSpook 👻 Sobat Anda."
+            "description": "[{automation}]({edit}) (`{entity_id}`) memiliki templat yang tidak akan pernah terpenuhi, apa pun yang terjadi di rumah Anda.\n\n{templates}\n\nDengan cara penulisannya sekarang, hasilnya tidak pernah `true`. Kondisi dengan templat seperti ini tidak pernah terpenuhi, pemicu tidak pernah terpicu, dan penantian hanya berakhir karena batas waktunya. Di `not_to` atau `not_from`, templat ini tidak mengecualikan apa pun.\n\nBiasanya penyebabnya tanda kutip di sekitar templat, kurung kurawal yang kurang, atau `on` di tempat kondisi memerlukan `true`. Semua penyebabnya tercantum di Pelajari lebih lanjut.\n\n[Edit otomasi]({edit}) dan buat setiap templat menghasilkan `true` saat seharusnya terpenuhi. Pemicu status atau kondisi status tidak pernah merender templat di `to`, `from`, `not_to`, `not_from`, atau `state`: gunakan pemicu templat atau kondisi templat di sana.\n\nSpook Sobat Anda."
         },
         "script_never_true_templates": {
             "title": "{script} memiliki templat yang tidak akan pernah terpenuhi",
-            "description": "[{script}]({edit}) (`{entity_id}`) memiliki templat yang tidak akan pernah terpenuhi, apa pun yang terjadi di rumah Anda.\n\n{templates}\n\nDengan cara penulisannya sekarang, hasilnya tidak pernah `true`. Kondisi dengan templat seperti ini tidak pernah terpenuhi, dan penantian hanya berakhir karena batas waktunya. Di `not_to` atau `not_from`, penantian berakhir pada perubahan apa pun.\n\nBiasanya penyebabnya tanda kutip di sekitar templat, kurung kurawal yang kurang, atau `on` di tempat kondisi memerlukan `true`. Semua penyebabnya tercantum di Pelajari lebih lanjut.\n\n[Edit skrip]({edit}) dan buat setiap templat menghasilkan `true` saat seharusnya terpenuhi. Pemicu status atau kondisi status tidak pernah merender templat di `to`, `from`, `not_to`, `not_from`, atau `state`: gunakan pemicu templat atau kondisi templat di sana.\n\nSpook 👻 Sobat Anda."
+            "description": "[{script}]({edit}) (`{entity_id}`) memiliki templat yang tidak akan pernah terpenuhi, apa pun yang terjadi di rumah Anda.\n\n{templates}\n\nDengan cara penulisannya sekarang, hasilnya tidak pernah `true`. Kondisi dengan templat seperti ini tidak pernah terpenuhi, dan penantian hanya berakhir karena batas waktunya. Di `not_to` atau `not_from`, penantian berakhir pada perubahan apa pun.\n\nBiasanya penyebabnya tanda kutip di sekitar templat, kurung kurawal yang kurang, atau `on` di tempat kondisi memerlukan `true`. Semua penyebabnya tercantum di Pelajari lebih lanjut.\n\n[Edit skrip]({edit}) dan buat setiap templat menghasilkan `true` saat seharusnya terpenuhi. Pemicu status atau kondisi status tidak pernah merender templat di `to`, `from`, `not_to`, `not_from`, atau `state`: gunakan pemicu templat atau kondisi templat di sana.\n\nSpook Sobat Anda."
         },
         "automation_unknown_config_entry_references": {
             "title": "{automation} memiliki aksi yang integrasinya perlu Anda pilih lagi",
-            "description": "[{automation}]({edit}) (`{entity_id}`) memiliki aksi yang tidak dapat menggunakan integrasi yang dipilih untuknya.\n\n{config_entries}\n\nSaya menemukan pilihan yang sudah tidak ada atau milik integrasi lain. Langkah yang menggunakannya tidak bisa berjalan.\n\n[Edit otomasi]({edit}) dan pilih lagi integrasinya di setiap aksi yang terdampak.\n\nSpook 👻 Sobat Anda."
+            "description": "[{automation}]({edit}) (`{entity_id}`) memiliki aksi yang tidak dapat menggunakan integrasi yang dipilih untuknya.\n\n{config_entries}\n\nSaya menemukan pilihan yang sudah tidak ada atau milik integrasi lain. Langkah yang menggunakannya tidak bisa berjalan.\n\n[Edit otomasi]({edit}) dan pilih lagi integrasinya di setiap aksi yang terdampak.\n\nSpook Sobat Anda."
         },
         "script_unknown_config_entry_references": {
             "title": "{script} memiliki aksi yang integrasinya perlu Anda pilih lagi",
-            "description": "[{script}]({edit}) (`{entity_id}`) memiliki aksi yang tidak dapat menggunakan integrasi yang dipilih untuknya.\n\n{config_entries}\n\nSaya menemukan pilihan yang sudah tidak ada atau milik integrasi lain. Langkah yang menggunakannya tidak bisa berjalan.\n\n[Edit skrip]({edit}) dan pilih lagi integrasinya di setiap aksi yang terdampak.\n\nSpook 👻 Sobat Anda."
+            "description": "[{script}]({edit}) (`{entity_id}`) memiliki aksi yang tidak dapat menggunakan integrasi yang dipilih untuknya.\n\n{config_entries}\n\nSaya menemukan pilihan yang sudah tidak ada atau milik integrasi lain. Langkah yang menggunakannya tidak bisa berjalan.\n\n[Edit skrip]({edit}) dan pilih lagi integrasinya di setiap aksi yang terdampak.\n\nSpook Sobat Anda."
         },
         "automation_unknown_icons": {
             "title": "{automation} menggunakan ikon yang tidak bisa saya temukan",
-            "description": "[{automation}]({edit}) (`{entity_id}`) menggunakan ikon yang tidak bisa saya temukan.\n\n{icons}\n\nIkon ini muncul sebagai tempat kosong.\n\n[Edit otomasi]({edit}) dan pilih penggantinya dari pemilih ikon.\n\nSpook 👻 Sobat Anda."
+            "description": "[{automation}]({edit}) (`{entity_id}`) menggunakan ikon yang tidak bisa saya temukan.\n\n{icons}\n\nIkon ini muncul sebagai tempat kosong.\n\n[Edit otomasi]({edit}) dan pilih penggantinya dari pemilih ikon.\n\nSpook Sobat Anda."
         },
         "script_unknown_icons": {
             "title": "{script} menggunakan ikon yang tidak bisa saya temukan",
-            "description": "[{script}]({edit}) (`{entity_id}`) menggunakan ikon yang tidak bisa saya temukan.\n\n{icons}\n\nIkon ini muncul sebagai tempat kosong.\n\n[Edit skrip]({edit}) dan pilih penggantinya dari pemilih ikon.\n\nSpook 👻 Sobat Anda."
+            "description": "[{script}]({edit}) (`{entity_id}`) menggunakan ikon yang tidak bisa saya temukan.\n\n{icons}\n\nIkon ini muncul sebagai tempat kosong.\n\n[Edit skrip]({edit}) dan pilih penggantinya dari pemilih ikon.\n\nSpook Sobat Anda."
         },
         "lovelace_unknown_icons": {
             "title": "{dashboard} menggunakan ikon yang tidak bisa saya temukan",
-            "description": "[{dashboard}]({edit}) menggunakan ikon yang tidak bisa saya temukan.\n\n{icons}\n\nIkon ini muncul sebagai tempat kosong. Saya memeriksa Material Design Icons yang disertakan Home Assistant (versi {version}).\n\n[Edit dasbor]({edit}) dan pilih ikon penggantinya. Untuk ikon bilah samping, buka pengaturan dasbor.\n\nSpook 👻 Sobat Anda."
+            "description": "[{dashboard}]({edit}) menggunakan ikon yang tidak bisa saya temukan.\n\n{icons}\n\nIkon ini muncul sebagai tempat kosong. Saya memeriksa Material Design Icons yang disertakan Home Assistant (versi {version}).\n\n[Edit dasbor]({edit}) dan pilih ikon penggantinya. Untuk ikon bilah samping, buka pengaturan dasbor.\n\nSpook Sobat Anda."
         },
         "unknown_icons": {
             "title": "Pengaturan Anda menggunakan ikon yang tidak akan muncul",
-            "description": "Pengaturan Anda menggunakan ikon yang tidak bisa saya temukan di Material Design Icons yang disertakan Home Assistant (versi {version}).\n\n{icons}\n\nTempat kosong muncul menggantikan setiap ikon.\n\nPilih pengganti di tempat ikon itu diatur. Untuk entitas, pembantu, zona, area, lantai, atau label, buka pengaturannya. Untuk kategori, buka daftar tempat Anda menggunakannya. Untuk kustomisasi YAML, edit `customize:`.\n\nSpook 👻 Sobat Anda."
+            "description": "Pengaturan Anda menggunakan ikon yang tidak bisa saya temukan di Material Design Icons yang disertakan Home Assistant (versi {version}).\n\n{icons}\n\nTempat kosong muncul menggantikan setiap ikon.\n\nPilih pengganti di tempat ikon itu diatur. Untuk entitas, pembantu, zona, area, lantai, atau label, buka pengaturannya. Untuk kategori, buka daftar tempat Anda menggunakannya. Untuk kustomisasi YAML, edit `customize:`.\n\nSpook Sobat Anda."
         },
         "automation_unknown_user_references": {
             "title": "{automation} menyebut akun pengguna yang sudah tidak ada",
-            "description": "[{automation}]({edit}) (`{entity_id}`) masih menyebut akun pengguna yang sudah tidak ada.\n\n{users}\n\nPemeriksaan terhadap salah satu pengguna ini tidak bisa lagi cocok dengan siapa pun.\n\n[Edit otomasi]({edit}) dan pilih pengguna yang sekarang, atau hapus pemeriksaannya.\n\nSpook 👻 Sobat Anda."
+            "description": "[{automation}]({edit}) (`{entity_id}`) masih menyebut akun pengguna yang sudah tidak ada.\n\n{users}\n\nPemeriksaan terhadap salah satu pengguna ini tidak bisa lagi cocok dengan siapa pun.\n\n[Edit otomasi]({edit}) dan pilih pengguna yang sekarang, atau hapus pemeriksaannya.\n\nSpook Sobat Anda."
         },
         "script_unknown_user_references": {
             "title": "{script} menyebut akun pengguna yang sudah tidak ada",
-            "description": "[{script}]({edit}) (`{entity_id}`) masih menyebut akun pengguna yang sudah tidak ada.\n\n{users}\n\nPemeriksaan terhadap salah satu pengguna ini tidak bisa lagi cocok dengan siapa pun.\n\n[Edit skrip]({edit}) dan pilih pengguna yang sekarang, atau hapus pemeriksaannya.\n\nSpook 👻 Sobat Anda."
+            "description": "[{script}]({edit}) (`{entity_id}`) masih menyebut akun pengguna yang sudah tidak ada.\n\n{users}\n\nPemeriksaan terhadap salah satu pengguna ini tidak bisa lagi cocok dengan siapa pun.\n\n[Edit skrip]({edit}) dan pilih pengguna yang sekarang, atau hapus pemeriksaannya.\n\nSpook Sobat Anda."
         },
         "lovelace_unknown_user_references": {
             "title": "{dashboard} menyebut akun pengguna yang sudah tidak ada",
-            "description": "[{dashboard}]({edit}) masih menyebut akun pengguna yang sudah tidak ada.\n\n{users}\n\nApa pun yang hanya terlihat oleh pengguna ini kini tersembunyi dari semua orang. Pengecualian konfirmasi untuk mereka tidak berlaku lagi.\n\n[Edit dasbor]({edit}) dan perbarui penggunanya di pengaturan yang terdampak, atau hapus pengaturan yang tidak lagi Anda perlukan.\n\nSpook 👻 Sobat Anda."
+            "description": "[{dashboard}]({edit}) masih menyebut akun pengguna yang sudah tidak ada.\n\n{users}\n\nApa pun yang hanya terlihat oleh pengguna ini kini tersembunyi dari semua orang. Pengecualian konfirmasi untuk mereka tidak berlaku lagi.\n\n[Edit dasbor]({edit}) dan perbarui penggunanya di pengaturan yang terdampak, atau hapus pengaturan yang tidak lagi Anda perlukan.\n\nSpook Sobat Anda."
         },
         "lovelace_unknown_theme_references": {
             "title": "{dashboard} menggunakan tema yang sudah tidak ada",
-            "description": "[{dashboard}]({edit}) meminta tema yang tidak bisa saya temukan.\n\n{themes}\n\nKartu, bagian, dan tampilan yang menggunakan tema ini mendapat penampilan bawaan.\n\n[Edit dasbor]({edit}) dan pilih tema lain, atau tambahkan kembali tema yang hilang.\n\nSpook 👻 Sobat Anda."
+            "description": "[{dashboard}]({edit}) meminta tema yang tidak bisa saya temukan.\n\n{themes}\n\nKartu, bagian, dan tampilan yang menggunakan tema ini mendapat penampilan bawaan.\n\n[Edit dasbor]({edit}) dan pilih tema lain, atau tambahkan kembali tema yang hilang.\n\nSpook Sobat Anda."
         },
         "template_unknown_entity_references_yaml": {
             "title": "{name} menggunakan hal-hal yang sudah tidak ada",
-            "description": "{name} (`{entity_id}`) masih menggunakan nama entitas yang tidak bisa saya temukan di rumah Anda.\n\n{entities}\n\nTemplat tidak bisa membaca nilai saat ini dari entitas ini.\n\nDi bagian `template:` konfigurasi YAML Anda, gunakan ID entitas yang sekarang, atau hapus yang lama. Lalu muat ulang entitas templat Anda.\n\nSpook 👻 Sobat Anda."
+            "description": "{name} (`{entity_id}`) masih menggunakan nama entitas yang tidak bisa saya temukan di rumah Anda.\n\n{entities}\n\nTemplat tidak bisa membaca nilai saat ini dari entitas ini.\n\nDi bagian `template:` konfigurasi YAML Anda, gunakan ID entitas yang sekarang, atau hapus yang lama. Lalu muat ulang entitas templat Anda.\n\nSpook Sobat Anda."
         },
         "template_unknown_service_references_yaml": {
             "title": "{name} memanggil aksi yang sudah tidak ada",
-            "description": "{name} (`{entity_id}`) memanggil aksi yang tidak bisa saya temukan di Home Assistant.\n\n{services}\n\nTemplat tidak bisa menjalankan aksi ini.\n\nDi bagian `template:` konfigurasi YAML Anda, pilih aksi pengganti, atau pulihkan integrasi yang menyediakannya. Lalu muat ulang entitas templat Anda.\n\nSpook 👻 Sobat Anda."
+            "description": "{name} (`{entity_id}`) memanggil aksi yang tidak bisa saya temukan di Home Assistant.\n\n{services}\n\nTemplat tidak bisa menjalankan aksi ini.\n\nDi bagian `template:` konfigurasi YAML Anda, pilih aksi pengganti, atau pulihkan integrasi yang menyediakannya. Lalu muat ulang entitas templat Anda.\n\nSpook Sobat Anda."
         },
         "automation_unknown_attribute_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) membaca atribut yang tidak bisa saya temukan.\n\n{attributes}\n\nPemeriksaan terhadap salah satu atribut ini bisa melewatkan perubahan. Templat yang membacanya tidak mendapat nilai.\n\n[Edit otomasi]({edit}) dan gunakan atribut yang disediakan entitasnya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) membaca atribut yang tidak bisa saya temukan.\n\n{attributes}\n\nPemeriksaan terhadap salah satu atribut ini bisa melewatkan perubahan. Templat yang membacanya tidak mendapat nilai.\n\n[Edit otomasi]({edit}) dan gunakan atribut yang disediakan entitasnya.\n\nSpook Sobat Anda.",
             "title": "{automation} membaca atribut yang tidak bisa saya temukan"
         },
         "lovelace_unknown_attribute_references": {
-            "description": "[{dashboard}]({edit}) membaca atribut yang tidak bisa saya temukan.\n\n{attributes}\n\nKartu tidak mendapat nilai dari atribut ini. Pemeriksaan visibilitas yang memerlukan nilai itu tidak bisa cocok.\n\n[Edit dasbor]({edit}) dan gunakan atribut yang disediakan entitasnya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{dashboard}]({edit}) membaca atribut yang tidak bisa saya temukan.\n\n{attributes}\n\nKartu tidak mendapat nilai dari atribut ini. Pemeriksaan visibilitas yang memerlukan nilai itu tidak bisa cocok.\n\n[Edit dasbor]({edit}) dan gunakan atribut yang disediakan entitasnya.\n\nSpook Sobat Anda.",
             "title": "{dashboard} membaca atribut yang tidak bisa saya temukan"
         },
         "template_unknown_attribute_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) membaca atribut yang tidak bisa saya temukan.\n\n{attributes}\n\nTemplat tidak mendapat nilai saat membaca salah satu atribut ini.\n\n[Edit pembantu templat]({edit}) dan gunakan atribut yang disediakan entitasnya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) membaca atribut yang tidak bisa saya temukan.\n\n{attributes}\n\nTemplat tidak mendapat nilai saat membaca salah satu atribut ini.\n\n[Edit pembantu templat]({edit}) dan gunakan atribut yang disediakan entitasnya.\n\nSpook Sobat Anda.",
             "title": "{helper} membaca atribut yang tidak bisa saya temukan"
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) menggunakan fungsi templat di tempat yang tidak memungkinkan templat memakainya.\n\n{limited_functions}\n\nBeberapa templat dihitung di tempat yang tidak bisa mencari apa pun di rumah Anda: `trigger_variables`, bagian pemicu seperti `at` pada pemicu waktu, `enabled` yang berupa templat, dan pemicu dari `wait_for_trigger`. Di sana, fungsi-fungsi ini selalu gagal. Di `trigger_variables`, otomasi tidak pernah berjalan. Di sebuah pemicu, pemicu itu tidak pernah terpicu.\n\n[Edit otomasi]({edit}). Untuk `trigger_variables` dan pemicunya, gunakan nilai tetap, atau picu pada hal yang berubah. Untuk `enabled` pada kondisi, letakkan kondisi templat di sampingnya. Untuk `wait_for_trigger`, hitung nilainya di langkah `variables` sebelumnya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) menggunakan fungsi templat di tempat yang tidak memungkinkan templat memakainya.\n\n{limited_functions}\n\nBeberapa templat dihitung di tempat yang tidak bisa mencari apa pun di rumah Anda: `trigger_variables`, bagian pemicu seperti `at` pada pemicu waktu, `enabled` yang berupa templat, dan pemicu dari `wait_for_trigger`. Di sana, fungsi-fungsi ini selalu gagal. Di `trigger_variables`, otomasi tidak pernah berjalan. Di sebuah pemicu, pemicu itu tidak pernah terpicu.\n\n[Edit otomasi]({edit}). Untuk `trigger_variables` dan pemicunya, gunakan nilai tetap, atau picu pada hal yang berubah. Untuk `enabled` pada kondisi, letakkan kondisi templat di sampingnya. Untuk `wait_for_trigger`, hitung nilainya di langkah `variables` sebelumnya.\n\nSpook Sobat Anda.",
             "title": "{automation} menggunakan fungsi templat di tempat yang tidak mendukungnya"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) memiliki pemicu peristiwa yang menunggu perangkat yang dipecah Home Assistant menjadi satu perangkat per integrasi.\n\n{split_device_event_triggers}\n\nSejak Home Assistant 2026.8, setiap bagian memiliki ID sendiri, dan peristiwanya datang dengan ID baru. Pemicu ini tidak pernah terpicu.\n\n[Edit otomasi]({edit}) dan, di data peristiwa setiap pemicu, ganti `device_id` yang lama dengan yang baru seperti tercantum di atas. Lakukan hal yang sama untuk setiap `wait_for_trigger` di aksinya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) memiliki pemicu peristiwa yang menunggu perangkat yang dipecah Home Assistant menjadi satu perangkat per integrasi.\n\n{split_device_event_triggers}\n\nSejak Home Assistant 2026.8, setiap bagian memiliki ID sendiri, dan peristiwanya datang dengan ID baru. Pemicu ini tidak pernah terpicu.\n\n[Edit otomasi]({edit}) dan, di data peristiwa setiap pemicu, ganti `device_id` yang lama dengan yang baru seperti tercantum di atas. Lakukan hal yang sama untuk setiap `wait_for_trigger` di aksinya.\n\nSpook Sobat Anda.",
             "title": "{automation} menunggu peristiwa dari perangkat yang sudah dipecah"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) menggunakan perangkat yang dipecah Home Assistant menjadi satu perangkat per integrasi.\n\n{split_devices}\n\nSejak Home Assistant 2026.8, perangkat yang dimiliki lebih dari satu integrasi menjadi satu perangkat per integrasi, masing-masing dengan ID sendiri. Untuk saat ini ID lama masih menjangkau perangkat yang baru, jadi ini tetap berfungsi sampai Home Assistant 2027.8.\n\n[Edit otomasi]({edit}) dan pilih lagi perangkatnya: editor menawarkan perangkat yang menggantikannya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) menggunakan perangkat yang dipecah Home Assistant menjadi satu perangkat per integrasi.\n\n{split_devices}\n\nSejak Home Assistant 2026.8, perangkat yang dimiliki lebih dari satu integrasi menjadi satu perangkat per integrasi, masing-masing dengan ID sendiri. Untuk saat ini ID lama masih menjangkau perangkat yang baru, jadi ini tetap berfungsi sampai Home Assistant 2027.8.\n\n[Edit otomasi]({edit}) dan pilih lagi perangkatnya: editor menawarkan perangkat yang menggantikannya.\n\nSpook Sobat Anda.",
             "title": "{automation} menggunakan perangkat yang sudah dipecah"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) memiliki templat yang membandingkan status dengan angka, atau dengan `true` atau `false`.\n\n{states_compared}\n\nStatus selalu berupa teks, bahkan saat terlihat seperti angka. Jadi hasil pemeriksaannya selalu sama, dan pemicu, kondisi, atau langkah yang memuatnya tidak pernah melakukan apa yang tampaknya tertulis di sana.\n\n[Edit otomasi]({edit}) dan bandingkan dengan teks, seperti `is_state('switch.kitchen', 'on')`, atau ubah dulu statusnya menjadi angka: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) memiliki templat yang membandingkan status dengan angka, atau dengan `true` atau `false`.\n\n{states_compared}\n\nStatus selalu berupa teks, bahkan saat terlihat seperti angka. Jadi hasil pemeriksaannya selalu sama, dan pemicu, kondisi, atau langkah yang memuatnya tidak pernah melakukan apa yang tampaknya tertulis di sana.\n\n[Edit otomasi]({edit}) dan bandingkan dengan teks, seperti `is_state('switch.kitchen', 'on')`, atau ubah dulu statusnya menjadi angka: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Sobat Anda.",
             "title": "{automation} membandingkan status dengan angka"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) memiliki templat yang langsung berhitung dengan status apa adanya.\n\n{states_as_numbers}\n\nStatus selalu berupa teks, bahkan saat terlihat seperti angka. Templatnya berhenti di situ, jadi pemicu, kondisi, atau langkah yang memuatnya selalu gagal.\n\n[Edit otomasi]({edit}) dan ubah dulu statusnya menjadi angka, dengan nilai bawaan untuk saat statusnya bukan angka: `states('sensor.temperature') | float(0) > 20`, atau `| int(0)` untuk bilangan bulat.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) memiliki templat yang langsung berhitung dengan status apa adanya.\n\n{states_as_numbers}\n\nStatus selalu berupa teks, bahkan saat terlihat seperti angka. Templatnya berhenti di situ, jadi pemicu, kondisi, atau langkah yang memuatnya selalu gagal.\n\n[Edit otomasi]({edit}) dan ubah dulu statusnya menjadi angka, dengan nilai bawaan untuk saat statusnya bukan angka: `states('sensor.temperature') | float(0) > 20`, atau `| int(0)` untuk bilangan bulat.\n\nSpook Sobat Anda.",
             "title": "{automation} menggunakan status sebagai angka"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) memiliki templat yang memanggil fungsi yang tidak dimiliki Home Assistant.\n\n{functions}\n\nTemplat berhenti saat sampai di salah satu fungsi ini, jadi pemicu, kondisi, atau langkah yang memuatnya selalu gagal.\n\nBiasanya ini salah ketik, seperti `state()` padahal maksudnya `states()`, atau fungsi dari integrasi yang sudah tidak terpasang.\n\n[Edit otomasi]({edit}) dan gunakan fungsi yang dimiliki Home Assistant, atau pasang lagi integrasi yang menambahkannya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) memiliki templat yang memanggil fungsi yang tidak dimiliki Home Assistant.\n\n{functions}\n\nTemplat berhenti saat sampai di salah satu fungsi ini, jadi pemicu, kondisi, atau langkah yang memuatnya selalu gagal.\n\nBiasanya ini salah ketik, seperti `state()` padahal maksudnya `states()`, atau fungsi dari integrasi yang sudah tidak terpasang.\n\n[Edit otomasi]({edit}) dan gunakan fungsi yang dimiliki Home Assistant, atau pasang lagi integrasi yang menambahkannya.\n\nSpook Sobat Anda.",
             "title": "{automation} memanggil fungsi templat yang tidak dimiliki Home Assistant"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) memiliki templat yang membaca nama yang tidak diberi nilai oleh apa pun.\n\n{variables}\n\nNama seperti itu hasilnya kosong, jadi perbandingan dengannya selalu berakhir sama. Jika dibaca satu tingkat lebih dalam, seperti `sensor.temperature`, templatnya berhenti.\n\nBiasanya ini teks tanpa tanda kutip, seperti `off` padahal maksudnya `'off'`, atau variabel yang tidak pernah diatur oleh otomasi.\n\n[Edit otomasi]({edit}) dan beri tanda kutip di sekitar teksnya, atau beri variabelnya nilai di bawah `variables`.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) memiliki templat yang membaca nama yang tidak diberi nilai oleh apa pun.\n\n{variables}\n\nNama seperti itu hasilnya kosong, jadi perbandingan dengannya selalu berakhir sama. Jika dibaca satu tingkat lebih dalam, seperti `sensor.temperature`, templatnya berhenti.\n\nBiasanya ini teks tanpa tanda kutip, seperti `off` padahal maksudnya `'off'`, atau variabel yang tidak pernah diatur oleh otomasi.\n\n[Edit otomasi]({edit}) dan beri tanda kutip di sekitar teksnya, atau beri variabelnya nilai di bawah `variables`.\n\nSpook Sobat Anda.",
             "title": "{automation} membaca variabel templat yang tidak pernah mendapat nilai"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) memberikan entitas ke aksi yang hanya berfungsi untuk jenis entitas lain.\n\n{targets}\n\nAksi seperti `input_number.set_value` hanya berfungsi untuk entitas `input_number`. Jika diberi entitas `number`, aksi itu tidak melakukan apa-apa, dan otomasi berlanjut seolah-olah berhasil.\n\n[Edit otomasi]({edit}) dan gunakan aksi dari jenis entitas itu sendiri, seperti `number.set_value` untuk entitas `number`, atau pilih entitas yang memang dimaksudkan untuk aksi itu.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) memberikan entitas ke aksi yang hanya berfungsi untuk jenis entitas lain.\n\n{targets}\n\nAksi seperti `input_number.set_value` hanya berfungsi untuk entitas `input_number`. Jika diberi entitas `number`, aksi itu tidak melakukan apa-apa, dan otomasi berlanjut seolah-olah berhasil.\n\n[Edit otomasi]({edit}) dan gunakan aksi dari jenis entitas itu sendiri, seperti `number.set_value` untuk entitas `number`, atau pilih entitas yang memang dimaksudkan untuk aksi itu.\n\nSpook Sobat Anda.",
             "title": "{automation} memberikan jenis entitas yang salah ke aksi"
         },
         "energy_unknown_solar_forecasts": {
@@ -2396,7 +2396,7 @@
                 "step": {
                     "init": {
                         "title": "Dasbor energi Anda menggunakan prakiraan surya yang sudah tidak ada",
-                        "description": "Panel surya Anda mengambil prakiraannya dari integrasi yang sudah tidak ada.\n\n{config_entries}\n\nDasbor energi tidak menampilkan prakiraan untuknya. Pengaturan energi hanya mencantumkan prakiraan yang ada, jadi tidak ada yang bisa dihilangkan centangnya di sana.\n\nSudah menambahkan integrasinya lagi? Pilih integrasi itu di [pengaturan energi](/config/energy) di bawah panel surya Anda. Atau saya yang mengeluarkan yang lama untuk Anda. Panel surya Anda dan riwayatnya tetap ada.\n\nSpook 👻 Sobat Anda.",
+                        "description": "Panel surya Anda mengambil prakiraannya dari integrasi yang sudah tidak ada.\n\n{config_entries}\n\nDasbor energi tidak menampilkan prakiraan untuknya. Pengaturan energi hanya mencantumkan prakiraan yang ada, jadi tidak ada yang bisa dihilangkan centangnya di sana.\n\nSudah menambahkan integrasinya lagi? Pilih integrasi itu di [pengaturan energi](/config/energy) di bawah panel surya Anda. Atau saya yang mengeluarkan yang lama untuk Anda. Panel surya Anda dan riwayatnya tetap ada.\n\nSpook Sobat Anda.",
                         "menu_options": {
                             "remove": "Keluarkan dari konfigurasi energi",
                             "manage": "Biar saya lakukan sendiri",
@@ -2413,47 +2413,47 @@
         },
         "lovelace_public_www_files": {
             "title": "Siapa pun bisa mengunduh file di {folder}",
-            "description": "Folder `{folder}` berisi file yang bukan kode dasbor, dan saya tidak menemukan tautan ke sana. Jumlah file: {count}\n\n{files}\n\nHome Assistant menyajikan folder `www` di `/local/` tanpa login. Siapa pun yang bisa menjangkau Home Assistant Anda, dan mengetahui atau menebak nama filenya, bisa mengunduhnya. Biasanya sebuah integrasi menyimpan file di sini untuk dasbor, seperti cuplikan kamera.\n\nCari tahu integrasi mana yang menulis di sini, dan apakah filenya bisa disimpan di tempat lain. Digunakan di tempat yang tidak saya periksa, atau memang boleh publik? Abaikan perbaikan ini, dan saya akan membiarkan folder ini. Di mana saja saya mencari tercantum di Pelajari lebih lanjut.\n\nSpook 👻 Sobat Anda."
+            "description": "Folder `{folder}` berisi file yang bukan kode dasbor, dan saya tidak menemukan tautan ke sana. Jumlah file: {count}\n\n{files}\n\nHome Assistant menyajikan folder `www` di `/local/` tanpa login. Siapa pun yang bisa menjangkau Home Assistant Anda, dan mengetahui atau menebak nama filenya, bisa mengunduhnya. Biasanya sebuah integrasi menyimpan file di sini untuk dasbor, seperti cuplikan kamera.\n\nCari tahu integrasi mana yang menulis di sini, dan apakah filenya bisa disimpan di tempat lain. Digunakan di tempat yang tidak saya periksa, atau memang boleh publik? Abaikan perbaikan ini, dan saya akan membiarkan folder ini. Di mana saja saya mencari tercantum di Pelajari lebih lanjut.\n\nSpook Sobat Anda."
         },
         "lovelace_unknown_device_references": {
-            "description": "Dasbor [{dashboard}]({edit}) menggunakan perangkat yang tidak bisa saya temukan di rumah Anda.\n\n{devices}\n\nAksi terhadapnya tidak melakukan apa-apa, dan kartu tidak menampilkan apa pun darinya.\n\n[Edit dasbor]({edit}) dan pilih perangkat penggantinya, atau keluarkan yang lama.\n\nSpook 👻 Sobat Anda.",
+            "description": "Dasbor [{dashboard}]({edit}) menggunakan perangkat yang tidak bisa saya temukan di rumah Anda.\n\n{devices}\n\nAksi terhadapnya tidak melakukan apa-apa, dan kartu tidak menampilkan apa pun darinya.\n\n[Edit dasbor]({edit}) dan pilih perangkat penggantinya, atau keluarkan yang lama.\n\nSpook Sobat Anda.",
             "title": "{dashboard} menggunakan perangkat yang sudah tidak ada"
         },
         "lovelace_unknown_floor_references": {
-            "description": "Dasbor [{dashboard}]({edit}) menggunakan lantai yang tidak bisa saya temukan di rumah Anda.\n\n{floors}\n\nAksi terhadapnya tidak melakukan apa-apa, dan kartu tidak menampilkan apa pun darinya.\n\n[Edit dasbor]({edit}) dan pilih lantai yang Anda maksud, atau keluarkan yang lama.\n\nSpook 👻 Sobat Anda.",
+            "description": "Dasbor [{dashboard}]({edit}) menggunakan lantai yang tidak bisa saya temukan di rumah Anda.\n\n{floors}\n\nAksi terhadapnya tidak melakukan apa-apa, dan kartu tidak menampilkan apa pun darinya.\n\n[Edit dasbor]({edit}) dan pilih lantai yang Anda maksud, atau keluarkan yang lama.\n\nSpook Sobat Anda.",
             "title": "{dashboard} menggunakan lantai yang sudah tidak ada"
         },
         "lovelace_unknown_label_references": {
-            "description": "Dasbor [{dashboard}]({edit}) menggunakan label yang tidak bisa saya temukan di rumah Anda.\n\n{labels}\n\nAksi terhadapnya tidak melakukan apa-apa, dan kartu tidak menampilkan apa pun darinya.\n\n[Edit dasbor]({edit}) dan pilih label yang Anda maksud, atau keluarkan yang lama.\n\nSpook 👻 Sobat Anda.",
+            "description": "Dasbor [{dashboard}]({edit}) menggunakan label yang tidak bisa saya temukan di rumah Anda.\n\n{labels}\n\nAksi terhadapnya tidak melakukan apa-apa, dan kartu tidak menampilkan apa pun darinya.\n\n[Edit dasbor]({edit}) dan pilih label yang Anda maksud, atau keluarkan yang lama.\n\nSpook Sobat Anda.",
             "title": "{dashboard} menggunakan label yang sudah tidak ada"
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) menggunakan fungsi templat di tempat yang tidak memungkinkan templat memakainya.\n\n{limited_functions}\n\n`enabled` berupa templat pada kondisi, dan pemicu dari `wait_for_trigger`, dihitung sebelum apa pun di rumah Anda bisa dicari. Di sana, fungsi-fungsi ini selalu gagal: langkah kondisinya gagal, atau pemicunya tidak pernah disiapkan.\n\n[Edit skrip]({edit}). Untuk `enabled` pada kondisi, letakkan kondisi templat di sampingnya sebagai gantinya. Untuk `wait_for_trigger`, hitung nilainya di langkah `variables` sebelumnya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{script}]({edit}) (`{entity_id}`) menggunakan fungsi templat di tempat yang tidak memungkinkan templat memakainya.\n\n{limited_functions}\n\n`enabled` berupa templat pada kondisi, dan pemicu dari `wait_for_trigger`, dihitung sebelum apa pun di rumah Anda bisa dicari. Di sana, fungsi-fungsi ini selalu gagal: langkah kondisinya gagal, atau pemicunya tidak pernah disiapkan.\n\n[Edit skrip]({edit}). Untuk `enabled` pada kondisi, letakkan kondisi templat di sampingnya sebagai gantinya. Untuk `wait_for_trigger`, hitung nilainya di langkah `variables` sebelumnya.\n\nSpook Sobat Anda.",
             "title": "{script} menggunakan fungsi templat di tempat yang tidak mendukungnya"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) menggunakan perangkat yang dipecah Home Assistant menjadi satu perangkat per integrasi.\n\n{split_devices}\n\nSejak Home Assistant 2026.8, perangkat yang dimiliki lebih dari satu integrasi menjadi satu perangkat per integrasi, masing-masing dengan ID sendiri. Untuk saat ini ID lama masih menjangkau perangkat yang baru, jadi ini tetap berfungsi sampai Home Assistant 2027.8.\n\n[Edit skrip]({edit}) dan pilih lagi perangkatnya: editor menawarkan perangkat yang menggantikannya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{script}]({edit}) (`{entity_id}`) menggunakan perangkat yang dipecah Home Assistant menjadi satu perangkat per integrasi.\n\n{split_devices}\n\nSejak Home Assistant 2026.8, perangkat yang dimiliki lebih dari satu integrasi menjadi satu perangkat per integrasi, masing-masing dengan ID sendiri. Untuk saat ini ID lama masih menjangkau perangkat yang baru, jadi ini tetap berfungsi sampai Home Assistant 2027.8.\n\n[Edit skrip]({edit}) dan pilih lagi perangkatnya: editor menawarkan perangkat yang menggantikannya.\n\nSpook Sobat Anda.",
             "title": "{script} menggunakan perangkat yang sudah dipecah"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) memiliki templat yang membandingkan status dengan angka, atau dengan `true` atau `false`.\n\n{states_compared}\n\nStatus selalu berupa teks, bahkan saat terlihat seperti angka. Jadi hasil pemeriksaannya selalu sama, dan langkah yang memuatnya tidak pernah melakukan apa yang tampaknya tertulis di sana.\n\n[Edit skrip]({edit}) dan bandingkan dengan teks, seperti `is_state('switch.kitchen', 'on')`, atau ubah dulu statusnya menjadi angka: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{script}]({edit}) (`{entity_id}`) memiliki templat yang membandingkan status dengan angka, atau dengan `true` atau `false`.\n\n{states_compared}\n\nStatus selalu berupa teks, bahkan saat terlihat seperti angka. Jadi hasil pemeriksaannya selalu sama, dan langkah yang memuatnya tidak pernah melakukan apa yang tampaknya tertulis di sana.\n\n[Edit skrip]({edit}) dan bandingkan dengan teks, seperti `is_state('switch.kitchen', 'on')`, atau ubah dulu statusnya menjadi angka: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Sobat Anda.",
             "title": "{script} membandingkan status dengan angka"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) memiliki templat yang langsung berhitung dengan status apa adanya.\n\n{states_as_numbers}\n\nStatus selalu berupa teks, bahkan saat terlihat seperti angka. Templatnya berhenti di situ, jadi langkah yang memuatnya selalu gagal.\n\n[Edit skrip]({edit}) dan ubah dulu statusnya menjadi angka, dengan nilai bawaan untuk saat statusnya bukan angka: `states('sensor.temperature') | float(0) > 20`, atau `| int(0)` untuk bilangan bulat.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{script}]({edit}) (`{entity_id}`) memiliki templat yang langsung berhitung dengan status apa adanya.\n\n{states_as_numbers}\n\nStatus selalu berupa teks, bahkan saat terlihat seperti angka. Templatnya berhenti di situ, jadi langkah yang memuatnya selalu gagal.\n\n[Edit skrip]({edit}) dan ubah dulu statusnya menjadi angka, dengan nilai bawaan untuk saat statusnya bukan angka: `states('sensor.temperature') | float(0) > 20`, atau `| int(0)` untuk bilangan bulat.\n\nSpook Sobat Anda.",
             "title": "{script} menggunakan status sebagai angka"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) memiliki templat yang memanggil fungsi yang tidak dimiliki Home Assistant.\n\n{functions}\n\nTemplat berhenti saat sampai di salah satu fungsi ini, jadi langkah yang memuatnya selalu gagal.\n\nBiasanya ini salah ketik, seperti `state()` padahal maksudnya `states()`, atau fungsi dari integrasi yang sudah tidak terpasang.\n\n[Edit skrip]({edit}) dan gunakan fungsi yang dimiliki Home Assistant, atau pasang lagi integrasi yang menambahkannya.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{script}]({edit}) (`{entity_id}`) memiliki templat yang memanggil fungsi yang tidak dimiliki Home Assistant.\n\n{functions}\n\nTemplat berhenti saat sampai di salah satu fungsi ini, jadi langkah yang memuatnya selalu gagal.\n\nBiasanya ini salah ketik, seperti `state()` padahal maksudnya `states()`, atau fungsi dari integrasi yang sudah tidak terpasang.\n\n[Edit skrip]({edit}) dan gunakan fungsi yang dimiliki Home Assistant, atau pasang lagi integrasi yang menambahkannya.\n\nSpook Sobat Anda.",
             "title": "{script} memanggil fungsi templat yang tidak dimiliki Home Assistant"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) memberikan entitas ke aksi yang hanya berfungsi untuk jenis entitas lain.\n\n{targets}\n\nAksi seperti `input_number.set_value` hanya berfungsi untuk entitas `input_number`. Jika diberi entitas `number`, aksi itu tidak melakukan apa-apa, dan skrip berlanjut seolah-olah berhasil.\n\n[Edit skrip]({edit}) dan gunakan aksi dari jenis entitas itu sendiri, seperti `number.set_value` untuk entitas `number`, atau pilih entitas yang memang dimaksudkan untuk aksi itu.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{script}]({edit}) (`{entity_id}`) memberikan entitas ke aksi yang hanya berfungsi untuk jenis entitas lain.\n\n{targets}\n\nAksi seperti `input_number.set_value` hanya berfungsi untuk entitas `input_number`. Jika diberi entitas `number`, aksi itu tidak melakukan apa-apa, dan skrip berlanjut seolah-olah berhasil.\n\n[Edit skrip]({edit}) dan gunakan aksi dari jenis entitas itu sendiri, seperti `number.set_value` untuk entitas `number`, atau pilih entitas yang memang dimaksudkan untuk aksi itu.\n\nSpook Sobat Anda.",
             "title": "{script} memberikan jenis entitas yang salah ke aksi"
         },
         "spook_tools_not_selected": {
             "title": "{name} memiliki asisten tanpa alat Spook",
-            "description": "Di {name}, yang berikut ini memilih API **Home Assistant**, tetapi tidak memilih API **Spook**.\n\n{assistants}\n\nAlat saya dulu ikut bersama API **Home Assistant**. Sekarang alat itu punya API sendiri, **Spook**, dan asisten baru mendapatkannya setelah API itu dipilih.\n\n[Buka {name}]({edit}) dan pilih API **Spook** di pengaturan masing-masing, di samping **Home Assistant**. Tidak tertarik dengan alat saya di sana? Abaikan perbaikan ini.\n\nSpook 👻 Sobat Anda."
+            "description": "Di {name}, yang berikut ini memilih API **Home Assistant**, tetapi tidak memilih API **Spook**.\n\n{assistants}\n\nAlat saya dulu ikut bersama API **Home Assistant**. Sekarang alat itu punya API sendiri, **Spook**, dan asisten baru mendapatkannya setelah API itu dipilih.\n\n[Buka {name}]({edit}) dan pilih API **Spook** di pengaturan masing-masing, di samping **Home Assistant**. Tidak tertarik dengan alat saya di sana? Abaikan perbaikan ini.\n\nSpook Sobat Anda."
         },
         "spook_unusable_icon_files": {
             "title": "Saya tidak bisa menggunakan file ikon {file}",
@@ -2461,7 +2461,7 @@
                 "step": {
                     "init": {
                         "title": "Saya tidak bisa menggunakan file ikon {file}",
-                        "description": "Setiap file SVG di folder `{folder}` pada konfigurasi Anda adalah ikon, `{icon}` untuk yang ini. Saya tidak bisa menggunakannya apa adanya.\n\n`{folder}/{file}`: {reason}.\n\nSampai bisa, `{icon}` muncul sebagai tempat kosong, di mana pun ikon itu digunakan.\n\nSaya bisa merapikannya di panel saya: bentuk dan garis menjadi path terisi, transformasi diterapkan, warna dibuang, diskalakan ke kisi. Anda melihat hasilnya sebelum apa pun disimpan. Atau ubah sendiri filenya. Tidak dimaksudkan sebagai ikon? Pindahkan keluar dari folder.\n\nSpook 👻 Sobat Anda.",
+                        "description": "Setiap file SVG di folder `{folder}` pada konfigurasi Anda adalah ikon, `{icon}` untuk yang ini. Saya tidak bisa menggunakannya apa adanya.\n\n`{folder}/{file}`: {reason}.\n\nSampai bisa, `{icon}` muncul sebagai tempat kosong, di mana pun ikon itu digunakan.\n\nSaya bisa merapikannya di panel saya: bentuk dan garis menjadi path terisi, transformasi diterapkan, warna dibuang, diskalakan ke kisi. Anda melihat hasilnya sebelum apa pun disimpan. Atau ubah sendiri filenya. Tidak dimaksudkan sebagai ikon? Pindahkan keluar dari folder.\n\nSpook Sobat Anda.",
                         "menu_options": {
                             "clean_up": "Rapikan di panel Spook",
                             "manage": "Biar saya ubah sendiri filenya",
@@ -2478,64 +2478,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) memiliki templat di aksinya yang tidak akan pernah terpenuhi, apa pun yang terjadi di rumah Anda.\n\n{templates}\n\nDengan cara penulisannya sekarang, hasilnya tidak pernah `true`. Kondisi dengan templat seperti ini langsung menghentikan aksinya di situ, dan penantian hanya berakhir karena batas waktunya. Di `not_to` atau `not_from`, penantian berakhir pada perubahan apa pun.\n\nBiasanya penyebabnya tanda kutip di sekitar templat, kurung kurawal yang kurang, atau `on` di tempat kondisi memerlukan `true`. Semua penyebabnya tercantum di Pelajari lebih lanjut.\n\n[Edit pembantu templat]({edit}) dan buat setiap templat menghasilkan `true` saat seharusnya terpenuhi. Pemicu status atau kondisi status tidak pernah merender templat di `to`, `from`, `not_to`, `not_from`, atau `state`: gunakan pemicu templat atau kondisi templat di sana.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) memiliki templat di aksinya yang tidak akan pernah terpenuhi, apa pun yang terjadi di rumah Anda.\n\n{templates}\n\nDengan cara penulisannya sekarang, hasilnya tidak pernah `true`. Kondisi dengan templat seperti ini langsung menghentikan aksinya di situ, dan penantian hanya berakhir karena batas waktunya. Di `not_to` atau `not_from`, penantian berakhir pada perubahan apa pun.\n\nBiasanya penyebabnya tanda kutip di sekitar templat, kurung kurawal yang kurang, atau `on` di tempat kondisi memerlukan `true`. Semua penyebabnya tercantum di Pelajari lebih lanjut.\n\n[Edit pembantu templat]({edit}) dan buat setiap templat menghasilkan `true` saat seharusnya terpenuhi. Pemicu status atau kondisi status tidak pernah merender templat di `to`, `from`, `not_to`, `not_from`, atau `state`: gunakan pemicu templat atau kondisi templat di sana.\n\nSpook Sobat Anda.",
             "title": "{helper} memiliki templat yang tidak akan pernah terpenuhi"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) memiliki templat di pemicu, kondisi, atau aksinya yang tidak akan pernah terpenuhi, apa pun yang terjadi di rumah Anda.\n\n{templates}\n\nDengan cara penulisannya sekarang, hasilnya tidak pernah `true`. Pemicu dengan templat seperti ini tidak pernah terpicu, jadi entitasnya tidak pernah diperbarui. Kondisi tidak pernah terpenuhi, dan penantian hanya berakhir karena batas waktunya. Di `not_to` atau `not_from`, pemicunya terpicu pada setiap perubahan.\n\nBiasanya penyebabnya tanda kutip di sekitar templat, kurung kurawal yang kurang, atau `on` di tempat kondisi memerlukan `true`. Semua penyebabnya tercantum di Pelajari lebih lanjut.\n\nEntitas templat ini ada di konfigurasi YAML Anda. Di bagian `template:`, buat setiap templat menghasilkan `true` saat seharusnya terpenuhi, lalu muat ulang entitas templat Anda. Pemicu status atau kondisi status tidak pernah merender templat di `to`, `from`, `not_to`, `not_from`, atau `state`: gunakan pemicu templat atau kondisi templat di sana.\n\nSpook 👻 Sobat Anda.",
+            "description": "{name} (`{entity_id}`) memiliki templat di pemicu, kondisi, atau aksinya yang tidak akan pernah terpenuhi, apa pun yang terjadi di rumah Anda.\n\n{templates}\n\nDengan cara penulisannya sekarang, hasilnya tidak pernah `true`. Pemicu dengan templat seperti ini tidak pernah terpicu, jadi entitasnya tidak pernah diperbarui. Kondisi tidak pernah terpenuhi, dan penantian hanya berakhir karena batas waktunya. Di `not_to` atau `not_from`, pemicunya terpicu pada setiap perubahan.\n\nBiasanya penyebabnya tanda kutip di sekitar templat, kurung kurawal yang kurang, atau `on` di tempat kondisi memerlukan `true`. Semua penyebabnya tercantum di Pelajari lebih lanjut.\n\nEntitas templat ini ada di konfigurasi YAML Anda. Di bagian `template:`, buat setiap templat menghasilkan `true` saat seharusnya terpenuhi, lalu muat ulang entitas templat Anda. Pemicu status atau kondisi status tidak pernah merender templat di `to`, `from`, `not_to`, `not_from`, atau `state`: gunakan pemicu templat atau kondisi templat di sana.\n\nSpook Sobat Anda.",
             "title": "{name} memiliki templat yang tidak akan pernah terpenuhi"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) menggunakan area yang tidak bisa saya temukan di rumah Anda.\n\n{areas}\n\nTemplat yang mencari salah satunya tidak mendapat apa-apa, dan aksi yang menargetkan salah satunya melewatinya.\n\n[Edit pembantu templat]({edit}) dan pilih area yang Anda maksud, atau keluarkan yang lama.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) menggunakan area yang tidak bisa saya temukan di rumah Anda.\n\n{areas}\n\nTemplat yang mencari salah satunya tidak mendapat apa-apa, dan aksi yang menargetkan salah satunya melewatinya.\n\n[Edit pembantu templat]({edit}) dan pilih area yang Anda maksud, atau keluarkan yang lama.\n\nSpook Sobat Anda.",
             "title": "{helper} menggunakan area yang sudah tidak ada"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) menggunakan area yang tidak bisa saya temukan di rumah Anda.\n\n{areas}\n\nTemplat yang mencari salah satunya tidak mendapat apa-apa, dan aksi yang menargetkan salah satunya melewatinya.\n\nEntitas templat ini ada di konfigurasi YAML Anda. Di bagian `template:`, pilih area yang Anda maksud atau keluarkan yang lama, lalu muat ulang entitas templat Anda.\n\nSpook 👻 Sobat Anda.",
+            "description": "{name} (`{entity_id}`) menggunakan area yang tidak bisa saya temukan di rumah Anda.\n\n{areas}\n\nTemplat yang mencari salah satunya tidak mendapat apa-apa, dan aksi yang menargetkan salah satunya melewatinya.\n\nEntitas templat ini ada di konfigurasi YAML Anda. Di bagian `template:`, pilih area yang Anda maksud atau keluarkan yang lama, lalu muat ulang entitas templat Anda.\n\nSpook Sobat Anda.",
             "title": "{name} menggunakan area yang sudah tidak ada"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) menggunakan perangkat yang tidak bisa saya temukan di rumah Anda.\n\n{devices}\n\nTemplat yang mencari salah satunya tidak mendapat apa-apa, aksi yang menargetkan salah satunya melewatinya, dan pembantu yang ditautkan ke salah satunya kehilangan tautan itu.\n\nSering kali sebuah perangkat telah diganti. [Edit pembantu templat]({edit}) dan pilih yang baru, atau keluarkan yang lama.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) menggunakan perangkat yang tidak bisa saya temukan di rumah Anda.\n\n{devices}\n\nTemplat yang mencari salah satunya tidak mendapat apa-apa, aksi yang menargetkan salah satunya melewatinya, dan pembantu yang ditautkan ke salah satunya kehilangan tautan itu.\n\nSering kali sebuah perangkat telah diganti. [Edit pembantu templat]({edit}) dan pilih yang baru, atau keluarkan yang lama.\n\nSpook Sobat Anda.",
             "title": "{helper} menggunakan perangkat yang sudah tidak ada"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) menggunakan perangkat yang tidak bisa saya temukan di rumah Anda.\n\n{devices}\n\nTemplat yang mencari salah satunya tidak mendapat apa-apa, dan aksi yang menargetkan salah satunya melewatinya. Pemicu, kondisi, atau aksi perangkat diperiksa saat entitas templat Anda dimuat: setelah pemuatan ulang atau mulai ulang berikutnya, entitas ini, atau untuk pemicu atau kondisi semua entitas templat Anda, mungkin tidak dimuat.\n\nEntitas templat ini ada di konfigurasi YAML Anda. Di bagian `template:`, pilih perangkat penggantinya atau keluarkan yang lama, lalu muat ulang entitas templat Anda.\n\nSpook 👻 Sobat Anda.",
+            "description": "{name} (`{entity_id}`) menggunakan perangkat yang tidak bisa saya temukan di rumah Anda.\n\n{devices}\n\nTemplat yang mencari salah satunya tidak mendapat apa-apa, dan aksi yang menargetkan salah satunya melewatinya. Pemicu, kondisi, atau aksi perangkat diperiksa saat entitas templat Anda dimuat: setelah pemuatan ulang atau mulai ulang berikutnya, entitas ini, atau untuk pemicu atau kondisi semua entitas templat Anda, mungkin tidak dimuat.\n\nEntitas templat ini ada di konfigurasi YAML Anda. Di bagian `template:`, pilih perangkat penggantinya atau keluarkan yang lama, lalu muat ulang entitas templat Anda.\n\nSpook Sobat Anda.",
             "title": "{name} menggunakan perangkat yang sudah tidak ada"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) menggunakan lantai yang tidak bisa saya temukan di rumah Anda.\n\n{floors}\n\nTemplat yang mencari salah satunya tidak mendapat apa-apa, dan aksi yang menargetkan salah satunya melewatinya.\n\n[Edit pembantu templat]({edit}) dan pilih lantai yang Anda maksud, atau keluarkan yang lama.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) menggunakan lantai yang tidak bisa saya temukan di rumah Anda.\n\n{floors}\n\nTemplat yang mencari salah satunya tidak mendapat apa-apa, dan aksi yang menargetkan salah satunya melewatinya.\n\n[Edit pembantu templat]({edit}) dan pilih lantai yang Anda maksud, atau keluarkan yang lama.\n\nSpook Sobat Anda.",
             "title": "{helper} menggunakan lantai yang sudah tidak ada"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) menggunakan lantai yang tidak bisa saya temukan di rumah Anda.\n\n{floors}\n\nTemplat yang mencari salah satunya tidak mendapat apa-apa, dan aksi yang menargetkan salah satunya melewatinya.\n\nEntitas templat ini ada di konfigurasi YAML Anda. Di bagian `template:`, pilih lantai yang Anda maksud atau keluarkan yang lama, lalu muat ulang entitas templat Anda.\n\nSpook 👻 Sobat Anda.",
+            "description": "{name} (`{entity_id}`) menggunakan lantai yang tidak bisa saya temukan di rumah Anda.\n\n{floors}\n\nTemplat yang mencari salah satunya tidak mendapat apa-apa, dan aksi yang menargetkan salah satunya melewatinya.\n\nEntitas templat ini ada di konfigurasi YAML Anda. Di bagian `template:`, pilih lantai yang Anda maksud atau keluarkan yang lama, lalu muat ulang entitas templat Anda.\n\nSpook Sobat Anda.",
             "title": "{name} menggunakan lantai yang sudah tidak ada"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) menggunakan label yang tidak bisa saya temukan di rumah Anda.\n\n{labels}\n\nTemplat yang mencari salah satunya tidak mendapat apa-apa, dan aksi yang menargetkan salah satunya melewatinya.\n\n[Edit pembantu templat]({edit}) dan pilih label yang Anda maksud, atau keluarkan yang lama.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) menggunakan label yang tidak bisa saya temukan di rumah Anda.\n\n{labels}\n\nTemplat yang mencari salah satunya tidak mendapat apa-apa, dan aksi yang menargetkan salah satunya melewatinya.\n\n[Edit pembantu templat]({edit}) dan pilih label yang Anda maksud, atau keluarkan yang lama.\n\nSpook Sobat Anda.",
             "title": "{helper} menggunakan label yang sudah tidak ada"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) menggunakan label yang tidak bisa saya temukan di rumah Anda.\n\n{labels}\n\nTemplat yang mencari salah satunya tidak mendapat apa-apa, dan aksi yang menargetkan salah satunya melewatinya.\n\nEntitas templat ini ada di konfigurasi YAML Anda. Di bagian `template:`, pilih label yang Anda maksud atau keluarkan yang lama, lalu muat ulang entitas templat Anda.\n\nSpook 👻 Sobat Anda.",
+            "description": "{name} (`{entity_id}`) menggunakan label yang tidak bisa saya temukan di rumah Anda.\n\n{labels}\n\nTemplat yang mencari salah satunya tidak mendapat apa-apa, dan aksi yang menargetkan salah satunya melewatinya.\n\nEntitas templat ini ada di konfigurasi YAML Anda. Di bagian `template:`, pilih label yang Anda maksud atau keluarkan yang lama, lalu muat ulang entitas templat Anda.\n\nSpook Sobat Anda.",
             "title": "{name} menggunakan label yang sudah tidak ada"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) memeriksa status yang belum pernah saya lihat.\n\n{states}\n\nTemplat yang membandingkan entitas dengan salah satunya tidak pernah true, dan kondisi di aksinya yang mencari salah satunya tidak pernah terpenuhi.\n\n[Edit pembantu templat]({edit}) dan cocokkan ejaannya dengan status entitas yang sebenarnya. `On` dan `on` itu berbeda.\n\nSpook 👻 Sobat Anda.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) memeriksa status yang belum pernah saya lihat.\n\n{states}\n\nTemplat yang membandingkan entitas dengan salah satunya tidak pernah true, dan kondisi di aksinya yang mencari salah satunya tidak pernah terpenuhi.\n\n[Edit pembantu templat]({edit}) dan cocokkan ejaannya dengan status entitas yang sebenarnya. `On` dan `on` itu berbeda.\n\nSpook Sobat Anda.",
             "title": "{helper} memeriksa status yang belum pernah saya lihat"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) memeriksa status yang belum pernah saya lihat.\n\n{states}\n\nTemplat yang membandingkan entitas dengan salah satunya tidak pernah true, pemicu yang menunggu salah satunya tidak pernah terpicu, dan kondisi yang mencari salah satunya tidak pernah terpenuhi.\n\nEntitas templat ini ada di konfigurasi YAML Anda. Di bagian `template:`, cocokkan ejaannya dengan status entitas yang sebenarnya, lalu muat ulang entitas templat Anda. `On` dan `on` itu berbeda.\n\nSpook 👻 Sobat Anda.",
+            "description": "{name} (`{entity_id}`) memeriksa status yang belum pernah saya lihat.\n\n{states}\n\nTemplat yang membandingkan entitas dengan salah satunya tidak pernah true, pemicu yang menunggu salah satunya tidak pernah terpicu, dan kondisi yang mencari salah satunya tidak pernah terpenuhi.\n\nEntitas templat ini ada di konfigurasi YAML Anda. Di bagian `template:`, cocokkan ejaannya dengan status entitas yang sebenarnya, lalu muat ulang entitas templat Anda. `On` dan `on` itu berbeda.\n\nSpook Sobat Anda.",
             "title": "{name} memeriksa status yang belum pernah saya lihat"
         },
         "unknown_integration_entities": {
             "title": "Entitas yang ditinggalkan oleh {domain}",
-            "description": "Home Assistant tidak dapat menemukan integrasi `{domain}`, tetapi masih menyimpan entitas berikut darinya.\n\n{entities}\n\nTidak ada lagi yang memperbaruinya. Biasanya integrasinya sudah dihapus dari `custom_components`, versinya diblokir, atau manifesnya tidak bisa dibaca. Untuk dua yang terakhir, Home Assistant mencatat kesalahan di log setiap kali dimulai.\n\nMasih menggunakannya? Pasang lagi, atau pasang versi yang tidak diblokir, lalu mulai ulang Home Assistant. Sudah tidak perlu? Hapus setiap entitas di [halaman Entitas](/config/entities): pilih entitasnya, buka pengaturannya, lalu pilih **Hapus**.\n\nSpook 👻 Sobat Anda."
+            "description": "Home Assistant tidak dapat menemukan integrasi `{domain}`, tetapi masih menyimpan entitas berikut darinya.\n\n{entities}\n\nTidak ada lagi yang memperbaruinya. Biasanya integrasinya sudah dihapus dari `custom_components`, versinya diblokir, atau manifesnya tidak bisa dibaca. Untuk dua yang terakhir, Home Assistant mencatat kesalahan di log setiap kali dimulai.\n\nMasih menggunakannya? Pasang lagi, atau pasang versi yang tidak diblokir, lalu mulai ulang Home Assistant. Sudah tidak perlu? Hapus setiap entitas di [halaman Entitas](/config/entities): pilih entitasnya, buka pengaturannya, lalu pilih **Hapus**.\n\nSpook Sobat Anda."
         },
         "unknown_integration_option_references": {
             "title": "{title} menggunakan entitas yang sudah tidak ada di opsinya",
-            "description": "Opsi {title} ({integration}) menggunakan entitas yang sudah tidak ada.\n\n{entities}\n\nSebuah integrasi tidak diberi tahu jika entitas di opsinya dihapus atau diganti nama. Integrasi itu terus bekerja dengan entitas yang tidak ada.\n\nBuka [integrasi {integration}](/config/integrations/integration/{domain}), pilih **Konfigurasikan** pada {title}, lalu pilih entitas yang seharusnya digunakan sekarang. Saya tidak mengubah opsi integrasi lain.\n\nSpook 👻 Sobat Anda."
+            "description": "Opsi {title} ({integration}) menggunakan entitas yang sudah tidak ada.\n\n{entities}\n\nSebuah integrasi tidak diberi tahu jika entitas di opsinya dihapus atau diganti nama. Integrasi itu terus bekerja dengan entitas yang tidak ada.\n\nBuka [integrasi {integration}](/config/integrations/integration/{domain}), pilih **Konfigurasikan** pada {title}, lalu pilih entitas yang seharusnya digunakan sekarang. Saya tidak mengubah opsi integrasi lain.\n\nSpook Sobat Anda."
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper} menggunakan entitas sumber yang tidak bisa saya temukan",
-            "description": "Pembantu {helper} (`{domain}`, `{entity_id}`) menggunakan entitas sumber yang tidak bisa saya temukan.\n\n{sources}\n\nTanpa sumbernya, pembantu ini tidak bekerja. Sumber dari integrasi yang masih dalam proses mulai terlihat sama: dalam hal itu perbaikan ini hilang dengan sendirinya.\n\nDi konfigurasi YAML Anda, arahkan pembantu ini ke entitas yang menggantikannya, atau hapus pembantunya. Lalu mulai ulang Home Assistant, atau muat ulang pembantunya jika bisa dimuat ulang.\n\nSpook 👻 Sobat Anda."
+            "description": "Pembantu {helper} (`{domain}`, `{entity_id}`) menggunakan entitas sumber yang tidak bisa saya temukan.\n\n{sources}\n\nTanpa sumbernya, pembantu ini tidak bekerja. Sumber dari integrasi yang masih dalam proses mulai terlihat sama: dalam hal itu perbaikan ini hilang dengan sendirinya.\n\nDi konfigurasi YAML Anda, arahkan pembantu ini ke entitas yang menggantikannya, atau hapus pembantunya. Lalu mulai ulang Home Assistant, atau muat ulang pembantunya jika bisa dimuat ulang.\n\nSpook Sobat Anda."
         },
         "unused_custom_integrations": {
             "title": "{integration} terpasang, dan tidak ada yang menggunakannya",
@@ -2543,7 +2543,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} terpasang, dan tidak ada yang menggunakannya",
-                        "description": "Integrasi khusus {integration} (`{domain}`) sudah terpasang sejak {since}, atau lebih lama, dan tidak ada yang menggunakannya. Integrasi ini tidak ditambahkan di halaman Integrasi, tidak ada di konfigurasi YAML Anda, dan tidak ada integrasi lain yang membutuhkannya.\n\nAnda memasangnya dari Marketplace. Sudah tidak memerlukannya? Pilih **Hapus melalui Marketplace**. Saya memeriksa sekali lagi bahwa tidak ada yang menggunakannya, lalu meminta Marketplace mencopotnya, sama seperti di [halamannya di Marketplace](/marketplace/repository/{repository_id}).\n\nMasih berencana menggunakannya? Pertahankan, dan saya akan membiarkannya.\n\nSpook 👻 Sobat Anda.",
+                        "description": "Integrasi khusus {integration} (`{domain}`) sudah terpasang sejak {since}, atau lebih lama, dan tidak ada yang menggunakannya. Integrasi ini tidak ditambahkan di halaman Integrasi, tidak ada di konfigurasi YAML Anda, dan tidak ada integrasi lain yang membutuhkannya.\n\nAnda memasangnya dari Marketplace. Sudah tidak memerlukannya? Pilih **Hapus melalui Marketplace**. Saya memeriksa sekali lagi bahwa tidak ada yang menggunakannya, lalu meminta Marketplace mencopotnya, sama seperti di [halamannya di Marketplace](/marketplace/repository/{repository_id}).\n\nMasih berencana menggunakannya? Pertahankan, dan saya akan membiarkannya.\n\nSpook Sobat Anda.",
                         "menu_options": {
                             "remove": "Hapus melalui Marketplace",
                             "ignore": "Biarkan saja, jangan beri tahu saya lagi",
@@ -2560,7 +2560,7 @@
                     "ignored_entry": "{integration} masih memiliki entri yang diabaikan di [halaman Integrasi](/config/integrations/dashboard), dan Marketplace mempertahankan integrasi yang memiliki entri jenis apa pun. Hapus dulu entri yang diabaikan itu, lalu coba lagi."
                 },
                 "create_entry": {
-                    "removed": "Marketplace sudah mencopot {integration}. Jika Home Assistant perlu dimulai ulang untuk menyelesaikannya, Marketplace akan memintanya di Perbaikan.\n\nSpook 👻 Sobat Anda."
+                    "removed": "Marketplace sudah mencopot {integration}. Jika Home Assistant perlu dimulai ulang untuk menyelesaikannya, Marketplace akan memintanya di Perbaikan.\n\nSpook Sobat Anda."
                 }
             }
         },
@@ -2570,7 +2570,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} terpasang, dan tidak ada yang menggunakannya",
-                        "description": "Integrasi khusus {integration} (`{domain}`) sudah terpasang sejak {since}, atau lebih lama, dan tidak ada yang menggunakannya. Integrasi ini tidak ditambahkan di halaman Integrasi, tidak ada di konfigurasi YAML Anda, dan tidak ada integrasi lain yang membutuhkannya.\n\nIntegrasi ini berada di folder `{folder}` pada konfigurasi Anda. Sudah tidak memerlukannya? Pilih **Hapus folder ini**. Saya memeriksa sekali lagi bahwa tidak ada yang menggunakannya, lalu menghapus foldernya. Mulai ulang Home Assistant untuk menuntaskannya.\n\nMasih berencana menggunakannya? Pertahankan, dan saya akan membiarkannya.\n\nSpook 👻 Sobat Anda.",
+                        "description": "Integrasi khusus {integration} (`{domain}`) sudah terpasang sejak {since}, atau lebih lama, dan tidak ada yang menggunakannya. Integrasi ini tidak ditambahkan di halaman Integrasi, tidak ada di konfigurasi YAML Anda, dan tidak ada integrasi lain yang membutuhkannya.\n\nIntegrasi ini berada di folder `{folder}` pada konfigurasi Anda. Sudah tidak memerlukannya? Pilih **Hapus folder ini**. Saya memeriksa sekali lagi bahwa tidak ada yang menggunakannya, lalu menghapus foldernya. Mulai ulang Home Assistant untuk menuntaskannya.\n\nMasih berencana menggunakannya? Pertahankan, dan saya akan membiarkannya.\n\nSpook Sobat Anda.",
                         "menu_options": {
                             "remove": "Hapus folder ini",
                             "ignore": "Biarkan saja, jangan beri tahu saya lagi",
@@ -2588,7 +2588,7 @@
                     "failed": "Saya tidak bisa menghapus folder `{folder}`. Alasannya ada di log. Hapus sendiri, lalu mulai ulang Home Assistant."
                 },
                 "create_entry": {
-                    "removed": "Saya sudah menghapus folder `{folder}`. Mulai ulang Home Assistant untuk menyelesaikannya: sampai saat itu, {integration} masih tercantum sebagai terpasang.\n\nSpook 👻 Sobat Anda."
+                    "removed": "Saya sudah menghapus folder `{folder}`. Mulai ulang Home Assistant untuk menyelesaikannya: sampai saat itu, {integration} masih tercantum sebagai terpasang.\n\nSpook Sobat Anda."
                 }
             }
         },
@@ -2596,13 +2596,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Saya sedang melihat-lihat rumah Anda untuk pertama kalinya. Apa yang saya temukan muncul di sini di Perbaikan, tepat di bawah catatan ini.\n\nSemuanya sudah ada sebelum saya datang. Tidak ada yang rusak hari ini, dan tidak ada yang mendesak. Santai saja.\n\nTerbuka saat ini: {count}\n\nCara termudah untuk menanganinya adalah [panel saya](/spook/repairs): satu daftar, dengan arti masing-masing, dan cara untuk melewati yang tidak Anda pedulikan. Atau tangani satu per satu, langsung di sini.\n\nPilih **Mengerti** untuk menyimpan catatan ini. Setelah seminggu, catatan ini hilang sendiri.\n\nSpook 👻 Sobat Anda.",
+                        "description": "Saya sedang melihat-lihat rumah Anda untuk pertama kalinya. Apa yang saya temukan muncul di sini di Perbaikan, tepat di bawah catatan ini.\n\nSemuanya sudah ada sebelum saya datang. Tidak ada yang rusak hari ini, dan tidak ada yang mendesak. Santai saja.\n\nTerbuka saat ini: {count}\n\nCara termudah untuk menanganinya adalah [panel saya](/spook/repairs): satu daftar, dengan arti masing-masing, dan cara untuk melewati yang tidak Anda pedulikan. Atau tangani satu per satu, langsung di sini.\n\nPilih **Mengerti** untuk menyimpan catatan ini. Setelah seminggu, catatan ini hilang sendiri.\n\nSpook Sobat Anda.",
                         "submit": "Mengerti",
-                        "title": "Spook sudah pindah ke sini 👻"
+                        "title": "Spook sudah pindah ke sini"
                     }
                 },
                 "create_entry": {
-                    "default": "Catatan sudah disimpan. Temuan Anda tetap ada di sini di Perbaikan, dan di [panel saya](/spook/repairs).\n\nSpook 👻 Sobat Anda."
+                    "default": "Catatan sudah disimpan. Temuan Anda tetap ada di sini di Perbaikan, dan di [panel saya](/spook/repairs).\n\nSpook Sobat Anda."
                 }
             },
             "title": "Spook sudah pindah ke sini: mulai dari sini"
@@ -8868,10 +8868,10 @@
                 "label": "Pilih warna"
             },
             "format": {
-                "label": "👻 Format templat"
+                "label": "Format templat"
             },
             "problems": {
-                "label": "👻 Tampilkan {count} masalah yang ditemukan"
+                "label": "Tampilkan {count} masalah yang ditemukan"
             },
             "action_help": {
                 "required": "Wajib",

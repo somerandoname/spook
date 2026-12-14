@@ -49,7 +49,7 @@ interface Entry {
   translation: string;
 }
 
-const GHOST = " 👻";
+const GHOST = "";
 
 /**
  * The name of one of Spook's actions as Home Assistant shows it: with the
@@ -286,9 +286,9 @@ export function lookup(label: string, entries: Entry[]): Label | undefined {
     };
   }
 
-  // An action shows as `Automation: Snooze 👻`: the name of the integration,
+  // An action shows as `Automation: Snooze`: the name of the integration,
   // the name of the action, and the ghost Spook adds to its own.
-  const composite = label.match(/^([^:]+): (.+?)( 👻)?$/);
+  const composite = label.match(/^([^:]+): (.+?)()?$/);
   if (!composite) {
     return undefined;
   }
@@ -330,10 +330,10 @@ export function lookup(label: string, entries: Entry[]): Label | undefined {
 
 /**
  * An action of an integration that has no translated title, like
- * `Home Assistant Core Integration: Create a floor 👻`. Home Assistant shows
+ * `Home Assistant Core Integration: Create a floor`. Home Assistant shows
  * the name from the integration's manifest there, in English in every
  * language, followed by the translated name of the action:
- * `Home Assistant Core Integration: Maak een verdieping 👻`.
+ * `Home Assistant Core Integration: Maak een verdieping`.
  *
  * Only for Spook's own actions (with the ghost), and only when the name of
  * the action has one translation: without the domain from a title, a name

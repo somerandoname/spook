@@ -22,28 +22,28 @@ jobs:
     runs-on: ubuntu-latest
     if: github.repository == 'frenck/spook'
     steps:
-      - name: ⤵️ Check out code from GitHub
+      - name: Check out code from GitHub
         uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
 
-      - name: 🏗 Set up uv
+      - name: Set up uv
         uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
           python-version: ${{ env.DEFAULT_PYTHON }}
 
-      - name: 🏗 Install dependencies
+      - name: Install dependencies
         run: uv sync --frozen --dev
 
-      - name: 👻 Install Home Assistant dev
+      - name: Install Home Assistant dev
         run: |
           uv pip install --prerelease=allow \
             "homeassistant @ git+https://github.com/home-assistant/core.git@dev"
           uv run --no-sync python -c \
             'from homeassistant.const import __version__; print(f"Home Assistant {__version__}")'
 
-      - name: 🚀 Run tests
+      - name: Run tests
         # `python -m` puts the checkout on the path, so the plugin below
         # imports; the `pytest` script alone does not.
         run: uv run --no-sync python -m pytest --no-cov -p tests.ha_dev

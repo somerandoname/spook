@@ -46,7 +46,7 @@
       "source": "9b5e8a8c2c4cead0",
       "glossary": {
         "Add action": "添加动作",
-        "Input number: Create an input number 👻": "输入数值: 创建数值输入辅助元素 👻",
+        "Input number: Create an input number": "输入数值: 创建数值输入辅助元素",
         "Name": "名称",
         "Input number entity ID": "数值输入辅助元素实体 ID",
         "Minimum": "最小值",
@@ -98,7 +98,7 @@
       "source": "cbbe9f01203207c2",
       "glossary": {
         "Add action": "添加动作",
-        "Input number: Delete an input number 👻": "输入数值: 删除数值输入辅助元素 👻",
+        "Input number: Delete an input number": "输入数值: 删除数值输入辅助元素",
         "Entity ID": "实体 ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -141,7 +141,7 @@
       "source": "133094283e5a6a80",
       "glossary": {
         "Add action": "添加动作",
-        "Input number: Update an input number 👻": "输入数值: 更新输入数字 👻",
+        "Input number: Update an input number": "输入数值: 更新输入数字",
         "Targets": "目标",
         "Name": "名称",
         "Minimum": "最小值",
@@ -194,7 +194,7 @@
         "Amount": "量",
         "Cycle": "循环",
         "Add action": "添加动作",
-        "Input number: Decrease value 👻": "输入数值: 减少数值 👻",
+        "Input number: Decrease value": "输入数值: 减少数值",
         "Targets": "目标",
         "Save": "保存",
         "Attribute": "属性",
@@ -234,7 +234,7 @@
       "glossary": {
         "Cycle": "循环",
         "Add action": "添加动作",
-        "Input number: Increase value 👻": "输入数值: 增加数值 👻",
+        "Input number: Increase value": "输入数值: 增加数值",
         "Targets": "目标",
         "Amount": "量",
         "Save": "保存",
@@ -273,7 +273,7 @@
       "source": "72a0388075d8021f",
       "glossary": {
         "Add action": "添加动作",
-        "Input number: Set maximum value 👻": "输入数值: 设为最大值 👻",
+        "Input number: Set maximum value": "输入数值: 设为最大值",
         "Targets": "目标",
         "Save": "保存",
         "action": "动作",
@@ -303,7 +303,7 @@
       "source": "98115b72908bc14b",
       "glossary": {
         "Add action": "添加动作",
-        "Input number: Set minimum value 👻": "输入数值: 设为最小值 👻",
+        "Input number: Set minimum value": "输入数值: 设为最小值",
         "Targets": "目标",
         "Save": "保存",
         "action": "动作",
@@ -332,7 +332,7 @@
       "source": "8f2c6fc5cef95621",
       "glossary": {
         "Add action": "添加动作",
-        "Input number: Set range 👻": "输入数值: 设置范围 👻",
+        "Input number: Set range": "输入数值: 设置范围",
         "Targets": "目标",
         "Minimum": "最小值",
         "Maximum": "最大值",

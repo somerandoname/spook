@@ -43,7 +43,7 @@
       "source": "8c9dab759a4a116b",
       "glossary": {
         "Add action": "添加动作",
-        "Climate: Increase temperature 👻": "空调: 提高温度 👻",
+        "Climate: Increase temperature": "空调: 提高温度",
         "Targets": "目标",
         "Step": "步长",
         "Save": "保存",
@@ -87,7 +87,7 @@
       "source": "ff22daa4d903b465",
       "glossary": {
         "Add action": "添加动作",
-        "Climate: Decrease temperature 👻": "空调: 降低温度 👻",
+        "Climate: Decrease temperature": "空调: 降低温度",
         "Targets": "目标",
         "Step": "步长",
         "Save": "保存",
@@ -129,7 +129,7 @@
       "source": "a7f563c9e1fa5f6c",
       "glossary": {
         "Add action": "添加动作",
-        "Climate: Increase humidity 👻": "空调: 提高湿度 👻",
+        "Climate: Increase humidity": "空调: 提高湿度",
         "Targets": "目标",
         "Step": "步长",
         "Save": "保存",
@@ -169,7 +169,7 @@
       "source": "79c17d9ad14a42ca",
       "glossary": {
         "Add action": "添加动作",
-        "Climate: Decrease humidity 👻": "空调: 降低湿度 👻",
+        "Climate: Decrease humidity": "空调: 降低湿度",
         "Targets": "目标",
         "Step": "步长",
         "Save": "保存",
@@ -208,7 +208,7 @@
       "source": "0ad5a684076800ab",
       "glossary": {
         "Add action": "添加动作",
-        "Climate: Set HVAC mode for 👻": "空调: 设置 HVAC 模式一段时间 👻",
+        "Climate: Set HVAC mode for": "空调: 设置 HVAC 模式一段时间",
         "Targets": "目标",
         "HVAC mode": "HVAC 模式",
         "Duration": "持续时间",
@@ -251,7 +251,7 @@
       "source": "0e648faa0240a236",
       "glossary": {
         "Add action": "添加动作",
-        "Climate: Turn on for 👻": "空调: 开启一段时间 👻",
+        "Climate: Turn on for": "空调: 开启一段时间",
         "Targets": "目标",
         "Duration": "持续时间",
         "Save": "保存",
@@ -293,7 +293,7 @@
       "source": "0afed51143398505",
       "glossary": {
         "Add action": "添加动作",
-        "Climate: Turn off for 👻": "空调: 关闭一段时间 👻",
+        "Climate: Turn off for": "空调: 关闭一段时间",
         "Targets": "目标",
         "Duration": "持续时间",
         "Save": "保存",
@@ -335,8 +335,8 @@
       "source": "4bf34660e2031292",
       "glossary": {
         "Add action": "添加动作",
-        "Climate: Next preset mode 👻": "空调: 下一个预设模式 👻",
-        "Climate: Previous preset mode 👻": "空调: 上一个预设模式 👻",
+        "Climate: Next preset mode": "空调: 下一个预设模式",
+        "Climate: Previous preset mode": "空调: 上一个预设模式",
         "Targets": "目标",
         "Cycle": "循环",
         "Options": "选项",
@@ -381,8 +381,8 @@
       "glossary": {
         "Options": "选项",
         "Add action": "添加动作",
-        "Climate: Next HVAC mode 👻": "空调: 下一个 HVAC 模式 👻",
-        "Climate: Previous HVAC mode 👻": "空调: 上一个 HVAC 模式 👻",
+        "Climate: Next HVAC mode": "空调: 下一个 HVAC 模式",
+        "Climate: Previous HVAC mode": "空调: 上一个 HVAC 模式",
         "Targets": "目标",
         "Cycle": "循环",
         "Save": "保存",
@@ -421,8 +421,8 @@
       "source": "9b912fb625f8f635",
       "glossary": {
         "Add action": "添加动作",
-        "Climate: Next fan mode 👻": "空调: 下一个风扇模式 👻",
-        "Climate: Previous fan mode 👻": "空调: 上一个风扇模式 👻",
+        "Climate: Next fan mode": "空调: 下一个风扇模式",
+        "Climate: Previous fan mode": "空调: 上一个风扇模式",
         "Targets": "目标",
         "Cycle": "循环",
         "Options": "选项",
@@ -466,8 +466,8 @@
       "source": "3a894c342a8cb2bc",
       "glossary": {
         "Add action": "添加动作",
-        "Climate: Next swing mode 👻": "空调: 下一个摆风模式 👻",
-        "Climate: Previous swing mode 👻": "空调: 上一个摆风模式 👻",
+        "Climate: Next swing mode": "空调: 下一个摆风模式",
+        "Climate: Previous swing mode": "空调: 上一个摆风模式",
         "Targets": "目标",
         "Cycle": "循环",
         "Options": "选项",
@@ -512,8 +512,8 @@
       "source": "13ca4031260fcbfe",
       "glossary": {
         "Add action": "添加动作",
-        "Climate: Next horizontal swing mode 👻": "空调: 下一个水平摆风模式 👻",
-        "Climate: Previous horizontal swing mode 👻": "空调: 上一个水平摆风模式 👻",
+        "Climate: Next horizontal swing mode": "空调: 下一个水平摆风模式",
+        "Climate: Previous horizontal swing mode": "空调: 上一个水平摆风模式",
         "Targets": "目标",
         "Cycle": "循环",
         "Options": "选项",

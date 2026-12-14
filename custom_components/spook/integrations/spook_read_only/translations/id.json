@@ -10,7 +10,7 @@
                     "entity_id": "Kunci, penutup, katup, sakelar, lampu, atau sejenisnya yang ingin ditampilkan. Salinannya mengikutinya, dan tidak bisa mengendalikannya."
                 },
                 "description": "Pembantu ini menampilkan status kunci, pintu garasi, atau sakelar, tanpa kuasa untuk mengubahnya. Taruh salinannya di dasbor, atau paparkan ke asisten suara, dan yang asli tetap di luar jangkauan.",
-                "title": "Salinan hanya baca 👻"
+                "title": "Salinan hanya baca"
             }
         }
     },
@@ -23,9 +23,9 @@
                 "data_description": {
                     "entity_id": "Kunci, penutup, katup, sakelar, lampu, atau sejenisnya yang ingin ditampilkan. Salinannya mengikutinya, dan tidak bisa mengendalikannya."
                 },
-                "title": "Salinan hanya baca 👻"
+                "title": "Salinan hanya baca"
             }
         }
     },
-    "title": "Salinan hanya baca 👻"
+    "title": "Salinan hanya baca"
 }

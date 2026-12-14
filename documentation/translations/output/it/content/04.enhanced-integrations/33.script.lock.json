@@ -65,7 +65,7 @@
       "source": "c4367716fd405a05",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Script: Run in 👻": "Script: Esegui tra 👻",
+        "Script: Run in": "Script: Esegui tra",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Variables": "Variabili",
@@ -113,7 +113,7 @@
       "source": "cd2bbd51419136f8",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Script: Run at 👻": "Script: Esegui alle 👻",
+        "Script: Run at": "Script: Esegui alle",
         "Targets": "Destinatari",
         "At": "Alle",
         "Save": "Salva",
@@ -155,7 +155,7 @@
       "source": "726e82aeaa7f026a",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Script: Cancel scheduled run 👻": "Script: Annulla l'esecuzione pianificata 👻",
+        "Script: Cancel scheduled run": "Script: Annulla l'esecuzione pianificata",
         "Targets": "Destinatari",
         "Save": "Salva",
         "action": "azione",
@@ -185,7 +185,7 @@
       "source": "e6a05f5f7c760964",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Script: List scheduled runs 👻": "Script: Elenca le esecuzioni pianificate 👻",
+        "Script: List scheduled runs": "Script: Elenca le esecuzioni pianificate",
         "Response variable": "Variabile di risposta",
         "Save": "Salva",
         "action": "azione",
@@ -215,7 +215,7 @@
       "source": "868674630c4e397e",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Script: Get traces 👻": "Script: Ottieni le tracce 👻",
+        "Script: Get traces": "Script: Ottieni le tracce",
         "Targets": "Destinatari",
         "Response variable": "Variabile di risposta",
         "Save": "Salva",

@@ -69,7 +69,7 @@ fi
 
 {
   echo
-  echo "👻 This changes machine-translated files, and nothing they are made from:"
+  echo "This changes machine-translated files, and nothing they are made from:"
   echo
 
   for path in "${changed_output[@]}"; do

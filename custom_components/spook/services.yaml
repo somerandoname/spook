@@ -1,17 +1,17 @@
 boo:
-  name: Boo! 👻
+  name: Boo!
   description: >-
     Always fails, on purpose. For trying out what your automation does when a
     step goes wrong.
 
 random_fail:
-  name: Random fail 👻
+  name: Random fail
   description: >-
     Fails at random. For trying out what your automation does when a step goes
     wrong.
 
 blueprint_import:
-  name: Import blueprint 👻
+  name: Import blueprint
   description: >-
     Imports a blueprint from a URL, like a GitHub link or a forum post, and
     saves it with your blueprints. Responds with where it was saved.
@@ -24,7 +24,7 @@ blueprint_import:
         text:
 
 automation_snooze:
-  name: Snooze 👻
+  name: Snooze
   description: >-
     Turns an automation off for a while, and turns it back on when the time is
     up. It survives a restart of Home Assistant, so a snooze does not quietly
@@ -42,7 +42,7 @@ automation_snooze:
         duration:
 
 automation_turn_on_for:
-  name: Turn on for 👻
+  name: Turn on for
   description: >-
     Turns an automation on for a while, and turns it back off when the time is
     up. It survives a restart of Home Assistant, so "just for tonight" does not
@@ -60,7 +60,7 @@ automation_turn_on_for:
         duration:
 
 automation_run:
-  name: Run 👻
+  name: Run
   description: >-
     Runs an automation as if one of its own triggers fired, so `trigger.id`
     and the rest of the trigger variable are there for its conditions and
@@ -102,7 +102,7 @@ automation_run:
         boolean:
 
 automation_get_traces:
-  name: Get traces 👻
+  name: Get traces
   description: >-
     Returns a summary of the last runs of an automation: when, the trigger
     that started it, how it ended, the error if any, and the last step
@@ -129,7 +129,7 @@ automation_get_traces:
         boolean:
 
 light_set_brightness:
-  name: Set brightness 👻
+  name: Set brightness
   description: >-
     Sets the brightness of lights that are already on, and leaves the ones
     that are off alone. Groups are adjusted light by light rather than by
@@ -160,7 +160,7 @@ light_set_brightness:
           unit_of_measurement: seconds
 
 light_increase_brightness:
-  name: Increase brightness 👻
+  name: Increase brightness
   description: >-
     Turns up the lights that are already on, and leaves the ones that are off
     alone. Each light steps from its own level, so a group keeps its shape
@@ -191,7 +191,7 @@ light_increase_brightness:
           unit_of_measurement: seconds
 
 light_decrease_brightness:
-  name: Decrease brightness 👻
+  name: Decrease brightness
   description: >-
     Turns down the lights that are already on, stopping at the dimmest they go
     rather than switching them off. Each light steps from its own level.
@@ -221,7 +221,7 @@ light_decrease_brightness:
           unit_of_measurement: seconds
 
 light_set_color:
-  name: Set color 👻
+  name: Set color
   description: >-
     Sets the color of lights that are already on, and leaves alone the ones
     that are off or cannot do color.
@@ -247,7 +247,7 @@ light_set_color:
           unit_of_measurement: seconds
 
 light_set_color_temperature:
-  name: Set color temperature 👻
+  name: Set color temperature
   description: >-
     Sets the color temperature of lights that are already on, each within the
     range it can actually reach.
@@ -277,7 +277,7 @@ light_set_color_temperature:
           unit_of_measurement: seconds
 
 light_increase_color_temperature:
-  name: Increase color temperature 👻
+  name: Increase color temperature
   description: >-
     Makes the white of the lights that are already on a step cooler, each
     from its own color temperature and within its own range.
@@ -308,7 +308,7 @@ light_increase_color_temperature:
           unit_of_measurement: seconds
 
 light_decrease_color_temperature:
-  name: Decrease color temperature 👻
+  name: Decrease color temperature
   description: >-
     Makes the white of the lights that are already on a step warmer, each
     from its own color temperature and within its own range.
@@ -339,7 +339,7 @@ light_decrease_color_temperature:
           unit_of_measurement: seconds
 
 light_set_effect:
-  name: Set effect 👻
+  name: Set effect
   description: >-
     Sets an effect on the lights that are already on and actually have it.
     Effect names differ per manufacturer, so a room is usually a mix.
@@ -356,7 +356,7 @@ light_set_effect:
         text:
 
 light_next_effect:
-  name: Next effect 👻
+  name: Next effect
   description: >-
     Steps the lights that are already on to their next effect, round to the first after the last.
   target:
@@ -376,7 +376,7 @@ light_next_effect:
           multiple: true
 
 light_previous_effect:
-  name: Previous effect 👻
+  name: Previous effect
   description: >-
     Steps the lights that are already on back to their previous effect, round to the last before the first.
   target:
@@ -396,7 +396,7 @@ light_previous_effect:
           multiple: true
 
 light_turn_on_for:
-  name: Turn on for 👻
+  name: Turn on for
   description: >-
     Turns lights on for a while, and turns them back off when the time is
     up. It survives a restart of Home Assistant, so "fifteen minutes" does not
@@ -414,7 +414,7 @@ light_turn_on_for:
         duration:
 
 light_turn_off_for:
-  name: Turn off for 👻
+  name: Turn off for
   description: >-
     Turns lights off for a while, and turns them back on when the time is
     up. It survives a restart of Home Assistant, so "half an hour" does not
@@ -432,7 +432,7 @@ light_turn_off_for:
         duration:
 
 light_fade:
-  name: Fade 👻
+  name: Fade
   description: >-
     Fades lights from where they are to a brightness or color temperature,
     in steps, over minutes or hours. Somebody else changing a light stops its
@@ -478,7 +478,7 @@ light_fade:
           unit_of_measurement: seconds
 
 light_stop_fade:
-  name: Stop fade 👻
+  name: Stop fade
   description: >-
     Stops the fades running on lights, leaving each where it is.
   target:
@@ -486,7 +486,7 @@ light_stop_fade:
       domain: light
 
 calendar_find_events:
-  name: Find events 👻
+  name: Find events
   description: >-
     Finds events in calendars, by text in their title, description or place,
     and hands them back with the uid that update event and delete event take.
@@ -515,7 +515,7 @@ calendar_find_events:
         duration:
 
 calendar_delete_event:
-  name: Delete event 👻
+  name: Delete event
   description: >-
     Deletes events from a calendar, found by their title or uid in a stretch
     of time.
@@ -559,7 +559,7 @@ calendar_delete_event:
         boolean:
 
 calendar_update_event:
-  name: Update event 👻
+  name: Update event
   description: >-
     Changes events in a calendar, found by their title or uid in a stretch of
     time.
@@ -625,7 +625,7 @@ calendar_update_event:
           allow_negative: true
 
 climate_increase_temperature:
-  name: Increase temperature 👻
+  name: Increase temperature
   description: >-
     Turns a thermostat's setpoint up a step, both setpoints for one that heats and cools.
   target:
@@ -646,7 +646,7 @@ climate_increase_temperature:
           mode: box
 
 climate_decrease_temperature:
-  name: Decrease temperature 👻
+  name: Decrease temperature
   description: >-
     Turns a thermostat's setpoint down a step, both setpoints for one that heats and cools.
   target:
@@ -667,7 +667,7 @@ climate_decrease_temperature:
           mode: box
 
 climate_increase_humidity:
-  name: Increase humidity 👻
+  name: Increase humidity
   description: >-
     Turns a thermostat's target humidity up a step.
   target:
@@ -688,7 +688,7 @@ climate_increase_humidity:
           mode: box
 
 climate_decrease_humidity:
-  name: Decrease humidity 👻
+  name: Decrease humidity
   description: >-
     Turns a thermostat's target humidity down a step.
   target:
@@ -709,7 +709,7 @@ climate_decrease_humidity:
           mode: box
 
 climate_set_hvac_mode_for:
-  name: Set HVAC mode for 👻
+  name: Set HVAC mode for
   description: >-
     Puts thermostats in a mode for a while, and back in the mode each had
     when the time is up. It survives a restart of Home Assistant, so "heat for
@@ -737,7 +737,7 @@ climate_set_hvac_mode_for:
         duration:
 
 climate_turn_on_for:
-  name: Turn on for 👻
+  name: Turn on for
   description: >-
     Turns thermostats on for a while, and turns them back off when the time is
     up. It survives a restart of Home Assistant, so "an hour" does not
@@ -755,7 +755,7 @@ climate_turn_on_for:
         duration:
 
 climate_turn_off_for:
-  name: Turn off for 👻
+  name: Turn off for
   description: >-
     Turns thermostats off for a while, and back in the mode each had when the
     time is up. It survives a restart of Home Assistant, so "half an hour"
@@ -773,7 +773,7 @@ climate_turn_off_for:
         duration:
 
 climate_next_hvac_mode:
-  name: Next HVAC mode 👻
+  name: Next HVAC mode
   description: >-
     Steps a thermostat on to its next HVAC mode, round to the first after the last.
   target:
@@ -793,7 +793,7 @@ climate_next_hvac_mode:
           multiple: true
 
 climate_previous_hvac_mode:
-  name: Previous HVAC mode 👻
+  name: Previous HVAC mode
   description: >-
     Steps a thermostat back to its previous HVAC mode, round to the last before the first.
   target:
@@ -813,7 +813,7 @@ climate_previous_hvac_mode:
           multiple: true
 
 climate_next_preset_mode:
-  name: Next preset mode 👻
+  name: Next preset mode
   description: >-
     Steps a thermostat on to its next preset mode, round to the first after the last.
   target:
@@ -835,7 +835,7 @@ climate_next_preset_mode:
           multiple: true
 
 climate_previous_preset_mode:
-  name: Previous preset mode 👻
+  name: Previous preset mode
   description: >-
     Steps a thermostat back to its previous preset mode, round to the last before the first.
   target:
@@ -857,7 +857,7 @@ climate_previous_preset_mode:
           multiple: true
 
 climate_next_fan_mode:
-  name: Next fan mode 👻
+  name: Next fan mode
   description: >-
     Steps a thermostat on to its next fan mode, round to the first after the last.
   target:
@@ -879,7 +879,7 @@ climate_next_fan_mode:
           multiple: true
 
 climate_previous_fan_mode:
-  name: Previous fan mode 👻
+  name: Previous fan mode
   description: >-
     Steps a thermostat back to its previous fan mode, round to the last before the first.
   target:
@@ -901,7 +901,7 @@ climate_previous_fan_mode:
           multiple: true
 
 climate_next_swing_mode:
-  name: Next swing mode 👻
+  name: Next swing mode
   description: >-
     Steps a thermostat on to its next swing mode, round to the first after the last.
   target:
@@ -923,7 +923,7 @@ climate_next_swing_mode:
           multiple: true
 
 climate_previous_swing_mode:
-  name: Previous swing mode 👻
+  name: Previous swing mode
   description: >-
     Steps a thermostat back to its previous swing mode, round to the last before the first.
   target:
@@ -945,7 +945,7 @@ climate_previous_swing_mode:
           multiple: true
 
 climate_next_swing_horizontal_mode:
-  name: Next horizontal swing mode 👻
+  name: Next horizontal swing mode
   description: >-
     Steps a thermostat on to its next horizontal swing mode, round to the first after the last.
   target:
@@ -967,7 +967,7 @@ climate_next_swing_horizontal_mode:
           multiple: true
 
 climate_previous_swing_horizontal_mode:
-  name: Previous horizontal swing mode 👻
+  name: Previous horizontal swing mode
   description: >-
     Steps a thermostat back to its previous horizontal swing mode, round to the last before the first.
   target:
@@ -989,7 +989,7 @@ climate_previous_swing_horizontal_mode:
           multiple: true
 
 fan_next_preset_mode:
-  name: Next preset mode 👻
+  name: Next preset mode
   description: >-
     Steps a fan on to its next preset mode, round to the first after the last.
   target:
@@ -1011,7 +1011,7 @@ fan_next_preset_mode:
           multiple: true
 
 fan_previous_preset_mode:
-  name: Previous preset mode 👻
+  name: Previous preset mode
   description: >-
     Steps a fan back to its previous preset mode, round to the last before the first.
   target:
@@ -1033,7 +1033,7 @@ fan_previous_preset_mode:
           multiple: true
 
 humidifier_next_mode:
-  name: Next mode 👻
+  name: Next mode
   description: >-
     Steps a humidifier on to its next mode, round to the first after the last.
   target:
@@ -1055,7 +1055,7 @@ humidifier_next_mode:
           multiple: true
 
 humidifier_previous_mode:
-  name: Previous mode 👻
+  name: Previous mode
   description: >-
     Steps a humidifier back to its previous mode, round to the last before the first.
   target:
@@ -1077,7 +1077,7 @@ humidifier_previous_mode:
           multiple: true
 
 water_heater_next_operation_mode:
-  name: Next operation mode 👻
+  name: Next operation mode
   description: >-
     Steps a water heater on to its next operation mode, round to the first after the last.
   target:
@@ -1099,7 +1099,7 @@ water_heater_next_operation_mode:
           multiple: true
 
 water_heater_previous_operation_mode:
-  name: Previous operation mode 👻
+  name: Previous operation mode
   description: >-
     Steps a water heater back to its previous operation mode, round to the last before the first.
   target:
@@ -1121,7 +1121,7 @@ water_heater_previous_operation_mode:
           multiple: true
 
 vacuum_next_fan_speed:
-  name: Next fan speed 👻
+  name: Next fan speed
   description: >-
     Steps a vacuum on to its next fan speed, round to the first after the last.
   target:
@@ -1143,7 +1143,7 @@ vacuum_next_fan_speed:
           multiple: true
 
 vacuum_previous_fan_speed:
-  name: Previous fan speed 👻
+  name: Previous fan speed
   description: >-
     Steps a vacuum back to its previous fan speed, round to the last before the first.
   target:
@@ -1165,7 +1165,7 @@ vacuum_previous_fan_speed:
           multiple: true
 
 vacuum_get_segments:
-  name: Get segments 👻
+  name: Get segments
   description: >-
     Gets the rooms a vacuum can clean, as its own map has them, with the areas
     each one is set up to stand for.
@@ -1176,7 +1176,7 @@ vacuum_get_segments:
         - vacuum.VacuumEntityFeature.CLEAN_AREA
 
 homeassistant_create_area:
-  name: Create an area 👻
+  name: Create an area
   description: Creates a new area, to put devices and entities in.
   fields:
     name:
@@ -1201,7 +1201,7 @@ homeassistant_create_area:
         object:
 
 homeassistant_update_area:
-  name: Update an area 👻
+  name: Update an area
   description: >-
     Changes an existing area. Anything you leave out keeps the value it already
     has. Aliases and labels replace the ones the area has. Set the floor, icon,
@@ -1276,7 +1276,7 @@ homeassistant_update_area:
             device_class: humidity
 
 homeassistant_add_alias_to_area:
-  name: Add an alias to an area 👻
+  name: Add an alias to an area
   description: >-
     Adds an alias to an area.
   fields:
@@ -1294,7 +1294,7 @@ homeassistant_add_alias_to_area:
         object:
 
 homeassistant_remove_alias_from_area:
-  name: Remove an alias from an area 👻
+  name: Remove an alias from an area
   description: >-
     Removes an alias from an area.
   fields:
@@ -1312,7 +1312,7 @@ homeassistant_remove_alias_from_area:
         object:
 
 homeassistant_set_area_aliases:
-  name: Sets aliases for an area 👻
+  name: Sets aliases for an area
   description: >-
     Sets aliases for an area. Overwrites and removes any existing aliases,
     fully replacing them with the new ones.
@@ -1331,7 +1331,7 @@ homeassistant_set_area_aliases:
         object:
 
 homeassistant_add_device_to_area:
-  name: Add a device to an area 👻
+  name: Add a device to an area
   description: >-
     Moves a device into an area. A device is in one area at most, so it leaves
     the area it was in.
@@ -1351,7 +1351,7 @@ homeassistant_add_device_to_area:
           multiple: true
 
 homeassistant_remove_device_from_area:
-  name: Remove a device from an area 👻
+  name: Remove a device from an area
   description: >-
     Removes a device from an area. As a device can only be in one area, this
     call doesn't need to specify the area.
@@ -1365,7 +1365,7 @@ homeassistant_remove_device_from_area:
           multiple: true
 
 homeassistant_add_entity_to_area:
-  name: Add an entity to an area 👻
+  name: Add an entity to an area
   description: >-
     Puts an entity in an area of its own, apart from the area of its device. An
     entity is in one area at most, so it leaves the area it was in.
@@ -1385,7 +1385,7 @@ homeassistant_add_entity_to_area:
           multiple: true
 
 homeassistant_remove_entity_from_area:
-  name: Remove an entity from an area 👻
+  name: Remove an entity from an area
   description: >-
     Takes an entity out of its area. An entity is in one area at most, so there
     is no area to give. After this, the entity is in the area of its device
@@ -1400,7 +1400,7 @@ homeassistant_remove_entity_from_area:
           multiple: true
 
 homeassistant_delete_area:
-  name: Delete an area 👻
+  name: Delete an area
   description: Deletes an area. Its devices and entities stay, without an area.
   fields:
     area_id:
@@ -1411,7 +1411,7 @@ homeassistant_delete_area:
         area:
 
 homeassistant_disable_config_entry:
-  name: Disable an integration 👻
+  name: Disable an integration
   description: >-
     Disables integration entries, by entry or every entry of an integration.
   fields:
@@ -1433,7 +1433,7 @@ homeassistant_disable_config_entry:
           multiple: true
 
 homeassistant_enable_config_entry:
-  name: Enable an integration 👻
+  name: Enable an integration
   description: >-
     Enables integration entries, by entry or every entry of an integration.
   fields:
@@ -1455,7 +1455,7 @@ homeassistant_enable_config_entry:
           multiple: true
 
 homeassistant_disable_device:
-  name: Disable a device 👻
+  name: Disable a device
   description: >-
     Disables a device, and its entities with it. Home Assistant keeps it, ready
     to be enabled again.
@@ -1469,7 +1469,7 @@ homeassistant_disable_device:
           multiple: true
 
 homeassistant_enable_device:
-  name: Enable a device 👻
+  name: Enable a device
   description: Enables a disabled device again, with its entities.
   fields:
     device_id:
@@ -1482,7 +1482,7 @@ homeassistant_enable_device:
         text:
 
 homeassistant_update_device:
-  name: Update a device 👻
+  name: Update a device
   description: >-
     Changes an existing device. Anything you leave out keeps the value it
     already has. Labels replace the ones the device has. Set the name or area to
@@ -1531,7 +1531,7 @@ homeassistant_update_device:
               value: user
 
 homeassistant_disable_user:
-  name: Disable a user 👻
+  name: Disable a user
   description: >-
     Disables a user account, preventing them from logging in.
   fields:
@@ -1543,7 +1543,7 @@ homeassistant_disable_user:
         text:
 
 homeassistant_enable_user:
-  name: Enable a user 👻
+  name: Enable a user
   description: >-
     Enables a user account, allowing them to log in.
   fields:
@@ -1555,7 +1555,7 @@ homeassistant_enable_user:
         text:
 
 homeassistant_update_entity_id:
-  name: Update an entity's ID 👻
+  name: Update an entity's ID
   description: >-
     Gives an entity a new entity ID. Automations, scripts and dashboards that
     use the old one are not changed along with it.
@@ -1574,7 +1574,7 @@ homeassistant_update_entity_id:
         text:
 
 homeassistant_disable_entity:
-  name: Disable an entity 👻
+  name: Disable an entity
   description: >-
     Disables an entity (or entities). A disabled entity has no state until it is
     enabled again.
@@ -1588,7 +1588,7 @@ homeassistant_disable_entity:
           multiple: true
 
 homeassistant_enable_entity:
-  name: Enable an entity 👻
+  name: Enable an entity
   description: Enables a disabled entity (or entities) again.
   fields:
     entity_id:
@@ -1600,7 +1600,7 @@ homeassistant_enable_entity:
           multiple: true
 
 homeassistant_expose_entity:
-  name: Expose an entity to assistants 👻
+  name: Expose an entity to assistants
   description: >-
     Exposes an entity (or entities) to voice assistants.
   fields:
@@ -1627,7 +1627,7 @@ homeassistant_expose_entity:
               value: conversation
 
 homeassistant_hide_entity:
-  name: Hide an entity 👻
+  name: Hide an entity
   description: Hides an entity (or entities). It keeps working while hidden.
   fields:
     entity_id:
@@ -1639,7 +1639,7 @@ homeassistant_hide_entity:
           multiple: true
 
 homeassistant_rename_entity:
-  name: Rename an entity 👻
+  name: Rename an entity
   description: >-
     Gives an entity (or entities) a new name. The entity ID stays the same.
   fields:
@@ -1658,7 +1658,7 @@ homeassistant_rename_entity:
         text:
 
 homeassistant_set_entity_icon:
-  name: Set the icon of an entity 👻
+  name: Set the icon of an entity
   description: >-
     Sets the icon of an entity (or entities). Set it to null to go back to the
     icon the integration gives it.
@@ -1678,7 +1678,7 @@ homeassistant_set_entity_icon:
         icon:
 
 homeassistant_set_entity_device_class:
-  name: Set what an entity is shown as 👻
+  name: Set what an entity is shown as
   description: >-
     Sets what binary sensors, covers or switches are shown as, like Show as
     in their settings. Set it to null to go back to what the integration
@@ -1747,7 +1747,7 @@ homeassistant_set_entity_device_class:
             - window
 
 homeassistant_add_alias_to_entity:
-  name: Add an alias to an entity 👻
+  name: Add an alias to an entity
   description: >-
     Adds one or more aliases to an entity (or entities), which voice
     assistants can call it by.
@@ -1768,7 +1768,7 @@ homeassistant_add_alias_to_entity:
           multiple: true
 
 homeassistant_remove_alias_from_entity:
-  name: Remove an alias from an entity 👻
+  name: Remove an alias from an entity
   description: >-
     Removes one or more aliases from an entity (or entities).
   fields:
@@ -1788,7 +1788,7 @@ homeassistant_remove_alias_from_entity:
           multiple: true
 
 homeassistant_set_entity_aliases:
-  name: Set aliases for an entity 👻
+  name: Set aliases for an entity
   description: >-
     Replaces the aliases of an entity (or entities). Whether the entity's own
     name counts as an alias stays as it was.
@@ -1809,7 +1809,7 @@ homeassistant_set_entity_aliases:
           multiple: true
 
 homeassistant_unexpose_entity:
-  name: Stop exposing an entity to assistants 👻
+  name: Stop exposing an entity to assistants
   description: >-
     Stops exposing an entity (or entities) to voice assistants.
   fields:
@@ -1836,7 +1836,7 @@ homeassistant_unexpose_entity:
               value: conversation
 
 homeassistant_unhide_entity:
-  name: Unhide an entity 👻
+  name: Unhide an entity
   description: Shows a hidden entity (or entities) again.
   fields:
     entity_id:
@@ -1848,7 +1848,7 @@ homeassistant_unhide_entity:
           multiple: true
 
 homeassistant_create_floor:
-  name: Create a floor 👻
+  name: Create a floor
   description: Creates a new floor, to put areas on.
   fields:
     name:
@@ -1879,7 +1879,7 @@ homeassistant_create_floor:
         object:
 
 homeassistant_update_floor:
-  name: Update a floor 👻
+  name: Update a floor
   description: >-
     Changes an existing floor. Anything you leave out keeps the value it already
     has. Aliases replace the ones the floor has. Set the icon or level to null
@@ -1922,7 +1922,7 @@ homeassistant_update_floor:
           mode: box
 
 homeassistant_add_alias_to_floor:
-  name: Add an alias to a floor 👻
+  name: Add an alias to a floor
   description: >-
     Adds an alias to a floor.
   fields:
@@ -1940,7 +1940,7 @@ homeassistant_add_alias_to_floor:
         object:
 
 homeassistant_remove_alias_from_floor:
-  name: Remove an alias from a floor 👻
+  name: Remove an alias from a floor
   description: >-
     Removes an alias from a floor.
   fields:
@@ -1958,7 +1958,7 @@ homeassistant_remove_alias_from_floor:
         object:
 
 homeassistant_set_floor_aliases:
-  name: Sets aliases for a floor 👻
+  name: Sets aliases for a floor
   description: >-
     Sets aliases for a floor. Overwrites and removes any existing aliases,
     fully replacing them with the new ones.
@@ -1977,7 +1977,7 @@ homeassistant_set_floor_aliases:
         object:
 
 homeassistant_add_area_to_floor:
-  name: Add an area to a floor 👻
+  name: Add an area to a floor
   description: >-
     Puts an area on a floor. An area is on one floor at most, so it leaves the
     floor it was on.
@@ -1997,7 +1997,7 @@ homeassistant_add_area_to_floor:
           multiple: true
 
 homeassistant_remove_area_from_floor:
-  name: Remove an area from a floor 👻
+  name: Remove an area from a floor
   description: >-
     Removes an area from a floor. As an area can only be on one floor, this
     call doesn't need to specify the floor.
@@ -2011,7 +2011,7 @@ homeassistant_remove_area_from_floor:
           multiple: true
 
 homeassistant_delete_floor:
-  name: Delete a floor 👻
+  name: Delete a floor
   description: Deletes a floor. Its areas stay, without a floor.
   fields:
     floor_id:
@@ -2022,7 +2022,7 @@ homeassistant_delete_floor:
         floor:
 
 homeassistant_create_label:
-  name: Create a label 👻
+  name: Create a label
   description: >-
     Creates a new label, to hand out to areas, devices, entities, automations
     and more.
@@ -2108,7 +2108,7 @@ homeassistant_create_label:
               value: white
 
 homeassistant_update_label:
-  name: Update a label 👻
+  name: Update a label
   description: >-
     Changes an existing label. Anything you leave out keeps the value it already
     has. Set the description, icon or color to null to clear it.
@@ -2200,7 +2200,7 @@ homeassistant_update_label:
               value: white
 
 homeassistant_add_label_to_area:
-  name: Add a label to an area 👻
+  name: Add a label to an area
   description: >-
     Adds a label to an area. If multiple labels or multiple areas are
     provided, all combinations will be added.
@@ -2221,7 +2221,7 @@ homeassistant_add_label_to_area:
           multiple: true
 
 homeassistant_add_label_to_device:
-  name: Add a label to a device 👻
+  name: Add a label to a device
   description: >-
     Adds a label to a device. If multiple labels or multiple devices are
     provided, all combinations will be added.
@@ -2242,7 +2242,7 @@ homeassistant_add_label_to_device:
           multiple: true
 
 homeassistant_add_label_to_entity:
-  name: Add a label to an entity 👻
+  name: Add a label to an entity
   description: >-
     Adds a label to an entity. If multiple labels or multiple entities are
     provided, all combinations will be added.
@@ -2263,7 +2263,7 @@ homeassistant_add_label_to_entity:
           multiple: true
 
 homeassistant_remove_label_from_area:
-  name: Remove a label from an area 👻
+  name: Remove a label from an area
   description: >-
     Removes a label from an area. If multiple labels or multiple areas are
     provided, all combinations will be removed.
@@ -2284,7 +2284,7 @@ homeassistant_remove_label_from_area:
           multiple: true
 
 homeassistant_remove_label_from_device:
-  name: Remove a label from a device 👻
+  name: Remove a label from a device
   description: >-
     Removes a label from a device. If multiple labels or multiple devices are
     provided, all combinations will be removed.
@@ -2305,7 +2305,7 @@ homeassistant_remove_label_from_device:
           multiple: true
 
 homeassistant_remove_label_from_entity:
-  name: Remove a label from an entity 👻
+  name: Remove a label from an entity
   description: >-
     Removes a label from an entity. If multiple labels or multiple entities are
     provided, all combinations will be removed.
@@ -2326,7 +2326,7 @@ homeassistant_remove_label_from_entity:
           multiple: true
 
 homeassistant_create_category:
-  name: Create a category 👻
+  name: Create a category
   description: >-
     Creates a new category for automations, scripts, scenes or helpers. Returns
     the ID of the new category.
@@ -2361,7 +2361,7 @@ homeassistant_create_category:
           placeholder: mdi:shape
 
 homeassistant_update_category:
-  name: Update a category 👻
+  name: Update a category
   description: >-
     Changes an existing category. Anything you leave out keeps the value it
     already has. Set the icon to null to clear it.
@@ -2402,7 +2402,7 @@ homeassistant_update_category:
           placeholder: mdi:shape
 
 homeassistant_delete_category:
-  name: Delete a category 👻
+  name: Delete a category
   description: >-
     Deletes a category. Everything that was in it is left without a category.
   fields:
@@ -2429,7 +2429,7 @@ homeassistant_delete_category:
         text:
 
 homeassistant_add_category_to_entity:
-  name: Add a category to an entity 👻
+  name: Add a category to an entity
   description: >-
     Puts an automation, script, scene, or helper in a category. It replaces the
     category it was in before, since each can only be in one.
@@ -2449,7 +2449,7 @@ homeassistant_add_category_to_entity:
           multiple: true
 
 homeassistant_remove_category_from_entity:
-  name: Remove a category from an entity 👻
+  name: Remove a category from an entity
   description: >-
     Takes an automation, script, scene, or helper out of a category. Anything in
     a different category is left alone.
@@ -2469,7 +2469,7 @@ homeassistant_remove_category_from_entity:
           multiple: true
 
 homeassistant_delete_label:
-  name: Delete a label 👻
+  name: Delete a label
   description: Deletes a label, and takes it off everything that had it.
   fields:
     label_id:
@@ -2480,7 +2480,7 @@ homeassistant_delete_label:
         label:
 
 homeassistant_ignore_all_discovered:
-  name: Ignore all currently discovered devices 👻
+  name: Ignore all currently discovered devices
   description: >-
     Ignore all currently discovered devices that are shown on the integrations
     dashboard. This will not ignore devices that are discovered after this.
@@ -2495,7 +2495,7 @@ homeassistant_ignore_all_discovered:
         text:
 
 homeassistant_disable_polling:
-  name: Disable polling for updates 👻
+  name: Disable polling for updates
   description: >-
     Disables polling for updates for an integration entry.
   fields:
@@ -2507,7 +2507,7 @@ homeassistant_disable_polling:
         config_entry:
 
 homeassistant_enable_polling:
-  name: Enable polling for updates 👻
+  name: Enable polling for updates
   description: >-
     Enables polling for updates for an integration entry.
   fields:
@@ -2519,7 +2519,7 @@ homeassistant_enable_polling:
         config_entry:
 
 homeassistant_delete_all_orphaned_entities:
-  name: Delete all orphaned entities 👻
+  name: Delete all orphaned entities
   description: >-
     Deletes every entity that no integration provides anymore. Careful: an
     integration that did not start leaves its entities looking the same, and
@@ -2527,20 +2527,20 @@ homeassistant_delete_all_orphaned_entities:
     first.
 
 homeassistant_list_orphaned_database_entities:
-  name: List all orphaned database entities 👻
+  name: List all orphaned database entities
   description: >-
     Lists the entity IDs the database keeps history for that no longer exist in
     Home Assistant.
 
 homeassistant_list_devices_and_entities:
-  name: List devices and entities 👻
+  name: List devices and entities
   description: >-
     Lists every device and every entity, with its name, area, floor,
     integration, labels and whether it is disabled. Entities come with their
     state.
 
 homeassistant_search_entities:
-  name: Search entities 👻
+  name: Search entities
   description: >-
     Lists the entities that match everything you search by, like every
     battery sensor in the attic. Hidden, config and diagnostic entities
@@ -2604,7 +2604,7 @@ homeassistant_search_entities:
           multiple: true
 
 homeassistant_restart:
-  name: Restart 👻
+  name: Restart
   description: Restarts Home Assistant.
   fields:
     safe_mode:
@@ -2627,7 +2627,7 @@ homeassistant_restart:
         boolean:
 
 homeassistant_turn_on_for:
-  name: Turn on for 👻
+  name: Turn on for
   description: >-
     Turns on lights, switches, fans and anything else that is on or off,
     for a while, and turns them back off when the time is up. It survives a
@@ -2643,7 +2643,7 @@ homeassistant_turn_on_for:
         duration:
 
 homeassistant_turn_off_for:
-  name: Turn off for 👻
+  name: Turn off for
   description: >-
     Turns off lights, switches, fans and anything else that is on or off,
     for a while, and turns them back on when the time is up. It survives a
@@ -2659,7 +2659,7 @@ homeassistant_turn_off_for:
         duration:
 
 homeassistant_set_time_zone:
-  name: Set time zone 👻
+  name: Set time zone
   description: >-
     Changes the time zone of Home Assistant, the same as changing it in the
     settings. For a home that moves, like a camper or a boat.
@@ -2675,7 +2675,7 @@ homeassistant_set_time_zone:
         text:
 
 homeassistant_list_config_entries:
-  name: List integrations 👻
+  name: List integrations
   description: >-
     Lists the integration entries, the ones on the integrations dashboard,
     with their state, like loaded or waiting to retry. Never their passwords,
@@ -2708,7 +2708,7 @@ homeassistant_list_config_entries:
             - unload_in_progress
 
 homeassistant_update_config_entry:
-  name: Update an integration 👻
+  name: Update an integration
   description: >-
     Renames an integration entry, or changes whether the new entities it
     finds are added as disabled. Only what you fill in changes.
@@ -2736,7 +2736,7 @@ homeassistant_update_config_entry:
         boolean:
 
 homeassistant_get_entity_registry_entry:
-  name: Get an entity's settings 👻
+  name: Get an entity's settings
   description: >-
     Gets the registry entry of an entity: its unique ID, integration,
     device, area, labels, and the name and icon set for it. Disabled
@@ -2750,7 +2750,7 @@ homeassistant_get_entity_registry_entry:
         entity:
 
 homeassistant_list_users:
-  name: List users 👻
+  name: List users
   description: >-
     Lists the users who can log in to Home Assistant, by name: whether they
     are an administrator, active, or can only log in from the home network.
@@ -2766,7 +2766,7 @@ homeassistant_list_users:
         boolean:
 
 homeassistant_list_sessions:
-  name: List sessions 👻
+  name: List sessions
   description: >-
     Lists where every user is signed in: their sessions in browsers and
     apps, and their long-lived access tokens, with when and from where each
@@ -2782,7 +2782,7 @@ homeassistant_list_sessions:
           multiple: true
 
 homeassistant_sign_out_session:
-  name: Sign out a session 👻
+  name: Sign out a session
   description: >-
     Signs out a session, or removes a long-lived access token, by the ID
     List sessions gives.
@@ -2797,7 +2797,7 @@ homeassistant_sign_out_session:
           multiple: true
 
 homeassistant_sign_out_user:
-  name: Sign out a user 👻
+  name: Sign out a user
   description: >-
     Signs a user out everywhere: every browser and app they are signed in
     on.
@@ -2821,7 +2821,7 @@ homeassistant_sign_out_user:
         boolean:
 
 homeassistant_update_user:
-  name: Update a user 👻
+  name: Update a user
   description: >-
     Changes what the users dialog changes: a user's name, whether they are
     an administrator, and whether they can only sign in from the home
@@ -2858,7 +2858,7 @@ homeassistant_update_user:
         boolean:
 
 homeassistant_set_user_language:
-  name: Set a user's language 👻
+  name: Set a user's language
   description: >-
     Sets the language a user sees Home Assistant in, the one they pick on
     their profile. A dashboard they have open switches right away.
@@ -2881,13 +2881,13 @@ homeassistant_set_user_language:
           native_name: true
 
 http_list_bans:
-  name: List IP bans 👻
+  name: List IP bans
   description: >-
     Lists the IP addresses Home Assistant has banned after too many failed
     logins, with when each was banned. Oldest ban first.
 
 http_unban_ip:
-  name: Unban IP address 👻
+  name: Unban IP address
   description: >-
     Lifts the ban on IP addresses Home Assistant banned after too many failed
     logins. Right away, without a restart, and it stays lifted after one.
@@ -2904,14 +2904,14 @@ http_unban_ip:
           multiple: true
 
 backup_list:
-  name: List backups 👻
+  name: List backups
   description: >-
     Lists every backup, newest first, the way the backup page shows them:
     where each is stored, whether it is encrypted, whether it was made
     automatically, and what it holds.
 
 backup_delete:
-  name: Delete backups 👻
+  name: Delete backups
   description: >-
     Deletes backups from every location they are stored in, like the delete
     on the backup page. A backup that does not exist is skipped.
@@ -2928,7 +2928,7 @@ backup_delete:
           multiple: true
 
 backup_purge:
-  name: Purge backups 👻
+  name: Purge backups
   description: >-
     Deletes old backups by a rule: keep a number of the newest, delete the
     ones older than a while, or both. Give Keep, Older than, or both. Unlike
@@ -2971,7 +2971,7 @@ backup_purge:
         boolean:
 
 backup_create_manual:
-  name: Create manual backup 👻
+  name: Create manual backup
   description: >-
     Makes a backup with what you choose in it and where it goes, what the
     backup page calls a manual backup. Waits until the backup is done.
@@ -3044,7 +3044,7 @@ backup_create_manual:
         boolean:
 
 update_install_all:
-  name: Install all updates 👻
+  name: Install all updates
   description: >-
     Installs every update in the target that has one, one at a time. What is
     up to date, skipped, busy or cannot be installed is left alone, and one
@@ -3064,7 +3064,7 @@ update_install_all:
         boolean:
 
 update_get_release_notes:
-  name: Get release notes 👻
+  name: Get release notes
   description: >-
     Gets the release notes of updates, the ones the update dialog shows,
     with the installed and latest version, the summary and the link.
@@ -3073,7 +3073,7 @@ update_get_release_notes:
       domain: update
 
 media_source_list_media:
-  name: List media 👻
+  name: List media
   description: >-
     Lists the media files in a folder of My media, the local media of Home
     Assistant, oldest first: with their size, when they last changed, and
@@ -3103,7 +3103,7 @@ media_source_list_media:
           enable_day: true
 
 media_source_delete_media:
-  name: Delete media 👻
+  name: Delete media
   description: >-
     Deletes files from My media, the local media of Home Assistant, like
     the delete in the media browser. A file that is not there is skipped.
@@ -3120,7 +3120,7 @@ media_source_delete_media:
           multiple: true
 
 file_list:
-  name: List files 👻
+  name: List files
   description: >-
     Lists the files in a folder Home Assistant is allowed to use, oldest
     first: with their path, their size, and when they last changed.
@@ -3158,7 +3158,7 @@ file_list:
           enable_day: true
 
 file_delete:
-  name: Delete files 👻
+  name: Delete files
   description: >-
     Deletes files from a folder Home Assistant is allowed to use. Never a
     folder. A file that is not there is skipped.
@@ -3175,7 +3175,7 @@ file_delete:
           multiple: true
 
 energy_add_device:
-  name: Add an individual device 👻
+  name: Add an individual device
   description: >-
     Puts devices on the energy dashboard, under Individual electrical devices,
     the same as adding one in the energy settings. Everything else on it stays
@@ -3233,7 +3233,7 @@ energy_add_device:
               device_class: energy
 
 energy_remove_device:
-  name: Remove an individual device 👻
+  name: Remove an individual device
   description: >-
     Takes devices off the energy dashboard, from Individual electrical
     devices, the same as deleting one in the energy settings. Their statistics
@@ -3255,7 +3255,7 @@ energy_remove_device:
               device_class: energy
 
 frontend_update_panel:
-  name: Update panel 👻
+  name: Update panel
   description: >-
     Changes a panel of the sidebar for everybody: its name, its icon, whether
     it shows in the sidebar, and whether only administrators have it in their
@@ -3310,7 +3310,7 @@ frontend_update_panel:
         boolean:
 
 lovelace_get_config:
-  name: Get configuration 👻
+  name: Get configuration
   description: >-
     Hands back the configuration of a dashboard, the same as its raw
     configuration editor shows it. For a dashboard made in the UI or one read
@@ -3329,7 +3329,7 @@ lovelace_get_config:
         text:
 
 lovelace_save_config:
-  name: Save configuration 👻
+  name: Save configuration
   description: >-
     Replaces the configuration of a dashboard made in the UI, the same as
     saving its raw configuration editor, and hands back the one it replaced,
@@ -3358,7 +3358,7 @@ lovelace_save_config:
         object:
 
 lovelace_create_dashboard:
-  name: Create a dashboard 👻
+  name: Create a dashboard
   description: >-
     Makes a new dashboard, the same as adding one under Settings > Dashboards,
     and hands it back. With a configuration, it holds that right away. Without
@@ -3417,7 +3417,7 @@ lovelace_create_dashboard:
         object:
 
 lovelace_delete_dashboard:
-  name: Delete a dashboard 👻
+  name: Delete a dashboard
   description: >-
     Deletes dashboards made in the UI, the same as deleting one under
     Settings > Dashboards, and hands back what it deleted, configuration and
@@ -3437,7 +3437,7 @@ lovelace_delete_dashboard:
           multiple: true
 
 lovelace_add_resource:
-  name: Add a resource 👻
+  name: Add a resource
   description: >-
     Adds files to the dashboard resources, the same as adding one on the
     Resources page under Settings > Dashboards: the file of a custom card, or a
@@ -3471,7 +3471,7 @@ lovelace_add_resource:
             - css
 
 lovelace_remove_resource:
-  name: Remove a resource 👻
+  name: Remove a resource
   description: >-
     Removes files from the dashboard resources, the same as deleting one on the
     Resources page under Settings > Dashboards. One that is not listed is no
@@ -3488,14 +3488,14 @@ lovelace_remove_resource:
           multiple: true
 
 persistent_notification_list:
-  name: List notifications 👻
+  name: List notifications
   description: >-
     Lists the persistent notifications, oldest first: the ones under
     Notifications in the sidebar, with their ID, title, message and when they
     were created.
 
 logbook_get_events:
-  name: Get logbook entries 👻
+  name: Get logbook entries
   description: >-
     Gets what the logbook shows for entities in a stretch of time, newest
     first, with who or what caused each entry.
@@ -3530,7 +3530,7 @@ logbook_get_events:
           mode: box
 
 logger_set_integration_level:
-  name: Set integration log level 👻
+  name: Set integration log level
   description: >-
     Sets how much an integration logs, like Enable debug logging on its
     integration page does. Set it back to Default to stop.
@@ -3573,7 +3573,7 @@ logger_set_integration_level:
             - permanent
 
 system_log_list:
-  name: List errors and warnings 👻
+  name: List errors and warnings
   description: >-
     Lists the errors and warnings of the logs page, the most recent first,
     with the integration each is about, how often it happened and when.
@@ -3611,7 +3611,7 @@ system_log_list:
           mode: box
 
 recorder_import_statistics:
-  name: Import statistics 👻
+  name: Import statistics
   description: >-
     Imports long-term statistics: the hourly history that statistics graphs and
     the energy dashboard show. For an entity, or for statistics of their own.
@@ -3666,7 +3666,7 @@ recorder_import_statistics:
         object:
 
 scene_snapshot:
-  name: Snapshot 👻
+  name: Snapshot
   description: >-
     Records how entities are right now, their state and attributes, under an
     ID, to put them back later with Restore. Spook stores it, so it survives
@@ -3684,7 +3684,7 @@ scene_snapshot:
         text:
 
 scene_restore:
-  name: Restore 👻
+  name: Restore
   description: >-
     Puts back every entity a snapshot recorded, the way it was. The snapshot
     stays stored, to put back again.
@@ -3708,7 +3708,7 @@ scene_restore:
           unit_of_measurement: seconds
 
 scene_forget:
-  name: Forget 👻
+  name: Forget
   description: >-
     Removes a snapshot stored with Snapshot. The entities in it stay the way
     they are now.
@@ -3722,7 +3722,7 @@ scene_forget:
         text:
 
 script_run_in:
-  name: Run in 👻
+  name: Run in
   description: >-
     Starts a script once, after a while. Spook writes the run down, so it
     survives a restart of Home Assistant. A script that already has a run
@@ -3754,7 +3754,7 @@ script_run_in:
         boolean:
 
 script_run_at:
-  name: Run at 👻
+  name: Run at
   description: >-
     Starts a script once, at a time. Spook writes the run down, so it
     survives a restart of Home Assistant. A script that already has a run
@@ -3788,7 +3788,7 @@ script_run_at:
         boolean:
 
 script_cancel_scheduled_run:
-  name: Cancel scheduled run 👻
+  name: Cancel scheduled run
   description: >-
     Drops the run Run in or Run at scheduled for a script. A script without
     one is left alone.
@@ -3797,14 +3797,14 @@ script_cancel_scheduled_run:
       domain: script
 
 script_list_scheduled_runs:
-  name: List scheduled runs 👻
+  name: List scheduled runs
   description: >-
     Lists the script runs Run in and Run at scheduled: when each starts, the
     variables it hands the script, and the user who scheduled it. First run
     first.
 
 script_get_traces:
-  name: Get traces 👻
+  name: Get traces
   description: >-
     Returns a summary of the last runs of a script: when, how it ended, the
     error if any, and the last step reached. From the traces Home Assistant
@@ -3831,7 +3831,7 @@ script_get_traces:
         boolean:
 
 select_random:
-  name: Select random option 👻
+  name: Select random option
   description: >-
     Select a random option for a select entity.
   target:
@@ -3848,7 +3848,7 @@ select_random:
         object:
 
 input_select_create:
-  name: Create an input select 👻
+  name: Create an input select
   description: >-
     Creates a new input select (dropdown) helper. Returns the entity ID of the
     new input select.
@@ -3892,7 +3892,7 @@ input_select_create:
           placeholder: mdi:form-dropdown
 
 input_select_delete:
-  name: Delete an input select 👻
+  name: Delete an input select
   description: >-
     Deletes input select helpers made in the UI or with the create an input
     select action. Input selects set up in YAML cannot be deleted by Spook.
@@ -3908,7 +3908,7 @@ input_select_delete:
             - domain: input_select
 
 input_select_update:
-  name: Update an input select 👻
+  name: Update an input select
   description: >-
     Changes the settings of input selects made in the UI, the same as editing
     them, and the change stays. What you leave out keeps what it has. The
@@ -3950,7 +3950,7 @@ input_select_update:
           placeholder: mdi:form-dropdown
 
 input_select_add_options:
-  name: Add options 👻
+  name: Add options
   description: >-
     Adds options to input selects made in the UI, at the end, and they stay.
     An option already there is left where it is.
@@ -3968,7 +3968,7 @@ input_select_add_options:
           multiple: true
 
 input_select_remove_options:
-  name: Remove options 👻
+  name: Remove options
   description: >-
     Removes options from input selects made in the UI, and they stay removed.
     An option that is not there is skipped. An input select keeps one option
@@ -3987,7 +3987,7 @@ input_select_remove_options:
           multiple: true
 
 input_select_random:
-  name: Select random option 👻
+  name: Select random option
   description: >-
     Select a random option for an input_select entity.
   target:
@@ -4004,7 +4004,7 @@ input_select_random:
         object:
 
 input_select_reverse:
-  name: Reverse options 👻
+  name: Reverse options
   description: >-
     Reverses the order of the selectable options for an `input_select`
     entity, back to front. This is not persistent and will be undone once
@@ -4014,7 +4014,7 @@ input_select_reverse:
       domain: input_select
 
 input_select_shuffle:
-  name: Shuffle options 👻
+  name: Shuffle options
   description: >-
     Shuffles the list of selectable options for an `input_select` entity.
     This is not persistent and will be undone once reloaded or Home Assistant
@@ -4024,7 +4024,7 @@ input_select_shuffle:
       domain: input_select
 
 input_select_sort:
-  name: Sort options 👻
+  name: Sort options
   description: >-
     Sorts the list of selectable options for an `input_select` entity.
     This is not persistent and will be undone once reloaded or Home Assistant
@@ -4034,7 +4034,7 @@ input_select_sort:
       domain: input_select
 
 number_decrement:
-  name: Decrease value 👻
+  name: Decrease value
   description: >-
     Decrease a number entity value by a certain amount.
   target:
@@ -4051,7 +4051,7 @@ number_decrement:
         number:
 
 number_increment:
-  name: Increase value 👻
+  name: Increase value
   description: >-
     Increase a number entity value by a certain amount.
   target:
@@ -4068,21 +4068,21 @@ number_increment:
         number:
 
 number_max:
-  name: Set maximum value 👻
+  name: Set maximum value
   description: Sets a number entity to its maximum value.
   target:
     entity:
       domain: number
 
 number_min:
-  name: Set minimum value 👻
+  name: Set minimum value
   description: Sets a number entity to its minimum value.
   target:
     entity:
       domain: number
 
 number_set_unit_of_measurement:
-  name: Set unit of measurement 👻
+  name: Set unit of measurement
   description: >-
     Sets the unit one or more numbers are shown in, the way the entity
     settings do. Set it to null to go back to the unit Home Assistant picks.
@@ -4106,7 +4106,7 @@ number_set_unit_of_measurement:
         text:
 
 input_number_decrement:
-  name: Decrease value 👻
+  name: Decrease value
   description: >-
     Decrease an input number entity value by a certain amount.
   target:
@@ -4132,7 +4132,7 @@ input_number_decrement:
         boolean:
 
 input_number_increment:
-  name: Increase value 👻
+  name: Increase value
   description: >-
     Increase an input number entity value by a certain amount.
   target:
@@ -4158,21 +4158,21 @@ input_number_increment:
         boolean:
 
 input_number_max:
-  name: Set maximum value 👻
+  name: Set maximum value
   description: Sets an input number entity to its maximum value.
   target:
     entity:
       domain: input_number
 
 input_number_min:
-  name: Set minimum value 👻
+  name: Set minimum value
   description: Sets an input number entity to its minimum value.
   target:
     entity:
       domain: input_number
 
 input_number_set_range:
-  name: Set range 👻
+  name: Set range
   description: >-
     Changes the minimum, maximum or step of an input number made in the UI,
     the same as editing it. A value outside the new range is moved inside it.
@@ -4210,7 +4210,7 @@ input_number_set_range:
           step: any
 
 counter_decrement:
-  name: Decrement counter 👻
+  name: Decrement counter
   description: >-
     Counts a counter down by its step, or by the amount you give.
   target:
@@ -4227,7 +4227,7 @@ counter_decrement:
           mode: box
 
 counter_increment:
-  name: Increment counter 👻
+  name: Increment counter
   description: >-
     Counts a counter up by its step, or by the amount you give.
   target:
@@ -4244,7 +4244,7 @@ counter_increment:
           mode: box
 
 counter_create:
-  name: Create a counter 👻
+  name: Create a counter
   description: >-
     Creates a new counter helper. Returns the entity ID of the new counter.
   fields:
@@ -4312,7 +4312,7 @@ counter_create:
           placeholder: mdi:counter
 
 counter_delete:
-  name: Delete a counter 👻
+  name: Delete a counter
   description: >-
     Deletes counter helpers made in the UI or with the create a counter action.
     Counters set up in YAML cannot be deleted by Spook.
@@ -4328,7 +4328,7 @@ counter_delete:
             - domain: counter
 
 counter_update:
-  name: Update a counter 👻
+  name: Update a counter
   description: >-
     Changes the settings of counters made in the UI, the same as editing them,
     and the change stays. What you leave out keeps what it has. The entity ID
@@ -4389,7 +4389,7 @@ counter_update:
           placeholder: mdi:counter
 
 input_boolean_create:
-  name: Create an input boolean 👻
+  name: Create an input boolean
   description: >-
     Creates a new input boolean (toggle) helper. Returns the entity ID of the
     new input boolean.
@@ -4426,7 +4426,7 @@ input_boolean_create:
           placeholder: mdi:toggle-switch-outline
 
 input_boolean_delete:
-  name: Delete an input boolean 👻
+  name: Delete an input boolean
   description: >-
     Deletes input boolean helpers made in the UI or with the create an input
     boolean action. Input booleans set up in YAML cannot be deleted by Spook.
@@ -4442,7 +4442,7 @@ input_boolean_delete:
             - domain: input_boolean
 
 input_boolean_update:
-  name: Update an input boolean 👻
+  name: Update an input boolean
   description: >-
     Changes the settings of input booleans made in the UI, the same as editing
     them, and the change stays. What you leave out keeps what it has. The
@@ -4472,7 +4472,7 @@ input_boolean_update:
           placeholder: mdi:toggle-switch-outline
 
 input_boolean_turn_on_for:
-  name: Turn on for 👻
+  name: Turn on for
   description: >-
     Turns input booleans on for a while, and turns them back off when the time is
     up. It survives a restart of Home Assistant, so "fifteen minutes" does not
@@ -4490,7 +4490,7 @@ input_boolean_turn_on_for:
         duration:
 
 input_boolean_turn_off_for:
-  name: Turn off for 👻
+  name: Turn off for
   description: >-
     Turns input booleans off for a while, and turns them back on when the time is
     up. It survives a restart of Home Assistant, so "half an hour" does not
@@ -4508,7 +4508,7 @@ input_boolean_turn_off_for:
         duration:
 
 input_text_create:
-  name: Create an input text 👻
+  name: Create an input text
   description: >-
     Creates a new input text helper. Returns the entity ID of the new input
     text.
@@ -4589,7 +4589,7 @@ input_text_create:
         text:
 
 input_text_delete:
-  name: Delete an input text 👻
+  name: Delete an input text
   description: >-
     Deletes input text helpers made in the UI or with the create an input text
     action. Input texts set up in YAML cannot be deleted by Spook.
@@ -4605,7 +4605,7 @@ input_text_delete:
             - domain: input_text
 
 input_text_update:
-  name: Update an input text 👻
+  name: Update an input text
   description: >-
     Changes the settings of input texts made in the UI, the same as editing
     them, and the change stays. What you leave out keeps what it has. The
@@ -4676,7 +4676,7 @@ input_text_update:
         text:
 
 input_button_create:
-  name: Create an input button 👻
+  name: Create an input button
   description: >-
     Creates a new input button helper. Returns the entity ID of the new input
     button.
@@ -4705,7 +4705,7 @@ input_button_create:
           placeholder: mdi:gesture-tap-button
 
 input_button_delete:
-  name: Delete an input button 👻
+  name: Delete an input button
   description: >-
     Deletes input button helpers made in the UI or with the create an input
     button action. Input buttons set up in YAML cannot be deleted by Spook.
@@ -4721,7 +4721,7 @@ input_button_delete:
             - domain: input_button
 
 input_button_update:
-  name: Update an input button 👻
+  name: Update an input button
   description: >-
     Changes the settings of input buttons made in the UI, the same as editing
     them, and the change stays. What you leave out keeps what it has. The
@@ -4745,7 +4745,7 @@ input_button_update:
           placeholder: mdi:gesture-tap-button
 
 input_datetime_create:
-  name: Create an input datetime 👻
+  name: Create an input datetime
   description: >-
     Creates a new input datetime helper, holding a date, a time, or both.
     Returns the entity ID of the new input datetime.
@@ -4797,7 +4797,7 @@ input_datetime_create:
           placeholder: mdi:calendar-clock
 
 input_datetime_delete:
-  name: Delete an input datetime 👻
+  name: Delete an input datetime
   description: >-
     Deletes input datetime helpers made in the UI or with the create an input
     datetime action. Input datetimes set up in YAML cannot be deleted by Spook.
@@ -4813,7 +4813,7 @@ input_datetime_delete:
             - domain: input_datetime
 
 input_datetime_update:
-  name: Update an input datetime 👻
+  name: Update an input datetime
   description: >-
     Changes the settings of input datetimes made in the UI, the same as
     editing them, and the change stays. What you leave out keeps what it has.
@@ -4860,7 +4860,7 @@ input_datetime_update:
           placeholder: mdi:calendar-clock
 
 input_number_create:
-  name: Create an input number 👻
+  name: Create an input number
   description: >-
     Creates a new input number helper. Returns the entity ID of the new input
     number.
@@ -4943,7 +4943,7 @@ input_number_create:
         text:
 
 input_number_delete:
-  name: Delete an input number 👻
+  name: Delete an input number
   description: >-
     Deletes input number helpers made in the UI or with the create an input
     number action. Input numbers set up in YAML cannot be deleted by Spook.
@@ -4959,7 +4959,7 @@ input_number_delete:
             - domain: input_number
 
 input_number_update:
-  name: Update an input number 👻
+  name: Update an input number
   description: >-
     Changes the settings of input numbers made in the UI, the same as editing
     them, and the change stays. What you leave out keeps what it has. The
@@ -5026,7 +5026,7 @@ input_number_update:
         text:
 
 schedule_create:
-  name: Create a schedule 👻
+  name: Create a schedule
   description: >-
     Creates a new schedule helper, on during the time blocks given for each day
     of the week. Returns the entity ID of the new schedule.
@@ -5111,7 +5111,7 @@ schedule_create:
         object:
 
 schedule_delete:
-  name: Delete a schedule 👻
+  name: Delete a schedule
   description: >-
     Deletes schedule helpers made in the UI. Schedules set up in YAML cannot be
     deleted by Spook.
@@ -5127,7 +5127,7 @@ schedule_delete:
             - domain: schedule
 
 schedule_set_day:
-  name: Set the time blocks of a day 👻
+  name: Set the time blocks of a day
   description: >-
     Replaces the time blocks of one or more days of a schedule helper made in
     the UI. Schedules set up in YAML cannot be changed by Spook.
@@ -5164,7 +5164,7 @@ schedule_set_day:
         object:
 
 person_add_device_tracker:
-  name: Add a device tracker 👻
+  name: Add a device tracker
   description: >-
     Adds a device tracker to a person, so it counts toward where that person is.
   fields:
@@ -5189,7 +5189,7 @@ person_add_device_tracker:
             - domain: device_tracker
 
 person_remove_device_tracker:
-  name: Remove a device tracker 👻
+  name: Remove a device tracker
   description: >-
     Removes a device tracker from a person. It no longer counts toward where
     that person is.
@@ -5215,7 +5215,7 @@ person_remove_device_tracker:
             - domain: device_tracker
 
 person_create:
-  name: Create a person 👻
+  name: Create a person
   description: >-
     Creates a new person, the same as adding one on the People page. Returns
     the entity ID of the new person.
@@ -5262,7 +5262,7 @@ person_create:
         text:
 
 person_delete:
-  name: Delete a person 👻
+  name: Delete a person
   description: >-
     Deletes persons made in the UI or with the create a person action. The
     user a person is linked to stays. Persons set up in YAML cannot be deleted
@@ -5279,7 +5279,7 @@ person_delete:
             - domain: person
 
 person_update:
-  name: Update a person 👻
+  name: Update a person
   description: >-
     Changes persons made in the UI, the same as editing them on the People
     page, and the change stays. What you leave out keeps what it has. The
@@ -5324,7 +5324,7 @@ person_update:
         text:
 
 repairs_create:
-  name: Create issue 👻
+  name: Create issue
   description: >-
     Manually create and raise an issue in Home Assistant repairs.
   fields:
@@ -5387,7 +5387,7 @@ repairs_create:
         boolean:
 
 repairs_ignore_all:
-  name: Ignore all issues 👻
+  name: Ignore all issues
   description: >-
     Ignore all issues currently raised in Home Assistant Repairs, or only
     those raised by particular integrations.
@@ -5402,7 +5402,7 @@ repairs_ignore_all:
           multiple: true
 
 repairs_list:
-  name: List issues 👻
+  name: List issues
   description: >-
     Lists the issues currently raised in Home Assistant Repairs, with their
     titles, for an automation to act on or a dashboard to show.
@@ -5436,7 +5436,7 @@ repairs_list:
             - warning
 
 repairs_remove:
-  name: Remove issue 👻
+  name: Remove issue
   description: >-
     Removes a manually created Home Assistant repairs issue. This action
     can only remove issues created with the `repairs_create` action.
@@ -5451,7 +5451,7 @@ repairs_remove:
         text:
 
 repairs_snooze:
-  name: Snooze issue 👻
+  name: Snooze issue
   description: >-
     Ignores an issue for a while, and brings it back when the time is up. Give
     how long, or until when, one of them. It survives a restart of Home
@@ -5493,7 +5493,7 @@ repairs_snooze:
         datetime:
 
 repairs_unignore_all:
-  name: Unignore all issues 👻
+  name: Unignore all issues
   description: >-
     Unignore all issues currently raised in Home Assistant Repairs, or only
     those raised by particular integrations.
@@ -5508,7 +5508,7 @@ repairs_unignore_all:
           multiple: true
 
 sensor_set_display_precision:
-  name: Set display precision 👻
+  name: Set display precision
   description: >-
     Sets the number of decimals shown for one or more sensors.
   fields:
@@ -5531,7 +5531,7 @@ sensor_set_display_precision:
           mode: box
 
 sensor_set_unit_of_measurement:
-  name: Set unit of measurement 👻
+  name: Set unit of measurement
   description: >-
     Sets the unit one or more sensors are shown in, the way the entity
     settings do. Set it to null to go back to the unit Home Assistant picks.
@@ -5555,7 +5555,7 @@ sensor_set_unit_of_measurement:
         text:
 
 weather_set_units:
-  name: Set units 👻
+  name: Set units
   description: >-
     Sets the units one or more weather entities are shown in, the way the
     entity settings do. Leave a unit out to keep it, set it to null to go back
@@ -5628,7 +5628,7 @@ weather_set_units:
             - "mm"
 
 lock_set_default_code:
-  name: Set default code 👻
+  name: Set default code
   description: >-
     Sets the code one or more locks use when an action is called without
     one, like Default code in their settings. Empty or null takes it away.
@@ -5651,7 +5651,7 @@ lock_set_default_code:
           type: password
 
 alarm_control_panel_set_default_code:
-  name: Set default code 👻
+  name: Set default code
   description: >-
     Sets the code one or more alarm control panels use when an action is called without
     one, like Default code in their settings. Empty or null takes it away.
@@ -5674,7 +5674,7 @@ alarm_control_panel_set_default_code:
           type: password
 
 labs_enable_preview_feature:
-  name: Enable preview feature 👻
+  name: Enable preview feature
   description: >-
     Switches a preview feature of Home Assistant Labs on, like its switch
     on the Labs page. One that is on already is left alone.
@@ -5700,7 +5700,7 @@ labs_enable_preview_feature:
         boolean:
 
 labs_disable_preview_feature:
-  name: Disable preview feature 👻
+  name: Disable preview feature
   description: >-
     Switches a preview feature of Home Assistant Labs off, like its switch
     on the Labs page. One that is off already is left alone.
@@ -5716,7 +5716,7 @@ labs_disable_preview_feature:
         text:
 
 assist_pipeline_set_preferred:
-  name: Set preferred pipeline 👻
+  name: Set preferred pipeline
   description: >-
     Makes an Assist pipeline the preferred one, like on the voice assistants
     page. Voice devices left on preferred follow it. One that is preferred
@@ -5734,7 +5734,7 @@ assist_pipeline_set_preferred:
         assist_pipeline:
 
 timer_create:
-  name: Create a timer 👻
+  name: Create a timer
   description: >-
     Creates a new timer helper. Returns the entity ID of the new timer.
   fields:
@@ -5781,7 +5781,7 @@ timer_create:
           placeholder: mdi:timer-outline
 
 timer_delete:
-  name: Delete a timer 👻
+  name: Delete a timer
   description: >-
     Deletes timer helpers made in the UI or with the create a timer action.
     Timers set up in YAML cannot be deleted by Spook.
@@ -5797,7 +5797,7 @@ timer_delete:
             - domain: timer
 
 timer_update:
-  name: Update a timer 👻
+  name: Update a timer
   description: >-
     Changes the settings of timers made in the UI, the same as editing them,
     and the change stays. What you leave out keeps what it has. The entity ID
@@ -5835,7 +5835,7 @@ timer_update:
           placeholder: mdi:timer-outline
 
 timer_set_duration:
-  name: Set duration 👻
+  name: Set duration
   description: >-
     Sets how long a timer runs when it starts. Works for timers made in the UI.
   target:
@@ -5851,7 +5851,7 @@ timer_set_duration:
         text:
 
 timer_set_remaining:
-  name: Set remaining time 👻
+  name: Set remaining time
   description: >-
     Sets how long a running or paused timer has left: exactly, at least, or
     at most. A paused timer stays paused.
@@ -5884,7 +5884,7 @@ timer_set_remaining:
             - at_most
 
 zone_create:
-  name: Create a zone 👻
+  name: Create a zone
   description: >-
     Creates a new zone: a place on the map, like home or work, that people and
     devices can be in.
@@ -5936,7 +5936,7 @@ zone_create:
         boolean:
 
 zone_update:
-  name: Update a zone 👻
+  name: Update a zone
   description: Changes a zone made in the UI, the home zone included.
   fields:
     entity_id:
@@ -5994,7 +5994,7 @@ zone_update:
         boolean:
 
 zone_delete:
-  name: Delete a zone 👻
+  name: Delete a zone
   description: >-
     Deletes a zone. Works for zones made in the UI, not for zones set up in
     YAML.
@@ -6010,7 +6010,7 @@ zone_delete:
             - domain: zone
 
 wait_for_condition:
-  name: Wait for a condition 👻
+  name: Wait for a condition
   description: >-
     Wait until a condition is true. Returns straight away if it already is.
   fields:
@@ -6030,7 +6030,7 @@ wait_for_condition:
         duration:
 
 group_add_members:
-  name: Add members to a group 👻
+  name: Add members to a group
   description: >-
     Adds entities to a group made through the interface, while Home Assistant
     is running. Entities already in the group are left where they are.
@@ -6052,7 +6052,7 @@ group_add_members:
           multiple: true
 
 group_remove_members:
-  name: Remove members from a group 👻
+  name: Remove members from a group
   description: >-
     Takes entities out of a group made through the interface, while Home
     Assistant is running. Naming something that is not in the group does
@@ -6075,7 +6075,7 @@ group_remove_members:
           multiple: true
 
 group_set_members:
-  name: Set the members of a group 👻
+  name: Set the members of a group
   description: >-
     Replaces the members of a group made through the interface with the ones
     given, while Home Assistant is running.
@@ -6097,7 +6097,7 @@ group_set_members:
           multiple: true
 
 water_heater_increase_temperature:
-  name: Increase temperature 👻
+  name: Increase temperature
   description: >-
     Turns a water heater's setpoint up a step.
   target:
@@ -6117,7 +6117,7 @@ water_heater_increase_temperature:
           mode: box
 
 water_heater_decrease_temperature:
-  name: Decrease temperature 👻
+  name: Decrease temperature
   description: >-
     Turns a water heater's setpoint down a step.
   target:
@@ -6137,7 +6137,7 @@ water_heater_decrease_temperature:
           mode: box
 
 humidifier_increase_humidity:
-  name: Increase humidity 👻
+  name: Increase humidity
   description: >-
     Turns a humidifier's target humidity up a step.
   target:
@@ -6156,7 +6156,7 @@ humidifier_increase_humidity:
           mode: box
 
 humidifier_decrease_humidity:
-  name: Decrease humidity 👻
+  name: Decrease humidity
   description: >-
     Turns a humidifier's target humidity down a step.
   target:
@@ -6175,7 +6175,7 @@ humidifier_decrease_humidity:
           mode: box
 
 humidifier_turn_on_for:
-  name: Turn on for 👻
+  name: Turn on for
   description: >-
     Turns humidifiers on for a while, and turns them back off when the time is
     up. It survives a restart of Home Assistant, so "fifteen minutes" does not
@@ -6193,7 +6193,7 @@ humidifier_turn_on_for:
         duration:
 
 humidifier_turn_off_for:
-  name: Turn off for 👻
+  name: Turn off for
   description: >-
     Turns humidifiers off for a while, and turns them back on when the time is
     up. It survives a restart of Home Assistant, so "half an hour" does not
@@ -6211,7 +6211,7 @@ humidifier_turn_off_for:
         duration:
 
 cover_increase_position:
-  name: Increase position 👻
+  name: Increase position
   description: >-
     Moves a cover a step further open.
   target:
@@ -6232,7 +6232,7 @@ cover_increase_position:
           mode: box
 
 cover_decrease_position:
-  name: Decrease position 👻
+  name: Decrease position
   description: >-
     Moves a cover a step further closed.
   target:
@@ -6253,7 +6253,7 @@ cover_decrease_position:
           mode: box
 
 cover_increase_tilt_position:
-  name: Increase tilt position 👻
+  name: Increase tilt position
   description: >-
     Turns a cover's slats a step up.
   target:
@@ -6274,7 +6274,7 @@ cover_increase_tilt_position:
           mode: box
 
 cover_decrease_tilt_position:
-  name: Decrease tilt position 👻
+  name: Decrease tilt position
   description: >-
     Turns a cover's slats a step down.
   target:
@@ -6295,7 +6295,7 @@ cover_decrease_tilt_position:
           mode: box
 
 valve_increase_position:
-  name: Increase position 👻
+  name: Increase position
   description: >-
     Moves a valve a step further open.
   target:
@@ -6316,7 +6316,7 @@ valve_increase_position:
           mode: box
 
 valve_decrease_position:
-  name: Decrease position 👻
+  name: Decrease position
   description: >-
     Moves a valve a step further closed.
   target:
@@ -6337,7 +6337,7 @@ valve_decrease_position:
           mode: box
 
 media_player_increase_volume:
-  name: Increase volume 👻
+  name: Increase volume
   description: >-
     Turns a media player's volume up by the step you give.
   target:
@@ -6358,7 +6358,7 @@ media_player_increase_volume:
           mode: box
 
 media_player_decrease_volume:
-  name: Decrease volume 👻
+  name: Decrease volume
   description: >-
     Turns a media player's volume down by the step you give.
   target:
@@ -6379,7 +6379,7 @@ media_player_decrease_volume:
           mode: box
 
 media_player_seek_forward:
-  name: Seek forward 👻
+  name: Seek forward
   description: >-
     Skips a media player forward by the number of seconds you give, stopping
     at the end when the player knows how long it is.
@@ -6401,7 +6401,7 @@ media_player_seek_forward:
           mode: box
 
 media_player_seek_backward:
-  name: Seek backward 👻
+  name: Seek backward
   description: >-
     Skips a media player back by the number of seconds you give, stopping at
     the start.
@@ -6423,7 +6423,7 @@ media_player_seek_backward:
           mode: box
 
 media_player_fade_volume:
-  name: Fade volume 👻
+  name: Fade volume
   description: >-
     Fades the volume of media players from where it is to a level, in steps,
     over minutes or hours. Somebody else changing the volume stops its fade.
@@ -6463,7 +6463,7 @@ media_player_fade_volume:
           unit_of_measurement: seconds
 
 media_player_stop_fade_volume:
-  name: Stop fade volume 👻
+  name: Stop fade volume
   description: >-
     Stops the volume fades running on media players, leaving each where it is.
   target:
@@ -6471,7 +6471,7 @@ media_player_stop_fade_volume:
       domain: media_player
 
 media_player_announce:
-  name: Announce 👻
+  name: Announce
   description: >-
     Plays a chime or a spoken message on media players at a volume of its own,
     and puts each player's volume back once it is done.
@@ -6510,7 +6510,7 @@ media_player_announce:
           unit_of_measurement: seconds
 
 media_player_next_source:
-  name: Next source 👻
+  name: Next source
   description: >-
     Steps a media player on to its next source, round to the first after the last.
   target:
@@ -6532,7 +6532,7 @@ media_player_next_source:
           multiple: true
 
 media_player_previous_source:
-  name: Previous source 👻
+  name: Previous source
   description: >-
     Steps a media player back to its previous source, round to the last before the first.
   target:
@@ -6554,7 +6554,7 @@ media_player_previous_source:
           multiple: true
 
 media_player_next_sound_mode:
-  name: Next sound mode 👻
+  name: Next sound mode
   description: >-
     Steps a media player on to its next sound mode, round to the first after the last.
   target:
@@ -6576,7 +6576,7 @@ media_player_next_sound_mode:
           multiple: true
 
 media_player_previous_sound_mode:
-  name: Previous sound mode 👻
+  name: Previous sound mode
   description: >-
     Steps a media player back to its previous sound mode, round to the last before the first.
   target:
@@ -6598,7 +6598,7 @@ media_player_previous_sound_mode:
           multiple: true
 
 media_player_turn_on_for:
-  name: Turn on for 👻
+  name: Turn on for
   description: >-
     Turns media players on for a while, and turns them back off when the time is
     up. It survives a restart of Home Assistant, so "fifteen minutes" does not
@@ -6616,7 +6616,7 @@ media_player_turn_on_for:
         duration:
 
 media_player_turn_off_for:
-  name: Turn off for 👻
+  name: Turn off for
   description: >-
     Turns media players off for a while, and turns them back on when the time is
     up. It survives a restart of Home Assistant, so "half an hour" does not
@@ -6634,7 +6634,7 @@ media_player_turn_off_for:
         duration:
 
 mobile_app_ask:
-  name: Ask 👻
+  name: Ask
   description: >-
     Sends a notification with buttons to phones with the Home Assistant
     companion app, waits for somebody to tap one, and answers with what they
@@ -6693,7 +6693,7 @@ mobile_app_ask:
         object:
 
 mqtt_clear_retained:
-  name: Clear retained messages 👻
+  name: Clear retained messages
   description: >-
     Finds the topics on the MQTT broker that hold a retained message under a
     topic filter, clears them, and checks they are gone. Retained messages
@@ -6737,7 +6737,7 @@ mqtt_clear_retained:
         boolean:
 
 fan_turn_on_for:
-  name: Turn on for 👻
+  name: Turn on for
   description: >-
     Turns fans on for a while, and turns them back off when the time is
     up. It survives a restart of Home Assistant, so "fifteen minutes" does not
@@ -6755,7 +6755,7 @@ fan_turn_on_for:
         duration:
 
 fan_turn_off_for:
-  name: Turn off for 👻
+  name: Turn off for
   description: >-
     Turns fans off for a while, and turns them back on when the time is
     up. It survives a restart of Home Assistant, so "half an hour" does not
@@ -6773,7 +6773,7 @@ fan_turn_off_for:
         duration:
 
 remote_next_activity:
-  name: Next activity 👻
+  name: Next activity
   description: >-
     Starts the next activity of a remote, round to the first after the last.
   target:
@@ -6795,7 +6795,7 @@ remote_next_activity:
           multiple: true
 
 remote_previous_activity:
-  name: Previous activity 👻
+  name: Previous activity
   description: >-
     Starts the previous activity of a remote, round to the last before the first.
   target:
@@ -6817,7 +6817,7 @@ remote_previous_activity:
           multiple: true
 
 remote_turn_on_for:
-  name: Turn on for 👻
+  name: Turn on for
   description: >-
     Turns remotes on for a while, and turns them back off when the time is
     up. It survives a restart of Home Assistant, so "fifteen minutes" does not
@@ -6835,7 +6835,7 @@ remote_turn_on_for:
         duration:
 
 remote_turn_off_for:
-  name: Turn off for 👻
+  name: Turn off for
   description: >-
     Turns remotes off for a while, and turns them back on when the time is
     up. It survives a restart of Home Assistant, so "half an hour" does not
@@ -6853,7 +6853,7 @@ remote_turn_off_for:
         duration:
 
 siren_turn_on_for:
-  name: Turn on for 👻
+  name: Turn on for
   description: >-
     Turns sirens on for a while, and turns them back off when the time is
     up. It survives a restart of Home Assistant, so "fifteen minutes" does not
@@ -6871,7 +6871,7 @@ siren_turn_on_for:
         duration:
 
 siren_turn_off_for:
-  name: Turn off for 👻
+  name: Turn off for
   description: >-
     Turns sirens off for a while, and turns them back on when the time is
     up. It survives a restart of Home Assistant, so "half an hour" does not
@@ -6889,7 +6889,7 @@ siren_turn_off_for:
         duration:
 
 switch_turn_on_for:
-  name: Turn on for 👻
+  name: Turn on for
   description: >-
     Turns switches on for a while, and turns them back off when the time is
     up. It survives a restart of Home Assistant, so "fifteen minutes" does not
@@ -6907,7 +6907,7 @@ switch_turn_on_for:
         duration:
 
 switch_turn_off_for:
-  name: Turn off for 👻
+  name: Turn off for
   description: >-
     Turns switches off for a while, and turns them back on when the time is
     up. It survives a restart of Home Assistant, so "half an hour" does not
@@ -6925,7 +6925,7 @@ switch_turn_off_for:
         duration:
 
 todo_add_items:
-  name: Add items 👻
+  name: Add items
   description: >-
     Adds many items to to-do lists at once, in the order given, optionally
     skipping what is already on the list.
@@ -6976,7 +6976,7 @@ todo_add_items:
         boolean:
 
 todo_copy_items:
-  name: Copy items 👻
+  name: Copy items
   description: >-
     Copies items from to-do lists to another to-do list, as items still to
     do.
@@ -7019,7 +7019,7 @@ todo_copy_items:
         boolean:
 
 todo_move_item:
-  name: Move item 👻
+  name: Move item
   description: >-
     Moves an item in a to-do list to the top, the bottom, or after another
     item.
@@ -7049,7 +7049,7 @@ todo_move_item:
             - bottom
 
 todo_move_items:
-  name: Move items 👻
+  name: Move items
   description: >-
     Moves items from to-do lists to another to-do list, as items still to
     do.
@@ -7093,7 +7093,7 @@ todo_move_items:
         boolean:
 
 todo_set_items_status:
-  name: Set items status 👻
+  name: Set items status
   description: >-
     Marks many items in to-do lists as completed, or as needing action
     again, at once.
@@ -7122,7 +7122,7 @@ todo_set_items_status:
             - completed
 
 todo_shift_due:
-  name: Shift due 👻
+  name: Shift due
   description: >-
     Moves when items in to-do lists are due, later or earlier, by the same
     amount of time.
@@ -7160,7 +7160,7 @@ todo_shift_due:
             - completed
 
 zwave_js_rebuild_node_routes:
-  name: Rebuild device routes 👻
+  name: Rebuild device routes
   description: >-
     Rebuilds the routes of Z-Wave devices, one device at a time, the way
     Rebuild routes on a device page does. One that fails does not stop the
@@ -7195,7 +7195,7 @@ zwave_js_rebuild_node_routes:
           multiple: true
 
 zwave_js_rebuild_routes:
-  name: Rebuild network routes 👻
+  name: Rebuild network routes
   description: >-
     Starts rebuilding the routes of every device in a Z-Wave network, the way
     Rebuild on the Z-Wave settings page does. It does not wait for the rebuild
@@ -7211,7 +7211,7 @@ zwave_js_rebuild_routes:
           integration: zwave_js
 
 zwave_js_reinterview_node:
-  name: Re-interview devices 👻
+  name: Re-interview devices
   description: >-
     Asks Z-Wave devices to be interviewed again, one device at a time, the
     way Re-interview on a device page does. It does not wait for the
@@ -7246,7 +7246,7 @@ zwave_js_reinterview_node:
           multiple: true
 
 threshold_set_limits:
-  name: Set limits 👻
+  name: Set limits
   description: >-
     Changes the lower limit, upper limit or hysteresis of threshold helpers,
     like their options dialog does. What you leave out stays as it is. Each
@@ -7295,7 +7295,7 @@ threshold_set_limits:
           step: any
 
 tod_set_times:
-  name: Set times 👻
+  name: Set times
   description: >-
     Changes when Times of the Day helpers turn on and off, like their options
     dialog does. What you leave out stays as it is. Each helper that changes
@@ -7330,7 +7330,7 @@ tod_set_times:
         time:
 
 generic_thermostat_set_preset_temperature:
-  name: Set preset temperature 👻
+  name: Set preset temperature
   description: >-
     Changes the temperature of one preset of generic thermostat helpers, like
     their options dialog does. The rest of their settings stay as they are.
@@ -7375,7 +7375,7 @@ generic_thermostat_set_preset_temperature:
           step: 0.1
 
 generic_hygrostat_set_tolerances:
-  name: Set tolerances 👻
+  name: Set tolerances
   description: >-
     Changes the dry and wet tolerance of generic hygrostat helpers, like their
     options dialog does. What you leave out stays as it is. Each helper that
@@ -7420,7 +7420,7 @@ generic_hygrostat_set_tolerances:
           unit_of_measurement: "%"
 
 trend_set_sampling:
-  name: Set sampling 👻
+  name: Set sampling
   description: >-
     Changes how trend helpers decide, like their options dialog does: how
     steep the trend has to be, over how long and over how many samples. What
@@ -7483,7 +7483,7 @@ trend_set_sampling:
           mode: box
 
 statistics_set_sampling:
-  name: Set sampling 👻
+  name: Set sampling
   description: >-
     Changes which samples statistics helpers keep, like their options dialog
     does. What you leave out stays as it is. Each helper that changes reloads.
@@ -7539,7 +7539,7 @@ statistics_set_sampling:
           mode: box
 
 derivative_set_time_window:
-  name: Set time window 👻
+  name: Set time window
   description: >-
     Changes the time window derivative sensors smooth their value over, like
     their options dialog does. The rest of their settings stay as they are.
@@ -7567,7 +7567,7 @@ derivative_set_time_window:
         duration:
 
 history_stats_set_period:
-  name: Set period 👻
+  name: Set period
   description: >-
     Changes the period history stats sensors measure, like their options
     dialog does: when it starts, when it ends, and how long it lasts. A
@@ -7613,7 +7613,7 @@ history_stats_set_period:
           enable_day: true
 
 filter_set_options:
-  name: Set options 👻
+  name: Set options
   description: >-
     Changes the settings of filter sensors, like their options dialog does.
     Which settings a filter has depends on its kind. What you leave out
@@ -7694,7 +7694,7 @@ filter_set_options:
           step: 1
 
 tag_create:
-  name: Create a tag 👻
+  name: Create a tag
   description: >-
     Creates a new tag, the same as adding one on the Tags page. Returns the
     entity ID of the new tag, and its tag ID.
@@ -7722,7 +7722,7 @@ tag_create:
           multiline: true
 
 tag_delete:
-  name: Delete a tag 👻
+  name: Delete a tag
   description: >-
     Deletes tags, with their entities, the same as deleting them on the Tags
     page.
@@ -7738,7 +7738,7 @@ tag_delete:
             - domain: tag
 
 tag_update:
-  name: Update a tag 👻
+  name: Update a tag
   description: >-
     Changes the name or description of tags, the same as editing them on the
     Tags page, and the change stays. What you leave out keeps what it has. The

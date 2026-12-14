@@ -10,7 +10,7 @@
 # softer: its colours are darkened just enough to read on it. Their grays
 # are too faint for text, so secondary text is that gray, darker in light
 # mode and lighter in dark mode. Grayed-out text is exempt.
-Night Owl 👻:
+Night Owl:
   # Teal, Night Owl Light's buttons, at step 40, and the steps of the
   # frontend around it, for light mode. Dark mode has its own, below: the
   # purple of Night Owl's keywords. Step 40 is links and small text in

@@ -49,7 +49,7 @@
       "source": "2e4faea01618d551",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input text: Create an input text 👻": "Tekstinvoer: Een invoertekst aanmaken 👻",
+        "Input text: Create an input text": "Tekstinvoer: Een invoertekst aanmaken",
         "Name": "Naam",
         "Input text entity ID": "Entiteits-ID van invoertekst",
         "Initial value": "Beginwaarde",
@@ -82,7 +82,7 @@
       "source": "69b372866504c916",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input text: Delete an input text 👻": "Tekstinvoer: Een invoertekst verwijderen 👻",
+        "Input text: Delete an input text": "Tekstinvoer: Een invoertekst verwijderen",
         "Entity ID": "Entiteit-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -106,7 +106,7 @@
       "source": "f8047386e78bc004",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input text: Update an input text 👻": "Tekstinvoer: Een invoertekst bijwerken 👻",
+        "Input text: Update an input text": "Tekstinvoer: Een invoertekst bijwerken",
         "Targets": "Doelen",
         "Name": "Naam",
         "Initial value": "Beginwaarde",

@@ -40,7 +40,7 @@
       "source": "879caff6232509b9",
       "glossary": {
         "Add action": "Añadir acción",
-        "Light: Set brightness 👻": "Luz: Ajustar el brillo 👻",
+        "Light: Set brightness": "Luz: Ajustar el brillo",
         "Targets": "Objetivos",
         "Brightness": "Brillo",
         "Transition": "Transición",
@@ -79,7 +79,7 @@
       "source": "0af1c8e49955b221",
       "glossary": {
         "Add action": "Añadir acción",
-        "Light: Increase brightness 👻": "Luz: Aumentar el brillo 👻",
+        "Light: Increase brightness": "Luz: Aumentar el brillo",
         "Targets": "Objetivos",
         "Step": "Paso",
         "Transition": "Transición",
@@ -118,7 +118,7 @@
       "source": "ab49e59fae48ee7a",
       "glossary": {
         "Add action": "Añadir acción",
-        "Light: Decrease brightness 👻": "Luz: Reducir el brillo 👻",
+        "Light: Decrease brightness": "Luz: Reducir el brillo",
         "Targets": "Objetivos",
         "Step": "Paso",
         "Transition": "Transición",
@@ -157,7 +157,7 @@
       "source": "c7a5a7e0482a133a",
       "glossary": {
         "Add action": "Añadir acción",
-        "Light: Set color 👻": "Luz: Ajustar el color 👻",
+        "Light: Set color": "Luz: Ajustar el color",
         "Targets": "Objetivos",
         "Color": "Color",
         "Transition": "Transición",
@@ -196,7 +196,7 @@
       "source": "ab3e80fd1fd9e2d0",
       "glossary": {
         "Add action": "Añadir acción",
-        "Light: Set color temperature 👻": "Luz: Ajustar la temperatura de color 👻",
+        "Light: Set color temperature": "Luz: Ajustar la temperatura de color",
         "Targets": "Objetivos",
         "Color temperature": "Temperatura de color",
         "Transition": "Transición",
@@ -234,7 +234,7 @@
       "source": "bd8042e4f5374c08",
       "glossary": {
         "Add action": "Añadir acción",
-        "Light: Increase color temperature 👻": "Luz: Subir temperatura de color 👻",
+        "Light: Increase color temperature": "Luz: Subir temperatura de color",
         "Targets": "Objetivos",
         "Step": "Paso",
         "Transition": "Transición",
@@ -272,7 +272,7 @@
       "source": "309056dcf21a62ee",
       "glossary": {
         "Add action": "Añadir acción",
-        "Light: Decrease color temperature 👻": "Luz: Bajar temperatura de color 👻",
+        "Light: Decrease color temperature": "Luz: Bajar temperatura de color",
         "Targets": "Objetivos",
         "Step": "Paso",
         "Transition": "Transición",
@@ -310,7 +310,7 @@
       "source": "b78e0693e297e3f3",
       "glossary": {
         "Add action": "Añadir acción",
-        "Light: Set effect 👻": "Luz: Ajustar el efecto 👻",
+        "Light: Set effect": "Luz: Ajustar el efecto",
         "Targets": "Objetivos",
         "Effect": "Efecto",
         "Save": "Guardar",
@@ -349,8 +349,8 @@
       "glossary": {
         "Options": "Opciones",
         "Add action": "Añadir acción",
-        "Light: Next effect 👻": "Luz: Siguiente efecto 👻",
-        "Light: Previous effect 👻": "Luz: Efecto anterior 👻",
+        "Light: Next effect": "Luz: Siguiente efecto",
+        "Light: Previous effect": "Luz: Efecto anterior",
         "Targets": "Objetivos",
         "Cycle": "Cíclico",
         "Save": "Guardar",
@@ -390,7 +390,7 @@
       "source": "cb16387567d64cc0",
       "glossary": {
         "Add action": "Añadir acción",
-        "Light: Turn on for 👻": "Luz: Encender durante 👻",
+        "Light: Turn on for": "Luz: Encender durante",
         "Targets": "Objetivos",
         "Duration": "Duración",
         "Save": "Guardar",
@@ -431,7 +431,7 @@
       "source": "08b6f7494fea7ece",
       "glossary": {
         "Add action": "Añadir acción",
-        "Light: Turn off for 👻": "Luz: Apagar durante 👻",
+        "Light: Turn off for": "Luz: Apagar durante",
         "Targets": "Objetivos",
         "Duration": "Duración",
         "Save": "Guardar",
@@ -472,7 +472,7 @@
       "source": "da506e7b91e85003",
       "glossary": {
         "Add action": "Añadir acción",
-        "Light: Fade 👻": "Luz: Transición gradual 👻",
+        "Light: Fade": "Luz: Transición gradual",
         "Targets": "Objetivos",
         "Duration": "Duración",
         "Brightness": "Brillo",
@@ -518,7 +518,7 @@
       "source": "911630daf3169c4a",
       "glossary": {
         "Add action": "Añadir acción",
-        "Light: Stop fade 👻": "Luz: Detener transición gradual 👻",
+        "Light: Stop fade": "Luz: Detener transición gradual",
         "Targets": "Objetivos",
         "Save": "Guardar",
         "action": "acción",

@@ -43,7 +43,7 @@
       "source": "35511680723a71b4",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Remote: Turn on for 👻": "Fernsteuerung: Einschalten für 👻",
+        "Remote: Turn on for": "Fernsteuerung: Einschalten für",
         "Targets": "Ziele",
         "Duration": "Dauer",
         "Save": "Speichern",
@@ -69,7 +69,7 @@
       "source": "64cbbfcffcdda537",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Remote: Turn off for 👻": "Fernsteuerung: Ausschalten für 👻",
+        "Remote: Turn off for": "Fernsteuerung: Ausschalten für",
         "Targets": "Ziele",
         "Duration": "Dauer",
         "Save": "Speichern",
@@ -95,8 +95,8 @@
       "source": "12f050cf91e8d634",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Remote: Next activity 👻": "Fernsteuerung: Nächste Aktivität 👻",
-        "Remote: Previous activity 👻": "Fernsteuerung: Vorherige Aktivität 👻",
+        "Remote: Next activity": "Fernsteuerung: Nächste Aktivität",
+        "Remote: Previous activity": "Fernsteuerung: Vorherige Aktivität",
         "Targets": "Ziele",
         "Cycle": "Umlaufend",
         "Options": "Optionen",

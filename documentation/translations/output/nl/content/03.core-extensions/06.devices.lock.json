@@ -54,7 +54,7 @@
       "glossary": {
         "Disable": "Schakel uit",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Disable a device 👻": "Home Assistant Core Integration: Een apparaat deactiveren 👻",
+        "Home Assistant Core Integration: Disable a device": "Home Assistant Core Integration: Een apparaat deactiveren",
         "Device": "Apparaat",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -79,7 +79,7 @@
       "source": "d6ce118c9bd543fe",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Enable a device 👻": "Home Assistant Core Integration: Een apparaat activeren 👻",
+        "Home Assistant Core Integration: Enable a device": "Home Assistant Core Integration: Een apparaat activeren",
         "Device ID": "Apparaat-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -102,7 +102,7 @@
       "source": "07084dc8a4d86edc",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Update a device 👻": "Home Assistant Core Integration: Een apparaat bijwerken 👻",
+        "Home Assistant Core Integration: Update a device": "Home Assistant Core Integration: Een apparaat bijwerken",
         "Device ID": "Apparaat-ID",
         "Name": "Naam",
         "Area ID": "Ruimte-ID",

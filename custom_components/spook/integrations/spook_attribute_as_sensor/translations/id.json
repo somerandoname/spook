@@ -20,7 +20,7 @@
                     "unit_of_measurement": "Satuan yang dipakai atribut. Opsional."
                 },
                 "description": "Pilih atributnya. Biarkan sisanya kosong, dan sensor menyimpan atribut apa adanya, termasuk teks. Isi satuan, kelas perangkat, atau kelas status, dan sensor menyimpan angka.",
-                "title": "Atribut sebagai sensor 👻"
+                "title": "Atribut sebagai sensor"
             },
             "user": {
                 "data": {
@@ -31,7 +31,7 @@
                     "entity_id": "Entitas yang memiliki atribut itu. Anda memilih atributnya di langkah berikutnya."
                 },
                 "description": "Pembantu ini mengubah satu atribut entitas menjadi sensor tersendiri. Seperti suhu yang diatur pada termostat, atau setpoint yang diinginkan jadwal saat ini. Lengkap dengan satuan, kelas perangkat, dan statistik jangka panjang, kalau Anda mau.",
-                "title": "Atribut sebagai sensor 👻"
+                "title": "Atribut sebagai sensor"
             }
         }
     },
@@ -57,9 +57,9 @@
                     "state_class": "Atur ini untuk menyimpan statistik jangka panjang. Sensor lalu hanya menerima angka. Opsional.",
                     "unit_of_measurement": "Satuan yang dipakai atribut. Opsional."
                 },
-                "title": "Atribut sebagai sensor 👻"
+                "title": "Atribut sebagai sensor"
             }
         }
     },
-    "title": "Atribut sebagai sensor 👻"
+    "title": "Atribut sebagai sensor"
 }

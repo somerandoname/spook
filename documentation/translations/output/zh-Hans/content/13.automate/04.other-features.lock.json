@@ -51,7 +51,7 @@
       "source": "8006b3f2b5471a52",
       "glossary": {
         "Add action": "添加动作",
-        "Spook: Boo! 👻": "Spook: 吓一跳！ 👻",
+        "Spook: Boo!": "Spook: 吓一跳！",
         "Save": "保存",
         "action": "动作",
         "automation": "自动化",
@@ -79,7 +79,7 @@
       "source": "60656fbadbc9fc0b",
       "glossary": {
         "Add action": "添加动作",
-        "Spook: Random fail 👻": "Spook: 随机失败 👻",
+        "Spook: Random fail": "Spook: 随机失败",
         "Save": "保存",
         "action": "动作",
         "automation": "自动化",
@@ -109,7 +109,7 @@
       "glossary": {
         "If-then": "如果-就",
         "Add action": "添加动作",
-        "Spook: Wait for a condition 👻": "Spook: 等待条件 👻",
+        "Spook: Wait for a condition": "Spook: 等待条件",
         "Condition": "条件",
         "Timeout": "超时",
         "Save": "保存",

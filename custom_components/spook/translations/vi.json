@@ -579,10 +579,10 @@
     },
     "config": {
         "abort": {
-            "already_spooked": "Spook đã ám nơi này rồi 👻\n\nMỗi nhà một con ma là đủ lắm rồi. Bạn có thể tìm thấy Spook trong [Thiết bị & dịch vụ](/config/integrations/integration/spook).",
-            "enabled_existing": "Spook đã thức dậy rồi 👻\n\nCho nó chút thời gian để nhìn quanh. Bất cứ thứ gì nó tìm thấy sẽ hiện trong [Sửa chữa](/config/repairs).",
-            "enable_failed": "Spook không chịu thức dậy 👻\n\nHãy thử tự bật lại nó trong [Thiết bị & dịch vụ](/config/integrations/integration/spook).",
-            "kept_sleeping": "Spook vẫn ngủ tiếp 👻\n\nNhớ nó à? Bạn có thể đánh thức nó bất cứ lúc nào trong [Thiết bị & dịch vụ](/config/integrations/integration/spook).",
+            "already_spooked": "Spook đã ám nơi này rồi\n\nMỗi nhà một con ma là đủ lắm rồi. Bạn có thể tìm thấy Spook trong [Thiết bị & dịch vụ](/config/integrations/integration/spook).",
+            "enabled_existing": "Spook đã thức dậy rồi\n\nCho nó chút thời gian để nhìn quanh. Bất cứ thứ gì nó tìm thấy sẽ hiện trong [Sửa chữa](/config/repairs).",
+            "enable_failed": "Spook không chịu thức dậy\n\nHãy thử tự bật lại nó trong [Thiết bị & dịch vụ](/config/integrations/integration/spook).",
+            "kept_sleeping": "Spook vẫn ngủ tiếp\n\nNhớ nó à? Bạn có thể đánh thức nó bất cứ lúc nào trong [Thiết bị & dịch vụ](/config/integrations/integration/spook).",
             "not_needed": "Ở đây không còn gì để thiết lập nữa: đã có thứ khác lo cho thiết bị này.",
             "handed_off": "Từ đây, phần thiết lập của {name} sẽ lo tiếp.",
             "not_accepted": "{name} đã được cài đặt, nhưng nó không chấp nhận thiết bị này: {reason}\n\nSpook sẽ không gợi ý nó cho thiết bị này nữa cho đến khi Home Assistant khởi động lại.",
@@ -599,11 +599,11 @@
         },
         "step": {
             "user": {
-                "title": "Hù! Tôi là Spook, bạn thân của bạn 👻",
+                "title": "Hù! Tôi là Spook, bạn thân của bạn",
                 "description": "Tôi lượn khắp Home Assistant của bạn để tìm ma: những thứ mà tự động hóa, tập lệnh và bảng điều khiển của bạn vẫn dùng, nhưng không còn nữa. Và cả những thứ sót lại mà chẳng ai dọn dẹp. Những gì tôi tìm thấy, bạn sẽ thấy trong Sửa chữa.\n\nTôi cũng mang theo thêm các hành động, bộ kích hoạt, điều kiện và biến trợ giúp cho tự động hóa của bạn.\n\nNói thật một điều: tôi không phải là một phần của Home Assistant. Nếu có gì kỳ lạ xảy ra sau khi bạn cho tôi vào, [hãy báo cho tôi]({issue_tracker_url}).\n\nTôi bay vào nhé?"
             },
             "already_configured": {
-                "title": "Spook đang ngủ 👻",
+                "title": "Spook đang ngủ",
                 "description": "Spook đã được thiết lập rồi, nhưng ai đó đã tắt nó đi. Đánh thức nó dậy nhé?",
                 "menu_options": {
                     "enable_existing": "Đánh thức Spook",
@@ -636,7 +636,7 @@
             }
         },
         "create_entry": {
-            "welcome": "Tôi vào rồi 👻\n\nCho tôi vài phút để ngó quanh. Chắc tôi sẽ tìm thấy vài thứ. Chúng đã ở đó từ trước. Hôm nay chẳng có gì bị hỏng cả. Bạn tìm thấy chúng trong [Sửa chữa](/config/repairs).\n\nMuốn xem ngôi nhà của bạn đang ra sao, bằng một con số? [Mở bảng của tôi](/spook). Sau này, bạn tìm thấy nó với tên **Spook** trong thanh bên. Không thấy ở đó? Vào **Cài đặt** > **Thiết bị & dịch vụ** > **Spook** và chọn **Cài đặt Spook**.\n\nMới gặp tôi lần đầu? [Mười phút đầu tiên của bạn]({documentation_url}/usage) sẽ dẫn bạn đi một vòng."
+            "welcome": "Tôi vào rồi\n\nCho tôi vài phút để ngó quanh. Chắc tôi sẽ tìm thấy vài thứ. Chúng đã ở đó từ trước. Hôm nay chẳng có gì bị hỏng cả. Bạn tìm thấy chúng trong [Sửa chữa](/config/repairs).\n\nMuốn xem ngôi nhà của bạn đang ra sao, bằng một con số? [Mở bảng của tôi](/spook). Sau này, bạn tìm thấy nó với tên **Spook** trong thanh bên. Không thấy ở đó? Vào **Cài đặt** > **Thiết bị & dịch vụ** > **Spook** và chọn **Cài đặt Spook**.\n\nMới gặp tôi lần đầu? [Mười phút đầu tiên của bạn]({documentation_url}/usage) sẽ dẫn bạn đi một vòng."
         },
         "error": {
             "not_installed": "{name} chưa được cài đặt. Hãy cài đặt nó trong Marketplace trước, rồi chọn Tiếp tục."
@@ -1040,7 +1040,7 @@
             "message": "Hãy cho một giá trị tối thiểu, tối đa hoặc bước nhảy cần thay đổi."
         },
         "spooked": {
-            "message": "Hù! 👻"
+            "message": "Hù!"
         },
         "timer_not_editable": {
             "message": "Bộ đếm giờ này không thể chỉnh sửa: {entity_id}."
@@ -1805,42 +1805,42 @@
     "issues": {
         "alert_unknown_entity_references": {
             "title": "{alert} theo dõi một thực thể không còn nữa",
-            "description": "{alert} (`{entity_id}`) theo dõi một thực thể mà tôi không tìm thấy.\n\n{entities}\n\nCảnh báo này vẫn im lặng ngay cả khi bạn nghĩ nó phải kích hoạt.\n\nTrong phần `alert:` của cấu hình, hãy trỏ cảnh báo đến thực thể mà bạn muốn nó theo dõi.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "{alert} (`{entity_id}`) theo dõi một thực thể mà tôi không tìm thấy.\n\n{entities}\n\nCảnh báo này vẫn im lặng ngay cả khi bạn nghĩ nó phải kích hoạt.\n\nTrong phần `alert:` của cấu hình, hãy trỏ cảnh báo đến thực thể mà bạn muốn nó theo dõi.\n\nSpook Bạn thân của bạn."
         },
         "alert_unknown_notifiers": {
             "title": "{alert} gửi thông báo qua các hành động không còn nữa",
-            "description": "{alert} (`{entity_id}`) gửi thông báo qua các hành động mà tôi không tìm thấy.\n\n{notifiers}\n\nCảnh báo vẫn kích hoạt, nhưng các thông báo này không bao giờ đến nơi.\n\nTrong danh sách `notifiers:` của cảnh báo, hãy chọn các hành động thông báo thay thế hoặc bỏ những hành động cũ ra.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "{alert} (`{entity_id}`) gửi thông báo qua các hành động mà tôi không tìm thấy.\n\n{notifiers}\n\nCảnh báo vẫn kích hoạt, nhưng các thông báo này không bao giờ đến nơi.\n\nTrong danh sách `notifiers:` của cảnh báo, hãy chọn các hành động thông báo thay thế hoặc bỏ những hành động cũ ra.\n\nSpook Bạn thân của bạn."
         },
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) dùng các khu vực mà tôi không tìm thấy trong nhà bạn.\n\n{areas}\n\nCác khu vực này không còn cho một bước biết phải dùng thiết bị nào nữa.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn các khu vực mà bạn muốn dùng, hoặc xóa những khu vực cũ.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) dùng các khu vực mà tôi không tìm thấy trong nhà bạn.\n\n{areas}\n\nCác khu vực này không còn cho một bước biết phải dùng thiết bị nào nữa.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn các khu vực mà bạn muốn dùng, hoặc xóa những khu vực cũ.\n\nSpook Bạn thân của bạn.",
             "title": "{automation} dùng các khu vực không còn nữa"
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) dùng các điều kiện mà tôi không tìm thấy.\n\n{conditions}\n\nHome Assistant không thể tải tự động hóa này khi còn thiếu một loại điều kiện.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn một điều kiện khác, hoặc khôi phục bộ tích hợp đã cung cấp nó.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) dùng các điều kiện mà tôi không tìm thấy.\n\n{conditions}\n\nHome Assistant không thể tải tự động hóa này khi còn thiếu một loại điều kiện.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn một điều kiện khác, hoặc khôi phục bộ tích hợp đã cung cấp nó.\n\nSpook Bạn thân của bạn.",
             "title": "{automation} dùng các điều kiện mà tôi không tìm thấy"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) dùng các thiết bị mà tôi không tìm thấy trong nhà bạn.\n\n{devices}\n\nCác bước dùng những thiết bị này không còn đến được chúng nữa.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn các thiết bị thay thế, hoặc xóa những bước không còn phù hợp.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) dùng các thiết bị mà tôi không tìm thấy trong nhà bạn.\n\n{devices}\n\nCác bước dùng những thiết bị này không còn đến được chúng nữa.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn các thiết bị thay thế, hoặc xóa những bước không còn phù hợp.\n\nSpook Bạn thân của bạn.",
             "title": "{automation} dùng các thiết bị không còn nữa"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) vẫn dùng các tên thực thể mà tôi không tìm thấy trong nhà bạn.\n\n{entities}\n\nCác bước dùng những tên này không còn đến được mục tiêu của chúng nữa.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn thứ đã thế chỗ chúng, hoặc xóa chúng khỏi các bước dùng chúng.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) vẫn dùng các tên thực thể mà tôi không tìm thấy trong nhà bạn.\n\n{entities}\n\nCác bước dùng những tên này không còn đến được mục tiêu của chúng nữa.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn thứ đã thế chỗ chúng, hoặc xóa chúng khỏi các bước dùng chúng.\n\nSpook Bạn thân của bạn.",
             "title": "{automation} dùng những thứ không còn nữa"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) dùng các tầng mà tôi không tìm thấy trong nhà bạn.\n\n{floors}\n\nCác tầng này không còn cho một bước biết phải dùng thiết bị nào nữa.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn các tầng mà bạn muốn dùng, hoặc xóa những tầng cũ.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) dùng các tầng mà tôi không tìm thấy trong nhà bạn.\n\n{floors}\n\nCác tầng này không còn cho một bước biết phải dùng thiết bị nào nữa.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn các tầng mà bạn muốn dùng, hoặc xóa những tầng cũ.\n\nSpook Bạn thân của bạn.",
             "title": "{automation} dùng các tầng không còn nữa"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) dùng các nhãn mà tôi không tìm thấy trong nhà bạn.\n\n{labels}\n\nCác bước dùng những nhãn này không còn tìm được gì theo các nhãn đó nữa.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn các nhãn mà bạn muốn dùng, hoặc xóa những nhãn cũ.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) dùng các nhãn mà tôi không tìm thấy trong nhà bạn.\n\n{labels}\n\nCác bước dùng những nhãn này không còn tìm được gì theo các nhãn đó nữa.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn các nhãn mà bạn muốn dùng, hoặc xóa những nhãn cũ.\n\nSpook Bạn thân của bạn.",
             "title": "{automation} dùng các nhãn không còn nữa"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) gọi các hành động mà tôi không tìm thấy trong Home Assistant.\n\n{services}\n\nBước gọi một trong các hành động này không thể chạy nó.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn các hành động thay thế, hoặc khôi phục bộ tích hợp đã cung cấp chúng.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) gọi các hành động mà tôi không tìm thấy trong Home Assistant.\n\n{services}\n\nBước gọi một trong các hành động này không thể chạy nó.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn các hành động thay thế, hoặc khôi phục bộ tích hợp đã cung cấp chúng.\n\nSpook Bạn thân của bạn.",
             "title": "{automation} gọi các hành động không còn nữa"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) dùng các bộ kích hoạt mà tôi không tìm thấy.\n\n{triggers}\n\nHome Assistant không thể tải tự động hóa này khi còn thiếu một loại bộ kích hoạt.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn một bộ kích hoạt khác, hoặc khôi phục bộ tích hợp đã cung cấp nó.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) dùng các bộ kích hoạt mà tôi không tìm thấy.\n\n{triggers}\n\nHome Assistant không thể tải tự động hóa này khi còn thiếu một loại bộ kích hoạt.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn một bộ kích hoạt khác, hoặc khôi phục bộ tích hợp đã cung cấp nó.\n\nSpook Bạn thân của bạn.",
             "title": "{automation} dùng các bộ kích hoạt mà tôi không tìm thấy"
         },
         "empty_areas": {
@@ -1849,7 +1849,7 @@
                 "step": {
                     "init": {
                         "title": "Khu vực trống: {area}",
-                        "description": "Khu vực {area} không có thiết bị, không có thực thể, và không có gì nhắc đến nó.\n\nXóa nó đi, hoặc giữ lại và Spook sẽ thôi nhắc về nó.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "Khu vực {area} không có thiết bị, không có thực thể, và không có gì nhắc đến nó.\n\nXóa nó đi, hoặc giữ lại và Spook sẽ thôi nhắc về nó.\n\nSpook Bạn thân của bạn.",
                         "menu_options": {
                             "remove": "Xóa khu vực trống này",
                             "ignore": "Giữ lại, đừng nhắc nữa",
@@ -1870,7 +1870,7 @@
                 "step": {
                     "init": {
                         "title": "Tầng trống: {floor}",
-                        "description": "Tầng {floor} không có khu vực nào, và không có gì nhắc đến nó.\n\nXóa nó đi, hoặc giữ lại và Spook sẽ thôi nhắc về nó.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "Tầng {floor} không có khu vực nào, và không có gì nhắc đến nó.\n\nXóa nó đi, hoặc giữ lại và Spook sẽ thôi nhắc về nó.\n\nSpook Bạn thân của bạn.",
                         "menu_options": {
                             "remove": "Xóa tầng trống này",
                             "ignore": "Giữ lại, đừng nhắc nữa",
@@ -1891,7 +1891,7 @@
                 "step": {
                     "init": {
                         "title": "Bảng điều khiển năng lượng của bạn dùng các thực thể mà tôi không tìm thấy",
-                        "description": "Bảng điều khiển năng lượng của bạn dùng các thực thể mà tôi không tìm thấy.\n\n{entities}\n\nBảng điều khiển không nhận được số đo mới nào từ chúng. Nếu một cảm biến đã bị đổi tên, hãy chọn lại nó trong [Cài đặt năng lượng](/config/energy) để giữ lịch sử của nó trên bảng điều khiển.\n\nTôi có thể lấy ra các mục được đánh dấu là đã xóa. Xóa một đồng hồ đo sẽ đưa nguồn hoặc thiết bị của nó ra khỏi bảng điều khiển, kể cả lịch sử của nó. Xóa một giá hoặc chi phí chỉ làm trống thiết lập đó. Dữ liệu thống kê vẫn được lưu. Hãy tự kiểm tra các mục còn lại, hoặc bảo tôi bỏ qua chúng.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "Bảng điều khiển năng lượng của bạn dùng các thực thể mà tôi không tìm thấy.\n\n{entities}\n\nBảng điều khiển không nhận được số đo mới nào từ chúng. Nếu một cảm biến đã bị đổi tên, hãy chọn lại nó trong [Cài đặt năng lượng](/config/energy) để giữ lịch sử của nó trên bảng điều khiển.\n\nTôi có thể lấy ra các mục được đánh dấu là đã xóa. Xóa một đồng hồ đo sẽ đưa nguồn hoặc thiết bị của nó ra khỏi bảng điều khiển, kể cả lịch sử của nó. Xóa một giá hoặc chi phí chỉ làm trống thiết lập đó. Dữ liệu thống kê vẫn được lưu. Hãy tự kiểm tra các mục còn lại, hoặc bảo tôi bỏ qua chúng.\n\nSpook Bạn thân của bạn.",
                         "menu_options": {
                             "remove": "Lấy những thực thể đã xóa ra khỏi cấu hình năng lượng",
                             "manage": "Để tôi tự làm",
@@ -1913,7 +1913,7 @@
                 "step": {
                     "init": {
                         "title": "{group} có thành viên bị thiếu",
-                        "description": "{group} (`{entity_id}`) có các thành viên mà tôi không tìm thấy.\n\n{entities}\n\nCác thành viên bị thiếu không thể đóng góp trạng thái của chúng cho nhóm.\n\nVới một nhóm được tạo trong giao diện người dùng, tôi có thể thay một thành viên đã đổi tên bằng ID thực thể mới của nó. Tôi chỉ xóa một thành viên khi Home Assistant đã đánh dấu nó là đã xóa. Những thành viên khác có thể chỉ là chưa có mặt, như thực thể của một bộ tích hợp vẫn đang khởi động, nên hãy tự kiểm tra chúng. Hoặc bảo tôi bỏ qua chúng.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "{group} (`{entity_id}`) có các thành viên mà tôi không tìm thấy.\n\n{entities}\n\nCác thành viên bị thiếu không thể đóng góp trạng thái của chúng cho nhóm.\n\nVới một nhóm được tạo trong giao diện người dùng, tôi có thể thay một thành viên đã đổi tên bằng ID thực thể mới của nó. Tôi chỉ xóa một thành viên khi Home Assistant đã đánh dấu nó là đã xóa. Những thành viên khác có thể chỉ là chưa có mặt, như thực thể của một bộ tích hợp vẫn đang khởi động, nên hãy tự kiểm tra chúng. Hoặc bảo tôi bỏ qua chúng.\n\nSpook Bạn thân của bạn.",
                         "menu_options": {
                             "remove": "Xóa các thành viên đã bị xóa",
                             "manage": "Để tôi tự sửa",
@@ -1932,19 +1932,19 @@
             }
         },
         "homekit_unknown_entity_references": {
-            "description": "{bridge} dùng một bộ lọc có các tên thực thể mà tôi không tìm thấy.\n\n{entities}\n\nMột thực thể được bao gồm dưới tên cũ sẽ biến mất khỏi ứng dụng Nhà. Một thực thể bị ẩn dưới tên cũ có thể lại xuất hiện. Một cảm biến được liên kết với một phụ kiện, như pin hoặc chuông cửa của nó, sẽ kéo theo phần đó của phụ kiện khi nó mất đi.\n\nMở [HomeKit Bridge](/config/integrations/integration/homekit), chọn **Cấu hình** trên cầu nối này và chọn lại các thực thể. HomeKit tự liên kết cảm biến với phụ kiện, và **Cấu hình** không hiển thị các liên kết đó: hãy trả lại ID thực thể cũ cho cảm biến, hoặc xóa cầu nối này rồi thêm lại.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "{bridge} dùng một bộ lọc có các tên thực thể mà tôi không tìm thấy.\n\n{entities}\n\nMột thực thể được bao gồm dưới tên cũ sẽ biến mất khỏi ứng dụng Nhà. Một thực thể bị ẩn dưới tên cũ có thể lại xuất hiện. Một cảm biến được liên kết với một phụ kiện, như pin hoặc chuông cửa của nó, sẽ kéo theo phần đó của phụ kiện khi nó mất đi.\n\nMở [HomeKit Bridge](/config/integrations/integration/homekit), chọn **Cấu hình** trên cầu nối này và chọn lại các thực thể. HomeKit tự liên kết cảm biến với phụ kiện, và **Cấu hình** không hiển thị các liên kết đó: hãy trả lại ID thực thể cũ cho cảm biến, hoặc xóa cầu nối này rồi thêm lại.\n\nSpook Bạn thân của bạn.",
             "title": "{bridge} nêu tên các thực thể không còn nữa"
         },
         "homekit_unknown_entity_references_yaml": {
-            "description": "{bridge} dùng một bộ lọc có các tên thực thể mà tôi không tìm thấy.\n\n{entities}\n\nMột thực thể được bao gồm dưới tên cũ sẽ biến mất khỏi ứng dụng Nhà. Một thực thể bị ẩn dưới tên cũ có thể lại xuất hiện. Một cảm biến được liên kết với một phụ kiện, như pin hoặc chuông cửa của nó, sẽ kéo theo phần đó của phụ kiện khi nó mất đi.\n\nChỉnh sửa `filter` của cầu nối này dưới `homekit:` trong cấu hình YAML của bạn. Thay các tên cũ hoặc bỏ chúng ra. Một cảm biến được liên kết nằm trong `entity_config` của phụ kiện mà nó liên kết tới.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "{bridge} dùng một bộ lọc có các tên thực thể mà tôi không tìm thấy.\n\n{entities}\n\nMột thực thể được bao gồm dưới tên cũ sẽ biến mất khỏi ứng dụng Nhà. Một thực thể bị ẩn dưới tên cũ có thể lại xuất hiện. Một cảm biến được liên kết với một phụ kiện, như pin hoặc chuông cửa của nó, sẽ kéo theo phần đó của phụ kiện khi nó mất đi.\n\nChỉnh sửa `filter` của cầu nối này dưới `homekit:` trong cấu hình YAML của bạn. Thay các tên cũ hoặc bỏ chúng ra. Một cảm biến được liên kết nằm trong `entity_config` của phụ kiện mà nó liên kết tới.\n\nSpook Bạn thân của bạn.",
             "title": "{bridge} nêu tên các thực thể không còn nữa"
         },
         "lovelace_missing_resources": {
-            "description": "Các tài nguyên bảng điều khiển này trỏ đến những tệp mà tôi không tìm thấy.\n\n{resources}\n\nMột thẻ cần một trong số chúng sẽ không tải được. Thường là do thẻ tùy chỉnh đã bị gỡ bỏ, còn tài nguyên của nó thì ở lại.\n\nMở [trang Tài nguyên](/config/lovelace/resources) và sửa hoặc xóa các tài nguyên này. Trang đó nằm sau dấu ba chấm, ở góc trên bên phải, trên trang Bảng điều khiển.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "Các tài nguyên bảng điều khiển này trỏ đến những tệp mà tôi không tìm thấy.\n\n{resources}\n\nMột thẻ cần một trong số chúng sẽ không tải được. Thường là do thẻ tùy chỉnh đã bị gỡ bỏ, còn tài nguyên của nó thì ở lại.\n\nMở [trang Tài nguyên](/config/lovelace/resources) và sửa hoặc xóa các tài nguyên này. Trang đó nằm sau dấu ba chấm, ở góc trên bên phải, trên trang Bảng điều khiển.\n\nSpook Bạn thân của bạn.",
             "title": "Tài nguyên bảng điều khiển trỏ đến các tệp không còn nữa"
         },
         "lovelace_missing_resources_yaml": {
-            "description": "Các tài nguyên bảng điều khiển này trỏ đến những tệp mà tôi không tìm thấy.\n\n{resources}\n\nMột thẻ cần một trong số chúng sẽ không tải được. Thường là do thẻ tùy chỉnh đã bị gỡ bỏ, còn tài nguyên của nó thì ở lại.\n\nCác tài nguyên này nằm trong cấu hình YAML của bạn. Trong phần `resources:` của cấu hình bảng điều khiển, hãy sửa hoặc xóa chúng.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "Các tài nguyên bảng điều khiển này trỏ đến những tệp mà tôi không tìm thấy.\n\n{resources}\n\nMột thẻ cần một trong số chúng sẽ không tải được. Thường là do thẻ tùy chỉnh đã bị gỡ bỏ, còn tài nguyên của nó thì ở lại.\n\nCác tài nguyên này nằm trong cấu hình YAML của bạn. Trong phần `resources:` của cấu hình bảng điều khiển, hãy sửa hoặc xóa chúng.\n\nSpook Bạn thân của bạn.",
             "title": "Tài nguyên bảng điều khiển trỏ đến các tệp không còn nữa"
         },
         "lovelace_duplicate_resources": {
@@ -1953,7 +1953,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} là tài nguyên bảng điều khiển nhiều hơn một lần",
-                        "description": "Tài nguyên bảng điều khiển này được liệt kê nhiều hơn một lần. Số lần được liệt kê: {count}\n\n{resources}\n\nTrình duyệt tải mọi bản sao. Thẻ tự đăng ký ở bản đầu tiên, và bản tiếp theo thất bại, trông giống như một thẻ bị hỏng. Thường là do một tài nguyên cho phiên bản mới đã được thêm bên cạnh tài nguyên cũ.\n\nTôi có thể dọn các bản thừa và giữ lại bản được thêm sau cùng.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "Tài nguyên bảng điều khiển này được liệt kê nhiều hơn một lần. Số lần được liệt kê: {count}\n\n{resources}\n\nTrình duyệt tải mọi bản sao. Thẻ tự đăng ký ở bản đầu tiên, và bản tiếp theo thất bại, trông giống như một thẻ bị hỏng. Thường là do một tài nguyên cho phiên bản mới đã được thêm bên cạnh tài nguyên cũ.\n\nTôi có thể dọn các bản thừa và giữ lại bản được thêm sau cùng.\n\nSpook Bạn thân của bạn.",
                         "menu_options": {
                             "remove": "Dọn các bản thừa, giữ bản gần đây nhất",
                             "ignore": "Cứ để đó, đừng nhắc nữa",
@@ -1969,15 +1969,15 @@
             }
         },
         "lovelace_unknown_area_references": {
-            "description": "{dashboard} dùng các khu vực mà tôi không tìm thấy trong nhà bạn.\n\n{areas}\n\nCác thẻ dùng những khu vực này không thể tìm thấy các thiết bị trong đó.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và chọn các khu vực mà bạn muốn dùng, hoặc xóa những khu vực cũ.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "{dashboard} dùng các khu vực mà tôi không tìm thấy trong nhà bạn.\n\n{areas}\n\nCác thẻ dùng những khu vực này không thể tìm thấy các thiết bị trong đó.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và chọn các khu vực mà bạn muốn dùng, hoặc xóa những khu vực cũ.\n\nSpook Bạn thân của bạn.",
             "title": "{dashboard} dùng các khu vực không còn nữa"
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) vẫn dùng các tên thực thể mà tôi không tìm thấy trong nhà bạn.\n\n{entities}\n\nCác thẻ không thể hiển thị giá trị hiện tại hay điều khiển bất cứ thứ gì bằng những tên này.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và chọn các thực thể hiện tại, hoặc xóa những thực thể cũ khỏi các thẻ dùng chúng.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{dashboard}]({edit}) vẫn dùng các tên thực thể mà tôi không tìm thấy trong nhà bạn.\n\n{entities}\n\nCác thẻ không thể hiển thị giá trị hiện tại hay điều khiển bất cứ thứ gì bằng những tên này.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và chọn các thực thể hiện tại, hoặc xóa những thực thể cũ khỏi các thẻ dùng chúng.\n\nSpook Bạn thân của bạn.",
             "title": "{dashboard} dùng những thứ không còn nữa"
         },
         "lovelace_unknown_service_references": {
-            "description": "[{dashboard}]({edit}) gọi các hành động mà tôi không tìm thấy trong Home Assistant.\n\n{services}\n\nMột nút gọi một trong các hành động này không làm gì khi bạn chọn nó.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và chọn các hành động thay thế, hoặc khôi phục bộ tích hợp đã cung cấp chúng.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{dashboard}]({edit}) gọi các hành động mà tôi không tìm thấy trong Home Assistant.\n\n{services}\n\nMột nút gọi một trong các hành động này không làm gì khi bạn chọn nó.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và chọn các hành động thay thế, hoặc khôi phục bộ tích hợp đã cung cấp chúng.\n\nSpook Bạn thân của bạn.",
             "title": "{dashboard} gọi các hành động không còn nữa"
         },
         "min_max_unknown_sources": {
@@ -1986,7 +1986,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} dùng các cảm biến mà tôi không tìm thấy",
-                        "description": "{helper} (`{entity_id}`) kết hợp số đo từ các cảm biến mà tôi không tìm thấy.\n\n{sources}\n\nCác cảm biến này không đóng góp số đo nào cho kết quả.\n\nChọn các cảm biến thay thế trong cài đặt của biến trợ giúp, để tôi xóa những cảm biến được đánh dấu là đã xóa, hoặc bảo tôi bỏ qua chúng.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "{helper} (`{entity_id}`) kết hợp số đo từ các cảm biến mà tôi không tìm thấy.\n\n{sources}\n\nCác cảm biến này không đóng góp số đo nào cho kết quả.\n\nChọn các cảm biến thay thế trong cài đặt của biến trợ giúp, để tôi xóa những cảm biến được đánh dấu là đã xóa, hoặc bảo tôi bỏ qua chúng.\n\nSpook Bạn thân của bạn.",
                         "menu_options": {
                             "remove": "Xóa các thành viên đã bị xóa",
                             "manage": "Để tôi tự sửa",
@@ -2003,7 +2003,7 @@
             }
         },
         "notify_unknown_group_members": {
-            "description": "Nhóm thông báo `{group}` gửi tin nhắn qua các hành động mà tôi không tìm thấy.\n\n{members}\n\nCác thành viên khác vẫn nhận được thông báo của họ. Những người nhận này không nhận được gì.\n\nTrong danh sách `services:` của nhóm, hãy dùng các hành động thông báo hiện tại hoặc bỏ những hành động cũ ra.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "Nhóm thông báo `{group}` gửi tin nhắn qua các hành động mà tôi không tìm thấy.\n\n{members}\n\nCác thành viên khác vẫn nhận được thông báo của họ. Những người nhận này không nhận được gì.\n\nTrong danh sách `services:` của nhóm, hãy dùng các hành động thông báo hiện tại hoặc bỏ những hành động cũ ra.\n\nSpook Bạn thân của bạn.",
             "title": "{group} gửi thông báo qua các hành động không còn nữa"
         },
         "orphaned_statistics": {
@@ -2012,7 +2012,7 @@
                 "step": {
                     "init": {
                         "title": "Thống kê dài hạn không có thực thể",
-                        "description": "Home Assistant lưu thống kê dài hạn cho những thứ này, và không còn thực thể nào đi cùng chúng nữa.\n\n{statistics}\n\nThường là do một cảm biến đã bị gỡ bỏ còn lịch sử của nó thì ở lại. Chúng chiếm chỗ trong cơ sở dữ liệu của bạn, và hiện ra làm lựa chọn trong các biểu đồ và bảng điều khiển năng lượng.\n\nTôi có thể xóa chúng. Việc đó vứt bỏ lịch sử vĩnh viễn, nên tôi sẽ xem lại một lần nữa trước, và để yên bất cứ thứ gì đã quay lại trong lúc đó.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "Home Assistant lưu thống kê dài hạn cho những thứ này, và không còn thực thể nào đi cùng chúng nữa.\n\n{statistics}\n\nThường là do một cảm biến đã bị gỡ bỏ còn lịch sử của nó thì ở lại. Chúng chiếm chỗ trong cơ sở dữ liệu của bạn, và hiện ra làm lựa chọn trong các biểu đồ và bảng điều khiển năng lượng.\n\nTôi có thể xóa chúng. Việc đó vứt bỏ lịch sử vĩnh viễn, nên tôi sẽ xem lại một lần nữa trước, và để yên bất cứ thứ gì đã quay lại trong lúc đó.\n\nSpook Bạn thân của bạn.",
                         "menu_options": {
                             "remove": "Xóa các thống kê này",
                             "manage": "Để tôi tự làm",
@@ -2035,7 +2035,7 @@
                 "step": {
                     "init": {
                         "title": "{person} dùng các trình theo dõi mà tôi không tìm thấy",
-                        "description": "{person} dùng các trình theo dõi thiết bị mà tôi không tìm thấy.\n\n{device_trackers}\n\nCác trình theo dõi này không thể cập nhật vị trí của người này.\n\nHãy tự cập nhật các trình theo dõi, để tôi xóa những trình theo dõi được đánh dấu là đã xóa, hoặc bảo tôi bỏ qua chúng.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "{person} dùng các trình theo dõi thiết bị mà tôi không tìm thấy.\n\n{device_trackers}\n\nCác trình theo dõi này không thể cập nhật vị trí của người này.\n\nHãy tự cập nhật các trình theo dõi, để tôi xóa những trình theo dõi được đánh dấu là đã xóa, hoặc bảo tôi bỏ qua chúng.\n\nSpook Bạn thân của bạn.",
                         "menu_options": {
                             "remove": "Xóa các trình theo dõi thiết bị đã bị xóa",
                             "ignore": "Giữ lại, đừng nhắc nữa",
@@ -2052,68 +2052,68 @@
             }
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name} được đặt để bỏ qua các vùng mà tôi không tìm thấy.\n\n{zones}\n\nCác tên này không có tác dụng. Nếu một vùng đã bị đổi tên, những người ở trong đó không còn được bỏ qua nữa.\n\nChỉnh sửa cài đặt khoảng cách và chọn các vùng mà bạn muốn bỏ qua, hoặc bỏ những tên cũ ra.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "{name} được đặt để bỏ qua các vùng mà tôi không tìm thấy.\n\n{zones}\n\nCác tên này không có tác dụng. Nếu một vùng đã bị đổi tên, những người ở trong đó không còn được bỏ qua nữa.\n\nChỉnh sửa cài đặt khoảng cách và chọn các vùng mà bạn muốn bỏ qua, hoặc bỏ những tên cũ ra.\n\nSpook Bạn thân của bạn.",
             "title": "{name} bỏ qua các vùng không còn nữa"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name} theo dõi những người hoặc trình theo dõi thiết bị mà tôi không tìm thấy.\n\n{entities}\n\nBộ tích hợp khoảng cách không thể cập nhật khoảng cách cho chúng.\n\nChỉnh sửa cài đặt khoảng cách và chọn những người hoặc trình theo dõi hiện tại, hoặc bỏ những mục cũ ra.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "{name} theo dõi những người hoặc trình theo dõi thiết bị mà tôi không tìm thấy.\n\n{entities}\n\nBộ tích hợp khoảng cách không thể cập nhật khoảng cách cho chúng.\n\nChỉnh sửa cài đặt khoảng cách và chọn những người hoặc trình theo dõi hiện tại, hoặc bỏ những mục cũ ra.\n\nSpook Bạn thân của bạn.",
             "title": "{name} theo dõi những người hoặc thiết bị không còn nữa"
         },
         "proximity_unknown_zone": {
-            "description": "{name} đo khoảng cách đến một vùng mà tôi không tìm thấy, `{zone}`.\n\nKhông có vùng đó, bộ tích hợp khoảng cách không thể biết ai đang ở cách bao xa.\n\nVùng được cố định khi bạn thiết lập khoảng cách. Hãy xóa thiết lập khoảng cách này và, nếu bạn vẫn cần nó, thiết lập lại với vùng hiện tại.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "{name} đo khoảng cách đến một vùng mà tôi không tìm thấy, `{zone}`.\n\nKhông có vùng đó, bộ tích hợp khoảng cách không thể biết ai đang ở cách bao xa.\n\nVùng được cố định khi bạn thiết lập khoảng cách. Hãy xóa thiết lập khoảng cách này và, nếu bạn vẫn cần nó, thiết lập lại với vùng hiện tại.\n\nSpook Bạn thân của bạn.",
             "title": "{zone} không còn nữa"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) vẫn dùng các tên thực thể mà tôi không tìm thấy trong nhà bạn.\n\n{entities}\n\nKích hoạt cảnh không thể thay đổi các thực thể này.\n\n[Chỉnh sửa cảnh]({edit}) và chọn các thực thể đã thay thế chúng, hoặc bỏ chúng ra khỏi cảnh.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{scene}]({edit}) vẫn dùng các tên thực thể mà tôi không tìm thấy trong nhà bạn.\n\n{entities}\n\nKích hoạt cảnh không thể thay đổi các thực thể này.\n\n[Chỉnh sửa cảnh]({edit}) và chọn các thực thể đã thay thế chúng, hoặc bỏ chúng ra khỏi cảnh.\n\nSpook Bạn thân của bạn.",
             "title": "{scene} dùng những thứ không còn nữa"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) dùng các khu vực mà tôi không tìm thấy trong nhà bạn.\n\n{areas}\n\nCác khu vực này không còn cho một bước biết phải dùng thiết bị nào nữa.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn các khu vực mà bạn muốn dùng, hoặc xóa những khu vực cũ.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{script}]({edit}) (`{entity_id}`) dùng các khu vực mà tôi không tìm thấy trong nhà bạn.\n\n{areas}\n\nCác khu vực này không còn cho một bước biết phải dùng thiết bị nào nữa.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn các khu vực mà bạn muốn dùng, hoặc xóa những khu vực cũ.\n\nSpook Bạn thân của bạn.",
             "title": "{script} dùng các khu vực không còn nữa"
         },
         "script_unknown_condition_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) dùng các điều kiện mà tôi không tìm thấy.\n\n{conditions}\n\nHome Assistant không thể tải tập lệnh này khi còn thiếu một loại điều kiện.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn một điều kiện khác, hoặc khôi phục bộ tích hợp đã cung cấp nó.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{script}]({edit}) (`{entity_id}`) dùng các điều kiện mà tôi không tìm thấy.\n\n{conditions}\n\nHome Assistant không thể tải tập lệnh này khi còn thiếu một loại điều kiện.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn một điều kiện khác, hoặc khôi phục bộ tích hợp đã cung cấp nó.\n\nSpook Bạn thân của bạn.",
             "title": "{script} dùng các điều kiện mà tôi không tìm thấy"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) dùng các thiết bị mà tôi không tìm thấy trong nhà bạn.\n\n{devices}\n\nCác bước dùng những thiết bị này không còn đến được chúng nữa.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn các thiết bị thay thế, hoặc xóa những bước không còn phù hợp.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{script}]({edit}) (`{entity_id}`) dùng các thiết bị mà tôi không tìm thấy trong nhà bạn.\n\n{devices}\n\nCác bước dùng những thiết bị này không còn đến được chúng nữa.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn các thiết bị thay thế, hoặc xóa những bước không còn phù hợp.\n\nSpook Bạn thân của bạn.",
             "title": "{script} dùng các thiết bị không còn nữa"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) vẫn dùng các tên thực thể mà tôi không tìm thấy trong nhà bạn.\n\n{entities}\n\nCác bước dùng những tên này không còn đến được mục tiêu của chúng nữa.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn thứ đã thế chỗ chúng, hoặc xóa chúng khỏi các bước dùng chúng.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{script}]({edit}) (`{entity_id}`) vẫn dùng các tên thực thể mà tôi không tìm thấy trong nhà bạn.\n\n{entities}\n\nCác bước dùng những tên này không còn đến được mục tiêu của chúng nữa.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn thứ đã thế chỗ chúng, hoặc xóa chúng khỏi các bước dùng chúng.\n\nSpook Bạn thân của bạn.",
             "title": "{script} dùng những thứ không còn nữa"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) dùng các tầng mà tôi không tìm thấy trong nhà bạn.\n\n{floors}\n\nCác tầng này không còn cho một bước biết phải dùng thiết bị nào nữa.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn các tầng mà bạn muốn dùng, hoặc xóa những tầng cũ.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{script}]({edit}) (`{entity_id}`) dùng các tầng mà tôi không tìm thấy trong nhà bạn.\n\n{floors}\n\nCác tầng này không còn cho một bước biết phải dùng thiết bị nào nữa.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn các tầng mà bạn muốn dùng, hoặc xóa những tầng cũ.\n\nSpook Bạn thân của bạn.",
             "title": "{script} dùng các tầng không còn nữa"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) dùng các nhãn mà tôi không tìm thấy trong nhà bạn.\n\n{labels}\n\nCác bước dùng những nhãn này không còn tìm được gì theo các nhãn đó nữa.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn các nhãn mà bạn muốn dùng, hoặc xóa những nhãn cũ.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{script}]({edit}) (`{entity_id}`) dùng các nhãn mà tôi không tìm thấy trong nhà bạn.\n\n{labels}\n\nCác bước dùng những nhãn này không còn tìm được gì theo các nhãn đó nữa.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn các nhãn mà bạn muốn dùng, hoặc xóa những nhãn cũ.\n\nSpook Bạn thân của bạn.",
             "title": "{script} dùng các nhãn không còn nữa"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) gọi các hành động mà tôi không tìm thấy trong Home Assistant.\n\n{services}\n\nBước gọi một trong các hành động này không thể chạy nó.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn các hành động thay thế, hoặc khôi phục bộ tích hợp đã cung cấp chúng.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{script}]({edit}) (`{entity_id}`) gọi các hành động mà tôi không tìm thấy trong Home Assistant.\n\n{services}\n\nBước gọi một trong các hành động này không thể chạy nó.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn các hành động thay thế, hoặc khôi phục bộ tích hợp đã cung cấp chúng.\n\nSpook Bạn thân của bạn.",
             "title": "{script} gọi các hành động không còn nữa"
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) dùng các bộ kích hoạt mà tôi không tìm thấy.\n\n{triggers}\n\nHome Assistant không thể tải tập lệnh này khi còn thiếu một loại bộ kích hoạt.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn một bộ kích hoạt khác, hoặc khôi phục bộ tích hợp đã cung cấp nó.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{script}]({edit}) (`{entity_id}`) dùng các bộ kích hoạt mà tôi không tìm thấy.\n\n{triggers}\n\nHome Assistant không thể tải tập lệnh này khi còn thiếu một loại bộ kích hoạt.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn một bộ kích hoạt khác, hoặc khôi phục bộ tích hợp đã cung cấp nó.\n\nSpook Bạn thân của bạn.",
             "title": "{script} dùng các bộ kích hoạt mà tôi không tìm thấy"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) vẫn dùng các tên thực thể mà tôi không tìm thấy trong nhà bạn.\n\n{entities}\n\nBản mẫu không thể đọc giá trị hiện tại từ các thực thể này.\n\nChỉnh sửa biến trợ giúp bản mẫu và dùng các ID thực thể hiện tại, hoặc xóa những ID cũ.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) vẫn dùng các tên thực thể mà tôi không tìm thấy trong nhà bạn.\n\n{entities}\n\nBản mẫu không thể đọc giá trị hiện tại từ các thực thể này.\n\nChỉnh sửa biến trợ giúp bản mẫu và dùng các ID thực thể hiện tại, hoặc xóa những ID cũ.\n\nSpook Bạn thân của bạn.",
             "title": "{helper} dùng những thứ không còn nữa"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) gọi các hành động mà tôi không tìm thấy trong Home Assistant.\n\n{services}\n\nBản mẫu không thể chạy các hành động này.\n\nChỉnh sửa biến trợ giúp bản mẫu và chọn các hành động thay thế, hoặc khôi phục bộ tích hợp đã cung cấp chúng.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) gọi các hành động mà tôi không tìm thấy trong Home Assistant.\n\n{services}\n\nBản mẫu không thể chạy các hành động này.\n\nChỉnh sửa biến trợ giúp bản mẫu và chọn các hành động thay thế, hoặc khôi phục bộ tích hợp đã cung cấp chúng.\n\nSpook Bạn thân của bạn.",
             "title": "{helper} gọi các hành động không còn nữa"
         },
         "unknown_customized_entities": {
-            "description": "Phần thiết lập `customize:` của bạn nêu tên những thực thể mà tôi không tìm thấy.\n\n{entities}\n\nTên, biểu tượng hoặc các thiết lập khác bạn đã chọn ở đây không còn áp dụng cho thứ gì nữa.\n\nHãy chỉnh sửa `customize:` trong cấu hình của bạn. Chuyển các thiết lập sang ID thực thể hiện tại hoặc xóa những mục bạn không còn cần.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "Phần thiết lập `customize:` của bạn nêu tên những thực thể mà tôi không tìm thấy.\n\n{entities}\n\nTên, biểu tượng hoặc các thiết lập khác bạn đã chọn ở đây không còn áp dụng cho thứ gì nữa.\n\nHãy chỉnh sửa `customize:` trong cấu hình của bạn. Chuyển các thiết lập sang ID thực thể hiện tại hoặc xóa những mục bạn không còn cần.\n\nSpook Bạn thân của bạn.",
             "title": "Các tùy chỉnh của bạn nêu tên những thực thể đã không còn"
         },
         "unknown_engines": {
             "title": "{pipeline} dùng các công cụ giọng nói đã không còn",
-            "description": "{pipeline} dựa vào những công cụ giọng nói mà tôi không tìm thấy.\n\n{engines}\n\nMột yêu cầu bằng giọng nói sẽ dừng lại khi đến bước cần một trong các công cụ này.\n\nHãy mở trợ lý này trong [Trợ lý giọng nói](/config/voice-assistants/assistants) và chọn công cụ thay thế cho từng cái bị thiếu.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "{pipeline} dựa vào những công cụ giọng nói mà tôi không tìm thấy.\n\n{engines}\n\nMột yêu cầu bằng giọng nói sẽ dừng lại khi đến bước cần một trong các công cụ này.\n\nHãy mở trợ lý này trong [Trợ lý giọng nói](/config/voice-assistants/assistants) và chọn công cụ thay thế cho từng cái bị thiếu.\n\nSpook Bạn thân của bạn."
         },
         "unknown_helper_source_references": {
             "title": "{helper} dùng các nguồn mà tôi không tìm thấy",
@@ -2121,7 +2121,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} dùng các nguồn mà tôi không tìm thấy",
-                        "description": "{helper} (`{domain}`, `{entity_id}`) dùng các nguồn mà tôi không tìm thấy.\n\n{sources}\n\nBiến trợ giúp này không thể nhận cập nhật từ các nguồn đó. {usage}\n\nHãy tự kiểm tra thiết lập nguồn, hoặc bảo tôi bỏ qua biến trợ giúp này. Nếu mọi nguồn bị thiếu đều được đánh dấu là đã xóa, tôi có thể xóa toàn bộ biến trợ giúp.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "{helper} (`{domain}`, `{entity_id}`) dùng các nguồn mà tôi không tìm thấy.\n\n{sources}\n\nBiến trợ giúp này không thể nhận cập nhật từ các nguồn đó. {usage}\n\nHãy tự kiểm tra thiết lập nguồn, hoặc bảo tôi bỏ qua biến trợ giúp này. Nếu mọi nguồn bị thiếu đều được đánh dấu là đã xóa, tôi có thể xóa toàn bộ biến trợ giúp.\n\nSpook Bạn thân của bạn.",
                         "menu_options": {
                             "remove": "Xóa biến trợ giúp này",
                             "manage": "Để tôi tự sửa",
@@ -2142,7 +2142,7 @@
                 "step": {
                     "init": {
                         "title": "Bản thiết kế không được dùng: {blueprint}",
-                        "description": "Bản thiết kế {blueprint} không được dùng bởi bất kỳ {domain} nào.\n\nXóa nó đi, hoặc giữ lại và Spook sẽ thôi nhắc về nó.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "Bản thiết kế {blueprint} không được dùng bởi bất kỳ {domain} nào.\n\nXóa nó đi, hoặc giữ lại và Spook sẽ thôi nhắc về nó.\n\nSpook Bạn thân của bạn.",
                         "menu_options": {
                             "remove": "Xóa bản thiết kế không được dùng này",
                             "ignore": "Giữ lại, đừng nhắc nữa",
@@ -2162,7 +2162,7 @@
                 "step": {
                     "init": {
                         "title": "Nhãn không được dùng: {label}",
-                        "description": "Nhãn {label} không được gắn cho thực thể, thiết bị hay khu vực nào, và không có gì nhắc đến nó.\n\nXóa nó đi, hoặc giữ lại và Spook sẽ thôi nhắc về nó.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "Nhãn {label} không được gắn cho thực thể, thiết bị hay khu vực nào, và không có gì nhắc đến nó.\n\nXóa nó đi, hoặc giữ lại và Spook sẽ thôi nhắc về nó.\n\nSpook Bạn thân của bạn.",
                         "menu_options": {
                             "remove": "Xóa nhãn không được dùng này",
                             "ignore": "Giữ lại, đừng nhắc nữa",
@@ -2194,7 +2194,7 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Cần khởi động lại",
-                        "description": "Để Spook 👻 hoàn tất việc thiết lập, Home Assistant cần được khởi động lại.\n\nChọn gửi để khởi động lại Home Assistant ngay bây giờ.\n\nSpook 👻 Bạn thân của bạn."
+                        "description": "Để Spook hoàn tất việc thiết lập, Home Assistant cần được khởi động lại.\n\nChọn gửi để khởi động lại Home Assistant ngay bây giờ.\n\nSpook Bạn thân của bạn."
                     }
                 }
             }
@@ -2205,7 +2205,7 @@
                 "step": {
                     "init": {
                         "title": "{area} bị thiếu cảm biến nhiệt độ",
-                        "description": "{area} dùng một cảm biến nhiệt độ mà tôi không tìm thấy.\n\n{entities}\n\nAssist và các thẻ khu vực không thể lấy số đo nhiệt độ từ nó.\n\nHãy chọn một cảm biến thay thế trong phần cài đặt khu vực, hoặc bảo tôi bỏ qua chuyện này. Tôi có thể xóa trống một thiết lập nếu cảm biến của nó được đánh dấu là đã xóa.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "{area} dùng một cảm biến nhiệt độ mà tôi không tìm thấy.\n\n{entities}\n\nAssist và các thẻ khu vực không thể lấy số đo nhiệt độ từ nó.\n\nHãy chọn một cảm biến thay thế trong phần cài đặt khu vực, hoặc bảo tôi bỏ qua chuyện này. Tôi có thể xóa trống một thiết lập nếu cảm biến của nó được đánh dấu là đã xóa.\n\nSpook Bạn thân của bạn.",
                         "menu_options": {
                             "remove": "Xóa trống thiết lập",
                             "manage": "Để tôi tự sửa",
@@ -2226,7 +2226,7 @@
                 "step": {
                     "init": {
                         "title": "{area} bị thiếu cảm biến độ ẩm",
-                        "description": "{area} dùng một cảm biến độ ẩm mà tôi không tìm thấy.\n\n{entities}\n\nAssist và các thẻ khu vực không thể nhận số đo độ ẩm từ nó.\n\nChọn một cảm biến thay thế trong cài đặt khu vực, hoặc bảo tôi bỏ qua chuyện này. Tôi có thể làm trống một thiết lập nếu cảm biến của nó được đánh dấu là đã xóa.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "{area} dùng một cảm biến độ ẩm mà tôi không tìm thấy.\n\n{entities}\n\nAssist và các thẻ khu vực không thể nhận số đo độ ẩm từ nó.\n\nChọn một cảm biến thay thế trong cài đặt khu vực, hoặc bảo tôi bỏ qua chuyện này. Tôi có thể làm trống một thiết lập nếu cảm biến của nó được đánh dấu là đã xóa.\n\nSpook Bạn thân của bạn.",
                         "menu_options": {
                             "remove": "Xóa trống thiết lập",
                             "manage": "Để tôi tự sửa",
@@ -2247,7 +2247,7 @@
                 "step": {
                     "init": {
                         "title": "{area} có cảm biến nhiệt độ và độ ẩm bị thiếu",
-                        "description": "{area} dùng các cảm biến nhiệt độ và độ ẩm mà tôi không tìm thấy.\n\n{entities}\n\nAssist và các thẻ khu vực không thể nhận các số đo này từ chúng.\n\nChọn các cảm biến thay thế trong cài đặt khu vực, hoặc bảo tôi bỏ qua chuyện này. Tôi có thể làm trống một thiết lập nếu cảm biến của nó được đánh dấu là đã xóa.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "{area} dùng các cảm biến nhiệt độ và độ ẩm mà tôi không tìm thấy.\n\n{entities}\n\nAssist và các thẻ khu vực không thể nhận các số đo này từ chúng.\n\nChọn các cảm biến thay thế trong cài đặt khu vực, hoặc bảo tôi bỏ qua chuyện này. Tôi có thể làm trống một thiết lập nếu cảm biến của nó được đánh dấu là đã xóa.\n\nSpook Bạn thân của bạn.",
                         "menu_options": {
                             "remove": "Làm trống thiết lập của các cảm biến đã xóa",
                             "manage": "Để tôi tự sửa",
@@ -2264,130 +2264,130 @@
         },
         "automation_unknown_attribute_references": {
             "title": "{automation} đọc các thuộc tính mà tôi không tìm thấy",
-            "description": "[{automation}]({edit}) (`{entity_id}`) đọc các thuộc tính mà tôi không tìm thấy.\n\n{attributes}\n\nMột phép kiểm tra cho một trong các thuộc tính này có thể bỏ lỡ một thay đổi. Một bản mẫu đọc nó sẽ không nhận được giá trị nào.\n\n[Chỉnh sửa tự động hóa]({edit}) và dùng một thuộc tính mà thực thể cung cấp.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "[{automation}]({edit}) (`{entity_id}`) đọc các thuộc tính mà tôi không tìm thấy.\n\n{attributes}\n\nMột phép kiểm tra cho một trong các thuộc tính này có thể bỏ lỡ một thay đổi. Một bản mẫu đọc nó sẽ không nhận được giá trị nào.\n\n[Chỉnh sửa tự động hóa]({edit}) và dùng một thuộc tính mà thực thể cung cấp.\n\nSpook Bạn thân của bạn."
         },
         "script_unknown_attribute_references": {
             "title": "{script} đọc các thuộc tính mà tôi không tìm thấy",
-            "description": "[{script}]({edit}) (`{entity_id}`) đọc các thuộc tính mà tôi không tìm thấy.\n\n{attributes}\n\nMột phép kiểm tra cho một trong các thuộc tính này có thể bỏ lỡ một thay đổi. Một bản mẫu đọc nó sẽ không nhận được giá trị nào.\n\n[Chỉnh sửa tập lệnh]({edit}) và dùng một thuộc tính mà thực thể cung cấp.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "[{script}]({edit}) (`{entity_id}`) đọc các thuộc tính mà tôi không tìm thấy.\n\n{attributes}\n\nMột phép kiểm tra cho một trong các thuộc tính này có thể bỏ lỡ một thay đổi. Một bản mẫu đọc nó sẽ không nhận được giá trị nào.\n\n[Chỉnh sửa tập lệnh]({edit}) và dùng một thuộc tính mà thực thể cung cấp.\n\nSpook Bạn thân của bạn."
         },
         "lovelace_unknown_attribute_references": {
-            "description": "[{dashboard}]({edit}) đọc các thuộc tính mà tôi không tìm thấy.\n\n{attributes}\n\nCác thẻ không nhận được giá trị nào từ những thuộc tính này. Các phép kiểm tra hiển thị cần những giá trị đó không thể khớp được.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và dùng một thuộc tính mà thực thể cung cấp.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{dashboard}]({edit}) đọc các thuộc tính mà tôi không tìm thấy.\n\n{attributes}\n\nCác thẻ không nhận được giá trị nào từ những thuộc tính này. Các phép kiểm tra hiển thị cần những giá trị đó không thể khớp được.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và dùng một thuộc tính mà thực thể cung cấp.\n\nSpook Bạn thân của bạn.",
             "title": "{dashboard} đọc các thuộc tính mà tôi không tìm thấy"
         },
         "template_unknown_attribute_references": {
             "title": "{helper} đọc các thuộc tính mà tôi không tìm thấy",
-            "description": "[{helper}]({edit}) (`{entity_id}`) đọc các thuộc tính mà tôi không tìm thấy.\n\n{attributes}\n\nBản mẫu không nhận được giá trị nào khi đọc một trong các thuộc tính này.\n\n[Chỉnh sửa biến trợ giúp bản mẫu]({edit}) và dùng các thuộc tính mà thực thể cung cấp.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "[{helper}]({edit}) (`{entity_id}`) đọc các thuộc tính mà tôi không tìm thấy.\n\n{attributes}\n\nBản mẫu không nhận được giá trị nào khi đọc một trong các thuộc tính này.\n\n[Chỉnh sửa biến trợ giúp bản mẫu]({edit}) và dùng các thuộc tính mà thực thể cung cấp.\n\nSpook Bạn thân của bạn."
         },
         "template_unknown_attribute_references_yaml": {
             "title": "{name} đọc các thuộc tính mà tôi không tìm thấy",
-            "description": "{name} (`{entity_id}`) đọc các thuộc tính mà tôi không tìm thấy.\n\n{attributes}\n\nBản mẫu không nhận được giá trị nào khi đọc một trong các thuộc tính này.\n\nTrong phần `template:` của cấu hình YAML, hãy dùng các thuộc tính mà thực thể cung cấp. Sau đó tải lại các thực thể bản mẫu.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "{name} (`{entity_id}`) đọc các thuộc tính mà tôi không tìm thấy.\n\n{attributes}\n\nBản mẫu không nhận được giá trị nào khi đọc một trong các thuộc tính này.\n\nTrong phần `template:` của cấu hình YAML, hãy dùng các thuộc tính mà thực thể cung cấp. Sau đó tải lại các thực thể bản mẫu.\n\nSpook Bạn thân của bạn."
         },
         "automation_unknown_state_references": {
             "title": "{automation} kiểm tra các trạng thái mà tôi chưa từng thấy",
-            "description": "[{automation}]({edit}) (`{entity_id}`) kiểm tra các trạng thái mà tôi chưa từng thấy.\n\n{states}\n\nMột bộ kích hoạt chờ một trong các trạng thái này có thể không bao giờ kích hoạt. Một điều kiện tìm nó có thể không bao giờ thỏa mãn.\n\n[Chỉnh sửa tự động hóa]({edit}) và kiểm tra cách viết so với trạng thái thực tế của thực thể. `On` và `on` là khác nhau.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "[{automation}]({edit}) (`{entity_id}`) kiểm tra các trạng thái mà tôi chưa từng thấy.\n\n{states}\n\nMột bộ kích hoạt chờ một trong các trạng thái này có thể không bao giờ kích hoạt. Một điều kiện tìm nó có thể không bao giờ thỏa mãn.\n\n[Chỉnh sửa tự động hóa]({edit}) và kiểm tra cách viết so với trạng thái thực tế của thực thể. `On` và `on` là khác nhau.\n\nSpook Bạn thân của bạn."
         },
         "script_unknown_state_references": {
             "title": "{script} kiểm tra các trạng thái mà tôi chưa từng thấy",
-            "description": "[{script}]({edit}) (`{entity_id}`) kiểm tra các trạng thái mà tôi chưa từng thấy.\n\n{states}\n\nMột bộ kích hoạt chờ một trong các trạng thái này có thể không bao giờ kích hoạt. Một điều kiện tìm nó có thể không bao giờ thỏa mãn.\n\n[Chỉnh sửa tập lệnh]({edit}) và kiểm tra cách viết so với trạng thái thực tế của thực thể. `On` và `on` là khác nhau.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "[{script}]({edit}) (`{entity_id}`) kiểm tra các trạng thái mà tôi chưa từng thấy.\n\n{states}\n\nMột bộ kích hoạt chờ một trong các trạng thái này có thể không bao giờ kích hoạt. Một điều kiện tìm nó có thể không bao giờ thỏa mãn.\n\n[Chỉnh sửa tập lệnh]({edit}) và kiểm tra cách viết so với trạng thái thực tế của thực thể. `On` và `on` là khác nhau.\n\nSpook Bạn thân của bạn."
         },
         "lovelace_unknown_state_references": {
             "title": "{dashboard} kiểm tra các trạng thái mà tôi chưa từng thấy",
-            "description": "[{dashboard}]({edit}) kiểm tra các trạng thái mà tôi chưa từng thấy.\n\n{states}\n\nMột điều kiện hiển thị tìm một trong các trạng thái này có thể không bao giờ khớp. Một hình ảnh được chọn cho trạng thái đó có thể không bao giờ xuất hiện.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và kiểm tra cách viết so với trạng thái thực tế của thực thể. `On` và `on` là khác nhau.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "[{dashboard}]({edit}) kiểm tra các trạng thái mà tôi chưa từng thấy.\n\n{states}\n\nMột điều kiện hiển thị tìm một trong các trạng thái này có thể không bao giờ khớp. Một hình ảnh được chọn cho trạng thái đó có thể không bao giờ xuất hiện.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và kiểm tra cách viết so với trạng thái thực tế của thực thể. `On` và `on` là khác nhau.\n\nSpook Bạn thân của bạn."
         },
         "automation_unknown_trigger_id_references": {
             "title": "{automation} kiểm tra các ID bộ kích hoạt mà nó không bao giờ gửi",
-            "description": "[{automation}]({edit}) (`{entity_id}`) kiểm tra các ID mà tôi không tìm thấy ở bất kỳ bộ kích hoạt nào của nó.\n\n{trigger_ids}\n\nKhông bộ kích hoạt nào của nó có các ID này, nên một điều kiện chờ một trong số đó không thể khớp.\n\n[Chỉnh sửa tự động hóa]({edit}) và dùng ID của một bộ kích hoạt hiện có, hoặc đặt ID khớp cho bộ kích hoạt mà bạn muốn.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "[{automation}]({edit}) (`{entity_id}`) kiểm tra các ID mà tôi không tìm thấy ở bất kỳ bộ kích hoạt nào của nó.\n\n{trigger_ids}\n\nKhông bộ kích hoạt nào của nó có các ID này, nên một điều kiện chờ một trong số đó không thể khớp.\n\n[Chỉnh sửa tự động hóa]({edit}) và dùng ID của một bộ kích hoạt hiện có, hoặc đặt ID khớp cho bộ kích hoạt mà bạn muốn.\n\nSpook Bạn thân của bạn."
         },
         "lovelace_unknown_view_references": {
             "title": "{dashboard} liên kết đến các chế độ xem không còn nữa",
-            "description": "[{dashboard}]({edit}) liên kết đến các chế độ xem bảng điều khiển mà tôi không tìm thấy.\n\n{paths}\n\nThay vào đó, các liên kết này mở chế độ xem đầu tiên của bảng điều khiển đích.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và trỏ mỗi liên kết đến chế độ xem mà bạn muốn nó mở.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "[{dashboard}]({edit}) liên kết đến các chế độ xem bảng điều khiển mà tôi không tìm thấy.\n\n{paths}\n\nThay vào đó, các liên kết này mở chế độ xem đầu tiên của bảng điều khiển đích.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và trỏ mỗi liên kết đến chế độ xem mà bạn muốn nó mở.\n\nSpook Bạn thân của bạn."
         },
         "automation_never_true_templates": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) có các bản mẫu không bao giờ có thể thỏa mãn, bất kể điều gì xảy ra trong nhà bạn.\n\n{templates}\n\nVới cách chúng được viết, chúng không bao giờ cho ra `true`. Một điều kiện có bản mẫu như vậy không bao giờ thỏa mãn, một bộ kích hoạt không bao giờ kích hoạt, và một lần chờ chỉ kết thúc khi hết thời gian chờ. Trong `not_to` hoặc `not_from`, chúng không bỏ qua gì cả.\n\nThường là do dấu ngoặc kép bao quanh bản mẫu, thiếu dấu ngoặc nhọn, hoặc dùng `on` ở nơi điều kiện cần `true`. Phần Tìm hiểu thêm liệt kê mọi nguyên nhân.\n\n[Chỉnh sửa tự động hóa]({edit}) và làm cho mỗi bản mẫu cho ra `true` khi nó cần thỏa mãn. Một bộ kích hoạt trạng thái hoặc điều kiện trạng thái không bao giờ kết xuất bản mẫu trong `to`, `from`, `not_to`, `not_from` hay `state` của nó: ở đó hãy dùng một bộ kích hoạt hoặc điều kiện bản mẫu thay thế.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) có các bản mẫu không bao giờ có thể thỏa mãn, bất kể điều gì xảy ra trong nhà bạn.\n\n{templates}\n\nVới cách chúng được viết, chúng không bao giờ cho ra `true`. Một điều kiện có bản mẫu như vậy không bao giờ thỏa mãn, một bộ kích hoạt không bao giờ kích hoạt, và một lần chờ chỉ kết thúc khi hết thời gian chờ. Trong `not_to` hoặc `not_from`, chúng không bỏ qua gì cả.\n\nThường là do dấu ngoặc kép bao quanh bản mẫu, thiếu dấu ngoặc nhọn, hoặc dùng `on` ở nơi điều kiện cần `true`. Phần Tìm hiểu thêm liệt kê mọi nguyên nhân.\n\n[Chỉnh sửa tự động hóa]({edit}) và làm cho mỗi bản mẫu cho ra `true` khi nó cần thỏa mãn. Một bộ kích hoạt trạng thái hoặc điều kiện trạng thái không bao giờ kết xuất bản mẫu trong `to`, `from`, `not_to`, `not_from` hay `state` của nó: ở đó hãy dùng một bộ kích hoạt hoặc điều kiện bản mẫu thay thế.\n\nSpook Bạn thân của bạn.",
             "title": "{automation} có các bản mẫu không bao giờ có thể thỏa mãn"
         },
         "script_never_true_templates": {
             "title": "{script} có các bản mẫu không bao giờ có thể thỏa mãn",
-            "description": "[{script}]({edit}) (`{entity_id}`) có các bản mẫu không bao giờ có thể thỏa mãn, bất kể điều gì xảy ra trong nhà bạn.\n\n{templates}\n\nVới cách chúng được viết, chúng không bao giờ cho ra `true`. Một điều kiện có bản mẫu như vậy không bao giờ thỏa mãn, và một lần chờ chỉ kết thúc khi hết thời gian chờ. Trong `not_to` hoặc `not_from`, một lần chờ kết thúc khi có bất kỳ thay đổi nào.\n\nThường là do dấu ngoặc kép bao quanh bản mẫu, thiếu dấu ngoặc nhọn, hoặc dùng `on` ở nơi điều kiện cần `true`. Phần Tìm hiểu thêm liệt kê mọi nguyên nhân.\n\n[Chỉnh sửa tập lệnh]({edit}) và làm cho mỗi bản mẫu cho ra `true` khi nó cần thỏa mãn. Một bộ kích hoạt trạng thái hoặc điều kiện trạng thái không bao giờ kết xuất bản mẫu trong `to`, `from`, `not_to`, `not_from` hay `state` của nó: ở đó hãy dùng một bộ kích hoạt hoặc điều kiện bản mẫu thay thế.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "[{script}]({edit}) (`{entity_id}`) có các bản mẫu không bao giờ có thể thỏa mãn, bất kể điều gì xảy ra trong nhà bạn.\n\n{templates}\n\nVới cách chúng được viết, chúng không bao giờ cho ra `true`. Một điều kiện có bản mẫu như vậy không bao giờ thỏa mãn, và một lần chờ chỉ kết thúc khi hết thời gian chờ. Trong `not_to` hoặc `not_from`, một lần chờ kết thúc khi có bất kỳ thay đổi nào.\n\nThường là do dấu ngoặc kép bao quanh bản mẫu, thiếu dấu ngoặc nhọn, hoặc dùng `on` ở nơi điều kiện cần `true`. Phần Tìm hiểu thêm liệt kê mọi nguyên nhân.\n\n[Chỉnh sửa tập lệnh]({edit}) và làm cho mỗi bản mẫu cho ra `true` khi nó cần thỏa mãn. Một bộ kích hoạt trạng thái hoặc điều kiện trạng thái không bao giờ kết xuất bản mẫu trong `to`, `from`, `not_to`, `not_from` hay `state` của nó: ở đó hãy dùng một bộ kích hoạt hoặc điều kiện bản mẫu thay thế.\n\nSpook Bạn thân của bạn."
         },
         "automation_unknown_config_entry_references": {
             "title": "{automation} có các hành động cần bạn chọn lại bộ tích hợp",
-            "description": "[{automation}]({edit}) (`{entity_id}`) có các hành động không thể dùng bộ tích hợp đã chọn cho chúng.\n\n{config_entries}\n\nTôi thấy một lựa chọn không còn nữa hoặc thuộc về một bộ tích hợp khác. Bước dùng nó không thể chạy.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn lại bộ tích hợp trong mỗi hành động bị ảnh hưởng.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "[{automation}]({edit}) (`{entity_id}`) có các hành động không thể dùng bộ tích hợp đã chọn cho chúng.\n\n{config_entries}\n\nTôi thấy một lựa chọn không còn nữa hoặc thuộc về một bộ tích hợp khác. Bước dùng nó không thể chạy.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn lại bộ tích hợp trong mỗi hành động bị ảnh hưởng.\n\nSpook Bạn thân của bạn."
         },
         "script_unknown_config_entry_references": {
             "title": "{script} có các hành động cần bạn chọn lại bộ tích hợp",
-            "description": "[{script}]({edit}) (`{entity_id}`) có các hành động không thể dùng bộ tích hợp đã chọn cho chúng.\n\n{config_entries}\n\nTôi thấy một lựa chọn không còn nữa hoặc thuộc về một bộ tích hợp khác. Bước dùng nó không thể chạy.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn lại bộ tích hợp trong mỗi hành động bị ảnh hưởng.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "[{script}]({edit}) (`{entity_id}`) có các hành động không thể dùng bộ tích hợp đã chọn cho chúng.\n\n{config_entries}\n\nTôi thấy một lựa chọn không còn nữa hoặc thuộc về một bộ tích hợp khác. Bước dùng nó không thể chạy.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn lại bộ tích hợp trong mỗi hành động bị ảnh hưởng.\n\nSpook Bạn thân của bạn."
         },
         "automation_unknown_icons": {
             "title": "{automation} dùng các biểu tượng mà tôi không tìm thấy",
-            "description": "[{automation}]({edit}) (`{entity_id}`) dùng các biểu tượng mà tôi không tìm thấy.\n\n{icons}\n\nCác biểu tượng này hiện ra thành những chỗ trống.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn biểu tượng thay thế từ bộ chọn biểu tượng.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "[{automation}]({edit}) (`{entity_id}`) dùng các biểu tượng mà tôi không tìm thấy.\n\n{icons}\n\nCác biểu tượng này hiện ra thành những chỗ trống.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn biểu tượng thay thế từ bộ chọn biểu tượng.\n\nSpook Bạn thân của bạn."
         },
         "script_unknown_icons": {
             "title": "{script} dùng các biểu tượng mà tôi không tìm thấy",
-            "description": "[{script}]({edit}) (`{entity_id}`) dùng các biểu tượng mà tôi không tìm thấy.\n\n{icons}\n\nCác biểu tượng này hiện ra thành những chỗ trống.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn biểu tượng thay thế từ bộ chọn biểu tượng.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "[{script}]({edit}) (`{entity_id}`) dùng các biểu tượng mà tôi không tìm thấy.\n\n{icons}\n\nCác biểu tượng này hiện ra thành những chỗ trống.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn biểu tượng thay thế từ bộ chọn biểu tượng.\n\nSpook Bạn thân của bạn."
         },
         "lovelace_unknown_icons": {
-            "description": "[{dashboard}]({edit}) dùng các biểu tượng mà tôi không tìm thấy.\n\n{icons}\n\nCác biểu tượng này hiện ra thành những chỗ trống. Tôi đã kiểm tra bộ Material Design Icons đi kèm Home Assistant (phiên bản {version}).\n\n[Chỉnh sửa bảng điều khiển]({edit}) và chọn các biểu tượng thay thế. Với biểu tượng trên thanh bên, hãy mở cài đặt bảng điều khiển.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{dashboard}]({edit}) dùng các biểu tượng mà tôi không tìm thấy.\n\n{icons}\n\nCác biểu tượng này hiện ra thành những chỗ trống. Tôi đã kiểm tra bộ Material Design Icons đi kèm Home Assistant (phiên bản {version}).\n\n[Chỉnh sửa bảng điều khiển]({edit}) và chọn các biểu tượng thay thế. Với biểu tượng trên thanh bên, hãy mở cài đặt bảng điều khiển.\n\nSpook Bạn thân của bạn.",
             "title": "{dashboard} dùng các biểu tượng mà tôi không tìm thấy"
         },
         "unknown_icons": {
             "title": "Phần cài đặt của bạn dùng những biểu tượng sẽ không hiện ra",
-            "description": "Phần cài đặt của bạn dùng những biểu tượng mà tôi không tìm thấy trong bộ Material Design Icons đi kèm Home Assistant (phiên bản {version}).\n\n{icons}\n\nMột chỗ trống hiện ra ở vị trí của mỗi biểu tượng.\n\nHãy chọn biểu tượng thay thế ở nơi nó được đặt. Với thực thể, biến trợ giúp, vùng, khu vực, tầng hoặc nhãn, hãy mở phần cài đặt của nó. Với danh mục, hãy mở danh sách nơi bạn dùng nó. Với tùy chỉnh YAML, hãy chỉnh sửa `customize:`.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "Phần cài đặt của bạn dùng những biểu tượng mà tôi không tìm thấy trong bộ Material Design Icons đi kèm Home Assistant (phiên bản {version}).\n\n{icons}\n\nMột chỗ trống hiện ra ở vị trí của mỗi biểu tượng.\n\nHãy chọn biểu tượng thay thế ở nơi nó được đặt. Với thực thể, biến trợ giúp, vùng, khu vực, tầng hoặc nhãn, hãy mở phần cài đặt của nó. Với danh mục, hãy mở danh sách nơi bạn dùng nó. Với tùy chỉnh YAML, hãy chỉnh sửa `customize:`.\n\nSpook Bạn thân của bạn."
         },
         "automation_unknown_user_references": {
             "title": "{automation} nêu tên các tài khoản người dùng không còn nữa",
-            "description": "[{automation}]({edit}) (`{entity_id}`) vẫn nêu tên các tài khoản người dùng không còn nữa.\n\n{users}\n\nMột phép kiểm tra cho một trong những người dùng này không còn khớp được với ai nữa.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn những người dùng hiện tại, hoặc bỏ phép kiểm tra.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "[{automation}]({edit}) (`{entity_id}`) vẫn nêu tên các tài khoản người dùng không còn nữa.\n\n{users}\n\nMột phép kiểm tra cho một trong những người dùng này không còn khớp được với ai nữa.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn những người dùng hiện tại, hoặc bỏ phép kiểm tra.\n\nSpook Bạn thân của bạn."
         },
         "script_unknown_user_references": {
             "title": "{script} nêu tên các tài khoản người dùng không còn nữa",
-            "description": "[{script}]({edit}) (`{entity_id}`) vẫn nêu tên các tài khoản người dùng không còn nữa.\n\n{users}\n\nMột phép kiểm tra cho một trong những người dùng này không còn khớp được với ai nữa.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn những người dùng hiện tại, hoặc bỏ phép kiểm tra.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "[{script}]({edit}) (`{entity_id}`) vẫn nêu tên các tài khoản người dùng không còn nữa.\n\n{users}\n\nMột phép kiểm tra cho một trong những người dùng này không còn khớp được với ai nữa.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn những người dùng hiện tại, hoặc bỏ phép kiểm tra.\n\nSpook Bạn thân của bạn."
         },
         "lovelace_unknown_user_references": {
             "title": "{dashboard} nêu tên các tài khoản người dùng không còn nữa",
-            "description": "[{dashboard}]({edit}) vẫn nêu tên các tài khoản người dùng không còn nữa.\n\n{users}\n\nBất cứ thứ gì chỉ hiển thị cho những người dùng này đều bị ẩn với tất cả mọi người. Một miễn trừ xác nhận dành cho họ không còn áp dụng nữa.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và cập nhật người dùng trong các thiết lập bị ảnh hưởng, hoặc xóa những thiết lập mà bạn không còn cần.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "[{dashboard}]({edit}) vẫn nêu tên các tài khoản người dùng không còn nữa.\n\n{users}\n\nBất cứ thứ gì chỉ hiển thị cho những người dùng này đều bị ẩn với tất cả mọi người. Một miễn trừ xác nhận dành cho họ không còn áp dụng nữa.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và cập nhật người dùng trong các thiết lập bị ảnh hưởng, hoặc xóa những thiết lập mà bạn không còn cần.\n\nSpook Bạn thân của bạn."
         },
         "lovelace_unknown_theme_references": {
             "title": "{dashboard} dùng các chủ đề không còn nữa",
-            "description": "[{dashboard}]({edit}) yêu cầu các chủ đề mà tôi không tìm thấy.\n\n{themes}\n\nCác thẻ, phần và chế độ xem dùng những chủ đề này nhận giao diện mặc định.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và chọn một chủ đề khác, hoặc thêm lại chủ đề bị thiếu.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "[{dashboard}]({edit}) yêu cầu các chủ đề mà tôi không tìm thấy.\n\n{themes}\n\nCác thẻ, phần và chế độ xem dùng những chủ đề này nhận giao diện mặc định.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và chọn một chủ đề khác, hoặc thêm lại chủ đề bị thiếu.\n\nSpook Bạn thân của bạn."
         },
         "template_unknown_entity_references_yaml": {
             "title": "{name} dùng những thứ không còn nữa",
-            "description": "{name} (`{entity_id}`) vẫn dùng các tên thực thể mà tôi không tìm thấy trong nhà bạn.\n\n{entities}\n\nBản mẫu không thể đọc giá trị hiện tại từ các thực thể này.\n\nTrong phần `template:` của cấu hình YAML, hãy dùng các ID thực thể hiện tại, hoặc xóa những ID cũ. Sau đó tải lại các thực thể bản mẫu.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "{name} (`{entity_id}`) vẫn dùng các tên thực thể mà tôi không tìm thấy trong nhà bạn.\n\n{entities}\n\nBản mẫu không thể đọc giá trị hiện tại từ các thực thể này.\n\nTrong phần `template:` của cấu hình YAML, hãy dùng các ID thực thể hiện tại, hoặc xóa những ID cũ. Sau đó tải lại các thực thể bản mẫu.\n\nSpook Bạn thân của bạn."
         },
         "template_unknown_service_references_yaml": {
             "title": "{name} gọi các hành động không còn nữa",
-            "description": "{name} (`{entity_id}`) gọi các hành động mà tôi không tìm thấy trong Home Assistant.\n\n{services}\n\nBản mẫu không thể chạy các hành động này.\n\nTrong phần `template:` của cấu hình YAML, hãy chọn các hành động thay thế, hoặc khôi phục bộ tích hợp đã cung cấp chúng. Sau đó tải lại các thực thể bản mẫu.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "{name} (`{entity_id}`) gọi các hành động mà tôi không tìm thấy trong Home Assistant.\n\n{services}\n\nBản mẫu không thể chạy các hành động này.\n\nTrong phần `template:` của cấu hình YAML, hãy chọn các hành động thay thế, hoặc khôi phục bộ tích hợp đã cung cấp chúng. Sau đó tải lại các thực thể bản mẫu.\n\nSpook Bạn thân của bạn."
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) dùng các hàm bản mẫu ở chỗ mà bản mẫu không dùng được chúng.\n\n{limited_functions}\n\nMột vài bản mẫu được tính ở nơi không thể tra cứu bất cứ thứ gì trong nhà bạn: `trigger_variables`, một số phần của bộ kích hoạt như `at` của bộ kích hoạt thời gian, một `enabled` dạng bản mẫu, và các bộ kích hoạt của một `wait_for_trigger`. Ở đó, các hàm này lần nào cũng thất bại. Trong `trigger_variables`, tự động hóa không bao giờ chạy. Trong một bộ kích hoạt, bộ kích hoạt đó không bao giờ kích hoạt.\n\n[Chỉnh sửa tự động hóa]({edit}). Với `trigger_variables` và các bộ kích hoạt, hãy dùng một giá trị cố định, hoặc kích hoạt theo thứ thay đổi. Với `enabled` của một điều kiện, hãy đặt một điều kiện bản mẫu bên cạnh nó. Với một `wait_for_trigger`, hãy tính giá trị trong một bước `variables` trước nó.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) dùng các hàm bản mẫu ở chỗ mà bản mẫu không dùng được chúng.\n\n{limited_functions}\n\nMột vài bản mẫu được tính ở nơi không thể tra cứu bất cứ thứ gì trong nhà bạn: `trigger_variables`, một số phần của bộ kích hoạt như `at` của bộ kích hoạt thời gian, một `enabled` dạng bản mẫu, và các bộ kích hoạt của một `wait_for_trigger`. Ở đó, các hàm này lần nào cũng thất bại. Trong `trigger_variables`, tự động hóa không bao giờ chạy. Trong một bộ kích hoạt, bộ kích hoạt đó không bao giờ kích hoạt.\n\n[Chỉnh sửa tự động hóa]({edit}). Với `trigger_variables` và các bộ kích hoạt, hãy dùng một giá trị cố định, hoặc kích hoạt theo thứ thay đổi. Với `enabled` của một điều kiện, hãy đặt một điều kiện bản mẫu bên cạnh nó. Với một `wait_for_trigger`, hãy tính giá trị trong một bước `variables` trước nó.\n\nSpook Bạn thân của bạn.",
             "title": "{automation} dùng các hàm bản mẫu ở chỗ chúng không thể hoạt động"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) có các bộ kích hoạt sự kiện chờ một thiết bị mà Home Assistant đã tách thành mỗi bộ tích hợp một thiết bị.\n\n{split_device_event_triggers}\n\nKể từ Home Assistant 2026.8, mỗi phần có ID riêng, và các sự kiện đi kèm ID mới. Các bộ kích hoạt này không bao giờ kích hoạt.\n\n[Chỉnh sửa tự động hóa]({edit}) và, trong dữ liệu sự kiện của mỗi bộ kích hoạt, thay `device_id` cũ bằng cái mới được liệt kê ở trên. Làm tương tự với mọi `wait_for_trigger` trong các hành động.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) có các bộ kích hoạt sự kiện chờ một thiết bị mà Home Assistant đã tách thành mỗi bộ tích hợp một thiết bị.\n\n{split_device_event_triggers}\n\nKể từ Home Assistant 2026.8, mỗi phần có ID riêng, và các sự kiện đi kèm ID mới. Các bộ kích hoạt này không bao giờ kích hoạt.\n\n[Chỉnh sửa tự động hóa]({edit}) và, trong dữ liệu sự kiện của mỗi bộ kích hoạt, thay `device_id` cũ bằng cái mới được liệt kê ở trên. Làm tương tự với mọi `wait_for_trigger` trong các hành động.\n\nSpook Bạn thân của bạn.",
             "title": "{automation} chờ sự kiện từ các thiết bị đã bị tách"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) dùng các thiết bị mà Home Assistant đã tách thành mỗi bộ tích hợp một thiết bị.\n\n{split_devices}\n\nKể từ Home Assistant 2026.8, một thiết bị từng thuộc về nhiều hơn một bộ tích hợp giờ là mỗi bộ tích hợp một thiết bị, mỗi thiết bị có ID riêng. Hiện tại ID cũ vẫn đến được các thiết bị mới, nên mọi thứ vẫn tiếp tục hoạt động cho đến Home Assistant 2027.8.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn lại thiết bị: trình chỉnh sửa sẽ đưa ra thiết bị đã thế chỗ nó.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) dùng các thiết bị mà Home Assistant đã tách thành mỗi bộ tích hợp một thiết bị.\n\n{split_devices}\n\nKể từ Home Assistant 2026.8, một thiết bị từng thuộc về nhiều hơn một bộ tích hợp giờ là mỗi bộ tích hợp một thiết bị, mỗi thiết bị có ID riêng. Hiện tại ID cũ vẫn đến được các thiết bị mới, nên mọi thứ vẫn tiếp tục hoạt động cho đến Home Assistant 2027.8.\n\n[Chỉnh sửa tự động hóa]({edit}) và chọn lại thiết bị: trình chỉnh sửa sẽ đưa ra thiết bị đã thế chỗ nó.\n\nSpook Bạn thân của bạn.",
             "title": "{automation} dùng các thiết bị đã bị tách"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) có các bản mẫu so sánh một trạng thái với một con số, hoặc với `true` hay `false`.\n\n{states_compared}\n\nTrạng thái luôn là văn bản, ngay cả khi nó trông giống một con số. Vì vậy phép kiểm tra luôn cho cùng một kết quả, và bộ kích hoạt, điều kiện hoặc bước chứa nó không bao giờ làm đúng như những gì bạn đọc thấy.\n\n[Chỉnh sửa tự động hóa]({edit}) và so sánh với văn bản, như `is_state('switch.kitchen', 'on')`, hoặc chuyển trạng thái thành số trước: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) có các bản mẫu so sánh một trạng thái với một con số, hoặc với `true` hay `false`.\n\n{states_compared}\n\nTrạng thái luôn là văn bản, ngay cả khi nó trông giống một con số. Vì vậy phép kiểm tra luôn cho cùng một kết quả, và bộ kích hoạt, điều kiện hoặc bước chứa nó không bao giờ làm đúng như những gì bạn đọc thấy.\n\n[Chỉnh sửa tự động hóa]({edit}) và so sánh với văn bản, như `is_state('switch.kitchen', 'on')`, hoặc chuyển trạng thái thành số trước: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Bạn thân của bạn.",
             "title": "{automation} so sánh trạng thái với số"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) có các bản mẫu làm toán trực tiếp với một trạng thái.\n\n{states_as_numbers}\n\nTrạng thái luôn là văn bản, ngay cả khi nó trông giống một con số. Bản mẫu dừng lại ở đó, nên bộ kích hoạt, điều kiện hoặc bước chứa nó lần nào cũng thất bại.\n\n[Chỉnh sửa tự động hóa]({edit}) và chuyển trạng thái thành số trước, kèm một giá trị mặc định cho lúc nó không phải là số: `states('sensor.temperature') | float(0) > 20`, hoặc `| int(0)` cho số nguyên.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) có các bản mẫu làm toán trực tiếp với một trạng thái.\n\n{states_as_numbers}\n\nTrạng thái luôn là văn bản, ngay cả khi nó trông giống một con số. Bản mẫu dừng lại ở đó, nên bộ kích hoạt, điều kiện hoặc bước chứa nó lần nào cũng thất bại.\n\n[Chỉnh sửa tự động hóa]({edit}) và chuyển trạng thái thành số trước, kèm một giá trị mặc định cho lúc nó không phải là số: `states('sensor.temperature') | float(0) > 20`, hoặc `| int(0)` cho số nguyên.\n\nSpook Bạn thân của bạn.",
             "title": "{automation} dùng trạng thái như số"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) có các bản mẫu gọi những hàm mà Home Assistant không có.\n\n{functions}\n\nMột bản mẫu dừng lại khi gặp một trong các hàm này, nên bộ kích hoạt, điều kiện hoặc bước chứa nó lần nào cũng thất bại.\n\nThường là do gõ sai, như `state()` trong khi ý là `states()`, hoặc là hàm của một bộ tích hợp không còn được cài đặt.\n\n[Chỉnh sửa tự động hóa]({edit}) và dùng một hàm mà Home Assistant có, hoặc cài đặt lại bộ tích hợp bổ sung hàm đó.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) có các bản mẫu gọi những hàm mà Home Assistant không có.\n\n{functions}\n\nMột bản mẫu dừng lại khi gặp một trong các hàm này, nên bộ kích hoạt, điều kiện hoặc bước chứa nó lần nào cũng thất bại.\n\nThường là do gõ sai, như `state()` trong khi ý là `states()`, hoặc là hàm của một bộ tích hợp không còn được cài đặt.\n\n[Chỉnh sửa tự động hóa]({edit}) và dùng một hàm mà Home Assistant có, hoặc cài đặt lại bộ tích hợp bổ sung hàm đó.\n\nSpook Bạn thân của bạn.",
             "title": "{automation} gọi các hàm bản mẫu mà Home Assistant không có"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) có các bản mẫu đọc những tên không được thứ gì gán giá trị.\n\n{variables}\n\nMột tên như vậy cho ra kết quả trống, nên phép so sánh với nó lần nào cũng kết thúc như nhau. Đọc sâu thêm một cấp, như `sensor.temperature`, thì bản mẫu dừng lại.\n\nThường là do văn bản thiếu dấu ngoặc, như `off` trong khi ý là `'off'`, hoặc một biến mà tự động hóa không bao giờ đặt.\n\n[Chỉnh sửa tự động hóa]({edit}) và đặt văn bản trong dấu ngoặc, hoặc gán giá trị cho biến dưới `variables`.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) có các bản mẫu đọc những tên không được thứ gì gán giá trị.\n\n{variables}\n\nMột tên như vậy cho ra kết quả trống, nên phép so sánh với nó lần nào cũng kết thúc như nhau. Đọc sâu thêm một cấp, như `sensor.temperature`, thì bản mẫu dừng lại.\n\nThường là do văn bản thiếu dấu ngoặc, như `off` trong khi ý là `'off'`, hoặc một biến mà tự động hóa không bao giờ đặt.\n\n[Chỉnh sửa tự động hóa]({edit}) và đặt văn bản trong dấu ngoặc, hoặc gán giá trị cho biến dưới `variables`.\n\nSpook Bạn thân của bạn.",
             "title": "{automation} đọc các biến bản mẫu không bao giờ có giá trị"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) giao thực thể cho các hành động chỉ hoạt động với một loại thực thể khác.\n\n{targets}\n\nMột hành động như `input_number.set_value` chỉ hoạt động với các thực thể `input_number`. Khi được giao một thực thể `number`, nó không làm gì cả, và tự động hóa cứ tiếp tục như thể mọi thứ đã xong.\n\n[Chỉnh sửa tự động hóa]({edit}) và dùng hành động thuộc đúng loại của thực thể, như `number.set_value` cho một thực thể `number`, hoặc chọn thực thể mà hành động đó nhắm đến.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) giao thực thể cho các hành động chỉ hoạt động với một loại thực thể khác.\n\n{targets}\n\nMột hành động như `input_number.set_value` chỉ hoạt động với các thực thể `input_number`. Khi được giao một thực thể `number`, nó không làm gì cả, và tự động hóa cứ tiếp tục như thể mọi thứ đã xong.\n\n[Chỉnh sửa tự động hóa]({edit}) và dùng hành động thuộc đúng loại của thực thể, như `number.set_value` cho một thực thể `number`, hoặc chọn thực thể mà hành động đó nhắm đến.\n\nSpook Bạn thân của bạn.",
             "title": "{automation} giao sai loại thực thể cho các hành động"
         },
         "energy_unknown_solar_forecasts": {
@@ -2396,7 +2396,7 @@
                 "step": {
                     "init": {
                         "title": "Bảng điều khiển năng lượng của bạn dùng các dự báo năng lượng mặt trời không còn nữa",
-                        "description": "Các tấm pin mặt trời của bạn lấy dự báo từ những bộ tích hợp không còn nữa.\n\n{config_entries}\n\nBảng điều khiển năng lượng không hiển thị dự báo nào cho chúng. Cài đặt năng lượng chỉ liệt kê các dự báo có tồn tại, nên ở đó không có gì để bỏ chọn.\n\nĐã thêm lại bộ tích hợp? Hãy chọn nó trong [Cài đặt năng lượng](/config/energy) dưới các tấm pin mặt trời của bạn. Hoặc để tôi lấy những cái cũ ra giúp bạn. Các tấm pin mặt trời và lịch sử của chúng vẫn được giữ lại.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "Các tấm pin mặt trời của bạn lấy dự báo từ những bộ tích hợp không còn nữa.\n\n{config_entries}\n\nBảng điều khiển năng lượng không hiển thị dự báo nào cho chúng. Cài đặt năng lượng chỉ liệt kê các dự báo có tồn tại, nên ở đó không có gì để bỏ chọn.\n\nĐã thêm lại bộ tích hợp? Hãy chọn nó trong [Cài đặt năng lượng](/config/energy) dưới các tấm pin mặt trời của bạn. Hoặc để tôi lấy những cái cũ ra giúp bạn. Các tấm pin mặt trời và lịch sử của chúng vẫn được giữ lại.\n\nSpook Bạn thân của bạn.",
                         "menu_options": {
                             "remove": "Lấy chúng ra khỏi cấu hình năng lượng",
                             "manage": "Để tôi tự làm",
@@ -2413,47 +2413,47 @@
         },
         "lovelace_public_www_files": {
             "title": "Bất kỳ ai cũng có thể tải xuống các tệp trong {folder}",
-            "description": "Thư mục `{folder}` chứa các tệp không phải là mã của bảng điều khiển, và tôi không tìm thấy liên kết nào đến chúng. Số tệp: {count}\n\n{files}\n\nHome Assistant cung cấp thư mục `www` tại `/local/` mà không cần đăng nhập. Bất kỳ ai truy cập được Home Assistant của bạn, và biết hoặc đoán ra tên tệp, đều có thể tải tệp đó xuống. Thường là do một bộ tích hợp lưu tệp ở đây cho một bảng điều khiển, như ảnh chụp từ camera.\n\nHãy tìm xem bộ tích hợp nào ghi vào đây, và liệu nó có thể lưu tệp ở nơi khác không. Đang được dùng ở đâu đó mà tôi chưa xem, hoặc để công khai cũng không sao? Hãy bỏ qua sửa chữa này, và tôi sẽ để yên thư mục này. Phần Tìm hiểu thêm cho biết tôi đã xem ở những đâu.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "Thư mục `{folder}` chứa các tệp không phải là mã của bảng điều khiển, và tôi không tìm thấy liên kết nào đến chúng. Số tệp: {count}\n\n{files}\n\nHome Assistant cung cấp thư mục `www` tại `/local/` mà không cần đăng nhập. Bất kỳ ai truy cập được Home Assistant của bạn, và biết hoặc đoán ra tên tệp, đều có thể tải tệp đó xuống. Thường là do một bộ tích hợp lưu tệp ở đây cho một bảng điều khiển, như ảnh chụp từ camera.\n\nHãy tìm xem bộ tích hợp nào ghi vào đây, và liệu nó có thể lưu tệp ở nơi khác không. Đang được dùng ở đâu đó mà tôi chưa xem, hoặc để công khai cũng không sao? Hãy bỏ qua sửa chữa này, và tôi sẽ để yên thư mục này. Phần Tìm hiểu thêm cho biết tôi đã xem ở những đâu.\n\nSpook Bạn thân của bạn."
         },
         "lovelace_unknown_device_references": {
-            "description": "Bảng điều khiển [{dashboard}]({edit}) dùng các thiết bị mà tôi không tìm thấy trong nhà bạn.\n\n{devices}\n\nMột hành động trên chúng không làm gì cả, và một thẻ không hiển thị gì về chúng.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và chọn thiết bị đã thế chỗ chúng, hoặc bỏ chúng ra.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "Bảng điều khiển [{dashboard}]({edit}) dùng các thiết bị mà tôi không tìm thấy trong nhà bạn.\n\n{devices}\n\nMột hành động trên chúng không làm gì cả, và một thẻ không hiển thị gì về chúng.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và chọn thiết bị đã thế chỗ chúng, hoặc bỏ chúng ra.\n\nSpook Bạn thân của bạn.",
             "title": "{dashboard} dùng các thiết bị không còn nữa"
         },
         "lovelace_unknown_floor_references": {
-            "description": "Bảng điều khiển [{dashboard}]({edit}) dùng các tầng mà tôi không tìm thấy trong nhà bạn.\n\n{floors}\n\nMột hành động trên chúng không làm gì cả, và một thẻ không hiển thị gì về chúng.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và chọn các tầng mà bạn muốn dùng, hoặc bỏ chúng ra.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "Bảng điều khiển [{dashboard}]({edit}) dùng các tầng mà tôi không tìm thấy trong nhà bạn.\n\n{floors}\n\nMột hành động trên chúng không làm gì cả, và một thẻ không hiển thị gì về chúng.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và chọn các tầng mà bạn muốn dùng, hoặc bỏ chúng ra.\n\nSpook Bạn thân của bạn.",
             "title": "{dashboard} dùng các tầng không còn nữa"
         },
         "lovelace_unknown_label_references": {
-            "description": "Bảng điều khiển [{dashboard}]({edit}) dùng các nhãn mà tôi không tìm thấy trong nhà bạn.\n\n{labels}\n\nMột hành động trên chúng không làm gì cả, và một thẻ không hiển thị gì về chúng.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và chọn các nhãn mà bạn muốn dùng, hoặc bỏ chúng ra.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "Bảng điều khiển [{dashboard}]({edit}) dùng các nhãn mà tôi không tìm thấy trong nhà bạn.\n\n{labels}\n\nMột hành động trên chúng không làm gì cả, và một thẻ không hiển thị gì về chúng.\n\n[Chỉnh sửa bảng điều khiển]({edit}) và chọn các nhãn mà bạn muốn dùng, hoặc bỏ chúng ra.\n\nSpook Bạn thân của bạn.",
             "title": "{dashboard} dùng các nhãn không còn nữa"
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) dùng các hàm bản mẫu ở chỗ mà bản mẫu không dùng được chúng.\n\n{limited_functions}\n\nMột `enabled` dạng bản mẫu của một điều kiện, và các bộ kích hoạt của một `wait_for_trigger`, được tính trước khi có thể tra cứu bất cứ thứ gì trong nhà bạn. Ở đó, các hàm này lần nào cũng thất bại: bước của điều kiện thất bại, hoặc bộ kích hoạt không bao giờ được thiết lập.\n\n[Chỉnh sửa tập lệnh]({edit}). Với `enabled` của một điều kiện, thay vào đó hãy đặt một điều kiện bản mẫu bên cạnh nó. Với một `wait_for_trigger`, hãy tính giá trị trong một bước `variables` trước nó.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{script}]({edit}) (`{entity_id}`) dùng các hàm bản mẫu ở chỗ mà bản mẫu không dùng được chúng.\n\n{limited_functions}\n\nMột `enabled` dạng bản mẫu của một điều kiện, và các bộ kích hoạt của một `wait_for_trigger`, được tính trước khi có thể tra cứu bất cứ thứ gì trong nhà bạn. Ở đó, các hàm này lần nào cũng thất bại: bước của điều kiện thất bại, hoặc bộ kích hoạt không bao giờ được thiết lập.\n\n[Chỉnh sửa tập lệnh]({edit}). Với `enabled` của một điều kiện, thay vào đó hãy đặt một điều kiện bản mẫu bên cạnh nó. Với một `wait_for_trigger`, hãy tính giá trị trong một bước `variables` trước nó.\n\nSpook Bạn thân của bạn.",
             "title": "{script} dùng các hàm bản mẫu ở chỗ chúng không thể hoạt động"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) dùng các thiết bị mà Home Assistant đã tách thành mỗi bộ tích hợp một thiết bị.\n\n{split_devices}\n\nKể từ Home Assistant 2026.8, một thiết bị từng thuộc về nhiều hơn một bộ tích hợp giờ là mỗi bộ tích hợp một thiết bị, mỗi thiết bị có ID riêng. Hiện tại ID cũ vẫn đến được các thiết bị mới, nên mọi thứ vẫn tiếp tục hoạt động cho đến Home Assistant 2027.8.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn lại thiết bị: trình chỉnh sửa sẽ đưa ra thiết bị đã thế chỗ nó.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{script}]({edit}) (`{entity_id}`) dùng các thiết bị mà Home Assistant đã tách thành mỗi bộ tích hợp một thiết bị.\n\n{split_devices}\n\nKể từ Home Assistant 2026.8, một thiết bị từng thuộc về nhiều hơn một bộ tích hợp giờ là mỗi bộ tích hợp một thiết bị, mỗi thiết bị có ID riêng. Hiện tại ID cũ vẫn đến được các thiết bị mới, nên mọi thứ vẫn tiếp tục hoạt động cho đến Home Assistant 2027.8.\n\n[Chỉnh sửa tập lệnh]({edit}) và chọn lại thiết bị: trình chỉnh sửa sẽ đưa ra thiết bị đã thế chỗ nó.\n\nSpook Bạn thân của bạn.",
             "title": "{script} dùng các thiết bị đã bị tách"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) có các bản mẫu so sánh một trạng thái với một con số, hoặc với `true` hay `false`.\n\n{states_compared}\n\nTrạng thái luôn là văn bản, ngay cả khi nó trông giống một con số. Vì vậy phép kiểm tra luôn cho cùng một kết quả, và bước chứa nó không bao giờ làm đúng như những gì bạn đọc thấy.\n\n[Chỉnh sửa tập lệnh]({edit}) và so sánh với văn bản, như `is_state('switch.kitchen', 'on')`, hoặc chuyển trạng thái thành số trước: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{script}]({edit}) (`{entity_id}`) có các bản mẫu so sánh một trạng thái với một con số, hoặc với `true` hay `false`.\n\n{states_compared}\n\nTrạng thái luôn là văn bản, ngay cả khi nó trông giống một con số. Vì vậy phép kiểm tra luôn cho cùng một kết quả, và bước chứa nó không bao giờ làm đúng như những gì bạn đọc thấy.\n\n[Chỉnh sửa tập lệnh]({edit}) và so sánh với văn bản, như `is_state('switch.kitchen', 'on')`, hoặc chuyển trạng thái thành số trước: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Bạn thân của bạn.",
             "title": "{script} so sánh trạng thái với số"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) có các bản mẫu làm toán trực tiếp với một trạng thái.\n\n{states_as_numbers}\n\nTrạng thái luôn là văn bản, ngay cả khi nó trông giống một con số. Bản mẫu dừng lại ở đó, nên bước chứa nó lần nào cũng thất bại.\n\n[Chỉnh sửa tập lệnh]({edit}) và chuyển trạng thái thành số trước, kèm một giá trị mặc định cho lúc nó không phải là số: `states('sensor.temperature') | float(0) > 20`, hoặc `| int(0)` cho số nguyên.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{script}]({edit}) (`{entity_id}`) có các bản mẫu làm toán trực tiếp với một trạng thái.\n\n{states_as_numbers}\n\nTrạng thái luôn là văn bản, ngay cả khi nó trông giống một con số. Bản mẫu dừng lại ở đó, nên bước chứa nó lần nào cũng thất bại.\n\n[Chỉnh sửa tập lệnh]({edit}) và chuyển trạng thái thành số trước, kèm một giá trị mặc định cho lúc nó không phải là số: `states('sensor.temperature') | float(0) > 20`, hoặc `| int(0)` cho số nguyên.\n\nSpook Bạn thân của bạn.",
             "title": "{script} dùng trạng thái như số"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) có các bản mẫu gọi những hàm mà Home Assistant không có.\n\n{functions}\n\nMột bản mẫu dừng lại khi gặp một trong các hàm này, nên bước chứa nó lần nào cũng thất bại.\n\nThường là do gõ sai, như `state()` trong khi ý là `states()`, hoặc là hàm của một bộ tích hợp không còn được cài đặt.\n\n[Chỉnh sửa tập lệnh]({edit}) và dùng một hàm mà Home Assistant có, hoặc cài đặt lại bộ tích hợp bổ sung hàm đó.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{script}]({edit}) (`{entity_id}`) có các bản mẫu gọi những hàm mà Home Assistant không có.\n\n{functions}\n\nMột bản mẫu dừng lại khi gặp một trong các hàm này, nên bước chứa nó lần nào cũng thất bại.\n\nThường là do gõ sai, như `state()` trong khi ý là `states()`, hoặc là hàm của một bộ tích hợp không còn được cài đặt.\n\n[Chỉnh sửa tập lệnh]({edit}) và dùng một hàm mà Home Assistant có, hoặc cài đặt lại bộ tích hợp bổ sung hàm đó.\n\nSpook Bạn thân của bạn.",
             "title": "{script} gọi các hàm bản mẫu mà Home Assistant không có"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) giao thực thể cho các hành động chỉ hoạt động với một loại thực thể khác.\n\n{targets}\n\nMột hành động như `input_number.set_value` chỉ hoạt động với các thực thể `input_number`. Khi được giao một thực thể `number`, nó không làm gì cả, và tập lệnh cứ tiếp tục như thể mọi thứ đã xong.\n\n[Chỉnh sửa tập lệnh]({edit}) và dùng hành động thuộc đúng loại của thực thể, như `number.set_value` cho một thực thể `number`, hoặc chọn thực thể mà hành động đó nhắm đến.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{script}]({edit}) (`{entity_id}`) giao thực thể cho các hành động chỉ hoạt động với một loại thực thể khác.\n\n{targets}\n\nMột hành động như `input_number.set_value` chỉ hoạt động với các thực thể `input_number`. Khi được giao một thực thể `number`, nó không làm gì cả, và tập lệnh cứ tiếp tục như thể mọi thứ đã xong.\n\n[Chỉnh sửa tập lệnh]({edit}) và dùng hành động thuộc đúng loại của thực thể, như `number.set_value` cho một thực thể `number`, hoặc chọn thực thể mà hành động đó nhắm đến.\n\nSpook Bạn thân của bạn.",
             "title": "{script} giao sai loại thực thể cho các hành động"
         },
         "spook_tools_not_selected": {
             "title": "{name} có các trợ lý không có công cụ của Spook",
-            "description": "Trong {name}, những trợ lý này đã chọn API **Home Assistant**, nhưng chưa chọn API **Spook**.\n\n{assistants}\n\nTrước đây các công cụ của tôi đi kèm với API **Home Assistant**. Giờ chúng là một API riêng, **Spook**, và một trợ lý chỉ nhận được chúng khi API đó được chọn.\n\n[Mở {name}]({edit}) và chọn API **Spook** trong cài đặt của từng trợ lý, bên cạnh **Home Assistant**. Không quan tâm đến các công cụ của tôi ở đó? Hãy bỏ qua sửa chữa này.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "Trong {name}, những trợ lý này đã chọn API **Home Assistant**, nhưng chưa chọn API **Spook**.\n\n{assistants}\n\nTrước đây các công cụ của tôi đi kèm với API **Home Assistant**. Giờ chúng là một API riêng, **Spook**, và một trợ lý chỉ nhận được chúng khi API đó được chọn.\n\n[Mở {name}]({edit}) và chọn API **Spook** trong cài đặt của từng trợ lý, bên cạnh **Home Assistant**. Không quan tâm đến các công cụ của tôi ở đó? Hãy bỏ qua sửa chữa này.\n\nSpook Bạn thân của bạn."
         },
         "spook_unusable_icon_files": {
             "title": "Tôi không thể dùng tệp biểu tượng {file}",
@@ -2461,7 +2461,7 @@
                 "step": {
                     "init": {
                         "title": "Tôi không thể dùng tệp biểu tượng {file}",
-                        "description": "Mọi tệp SVG trong thư mục `{folder}` của cấu hình đều là một biểu tượng, với tệp này là `{icon}`. Tôi không thể dùng nó như hiện tại.\n\n`{folder}/{file}`: {reason}.\n\nCho đến khi tôi dùng được, `{icon}` hiện ra thành một chỗ trống, ở mọi nơi nó được dùng.\n\nTôi có thể dọn dẹp nó trong bảng của tôi: chuyển hình khối và nét vẽ thành đường dẫn được tô, áp dụng các phép biến đổi, bỏ màu, co giãn theo lưới. Bạn sẽ thấy kết quả trước khi bất cứ thứ gì được lưu. Hoặc tự thay đổi tệp. Nó không phải để làm biểu tượng? Hãy chuyển nó ra khỏi thư mục.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "Mọi tệp SVG trong thư mục `{folder}` của cấu hình đều là một biểu tượng, với tệp này là `{icon}`. Tôi không thể dùng nó như hiện tại.\n\n`{folder}/{file}`: {reason}.\n\nCho đến khi tôi dùng được, `{icon}` hiện ra thành một chỗ trống, ở mọi nơi nó được dùng.\n\nTôi có thể dọn dẹp nó trong bảng của tôi: chuyển hình khối và nét vẽ thành đường dẫn được tô, áp dụng các phép biến đổi, bỏ màu, co giãn theo lưới. Bạn sẽ thấy kết quả trước khi bất cứ thứ gì được lưu. Hoặc tự thay đổi tệp. Nó không phải để làm biểu tượng? Hãy chuyển nó ra khỏi thư mục.\n\nSpook Bạn thân của bạn.",
                         "menu_options": {
                             "clean_up": "Dọn dẹp nó trong bảng của Spook",
                             "manage": "Để tôi tự thay đổi tệp",
@@ -2478,64 +2478,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) có các bản mẫu trong hành động của nó không bao giờ có thể thỏa mãn, bất kể điều gì xảy ra trong nhà bạn.\n\n{templates}\n\nVới cách chúng được viết, chúng không bao giờ cho ra `true`. Một điều kiện có bản mẫu như vậy dừng hành động ngay tại đó, và một lần chờ chỉ kết thúc khi hết thời gian chờ. Trong `not_to` hoặc `not_from`, một lần chờ kết thúc khi có bất kỳ thay đổi nào.\n\nThường là do dấu ngoặc kép bao quanh bản mẫu, thiếu dấu ngoặc nhọn, hoặc dùng `on` ở nơi điều kiện cần `true`. Phần Tìm hiểu thêm liệt kê mọi nguyên nhân.\n\n[Chỉnh sửa biến trợ giúp bản mẫu]({edit}) và làm cho mỗi bản mẫu cho ra `true` khi nó cần thỏa mãn. Một bộ kích hoạt trạng thái hoặc điều kiện trạng thái không bao giờ kết xuất bản mẫu trong `to`, `from`, `not_to`, `not_from` hay `state` của nó: ở đó hãy dùng một bộ kích hoạt hoặc điều kiện bản mẫu thay thế.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) có các bản mẫu trong hành động của nó không bao giờ có thể thỏa mãn, bất kể điều gì xảy ra trong nhà bạn.\n\n{templates}\n\nVới cách chúng được viết, chúng không bao giờ cho ra `true`. Một điều kiện có bản mẫu như vậy dừng hành động ngay tại đó, và một lần chờ chỉ kết thúc khi hết thời gian chờ. Trong `not_to` hoặc `not_from`, một lần chờ kết thúc khi có bất kỳ thay đổi nào.\n\nThường là do dấu ngoặc kép bao quanh bản mẫu, thiếu dấu ngoặc nhọn, hoặc dùng `on` ở nơi điều kiện cần `true`. Phần Tìm hiểu thêm liệt kê mọi nguyên nhân.\n\n[Chỉnh sửa biến trợ giúp bản mẫu]({edit}) và làm cho mỗi bản mẫu cho ra `true` khi nó cần thỏa mãn. Một bộ kích hoạt trạng thái hoặc điều kiện trạng thái không bao giờ kết xuất bản mẫu trong `to`, `from`, `not_to`, `not_from` hay `state` của nó: ở đó hãy dùng một bộ kích hoạt hoặc điều kiện bản mẫu thay thế.\n\nSpook Bạn thân của bạn.",
             "title": "{helper} có các bản mẫu không bao giờ có thể thỏa mãn"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) có các bản mẫu trong bộ kích hoạt, điều kiện hoặc hành động của nó không bao giờ có thể thỏa mãn, bất kể điều gì xảy ra trong nhà bạn.\n\n{templates}\n\nVới cách chúng được viết, chúng không bao giờ cho ra `true`. Một bộ kích hoạt có bản mẫu như vậy không bao giờ kích hoạt, nên thực thể không bao giờ cập nhật. Một điều kiện không bao giờ thỏa mãn, và một lần chờ chỉ kết thúc khi hết thời gian chờ. Trong `not_to` hoặc `not_from`, chúng kích hoạt ở mọi thay đổi.\n\nThường là do dấu ngoặc kép bao quanh bản mẫu, thiếu dấu ngoặc nhọn, hoặc dùng `on` ở nơi điều kiện cần `true`. Phần Tìm hiểu thêm liệt kê mọi nguyên nhân.\n\nThực thể bản mẫu này nằm trong cấu hình YAML của bạn. Trong phần `template:` của cấu hình đó, hãy làm cho mỗi bản mẫu cho ra `true` khi nó cần thỏa mãn, rồi tải lại các thực thể bản mẫu. Một bộ kích hoạt trạng thái hoặc điều kiện trạng thái không bao giờ kết xuất bản mẫu trong `to`, `from`, `not_to`, `not_from` hay `state` của nó: ở đó hãy dùng một bộ kích hoạt hoặc điều kiện bản mẫu thay thế.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "{name} (`{entity_id}`) có các bản mẫu trong bộ kích hoạt, điều kiện hoặc hành động của nó không bao giờ có thể thỏa mãn, bất kể điều gì xảy ra trong nhà bạn.\n\n{templates}\n\nVới cách chúng được viết, chúng không bao giờ cho ra `true`. Một bộ kích hoạt có bản mẫu như vậy không bao giờ kích hoạt, nên thực thể không bao giờ cập nhật. Một điều kiện không bao giờ thỏa mãn, và một lần chờ chỉ kết thúc khi hết thời gian chờ. Trong `not_to` hoặc `not_from`, chúng kích hoạt ở mọi thay đổi.\n\nThường là do dấu ngoặc kép bao quanh bản mẫu, thiếu dấu ngoặc nhọn, hoặc dùng `on` ở nơi điều kiện cần `true`. Phần Tìm hiểu thêm liệt kê mọi nguyên nhân.\n\nThực thể bản mẫu này nằm trong cấu hình YAML của bạn. Trong phần `template:` của cấu hình đó, hãy làm cho mỗi bản mẫu cho ra `true` khi nó cần thỏa mãn, rồi tải lại các thực thể bản mẫu. Một bộ kích hoạt trạng thái hoặc điều kiện trạng thái không bao giờ kết xuất bản mẫu trong `to`, `from`, `not_to`, `not_from` hay `state` của nó: ở đó hãy dùng một bộ kích hoạt hoặc điều kiện bản mẫu thay thế.\n\nSpook Bạn thân của bạn.",
             "title": "{name} có các bản mẫu không bao giờ có thể thỏa mãn"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) dùng các khu vực mà tôi không tìm thấy trong nhà bạn.\n\n{areas}\n\nMột bản mẫu tra cứu một khu vực trong số đó sẽ không nhận được gì, và một hành động nhắm đến nó sẽ bỏ qua nó.\n\n[Chỉnh sửa biến trợ giúp bản mẫu]({edit}) và chọn các khu vực mà bạn muốn dùng, hoặc bỏ những khu vực cũ ra.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) dùng các khu vực mà tôi không tìm thấy trong nhà bạn.\n\n{areas}\n\nMột bản mẫu tra cứu một khu vực trong số đó sẽ không nhận được gì, và một hành động nhắm đến nó sẽ bỏ qua nó.\n\n[Chỉnh sửa biến trợ giúp bản mẫu]({edit}) và chọn các khu vực mà bạn muốn dùng, hoặc bỏ những khu vực cũ ra.\n\nSpook Bạn thân của bạn.",
             "title": "{helper} dùng các khu vực không còn nữa"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) dùng các khu vực mà tôi không tìm thấy trong nhà bạn.\n\n{areas}\n\nMột bản mẫu tra cứu một khu vực trong số đó sẽ không nhận được gì, và một hành động nhắm đến nó sẽ bỏ qua nó.\n\nThực thể bản mẫu này nằm trong cấu hình YAML của bạn. Trong phần `template:` của cấu hình đó, hãy chọn các khu vực mà bạn muốn dùng, hoặc bỏ những khu vực cũ ra, rồi tải lại các thực thể bản mẫu.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "{name} (`{entity_id}`) dùng các khu vực mà tôi không tìm thấy trong nhà bạn.\n\n{areas}\n\nMột bản mẫu tra cứu một khu vực trong số đó sẽ không nhận được gì, và một hành động nhắm đến nó sẽ bỏ qua nó.\n\nThực thể bản mẫu này nằm trong cấu hình YAML của bạn. Trong phần `template:` của cấu hình đó, hãy chọn các khu vực mà bạn muốn dùng, hoặc bỏ những khu vực cũ ra, rồi tải lại các thực thể bản mẫu.\n\nSpook Bạn thân của bạn.",
             "title": "{name} dùng các khu vực không còn nữa"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) dùng các thiết bị mà tôi không tìm thấy trong nhà bạn.\n\n{devices}\n\nMột bản mẫu tra cứu một thiết bị trong số đó sẽ không nhận được gì, một hành động nhắm đến nó sẽ bỏ qua nó, và một biến trợ giúp liên kết với nó sẽ mất liên kết đó.\n\nPhần lớn trường hợp là do một thiết bị đã được thay thế. [Chỉnh sửa biến trợ giúp bản mẫu]({edit}) và chọn thiết bị mới, hoặc bỏ những thiết bị cũ ra.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) dùng các thiết bị mà tôi không tìm thấy trong nhà bạn.\n\n{devices}\n\nMột bản mẫu tra cứu một thiết bị trong số đó sẽ không nhận được gì, một hành động nhắm đến nó sẽ bỏ qua nó, và một biến trợ giúp liên kết với nó sẽ mất liên kết đó.\n\nPhần lớn trường hợp là do một thiết bị đã được thay thế. [Chỉnh sửa biến trợ giúp bản mẫu]({edit}) và chọn thiết bị mới, hoặc bỏ những thiết bị cũ ra.\n\nSpook Bạn thân của bạn.",
             "title": "{helper} dùng các thiết bị không còn nữa"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) dùng các thiết bị mà tôi không tìm thấy trong nhà bạn.\n\n{devices}\n\nMột bản mẫu tra cứu một thiết bị trong số đó sẽ không nhận được gì, và một hành động nhắm đến nó sẽ bỏ qua nó. Bộ kích hoạt, điều kiện hoặc hành động thiết bị được kiểm tra khi các thực thể bản mẫu của bạn được tải: sau lần tải lại hoặc khởi động lại tiếp theo, thực thể này, hoặc với bộ kích hoạt hay điều kiện là toàn bộ thực thể bản mẫu của bạn, có thể không tải được.\n\nThực thể bản mẫu này nằm trong cấu hình YAML của bạn. Trong phần `template:` của cấu hình đó, hãy chọn thiết bị đã thế chỗ nó hoặc bỏ những thiết bị cũ ra, rồi tải lại các thực thể bản mẫu.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "{name} (`{entity_id}`) dùng các thiết bị mà tôi không tìm thấy trong nhà bạn.\n\n{devices}\n\nMột bản mẫu tra cứu một thiết bị trong số đó sẽ không nhận được gì, và một hành động nhắm đến nó sẽ bỏ qua nó. Bộ kích hoạt, điều kiện hoặc hành động thiết bị được kiểm tra khi các thực thể bản mẫu của bạn được tải: sau lần tải lại hoặc khởi động lại tiếp theo, thực thể này, hoặc với bộ kích hoạt hay điều kiện là toàn bộ thực thể bản mẫu của bạn, có thể không tải được.\n\nThực thể bản mẫu này nằm trong cấu hình YAML của bạn. Trong phần `template:` của cấu hình đó, hãy chọn thiết bị đã thế chỗ nó hoặc bỏ những thiết bị cũ ra, rồi tải lại các thực thể bản mẫu.\n\nSpook Bạn thân của bạn.",
             "title": "{name} dùng các thiết bị không còn nữa"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) dùng các tầng mà tôi không tìm thấy trong nhà bạn.\n\n{floors}\n\nMột bản mẫu tra cứu một tầng trong số đó sẽ không nhận được gì, và một hành động nhắm đến nó sẽ bỏ qua nó.\n\n[Chỉnh sửa biến trợ giúp bản mẫu]({edit}) và chọn các tầng mà bạn muốn dùng, hoặc bỏ những tầng cũ ra.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) dùng các tầng mà tôi không tìm thấy trong nhà bạn.\n\n{floors}\n\nMột bản mẫu tra cứu một tầng trong số đó sẽ không nhận được gì, và một hành động nhắm đến nó sẽ bỏ qua nó.\n\n[Chỉnh sửa biến trợ giúp bản mẫu]({edit}) và chọn các tầng mà bạn muốn dùng, hoặc bỏ những tầng cũ ra.\n\nSpook Bạn thân của bạn.",
             "title": "{helper} dùng các tầng không còn nữa"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) dùng các tầng mà tôi không tìm thấy trong nhà bạn.\n\n{floors}\n\nMột bản mẫu tra cứu một tầng trong số đó sẽ không nhận được gì, và một hành động nhắm đến nó sẽ bỏ qua nó.\n\nThực thể bản mẫu này nằm trong cấu hình YAML của bạn. Trong phần `template:` của cấu hình đó, hãy chọn các tầng mà bạn muốn dùng, hoặc bỏ những tầng cũ ra, rồi tải lại các thực thể bản mẫu.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "{name} (`{entity_id}`) dùng các tầng mà tôi không tìm thấy trong nhà bạn.\n\n{floors}\n\nMột bản mẫu tra cứu một tầng trong số đó sẽ không nhận được gì, và một hành động nhắm đến nó sẽ bỏ qua nó.\n\nThực thể bản mẫu này nằm trong cấu hình YAML của bạn. Trong phần `template:` của cấu hình đó, hãy chọn các tầng mà bạn muốn dùng, hoặc bỏ những tầng cũ ra, rồi tải lại các thực thể bản mẫu.\n\nSpook Bạn thân của bạn.",
             "title": "{name} dùng các tầng không còn nữa"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) dùng các nhãn mà tôi không tìm thấy trong nhà bạn.\n\n{labels}\n\nMột bản mẫu tra cứu một nhãn trong số đó sẽ không nhận được gì, và một hành động nhắm đến nó sẽ bỏ qua nó.\n\n[Chỉnh sửa biến trợ giúp bản mẫu]({edit}) và chọn các nhãn mà bạn muốn dùng, hoặc bỏ những nhãn cũ ra.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) dùng các nhãn mà tôi không tìm thấy trong nhà bạn.\n\n{labels}\n\nMột bản mẫu tra cứu một nhãn trong số đó sẽ không nhận được gì, và một hành động nhắm đến nó sẽ bỏ qua nó.\n\n[Chỉnh sửa biến trợ giúp bản mẫu]({edit}) và chọn các nhãn mà bạn muốn dùng, hoặc bỏ những nhãn cũ ra.\n\nSpook Bạn thân của bạn.",
             "title": "{helper} dùng các nhãn không còn nữa"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) dùng các nhãn mà tôi không tìm thấy trong nhà bạn.\n\n{labels}\n\nMột bản mẫu tra cứu một nhãn trong số đó sẽ không nhận được gì, và một hành động nhắm đến nó sẽ bỏ qua nó.\n\nThực thể bản mẫu này nằm trong cấu hình YAML của bạn. Trong phần `template:` của cấu hình đó, hãy chọn các nhãn mà bạn muốn dùng, hoặc bỏ những nhãn cũ ra, rồi tải lại các thực thể bản mẫu.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "{name} (`{entity_id}`) dùng các nhãn mà tôi không tìm thấy trong nhà bạn.\n\n{labels}\n\nMột bản mẫu tra cứu một nhãn trong số đó sẽ không nhận được gì, và một hành động nhắm đến nó sẽ bỏ qua nó.\n\nThực thể bản mẫu này nằm trong cấu hình YAML của bạn. Trong phần `template:` của cấu hình đó, hãy chọn các nhãn mà bạn muốn dùng, hoặc bỏ những nhãn cũ ra, rồi tải lại các thực thể bản mẫu.\n\nSpook Bạn thân của bạn.",
             "title": "{name} dùng các nhãn không còn nữa"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) kiểm tra các trạng thái mà tôi chưa từng thấy.\n\n{states}\n\nMột bản mẫu so một thực thể với một trong các trạng thái này không bao giờ đúng, và một điều kiện trong các hành động của nó tìm một trạng thái như vậy không bao giờ thỏa mãn.\n\n[Chỉnh sửa biến trợ giúp bản mẫu]({edit}) và kiểm tra cách viết so với trạng thái thực tế của thực thể. `On` và `on` là khác nhau.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) kiểm tra các trạng thái mà tôi chưa từng thấy.\n\n{states}\n\nMột bản mẫu so một thực thể với một trong các trạng thái này không bao giờ đúng, và một điều kiện trong các hành động của nó tìm một trạng thái như vậy không bao giờ thỏa mãn.\n\n[Chỉnh sửa biến trợ giúp bản mẫu]({edit}) và kiểm tra cách viết so với trạng thái thực tế của thực thể. `On` và `on` là khác nhau.\n\nSpook Bạn thân của bạn.",
             "title": "{helper} kiểm tra các trạng thái mà tôi chưa từng thấy"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) kiểm tra các trạng thái mà tôi chưa từng thấy.\n\n{states}\n\nMột bản mẫu so một thực thể với một trong các trạng thái này không bao giờ đúng, một bộ kích hoạt chờ một trạng thái như vậy không bao giờ kích hoạt, và một điều kiện tìm nó không bao giờ thỏa mãn.\n\nThực thể bản mẫu này nằm trong cấu hình YAML của bạn. Trong phần `template:` của cấu hình đó, hãy kiểm tra cách viết so với trạng thái thực tế của thực thể, rồi tải lại các thực thể bản mẫu. `On` và `on` là khác nhau.\n\nSpook 👻 Bạn thân của bạn.",
+            "description": "{name} (`{entity_id}`) kiểm tra các trạng thái mà tôi chưa từng thấy.\n\n{states}\n\nMột bản mẫu so một thực thể với một trong các trạng thái này không bao giờ đúng, một bộ kích hoạt chờ một trạng thái như vậy không bao giờ kích hoạt, và một điều kiện tìm nó không bao giờ thỏa mãn.\n\nThực thể bản mẫu này nằm trong cấu hình YAML của bạn. Trong phần `template:` của cấu hình đó, hãy kiểm tra cách viết so với trạng thái thực tế của thực thể, rồi tải lại các thực thể bản mẫu. `On` và `on` là khác nhau.\n\nSpook Bạn thân của bạn.",
             "title": "{name} kiểm tra các trạng thái mà tôi chưa từng thấy"
         },
         "unknown_integration_entities": {
             "title": "Thực thể do {domain} để lại",
-            "description": "Home Assistant không tìm thấy bộ tích hợp `{domain}`, nhưng vẫn còn giữ các thực thể này của nó.\n\n{entities}\n\nKhông còn gì cập nhật chúng nữa. Thường là do bộ tích hợp đã bị gỡ khỏi `custom_components`, phiên bản của nó bị chặn, hoặc không đọc được tệp manifest của nó. Với hai trường hợp sau, Home Assistant ghi một lỗi vào nhật ký mỗi lần khởi động.\n\nVẫn còn dùng nó? Hãy cài đặt lại, hoặc cài một phiên bản không bị chặn, rồi khởi động lại Home Assistant. Không dùng nữa? Hãy xóa từng thực thể trên [trang Thực thể](/config/entities): chọn nó, mở phần cài đặt của nó, rồi chọn **Xóa**.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "Home Assistant không tìm thấy bộ tích hợp `{domain}`, nhưng vẫn còn giữ các thực thể này của nó.\n\n{entities}\n\nKhông còn gì cập nhật chúng nữa. Thường là do bộ tích hợp đã bị gỡ khỏi `custom_components`, phiên bản của nó bị chặn, hoặc không đọc được tệp manifest của nó. Với hai trường hợp sau, Home Assistant ghi một lỗi vào nhật ký mỗi lần khởi động.\n\nVẫn còn dùng nó? Hãy cài đặt lại, hoặc cài một phiên bản không bị chặn, rồi khởi động lại Home Assistant. Không dùng nữa? Hãy xóa từng thực thể trên [trang Thực thể](/config/entities): chọn nó, mở phần cài đặt của nó, rồi chọn **Xóa**.\n\nSpook Bạn thân của bạn."
         },
         "unknown_integration_option_references": {
             "title": "{title} dùng những thực thể đã không còn trong phần tùy chọn của nó",
-            "description": "Phần tùy chọn của {title} ({integration}) dùng những thực thể đã không còn.\n\n{entities}\n\nMột bộ tích hợp không được báo khi một thực thể trong phần tùy chọn của nó bị xóa hoặc đổi tên. Nó cứ tiếp tục làm việc với một thực thể không có ở đó.\n\nHãy mở [bộ tích hợp {integration}](/config/integrations/integration/{domain}), chọn **Cấu hình** ở {title}, rồi chọn các thực thể mà giờ nó nên dùng. Tôi không thay đổi tùy chọn của bộ tích hợp khác.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "Phần tùy chọn của {title} ({integration}) dùng những thực thể đã không còn.\n\n{entities}\n\nMột bộ tích hợp không được báo khi một thực thể trong phần tùy chọn của nó bị xóa hoặc đổi tên. Nó cứ tiếp tục làm việc với một thực thể không có ở đó.\n\nHãy mở [bộ tích hợp {integration}](/config/integrations/integration/{domain}), chọn **Cấu hình** ở {title}, rồi chọn các thực thể mà giờ nó nên dùng. Tôi không thay đổi tùy chọn của bộ tích hợp khác.\n\nSpook Bạn thân của bạn."
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper} dùng các thực thể nguồn mà tôi không tìm thấy",
-            "description": "Biến trợ giúp {helper} (`{domain}`, `{entity_id}`) dùng các thực thể nguồn mà tôi không tìm thấy.\n\n{sources}\n\nKhông có nguồn thì biến trợ giúp này không hoạt động. Nguồn từ một bộ tích hợp vẫn đang khởi động trông cũng giống vậy: khi đó sửa chữa này sẽ tự biến mất.\n\nTrong cấu hình YAML của bạn, hãy trỏ biến trợ giúp đến thực thể đã thế chỗ, hoặc xóa biến trợ giúp. Sau đó khởi động lại Home Assistant, hoặc tải lại biến trợ giúp nếu nó có thể tải lại được.\n\nSpook 👻 Bạn thân của bạn."
+            "description": "Biến trợ giúp {helper} (`{domain}`, `{entity_id}`) dùng các thực thể nguồn mà tôi không tìm thấy.\n\n{sources}\n\nKhông có nguồn thì biến trợ giúp này không hoạt động. Nguồn từ một bộ tích hợp vẫn đang khởi động trông cũng giống vậy: khi đó sửa chữa này sẽ tự biến mất.\n\nTrong cấu hình YAML của bạn, hãy trỏ biến trợ giúp đến thực thể đã thế chỗ, hoặc xóa biến trợ giúp. Sau đó khởi động lại Home Assistant, hoặc tải lại biến trợ giúp nếu nó có thể tải lại được.\n\nSpook Bạn thân của bạn."
         },
         "unused_custom_integrations": {
             "title": "{integration} đã được cài đặt, và không có gì dùng nó",
@@ -2543,7 +2543,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} đã được cài đặt, và không có gì dùng nó",
-                        "description": "Bộ tích hợp tùy chỉnh {integration} (`{domain}`) đã được cài đặt từ {since}, hoặc lâu hơn, và không có gì dùng nó. Nó không được thêm trên trang Bộ tích hợp, không có trong cấu hình YAML của bạn, và không bộ tích hợp nào khác cần đến nó.\n\nBạn đã cài đặt nó từ Marketplace. Không còn cần nó? Chọn **Gỡ bỏ qua Marketplace**. Tôi kiểm tra thêm một lần nữa rằng không có gì dùng nó, rồi nhờ Marketplace gỡ cài đặt nó, giống như trên [trang của nó trong Marketplace](/marketplace/repository/{repository_id}).\n\nVẫn định dùng nó? Cứ giữ lại, và tôi để nó yên.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "Bộ tích hợp tùy chỉnh {integration} (`{domain}`) đã được cài đặt từ {since}, hoặc lâu hơn, và không có gì dùng nó. Nó không được thêm trên trang Bộ tích hợp, không có trong cấu hình YAML của bạn, và không bộ tích hợp nào khác cần đến nó.\n\nBạn đã cài đặt nó từ Marketplace. Không còn cần nó? Chọn **Gỡ bỏ qua Marketplace**. Tôi kiểm tra thêm một lần nữa rằng không có gì dùng nó, rồi nhờ Marketplace gỡ cài đặt nó, giống như trên [trang của nó trong Marketplace](/marketplace/repository/{repository_id}).\n\nVẫn định dùng nó? Cứ giữ lại, và tôi để nó yên.\n\nSpook Bạn thân của bạn.",
                         "menu_options": {
                             "remove": "Gỡ bỏ qua Marketplace",
                             "ignore": "Giữ lại, đừng nhắc nữa",
@@ -2560,7 +2560,7 @@
                     "ignored_entry": "{integration} vẫn còn một mục bị bỏ qua trên [trang Bộ tích hợp](/config/integrations/dashboard), và Marketplace giữ lại bộ tích hợp nào còn mục, bất kể loại gì. Hãy xóa mục bị bỏ qua đó trước, rồi thử lại."
                 },
                 "create_entry": {
-                    "removed": "Marketplace đã gỡ cài đặt {integration}. Khi Home Assistant cần khởi động lại để hoàn tất, Marketplace sẽ yêu cầu việc đó trong mục Sửa chữa.\n\nSpook 👻 Bạn thân của bạn."
+                    "removed": "Marketplace đã gỡ cài đặt {integration}. Khi Home Assistant cần khởi động lại để hoàn tất, Marketplace sẽ yêu cầu việc đó trong mục Sửa chữa.\n\nSpook Bạn thân của bạn."
                 }
             }
         },
@@ -2570,7 +2570,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} đã được cài đặt, và không có gì dùng nó",
-                        "description": "Bộ tích hợp tùy chỉnh {integration} (`{domain}`) đã được cài đặt từ {since}, hoặc lâu hơn, và không có gì dùng nó. Nó không được thêm trên trang Bộ tích hợp, không có trong cấu hình YAML của bạn, và không bộ tích hợp nào khác cần đến nó.\n\nNó nằm trong thư mục `{folder}` của cấu hình của bạn. Không còn cần nó? Chọn **Xóa thư mục này**. Tôi kiểm tra thêm một lần nữa rằng không có gì dùng nó, rồi xóa thư mục. Khởi động lại Home Assistant là xong việc.\n\nVẫn định dùng nó? Cứ giữ lại, và tôi để nó yên.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "Bộ tích hợp tùy chỉnh {integration} (`{domain}`) đã được cài đặt từ {since}, hoặc lâu hơn, và không có gì dùng nó. Nó không được thêm trên trang Bộ tích hợp, không có trong cấu hình YAML của bạn, và không bộ tích hợp nào khác cần đến nó.\n\nNó nằm trong thư mục `{folder}` của cấu hình của bạn. Không còn cần nó? Chọn **Xóa thư mục này**. Tôi kiểm tra thêm một lần nữa rằng không có gì dùng nó, rồi xóa thư mục. Khởi động lại Home Assistant là xong việc.\n\nVẫn định dùng nó? Cứ giữ lại, và tôi để nó yên.\n\nSpook Bạn thân của bạn.",
                         "menu_options": {
                             "remove": "Xóa thư mục này",
                             "ignore": "Giữ lại, đừng nhắc nữa",
@@ -2588,7 +2588,7 @@
                     "failed": "Tôi không thể xóa thư mục `{folder}`. Nhật ký cho biết lý do. Hãy tự xóa nó, rồi khởi động lại Home Assistant."
                 },
                 "create_entry": {
-                    "removed": "Tôi đã xóa thư mục `{folder}`. Hãy khởi động lại Home Assistant để hoàn tất: cho đến lúc đó, nó vẫn liệt kê {integration} là đã cài đặt.\n\nSpook 👻 Bạn thân của bạn."
+                    "removed": "Tôi đã xóa thư mục `{folder}`. Hãy khởi động lại Home Assistant để hoàn tất: cho đến lúc đó, nó vẫn liệt kê {integration} là đã cài đặt.\n\nSpook Bạn thân của bạn."
                 }
             }
         },
@@ -2596,13 +2596,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Tôi đang nhìn quanh nhà bạn lần đầu tiên. Những gì tôi tìm thấy hiện ra ở đây trong mục Sửa chữa, ngay bên dưới lời nhắn này.\n\nTất cả đều đã có từ trước khi tôi đến. Hôm nay không có gì hỏng cả, và cũng chẳng có gì gấp. Cứ từ từ.\n\nĐang mở ngay lúc này: {count}\n\nCách dễ nhất để đi qua hết là [bảng của tôi](/spook/repairs): một danh sách, kèm ý nghĩa của từng mục, và cách để bỏ qua những gì bạn không quan tâm. Hoặc chọn từng mục một, ngay tại đây.\n\nChọn **Đã hiểu** để cất lời nhắn này đi. Sau một tuần, nó sẽ tự biến mất.\n\nSpook 👻 Bạn thân của bạn.",
+                        "description": "Tôi đang nhìn quanh nhà bạn lần đầu tiên. Những gì tôi tìm thấy hiện ra ở đây trong mục Sửa chữa, ngay bên dưới lời nhắn này.\n\nTất cả đều đã có từ trước khi tôi đến. Hôm nay không có gì hỏng cả, và cũng chẳng có gì gấp. Cứ từ từ.\n\nĐang mở ngay lúc này: {count}\n\nCách dễ nhất để đi qua hết là [bảng của tôi](/spook/repairs): một danh sách, kèm ý nghĩa của từng mục, và cách để bỏ qua những gì bạn không quan tâm. Hoặc chọn từng mục một, ngay tại đây.\n\nChọn **Đã hiểu** để cất lời nhắn này đi. Sau một tuần, nó sẽ tự biến mất.\n\nSpook Bạn thân của bạn.",
                         "submit": "Đã hiểu",
-                        "title": "Spook đã dọn vào ở 👻"
+                        "title": "Spook đã dọn vào ở"
                     }
                 },
                 "create_entry": {
-                    "default": "Đã cất lời nhắn. Những gì tôi tìm thấy vẫn ở ngay đây trong mục Sửa chữa, và trong [bảng của tôi](/spook/repairs).\n\nSpook 👻 Bạn thân của bạn."
+                    "default": "Đã cất lời nhắn. Những gì tôi tìm thấy vẫn ở ngay đây trong mục Sửa chữa, và trong [bảng của tôi](/spook/repairs).\n\nSpook Bạn thân của bạn."
                 }
             },
             "title": "Spook đã dọn vào ở: bắt đầu từ đây"
@@ -8868,10 +8868,10 @@
                 "label": "Chọn một màu"
             },
             "format": {
-                "label": "👻 Định dạng bản mẫu"
+                "label": "Định dạng bản mẫu"
             },
             "problems": {
-                "label": "👻 Hiện {count} vấn đề tìm thấy"
+                "label": "Hiện {count} vấn đề tìm thấy"
             },
             "action_help": {
                 "required": "Bắt buộc",

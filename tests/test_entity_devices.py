@@ -61,7 +61,7 @@ async def test_device_is_spooks_and_runs_its_version(
     if not isinstance(device_info, dict):
         device_info = asdict(device_info)
 
-    assert device_info["manufacturer"] == "Spook 👻"
+    assert device_info["manufacturer"] == "Spook"
     assert device_info["name"] == name
     assert device_info["sw_version"] == str(integration.version)
     assert device_info["configuration_url"] == documentation_url

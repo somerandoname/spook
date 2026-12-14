@@ -18,7 +18,7 @@ jobs:
     name: Verify
     runs-on: ubuntu-latest
     steps:
-      - name: 🏷 Verify PR has a valid label
+      - name: Verify PR has a valid label
         uses: ludeeus/action-require-labels@2.0.0
         with:
           labels: >-

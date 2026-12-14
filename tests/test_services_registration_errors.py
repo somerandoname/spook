@@ -98,7 +98,7 @@ async def test_a_component_loaded_later_gets_its_actions(hass: HomeAssistant) ->
     assert description is not None
     assert "position" in description["fields"]
     translations = async_get_cached_translations(hass, "en", "services", "todo")
-    assert translations["component.todo.services.move_item.name"] == "Move item 👻"
+    assert translations["component.todo.services.move_item.name"] == "Move item"
 
     manager.async_on_unload()
 

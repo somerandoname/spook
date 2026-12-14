@@ -101,7 +101,7 @@ async function offered(editor: HTMLElement, marked: string) {
     on: () => true,
     strings: () => Promise.resolve(() => ""),
     stringKey: (key) => key,
-    source: "👻 Spook",
+    source: "Spook",
   });
 
   const position = marked.indexOf("‸");

@@ -26,26 +26,26 @@ jobs:
     name: Pytest
     runs-on: ubuntu-latest
     steps:
-      - name: ⤵️ Check out code from GitHub
+      - name: Check out code from GitHub
         uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
 
-      - name: 🏗 Set up uv
+      - name: Set up uv
         uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
           python-version: ${{ env.DEFAULT_PYTHON }}
 
-      - name: 🏗 Install dependencies
+      - name: Install dependencies
         run: uv sync --frozen --dev
 
-      - name: 🚀 Run tests
+      - name: Run tests
         # `logical`: the runner has two cores with two threads each, and
         # `auto` only counts the cores.
         run: uv run pytest --numprocesses logical --durations 20
 
-      - name: ⬆️ Upload coverage to Codecov
+      - name: Upload coverage to Codecov
         uses: codecov/codecov-action@v7.1.1
         with:
           files: ./coverage.xml

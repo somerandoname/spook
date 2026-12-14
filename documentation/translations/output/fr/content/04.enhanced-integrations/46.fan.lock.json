@@ -42,7 +42,7 @@
       "source": "8103c0345986d5cd",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Fan: Turn on for 👻": "Ventilateur: Allumer pendant 👻",
+        "Fan: Turn on for": "Ventilateur: Allumer pendant",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Save": "Enregistrer",
@@ -84,7 +84,7 @@
       "source": "ac7e126eb5d509b3",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Fan: Turn off for 👻": "Ventilateur: Éteindre pendant 👻",
+        "Fan: Turn off for": "Ventilateur: Éteindre pendant",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Save": "Enregistrer",
@@ -126,8 +126,8 @@
       "source": "fd0558c7eb4fa33c",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Fan: Next preset mode 👻": "Ventilateur: Mode préréglé suivant 👻",
-        "Fan: Previous preset mode 👻": "Ventilateur: Mode préréglé précédent 👻",
+        "Fan: Next preset mode": "Ventilateur: Mode préréglé suivant",
+        "Fan: Previous preset mode": "Ventilateur: Mode préréglé précédent",
         "Targets": "Cibles",
         "Cycle": "Cyclique",
         "Options": "Options",

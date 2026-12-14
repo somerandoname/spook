@@ -579,10 +579,10 @@
     },
     "config": {
         "abort": {
-            "already_spooked": "Spook już tu straszy 👻\n\nJeden duch na dom w zupełności wystarczy. Znajdziesz go w sekcji [Urządzenia oraz usługi](/config/integrations/integration/spook).",
-            "enabled_existing": "Spook znowu nie śpi 👻\n\nDaj mu chwilę, żeby się rozejrzał. Wszystko, co znajdzie, pojawi się w sekcji [Problemy](/config/repairs).",
-            "enable_failed": "Spook nie chciał się obudzić 👻\n\nSpróbuj włączyć go z powrotem samodzielnie w sekcji [Urządzenia oraz usługi](/config/integrations/integration/spook).",
-            "kept_sleeping": "Spook śpi dalej 👻\n\nTęsknisz? Możesz go obudzić w każdej chwili w sekcji [Urządzenia oraz usługi](/config/integrations/integration/spook).",
+            "already_spooked": "Spook już tu straszy\n\nJeden duch na dom w zupełności wystarczy. Znajdziesz go w sekcji [Urządzenia oraz usługi](/config/integrations/integration/spook).",
+            "enabled_existing": "Spook znowu nie śpi\n\nDaj mu chwilę, żeby się rozejrzał. Wszystko, co znajdzie, pojawi się w sekcji [Problemy](/config/repairs).",
+            "enable_failed": "Spook nie chciał się obudzić\n\nSpróbuj włączyć go z powrotem samodzielnie w sekcji [Urządzenia oraz usługi](/config/integrations/integration/spook).",
+            "kept_sleeping": "Spook śpi dalej\n\nTęsknisz? Możesz go obudzić w każdej chwili w sekcji [Urządzenia oraz usługi](/config/integrations/integration/spook).",
             "not_needed": "Nie ma tu już nic do skonfigurowania: coś innego już obsługuje to urządzenie.",
             "handed_off": "Dalej przejmuje konfiguracja {name}.",
             "not_accepted": "{name} jest zainstalowana, ale nie przyjęła tego urządzenia: {reason}\n\nSpook nie zaproponuje jej ponownie dla tego urządzenia aż do restartu Home Assistant.",
@@ -599,11 +599,11 @@
         },
         "step": {
             "user": {
-                "title": "Bu! Jestem Spook, twój ziomek 👻",
+                "title": "Bu! Jestem Spook, twój ziomek",
                 "description": "Przeszukuję twój Home Assistant w poszukiwaniu duchów: rzeczy, których twoje automatyzacje, skrypty i panele wciąż używają, ale których już nie ma. I resztek, których nikt nie posprzątał. To, co znajdę, znajdziesz w sekcji Problemy.\n\nDokładam też dodatkowe akcje, wyzwalacze, warunki i pomocników dla twoich automatyzacji.\n\nJedna uczciwa rzecz: nie jestem częścią samego Home Assistant. Jeśli po wpuszczeniu mnie coś zacznie dziwnie działać, [powiedz mi]({issue_tracker_url}).\n\nMogę wlecieć?"
             },
             "already_configured": {
-                "title": "Spook śpi 👻",
+                "title": "Spook śpi",
                 "description": "Spook jest już skonfigurowany, ale ktoś go wyłączył. Obudzić go?",
                 "menu_options": {
                     "enable_existing": "Obudź Spooka",
@@ -636,7 +636,7 @@
             }
         },
         "create_entry": {
-            "welcome": "Jestem w środku 👻\n\nDaj mi kilka minut, żebym się rozejrzał. Pewnie znajdę kilka rzeczy. Były tu już wcześniej. Dziś nic się nie zepsuło. Znajdziesz je w sekcji [Problemy](/config/repairs).\n\nChcesz zobaczyć, jak się miewa twój dom, w liczbach? [Otwórz mój panel](/spook). Później znajdziesz go jako **Spook** na pasku bocznym. Nie ma go tam? Przejdź do **Ustawienia** > **Urządzenia oraz usługi** > **Spook** i wybierz **Ustawienia Spooka**.\n\nNie znasz mnie jeszcze? [Twoje pierwsze dziesięć minut]({documentation_url}/usage) pokaże ci, co i jak."
+            "welcome": "Jestem w środku\n\nDaj mi kilka minut, żebym się rozejrzał. Pewnie znajdę kilka rzeczy. Były tu już wcześniej. Dziś nic się nie zepsuło. Znajdziesz je w sekcji [Problemy](/config/repairs).\n\nChcesz zobaczyć, jak się miewa twój dom, w liczbach? [Otwórz mój panel](/spook). Później znajdziesz go jako **Spook** na pasku bocznym. Nie ma go tam? Przejdź do **Ustawienia** > **Urządzenia oraz usługi** > **Spook** i wybierz **Ustawienia Spooka**.\n\nNie znasz mnie jeszcze? [Twoje pierwsze dziesięć minut]({documentation_url}/usage) pokaże ci, co i jak."
         },
         "error": {
             "not_installed": "{name} nie jest jeszcze zainstalowana. Najpierw zainstaluj ją w Marketplace, a potem wybierz Kontynuuj."
@@ -1040,7 +1040,7 @@
             "message": "Podaj minimum, maksimum albo krok do zmiany."
         },
         "spooked": {
-            "message": "Spooked! 👻"
+            "message": "Spooked!"
         },
         "timer_not_editable": {
             "message": "Ten minutnik nie jest edytowalny: {entity_id}."
@@ -1805,42 +1805,42 @@
     "issues": {
         "alert_unknown_entity_references": {
             "title": "{alert} obserwuje encję, której już nie ma",
-            "description": "{alert} (`{entity_id}`) obserwuje encję, której nie znalazłem.\n\n{entities}\n\nAlert milczy nawet wtedy, gdy spodziewałbyś się, że się uruchomi.\n\nW sekcji `alert:` swojej konfiguracji skieruj alert na encję, którą ma obserwować.\n\nSpook 👻 Twój ziomek."
+            "description": "{alert} (`{entity_id}`) obserwuje encję, której nie znalazłem.\n\n{entities}\n\nAlert milczy nawet wtedy, gdy spodziewałbyś się, że się uruchomi.\n\nW sekcji `alert:` swojej konfiguracji skieruj alert na encję, którą ma obserwować.\n\nSpook Twój ziomek."
         },
         "alert_unknown_notifiers": {
             "title": "{alert} wysyła powiadomienia przez akcje, których już nie ma",
-            "description": "{alert} (`{entity_id}`) wysyła powiadomienia przez akcje, których nie znalazłem.\n\n{notifiers}\n\nAlert nadal się uruchamia, ale te powiadomienia nigdy nie docierają.\n\nNa liście `notifiers:` alertu wybierz zastępcze akcje powiadomień albo usuń stare.\n\nSpook 👻 Twój ziomek."
+            "description": "{alert} (`{entity_id}`) wysyła powiadomienia przez akcje, których nie znalazłem.\n\n{notifiers}\n\nAlert nadal się uruchamia, ale te powiadomienia nigdy nie docierają.\n\nNa liście `notifiers:` alertu wybierz zastępcze akcje powiadomień albo usuń stare.\n\nSpook Twój ziomek."
         },
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) używa obszarów, których nie znalazłem w Twoim domu.\n\n{areas}\n\nTe obszary nie wskazują już krokowi, których urządzeń ma użyć.\n\n[Edytuj automatyzację]({edit}) i wybierz obszary, o które Ci chodziło, albo usuń stare.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) używa obszarów, których nie znalazłem w Twoim domu.\n\n{areas}\n\nTe obszary nie wskazują już krokowi, których urządzeń ma użyć.\n\n[Edytuj automatyzację]({edit}) i wybierz obszary, o które Ci chodziło, albo usuń stare.\n\nSpook Twój ziomek.",
             "title": "{automation} używa obszarów, których już nie ma"
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) używa warunków, których nie znalazłem.\n\n{conditions}\n\nHome Assistant nie może załadować tej automatyzacji, dopóki brakuje typu warunku.\n\n[Edytuj automatyzację]({edit}) i wybierz inny warunek albo przywróć integrację, która go zapewniała.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) używa warunków, których nie znalazłem.\n\n{conditions}\n\nHome Assistant nie może załadować tej automatyzacji, dopóki brakuje typu warunku.\n\n[Edytuj automatyzację]({edit}) i wybierz inny warunek albo przywróć integrację, która go zapewniała.\n\nSpook Twój ziomek.",
             "title": "{automation} używa warunków, których nie znalazłem"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) używa urządzeń, których nie znalazłem w Twoim domu.\n\n{devices}\n\nKroki, które używają tych urządzeń, nie mogą już do nich dotrzeć.\n\n[Edytuj automatyzację]({edit}) i wybierz urządzenia zastępcze albo usuń kroki, które już nie mają sensu.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) używa urządzeń, których nie znalazłem w Twoim domu.\n\n{devices}\n\nKroki, które używają tych urządzeń, nie mogą już do nich dotrzeć.\n\n[Edytuj automatyzację]({edit}) i wybierz urządzenia zastępcze albo usuń kroki, które już nie mają sensu.\n\nSpook Twój ziomek.",
             "title": "{automation} używa urządzeń, których już nie ma"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) nadal używa nazw encji, których nie znalazłem w Twoim domu.\n\n{entities}\n\nKroki, które używają tych nazw, nie mogą już dotrzeć do swoich celów.\n\n[Edytuj automatyzację]({edit}) i wybierz to, co zajęło ich miejsce, albo usuń je z kroków, które ich używają.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) nadal używa nazw encji, których nie znalazłem w Twoim domu.\n\n{entities}\n\nKroki, które używają tych nazw, nie mogą już dotrzeć do swoich celów.\n\n[Edytuj automatyzację]({edit}) i wybierz to, co zajęło ich miejsce, albo usuń je z kroków, które ich używają.\n\nSpook Twój ziomek.",
             "title": "{automation} używa rzeczy, których już nie ma"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) używa pięter, których nie znalazłem w Twoim domu.\n\n{floors}\n\nTe piętra nie wskazują już krokowi, których urządzeń ma użyć.\n\n[Edytuj automatyzację]({edit}) i wybierz piętra, o które Ci chodziło, albo usuń stare.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) używa pięter, których nie znalazłem w Twoim domu.\n\n{floors}\n\nTe piętra nie wskazują już krokowi, których urządzeń ma użyć.\n\n[Edytuj automatyzację]({edit}) i wybierz piętra, o które Ci chodziło, albo usuń stare.\n\nSpook Twój ziomek.",
             "title": "{automation} używa pięter, których już nie ma"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) używa etykiet, których nie znalazłem w Twoim domu.\n\n{labels}\n\nKroki, które używają tych etykiet, nie mogą już niczego po nich znaleźć.\n\n[Edytuj automatyzację]({edit}) i wybierz etykiety, o które Ci chodziło, albo usuń stare.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) używa etykiet, których nie znalazłem w Twoim domu.\n\n{labels}\n\nKroki, które używają tych etykiet, nie mogą już niczego po nich znaleźć.\n\n[Edytuj automatyzację]({edit}) i wybierz etykiety, o które Ci chodziło, albo usuń stare.\n\nSpook Twój ziomek.",
             "title": "{automation} używa etykiet, których już nie ma"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) wywołuje akcje, których nie znalazłem w Home Assistant.\n\n{services}\n\nKrok, który wywołuje jedną z tych akcji, nie może jej wykonać.\n\n[Edytuj automatyzację]({edit}) i wybierz akcje zastępcze albo przywróć integrację, która je zapewniała.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) wywołuje akcje, których nie znalazłem w Home Assistant.\n\n{services}\n\nKrok, który wywołuje jedną z tych akcji, nie może jej wykonać.\n\n[Edytuj automatyzację]({edit}) i wybierz akcje zastępcze albo przywróć integrację, która je zapewniała.\n\nSpook Twój ziomek.",
             "title": "{automation} wywołuje akcje, których już nie ma"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) używa wyzwalaczy, których nie znalazłem.\n\n{triggers}\n\nHome Assistant nie może załadować tej automatyzacji, dopóki brakuje typu wyzwalacza.\n\n[Edytuj automatyzację]({edit}) i wybierz inny wyzwalacz albo przywróć integrację, która go zapewniała.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) używa wyzwalaczy, których nie znalazłem.\n\n{triggers}\n\nHome Assistant nie może załadować tej automatyzacji, dopóki brakuje typu wyzwalacza.\n\n[Edytuj automatyzację]({edit}) i wybierz inny wyzwalacz albo przywróć integrację, która go zapewniała.\n\nSpook Twój ziomek.",
             "title": "{automation} używa wyzwalaczy, których nie znalazłem"
         },
         "empty_areas": {
@@ -1849,7 +1849,7 @@
                 "step": {
                     "init": {
                         "title": "Pusty obszar: {area}",
-                        "description": "Obszar {area} nie ma urządzeń ani encji i nic o nim nie wspomina.\n\nUsuń go albo zostaw, a Spook przestanie go wytykać.\n\nSpook 👻 Twój ziomek.",
+                        "description": "Obszar {area} nie ma urządzeń ani encji i nic o nim nie wspomina.\n\nUsuń go albo zostaw, a Spook przestanie go wytykać.\n\nSpook Twój ziomek.",
                         "menu_options": {
                             "remove": "Usuń ten pusty obszar",
                             "ignore": "Zostaw, nie mów mi o tym więcej",
@@ -1870,7 +1870,7 @@
                 "step": {
                     "init": {
                         "title": "Puste piętro: {floor}",
-                        "description": "Piętro {floor} nie ma obszarów i nic o nim nie wspomina.\n\nUsuń je albo zostaw, a Spook przestanie je wytykać.\n\nSpook 👻 Twój ziomek.",
+                        "description": "Piętro {floor} nie ma obszarów i nic o nim nie wspomina.\n\nUsuń je albo zostaw, a Spook przestanie je wytykać.\n\nSpook Twój ziomek.",
                         "menu_options": {
                             "remove": "Usuń to puste piętro",
                             "ignore": "Zostaw, nie mów mi o tym więcej",
@@ -1891,7 +1891,7 @@
                 "step": {
                     "init": {
                         "title": "Twój panel energii używa encji, których nie znalazłem",
-                        "description": "Twój panel energii używa encji, których nie znalazłem.\n\n{entities}\n\nPanel nie dostaje od nich nowych odczytów. Jeśli sensor został przemianowany, wybierz go ponownie w [ustawieniach energii](/config/energy), żeby zachować jego historię w panelu.\n\nMogę wyjąć wpisy oznaczone jako usunięte. Usunięcie licznika zdejmuje z panelu jego źródło lub urządzenie, razem z historią. Usunięcie ceny lub kosztu tylko czyści to ustawienie. Statystyki zostają zapisane. Pozostałe wpisy sprawdź sam albo powiedz mi, żebym je pominął.\n\nSpook 👻 Twój ziomek.",
+                        "description": "Twój panel energii używa encji, których nie znalazłem.\n\n{entities}\n\nPanel nie dostaje od nich nowych odczytów. Jeśli sensor został przemianowany, wybierz go ponownie w [ustawieniach energii](/config/energy), żeby zachować jego historię w panelu.\n\nMogę wyjąć wpisy oznaczone jako usunięte. Usunięcie licznika zdejmuje z panelu jego źródło lub urządzenie, razem z historią. Usunięcie ceny lub kosztu tylko czyści to ustawienie. Statystyki zostają zapisane. Pozostałe wpisy sprawdź sam albo powiedz mi, żebym je pominął.\n\nSpook Twój ziomek.",
                         "menu_options": {
                             "remove": "Wyjmij usunięte z konfiguracji energii",
                             "manage": "Zrobię to sam",
@@ -1913,7 +1913,7 @@
                 "step": {
                     "init": {
                         "title": "{group} ma brakujących członków",
-                        "description": "{group} (`{entity_id}`) ma członków, których nie znalazłem.\n\n{entities}\n\nBrakujący członkowie nie mogą wnosić swojego stanu do grupy.\n\nW grupie utworzonej w interfejsie mogę zamienić przemianowanego członka na jego nowe ID encji. Członka usuwam tylko wtedy, gdy Home Assistant oznaczył go jako usuniętego. Każdego innego może po prostu jeszcze nie być, na przykład encji integracji, która wciąż się uruchamia, więc te sprawdź sam. Albo powiedz mi, żebym je pominął.\n\nSpook 👻 Twój ziomek.",
+                        "description": "{group} (`{entity_id}`) ma członków, których nie znalazłem.\n\n{entities}\n\nBrakujący członkowie nie mogą wnosić swojego stanu do grupy.\n\nW grupie utworzonej w interfejsie mogę zamienić przemianowanego członka na jego nowe ID encji. Członka usuwam tylko wtedy, gdy Home Assistant oznaczył go jako usuniętego. Każdego innego może po prostu jeszcze nie być, na przykład encji integracji, która wciąż się uruchamia, więc te sprawdź sam. Albo powiedz mi, żebym je pominął.\n\nSpook Twój ziomek.",
                         "menu_options": {
                             "remove": "Usuń usuniętych członków",
                             "manage": "Naprawię to sam",
@@ -1932,19 +1932,19 @@
             }
         },
         "homekit_unknown_entity_references": {
-            "description": "{bridge} używa filtra z nazwami encji, których nie znalazłem.\n\n{entities}\n\nEncja uwzględniona pod starą nazwą znika z aplikacji Dom. Encja ukryta pod starą nazwą może się w niej znowu pojawić. Sensor powiązany z akcesorium, na przykład jego bateria albo dzwonek, zabiera ze sobą tę część akcesorium, gdy znika.\n\nOtwórz [HomeKit Bridge](/config/integrations/integration/homekit), wybierz **Konfiguruj** przy tym mostku i ponownie wybierz encje. HomeKit sam wiąże sensory z akcesorium, a **Konfiguruj** nie pokazuje tych powiązań: przywróć sensorowi jego stare ID encji albo usuń ten mostek i dodaj go ponownie.\n\nSpook 👻 Twój ziomek.",
+            "description": "{bridge} używa filtra z nazwami encji, których nie znalazłem.\n\n{entities}\n\nEncja uwzględniona pod starą nazwą znika z aplikacji Dom. Encja ukryta pod starą nazwą może się w niej znowu pojawić. Sensor powiązany z akcesorium, na przykład jego bateria albo dzwonek, zabiera ze sobą tę część akcesorium, gdy znika.\n\nOtwórz [HomeKit Bridge](/config/integrations/integration/homekit), wybierz **Konfiguruj** przy tym mostku i ponownie wybierz encje. HomeKit sam wiąże sensory z akcesorium, a **Konfiguruj** nie pokazuje tych powiązań: przywróć sensorowi jego stare ID encji albo usuń ten mostek i dodaj go ponownie.\n\nSpook Twój ziomek.",
             "title": "{bridge} wymienia encje, których już nie ma"
         },
         "homekit_unknown_entity_references_yaml": {
-            "description": "{bridge} używa filtra z nazwami encji, których nie znalazłem.\n\n{entities}\n\nEncja uwzględniona pod starą nazwą znika z aplikacji Dom. Encja ukryta pod starą nazwą może się w niej znowu pojawić. Sensor powiązany z akcesorium, na przykład jego bateria albo dzwonek, zabiera ze sobą tę część akcesorium, gdy znika.\n\nEdytuj `filter` tego mostka w sekcji `homekit:` swojej konfiguracji YAML. Zastąp stare nazwy albo je usuń. Powiązany sensor jest w `entity_config` akcesorium, z którym jest powiązany.\n\nSpook 👻 Twój ziomek.",
+            "description": "{bridge} używa filtra z nazwami encji, których nie znalazłem.\n\n{entities}\n\nEncja uwzględniona pod starą nazwą znika z aplikacji Dom. Encja ukryta pod starą nazwą może się w niej znowu pojawić. Sensor powiązany z akcesorium, na przykład jego bateria albo dzwonek, zabiera ze sobą tę część akcesorium, gdy znika.\n\nEdytuj `filter` tego mostka w sekcji `homekit:` swojej konfiguracji YAML. Zastąp stare nazwy albo je usuń. Powiązany sensor jest w `entity_config` akcesorium, z którym jest powiązany.\n\nSpook Twój ziomek.",
             "title": "{bridge} wymienia encje, których już nie ma"
         },
         "lovelace_missing_resources": {
-            "description": "Te zasoby paneli wskazują na pliki, których nie znalazłem.\n\n{resources}\n\nKarta, która potrzebuje jednego z nich, się nie ładuje. Zwykle niestandardowa karta została usunięta, a jej zasób został.\n\nOtwórz [stronę Zasoby](/config/lovelace/resources) i popraw albo usuń te zasoby. Znajdziesz ją pod trzema kropkami w prawym górnym rogu strony Panele.\n\nSpook 👻 Twój ziomek.",
+            "description": "Te zasoby paneli wskazują na pliki, których nie znalazłem.\n\n{resources}\n\nKarta, która potrzebuje jednego z nich, się nie ładuje. Zwykle niestandardowa karta została usunięta, a jej zasób został.\n\nOtwórz [stronę Zasoby](/config/lovelace/resources) i popraw albo usuń te zasoby. Znajdziesz ją pod trzema kropkami w prawym górnym rogu strony Panele.\n\nSpook Twój ziomek.",
             "title": "Zasoby paneli wskazują na pliki, których już nie ma"
         },
         "lovelace_missing_resources_yaml": {
-            "description": "Te zasoby paneli wskazują na pliki, których nie znalazłem.\n\n{resources}\n\nKarta, która potrzebuje jednego z nich, się nie ładuje. Zwykle niestandardowa karta została usunięta, a jej zasób został.\n\nTe zasoby są w Twojej konfiguracji YAML. Popraw je albo usuń w sekcji `resources:` konfiguracji paneli.\n\nSpook 👻 Twój ziomek.",
+            "description": "Te zasoby paneli wskazują na pliki, których nie znalazłem.\n\n{resources}\n\nKarta, która potrzebuje jednego z nich, się nie ładuje. Zwykle niestandardowa karta została usunięta, a jej zasób został.\n\nTe zasoby są w Twojej konfiguracji YAML. Popraw je albo usuń w sekcji `resources:` konfiguracji paneli.\n\nSpook Twój ziomek.",
             "title": "Zasoby paneli wskazują na pliki, których już nie ma"
         },
         "lovelace_duplicate_resources": {
@@ -1953,7 +1953,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} jest zasobem panelu więcej niż raz",
-                        "description": "Ten zasób panelu jest wymieniony więcej niż raz. Liczba wpisów: {count}\n\n{resources}\n\nPrzeglądarka ładuje każdą kopię. Karta rejestruje się przy pierwszej, a następna się nie udaje, co wygląda jak zepsuta karta. Zwykle zasób dla nowej wersji został dodany obok starego.\n\nMogę usunąć nadmiarowe kopie i zostawić ostatnio dodaną.\n\nSpook 👻 Twój ziomek.",
+                        "description": "Ten zasób panelu jest wymieniony więcej niż raz. Liczba wpisów: {count}\n\n{resources}\n\nPrzeglądarka ładuje każdą kopię. Karta rejestruje się przy pierwszej, a następna się nie udaje, co wygląda jak zepsuta karta. Zwykle zasób dla nowej wersji został dodany obok starego.\n\nMogę usunąć nadmiarowe kopie i zostawić ostatnio dodaną.\n\nSpook Twój ziomek.",
                         "menu_options": {
                             "remove": "Usuń nadmiarowe kopie, zostaw najnowszą",
                             "ignore": "Zostaw je, nie mów mi o tym więcej",
@@ -1969,15 +1969,15 @@
             }
         },
         "lovelace_unknown_area_references": {
-            "description": "{dashboard} używa obszarów, których nie znalazłem w Twoim domu.\n\n{areas}\n\nKarty, które używają tych obszarów, nie mogą znaleźć urządzeń w nich.\n\n[Edytuj panel]({edit}) i wybierz obszary, o które Ci chodziło, albo usuń stare.\n\nSpook 👻 Twój ziomek.",
+            "description": "{dashboard} używa obszarów, których nie znalazłem w Twoim domu.\n\n{areas}\n\nKarty, które używają tych obszarów, nie mogą znaleźć urządzeń w nich.\n\n[Edytuj panel]({edit}) i wybierz obszary, o które Ci chodziło, albo usuń stare.\n\nSpook Twój ziomek.",
             "title": "{dashboard} używa obszarów, których już nie ma"
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) nadal używa nazw encji, których nie znalazłem w Twoim domu.\n\n{entities}\n\nKarty nie mogą pokazać bieżącej wartości ani niczym sterować, używając tych nazw.\n\n[Edytuj panel]({edit}) i wybierz obecne encje albo usuń stare z kart, które ich używają.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{dashboard}]({edit}) nadal używa nazw encji, których nie znalazłem w Twoim domu.\n\n{entities}\n\nKarty nie mogą pokazać bieżącej wartości ani niczym sterować, używając tych nazw.\n\n[Edytuj panel]({edit}) i wybierz obecne encje albo usuń stare z kart, które ich używają.\n\nSpook Twój ziomek.",
             "title": "{dashboard} używa rzeczy, których już nie ma"
         },
         "lovelace_unknown_service_references": {
-            "description": "[{dashboard}]({edit}) wywołuje akcje, których nie znalazłem w Home Assistant.\n\n{services}\n\nPrzycisk, który wywołuje jedną z tych akcji, nic nie robi, gdy go wybierzesz.\n\n[Edytuj panel]({edit}) i wybierz akcje zastępcze albo przywróć integrację, która je zapewniała.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{dashboard}]({edit}) wywołuje akcje, których nie znalazłem w Home Assistant.\n\n{services}\n\nPrzycisk, który wywołuje jedną z tych akcji, nic nie robi, gdy go wybierzesz.\n\n[Edytuj panel]({edit}) i wybierz akcje zastępcze albo przywróć integrację, która je zapewniała.\n\nSpook Twój ziomek.",
             "title": "{dashboard} wywołuje akcje, których już nie ma"
         },
         "min_max_unknown_sources": {
@@ -1986,7 +1986,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} używa sensorów, których nie znalazłem",
-                        "description": "{helper} (`{entity_id}`) łączy odczyty z sensorów, których nie znalazłem.\n\n{sources}\n\nTe sensory nie wnoszą żadnych odczytów do wyniku.\n\nWybierz zastępcze sensory w ustawieniach pomocnika, pozwól mi usunąć te oznaczone jako usunięte albo powiedz mi, żebym je pominął.\n\nSpook 👻 Twój ziomek.",
+                        "description": "{helper} (`{entity_id}`) łączy odczyty z sensorów, których nie znalazłem.\n\n{sources}\n\nTe sensory nie wnoszą żadnych odczytów do wyniku.\n\nWybierz zastępcze sensory w ustawieniach pomocnika, pozwól mi usunąć te oznaczone jako usunięte albo powiedz mi, żebym je pominął.\n\nSpook Twój ziomek.",
                         "menu_options": {
                             "remove": "Usuń usuniętych członków",
                             "manage": "Naprawię to sam",
@@ -2003,7 +2003,7 @@
             }
         },
         "notify_unknown_group_members": {
-            "description": "Grupa powiadomień `{group}` wysyła wiadomości przez akcje, których nie znalazłem.\n\n{members}\n\nPozostali członkowie nadal dostają swoje powiadomienia. Ci odbiorcy nie dostają nic.\n\nNa liście `services:` grupy użyj obecnych akcji powiadomień albo usuń stare.\n\nSpook 👻 Twój ziomek.",
+            "description": "Grupa powiadomień `{group}` wysyła wiadomości przez akcje, których nie znalazłem.\n\n{members}\n\nPozostali członkowie nadal dostają swoje powiadomienia. Ci odbiorcy nie dostają nic.\n\nNa liście `services:` grupy użyj obecnych akcji powiadomień albo usuń stare.\n\nSpook Twój ziomek.",
             "title": "{group} wysyła powiadomienia przez akcje, których już nie ma"
         },
         "orphaned_statistics": {
@@ -2012,7 +2012,7 @@
                 "step": {
                     "init": {
                         "title": "Statystyki długoterminowe bez encji",
-                        "description": "Home Assistant przechowuje dla nich statystyki długoterminowe, a nie ma już do nich żadnej encji.\n\n{statistics}\n\nZwykle sensor został usunięty, a jego historia została. Zajmują miejsce w Twojej bazie danych i pojawiają się jako opcje w wykresach i w panelu energii.\n\nMogę je wyczyścić. To wyrzuca historię na dobre, więc najpierw sprawdzam ponownie i zostawiam w spokoju wszystko, co w międzyczasie wróciło.\n\nSpook 👻 Twój ziomek.",
+                        "description": "Home Assistant przechowuje dla nich statystyki długoterminowe, a nie ma już do nich żadnej encji.\n\n{statistics}\n\nZwykle sensor został usunięty, a jego historia została. Zajmują miejsce w Twojej bazie danych i pojawiają się jako opcje w wykresach i w panelu energii.\n\nMogę je wyczyścić. To wyrzuca historię na dobre, więc najpierw sprawdzam ponownie i zostawiam w spokoju wszystko, co w międzyczasie wróciło.\n\nSpook Twój ziomek.",
                         "menu_options": {
                             "remove": "Wyczyść te statystyki",
                             "manage": "Zrobię to sam",
@@ -2035,7 +2035,7 @@
                 "step": {
                     "init": {
                         "title": "{person} używa lokalizatorów, których nie znalazłem",
-                        "description": "{person} używa lokalizatorów, których nie znalazłem.\n\n{device_trackers}\n\nTe lokalizatory nie mogą aktualizować położenia tej osoby.\n\nZaktualizuj lokalizatory sam, pozwól mi usunąć te oznaczone jako usunięte albo powiedz mi, żebym je pominął.\n\nSpook 👻 Twój ziomek.",
+                        "description": "{person} używa lokalizatorów, których nie znalazłem.\n\n{device_trackers}\n\nTe lokalizatory nie mogą aktualizować położenia tej osoby.\n\nZaktualizuj lokalizatory sam, pozwól mi usunąć te oznaczone jako usunięte albo powiedz mi, żebym je pominął.\n\nSpook Twój ziomek.",
                         "menu_options": {
                             "remove": "Usuń usunięte lokalizatory",
                             "ignore": "Zostaw je, nie mów mi o tym więcej",
@@ -2052,68 +2052,68 @@
             }
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name} ma pomijać strefy, których nie znalazłem.\n\n{zones}\n\nTe nazwy nic nie dają. Jeśli strefa została przemianowana, osoby w niej nie są już pomijane.\n\nEdytuj ustawienia Proximity i wybierz strefy, które chcesz pomijać, albo usuń stare nazwy.\n\nSpook 👻 Twój ziomek.",
+            "description": "{name} ma pomijać strefy, których nie znalazłem.\n\n{zones}\n\nTe nazwy nic nie dają. Jeśli strefa została przemianowana, osoby w niej nie są już pomijane.\n\nEdytuj ustawienia Proximity i wybierz strefy, które chcesz pomijać, albo usuń stare nazwy.\n\nSpook Twój ziomek.",
             "title": "{name} pomija strefy, których już nie ma"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name} śledzi osoby lub lokalizatory, których nie znalazłem.\n\n{entities}\n\nProximity nie może aktualizować dla nich odległości.\n\nEdytuj ustawienia Proximity i wybierz obecne osoby lub lokalizatory albo usuń stare.\n\nSpook 👻 Twój ziomek.",
+            "description": "{name} śledzi osoby lub lokalizatory, których nie znalazłem.\n\n{entities}\n\nProximity nie może aktualizować dla nich odległości.\n\nEdytuj ustawienia Proximity i wybierz obecne osoby lub lokalizatory albo usuń stare.\n\nSpook Twój ziomek.",
             "title": "{name} śledzi osoby lub urządzenia, których już nie ma"
         },
         "proximity_unknown_zone": {
-            "description": "{name} mierzy odległość do strefy, której nie znalazłem, `{zone}`.\n\nBez tej strefy Proximity nie może określić, jak daleko ktokolwiek jest.\n\nStrefa jest ustalana przy konfiguracji Proximity. Usuń tę konfigurację Proximity i, jeśli nadal jej potrzebujesz, skonfiguruj ją ponownie z obecną strefą.\n\nSpook 👻 Twój ziomek.",
+            "description": "{name} mierzy odległość do strefy, której nie znalazłem, `{zone}`.\n\nBez tej strefy Proximity nie może określić, jak daleko ktokolwiek jest.\n\nStrefa jest ustalana przy konfiguracji Proximity. Usuń tę konfigurację Proximity i, jeśli nadal jej potrzebujesz, skonfiguruj ją ponownie z obecną strefą.\n\nSpook Twój ziomek.",
             "title": "{zone} już nie istnieje"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) nadal używa nazw encji, których nie znalazłem w Twoim domu.\n\n{entities}\n\nAktywacja sceny nie może zmienić tych encji.\n\n[Edytuj scenę]({edit}) i wybierz encje, które je zastąpiły, albo usuń je ze sceny.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{scene}]({edit}) nadal używa nazw encji, których nie znalazłem w Twoim domu.\n\n{entities}\n\nAktywacja sceny nie może zmienić tych encji.\n\n[Edytuj scenę]({edit}) i wybierz encje, które je zastąpiły, albo usuń je ze sceny.\n\nSpook Twój ziomek.",
             "title": "{scene} używa rzeczy, których już nie ma"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) używa obszarów, których nie znalazłem w Twoim domu.\n\n{areas}\n\nTe obszary nie wskazują już krokowi, których urządzeń ma użyć.\n\n[Edytuj skrypt]({edit}) i wybierz obszary, o które Ci chodziło, albo usuń stare.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{script}]({edit}) (`{entity_id}`) używa obszarów, których nie znalazłem w Twoim domu.\n\n{areas}\n\nTe obszary nie wskazują już krokowi, których urządzeń ma użyć.\n\n[Edytuj skrypt]({edit}) i wybierz obszary, o które Ci chodziło, albo usuń stare.\n\nSpook Twój ziomek.",
             "title": "{script} używa obszarów, których już nie ma"
         },
         "script_unknown_condition_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) używa warunków, których nie znalazłem.\n\n{conditions}\n\nHome Assistant nie może załadować tego skryptu, dopóki brakuje typu warunku.\n\n[Edytuj skrypt]({edit}) i wybierz inny warunek albo przywróć integrację, która go zapewniała.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{script}]({edit}) (`{entity_id}`) używa warunków, których nie znalazłem.\n\n{conditions}\n\nHome Assistant nie może załadować tego skryptu, dopóki brakuje typu warunku.\n\n[Edytuj skrypt]({edit}) i wybierz inny warunek albo przywróć integrację, która go zapewniała.\n\nSpook Twój ziomek.",
             "title": "{script} używa warunków, których nie znalazłem"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) używa urządzeń, których nie znalazłem w Twoim domu.\n\n{devices}\n\nKroki, które używają tych urządzeń, nie mogą już do nich dotrzeć.\n\n[Edytuj skrypt]({edit}) i wybierz urządzenia zastępcze albo usuń kroki, które już nie mają sensu.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{script}]({edit}) (`{entity_id}`) używa urządzeń, których nie znalazłem w Twoim domu.\n\n{devices}\n\nKroki, które używają tych urządzeń, nie mogą już do nich dotrzeć.\n\n[Edytuj skrypt]({edit}) i wybierz urządzenia zastępcze albo usuń kroki, które już nie mają sensu.\n\nSpook Twój ziomek.",
             "title": "{script} używa urządzeń, których już nie ma"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) nadal używa nazw encji, których nie znalazłem w Twoim domu.\n\n{entities}\n\nKroki, które używają tych nazw, nie mogą już dotrzeć do swoich celów.\n\n[Edytuj skrypt]({edit}) i wybierz to, co zajęło ich miejsce, albo usuń je z kroków, które ich używają.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{script}]({edit}) (`{entity_id}`) nadal używa nazw encji, których nie znalazłem w Twoim domu.\n\n{entities}\n\nKroki, które używają tych nazw, nie mogą już dotrzeć do swoich celów.\n\n[Edytuj skrypt]({edit}) i wybierz to, co zajęło ich miejsce, albo usuń je z kroków, które ich używają.\n\nSpook Twój ziomek.",
             "title": "{script} używa rzeczy, których już nie ma"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) używa pięter, których nie znalazłem w Twoim domu.\n\n{floors}\n\nTe piętra nie wskazują już krokowi, których urządzeń ma użyć.\n\n[Edytuj skrypt]({edit}) i wybierz piętra, o które Ci chodziło, albo usuń stare.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{script}]({edit}) (`{entity_id}`) używa pięter, których nie znalazłem w Twoim domu.\n\n{floors}\n\nTe piętra nie wskazują już krokowi, których urządzeń ma użyć.\n\n[Edytuj skrypt]({edit}) i wybierz piętra, o które Ci chodziło, albo usuń stare.\n\nSpook Twój ziomek.",
             "title": "{script} używa pięter, których już nie ma"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) używa etykiet, których nie znalazłem w Twoim domu.\n\n{labels}\n\nKroki, które używają tych etykiet, nie mogą już niczego po nich znaleźć.\n\n[Edytuj skrypt]({edit}) i wybierz etykiety, o które Ci chodziło, albo usuń stare.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{script}]({edit}) (`{entity_id}`) używa etykiet, których nie znalazłem w Twoim domu.\n\n{labels}\n\nKroki, które używają tych etykiet, nie mogą już niczego po nich znaleźć.\n\n[Edytuj skrypt]({edit}) i wybierz etykiety, o które Ci chodziło, albo usuń stare.\n\nSpook Twój ziomek.",
             "title": "{script} używa etykiet, których już nie ma"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) wywołuje akcje, których nie znalazłem w Home Assistant.\n\n{services}\n\nKrok, który wywołuje jedną z tych akcji, nie może jej wykonać.\n\n[Edytuj skrypt]({edit}) i wybierz akcje zastępcze albo przywróć integrację, która je zapewniała.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{script}]({edit}) (`{entity_id}`) wywołuje akcje, których nie znalazłem w Home Assistant.\n\n{services}\n\nKrok, który wywołuje jedną z tych akcji, nie może jej wykonać.\n\n[Edytuj skrypt]({edit}) i wybierz akcje zastępcze albo przywróć integrację, która je zapewniała.\n\nSpook Twój ziomek.",
             "title": "{script} wywołuje akcje, których już nie ma"
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) używa wyzwalaczy, których nie znalazłem.\n\n{triggers}\n\nHome Assistant nie może załadować tego skryptu, dopóki brakuje typu wyzwalacza.\n\n[Edytuj skrypt]({edit}) i wybierz inny wyzwalacz albo przywróć integrację, która go zapewniała.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{script}]({edit}) (`{entity_id}`) używa wyzwalaczy, których nie znalazłem.\n\n{triggers}\n\nHome Assistant nie może załadować tego skryptu, dopóki brakuje typu wyzwalacza.\n\n[Edytuj skrypt]({edit}) i wybierz inny wyzwalacz albo przywróć integrację, która go zapewniała.\n\nSpook Twój ziomek.",
             "title": "{script} używa wyzwalaczy, których nie znalazłem"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) nadal używa nazw encji, których nie znalazłem w Twoim domu.\n\n{entities}\n\nSzablon nie może odczytać bieżącej wartości z tych encji.\n\nEdytuj pomocnika szablonu i użyj obecnych ID encji albo usuń stare.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) nadal używa nazw encji, których nie znalazłem w Twoim domu.\n\n{entities}\n\nSzablon nie może odczytać bieżącej wartości z tych encji.\n\nEdytuj pomocnika szablonu i użyj obecnych ID encji albo usuń stare.\n\nSpook Twój ziomek.",
             "title": "{helper} używa rzeczy, których już nie ma"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) wywołuje akcje, których nie znalazłem w Home Assistant.\n\n{services}\n\nSzablon nie może wykonać tych akcji.\n\nEdytuj pomocnika szablonu i wybierz akcje zastępcze albo przywróć integrację, która je zapewniała.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) wywołuje akcje, których nie znalazłem w Home Assistant.\n\n{services}\n\nSzablon nie może wykonać tych akcji.\n\nEdytuj pomocnika szablonu i wybierz akcje zastępcze albo przywróć integrację, która je zapewniała.\n\nSpook Twój ziomek.",
             "title": "{helper} wywołuje akcje, których już nie ma"
         },
         "unknown_customized_entities": {
-            "description": "Twoje ustawienia `customize:` wskazują encje, których nie mogłem znaleźć.\n\n{entities}\n\nNazwy, ikony i inne ustawienia, które tu wybrałeś, nie dotyczą już niczego.\n\nEdytuj `customize:` w swojej konfiguracji. Przenieś ustawienia na obecne ID encji albo usuń wpisy, których już nie potrzebujesz.\n\nSpook 👻 Twój ziomek.",
+            "description": "Twoje ustawienia `customize:` wskazują encje, których nie mogłem znaleźć.\n\n{entities}\n\nNazwy, ikony i inne ustawienia, które tu wybrałeś, nie dotyczą już niczego.\n\nEdytuj `customize:` w swojej konfiguracji. Przenieś ustawienia na obecne ID encji albo usuń wpisy, których już nie potrzebujesz.\n\nSpook Twój ziomek.",
             "title": "Twoje dostosowania wskazują encje, których już nie ma"
         },
         "unknown_engines": {
             "title": "{pipeline} używa silników głosowych, których już nie ma",
-            "description": "{pipeline} korzysta z silników głosowych, których nie mogłem znaleźć.\n\n{engines}\n\nŻądanie głosowe zatrzymuje się na kroku, który potrzebuje jednego z tych silników.\n\nOtwórz tego asystenta w sekcji [Asystenci głosowi](/config/voice-assistants/assistants) i wybierz zamiennik dla każdego brakującego silnika.\n\nSpook 👻 Twój ziomek."
+            "description": "{pipeline} korzysta z silników głosowych, których nie mogłem znaleźć.\n\n{engines}\n\nŻądanie głosowe zatrzymuje się na kroku, który potrzebuje jednego z tych silników.\n\nOtwórz tego asystenta w sekcji [Asystenci głosowi](/config/voice-assistants/assistants) i wybierz zamiennik dla każdego brakującego silnika.\n\nSpook Twój ziomek."
         },
         "unknown_helper_source_references": {
             "title": "{helper} używa źródeł, których nie mogłem znaleźć",
@@ -2121,7 +2121,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} używa źródeł, których nie mogłem znaleźć",
-                        "description": "{helper} (`{domain}`, `{entity_id}`) używa źródeł, których nie mogłem znaleźć.\n\n{sources}\n\nPomocnik nie dostaje aktualizacji z tych źródeł. {usage}\n\nSprawdź ustawienia źródeł samodzielnie albo powiedz mi, żebym pominął tego pomocnika. Jeśli każde brakujące źródło jest oznaczone jako usunięte, mogę usunąć całego pomocnika.\n\nSpook 👻 Twój ziomek.",
+                        "description": "{helper} (`{domain}`, `{entity_id}`) używa źródeł, których nie mogłem znaleźć.\n\n{sources}\n\nPomocnik nie dostaje aktualizacji z tych źródeł. {usage}\n\nSprawdź ustawienia źródeł samodzielnie albo powiedz mi, żebym pominął tego pomocnika. Jeśli każde brakujące źródło jest oznaczone jako usunięte, mogę usunąć całego pomocnika.\n\nSpook Twój ziomek.",
                         "menu_options": {
                             "remove": "Usuń tego pomocnika",
                             "manage": "Naprawię to sam",
@@ -2142,7 +2142,7 @@
                 "step": {
                     "init": {
                         "title": "Nieużywany schemat: {blueprint}",
-                        "description": "Schemat {blueprint} nie jest używany przez żaden element typu {domain}.\n\nUsuń go albo zostaw, a Spook przestanie o nim przypominać.\n\nSpook 👻 Twój ziomek.",
+                        "description": "Schemat {blueprint} nie jest używany przez żaden element typu {domain}.\n\nUsuń go albo zostaw, a Spook przestanie o nim przypominać.\n\nSpook Twój ziomek.",
                         "menu_options": {
                             "remove": "Usuń ten nieużywany schemat",
                             "ignore": "Zostaw, nie mów mi o tym więcej",
@@ -2162,7 +2162,7 @@
                 "step": {
                     "init": {
                         "title": "Nieużywana etykieta: {label}",
-                        "description": "Etykieta {label} nie jest przypisana do żadnej encji, urządzenia ani obszaru i nic o niej nie wspomina.\n\nUsuń ją albo zostaw, a Spook przestanie o niej przypominać.\n\nSpook 👻 Twój ziomek.",
+                        "description": "Etykieta {label} nie jest przypisana do żadnej encji, urządzenia ani obszaru i nic o niej nie wspomina.\n\nUsuń ją albo zostaw, a Spook przestanie o niej przypominać.\n\nSpook Twój ziomek.",
                         "menu_options": {
                             "remove": "Usuń tę nieużywaną etykietę",
                             "ignore": "Zostaw, nie mów mi o tym więcej",
@@ -2194,7 +2194,7 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Wymagany restart",
-                        "description": "Aby Spook 👻 zakończył konfigurację, należy ponownie uruchomić Home Assistant.\n\nWybierz Zatwierdź, aby teraz ponownie uruchomić Home Assistant.\n\nSpook 👻 Twój ziomek."
+                        "description": "Aby Spook zakończył konfigurację, należy ponownie uruchomić Home Assistant.\n\nWybierz Zatwierdź, aby teraz ponownie uruchomić Home Assistant.\n\nSpook Twój ziomek."
                     }
                 }
             }
@@ -2205,7 +2205,7 @@
                 "step": {
                     "init": {
                         "title": "{area} ma brakujący sensor temperatury",
-                        "description": "{area} używa sensora temperatury, którego nie mogłem znaleźć.\n\n{entities}\n\nAssist i karty obszarów nie dostają z niego odczytu temperatury.\n\nWybierz inny sensor w ustawieniach obszaru albo powiedz mi, żebym to pominął. Mogę wyczyścić ustawienie, jeśli jego sensor jest oznaczony jako usunięty.\n\nSpook 👻 Twój ziomek.",
+                        "description": "{area} używa sensora temperatury, którego nie mogłem znaleźć.\n\n{entities}\n\nAssist i karty obszarów nie dostają z niego odczytu temperatury.\n\nWybierz inny sensor w ustawieniach obszaru albo powiedz mi, żebym to pominął. Mogę wyczyścić ustawienie, jeśli jego sensor jest oznaczony jako usunięty.\n\nSpook Twój ziomek.",
                         "menu_options": {
                             "remove": "Wyczyść ustawienie",
                             "manage": "Naprawię to sam",
@@ -2226,7 +2226,7 @@
                 "step": {
                     "init": {
                         "title": "{area} ma brakujący sensor wilgotności",
-                        "description": "{area} używa sensora wilgotności, którego nie znalazłem.\n\n{entities}\n\nAssist i karty obszarów nie mogą dostać z niego odczytu wilgotności.\n\nWybierz zastępczy sensor w ustawieniach obszaru albo powiedz mi, żebym to pominął. Mogę wyczyścić ustawienie, jeśli jego sensor jest oznaczony jako usunięty.\n\nSpook 👻 Twój ziomek.",
+                        "description": "{area} używa sensora wilgotności, którego nie znalazłem.\n\n{entities}\n\nAssist i karty obszarów nie mogą dostać z niego odczytu wilgotności.\n\nWybierz zastępczy sensor w ustawieniach obszaru albo powiedz mi, żebym to pominął. Mogę wyczyścić ustawienie, jeśli jego sensor jest oznaczony jako usunięty.\n\nSpook Twój ziomek.",
                         "menu_options": {
                             "remove": "Wyczyść ustawienie",
                             "manage": "Naprawię to sam",
@@ -2247,7 +2247,7 @@
                 "step": {
                     "init": {
                         "title": "{area} ma brakujące sensory temperatury i wilgotności",
-                        "description": "{area} używa sensorów temperatury i wilgotności, których nie znalazłem.\n\n{entities}\n\nAssist i karty obszarów nie mogą dostać z nich tych odczytów.\n\nWybierz zastępcze sensory w ustawieniach obszaru albo powiedz mi, żebym to pominął. Mogę wyczyścić ustawienie, jeśli jego sensor jest oznaczony jako usunięty.\n\nSpook 👻 Twój ziomek.",
+                        "description": "{area} używa sensorów temperatury i wilgotności, których nie znalazłem.\n\n{entities}\n\nAssist i karty obszarów nie mogą dostać z nich tych odczytów.\n\nWybierz zastępcze sensory w ustawieniach obszaru albo powiedz mi, żebym to pominął. Mogę wyczyścić ustawienie, jeśli jego sensor jest oznaczony jako usunięty.\n\nSpook Twój ziomek.",
                         "menu_options": {
                             "remove": "Wyczyść ustawienia usuniętych sensorów",
                             "manage": "Naprawię to sam",
@@ -2264,130 +2264,130 @@
         },
         "automation_unknown_attribute_references": {
             "title": "{automation} odczytuje atrybuty, których nie znalazłem",
-            "description": "[{automation}]({edit}) (`{entity_id}`) odczytuje atrybuty, których nie znalazłem.\n\n{attributes}\n\nSprawdzenie jednego z tych atrybutów może przegapić zmianę. Szablon, który go odczytuje, nie dostaje wartości.\n\n[Edytuj automatyzację]({edit}) i użyj atrybutu, który encja udostępnia.\n\nSpook 👻 Twój ziomek."
+            "description": "[{automation}]({edit}) (`{entity_id}`) odczytuje atrybuty, których nie znalazłem.\n\n{attributes}\n\nSprawdzenie jednego z tych atrybutów może przegapić zmianę. Szablon, który go odczytuje, nie dostaje wartości.\n\n[Edytuj automatyzację]({edit}) i użyj atrybutu, który encja udostępnia.\n\nSpook Twój ziomek."
         },
         "automation_unknown_state_references": {
             "title": "{automation} sprawdza stany, których nie widziałem",
-            "description": "[{automation}]({edit}) (`{entity_id}`) sprawdza stany, których nie widziałem.\n\n{states}\n\nWyzwalacz czekający na jeden z tych stanów może się nigdy nie uruchomić. Warunek, który go szuka, może nigdy nie zostać spełniony.\n\n[Edytuj automatyzację]({edit}) i porównaj pisownię z rzeczywistym stanem encji. `On` i `on` to co innego.\n\nSpook 👻 Twój ziomek."
+            "description": "[{automation}]({edit}) (`{entity_id}`) sprawdza stany, których nie widziałem.\n\n{states}\n\nWyzwalacz czekający na jeden z tych stanów może się nigdy nie uruchomić. Warunek, który go szuka, może nigdy nie zostać spełniony.\n\n[Edytuj automatyzację]({edit}) i porównaj pisownię z rzeczywistym stanem encji. `On` i `on` to co innego.\n\nSpook Twój ziomek."
         },
         "automation_unknown_trigger_id_references": {
             "title": "{automation} sprawdza ID wyzwalaczy, których nigdy nie wysyła",
-            "description": "[{automation}]({edit}) (`{entity_id}`) sprawdza ID, których nie znalazłem w żadnym z jej wyzwalaczy.\n\n{trigger_ids}\n\nŻaden z jej wyzwalaczy nie ma tych ID, więc warunek, który na nie czeka, nie może się dopasować.\n\n[Edytuj automatyzację]({edit}) i użyj ID istniejącego wyzwalacza albo nadaj zamierzonemu wyzwalaczowi pasujące ID.\n\nSpook 👻 Twój ziomek."
+            "description": "[{automation}]({edit}) (`{entity_id}`) sprawdza ID, których nie znalazłem w żadnym z jej wyzwalaczy.\n\n{trigger_ids}\n\nŻaden z jej wyzwalaczy nie ma tych ID, więc warunek, który na nie czeka, nie może się dopasować.\n\n[Edytuj automatyzację]({edit}) i użyj ID istniejącego wyzwalacza albo nadaj zamierzonemu wyzwalaczowi pasujące ID.\n\nSpook Twój ziomek."
         },
         "lovelace_unknown_attribute_references": {
             "title": "{dashboard} odczytuje atrybuty, których nie znalazłem",
-            "description": "[{dashboard}]({edit}) odczytuje atrybuty, których nie znalazłem.\n\n{attributes}\n\nKarty nie dostają wartości z tych atrybutów. Warunki widoczności, które potrzebują tych wartości, nie mogą się do nich dopasować.\n\n[Edytuj panel]({edit}) i użyj atrybutu, który encja udostępnia.\n\nSpook 👻 Twój ziomek."
+            "description": "[{dashboard}]({edit}) odczytuje atrybuty, których nie znalazłem.\n\n{attributes}\n\nKarty nie dostają wartości z tych atrybutów. Warunki widoczności, które potrzebują tych wartości, nie mogą się do nich dopasować.\n\n[Edytuj panel]({edit}) i użyj atrybutu, który encja udostępnia.\n\nSpook Twój ziomek."
         },
         "lovelace_unknown_state_references": {
             "title": "{dashboard} sprawdza stany, których nie widziałem",
-            "description": "[{dashboard}]({edit}) sprawdza stany, których nie widziałem.\n\n{states}\n\nWarunek widoczności, który szuka jednego z tych stanów, może się nigdy nie dopasować. Obraz wybrany dla tego stanu może się nigdy nie pojawić.\n\n[Edytuj panel]({edit}) i porównaj pisownię z rzeczywistym stanem encji. `On` i `on` to co innego.\n\nSpook 👻 Twój ziomek."
+            "description": "[{dashboard}]({edit}) sprawdza stany, których nie widziałem.\n\n{states}\n\nWarunek widoczności, który szuka jednego z tych stanów, może się nigdy nie dopasować. Obraz wybrany dla tego stanu może się nigdy nie pojawić.\n\n[Edytuj panel]({edit}) i porównaj pisownię z rzeczywistym stanem encji. `On` i `on` to co innego.\n\nSpook Twój ziomek."
         },
         "lovelace_unknown_view_references": {
             "title": "{dashboard} prowadzi do widoków, których już nie ma",
-            "description": "[{dashboard}]({edit}) prowadzi do widoków paneli, których nie znalazłem.\n\n{paths}\n\nTe odnośniki otwierają zamiast tego pierwszy widok docelowego panelu.\n\n[Edytuj panel]({edit}) i skieruj każdy odnośnik do widoku, który ma otwierać.\n\nSpook 👻 Twój ziomek."
+            "description": "[{dashboard}]({edit}) prowadzi do widoków paneli, których nie znalazłem.\n\n{paths}\n\nTe odnośniki otwierają zamiast tego pierwszy widok docelowego panelu.\n\n[Edytuj panel]({edit}) i skieruj każdy odnośnik do widoku, który ma otwierać.\n\nSpook Twój ziomek."
         },
         "script_unknown_attribute_references": {
             "title": "{script} odczytuje atrybuty, których nie znalazłem",
-            "description": "[{script}]({edit}) (`{entity_id}`) odczytuje atrybuty, których nie znalazłem.\n\n{attributes}\n\nSprawdzenie jednego z tych atrybutów może przegapić zmianę. Szablon, który go odczytuje, nie dostaje wartości.\n\n[Edytuj skrypt]({edit}) i użyj atrybutu, który encja udostępnia.\n\nSpook 👻 Twój ziomek."
+            "description": "[{script}]({edit}) (`{entity_id}`) odczytuje atrybuty, których nie znalazłem.\n\n{attributes}\n\nSprawdzenie jednego z tych atrybutów może przegapić zmianę. Szablon, który go odczytuje, nie dostaje wartości.\n\n[Edytuj skrypt]({edit}) i użyj atrybutu, który encja udostępnia.\n\nSpook Twój ziomek."
         },
         "script_unknown_state_references": {
             "title": "{script} sprawdza stany, których nie widziałem",
-            "description": "[{script}]({edit}) (`{entity_id}`) sprawdza stany, których nie widziałem.\n\n{states}\n\nWyzwalacz czekający na jeden z tych stanów może się nigdy nie uruchomić. Warunek, który go szuka, może nigdy nie zostać spełniony.\n\n[Edytuj skrypt]({edit}) i porównaj pisownię z rzeczywistym stanem encji. `On` i `on` to co innego.\n\nSpook 👻 Twój ziomek."
+            "description": "[{script}]({edit}) (`{entity_id}`) sprawdza stany, których nie widziałem.\n\n{states}\n\nWyzwalacz czekający na jeden z tych stanów może się nigdy nie uruchomić. Warunek, który go szuka, może nigdy nie zostać spełniony.\n\n[Edytuj skrypt]({edit}) i porównaj pisownię z rzeczywistym stanem encji. `On` i `on` to co innego.\n\nSpook Twój ziomek."
         },
         "template_unknown_attribute_references": {
             "title": "{helper} odczytuje atrybuty, których nie znalazłem",
-            "description": "[{helper}]({edit}) (`{entity_id}`) odczytuje atrybuty, których nie znalazłem.\n\n{attributes}\n\nSzablon nie dostaje wartości, gdy odczytuje jeden z tych atrybutów.\n\n[Edytuj pomocnika szablonu]({edit}) i użyj atrybutów, które encje udostępniają.\n\nSpook 👻 Twój ziomek."
+            "description": "[{helper}]({edit}) (`{entity_id}`) odczytuje atrybuty, których nie znalazłem.\n\n{attributes}\n\nSzablon nie dostaje wartości, gdy odczytuje jeden z tych atrybutów.\n\n[Edytuj pomocnika szablonu]({edit}) i użyj atrybutów, które encje udostępniają.\n\nSpook Twój ziomek."
         },
         "automation_never_true_templates": {
             "title": "{automation} ma szablony, które nigdy nie mogą być spełnione",
-            "description": "[{automation}]({edit}) (`{entity_id}`) ma szablony, które nigdy nie mogą być spełnione, cokolwiek dzieje się w Twoim domu.\n\n{templates}\n\nPrzez to, jak są napisane, nigdy nie dają `true`. Warunek z takim szablonem nigdy nie jest spełniony, wyzwalacz nigdy się nie uruchamia, a oczekiwanie kończy się tylko po upływie limitu czasu. W `not_to` albo `not_from` niczego nie pomijają.\n\nZwykle to cudzysłowy wokół szablonu, brakujące nawiasy klamrowe albo `on` tam, gdzie warunek potrzebuje `true`. Wszystkie przyczyny znajdziesz pod „Więcej informacji”.\n\n[Edytuj automatyzację]({edit}) i spraw, żeby każdy szablon dawał `true`, gdy ma być spełniony. Wyzwalacz stanu i warunek stanu nigdy nie renderują szablonu w `to`, `from`, `not_to`, `not_from` ani `state`: użyj tam wyzwalacza lub warunku szablonu.\n\nSpook 👻 Twój ziomek."
+            "description": "[{automation}]({edit}) (`{entity_id}`) ma szablony, które nigdy nie mogą być spełnione, cokolwiek dzieje się w Twoim domu.\n\n{templates}\n\nPrzez to, jak są napisane, nigdy nie dają `true`. Warunek z takim szablonem nigdy nie jest spełniony, wyzwalacz nigdy się nie uruchamia, a oczekiwanie kończy się tylko po upływie limitu czasu. W `not_to` albo `not_from` niczego nie pomijają.\n\nZwykle to cudzysłowy wokół szablonu, brakujące nawiasy klamrowe albo `on` tam, gdzie warunek potrzebuje `true`. Wszystkie przyczyny znajdziesz pod „Więcej informacji”.\n\n[Edytuj automatyzację]({edit}) i spraw, żeby każdy szablon dawał `true`, gdy ma być spełniony. Wyzwalacz stanu i warunek stanu nigdy nie renderują szablonu w `to`, `from`, `not_to`, `not_from` ani `state`: użyj tam wyzwalacza lub warunku szablonu.\n\nSpook Twój ziomek."
         },
         "script_never_true_templates": {
             "title": "{script} ma szablony, które nigdy nie mogą być spełnione",
-            "description": "[{script}]({edit}) (`{entity_id}`) ma szablony, które nigdy nie mogą być spełnione, cokolwiek dzieje się w Twoim domu.\n\n{templates}\n\nPrzez to, jak są napisane, nigdy nie dają `true`. Warunek z takim szablonem nigdy nie jest spełniony, a oczekiwanie kończy się tylko po upływie limitu czasu. W `not_to` albo `not_from` oczekiwanie kończy się przy każdej zmianie.\n\nZwykle to cudzysłowy wokół szablonu, brakujące nawiasy klamrowe albo `on` tam, gdzie warunek potrzebuje `true`. Wszystkie przyczyny znajdziesz pod „Więcej informacji”.\n\n[Edytuj skrypt]({edit}) i spraw, żeby każdy szablon dawał `true`, gdy ma być spełniony. Wyzwalacz stanu i warunek stanu nigdy nie renderują szablonu w `to`, `from`, `not_to`, `not_from` ani `state`: użyj tam wyzwalacza lub warunku szablonu.\n\nSpook 👻 Twój ziomek."
+            "description": "[{script}]({edit}) (`{entity_id}`) ma szablony, które nigdy nie mogą być spełnione, cokolwiek dzieje się w Twoim domu.\n\n{templates}\n\nPrzez to, jak są napisane, nigdy nie dają `true`. Warunek z takim szablonem nigdy nie jest spełniony, a oczekiwanie kończy się tylko po upływie limitu czasu. W `not_to` albo `not_from` oczekiwanie kończy się przy każdej zmianie.\n\nZwykle to cudzysłowy wokół szablonu, brakujące nawiasy klamrowe albo `on` tam, gdzie warunek potrzebuje `true`. Wszystkie przyczyny znajdziesz pod „Więcej informacji”.\n\n[Edytuj skrypt]({edit}) i spraw, żeby każdy szablon dawał `true`, gdy ma być spełniony. Wyzwalacz stanu i warunek stanu nigdy nie renderują szablonu w `to`, `from`, `not_to`, `not_from` ani `state`: użyj tam wyzwalacza lub warunku szablonu.\n\nSpook Twój ziomek."
         },
         "automation_unknown_config_entry_references": {
             "title": "{automation} ma akcje, w których trzeba ponownie wybrać integrację",
-            "description": "[{automation}]({edit}) (`{entity_id}`) ma akcje, które nie mogą użyć wybranych dla nich integracji.\n\n{config_entries}\n\nZnalazłem wybór, którego już nie ma albo który należy do innej integracji. Krok, który go używa, nie może się wykonać.\n\n[Edytuj automatyzację]({edit}) i wybierz integrację ponownie w każdej z tych akcji.\n\nSpook 👻 Twój ziomek."
+            "description": "[{automation}]({edit}) (`{entity_id}`) ma akcje, które nie mogą użyć wybranych dla nich integracji.\n\n{config_entries}\n\nZnalazłem wybór, którego już nie ma albo który należy do innej integracji. Krok, który go używa, nie może się wykonać.\n\n[Edytuj automatyzację]({edit}) i wybierz integrację ponownie w każdej z tych akcji.\n\nSpook Twój ziomek."
         },
         "script_unknown_config_entry_references": {
             "title": "{script} ma akcje, w których trzeba ponownie wybrać integrację",
-            "description": "[{script}]({edit}) (`{entity_id}`) ma akcje, które nie mogą użyć wybranych dla nich integracji.\n\n{config_entries}\n\nZnalazłem wybór, którego już nie ma albo który należy do innej integracji. Krok, który go używa, nie może się wykonać.\n\n[Edytuj skrypt]({edit}) i wybierz integrację ponownie w każdej z tych akcji.\n\nSpook 👻 Twój ziomek."
+            "description": "[{script}]({edit}) (`{entity_id}`) ma akcje, które nie mogą użyć wybranych dla nich integracji.\n\n{config_entries}\n\nZnalazłem wybór, którego już nie ma albo który należy do innej integracji. Krok, który go używa, nie może się wykonać.\n\n[Edytuj skrypt]({edit}) i wybierz integrację ponownie w każdej z tych akcji.\n\nSpook Twój ziomek."
         },
         "automation_unknown_icons": {
             "title": "{automation} używa ikon, których nie znalazłem",
-            "description": "[{automation}]({edit}) (`{entity_id}`) używa ikon, których nie znalazłem.\n\n{icons}\n\nTe ikony wyświetlają się jako puste miejsca.\n\n[Edytuj automatyzację]({edit}) i wybierz zamienniki w selektorze ikon.\n\nSpook 👻 Twój ziomek."
+            "description": "[{automation}]({edit}) (`{entity_id}`) używa ikon, których nie znalazłem.\n\n{icons}\n\nTe ikony wyświetlają się jako puste miejsca.\n\n[Edytuj automatyzację]({edit}) i wybierz zamienniki w selektorze ikon.\n\nSpook Twój ziomek."
         },
         "script_unknown_icons": {
             "title": "{script} używa ikon, których nie znalazłem",
-            "description": "[{script}]({edit}) (`{entity_id}`) używa ikon, których nie znalazłem.\n\n{icons}\n\nTe ikony wyświetlają się jako puste miejsca.\n\n[Edytuj skrypt]({edit}) i wybierz zamienniki w selektorze ikon.\n\nSpook 👻 Twój ziomek."
+            "description": "[{script}]({edit}) (`{entity_id}`) używa ikon, których nie znalazłem.\n\n{icons}\n\nTe ikony wyświetlają się jako puste miejsca.\n\n[Edytuj skrypt]({edit}) i wybierz zamienniki w selektorze ikon.\n\nSpook Twój ziomek."
         },
         "lovelace_unknown_icons": {
             "title": "{dashboard} używa ikon, których nie znalazłem",
-            "description": "[{dashboard}]({edit}) używa ikon, których nie znalazłem.\n\n{icons}\n\nTe ikony wyświetlają się jako puste miejsca. Sprawdziłem Material Design Icons dostarczane z Home Assistant (wersja {version}).\n\n[Edytuj panel]({edit}) i wybierz ikony zastępcze. Ikonę na pasku bocznym zmienisz w ustawieniach panelu.\n\nSpook 👻 Twój ziomek."
+            "description": "[{dashboard}]({edit}) używa ikon, których nie znalazłem.\n\n{icons}\n\nTe ikony wyświetlają się jako puste miejsca. Sprawdziłem Material Design Icons dostarczane z Home Assistant (wersja {version}).\n\n[Edytuj panel]({edit}) i wybierz ikony zastępcze. Ikonę na pasku bocznym zmienisz w ustawieniach panelu.\n\nSpook Twój ziomek."
         },
         "automation_unknown_user_references": {
             "title": "{automation} wskazuje konta użytkowników, których już nie ma",
-            "description": "[{automation}]({edit}) (`{entity_id}`) nadal wskazuje konta użytkowników, których już nie ma.\n\n{users}\n\nSprawdzenie jednego z tych użytkowników nie może już do nikogo pasować.\n\n[Edytuj automatyzację]({edit}) i wybierz obecnych użytkowników albo usuń to sprawdzenie.\n\nSpook 👻 Twój ziomek."
+            "description": "[{automation}]({edit}) (`{entity_id}`) nadal wskazuje konta użytkowników, których już nie ma.\n\n{users}\n\nSprawdzenie jednego z tych użytkowników nie może już do nikogo pasować.\n\n[Edytuj automatyzację]({edit}) i wybierz obecnych użytkowników albo usuń to sprawdzenie.\n\nSpook Twój ziomek."
         },
         "script_unknown_user_references": {
             "title": "{script} wskazuje konta użytkowników, których już nie ma",
-            "description": "[{script}]({edit}) (`{entity_id}`) nadal wskazuje konta użytkowników, których już nie ma.\n\n{users}\n\nSprawdzenie jednego z tych użytkowników nie może już do nikogo pasować.\n\n[Edytuj skrypt]({edit}) i wybierz obecnych użytkowników albo usuń to sprawdzenie.\n\nSpook 👻 Twój ziomek."
+            "description": "[{script}]({edit}) (`{entity_id}`) nadal wskazuje konta użytkowników, których już nie ma.\n\n{users}\n\nSprawdzenie jednego z tych użytkowników nie może już do nikogo pasować.\n\n[Edytuj skrypt]({edit}) i wybierz obecnych użytkowników albo usuń to sprawdzenie.\n\nSpook Twój ziomek."
         },
         "lovelace_unknown_user_references": {
             "title": "{dashboard} wskazuje konta użytkowników, których już nie ma",
-            "description": "[{dashboard}]({edit}) nadal wskazuje konta użytkowników, których już nie ma.\n\n{users}\n\nWszystko, co jest widoczne tylko dla tych użytkowników, jest ukryte przed wszystkimi. Zwolnienie z potwierdzenia dla nich już nie obowiązuje.\n\n[Edytuj panel]({edit}) i zaktualizuj użytkowników w tych ustawieniach albo usuń ustawienia, których już nie potrzebujesz.\n\nSpook 👻 Twój ziomek."
+            "description": "[{dashboard}]({edit}) nadal wskazuje konta użytkowników, których już nie ma.\n\n{users}\n\nWszystko, co jest widoczne tylko dla tych użytkowników, jest ukryte przed wszystkimi. Zwolnienie z potwierdzenia dla nich już nie obowiązuje.\n\n[Edytuj panel]({edit}) i zaktualizuj użytkowników w tych ustawieniach albo usuń ustawienia, których już nie potrzebujesz.\n\nSpook Twój ziomek."
         },
         "lovelace_unknown_theme_references": {
             "title": "{dashboard} używa motywów, których już nie ma",
-            "description": "[{dashboard}]({edit}) prosi o motywy, których nie znalazłem.\n\n{themes}\n\nKarty, sekcje i widoki, które używają tych motywów, dostają domyślny wygląd.\n\n[Edytuj panel]({edit}) i wybierz inny motyw albo dodaj brakujący motyw z powrotem.\n\nSpook 👻 Twój ziomek."
+            "description": "[{dashboard}]({edit}) prosi o motywy, których nie znalazłem.\n\n{themes}\n\nKarty, sekcje i widoki, które używają tych motywów, dostają domyślny wygląd.\n\n[Edytuj panel]({edit}) i wybierz inny motyw albo dodaj brakujący motyw z powrotem.\n\nSpook Twój ziomek."
         },
         "template_unknown_attribute_references_yaml": {
             "title": "{name} odczytuje atrybuty, których nie znalazłem",
-            "description": "{name} (`{entity_id}`) odczytuje atrybuty, których nie znalazłem.\n\n{attributes}\n\nSzablon nie dostaje wartości, gdy odczytuje jeden z tych atrybutów.\n\nW sekcji `template:` swojej konfiguracji YAML użyj atrybutów, które encje udostępniają. Potem przeładuj encje szablonów.\n\nSpook 👻 Twój ziomek."
+            "description": "{name} (`{entity_id}`) odczytuje atrybuty, których nie znalazłem.\n\n{attributes}\n\nSzablon nie dostaje wartości, gdy odczytuje jeden z tych atrybutów.\n\nW sekcji `template:` swojej konfiguracji YAML użyj atrybutów, które encje udostępniają. Potem przeładuj encje szablonów.\n\nSpook Twój ziomek."
         },
         "template_unknown_entity_references_yaml": {
             "title": "{name} używa rzeczy, których już nie ma",
-            "description": "{name} (`{entity_id}`) nadal używa nazw encji, których nie znalazłem w Twoim domu.\n\n{entities}\n\nSzablon nie może odczytać bieżącej wartości z tych encji.\n\nW sekcji `template:` swojej konfiguracji YAML użyj obecnych ID encji albo usuń stare. Potem przeładuj encje szablonów.\n\nSpook 👻 Twój ziomek."
+            "description": "{name} (`{entity_id}`) nadal używa nazw encji, których nie znalazłem w Twoim domu.\n\n{entities}\n\nSzablon nie może odczytać bieżącej wartości z tych encji.\n\nW sekcji `template:` swojej konfiguracji YAML użyj obecnych ID encji albo usuń stare. Potem przeładuj encje szablonów.\n\nSpook Twój ziomek."
         },
         "template_unknown_service_references_yaml": {
             "title": "{name} wywołuje akcje, których już nie ma",
-            "description": "{name} (`{entity_id}`) wywołuje akcje, których nie znalazłem w Home Assistant.\n\n{services}\n\nSzablon nie może wykonać tych akcji.\n\nW sekcji `template:` swojej konfiguracji YAML wybierz akcje zastępcze albo przywróć integrację, która je zapewniała. Potem przeładuj encje szablonów.\n\nSpook 👻 Twój ziomek."
+            "description": "{name} (`{entity_id}`) wywołuje akcje, których nie znalazłem w Home Assistant.\n\n{services}\n\nSzablon nie może wykonać tych akcji.\n\nW sekcji `template:` swojej konfiguracji YAML wybierz akcje zastępcze albo przywróć integrację, która je zapewniała. Potem przeładuj encje szablonów.\n\nSpook Twój ziomek."
         },
         "unknown_icons": {
             "title": "Twoje ustawienia używają ikon, które się nie pojawią",
-            "description": "Twoje ustawienia używają ikon, których nie mogłem znaleźć w Material Design Icons dostarczanych z Home Assistant (wersja {version}).\n\n{icons}\n\nW miejscu każdej z tych ikon pojawia się puste miejsce.\n\nWybierz zamiennik tam, gdzie ikona została ustawiona. Dla encji, pomocnika, strefy, obszaru, piętra lub etykiety otwórz ich ustawienia. Dla kategorii otwórz listę, na której jej używasz. Dla dostosowania w YAML edytuj `customize:`.\n\nSpook 👻 Twój ziomek."
+            "description": "Twoje ustawienia używają ikon, których nie mogłem znaleźć w Material Design Icons dostarczanych z Home Assistant (wersja {version}).\n\n{icons}\n\nW miejscu każdej z tych ikon pojawia się puste miejsce.\n\nWybierz zamiennik tam, gdzie ikona została ustawiona. Dla encji, pomocnika, strefy, obszaru, piętra lub etykiety otwórz ich ustawienia. Dla kategorii otwórz listę, na której jej używasz. Dla dostosowania w YAML edytuj `customize:`.\n\nSpook Twój ziomek."
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) używa funkcji szablonów w miejscu, w którym szablony nie mogą ich używać.\n\n{limited_functions}\n\nNiektóre szablony są obliczane tam, gdzie nie da się niczego sprawdzić w Twoim domu: `trigger_variables`, części wyzwalacza, takie jak `at` wyzwalacza czasu, szablonowe `enabled` i wyzwalacze `wait_for_trigger`. Tam te funkcje za każdym razem zawodzą. W `trigger_variables` automatyzacja nigdy się nie wykonuje. W wyzwalaczu ten wyzwalacz nigdy się nie uruchamia.\n\n[Edytuj automatyzację]({edit}). Dla `trigger_variables` i wyzwalaczy użyj stałej wartości albo wyzwalaj na tym, co się zmienia. Dla `enabled` warunku postaw obok niego warunek szablonu. Dla `wait_for_trigger` oblicz wartość w kroku `variables` przed nim.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) używa funkcji szablonów w miejscu, w którym szablony nie mogą ich używać.\n\n{limited_functions}\n\nNiektóre szablony są obliczane tam, gdzie nie da się niczego sprawdzić w Twoim domu: `trigger_variables`, części wyzwalacza, takie jak `at` wyzwalacza czasu, szablonowe `enabled` i wyzwalacze `wait_for_trigger`. Tam te funkcje za każdym razem zawodzą. W `trigger_variables` automatyzacja nigdy się nie wykonuje. W wyzwalaczu ten wyzwalacz nigdy się nie uruchamia.\n\n[Edytuj automatyzację]({edit}). Dla `trigger_variables` i wyzwalaczy użyj stałej wartości albo wyzwalaj na tym, co się zmienia. Dla `enabled` warunku postaw obok niego warunek szablonu. Dla `wait_for_trigger` oblicz wartość w kroku `variables` przed nim.\n\nSpook Twój ziomek.",
             "title": "{automation} używa funkcji szablonów tam, gdzie nie mogą działać"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ma wyzwalacze zdarzeń czekające na urządzenie, które Home Assistant podzielił na osobne urządzenie dla każdej integracji.\n\n{split_device_event_triggers}\n\nOd Home Assistant 2026.8 każda część ma własne ID, a zdarzenia przychodzą z nowym ID. Te wyzwalacze nigdy się nie uruchamiają.\n\n[Edytuj automatyzację]({edit}) i w danych zdarzenia każdego wyzwalacza zastąp stare `device_id` nowym, wymienionym powyżej. To samo zrób dla każdego `wait_for_trigger` w akcjach.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ma wyzwalacze zdarzeń czekające na urządzenie, które Home Assistant podzielił na osobne urządzenie dla każdej integracji.\n\n{split_device_event_triggers}\n\nOd Home Assistant 2026.8 każda część ma własne ID, a zdarzenia przychodzą z nowym ID. Te wyzwalacze nigdy się nie uruchamiają.\n\n[Edytuj automatyzację]({edit}) i w danych zdarzenia każdego wyzwalacza zastąp stare `device_id` nowym, wymienionym powyżej. To samo zrób dla każdego `wait_for_trigger` w akcjach.\n\nSpook Twój ziomek.",
             "title": "{automation} czeka na zdarzenia z urządzeń, które zostały podzielone"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) używa urządzeń, które Home Assistant podzielił na osobne urządzenie dla każdej integracji.\n\n{split_devices}\n\nOd Home Assistant 2026.8 urządzenie, które należało do więcej niż jednej integracji, jest osobnym urządzeniem dla każdej integracji, każde z własnym ID. Na razie stare ID nadal trafia do nowych urządzeń, więc to działa do Home Assistant 2027.8.\n\n[Edytuj automatyzację]({edit}) i wybierz urządzenie ponownie: edytor zaproponuje to, które zajęło jego miejsce.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) używa urządzeń, które Home Assistant podzielił na osobne urządzenie dla każdej integracji.\n\n{split_devices}\n\nOd Home Assistant 2026.8 urządzenie, które należało do więcej niż jednej integracji, jest osobnym urządzeniem dla każdej integracji, każde z własnym ID. Na razie stare ID nadal trafia do nowych urządzeń, więc to działa do Home Assistant 2027.8.\n\n[Edytuj automatyzację]({edit}) i wybierz urządzenie ponownie: edytor zaproponuje to, które zajęło jego miejsce.\n\nSpook Twój ziomek.",
             "title": "{automation} używa urządzeń, które zostały podzielone"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ma szablony, które porównują stan z liczbą albo z `true` lub `false`.\n\n{states_compared}\n\nStan jest zawsze tekstem, nawet gdy wygląda jak liczba. Dlatego sprawdzenie zawsze wychodzi tak samo, a wyzwalacz, warunek lub krok, w którym jest, nigdy nie robi tego, na co wygląda.\n\n[Edytuj automatyzację]({edit}) i porównuj z tekstem, na przykład `is_state('switch.kitchen', 'on')`, albo najpierw zamień stan na liczbę: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ma szablony, które porównują stan z liczbą albo z `true` lub `false`.\n\n{states_compared}\n\nStan jest zawsze tekstem, nawet gdy wygląda jak liczba. Dlatego sprawdzenie zawsze wychodzi tak samo, a wyzwalacz, warunek lub krok, w którym jest, nigdy nie robi tego, na co wygląda.\n\n[Edytuj automatyzację]({edit}) i porównuj z tekstem, na przykład `is_state('switch.kitchen', 'on')`, albo najpierw zamień stan na liczbę: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Twój ziomek.",
             "title": "{automation} porównuje stany z liczbami"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ma szablony, które liczą na stanie takim, jaki jest.\n\n{states_as_numbers}\n\nStan jest zawsze tekstem, nawet gdy wygląda jak liczba. Szablon się na nim zatrzymuje, więc wyzwalacz, warunek lub krok, w którym jest, za każdym razem zawodzi.\n\n[Edytuj automatyzację]({edit}) i najpierw zamień stan na liczbę, z wartością domyślną na wypadek, gdy nią nie jest: `states('sensor.temperature') | float(0) > 20` albo `| int(0)` dla liczb całkowitych.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ma szablony, które liczą na stanie takim, jaki jest.\n\n{states_as_numbers}\n\nStan jest zawsze tekstem, nawet gdy wygląda jak liczba. Szablon się na nim zatrzymuje, więc wyzwalacz, warunek lub krok, w którym jest, za każdym razem zawodzi.\n\n[Edytuj automatyzację]({edit}) i najpierw zamień stan na liczbę, z wartością domyślną na wypadek, gdy nią nie jest: `states('sensor.temperature') | float(0) > 20` albo `| int(0)` dla liczb całkowitych.\n\nSpook Twój ziomek.",
             "title": "{automation} używa stanów jako liczb"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ma szablony, które wywołują funkcje, jakich Home Assistant nie ma.\n\n{functions}\n\nSzablon zatrzymuje się, gdy dojdzie do jednej z nich, więc wyzwalacz, warunek lub krok, w którym jest, za każdym razem zawodzi.\n\nZwykle to literówka, na przykład `state()` zamiast `states()`, albo funkcja integracji, która nie jest już zainstalowana.\n\n[Edytuj automatyzację]({edit}) i użyj funkcji, którą Home Assistant ma, albo ponownie zainstaluj integrację, która ją dodaje.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ma szablony, które wywołują funkcje, jakich Home Assistant nie ma.\n\n{functions}\n\nSzablon zatrzymuje się, gdy dojdzie do jednej z nich, więc wyzwalacz, warunek lub krok, w którym jest, za każdym razem zawodzi.\n\nZwykle to literówka, na przykład `state()` zamiast `states()`, albo funkcja integracji, która nie jest już zainstalowana.\n\n[Edytuj automatyzację]({edit}) i użyj funkcji, którą Home Assistant ma, albo ponownie zainstaluj integrację, która ją dodaje.\n\nSpook Twój ziomek.",
             "title": "{automation} wywołuje funkcje szablonów, których Home Assistant nie ma"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ma szablony, które odczytują nazwy, którym nic nie nadaje wartości.\n\n{variables}\n\nTaka nazwa wychodzi pusta, więc porównanie z nią za każdym razem kończy się tak samo. Odczytaj poziom głębiej, na przykład `sensor.temperature`, a szablon się zatrzyma.\n\nZwykle to tekst bez cudzysłowów, na przykład `off` zamiast `'off'`, albo zmienna, której automatyzacja nigdy nie ustawia.\n\n[Edytuj automatyzację]({edit}) i otocz tekst cudzysłowami albo nadaj zmiennej wartość w `variables`.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ma szablony, które odczytują nazwy, którym nic nie nadaje wartości.\n\n{variables}\n\nTaka nazwa wychodzi pusta, więc porównanie z nią za każdym razem kończy się tak samo. Odczytaj poziom głębiej, na przykład `sensor.temperature`, a szablon się zatrzyma.\n\nZwykle to tekst bez cudzysłowów, na przykład `off` zamiast `'off'`, albo zmienna, której automatyzacja nigdy nie ustawia.\n\n[Edytuj automatyzację]({edit}) i otocz tekst cudzysłowami albo nadaj zmiennej wartość w `variables`.\n\nSpook Twój ziomek.",
             "title": "{automation} odczytuje zmienne szablonów, które nigdy nie dostają wartości"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) przekazuje encje akcjom, które działają tylko na innym rodzaju encji.\n\n{targets}\n\nAkcja taka jak `input_number.set_value` działa tylko na encjach `input_number`. Gdy dostanie encję `number`, nic nie robi, a automatyzacja idzie dalej, jakby się udało.\n\n[Edytuj automatyzację]({edit}) i użyj akcji własnego rodzaju encji, na przykład `number.set_value` dla encji `number`, albo wybierz encję, dla której akcja była przeznaczona.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) przekazuje encje akcjom, które działają tylko na innym rodzaju encji.\n\n{targets}\n\nAkcja taka jak `input_number.set_value` działa tylko na encjach `input_number`. Gdy dostanie encję `number`, nic nie robi, a automatyzacja idzie dalej, jakby się udało.\n\n[Edytuj automatyzację]({edit}) i użyj akcji własnego rodzaju encji, na przykład `number.set_value` dla encji `number`, albo wybierz encję, dla której akcja była przeznaczona.\n\nSpook Twój ziomek.",
             "title": "{automation} przekazuje akcjom niewłaściwy rodzaj encji"
         },
         "energy_unknown_solar_forecasts": {
@@ -2396,7 +2396,7 @@
                 "step": {
                     "init": {
                         "title": "Twój panel energii używa prognoz solarnych, których już nie ma",
-                        "description": "Twoje panele słoneczne biorą prognozę z integracji, których już nie ma.\n\n{config_entries}\n\nPanel energii nie pokazuje dla nich prognozy. Ustawienia energii wymieniają tylko istniejące prognozy, więc nie ma tam czego odznaczyć.\n\nDodałeś integrację ponownie? Wybierz ją w [ustawieniach energii](/config/energy) przy swoich panelach słonecznych. Albo wyjmę stare za Ciebie. Twoje panele słoneczne i ich historia zostają.\n\nSpook 👻 Twój ziomek.",
+                        "description": "Twoje panele słoneczne biorą prognozę z integracji, których już nie ma.\n\n{config_entries}\n\nPanel energii nie pokazuje dla nich prognozy. Ustawienia energii wymieniają tylko istniejące prognozy, więc nie ma tam czego odznaczyć.\n\nDodałeś integrację ponownie? Wybierz ją w [ustawieniach energii](/config/energy) przy swoich panelach słonecznych. Albo wyjmę stare za Ciebie. Twoje panele słoneczne i ich historia zostają.\n\nSpook Twój ziomek.",
                         "menu_options": {
                             "remove": "Wyjmij je z konfiguracji energii",
                             "manage": "Zrobię to sam",
@@ -2413,47 +2413,47 @@
         },
         "lovelace_public_www_files": {
             "title": "Każdy może pobrać pliki z {folder}",
-            "description": "Folder `{folder}` zawiera pliki, które nie są kodem paneli, i nie znalazłem do nich żadnego odnośnika. Liczba plików: {count}\n\n{files}\n\nHome Assistant udostępnia folder `www` pod `/local/` bez logowania. Każdy, kto może dotrzeć do Twojego Home Assistant i zna albo zgadnie nazwę pliku, może go pobrać. Zwykle integracja zapisuje tu pliki dla panelu, na przykład zrzuty z kamery.\n\nSprawdź, która integracja tu zapisuje i czy może trzymać swoje pliki gdzie indziej. Używane gdzieś, gdzie nie zaglądałem, albo mogą być publiczne? Zignoruj ten problem, a zostawię ten folder w spokoju. Pod „Więcej informacji” piszę, gdzie zaglądałem.\n\nSpook 👻 Twój ziomek."
+            "description": "Folder `{folder}` zawiera pliki, które nie są kodem paneli, i nie znalazłem do nich żadnego odnośnika. Liczba plików: {count}\n\n{files}\n\nHome Assistant udostępnia folder `www` pod `/local/` bez logowania. Każdy, kto może dotrzeć do Twojego Home Assistant i zna albo zgadnie nazwę pliku, może go pobrać. Zwykle integracja zapisuje tu pliki dla panelu, na przykład zrzuty z kamery.\n\nSprawdź, która integracja tu zapisuje i czy może trzymać swoje pliki gdzie indziej. Używane gdzieś, gdzie nie zaglądałem, albo mogą być publiczne? Zignoruj ten problem, a zostawię ten folder w spokoju. Pod „Więcej informacji” piszę, gdzie zaglądałem.\n\nSpook Twój ziomek."
         },
         "lovelace_unknown_device_references": {
-            "description": "Panel [{dashboard}]({edit}) używa urządzeń, których nie znalazłem w Twoim domu.\n\n{devices}\n\nAkcja na nich nic nie robi, a karta nic z nich nie pokazuje.\n\n[Edytuj panel]({edit}) i wybierz urządzenie, które zajęło ich miejsce, albo je usuń.\n\nSpook 👻 Twój ziomek.",
+            "description": "Panel [{dashboard}]({edit}) używa urządzeń, których nie znalazłem w Twoim domu.\n\n{devices}\n\nAkcja na nich nic nie robi, a karta nic z nich nie pokazuje.\n\n[Edytuj panel]({edit}) i wybierz urządzenie, które zajęło ich miejsce, albo je usuń.\n\nSpook Twój ziomek.",
             "title": "{dashboard} używa urządzeń, których już nie ma"
         },
         "lovelace_unknown_floor_references": {
-            "description": "Panel [{dashboard}]({edit}) używa pięter, których nie znalazłem w Twoim domu.\n\n{floors}\n\nAkcja na nich nic nie robi, a karta nic z nich nie pokazuje.\n\n[Edytuj panel]({edit}) i wybierz piętra, o które Ci chodziło, albo je usuń.\n\nSpook 👻 Twój ziomek.",
+            "description": "Panel [{dashboard}]({edit}) używa pięter, których nie znalazłem w Twoim domu.\n\n{floors}\n\nAkcja na nich nic nie robi, a karta nic z nich nie pokazuje.\n\n[Edytuj panel]({edit}) i wybierz piętra, o które Ci chodziło, albo je usuń.\n\nSpook Twój ziomek.",
             "title": "{dashboard} używa pięter, których już nie ma"
         },
         "lovelace_unknown_label_references": {
-            "description": "Panel [{dashboard}]({edit}) używa etykiet, których nie znalazłem w Twoim domu.\n\n{labels}\n\nAkcja na nich nic nie robi, a karta nic z nich nie pokazuje.\n\n[Edytuj panel]({edit}) i wybierz etykiety, o które Ci chodziło, albo je usuń.\n\nSpook 👻 Twój ziomek.",
+            "description": "Panel [{dashboard}]({edit}) używa etykiet, których nie znalazłem w Twoim domu.\n\n{labels}\n\nAkcja na nich nic nie robi, a karta nic z nich nie pokazuje.\n\n[Edytuj panel]({edit}) i wybierz etykiety, o które Ci chodziło, albo je usuń.\n\nSpook Twój ziomek.",
             "title": "{dashboard} używa etykiet, których już nie ma"
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) używa funkcji szablonów w miejscu, w którym szablony nie mogą ich używać.\n\n{limited_functions}\n\nSzablonowe `enabled` warunku i wyzwalacze `wait_for_trigger` są obliczane, zanim cokolwiek w Twoim domu da się sprawdzić. Tam te funkcje za każdym razem zawodzą: krok warunku się nie udaje albo wyzwalacz nigdy nie zostaje ustawiony.\n\n[Edytuj skrypt]({edit}). Dla `enabled` warunku postaw obok niego warunek szablonu. Dla `wait_for_trigger` oblicz wartość w kroku `variables` przed nim.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{script}]({edit}) (`{entity_id}`) używa funkcji szablonów w miejscu, w którym szablony nie mogą ich używać.\n\n{limited_functions}\n\nSzablonowe `enabled` warunku i wyzwalacze `wait_for_trigger` są obliczane, zanim cokolwiek w Twoim domu da się sprawdzić. Tam te funkcje za każdym razem zawodzą: krok warunku się nie udaje albo wyzwalacz nigdy nie zostaje ustawiony.\n\n[Edytuj skrypt]({edit}). Dla `enabled` warunku postaw obok niego warunek szablonu. Dla `wait_for_trigger` oblicz wartość w kroku `variables` przed nim.\n\nSpook Twój ziomek.",
             "title": "{script} używa funkcji szablonów tam, gdzie nie mogą działać"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) używa urządzeń, które Home Assistant podzielił na osobne urządzenie dla każdej integracji.\n\n{split_devices}\n\nOd Home Assistant 2026.8 urządzenie, które należało do więcej niż jednej integracji, jest osobnym urządzeniem dla każdej integracji, każde z własnym ID. Na razie stare ID nadal trafia do nowych urządzeń, więc to działa do Home Assistant 2027.8.\n\n[Edytuj skrypt]({edit}) i wybierz urządzenie ponownie: edytor zaproponuje to, które zajęło jego miejsce.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{script}]({edit}) (`{entity_id}`) używa urządzeń, które Home Assistant podzielił na osobne urządzenie dla każdej integracji.\n\n{split_devices}\n\nOd Home Assistant 2026.8 urządzenie, które należało do więcej niż jednej integracji, jest osobnym urządzeniem dla każdej integracji, każde z własnym ID. Na razie stare ID nadal trafia do nowych urządzeń, więc to działa do Home Assistant 2027.8.\n\n[Edytuj skrypt]({edit}) i wybierz urządzenie ponownie: edytor zaproponuje to, które zajęło jego miejsce.\n\nSpook Twój ziomek.",
             "title": "{script} używa urządzeń, które zostały podzielone"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ma szablony, które porównują stan z liczbą albo z `true` lub `false`.\n\n{states_compared}\n\nStan jest zawsze tekstem, nawet gdy wygląda jak liczba. Dlatego sprawdzenie zawsze wychodzi tak samo, a krok, w którym jest, nigdy nie robi tego, na co wygląda.\n\n[Edytuj skrypt]({edit}) i porównuj z tekstem, na przykład `is_state('switch.kitchen', 'on')`, albo najpierw zamień stan na liczbę: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ma szablony, które porównują stan z liczbą albo z `true` lub `false`.\n\n{states_compared}\n\nStan jest zawsze tekstem, nawet gdy wygląda jak liczba. Dlatego sprawdzenie zawsze wychodzi tak samo, a krok, w którym jest, nigdy nie robi tego, na co wygląda.\n\n[Edytuj skrypt]({edit}) i porównuj z tekstem, na przykład `is_state('switch.kitchen', 'on')`, albo najpierw zamień stan na liczbę: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Twój ziomek.",
             "title": "{script} porównuje stany z liczbami"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ma szablony, które liczą na stanie takim, jaki jest.\n\n{states_as_numbers}\n\nStan jest zawsze tekstem, nawet gdy wygląda jak liczba. Szablon się na nim zatrzymuje, więc krok, w którym jest, za każdym razem zawodzi.\n\n[Edytuj skrypt]({edit}) i najpierw zamień stan na liczbę, z wartością domyślną na wypadek, gdy nią nie jest: `states('sensor.temperature') | float(0) > 20` albo `| int(0)` dla liczb całkowitych.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ma szablony, które liczą na stanie takim, jaki jest.\n\n{states_as_numbers}\n\nStan jest zawsze tekstem, nawet gdy wygląda jak liczba. Szablon się na nim zatrzymuje, więc krok, w którym jest, za każdym razem zawodzi.\n\n[Edytuj skrypt]({edit}) i najpierw zamień stan na liczbę, z wartością domyślną na wypadek, gdy nią nie jest: `states('sensor.temperature') | float(0) > 20` albo `| int(0)` dla liczb całkowitych.\n\nSpook Twój ziomek.",
             "title": "{script} używa stanów jako liczb"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ma szablony, które wywołują funkcje, jakich Home Assistant nie ma.\n\n{functions}\n\nSzablon zatrzymuje się, gdy dojdzie do jednej z nich, więc krok, w którym jest, za każdym razem zawodzi.\n\nZwykle to literówka, na przykład `state()` zamiast `states()`, albo funkcja integracji, która nie jest już zainstalowana.\n\n[Edytuj skrypt]({edit}) i użyj funkcji, którą Home Assistant ma, albo ponownie zainstaluj integrację, która ją dodaje.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ma szablony, które wywołują funkcje, jakich Home Assistant nie ma.\n\n{functions}\n\nSzablon zatrzymuje się, gdy dojdzie do jednej z nich, więc krok, w którym jest, za każdym razem zawodzi.\n\nZwykle to literówka, na przykład `state()` zamiast `states()`, albo funkcja integracji, która nie jest już zainstalowana.\n\n[Edytuj skrypt]({edit}) i użyj funkcji, którą Home Assistant ma, albo ponownie zainstaluj integrację, która ją dodaje.\n\nSpook Twój ziomek.",
             "title": "{script} wywołuje funkcje szablonów, których Home Assistant nie ma"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) przekazuje encje akcjom, które działają tylko na innym rodzaju encji.\n\n{targets}\n\nAkcja taka jak `input_number.set_value` działa tylko na encjach `input_number`. Gdy dostanie encję `number`, nic nie robi, a skrypt idzie dalej, jakby się udało.\n\n[Edytuj skrypt]({edit}) i użyj akcji własnego rodzaju encji, na przykład `number.set_value` dla encji `number`, albo wybierz encję, dla której akcja była przeznaczona.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{script}]({edit}) (`{entity_id}`) przekazuje encje akcjom, które działają tylko na innym rodzaju encji.\n\n{targets}\n\nAkcja taka jak `input_number.set_value` działa tylko na encjach `input_number`. Gdy dostanie encję `number`, nic nie robi, a skrypt idzie dalej, jakby się udało.\n\n[Edytuj skrypt]({edit}) i użyj akcji własnego rodzaju encji, na przykład `number.set_value` dla encji `number`, albo wybierz encję, dla której akcja była przeznaczona.\n\nSpook Twój ziomek.",
             "title": "{script} przekazuje akcjom niewłaściwy rodzaj encji"
         },
         "spook_tools_not_selected": {
             "title": "{name} ma asystentów bez narzędzi Spooka",
-            "description": "W {name} te mają wybrane API **Home Assistant**, a nie API **Spook**.\n\n{assistants}\n\nMoje narzędzia przychodziły kiedyś razem z API **Home Assistant**. Teraz są osobnym API, **Spook**, i asystent dostaje je dopiero, gdy jest ono wybrane.\n\n[Otwórz {name}]({edit}) i w ustawieniach każdego z nich wybierz API **Spook** obok **Home Assistant**. Nie interesują Cię tam moje narzędzia? Zignoruj ten problem.\n\nSpook 👻 Twój ziomek."
+            "description": "W {name} te mają wybrane API **Home Assistant**, a nie API **Spook**.\n\n{assistants}\n\nMoje narzędzia przychodziły kiedyś razem z API **Home Assistant**. Teraz są osobnym API, **Spook**, i asystent dostaje je dopiero, gdy jest ono wybrane.\n\n[Otwórz {name}]({edit}) i w ustawieniach każdego z nich wybierz API **Spook** obok **Home Assistant**. Nie interesują Cię tam moje narzędzia? Zignoruj ten problem.\n\nSpook Twój ziomek."
         },
         "spook_unusable_icon_files": {
             "title": "Nie mogę użyć pliku ikony {file}",
@@ -2461,7 +2461,7 @@
                 "step": {
                     "init": {
                         "title": "Nie mogę użyć pliku ikony {file}",
-                        "description": "Każdy plik SVG w folderze `{folder}` Twojej konfiguracji jest ikoną, ten jest `{icon}`. Nie mogę go użyć w obecnej postaci.\n\n`{folder}/{file}`: {reason}.\n\nDopóki nie mogę, `{icon}` wyświetla się jako puste miejsce, gdziekolwiek jest używana.\n\nMogę ją wyczyścić w moim panelu: kształty i obrysy zamienione na wypełnione ścieżki, transformacje zastosowane, kolory usunięte, przeskalowane do siatki. Zobaczysz wynik, zanim cokolwiek zostanie zapisane. Albo zmień plik sam. To nie miała być ikona? Przenieś ją z tego folderu.\n\nSpook 👻 Twój ziomek.",
+                        "description": "Każdy plik SVG w folderze `{folder}` Twojej konfiguracji jest ikoną, ten jest `{icon}`. Nie mogę go użyć w obecnej postaci.\n\n`{folder}/{file}`: {reason}.\n\nDopóki nie mogę, `{icon}` wyświetla się jako puste miejsce, gdziekolwiek jest używana.\n\nMogę ją wyczyścić w moim panelu: kształty i obrysy zamienione na wypełnione ścieżki, transformacje zastosowane, kolory usunięte, przeskalowane do siatki. Zobaczysz wynik, zanim cokolwiek zostanie zapisane. Albo zmień plik sam. To nie miała być ikona? Przenieś ją z tego folderu.\n\nSpook Twój ziomek.",
                         "menu_options": {
                             "clean_up": "Wyczyść go w panelu Spooka",
                             "manage": "Sam zmienię plik",
@@ -2478,64 +2478,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) ma w swoich akcjach szablony, które nigdy nie mogą być spełnione, cokolwiek dzieje się w Twoim domu.\n\n{templates}\n\nPrzez to, jak są napisane, nigdy nie dają `true`. Warunek z takim szablonem zatrzymuje akcję w tym miejscu, a oczekiwanie kończy się tylko po upływie limitu czasu. W `not_to` albo `not_from` oczekiwanie kończy się przy każdej zmianie.\n\nZwykle to cudzysłowy wokół szablonu, brakujące nawiasy klamrowe albo `on` tam, gdzie warunek potrzebuje `true`. Wszystkie przyczyny znajdziesz pod „Więcej informacji”.\n\n[Edytuj pomocnika szablonu]({edit}) i spraw, żeby każdy szablon dawał `true`, gdy ma być spełniony. Wyzwalacz stanu i warunek stanu nigdy nie renderują szablonu w `to`, `from`, `not_to`, `not_from` ani `state`: użyj tam wyzwalacza lub warunku szablonu.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) ma w swoich akcjach szablony, które nigdy nie mogą być spełnione, cokolwiek dzieje się w Twoim domu.\n\n{templates}\n\nPrzez to, jak są napisane, nigdy nie dają `true`. Warunek z takim szablonem zatrzymuje akcję w tym miejscu, a oczekiwanie kończy się tylko po upływie limitu czasu. W `not_to` albo `not_from` oczekiwanie kończy się przy każdej zmianie.\n\nZwykle to cudzysłowy wokół szablonu, brakujące nawiasy klamrowe albo `on` tam, gdzie warunek potrzebuje `true`. Wszystkie przyczyny znajdziesz pod „Więcej informacji”.\n\n[Edytuj pomocnika szablonu]({edit}) i spraw, żeby każdy szablon dawał `true`, gdy ma być spełniony. Wyzwalacz stanu i warunek stanu nigdy nie renderują szablonu w `to`, `from`, `not_to`, `not_from` ani `state`: użyj tam wyzwalacza lub warunku szablonu.\n\nSpook Twój ziomek.",
             "title": "{helper} ma szablony, które nigdy nie mogą być spełnione"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) ma w swoich wyzwalaczach, warunkach lub akcjach szablony, które nigdy nie mogą być spełnione, cokolwiek dzieje się w Twoim domu.\n\n{templates}\n\nPrzez to, jak są napisane, nigdy nie dają `true`. Wyzwalacz z takim szablonem nigdy się nie uruchamia, więc encja nigdy się nie aktualizuje. Warunek nigdy nie jest spełniony, a oczekiwanie kończy się tylko po upływie limitu czasu. W `not_to` albo `not_from` uruchamiają się przy każdej zmianie.\n\nZwykle to cudzysłowy wokół szablonu, brakujące nawiasy klamrowe albo `on` tam, gdzie warunek potrzebuje `true`. Wszystkie przyczyny znajdziesz pod „Więcej informacji”.\n\nTa encja szablonu jest w Twojej konfiguracji YAML. W jej sekcji `template:` spraw, żeby każdy szablon dawał `true`, gdy ma być spełniony, a potem przeładuj encje szablonów. Wyzwalacz stanu i warunek stanu nigdy nie renderują szablonu w `to`, `from`, `not_to`, `not_from` ani `state`: użyj tam wyzwalacza lub warunku szablonu.\n\nSpook 👻 Twój ziomek.",
+            "description": "{name} (`{entity_id}`) ma w swoich wyzwalaczach, warunkach lub akcjach szablony, które nigdy nie mogą być spełnione, cokolwiek dzieje się w Twoim domu.\n\n{templates}\n\nPrzez to, jak są napisane, nigdy nie dają `true`. Wyzwalacz z takim szablonem nigdy się nie uruchamia, więc encja nigdy się nie aktualizuje. Warunek nigdy nie jest spełniony, a oczekiwanie kończy się tylko po upływie limitu czasu. W `not_to` albo `not_from` uruchamiają się przy każdej zmianie.\n\nZwykle to cudzysłowy wokół szablonu, brakujące nawiasy klamrowe albo `on` tam, gdzie warunek potrzebuje `true`. Wszystkie przyczyny znajdziesz pod „Więcej informacji”.\n\nTa encja szablonu jest w Twojej konfiguracji YAML. W jej sekcji `template:` spraw, żeby każdy szablon dawał `true`, gdy ma być spełniony, a potem przeładuj encje szablonów. Wyzwalacz stanu i warunek stanu nigdy nie renderują szablonu w `to`, `from`, `not_to`, `not_from` ani `state`: użyj tam wyzwalacza lub warunku szablonu.\n\nSpook Twój ziomek.",
             "title": "{name} ma szablony, które nigdy nie mogą być spełnione"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) używa obszarów, których nie znalazłem w Twoim domu.\n\n{areas}\n\nSzablon, który szuka jednego z nich, nic nie dostaje, a akcja, która go wskazuje, go pomija.\n\n[Edytuj pomocnika szablonu]({edit}) i wybierz obszary, o które Ci chodziło, albo usuń stare.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) używa obszarów, których nie znalazłem w Twoim domu.\n\n{areas}\n\nSzablon, który szuka jednego z nich, nic nie dostaje, a akcja, która go wskazuje, go pomija.\n\n[Edytuj pomocnika szablonu]({edit}) i wybierz obszary, o które Ci chodziło, albo usuń stare.\n\nSpook Twój ziomek.",
             "title": "{helper} używa obszarów, których już nie ma"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) używa obszarów, których nie znalazłem w Twoim domu.\n\n{areas}\n\nSzablon, który szuka jednego z nich, nic nie dostaje, a akcja, która go wskazuje, go pomija.\n\nTa encja szablonu jest w Twojej konfiguracji YAML. W jej sekcji `template:` wybierz obszary, o które Ci chodziło, albo usuń stare, a potem przeładuj encje szablonów.\n\nSpook 👻 Twój ziomek.",
+            "description": "{name} (`{entity_id}`) używa obszarów, których nie znalazłem w Twoim domu.\n\n{areas}\n\nSzablon, który szuka jednego z nich, nic nie dostaje, a akcja, która go wskazuje, go pomija.\n\nTa encja szablonu jest w Twojej konfiguracji YAML. W jej sekcji `template:` wybierz obszary, o które Ci chodziło, albo usuń stare, a potem przeładuj encje szablonów.\n\nSpook Twój ziomek.",
             "title": "{name} używa obszarów, których już nie ma"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) używa urządzeń, których nie znalazłem w Twoim domu.\n\n{devices}\n\nSzablon, który szuka jednego z nich, nic nie dostaje, akcja, która go wskazuje, go pomija, a pomocnik z nim powiązany traci to powiązanie.\n\nNajczęściej urządzenie zostało wymienione. [Edytuj pomocnika szablonu]({edit}) i wybierz nowe albo usuń stare.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) używa urządzeń, których nie znalazłem w Twoim domu.\n\n{devices}\n\nSzablon, który szuka jednego z nich, nic nie dostaje, akcja, która go wskazuje, go pomija, a pomocnik z nim powiązany traci to powiązanie.\n\nNajczęściej urządzenie zostało wymienione. [Edytuj pomocnika szablonu]({edit}) i wybierz nowe albo usuń stare.\n\nSpook Twój ziomek.",
             "title": "{helper} używa urządzeń, których już nie ma"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) używa urządzeń, których nie znalazłem w Twoim domu.\n\n{devices}\n\nSzablon, który szuka jednego z nich, nic nie dostaje, a akcja, która go wskazuje, go pomija. Wyzwalacz, warunek lub akcja urządzenia są sprawdzane, gdy ładują się Twoje encje szablonów: po następnym przeładowaniu lub restarcie ta encja, a w przypadku wyzwalacza lub warunku wszystkie Twoje encje szablonów, mogą się nie załadować.\n\nTa encja szablonu jest w Twojej konfiguracji YAML. W jej sekcji `template:` wybierz urządzenie, które zajęło jego miejsce, albo usuń stare, a potem przeładuj encje szablonów.\n\nSpook 👻 Twój ziomek.",
+            "description": "{name} (`{entity_id}`) używa urządzeń, których nie znalazłem w Twoim domu.\n\n{devices}\n\nSzablon, który szuka jednego z nich, nic nie dostaje, a akcja, która go wskazuje, go pomija. Wyzwalacz, warunek lub akcja urządzenia są sprawdzane, gdy ładują się Twoje encje szablonów: po następnym przeładowaniu lub restarcie ta encja, a w przypadku wyzwalacza lub warunku wszystkie Twoje encje szablonów, mogą się nie załadować.\n\nTa encja szablonu jest w Twojej konfiguracji YAML. W jej sekcji `template:` wybierz urządzenie, które zajęło jego miejsce, albo usuń stare, a potem przeładuj encje szablonów.\n\nSpook Twój ziomek.",
             "title": "{name} używa urządzeń, których już nie ma"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) używa pięter, których nie znalazłem w Twoim domu.\n\n{floors}\n\nSzablon, który szuka jednego z nich, nic nie dostaje, a akcja, która go wskazuje, go pomija.\n\n[Edytuj pomocnika szablonu]({edit}) i wybierz piętra, o które Ci chodziło, albo usuń stare.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) używa pięter, których nie znalazłem w Twoim domu.\n\n{floors}\n\nSzablon, który szuka jednego z nich, nic nie dostaje, a akcja, która go wskazuje, go pomija.\n\n[Edytuj pomocnika szablonu]({edit}) i wybierz piętra, o które Ci chodziło, albo usuń stare.\n\nSpook Twój ziomek.",
             "title": "{helper} używa pięter, których już nie ma"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) używa pięter, których nie znalazłem w Twoim domu.\n\n{floors}\n\nSzablon, który szuka jednego z nich, nic nie dostaje, a akcja, która go wskazuje, go pomija.\n\nTa encja szablonu jest w Twojej konfiguracji YAML. W jej sekcji `template:` wybierz piętra, o które Ci chodziło, albo usuń stare, a potem przeładuj encje szablonów.\n\nSpook 👻 Twój ziomek.",
+            "description": "{name} (`{entity_id}`) używa pięter, których nie znalazłem w Twoim domu.\n\n{floors}\n\nSzablon, który szuka jednego z nich, nic nie dostaje, a akcja, która go wskazuje, go pomija.\n\nTa encja szablonu jest w Twojej konfiguracji YAML. W jej sekcji `template:` wybierz piętra, o które Ci chodziło, albo usuń stare, a potem przeładuj encje szablonów.\n\nSpook Twój ziomek.",
             "title": "{name} używa pięter, których już nie ma"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) używa etykiet, których nie znalazłem w Twoim domu.\n\n{labels}\n\nSzablon, który szuka jednego z nich, nic nie dostaje, a akcja, która go wskazuje, go pomija.\n\n[Edytuj pomocnika szablonu]({edit}) i wybierz etykiety, o które Ci chodziło, albo usuń stare.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) używa etykiet, których nie znalazłem w Twoim domu.\n\n{labels}\n\nSzablon, który szuka jednego z nich, nic nie dostaje, a akcja, która go wskazuje, go pomija.\n\n[Edytuj pomocnika szablonu]({edit}) i wybierz etykiety, o które Ci chodziło, albo usuń stare.\n\nSpook Twój ziomek.",
             "title": "{helper} używa etykiet, których już nie ma"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) używa etykiet, których nie znalazłem w Twoim domu.\n\n{labels}\n\nSzablon, który szuka jednego z nich, nic nie dostaje, a akcja, która go wskazuje, go pomija.\n\nTa encja szablonu jest w Twojej konfiguracji YAML. W jej sekcji `template:` wybierz etykiety, o które Ci chodziło, albo usuń stare, a potem przeładuj encje szablonów.\n\nSpook 👻 Twój ziomek.",
+            "description": "{name} (`{entity_id}`) używa etykiet, których nie znalazłem w Twoim domu.\n\n{labels}\n\nSzablon, który szuka jednego z nich, nic nie dostaje, a akcja, która go wskazuje, go pomija.\n\nTa encja szablonu jest w Twojej konfiguracji YAML. W jej sekcji `template:` wybierz etykiety, o które Ci chodziło, albo usuń stare, a potem przeładuj encje szablonów.\n\nSpook Twój ziomek.",
             "title": "{name} używa etykiet, których już nie ma"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) sprawdza stany, których nie widziałem.\n\n{states}\n\nSzablon, który porównuje encję z jednym z nich, nigdy nie daje prawdy, a warunek w jego akcjach, który go szuka, nigdy nie jest spełniony.\n\n[Edytuj pomocnika szablonu]({edit}) i porównaj pisownię z rzeczywistym stanem encji. `On` i `on` to co innego.\n\nSpook 👻 Twój ziomek.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) sprawdza stany, których nie widziałem.\n\n{states}\n\nSzablon, który porównuje encję z jednym z nich, nigdy nie daje prawdy, a warunek w jego akcjach, który go szuka, nigdy nie jest spełniony.\n\n[Edytuj pomocnika szablonu]({edit}) i porównaj pisownię z rzeczywistym stanem encji. `On` i `on` to co innego.\n\nSpook Twój ziomek.",
             "title": "{helper} sprawdza stany, których nie widziałem"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) sprawdza stany, których nie widziałem.\n\n{states}\n\nSzablon, który porównuje encję z jednym z nich, nigdy nie daje prawdy, wyzwalacz, który na niego czeka, nigdy się nie uruchamia, a warunek, który go szuka, nigdy nie jest spełniony.\n\nTa encja szablonu jest w Twojej konfiguracji YAML. W jej sekcji `template:` porównaj pisownię z rzeczywistym stanem encji, a potem przeładuj encje szablonów. `On` i `on` to co innego.\n\nSpook 👻 Twój ziomek.",
+            "description": "{name} (`{entity_id}`) sprawdza stany, których nie widziałem.\n\n{states}\n\nSzablon, który porównuje encję z jednym z nich, nigdy nie daje prawdy, wyzwalacz, który na niego czeka, nigdy się nie uruchamia, a warunek, który go szuka, nigdy nie jest spełniony.\n\nTa encja szablonu jest w Twojej konfiguracji YAML. W jej sekcji `template:` porównaj pisownię z rzeczywistym stanem encji, a potem przeładuj encje szablonów. `On` i `on` to co innego.\n\nSpook Twój ziomek.",
             "title": "{name} sprawdza stany, których nie widziałem"
         },
         "unknown_integration_entities": {
             "title": "Encje pozostawione przez {domain}",
-            "description": "Home Assistant nie może znaleźć integracji `{domain}`, a wciąż ma te jej encje.\n\n{entities}\n\nNic ich już nie aktualizuje. Zwykle integracja została usunięta z `custom_components`, jej wersja jest zablokowana albo jej manifestu nie da się odczytać. W dwóch ostatnich przypadkach Home Assistant zapisuje błąd w logu przy każdym uruchomieniu.\n\nNadal jej używasz? Zainstaluj ją ponownie albo wersję, która nie jest zablokowana, i uruchom ponownie Home Assistant. Już jej nie potrzebujesz? Usuń każdą encję na [stronie Encje](/config/entities): wybierz ją, otwórz jej ustawienia i wybierz **Usuń**.\n\nSpook 👻 Twój ziomek."
+            "description": "Home Assistant nie może znaleźć integracji `{domain}`, a wciąż ma te jej encje.\n\n{entities}\n\nNic ich już nie aktualizuje. Zwykle integracja została usunięta z `custom_components`, jej wersja jest zablokowana albo jej manifestu nie da się odczytać. W dwóch ostatnich przypadkach Home Assistant zapisuje błąd w logu przy każdym uruchomieniu.\n\nNadal jej używasz? Zainstaluj ją ponownie albo wersję, która nie jest zablokowana, i uruchom ponownie Home Assistant. Już jej nie potrzebujesz? Usuń każdą encję na [stronie Encje](/config/entities): wybierz ją, otwórz jej ustawienia i wybierz **Usuń**.\n\nSpook Twój ziomek."
         },
         "unknown_integration_option_references": {
             "title": "{title} używa w swoich opcjach encji, których już nie ma",
-            "description": "Opcje {title} ({integration}) używają encji, których już nie ma.\n\n{entities}\n\nIntegracja nie dowiaduje się o usuniętej lub przemianowanej encji w swoich opcjach. Dalej pracuje z encją, której nie ma.\n\nOtwórz [integrację {integration}](/config/integrations/integration/{domain}), wybierz **Konfiguruj** przy {title} i wskaż encje, których ma teraz używać. Nie zmieniam opcji cudzych integracji.\n\nSpook 👻 Twój ziomek."
+            "description": "Opcje {title} ({integration}) używają encji, których już nie ma.\n\n{entities}\n\nIntegracja nie dowiaduje się o usuniętej lub przemianowanej encji w swoich opcjach. Dalej pracuje z encją, której nie ma.\n\nOtwórz [integrację {integration}](/config/integrations/integration/{domain}), wybierz **Konfiguruj** przy {title} i wskaż encje, których ma teraz używać. Nie zmieniam opcji cudzych integracji.\n\nSpook Twój ziomek."
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper} używa encji źródłowych, których nie mogłem znaleźć",
-            "description": "Pomocnik {helper} (`{domain}`, `{entity_id}`) używa encji źródłowych, których nie mogłem znaleźć.\n\n{sources}\n\nBez swoich źródeł ten pomocnik nie działa. Źródło integracji, która wciąż się uruchamia, wygląda tak samo: wtedy ten problem zniknie sam.\n\nW swojej konfiguracji YAML wskaż pomocnikowi encję, która zajęła miejsce starej, albo usuń pomocnika. Potem uruchom ponownie Home Assistant albo przeładuj pomocnika, jeśli da się go przeładować.\n\nSpook 👻 Twój ziomek."
+            "description": "Pomocnik {helper} (`{domain}`, `{entity_id}`) używa encji źródłowych, których nie mogłem znaleźć.\n\n{sources}\n\nBez swoich źródeł ten pomocnik nie działa. Źródło integracji, która wciąż się uruchamia, wygląda tak samo: wtedy ten problem zniknie sam.\n\nW swojej konfiguracji YAML wskaż pomocnikowi encję, która zajęła miejsce starej, albo usuń pomocnika. Potem uruchom ponownie Home Assistant albo przeładuj pomocnika, jeśli da się go przeładować.\n\nSpook Twój ziomek."
         },
         "unused_custom_integrations": {
             "title": "{integration} jest zainstalowana i nic jej nie używa",
@@ -2543,7 +2543,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} jest zainstalowana i nic jej nie używa",
-                        "description": "Niestandardowa integracja {integration} (`{domain}`) jest zainstalowana od {since} lub dłużej i nic jej nie używa. Nie jest dodana na stronie Integracje, nie ma jej w Twojej konfiguracji YAML i żadna inna integracja jej nie potrzebuje.\n\nZainstalowałeś ją z Marketplace. Już jej nie potrzebujesz? Wybierz **Usuń ją przez Marketplace**. Sprawdzę jeszcze raz, że nic jej nie używa, a potem zlecę Marketplace jej odinstalowanie, tak samo jak na [jej stronie w Marketplace](/marketplace/repository/{repository_id}).\n\nNadal planujesz jej używać? Zostaw ją, a ja dam jej spokój.\n\nSpook 👻 Twój ziomek.",
+                        "description": "Niestandardowa integracja {integration} (`{domain}`) jest zainstalowana od {since} lub dłużej i nic jej nie używa. Nie jest dodana na stronie Integracje, nie ma jej w Twojej konfiguracji YAML i żadna inna integracja jej nie potrzebuje.\n\nZainstalowałeś ją z Marketplace. Już jej nie potrzebujesz? Wybierz **Usuń ją przez Marketplace**. Sprawdzę jeszcze raz, że nic jej nie używa, a potem zlecę Marketplace jej odinstalowanie, tak samo jak na [jej stronie w Marketplace](/marketplace/repository/{repository_id}).\n\nNadal planujesz jej używać? Zostaw ją, a ja dam jej spokój.\n\nSpook Twój ziomek.",
                         "menu_options": {
                             "remove": "Usuń ją przez Marketplace",
                             "ignore": "Zostaw, nie mów mi o tym więcej",
@@ -2560,7 +2560,7 @@
                     "ignored_entry": "{integration} ma wciąż zignorowany wpis na [stronie Integracje](/config/integrations/dashboard), a Marketplace zachowuje integrację, która ma wpis dowolnego rodzaju. Najpierw usuń ten zignorowany wpis, potem spróbuj ponownie."
                 },
                 "create_entry": {
-                    "removed": "Marketplace odinstalował {integration}. Jeśli Home Assistant potrzebuje restartu, żeby to dokończyć, Marketplace poprosi o niego w sekcji Problemy.\n\nSpook 👻 Twój ziomek."
+                    "removed": "Marketplace odinstalował {integration}. Jeśli Home Assistant potrzebuje restartu, żeby to dokończyć, Marketplace poprosi o niego w sekcji Problemy.\n\nSpook Twój ziomek."
                 }
             }
         },
@@ -2570,7 +2570,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} jest zainstalowana i nic jej nie używa",
-                        "description": "Niestandardowa integracja {integration} (`{domain}`) jest zainstalowana od {since} lub dłużej i nic jej nie używa. Nie jest dodana na stronie Integracje, nie ma jej w Twojej konfiguracji YAML i żadna inna integracja jej nie potrzebuje.\n\nZnajduje się w folderze `{folder}` Twojej konfiguracji. Już jej nie potrzebujesz? Wybierz **Usuń ten folder**. Sprawdzę jeszcze raz, że nic jej nie używa, a potem usunę folder. Restart Home Assistant kończy sprawę.\n\nNadal planujesz jej używać? Zostaw ją, a ja dam jej spokój.\n\nSpook 👻 Twój ziomek.",
+                        "description": "Niestandardowa integracja {integration} (`{domain}`) jest zainstalowana od {since} lub dłużej i nic jej nie używa. Nie jest dodana na stronie Integracje, nie ma jej w Twojej konfiguracji YAML i żadna inna integracja jej nie potrzebuje.\n\nZnajduje się w folderze `{folder}` Twojej konfiguracji. Już jej nie potrzebujesz? Wybierz **Usuń ten folder**. Sprawdzę jeszcze raz, że nic jej nie używa, a potem usunę folder. Restart Home Assistant kończy sprawę.\n\nNadal planujesz jej używać? Zostaw ją, a ja dam jej spokój.\n\nSpook Twój ziomek.",
                         "menu_options": {
                             "remove": "Usuń ten folder",
                             "ignore": "Zostaw, nie mów mi o tym więcej",
@@ -2588,7 +2588,7 @@
                     "failed": "Nie udało mi się usunąć folderu `{folder}`. Przyczyna jest w logu. Usuń go samodzielnie i uruchom ponownie Home Assistant."
                 },
                 "create_entry": {
-                    "removed": "Usunąłem folder `{folder}`. Uruchom ponownie Home Assistant, żeby to dokończyć: do tego czasu nadal pokazuje {integration} jako zainstalowaną.\n\nSpook 👻 Twój ziomek."
+                    "removed": "Usunąłem folder `{folder}`. Uruchom ponownie Home Assistant, żeby to dokończyć: do tego czasu nadal pokazuje {integration} jako zainstalowaną.\n\nSpook Twój ziomek."
                 }
             }
         },
@@ -2596,13 +2596,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Pierwszy raz rozglądam się po Twoim domu. To, co znajdę, pojawi się tutaj, w sekcji Problemy, zaraz pod tą notatką.\n\nWszystko to było tu, zanim przyszedłem. Nic się dziś nie zepsuło i nic z tego nie jest pilne. Nie spiesz się.\n\nOtwarte teraz: {count}\n\nNajłatwiej przejść przez nie w [moim panelu](/spook/repairs): jedna lista, z wyjaśnieniem, co każdy z nich oznacza, i możliwością pominięcia tego, co Cię nie obchodzi. Albo wybieraj je po kolei, tutaj.\n\nWybierz **Rozumiem**, żeby odłożyć tę notatkę. Po tygodniu zniknie sama.\n\nSpook 👻 Twój ziomek.",
+                        "description": "Pierwszy raz rozglądam się po Twoim domu. To, co znajdę, pojawi się tutaj, w sekcji Problemy, zaraz pod tą notatką.\n\nWszystko to było tu, zanim przyszedłem. Nic się dziś nie zepsuło i nic z tego nie jest pilne. Nie spiesz się.\n\nOtwarte teraz: {count}\n\nNajłatwiej przejść przez nie w [moim panelu](/spook/repairs): jedna lista, z wyjaśnieniem, co każdy z nich oznacza, i możliwością pominięcia tego, co Cię nie obchodzi. Albo wybieraj je po kolei, tutaj.\n\nWybierz **Rozumiem**, żeby odłożyć tę notatkę. Po tygodniu zniknie sama.\n\nSpook Twój ziomek.",
                         "submit": "Rozumiem",
-                        "title": "Spook się wprowadził 👻"
+                        "title": "Spook się wprowadził"
                     }
                 },
                 "create_entry": {
-                    "default": "Notatka odłożona. Twoje znaleziska zostają tutaj, w sekcji Problemy, oraz w [moim panelu](/spook/repairs).\n\nSpook 👻 Twój ziomek."
+                    "default": "Notatka odłożona. Twoje znaleziska zostają tutaj, w sekcji Problemy, oraz w [moim panelu](/spook/repairs).\n\nSpook Twój ziomek."
                 }
             },
             "title": "Spook się wprowadził: zacznij tutaj"
@@ -8868,10 +8868,10 @@
                 "label": "Wybierz kolor"
             },
             "format": {
-                "label": "👻 Sformatuj szablon"
+                "label": "Sformatuj szablon"
             },
             "problems": {
-                "label": "👻 Pokaż znalezione problemy: {count}"
+                "label": "Pokaż znalezione problemy: {count}"
             },
             "action_help": {
                 "required": "Wymagane",

@@ -41,7 +41,7 @@
       "source": "cd16107f5204fbd0",
       "glossary": {
         "Add action": "Adicionar ação",
-        "To-do list: Add items 👻": "Lista de tarefas: Adicionar itens 👻",
+        "To-do list: Add items": "Lista de tarefas: Adicionar itens",
         "Targets": "Alvos",
         "Items": "Itens",
         "Due date": "Data de vencimento",
@@ -69,7 +69,7 @@
       "source": "d982ce02d15fe53c",
       "glossary": {
         "Add action": "Adicionar ação",
-        "To-do list: Set items status 👻": "Lista de tarefas: Definir status dos itens 👻",
+        "To-do list: Set items status": "Lista de tarefas: Definir status dos itens",
         "Targets": "Alvos",
         "Status": "Status",
         "Completed": "Concluído",
@@ -96,7 +96,7 @@
       "source": "f549b83b430657e0",
       "glossary": {
         "Add action": "Adicionar ação",
-        "To-do list: Move item 👻": "Lista de tarefas: Mover item 👻",
+        "To-do list: Move item": "Lista de tarefas: Mover item",
         "Targets": "Alvos",
         "Item": "Item",
         "Position": "Posição",
@@ -124,7 +124,7 @@
       "source": "ba6f8165eb61de15",
       "glossary": {
         "Add action": "Adicionar ação",
-        "To-do list: Copy items 👻": "Lista de tarefas: Copiar itens 👻",
+        "To-do list: Copy items": "Lista de tarefas: Copiar itens",
         "Targets": "Alvos",
         "Destination list": "Lista de destino",
         "Items": "Itens",
@@ -154,7 +154,7 @@
       "source": "644382de55692a7d",
       "glossary": {
         "Add action": "Adicionar ação",
-        "To-do list: Move items 👻": "Lista de tarefas: Mover itens 👻",
+        "To-do list: Move items": "Lista de tarefas: Mover itens",
         "Targets": "Alvos",
         "Destination list": "Lista de destino",
         "Items": "Itens",
@@ -182,7 +182,7 @@
       "source": "4c9fc5ca6b79541a",
       "glossary": {
         "Add action": "Adicionar ação",
-        "To-do list: Shift due 👻": "Lista de tarefas: Deslocar vencimento 👻",
+        "To-do list: Shift due": "Lista de tarefas: Deslocar vencimento",
         "Targets": "Alvos",
         "Duration": "Duração",
         "Items": "Itens",

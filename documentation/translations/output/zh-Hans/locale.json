@@ -82,7 +82,7 @@
   },
   "footer": {
     "tagline": "一个强大到吓人的 Home Assistant 工具箱。不过别怕，Spook 是你的好兄弟。",
-    "madeWith": "用 ❤️ 制作，作者：",
+    "madeWith": "用 制作，作者：",
     "notAffiliated": "与 Home Assistant 项目无关，也未经其认可或支持。",
     "columns": {
       "tour": "导览",
@@ -126,9 +126,9 @@
       "condition": "{count} 个条件 | {count} 个条件"
     },
     "none": {
-      "action": "没有匹配的动作。至少现在还没有。👻",
-      "trigger": "没有匹配的触发条件。至少现在还没有。👻",
-      "condition": "没有匹配的条件。至少现在还没有。👻"
+      "action": "没有匹配的动作。至少现在还没有。",
+      "trigger": "没有匹配的触发条件。至少现在还没有。",
+      "condition": "没有匹配的条件。至少现在还没有。"
     },
     "shown": "{shown} / {total}",
     "clear": "清除",
@@ -140,7 +140,7 @@
     "lookUp": "查一个词",
     "words": "{count} 个词 | {count} 个词",
     "letters": "字母",
-    "noWord": "我们还不认识这个词。暂时。👻"
+    "noWord": "我们还不认识这个词。暂时。"
   },
   "hub": {
     "panel": "Spook 的面板",
@@ -242,7 +242,7 @@
   "agentTools": {
     "find": "查找工具",
     "count": "{count} 个工具 | {count} 个工具",
-    "none": "没有匹配的工具。至少现在还没有。👻",
+    "none": "没有匹配的工具。至少现在还没有。",
     "asksFirst": "先确认",
     "needs": "需要 {integration}",
     "kinds": {
@@ -345,7 +345,7 @@
       "rainbow": "彩虹色"
     },
     "shown": "{shown} / {total} 个主题",
-    "none": "没有同时符合这些条件的主题。至少现在还没有。👻",
+    "none": "没有同时符合这些条件的主题。至少现在还没有。",
     "reset": "显示所有主题"
   },
   "themeSwatches": {
@@ -378,13 +378,13 @@
   },
   "home": {
     "meta": {
-      "title": "Spook 👻 强大到吓人的 Home Assistant 工具箱",
-      "description": "Spook 是一个强大到吓人的 Home Assistant 工具箱 👻 数百项额外功能：动作、辅助元素、主题、图标、一个仪表盘，还有一个告诉你家里状况如何的分数。"
+      "title": "Spook 强大到吓人的 Home Assistant 工具箱",
+      "description": "Spook 是一个强大到吓人的 Home Assistant 工具箱 数百项额外功能：动作、辅助元素、主题、图标、一个仪表盘，还有一个告诉你家里状况如何的分数。"
     },
     "headline": "强大到吓人的{br}Home Assistant 工具箱",
     "titleStart": "强大到吓人。",
     "titleEnd": "你的好兄弟。",
-    "description": "嗨！我是 Spook 👻 为你的 Home Assistant 带来数百项额外功能：动作、辅助元素、主题、图标等等。有东西悄悄坏掉时，我也会告诉你。",
+    "description": "嗨！我是 Spook 为你的 Home Assistant 带来数百项额外功能：动作、辅助元素、主题、图标等等。有东西悄悄坏掉时，我也会告诉你。",
     "free": "免费，MIT 许可",
     "requires": "Home Assistant 2026.12.1 或更新版本",
     "noYaml": "不用写 YAML",
@@ -400,7 +400,7 @@
     "madeBy": "由 {frenck} 制作，他也参与 Home Assistant 本身的开发。",
     "estimate": "根据 Home Assistant 自愿参与的分析数据估算：大约四分之一的安装会分享数据，所以那里的数字乘以了四。",
     "problem": {
-      "headline": "是不是很眼熟？🫣",
+      "headline": "是不是很眼熟？",
       "title": "家在变。悄悄地。",
       "lamp": "你换了一盏灯。三个自动化还指向旧的那盏。",
       "plug": "你去年春天拔掉了一个智能插座。你的仪表盘还在显示它。",
@@ -414,7 +414,7 @@
       "repairs": "种能发现的问题"
     },
     "repairs": {
-      "headline": "修复 🔦",
+      "headline": "修复",
       "title": "我能找到它。有时还能顺手修好。",
       "description": "我会在你的自动化、脚本和仪表盘里寻找已经不存在的东西，然后把发现放在你本来就会看的地方：Home Assistant 的修复。{count} 种问题。有些还附带一个修复按钮。",
       "alt": "Home Assistant 中 Spook 的一条修复，说它在你的自动化里发现了一个幽灵：自动化 Doorbell flash 还在使用一个已经不存在的设备。",
@@ -424,7 +424,7 @@
       "discoveryLink": "发现功能如何工作"
     },
     "happiness": {
-      "headline": "幸福值 💛",
+      "headline": "幸福值",
       "title": "你的家怎么样？",
       "description": "一个从 0 到 100 的数字，加上一个心情与之相配的幽灵。Home Assistant 是最新的吗？有能用的备份吗？电池快没电了吗？数字下降时，我会告诉你原因，以及先修什么。",
       "alt": "仪表盘上 Spook 的幸福值卡片：幽灵很开心，百分之 88，还有六个视角，其中两个有需要看看的地方。",
@@ -432,14 +432,14 @@
       "panel": "Spook 的面板"
     },
     "xray": {
-      "headline": "X 光 🩻",
+      "headline": "X 光",
       "title": "我能看穿你家的墙。",
       "description": "X 光把你的家画成一栋房子：每个楼层、每个房间，每个设备一个方块。看看哪些连不上，哪块电池快没电了，以及在换掉那盏灯之前，有什么在用它。X 光只是看，什么都不改。",
       "alt": "Spook 面板里的 X 光：一栋有三个楼层的房子，每个房间里每个设备一个方块，房子下面是花园。旁边是家里的各项数量，以及值得看一眼的东西，比如四个连不上的设备和两块电量低的电池。",
       "more": "X 光怎么工作"
     },
     "automations": {
-      "headline": "触发条件、条件和动作 ⚡",
+      "headline": "触发条件、条件和动作",
       "title": "教你的自动化一些新本领。",
       "description": "在你熟悉的自动化编辑器里选择它们，填好，保存。更喜欢写 YAML？也可以。",
       "snooze": "把一个自动化关掉两小时。之后它会自己重新开启。",
@@ -455,14 +455,14 @@
       "alt": "Home Assistant 编辑器中的自动化，用了 Spook 的 cron 计划触发条件和冷却条件。"
     },
     "helpers": {
-      "headline": "辅助元素 🧩",
+      "headline": "辅助元素",
       "title": "小麻烦，交给小辅助元素。",
       "description": "{count} 个辅助元素，在 Home Assistant 界面里就能设置。把一个反着工作的开关反过来。修正一个读数高了一度的温度计。知道门从什么时候开始关着。记住什么时候该换滤网。",
       "alt": "校准辅助元素的对话框，已填好，把客厅温度修正 -1.5 度。",
       "all": "认识这些辅助元素"
     },
     "looks": {
-      "headline": "外观 🎨",
+      "headline": "外观",
       "title": "好看也很重要。",
       "description": "为你的仪表盘准备的主题、图标和卡片。它们跟我一起来：不用复制文件，不用 YAML。",
       "themesTitle": "{count} 个主题。选一个，搞定。",
@@ -478,34 +478,34 @@
       "cardsAll": "查看卡片和徽章"
     },
     "agents": {
-      "headline": "AI 智能体 🤖",
+      "headline": "AI 智能体",
       "title": "嘿，我家出什么问题了？",
       "description": "你在用 ChatGPT、Claude、Copilot 或别的 AI 应用吗？把它连接到你的家，我把我知道的交给它。它可以问我什么坏了，一盏灯在哪里被用到，以及为什么一个自动化没有运行。",
       "admins": "仅限管理员，而且不是给你的语音助手 Assist 用的。",
       "wink": "强大到吓人。依然是你的好兄弟。",
       "more": "连接你的 AI 应用",
       "question": "我家出什么问题了？",
-      "answer": "Spook 👻 找到了两件事。Garden hub 集成没有设置成功，一直在重试。还有三个电池电量低：门廊、室外温度和棚屋的传感器。",
+      "answer": "Spook 找到了两件事。Garden hub 集成没有设置成功，一直在重试。还有三个电池电量低：门廊、室外温度和棚屋的传感器。",
       "sketch": "这是一段对话的示意，不是截图。"
     },
     "steps": {
-      "headline": "闹鬼是怎么回事 🕯️",
+      "headline": "闹鬼是怎么回事",
       "title": "三步，被吓到。",
       "install": "安装",
       "installText": "在你的 Home Assistant 的应用市场里找到 Spook，然后选择“安装”。",
       "setUp": "设置",
       "setUpText": "添加 Spook 集成，读一读它的问候语，然后选择“提交”。",
       "see": "看看它发现了什么",
-      "seeText": "问题会出现在你的修复页面上，新的动作、触发条件和条件也都可以用了。👻",
+      "seeText": "问题会出现在你的修复页面上，新的动作、触发条件和条件也都可以用了。",
       "guide": "完整安装指南"
     },
     "quotes": {
-      "headline": "大家怎么说 💬",
+      "headline": "大家怎么说",
       "title": "别光听我说。",
       "description": "来自论坛、GitHub、Mastodon 等地方的 {count} 个人。一字不改，错别字也保留，每条都附上他们说这话的链接。"
     },
     "answers": {
-      "headline": "直白的回答 🙋",
+      "headline": "直白的回答",
       "title": "还没被说服？合理。",
       "description": "Spook 不受 Home Assistant 项目支持，而且为了做到它做的事，它会打破一些规则。这对你意味着什么，看这里。",
       "all": "所有直白的回答"
@@ -527,7 +527,7 @@
     "title": "导览",
     "seoTitle": "用截图看看 Spook 在 Home Assistant 里做什么",
     "description": "安装之前，先看看 Spook 在你的 Home Assistant 里做什么：它发现的问题、它让哪些自动化成为可能，以及工具箱里的其余部分。",
-    "headline": "导览 🕯️",
+    "headline": "导览",
     "titleStart": "安装之前",
     "titleEnd": "先看一看。",
     "intro": "这里的每张截图都是装了 Spook 的真实 Home Assistant。能发现 {repairs} 种问题，有 {actions} 个动作可用，就是这个样子。",
@@ -545,20 +545,20 @@
     },
     "card": "看看这部分导览",
     "more": {
-      "headline": "导览还没完 🕯️",
+      "headline": "导览还没完",
       "title": "看完这部分了？还有更多。",
       "questions": {
         "safe": "安全吗？",
         "cost": "要花多少钱？",
         "remove": "我还能再把它删掉吗？"
       },
-      "answersHeadline": "直白的回答 🙋",
+      "answersHeadline": "直白的回答",
       "answersText": "它是什么，会弄坏什么，删掉它会怎样。不讲营销话。"
     },
     "end": "免费，MIT 许可。从你的 Home Assistant 里的应用市场安装。"
   },
   "answers": {
-    "headline": "直白的回答 🙋",
+    "headline": "直白的回答",
     "titleStart": "安装之前：",
     "titleEnd": "实话实说。",
     "description": "它是什么，要花多少钱，可能出什么问题，以及怎么再把它删掉。这些是大家安装前问过的问题，回答里没有营销话。",

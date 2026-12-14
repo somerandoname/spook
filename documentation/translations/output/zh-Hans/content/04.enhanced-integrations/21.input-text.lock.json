@@ -50,7 +50,7 @@
       "source": "2e4faea01618d551",
       "glossary": {
         "Add action": "添加动作",
-        "Input text: Create an input text 👻": "输入文本值: 创建文本输入辅助元素 👻",
+        "Input text: Create an input text": "输入文本值: 创建文本输入辅助元素",
         "Name": "名称",
         "Input text entity ID": "文本输入辅助元素实体 ID",
         "Initial value": "初始值",
@@ -100,7 +100,7 @@
       "source": "69b372866504c916",
       "glossary": {
         "Add action": "添加动作",
-        "Input text: Delete an input text 👻": "输入文本值: 删除文本输入辅助元素 👻",
+        "Input text: Delete an input text": "输入文本值: 删除文本输入辅助元素",
         "Entity ID": "实体 ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -143,7 +143,7 @@
       "source": "f8047386e78bc004",
       "glossary": {
         "Add action": "添加动作",
-        "Input text: Update an input text 👻": "输入文本值: 更新输入文本 👻",
+        "Input text: Update an input text": "输入文本值: 更新输入文本",
         "Targets": "目标",
         "Name": "名称",
         "Initial value": "初始值",

@@ -2975,11 +2975,11 @@ console.log(
 for (const { what, why, check } of CHECKS) {
   try {
     await check();
-    console.log(`✅ ${what}`);
+    console.log(`${what}`);
   } catch (error) {
     failed += 1;
     console.log(
-      `❌ ${what}\n   ${(error as Error).message}\n   Why it matters: ${why}`,
+      `${what}\n   ${(error as Error).message}\n   Why it matters: ${why}`,
     );
   }
 }

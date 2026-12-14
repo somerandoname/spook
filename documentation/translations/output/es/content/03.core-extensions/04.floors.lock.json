@@ -53,7 +53,7 @@
       "source": "880e4c90402e1eb2",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Create a floor 👻": "Home Assistant Core Integration: Crear una planta 👻",
+        "Home Assistant Core Integration: Create a floor": "Home Assistant Core Integration: Crear una planta",
         "Name": "Nombre",
         "Icon": "Icono",
         "Level": "Nivel",
@@ -99,7 +99,7 @@
       "source": "b1ad1f41d72a5747",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Update a floor 👻": "Home Assistant Core Integration: Actualizar una planta 👻",
+        "Home Assistant Core Integration: Update a floor": "Home Assistant Core Integration: Actualizar una planta",
         "Floor ID": "ID de planta",
         "Name": "Nombre",
         "Aliases": "Alias",
@@ -146,7 +146,7 @@
       "source": "7a87c0eda856715b",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Delete a floor 👻": "Home Assistant Core Integration: Eliminar una planta 👻",
+        "Home Assistant Core Integration: Delete a floor": "Home Assistant Core Integration: Eliminar una planta",
         "Floor ID": "ID de planta",
         "Save": "Guardar",
         "Attribute": "Atributo",
@@ -186,7 +186,7 @@
       "source": "7aebdc9968b31b09",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Add an alias to a floor 👻": "Home Assistant Core Integration: Añadir un alias a una planta 👻",
+        "Home Assistant Core Integration: Add an alias to a floor": "Home Assistant Core Integration: Añadir un alias a una planta",
         "Floor ID": "ID de planta",
         "Alias": "Alias",
         "Save": "Guardar",
@@ -227,7 +227,7 @@
       "source": "7a7df9e86d9f2a3e",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Remove an alias from a floor 👻": "Home Assistant Core Integration: Quitar un alias de una planta 👻",
+        "Home Assistant Core Integration: Remove an alias from a floor": "Home Assistant Core Integration: Quitar un alias de una planta",
         "Floor ID": "ID de planta",
         "Alias": "Alias",
         "Save": "Guardar",
@@ -268,7 +268,7 @@
       "source": "e312d902165c252d",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Sets aliases for a floor 👻": "Home Assistant Core Integration: Establecer los alias de una planta 👻",
+        "Home Assistant Core Integration: Sets aliases for a floor": "Home Assistant Core Integration: Establecer los alias de una planta",
         "Floor ID": "ID de planta",
         "Aliases": "Alias",
         "Save": "Guardar",
@@ -309,7 +309,7 @@
       "source": "c9088a655007aa1d",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Add an area to a floor 👻": "Home Assistant Core Integration: Añadir un área a una planta 👻",
+        "Home Assistant Core Integration: Add an area to a floor": "Home Assistant Core Integration: Añadir un área a una planta",
         "Floor ID": "ID de planta",
         "Area ID": "ID de área",
         "Save": "Guardar",
@@ -352,7 +352,7 @@
       "source": "7c67d4062ae900fd",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Remove an area from a floor 👻": "Home Assistant Core Integration: Quitar un área de una planta 👻",
+        "Home Assistant Core Integration: Remove an area from a floor": "Home Assistant Core Integration: Quitar un área de una planta",
         "Area ID": "ID de área",
         "Save": "Guardar",
         "Attribute": "Atributo",

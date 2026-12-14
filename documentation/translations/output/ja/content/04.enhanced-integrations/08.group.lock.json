@@ -50,7 +50,7 @@
       "source": "bd6fade11d6070cf",
       "glossary": {
         "Add action": "アクションを追加",
-        "Group: Add members to a group 👻": "グループ: グループにメンバーを追加 👻",
+        "Group: Add members to a group": "グループ: グループにメンバーを追加",
         "Group": "グループ",
         "Members": "メンバー",
         "Save": "保存",
@@ -95,7 +95,7 @@
       "source": "cc7095939cf6d22e",
       "glossary": {
         "Add action": "アクションを追加",
-        "Group: Remove members from a group 👻": "グループ: グループからメンバーを削除 👻",
+        "Group: Remove members from a group": "グループ: グループからメンバーを削除",
         "Group": "グループ",
         "Members": "メンバー",
         "Save": "保存",
@@ -140,7 +140,7 @@
       "source": "0850756682bdfdf8",
       "glossary": {
         "Add action": "アクションを追加",
-        "Group: Set the members of a group 👻": "グループ: グループのメンバーを設定 👻",
+        "Group: Set the members of a group": "グループ: グループのメンバーを設定",
         "Group": "グループ",
         "Members": "メンバー",
         "Save": "保存",

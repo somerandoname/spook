@@ -20,7 +20,7 @@
                     "unit_of_measurement": "Jednotka, v ktorej atribút je. Nepovinné."
                 },
                 "description": "Vyber atribút. Ak necháš zvyšok prázdny, snímač prevezme atribút taký, aký je, vrátane textu. Ak vyplníš jednotku, triedu zariadenia alebo triedu stavu, bude obsahovať číslo.",
-                "title": "Atribút ako snímač 👻"
+                "title": "Atribút ako snímač"
             },
             "user": {
                 "data": {
@@ -31,7 +31,7 @@
                     "entity_id": "Entita, ktorá má daný atribút. Atribút vyberieš v ďalšom kroku."
                 },
                 "description": "Tento pomocník spraví z jedného atribútu entity samostatný snímač. Napríklad z teploty, na ktorú je nastavený termostat, alebo z hodnoty, ktorú práve teraz chce plán. Ak chceš, aj s jednotkou, triedou zariadenia a dlhodobými štatistikami.",
-                "title": "Atribút ako snímač 👻"
+                "title": "Atribút ako snímač"
             }
         }
     },
@@ -57,9 +57,9 @@
                     "state_class": "Nastav, ak chceš uchovávať dlhodobé štatistiky. Snímač potom prijíma len čísla. Nepovinné.",
                     "unit_of_measurement": "Jednotka, v ktorej atribút je. Nepovinné."
                 },
-                "title": "Atribút ako snímač 👻"
+                "title": "Atribút ako snímač"
             }
         }
     },
-    "title": "Atribút ako snímač 👻"
+    "title": "Atribút ako snímač"
 }

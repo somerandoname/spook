@@ -1,10 +1,10 @@
 {
     "config": {
         "abort": {
-            "already_spooked": "Spook kummittelee täällä jo 👻\n\nYksi kummitus taloa kohden riittää. Löydät Spookin kohdasta [Laitteet ja palvelut](/config/integrations/integration/spook).",
-            "enabled_existing": "Spook on taas hereillä 👻\n\nAnna sille hetki aikaa katsella ympärilleen. Kaikki, mitä se löytää, näkyy kohdassa [Korjaukset](/config/repairs).",
-            "enable_failed": "Spook ei suostunut heräämään 👻\n\nKokeile kytkeä se itse takaisin päälle kohdassa [Laitteet ja palvelut](/config/integrations/integration/spook).",
-            "kept_sleeping": "Spook jatkaa uniaan 👻\n\nIkävä sitä? Voit herättää sen milloin tahansa kohdassa [Laitteet ja palvelut](/config/integrations/integration/spook).",
+            "already_spooked": "Spook kummittelee täällä jo\n\nYksi kummitus taloa kohden riittää. Löydät Spookin kohdasta [Laitteet ja palvelut](/config/integrations/integration/spook).",
+            "enabled_existing": "Spook on taas hereillä\n\nAnna sille hetki aikaa katsella ympärilleen. Kaikki, mitä se löytää, näkyy kohdassa [Korjaukset](/config/repairs).",
+            "enable_failed": "Spook ei suostunut heräämään\n\nKokeile kytkeä se itse takaisin päälle kohdassa [Laitteet ja palvelut](/config/integrations/integration/spook).",
+            "kept_sleeping": "Spook jatkaa uniaan\n\nIkävä sitä? Voit herättää sen milloin tahansa kohdassa [Laitteet ja palvelut](/config/integrations/integration/spook).",
             "not_needed": "Täällä ei ole enää mitään määritettävää: jokin muu hoitaa jo tämän laitteen.",
             "handed_off": "Integraation {name} määritys jatkaa tästä.",
             "not_accepted": "{name} on asennettu, mutta se ei hyväksynyt tätä laitetta: {reason}\n\nSpook ei ehdota sitä tälle laitteelle uudelleen ennen kuin Home Assistant käynnistyy uudelleen.",
@@ -22,7 +22,7 @@
         "step": {
             "user": {
                 "description": "Etsin Home Assistantistasi kummituksia: asioita, joita automaatiosi, skriptisi ja kojelautasi yhä käyttävät, mutta joita ei enää ole. Ja jämiä, joita kukaan ei siivonnut. Mitä minä löydän, sen sinä löydät kohdasta Korjaukset.\n\nTuon myös lisää toimintoja, laukaisimia, ehtoja ja apureita automaatioillesi.\n\nYksi rehellinen asia: en ole osa itse Home Assistantia. Jos jokin käyttäytyy oudosti sen jälkeen, kun päästät minut sisään, [kerro minulle]({issue_tracker_url}).\n\nLeijailenko sisään?",
-                "title": "Pöö! Olen Spook, kamusi 👻"
+                "title": "Pöö! Olen Spook, kamusi"
             },
             "already_configured": {
                 "description": "Spook on jo määritetty, mutta joku on kytkenyt sen pois päältä. Herätetäänkö se?",
@@ -30,7 +30,7 @@
                     "enable_existing": "Herätä Spook",
                     "keep_sleeping": "Anna sen nukkua"
                 },
-                "title": "Spook nukkuu 👻"
+                "title": "Spook nukkuu"
             },
             "choose": {
                 "title": "Valitse integraatio",
@@ -58,7 +58,7 @@
             }
         },
         "create_entry": {
-            "welcome": "Olen sisällä 👻\n\nAnna minulle muutama minuutti katsella ympärilleni. Löydän todennäköisesti muutaman asian. Ne olivat siellä jo ennestään. Mikään ei hajonnut tänään. Löydät ne kohdasta [Korjaukset](/config/repairs).\n\nHaluatko nähdä, miten kotisi voi, numerona? [Avaa paneelini](/spook). Myöhemmin löydät sen sivupalkista nimellä **Spook**. Eikö se ole siellä? Siirry kohtaan **Asetukset** > **Laitteet ja palvelut** > **Spook** ja valitse **Spookin asetukset**.\n\nOlenko sinulle uusi? [Ensimmäiset kymmenen minuuttiasi]({documentation_url}/usage) näyttää paikat."
+            "welcome": "Olen sisällä\n\nAnna minulle muutama minuutti katsella ympärilleni. Löydän todennäköisesti muutaman asian. Ne olivat siellä jo ennestään. Mikään ei hajonnut tänään. Löydät ne kohdasta [Korjaukset](/config/repairs).\n\nHaluatko nähdä, miten kotisi voi, numerona? [Avaa paneelini](/spook). Myöhemmin löydät sen sivupalkista nimellä **Spook**. Eikö se ole siellä? Siirry kohtaan **Asetukset** > **Laitteet ja palvelut** > **Spook** ja valitse **Spookin asetukset**.\n\nOlenko sinulle uusi? [Ensimmäiset kymmenen minuuttiasi]({documentation_url}/usage) näyttää paikat."
         },
         "error": {
             "not_installed": "{name} ei ole vielä asennettu. Asenna se ensin Marketplacesta ja valitse sitten Jatka."
@@ -462,7 +462,7 @@
             "message": "Anna muutettava minimi, maksimi tai askel."
         },
         "spooked": {
-            "message": "Spookattu! 👻"
+            "message": "Spookattu!"
         },
         "timer_not_editable": {
             "message": "Tätä ajastinta ei voi muokata: {entity_id}."
@@ -1226,27 +1226,27 @@
     },
     "issues": {
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää alueita, joita en löytänyt kodistasi.\n\n{areas}\n\nNämä alueet eivät enää kerro askeleelle, mitä laitteita käyttää.\n\n[Muokkaa automaatiota]({edit}) ja valitse tarkoittamasi alueet, tai poista vanhat.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää alueita, joita en löytänyt kodistasi.\n\n{areas}\n\nNämä alueet eivät enää kerro askeleelle, mitä laitteita käyttää.\n\n[Muokkaa automaatiota]({edit}) ja valitse tarkoittamasi alueet, tai poista vanhat.\n\nSpook Kamusi.",
             "title": "{automation} käyttää alueita, joita ei enää ole"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää laitteita, joita en löytänyt kodistasi.\n\n{devices}\n\nNäitä laitteita käyttävät askeleet eivät enää tavoita niitä.\n\n[Muokkaa automaatiota]({edit}) ja valitse korvaavat laitteet, tai poista askeleet, jotka eivät enää ole tarpeen.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää laitteita, joita en löytänyt kodistasi.\n\n{devices}\n\nNäitä laitteita käyttävät askeleet eivät enää tavoita niitä.\n\n[Muokkaa automaatiota]({edit}) ja valitse korvaavat laitteet, tai poista askeleet, jotka eivät enää ole tarpeen.\n\nSpook Kamusi.",
             "title": "{automation} käyttää laitteita, joita ei enää ole"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää yhä entiteettien nimiä, joita en löytänyt kodistasi.\n\n{entities}\n\nNäitä nimiä käyttävät askeleet eivät enää tavoita kohteitaan.\n\n[Muokkaa automaatiota]({edit}) ja valitse se, mikä tuli niiden tilalle, tai poista ne askeleista, jotka käyttävät niitä.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää yhä entiteettien nimiä, joita en löytänyt kodistasi.\n\n{entities}\n\nNäitä nimiä käyttävät askeleet eivät enää tavoita kohteitaan.\n\n[Muokkaa automaatiota]({edit}) ja valitse se, mikä tuli niiden tilalle, tai poista ne askeleista, jotka käyttävät niitä.\n\nSpook Kamusi.",
             "title": "{automation} käyttää asioita, joita ei enää ole"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää kerroksia, joita en löytänyt kodistasi.\n\n{floors}\n\nNämä kerrokset eivät enää kerro askeleelle, mitä laitteita käyttää.\n\n[Muokkaa automaatiota]({edit}) ja valitse tarkoittamasi kerrokset, tai poista vanhat.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää kerroksia, joita en löytänyt kodistasi.\n\n{floors}\n\nNämä kerrokset eivät enää kerro askeleelle, mitä laitteita käyttää.\n\n[Muokkaa automaatiota]({edit}) ja valitse tarkoittamasi kerrokset, tai poista vanhat.\n\nSpook Kamusi.",
             "title": "{automation} käyttää kerroksia, joita ei enää ole"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää tunnisteita, joita en löytänyt kodistasi.\n\n{labels}\n\nNäitä tunnisteita käyttävät askeleet eivät enää löydä asioita niiden avulla.\n\n[Muokkaa automaatiota]({edit}) ja valitse tarkoittamasi tunnisteet, tai poista vanhat.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää tunnisteita, joita en löytänyt kodistasi.\n\n{labels}\n\nNäitä tunnisteita käyttävät askeleet eivät enää löydä asioita niiden avulla.\n\n[Muokkaa automaatiota]({edit}) ja valitse tarkoittamasi tunnisteet, tai poista vanhat.\n\nSpook Kamusi.",
             "title": "{automation} käyttää tunnisteita, joita ei enää ole"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) kutsuu toimintoja, joita en löytänyt Home Assistantista.\n\n{services}\n\nAskel, joka kutsuu jotain näistä toiminnoista, ei voi suorittaa sitä.\n\n[Muokkaa automaatiota]({edit}) ja valitse korvaavat toiminnot, tai palauta integraatio, joka tarjosi ne.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) kutsuu toimintoja, joita en löytänyt Home Assistantista.\n\n{services}\n\nAskel, joka kutsuu jotain näistä toiminnoista, ei voi suorittaa sitä.\n\n[Muokkaa automaatiota]({edit}) ja valitse korvaavat toiminnot, tai palauta integraatio, joka tarjosi ne.\n\nSpook Kamusi.",
             "title": "{automation} kutsuu toimintoja, joita ei enää ole"
         },
         "group_unknown_members": {
@@ -1255,7 +1255,7 @@
                 "step": {
                     "init": {
                         "title": "Ryhmästä {group} puuttuu jäseniä",
-                        "description": "{group} (`{entity_id}`) sisältää jäseniä, joita en löytänyt.\n\n{entities}\n\nPuuttuvat jäsenet eivät voi vaikuttaa ryhmän tilaan.\n\nKäyttöliittymässä tehdyssä ryhmässä voin vaihtaa uudelleennimetyn jäsenen sen uuteen entiteetti-ID:hen. Poistan jäsenen vain, kun Home Assistant on merkinnyt sen poistetuksi. Mikä tahansa muu voi vain puuttua vielä, kuten entiteetti integraatiosta, joka on yhä käynnistymässä, joten tarkista ne itse. Tai käske minun ohittaa ne.\n\nSpook 👻 Kamusi.",
+                        "description": "{group} (`{entity_id}`) sisältää jäseniä, joita en löytänyt.\n\n{entities}\n\nPuuttuvat jäsenet eivät voi vaikuttaa ryhmän tilaan.\n\nKäyttöliittymässä tehdyssä ryhmässä voin vaihtaa uudelleennimetyn jäsenen sen uuteen entiteetti-ID:hen. Poistan jäsenen vain, kun Home Assistant on merkinnyt sen poistetuksi. Mikä tahansa muu voi vain puuttua vielä, kuten entiteetti integraatiosta, joka on yhä käynnistymässä, joten tarkista ne itse. Tai käske minun ohittaa ne.\n\nSpook Kamusi.",
                         "menu_options": {
                             "remove": "Poista poistetut jäsenet",
                             "manage": "Korjaan asian itse",
@@ -1274,47 +1274,47 @@
             }
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) käyttää yhä entiteettien nimiä, joita en löytänyt kodistasi.\n\n{entities}\n\nKortit eivät voi näyttää nykyistä arvoa tai ohjata mitään näillä nimillä.\n\n[Muokkaa kojelautaa]({edit}) ja valitse nykyiset entiteetit, tai poista vanhat korteista, jotka käyttävät niitä.\n\nSpook 👻 Kamusi.",
+            "description": "[{dashboard}]({edit}) käyttää yhä entiteettien nimiä, joita en löytänyt kodistasi.\n\n{entities}\n\nKortit eivät voi näyttää nykyistä arvoa tai ohjata mitään näillä nimillä.\n\n[Muokkaa kojelautaa]({edit}) ja valitse nykyiset entiteetit, tai poista vanhat korteista, jotka käyttävät niitä.\n\nSpook Kamusi.",
             "title": "{dashboard} käyttää asioita, joita ei enää ole"
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name} on asetettu ohittamaan vyöhykkeitä, joita en löytänyt.\n\n{zones}\n\nNäillä nimillä ei ole vaikutusta. Jos vyöhyke nimettiin uudelleen, siellä olevia ihmisiä ei enää ohiteta.\n\nMuokkaa läheisyysasetuksia ja valitse vyöhykkeet, jotka haluat ohittaa, tai poista vanhat nimet.\n\nSpook 👻 Kamusi.",
+            "description": "{name} on asetettu ohittamaan vyöhykkeitä, joita en löytänyt.\n\n{zones}\n\nNäillä nimillä ei ole vaikutusta. Jos vyöhyke nimettiin uudelleen, siellä olevia ihmisiä ei enää ohiteta.\n\nMuokkaa läheisyysasetuksia ja valitse vyöhykkeet, jotka haluat ohittaa, tai poista vanhat nimet.\n\nSpook Kamusi.",
             "title": "{name} ohittaa vyöhykkeitä, joita ei enää ole"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name} seuraa henkilöitä tai laitepaikantimia, joita en löytänyt.\n\n{entities}\n\nLäheisyys ei voi päivittää etäisyyksiä niille.\n\nMuokkaa läheisyysasetuksia ja valitse nykyiset henkilöt tai paikantimet, tai poista vanhat.\n\nSpook 👻 Kamusi.",
+            "description": "{name} seuraa henkilöitä tai laitepaikantimia, joita en löytänyt.\n\n{entities}\n\nLäheisyys ei voi päivittää etäisyyksiä niille.\n\nMuokkaa läheisyysasetuksia ja valitse nykyiset henkilöt tai paikantimet, tai poista vanhat.\n\nSpook Kamusi.",
             "title": "{name} seuraa henkilöitä tai laitteita, joita ei enää ole"
         },
         "proximity_unknown_zone": {
-            "description": "{name} mittaa etäisyyttä vyöhykkeeseen, jota en löytänyt, `{zone}`.\n\nIlman sitä vyöhykettä Läheisyys ei voi kertoa, kuinka kaukana kukaan on.\n\nVyöhyke kiinnitetään, kun määrität Läheisyyden. Poista tämä Läheisyys-määritys ja, jos tarvitset sitä yhä, määritä se uudelleen nykyisellä vyöhykkeellä.\n\nSpook 👻 Kamusi.",
+            "description": "{name} mittaa etäisyyttä vyöhykkeeseen, jota en löytänyt, `{zone}`.\n\nIlman sitä vyöhykettä Läheisyys ei voi kertoa, kuinka kaukana kukaan on.\n\nVyöhyke kiinnitetään, kun määrität Läheisyyden. Poista tämä Läheisyys-määritys ja, jos tarvitset sitä yhä, määritä se uudelleen nykyisellä vyöhykkeellä.\n\nSpook Kamusi.",
             "title": "{zone} ei ole enää olemassa"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) käyttää yhä entiteettien nimiä, joita en löytänyt kodistasi.\n\n{entities}\n\nTilanteen aktivointi ei voi muuttaa näitä entiteettejä.\n\n[Muokkaa tilannetta]({edit}) ja valitse entiteetit, jotka korvasivat ne, tai poista ne tilanteesta.\n\nSpook 👻 Kamusi.",
+            "description": "[{scene}]({edit}) käyttää yhä entiteettien nimiä, joita en löytänyt kodistasi.\n\n{entities}\n\nTilanteen aktivointi ei voi muuttaa näitä entiteettejä.\n\n[Muokkaa tilannetta]({edit}) ja valitse entiteetit, jotka korvasivat ne, tai poista ne tilanteesta.\n\nSpook Kamusi.",
             "title": "{scene} käyttää asioita, joita ei enää ole"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) käyttää alueita, joita en löytänyt kodistasi.\n\n{areas}\n\nNämä alueet eivät enää kerro askeleelle, mitä laitteita käyttää.\n\n[Muokkaa skriptiä]({edit}) ja valitse tarkoittamasi alueet, tai poista vanhat.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) käyttää alueita, joita en löytänyt kodistasi.\n\n{areas}\n\nNämä alueet eivät enää kerro askeleelle, mitä laitteita käyttää.\n\n[Muokkaa skriptiä]({edit}) ja valitse tarkoittamasi alueet, tai poista vanhat.\n\nSpook Kamusi.",
             "title": "{script} käyttää alueita, joita ei enää ole"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) käyttää laitteita, joita en löytänyt kodistasi.\n\n{devices}\n\nNäitä laitteita käyttävät askeleet eivät enää tavoita niitä.\n\n[Muokkaa skriptiä]({edit}) ja valitse korvaavat laitteet, tai poista askeleet, jotka eivät enää ole tarpeen.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) käyttää laitteita, joita en löytänyt kodistasi.\n\n{devices}\n\nNäitä laitteita käyttävät askeleet eivät enää tavoita niitä.\n\n[Muokkaa skriptiä]({edit}) ja valitse korvaavat laitteet, tai poista askeleet, jotka eivät enää ole tarpeen.\n\nSpook Kamusi.",
             "title": "{script} käyttää laitteita, joita ei enää ole"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) käyttää yhä entiteettien nimiä, joita en löytänyt kodistasi.\n\n{entities}\n\nNäitä nimiä käyttävät askeleet eivät enää tavoita kohteitaan.\n\n[Muokkaa skriptiä]({edit}) ja valitse se, mikä tuli niiden tilalle, tai poista ne askeleista, jotka käyttävät niitä.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) käyttää yhä entiteettien nimiä, joita en löytänyt kodistasi.\n\n{entities}\n\nNäitä nimiä käyttävät askeleet eivät enää tavoita kohteitaan.\n\n[Muokkaa skriptiä]({edit}) ja valitse se, mikä tuli niiden tilalle, tai poista ne askeleista, jotka käyttävät niitä.\n\nSpook Kamusi.",
             "title": "{script} käyttää asioita, joita ei enää ole"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) käyttää kerroksia, joita en löytänyt kodistasi.\n\n{floors}\n\nNämä kerrokset eivät enää kerro askeleelle, mitä laitteita käyttää.\n\n[Muokkaa skriptiä]({edit}) ja valitse tarkoittamasi kerrokset, tai poista vanhat.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) käyttää kerroksia, joita en löytänyt kodistasi.\n\n{floors}\n\nNämä kerrokset eivät enää kerro askeleelle, mitä laitteita käyttää.\n\n[Muokkaa skriptiä]({edit}) ja valitse tarkoittamasi kerrokset, tai poista vanhat.\n\nSpook Kamusi.",
             "title": "{script} käyttää kerroksia, joita ei enää ole"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) käyttää tunnisteita, joita en löytänyt kodistasi.\n\n{labels}\n\nNäitä tunnisteita käyttävät askeleet eivät enää löydä asioita niiden avulla.\n\n[Muokkaa skriptiä]({edit}) ja valitse tarkoittamasi tunnisteet, tai poista vanhat.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) käyttää tunnisteita, joita en löytänyt kodistasi.\n\n{labels}\n\nNäitä tunnisteita käyttävät askeleet eivät enää löydä asioita niiden avulla.\n\n[Muokkaa skriptiä]({edit}) ja valitse tarkoittamasi tunnisteet, tai poista vanhat.\n\nSpook Kamusi.",
             "title": "{script} käyttää tunnisteita, joita ei enää ole"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) kutsuu toimintoja, joita en löytänyt Home Assistantista.\n\n{services}\n\nAskel, joka kutsuu jotain näistä toiminnoista, ei voi suorittaa sitä.\n\n[Muokkaa skriptiä]({edit}) ja valitse korvaavat toiminnot, tai palauta integraatio, joka tarjosi ne.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) kutsuu toimintoja, joita en löytänyt Home Assistantista.\n\n{services}\n\nAskel, joka kutsuu jotain näistä toiminnoista, ei voi suorittaa sitä.\n\n[Muokkaa skriptiä]({edit}) ja valitse korvaavat toiminnot, tai palauta integraatio, joka tarjosi ne.\n\nSpook Kamusi.",
             "title": "{script} kutsuu toimintoja, joita ei enää ole"
         },
         "user_issue": {
@@ -1334,17 +1334,17 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Uudelleenkäynnistys vaaditaan",
-                        "description": "Jotta Spook👻 pystyy suorittamaan käyttöönoton loppuun, tulee Home Assistant käynnistää uudelleen.\n\nValitse lähetä, jotta Home Assistant käynnistyy uudelleen nyt.\n\nSpook 👻 Kamusi."
+                        "description": "Jotta Spook pystyy suorittamaan käyttöönoton loppuun, tulee Home Assistant käynnistää uudelleen.\n\nValitse lähetä, jotta Home Assistant käynnistyy uudelleen nyt.\n\nSpook Kamusi."
                     }
                 }
             }
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää ehtoja, joita en löytänyt.\n\n{conditions}\n\nHome Assistant ei voi ladata tätä automaatiota, kun ehtotyyppi puuttuu.\n\n[Muokkaa automaatiota]({edit}) ja valitse toinen ehto, tai palauta integraatio, joka tarjosi sen.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää ehtoja, joita en löytänyt.\n\n{conditions}\n\nHome Assistant ei voi ladata tätä automaatiota, kun ehtotyyppi puuttuu.\n\n[Muokkaa automaatiota]({edit}) ja valitse toinen ehto, tai palauta integraatio, joka tarjosi sen.\n\nSpook Kamusi.",
             "title": "{automation} käyttää ehtoja, joita en löytänyt"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää laukaisimia, joita en löytänyt.\n\n{triggers}\n\nHome Assistant ei voi ladata tätä automaatiota, kun laukaisintyyppi puuttuu.\n\n[Muokkaa automaatiota]({edit}) ja valitse toinen laukaisin, tai palauta integraatio, joka tarjosi sen.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää laukaisimia, joita en löytänyt.\n\n{triggers}\n\nHome Assistant ei voi ladata tätä automaatiota, kun laukaisintyyppi puuttuu.\n\n[Muokkaa automaatiota]({edit}) ja valitse toinen laukaisin, tai palauta integraatio, joka tarjosi sen.\n\nSpook Kamusi.",
             "title": "{automation} käyttää laukaisimia, joita en löytänyt"
         },
         "empty_areas": {
@@ -1353,7 +1353,7 @@
                 "step": {
                     "init": {
                         "title": "Tyhjä alue: {area}",
-                        "description": "Alueella {area} ei ole laitteita eikä entiteettejä, eikä mikään mainitse sitä.\n\nPoista se, tai pidä se, niin Spook lakkaa huomauttamasta siitä.\n\nSpook 👻 Kamusi.",
+                        "description": "Alueella {area} ei ole laitteita eikä entiteettejä, eikä mikään mainitse sitä.\n\nPoista se, tai pidä se, niin Spook lakkaa huomauttamasta siitä.\n\nSpook Kamusi.",
                         "menu_options": {
                             "remove": "Poista tämä tyhjä alue",
                             "ignore": "Säilytä se, lopeta asiasta ilmoittelu",
@@ -1374,7 +1374,7 @@
                 "step": {
                     "init": {
                         "title": "Tyhjä kerros: {floor}",
-                        "description": "Kerroksessa {floor} ei ole alueita, eikä mikään mainitse sitä.\n\nPoista se, tai pidä se, niin Spook lakkaa huomauttamasta siitä.\n\nSpook 👻 Kamusi.",
+                        "description": "Kerroksessa {floor} ei ole alueita, eikä mikään mainitse sitä.\n\nPoista se, tai pidä se, niin Spook lakkaa huomauttamasta siitä.\n\nSpook Kamusi.",
                         "menu_options": {
                             "remove": "Poista tämä tyhjä kerros",
                             "ignore": "Säilytä se, lopeta asiasta ilmoittelu",
@@ -1395,7 +1395,7 @@
                 "step": {
                     "init": {
                         "title": "Energiakojelautasi käyttää entiteettejä, joita en löytänyt",
-                        "description": "Energiakojelautasi käyttää entiteettejä, joita en löytänyt.\n\n{entities}\n\nKojelauta ei saa niiltä uusia lukemia. Jos anturi nimettiin uudelleen, valitse se uudelleen [energia-asetuksissa](/config/energy), jotta sen historia säilyy kojelaudalla.\n\nVoin poistaa poistetuiksi merkityt merkinnät. Mittarin poistaminen vie sen lähteen tai laitteen pois kojelaudalta historioineen. Hinnan tai kustannuksen poistaminen vain tyhjentää sen asetuksen. Tilastot pysyvät tallessa. Tarkista muut merkinnät itse, tai käske minun ohittaa ne.\n\nSpook 👻 Kamusi.",
+                        "description": "Energiakojelautasi käyttää entiteettejä, joita en löytänyt.\n\n{entities}\n\nKojelauta ei saa niiltä uusia lukemia. Jos anturi nimettiin uudelleen, valitse se uudelleen [energia-asetuksissa](/config/energy), jotta sen historia säilyy kojelaudalla.\n\nVoin poistaa poistetuiksi merkityt merkinnät. Mittarin poistaminen vie sen lähteen tai laitteen pois kojelaudalta historioineen. Hinnan tai kustannuksen poistaminen vain tyhjentää sen asetuksen. Tilastot pysyvät tallessa. Tarkista muut merkinnät itse, tai käske minun ohittaa ne.\n\nSpook Kamusi.",
                         "menu_options": {
                             "remove": "Poista poistetut energiakonfiguraatiosta",
                             "manage": "Hoidan asian itse",
@@ -1412,11 +1412,11 @@
             }
         },
         "lovelace_missing_resources": {
-            "description": "Nämä kojelaudan resurssit osoittavat tiedostoihin, joita en löytänyt.\n\n{resources}\n\nKortti, joka tarvitsee jotain niistä, ei lataudu. Tavallisesti mukautettu kortti poistettiin, ja sen resurssi jäi jälkeen.\n\nAvaa [Resurssit-sivu](/config/lovelace/resources) ja korjaa tai poista nämä resurssit. Se löytyy Kojelaudat-sivulta oikeasta yläkulmasta kolmen pisteen takaa.\n\nSpook 👻 Kamusi.",
+            "description": "Nämä kojelaudan resurssit osoittavat tiedostoihin, joita en löytänyt.\n\n{resources}\n\nKortti, joka tarvitsee jotain niistä, ei lataudu. Tavallisesti mukautettu kortti poistettiin, ja sen resurssi jäi jälkeen.\n\nAvaa [Resurssit-sivu](/config/lovelace/resources) ja korjaa tai poista nämä resurssit. Se löytyy Kojelaudat-sivulta oikeasta yläkulmasta kolmen pisteen takaa.\n\nSpook Kamusi.",
             "title": "Kojelaudan resurssit osoittavat tiedostoihin, joita ei enää ole"
         },
         "lovelace_unknown_area_references": {
-            "description": "{dashboard} käyttää alueita, joita en löytänyt kodistasi.\n\n{areas}\n\nNäitä alueita käyttävät kortit eivät löydä niiden laitteita.\n\n[Muokkaa kojelautaa]({edit}) ja valitse tarkoittamasi alueet, tai poista vanhat.\n\nSpook 👻 Kamusi.",
+            "description": "{dashboard} käyttää alueita, joita en löytänyt kodistasi.\n\n{areas}\n\nNäitä alueita käyttävät kortit eivät löydä niiden laitteita.\n\n[Muokkaa kojelautaa]({edit}) ja valitse tarkoittamasi alueet, tai poista vanhat.\n\nSpook Kamusi.",
             "title": "{dashboard} käyttää alueita, joita ei enää ole"
         },
         "min_max_unknown_sources": {
@@ -1425,7 +1425,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} käyttää antureita, joita en löytänyt",
-                        "description": "{helper} (`{entity_id}`) yhdistää lukemia antureista, joita en löytänyt.\n\n{sources}\n\nNämä anturit eivät tuo tulokseen lukemia.\n\nValitse korvaavat anturit apurin asetuksissa, anna minun poistaa poistetuiksi merkityt, tai käske minun ohittaa ne.\n\nSpook 👻 Kamusi.",
+                        "description": "{helper} (`{entity_id}`) yhdistää lukemia antureista, joita en löytänyt.\n\n{sources}\n\nNämä anturit eivät tuo tulokseen lukemia.\n\nValitse korvaavat anturit apurin asetuksissa, anna minun poistaa poistetuiksi merkityt, tai käske minun ohittaa ne.\n\nSpook Kamusi.",
                         "menu_options": {
                             "remove": "Poista poistetut jäsenet",
                             "manage": "Korjaan asian itse",
@@ -1447,7 +1447,7 @@
                 "step": {
                     "init": {
                         "title": "Pitkän aikavälin tilastoja ilman entiteettiä",
-                        "description": "Home Assistant säilyttää näille pitkän aikavälin tilastoja, eikä niihin enää kuulu yhtään entiteettiä.\n\n{statistics}\n\nTavallisesti anturi poistettiin ja sen historia jäi. Ne vievät tilaa tietokannastasi ja näkyvät valintoina kaavioissa ja energiakojelaudalla.\n\nVoin tyhjentää ne. Se heittää historian pois lopullisesti, joten katson ensin uudelleen ja jätän rauhaan kaiken, mikä on sillä välin palannut.\n\nSpook 👻 Kamusi.",
+                        "description": "Home Assistant säilyttää näille pitkän aikavälin tilastoja, eikä niihin enää kuulu yhtään entiteettiä.\n\n{statistics}\n\nTavallisesti anturi poistettiin ja sen historia jäi. Ne vievät tilaa tietokannastasi ja näkyvät valintoina kaavioissa ja energiakojelaudalla.\n\nVoin tyhjentää ne. Se heittää historian pois lopullisesti, joten katson ensin uudelleen ja jätän rauhaan kaiken, mikä on sillä välin palannut.\n\nSpook Kamusi.",
                         "menu_options": {
                             "remove": "Tyhjennä nämä tilastot",
                             "manage": "Hoidan asian itse",
@@ -1470,7 +1470,7 @@
                 "step": {
                     "init": {
                         "title": "{person} käyttää paikantimia, joita en löytänyt",
-                        "description": "{person} käyttää laitepaikantimia, joita en löytänyt.\n\n{device_trackers}\n\nNämä paikantimet eivät voi päivittää tämän henkilön sijaintia.\n\nPäivitä paikantimet itse, anna minun poistaa poistetuiksi merkityt, tai käske minun ohittaa ne.\n\nSpook 👻 Kamusi.",
+                        "description": "{person} käyttää laitepaikantimia, joita en löytänyt.\n\n{device_trackers}\n\nNämä paikantimet eivät voi päivittää tämän henkilön sijaintia.\n\nPäivitä paikantimet itse, anna minun poistaa poistetuiksi merkityt, tai käske minun ohittaa ne.\n\nSpook Kamusi.",
                         "menu_options": {
                             "remove": "Poista poistetut laitepaikantimet",
                             "ignore": "Pidä ne, lopeta asiasta ilmoittelu",
@@ -1487,24 +1487,24 @@
             }
         },
         "script_unknown_condition_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) käyttää ehtoja, joita en löytänyt.\n\n{conditions}\n\nHome Assistant ei voi ladata tätä skriptiä, kun ehtotyyppi puuttuu.\n\n[Muokkaa skriptiä]({edit}) ja valitse toinen ehto, tai palauta integraatio, joka tarjosi sen.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) käyttää ehtoja, joita en löytänyt.\n\n{conditions}\n\nHome Assistant ei voi ladata tätä skriptiä, kun ehtotyyppi puuttuu.\n\n[Muokkaa skriptiä]({edit}) ja valitse toinen ehto, tai palauta integraatio, joka tarjosi sen.\n\nSpook Kamusi.",
             "title": "{script} käyttää ehtoja, joita en löytänyt"
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) käyttää laukaisimia, joita en löytänyt.\n\n{triggers}\n\nHome Assistant ei voi ladata tätä skriptiä, kun laukaisintyyppi puuttuu.\n\n[Muokkaa skriptiä]({edit}) ja valitse toinen laukaisin, tai palauta integraatio, joka tarjosi sen.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) käyttää laukaisimia, joita en löytänyt.\n\n{triggers}\n\nHome Assistant ei voi ladata tätä skriptiä, kun laukaisintyyppi puuttuu.\n\n[Muokkaa skriptiä]({edit}) ja valitse toinen laukaisin, tai palauta integraatio, joka tarjosi sen.\n\nSpook Kamusi.",
             "title": "{script} käyttää laukaisimia, joita en löytänyt"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) käyttää yhä entiteettien nimiä, joita en löytänyt kodistasi.\n\n{entities}\n\nMallipohja ei voi lukea näistä entiteeteistä nykyistä arvoa.\n\nMuokkaa mallipohja-apuria ja käytä nykyisiä entiteetti-ID:itä, tai poista vanhat.\n\nSpook 👻 Kamusi.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) käyttää yhä entiteettien nimiä, joita en löytänyt kodistasi.\n\n{entities}\n\nMallipohja ei voi lukea näistä entiteeteistä nykyistä arvoa.\n\nMuokkaa mallipohja-apuria ja käytä nykyisiä entiteetti-ID:itä, tai poista vanhat.\n\nSpook Kamusi.",
             "title": "{helper} käyttää asioita, joita ei enää ole"
         },
         "unknown_customized_entities": {
-            "description": "`customize:`-asetuksesi nimeävät entiteettejä, joita en löytänyt.\n\n{entities}\n\nNimet, kuvakkeet ja muut tässä valitsemasi asetukset eivät enää koske mitään.\n\nMuokkaa `customize:`-osiota määrityksissäsi. Siirrä asetukset nykyisille entiteettien ID:ille tai poista merkinnät, joita et enää tarvitse.\n\nSpook 👻 Kamusi.",
+            "description": "`customize:`-asetuksesi nimeävät entiteettejä, joita en löytänyt.\n\n{entities}\n\nNimet, kuvakkeet ja muut tässä valitsemasi asetukset eivät enää koske mitään.\n\nMuokkaa `customize:`-osiota määrityksissäsi. Siirrä asetukset nykyisille entiteettien ID:ille tai poista merkinnät, joita et enää tarvitse.\n\nSpook Kamusi.",
             "title": "Mukautuksesi nimeävät entiteettejä, joita ei enää ole"
         },
         "unknown_engines": {
             "title": "{pipeline} käyttää puhemoottoreita, joita ei enää ole",
-            "description": "{pipeline} nojaa puhemoottoreihin, joita en löytänyt.\n\n{engines}\n\nPuhepyyntö pysähtyy, kun se tulee vaiheeseen, joka tarvitsee jotakin näistä moottoreista.\n\nAvaa tämä avustaja kohdassa [Puheavustajat](/config/voice-assistants/assistants) ja valitse korvaaja jokaiselle puuttuvalle moottorille.\n\nSpook 👻 Kamusi."
+            "description": "{pipeline} nojaa puhemoottoreihin, joita en löytänyt.\n\n{engines}\n\nPuhepyyntö pysähtyy, kun se tulee vaiheeseen, joka tarvitsee jotakin näistä moottoreista.\n\nAvaa tämä avustaja kohdassa [Puheavustajat](/config/voice-assistants/assistants) ja valitse korvaaja jokaiselle puuttuvalle moottorille.\n\nSpook Kamusi."
         },
         "unknown_helper_source_references": {
             "title": "{helper} käyttää lähteitä, joita en löytänyt",
@@ -1512,7 +1512,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} käyttää lähteitä, joita en löytänyt",
-                        "description": "{helper} (`{domain}`, `{entity_id}`) käyttää lähteitä, joita en löytänyt.\n\n{sources}\n\nApuri ei saa päivityksiä näistä lähteistä. {usage}\n\nTarkista lähdeasetukset itse, tai käske minun ohittaa tämä apuri. Jos jokainen puuttuva lähde on merkitty poistetuksi, voin poistaa koko apurin.\n\nSpook 👻 Kamusi.",
+                        "description": "{helper} (`{domain}`, `{entity_id}`) käyttää lähteitä, joita en löytänyt.\n\n{sources}\n\nApuri ei saa päivityksiä näistä lähteistä. {usage}\n\nTarkista lähdeasetukset itse, tai käske minun ohittaa tämä apuri. Jos jokainen puuttuva lähde on merkitty poistetuksi, voin poistaa koko apurin.\n\nSpook Kamusi.",
                         "menu_options": {
                             "remove": "Poista tämä apuri",
                             "manage": "Korjaan asian itse",
@@ -1533,7 +1533,7 @@
                 "step": {
                     "init": {
                         "title": "Käyttämätön piirustus: {blueprint}",
-                        "description": "Piirustusta {blueprint} ei käytä yksikään {domain}.\n\nPoista se, tai säilytä se ja Spook lopettaa asiasta ilmoittelun.\n\nSpook 👻 Kamusi.",
+                        "description": "Piirustusta {blueprint} ei käytä yksikään {domain}.\n\nPoista se, tai säilytä se ja Spook lopettaa asiasta ilmoittelun.\n\nSpook Kamusi.",
                         "menu_options": {
                             "remove": "Poista käyttämätön piirustus",
                             "ignore": "Säilytä se, lopeta asiasta ilmoittelu",
@@ -1553,7 +1553,7 @@
                 "step": {
                     "init": {
                         "title": "Käyttämätön tunniste: {label}",
-                        "description": "Tunnistetta {label} ei ole lisätty yhdellekään entiteetille, laitteelle tai alueelle, eikä mikään mainitse sitä.\n\nPoista se, tai säilytä se, niin Spook lopettaa asiasta ilmoittelun.\n\nSpook 👻 Kamusi.",
+                        "description": "Tunnistetta {label} ei ole lisätty yhdellekään entiteetille, laitteelle tai alueelle, eikä mikään mainitse sitä.\n\nPoista se, tai säilytä se, niin Spook lopettaa asiasta ilmoittelun.\n\nSpook Kamusi.",
                         "menu_options": {
                             "remove": "Poista käyttämätön tunniste",
                             "ignore": "Pidä se, lopeta asiasta ilmoittelu",
@@ -1569,19 +1569,19 @@
             }
         },
         "alert_unknown_entity_references": {
-            "description": "{alert} (`{entity_id}`) valvoo entiteettiä, jota en löytänyt.\n\n{entities}\n\nHälytys pysyy hiljaa silloinkin, kun odottaisit sen laukeavan.\n\nOsoita hälytys konfiguraatiosi `alert:`-osiossa siihen entiteettiin, jota haluat sen valvovan.\n\nSpook 👻 Kamusi.",
+            "description": "{alert} (`{entity_id}`) valvoo entiteettiä, jota en löytänyt.\n\n{entities}\n\nHälytys pysyy hiljaa silloinkin, kun odottaisit sen laukeavan.\n\nOsoita hälytys konfiguraatiosi `alert:`-osiossa siihen entiteettiin, jota haluat sen valvovan.\n\nSpook Kamusi.",
             "title": "{alert} valvoo entiteettiä, jota ei enää ole"
         },
         "alert_unknown_notifiers": {
-            "description": "{alert} (`{entity_id}`) lähettää ilmoituksia toimintojen kautta, joita en löytänyt.\n\n{notifiers}\n\nHälytys laukeaa edelleen, mutta nämä ilmoitukset eivät koskaan mene perille.\n\nValitse hälytyksen `notifiers:`-luettelossa korvaavat ilmoitustoiminnot tai poista vanhat.\n\nSpook 👻 Kamusi.",
+            "description": "{alert} (`{entity_id}`) lähettää ilmoituksia toimintojen kautta, joita en löytänyt.\n\n{notifiers}\n\nHälytys laukeaa edelleen, mutta nämä ilmoitukset eivät koskaan mene perille.\n\nValitse hälytyksen `notifiers:`-luettelossa korvaavat ilmoitustoiminnot tai poista vanhat.\n\nSpook Kamusi.",
             "title": "{alert} lähettää ilmoituksia toimintojen kautta, joita ei enää ole"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) kutsuu toimintoja, joita en löytänyt Home Assistantista.\n\n{services}\n\nMallipohja ei voi suorittaa näitä toimintoja.\n\nMuokkaa mallipohja-apuria ja valitse korvaavat toiminnot, tai palauta integraatio, joka tarjosi ne.\n\nSpook 👻 Kamusi.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) kutsuu toimintoja, joita en löytänyt Home Assistantista.\n\n{services}\n\nMallipohja ei voi suorittaa näitä toimintoja.\n\nMuokkaa mallipohja-apuria ja valitse korvaavat toiminnot, tai palauta integraatio, joka tarjosi ne.\n\nSpook Kamusi.",
             "title": "{helper} kutsuu toimintoja, joita ei enää ole"
         },
         "notify_unknown_group_members": {
-            "description": "Ilmoitusryhmä `{group}` lähettää viestejä toimintojen kautta, joita en löytänyt.\n\n{members}\n\nMuut jäsenet saavat yhä ilmoituksensa. Nämä vastaanottajat eivät saa mitään.\n\nKäytä ryhmän `services:`-luettelossa nykyisiä ilmoitustoimintoja tai poista vanhat.\n\nSpook 👻 Kamusi.",
+            "description": "Ilmoitusryhmä `{group}` lähettää viestejä toimintojen kautta, joita en löytänyt.\n\n{members}\n\nMuut jäsenet saavat yhä ilmoituksensa. Nämä vastaanottajat eivät saa mitään.\n\nKäytä ryhmän `services:`-luettelossa nykyisiä ilmoitustoimintoja tai poista vanhat.\n\nSpook Kamusi.",
             "title": "{group} lähettää ilmoituksia toimintojen kautta, joita ei enää ole"
         },
         "lovelace_duplicate_resources": {
@@ -1590,7 +1590,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} on kojelaudan resurssina useammin kuin kerran",
-                        "description": "Tämä kojelaudan resurssi on luettelossa useammin kuin kerran. Kertoja luettelossa: {count}\n\n{resources}\n\nSelain lataa jokaisen kopion. Kortti rekisteröi itsensä ensimmäisellä, ja seuraava epäonnistuu, mikä näyttää rikkinäiseltä kortilta. Tavallisesti uuden version resurssi lisättiin vanhan viereen.\n\nVoin poistaa ylimääräiset kopiot ja pitää viimeksi lisätyn.\n\nSpook 👻 Kamusi.",
+                        "description": "Tämä kojelaudan resurssi on luettelossa useammin kuin kerran. Kertoja luettelossa: {count}\n\n{resources}\n\nSelain lataa jokaisen kopion. Kortti rekisteröi itsensä ensimmäisellä, ja seuraava epäonnistuu, mikä näyttää rikkinäiseltä kortilta. Tavallisesti uuden version resurssi lisättiin vanhan viereen.\n\nVoin poistaa ylimääräiset kopiot ja pitää viimeksi lisätyn.\n\nSpook Kamusi.",
                         "menu_options": {
                             "remove": "Siivoa ylimääräiset kopiot ja jätä tuorein",
                             "ignore": "Anna niiden olla, äläkä puhu tästä enää",
@@ -1607,19 +1607,19 @@
         },
         "lovelace_missing_resources_yaml": {
             "title": "Kojelaudan resurssit osoittavat tiedostoihin, joita ei enää ole",
-            "description": "Nämä kojelaudan resurssit osoittavat tiedostoihin, joita en löytänyt.\n\n{resources}\n\nKortti, joka tarvitsee jotain niistä, ei lataudu. Tavallisesti mukautettu kortti poistettiin, ja sen resurssi jäi jälkeen.\n\nNämä resurssit ovat YAML-konfiguraatiossasi. Korjaa tai poista ne kojelautakonfiguraatiosi `resources:`-osiossa.\n\nSpook 👻 Kamusi."
+            "description": "Nämä kojelaudan resurssit osoittavat tiedostoihin, joita en löytänyt.\n\n{resources}\n\nKortti, joka tarvitsee jotain niistä, ei lataudu. Tavallisesti mukautettu kortti poistettiin, ja sen resurssi jäi jälkeen.\n\nNämä resurssit ovat YAML-konfiguraatiossasi. Korjaa tai poista ne kojelautakonfiguraatiosi `resources:`-osiossa.\n\nSpook Kamusi."
         },
         "lovelace_unknown_service_references": {
             "title": "{dashboard} kutsuu toimintoja, joita ei enää ole",
-            "description": "[{dashboard}]({edit}) kutsuu toimintoja, joita en löytänyt Home Assistantista.\n\n{services}\n\nPainike, joka kutsuu jotain näistä toiminnoista, ei tee mitään, kun valitset sen.\n\n[Muokkaa kojelautaa]({edit}) ja valitse korvaavat toiminnot, tai palauta integraatio, joka tarjosi ne.\n\nSpook 👻 Kamusi."
+            "description": "[{dashboard}]({edit}) kutsuu toimintoja, joita en löytänyt Home Assistantista.\n\n{services}\n\nPainike, joka kutsuu jotain näistä toiminnoista, ei tee mitään, kun valitset sen.\n\n[Muokkaa kojelautaa]({edit}) ja valitse korvaavat toiminnot, tai palauta integraatio, joka tarjosi ne.\n\nSpook Kamusi."
         },
         "homekit_unknown_entity_references": {
             "title": "{bridge} mainitsee entiteettejä, joita ei enää ole",
-            "description": "{bridge} käyttää suodatinta, jossa on entiteettien nimiä, joita en löytänyt.\n\n{entities}\n\nVanhalla nimellään mukaan otettu entiteetti katoaa Koti-sovelluksesta. Vanhalla nimellään piilotettu entiteetti voi tulla taas näkyviin. Lisävarusteeseen linkitetty anturi, kuten sen akku tai ovikello, vie mennessään sen osan lisävarusteesta.\n\nAvaa [HomeKit Bridge](/config/integrations/integration/homekit), valitse tämän sillan kohdalla **Määritä** ja valitse entiteetit uudelleen. HomeKit linkittää anturit lisävarusteeseen itse, eikä **Määritä** näytä näitä linkkejä: anna anturille sen vanha entiteetti-ID takaisin, tai poista tämä silta ja lisää se uudelleen.\n\nSpook 👻 Kamusi."
+            "description": "{bridge} käyttää suodatinta, jossa on entiteettien nimiä, joita en löytänyt.\n\n{entities}\n\nVanhalla nimellään mukaan otettu entiteetti katoaa Koti-sovelluksesta. Vanhalla nimellään piilotettu entiteetti voi tulla taas näkyviin. Lisävarusteeseen linkitetty anturi, kuten sen akku tai ovikello, vie mennessään sen osan lisävarusteesta.\n\nAvaa [HomeKit Bridge](/config/integrations/integration/homekit), valitse tämän sillan kohdalla **Määritä** ja valitse entiteetit uudelleen. HomeKit linkittää anturit lisävarusteeseen itse, eikä **Määritä** näytä näitä linkkejä: anna anturille sen vanha entiteetti-ID takaisin, tai poista tämä silta ja lisää se uudelleen.\n\nSpook Kamusi."
         },
         "homekit_unknown_entity_references_yaml": {
             "title": "{bridge} mainitsee entiteettejä, joita ei enää ole",
-            "description": "{bridge} käyttää suodatinta, jossa on entiteettien nimiä, joita en löytänyt.\n\n{entities}\n\nVanhalla nimellään mukaan otettu entiteetti katoaa Koti-sovelluksesta. Vanhalla nimellään piilotettu entiteetti voi tulla taas näkyviin. Lisävarusteeseen linkitetty anturi, kuten sen akku tai ovikello, vie mennessään sen osan lisävarusteesta.\n\nMuokkaa tämän sillan `filter`-kohtaa `homekit:`-osiossa YAML-konfiguraatiossasi. Korvaa vanhat nimet tai poista ne. Linkitetty anturi on sen lisävarusteen `entity_config`-kohdassa, johon se on linkitetty.\n\nSpook 👻 Kamusi."
+            "description": "{bridge} käyttää suodatinta, jossa on entiteettien nimiä, joita en löytänyt.\n\n{entities}\n\nVanhalla nimellään mukaan otettu entiteetti katoaa Koti-sovelluksesta. Vanhalla nimellään piilotettu entiteetti voi tulla taas näkyviin. Lisävarusteeseen linkitetty anturi, kuten sen akku tai ovikello, vie mennessään sen osan lisävarusteesta.\n\nMuokkaa tämän sillan `filter`-kohtaa `homekit:`-osiossa YAML-konfiguraatiossasi. Korvaa vanhat nimet tai poista ne. Linkitetty anturi on sen lisävarusteen `entity_config`-kohdassa, johon se on linkitetty.\n\nSpook Kamusi."
         },
         "unknown_area_sensors_temperature": {
             "title": "Alueelta {area} puuttuu lämpötilasensori",
@@ -1627,7 +1627,7 @@
                 "step": {
                     "init": {
                         "title": "Alueelta {area} puuttuu lämpötilasensori",
-                        "description": "Alue {area} käyttää lämpötilasensoria, jota en löytänyt.\n\n{entities}\n\nAssist ja aluekortit eivät saa siitä lämpötilalukemaa.\n\nValitse korvaava sensori alueen asetuksista, tai käske minun ohittaa tämä. Voin tyhjentää asetuksen, jos sen sensori on merkitty poistetuksi.\n\nSpook 👻 Kamusi.",
+                        "description": "Alue {area} käyttää lämpötilasensoria, jota en löytänyt.\n\n{entities}\n\nAssist ja aluekortit eivät saa siitä lämpötilalukemaa.\n\nValitse korvaava sensori alueen asetuksista, tai käske minun ohittaa tämä. Voin tyhjentää asetuksen, jos sen sensori on merkitty poistetuksi.\n\nSpook Kamusi.",
                         "menu_options": {
                             "remove": "Tyhjennä asetus",
                             "manage": "Korjaan asian itse",
@@ -1648,7 +1648,7 @@
                 "step": {
                     "init": {
                         "title": "Alueelta {area} puuttuu kosteussensori",
-                        "description": "{area} käyttää kosteusanturia, jota en löytänyt.\n\n{entities}\n\nAssist ja aluekortit eivät saa siltä kosteuslukemaa.\n\nValitse korvaava anturi alueen asetuksissa, tai käske minun ohittaa tämä. Voin tyhjentää asetuksen, jos sen anturi on merkitty poistetuksi.\n\nSpook 👻 Kamusi.",
+                        "description": "{area} käyttää kosteusanturia, jota en löytänyt.\n\n{entities}\n\nAssist ja aluekortit eivät saa siltä kosteuslukemaa.\n\nValitse korvaava anturi alueen asetuksissa, tai käske minun ohittaa tämä. Voin tyhjentää asetuksen, jos sen anturi on merkitty poistetuksi.\n\nSpook Kamusi.",
                         "menu_options": {
                             "remove": "Tyhjennä asetus",
                             "manage": "Korjaan asian itse",
@@ -1669,7 +1669,7 @@
                 "step": {
                     "init": {
                         "title": "Alueelta {area} puuttuu lämpötila- ja kosteusantureita",
-                        "description": "{area} käyttää lämpötila- ja kosteusantureita, joita en löytänyt.\n\n{entities}\n\nAssist ja aluekortit eivät saa niiltä näitä lukemia.\n\nValitse korvaavat anturit alueen asetuksissa, tai käske minun ohittaa tämä. Voin tyhjentää asetuksen, jos sen anturi on merkitty poistetuksi.\n\nSpook 👻 Kamusi.",
+                        "description": "{area} käyttää lämpötila- ja kosteusantureita, joita en löytänyt.\n\n{entities}\n\nAssist ja aluekortit eivät saa niiltä näitä lukemia.\n\nValitse korvaavat anturit alueen asetuksissa, tai käske minun ohittaa tämä. Voin tyhjentää asetuksen, jos sen anturi on merkitty poistetuksi.\n\nSpook Kamusi.",
                         "menu_options": {
                             "remove": "Tyhjennä poistettujen antureiden asetukset",
                             "manage": "Korjaan asian itse",
@@ -1685,131 +1685,131 @@
             }
         },
         "automation_unknown_attribute_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) lukee attribuutteja, joita en löytänyt.\n\n{attributes}\n\nJonkin näistä attribuuteista tarkistava ehto voi ohittaa muutoksen. Sitä lukeva mallipohja ei saa arvoa.\n\n[Muokkaa automaatiota]({edit}) ja käytä attribuuttia, joka entiteetillä on.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) lukee attribuutteja, joita en löytänyt.\n\n{attributes}\n\nJonkin näistä attribuuteista tarkistava ehto voi ohittaa muutoksen. Sitä lukeva mallipohja ei saa arvoa.\n\n[Muokkaa automaatiota]({edit}) ja käytä attribuuttia, joka entiteetillä on.\n\nSpook Kamusi.",
             "title": "{automation} lukee attribuutteja, joita en löytänyt"
         },
         "automation_unknown_state_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) tarkistaa tiloja, joita en ole nähnyt.\n\n{states}\n\nJotain näistä tiloista odottava laukaisin ei ehkä koskaan laukea. Sitä etsivä ehto ei ehkä koskaan toteudu.\n\n[Muokkaa automaatiota]({edit}) ja vertaa kirjoitusasua entiteetin todelliseen tilaan. `On` ja `on` ovat eri asioita.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) tarkistaa tiloja, joita en ole nähnyt.\n\n{states}\n\nJotain näistä tiloista odottava laukaisin ei ehkä koskaan laukea. Sitä etsivä ehto ei ehkä koskaan toteudu.\n\n[Muokkaa automaatiota]({edit}) ja vertaa kirjoitusasua entiteetin todelliseen tilaan. `On` ja `on` ovat eri asioita.\n\nSpook Kamusi.",
             "title": "{automation} tarkistaa tiloja, joita en ole nähnyt"
         },
         "automation_unknown_trigger_id_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) tarkistaa ID:itä, joita en löytänyt yhdestäkään sen laukaisimesta.\n\n{trigger_ids}\n\nMillään sen laukaisimella ei ole näitä ID:itä, joten jotain niistä odottava ehto ei voi täsmätä.\n\n[Muokkaa automaatiota]({edit}) ja käytä olemassa olevan laukaisimen ID:tä, tai anna tarkoitetulle laukaisimelle vastaava ID.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) tarkistaa ID:itä, joita en löytänyt yhdestäkään sen laukaisimesta.\n\n{trigger_ids}\n\nMillään sen laukaisimella ei ole näitä ID:itä, joten jotain niistä odottava ehto ei voi täsmätä.\n\n[Muokkaa automaatiota]({edit}) ja käytä olemassa olevan laukaisimen ID:tä, tai anna tarkoitetulle laukaisimelle vastaava ID.\n\nSpook Kamusi.",
             "title": "{automation} tarkistaa laukaisin-ID:itä, joita se ei koskaan lähetä"
         },
         "lovelace_unknown_attribute_references": {
-            "description": "[{dashboard}]({edit}) lukee attribuutteja, joita en löytänyt.\n\n{attributes}\n\nKortit eivät saa näistä attribuuteista arvoa. Näkyvyystarkistukset, jotka tarvitsevat näitä arvoja, eivät voi täsmätä.\n\n[Muokkaa kojelautaa]({edit}) ja käytä attribuuttia, joka entiteetillä on.\n\nSpook 👻 Kamusi.",
+            "description": "[{dashboard}]({edit}) lukee attribuutteja, joita en löytänyt.\n\n{attributes}\n\nKortit eivät saa näistä attribuuteista arvoa. Näkyvyystarkistukset, jotka tarvitsevat näitä arvoja, eivät voi täsmätä.\n\n[Muokkaa kojelautaa]({edit}) ja käytä attribuuttia, joka entiteetillä on.\n\nSpook Kamusi.",
             "title": "{dashboard} lukee attribuutteja, joita en löytänyt"
         },
         "lovelace_unknown_state_references": {
-            "description": "[{dashboard}]({edit}) tarkistaa tiloja, joita en ole nähnyt.\n\n{states}\n\nJotain näistä tiloista etsivä näkyvyysehto ei ehkä koskaan täsmää. Tälle tilalle valittu kuva ei ehkä koskaan tule näkyviin.\n\n[Muokkaa kojelautaa]({edit}) ja vertaa kirjoitusasua entiteetin todelliseen tilaan. `On` ja `on` ovat eri asioita.\n\nSpook 👻 Kamusi.",
+            "description": "[{dashboard}]({edit}) tarkistaa tiloja, joita en ole nähnyt.\n\n{states}\n\nJotain näistä tiloista etsivä näkyvyysehto ei ehkä koskaan täsmää. Tälle tilalle valittu kuva ei ehkä koskaan tule näkyviin.\n\n[Muokkaa kojelautaa]({edit}) ja vertaa kirjoitusasua entiteetin todelliseen tilaan. `On` ja `on` ovat eri asioita.\n\nSpook Kamusi.",
             "title": "{dashboard} tarkistaa tiloja, joita en ole nähnyt"
         },
         "lovelace_unknown_view_references": {
-            "description": "[{dashboard}]({edit}) linkittää kojelaudan näkymiin, joita en löytänyt.\n\n{paths}\n\nNämä linkit avaavat sen sijaan kohdekojelaudan ensimmäisen näkymän.\n\n[Muokkaa kojelautaa]({edit}) ja osoita jokainen linkki näkymään, jonka haluat sen avaavan.\n\nSpook 👻 Kamusi.",
+            "description": "[{dashboard}]({edit}) linkittää kojelaudan näkymiin, joita en löytänyt.\n\n{paths}\n\nNämä linkit avaavat sen sijaan kohdekojelaudan ensimmäisen näkymän.\n\n[Muokkaa kojelautaa]({edit}) ja osoita jokainen linkki näkymään, jonka haluat sen avaavan.\n\nSpook Kamusi.",
             "title": "{dashboard} linkittää näkymiin, joita ei enää ole"
         },
         "script_unknown_attribute_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) lukee attribuutteja, joita en löytänyt.\n\n{attributes}\n\nJonkin näistä attribuuteista tarkistava ehto voi ohittaa muutoksen. Sitä lukeva mallipohja ei saa arvoa.\n\n[Muokkaa skriptiä]({edit}) ja käytä attribuuttia, joka entiteetillä on.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) lukee attribuutteja, joita en löytänyt.\n\n{attributes}\n\nJonkin näistä attribuuteista tarkistava ehto voi ohittaa muutoksen. Sitä lukeva mallipohja ei saa arvoa.\n\n[Muokkaa skriptiä]({edit}) ja käytä attribuuttia, joka entiteetillä on.\n\nSpook Kamusi.",
             "title": "{script} lukee attribuutteja, joita en löytänyt"
         },
         "script_unknown_state_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) tarkistaa tiloja, joita en ole nähnyt.\n\n{states}\n\nJotain näistä tiloista odottava laukaisin ei ehkä koskaan laukea. Sitä etsivä ehto ei ehkä koskaan toteudu.\n\n[Muokkaa skriptiä]({edit}) ja vertaa kirjoitusasua entiteetin todelliseen tilaan. `On` ja `on` ovat eri asioita.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) tarkistaa tiloja, joita en ole nähnyt.\n\n{states}\n\nJotain näistä tiloista odottava laukaisin ei ehkä koskaan laukea. Sitä etsivä ehto ei ehkä koskaan toteudu.\n\n[Muokkaa skriptiä]({edit}) ja vertaa kirjoitusasua entiteetin todelliseen tilaan. `On` ja `on` ovat eri asioita.\n\nSpook Kamusi.",
             "title": "{script} tarkistaa tiloja, joita en ole nähnyt"
         },
         "template_unknown_attribute_references": {
             "title": "{helper} lukee attribuutteja, joita en löytänyt",
-            "description": "[{helper}]({edit}) (`{entity_id}`) lukee attribuutteja, joita en löytänyt.\n\n{attributes}\n\nMallipohja ei saa arvoa, kun se lukee jotain näistä attribuuteista.\n\n[Muokkaa mallipohja-apuria]({edit}) ja käytä attribuutteja, jotka entiteeteillä on.\n\nSpook 👻 Kamusi."
+            "description": "[{helper}]({edit}) (`{entity_id}`) lukee attribuutteja, joita en löytänyt.\n\n{attributes}\n\nMallipohja ei saa arvoa, kun se lukee jotain näistä attribuuteista.\n\n[Muokkaa mallipohja-apuria]({edit}) ja käytä attribuutteja, jotka entiteeteillä on.\n\nSpook Kamusi."
         },
         "automation_never_true_templates": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) sisältää mallipohjia, jotka eivät voi koskaan toteutua, tapahtui kodissasi mitä tahansa.\n\n{templates}\n\nSiten kuin ne on kirjoitettu, ne eivät koskaan tuota tulosta `true`. Ehto, jossa sellainen on, ei koskaan toteudu, laukaisin ei koskaan laukea ja odotus päättyy vain aikakatkaisuunsa. Kohdassa `not_to` tai `not_from` ne eivät ohita mitään.\n\nTavallisesti syynä on lainausmerkit mallipohjan ympärillä, puuttuvat aaltosulkeet tai `on` siellä, missä ehto tarvitsee arvon `true`. Lue lisää -linkki luettelee kaikki syyt.\n\n[Muokkaa automaatiota]({edit}) ja saa jokainen mallipohja tuottamaan `true`, kun sen pitää toteutua. Tilalaukaisin tai tilaehto ei koskaan laske mallipohjaa kohdissa `to`, `from`, `not_to`, `not_from` tai `state`: käytä siellä sen sijaan mallipohjalaukaisinta tai -ehtoa.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) sisältää mallipohjia, jotka eivät voi koskaan toteutua, tapahtui kodissasi mitä tahansa.\n\n{templates}\n\nSiten kuin ne on kirjoitettu, ne eivät koskaan tuota tulosta `true`. Ehto, jossa sellainen on, ei koskaan toteudu, laukaisin ei koskaan laukea ja odotus päättyy vain aikakatkaisuunsa. Kohdassa `not_to` tai `not_from` ne eivät ohita mitään.\n\nTavallisesti syynä on lainausmerkit mallipohjan ympärillä, puuttuvat aaltosulkeet tai `on` siellä, missä ehto tarvitsee arvon `true`. Lue lisää -linkki luettelee kaikki syyt.\n\n[Muokkaa automaatiota]({edit}) ja saa jokainen mallipohja tuottamaan `true`, kun sen pitää toteutua. Tilalaukaisin tai tilaehto ei koskaan laske mallipohjaa kohdissa `to`, `from`, `not_to`, `not_from` tai `state`: käytä siellä sen sijaan mallipohjalaukaisinta tai -ehtoa.\n\nSpook Kamusi.",
             "title": "{automation} sisältää mallipohjia, jotka eivät voi koskaan toteutua"
         },
         "automation_unknown_config_entry_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) sisältää toimintoja, jotka eivät voi käyttää niille valittuja integraatioita.\n\n{config_entries}\n\nLöysin valinnan, jota ei enää ole tai joka kuuluu eri integraatioon. Sitä käyttävä askel ei voi suorittua.\n\n[Muokkaa automaatiota]({edit}) ja valitse integraatio uudelleen jokaisessa toiminnossa, jota asia koskee.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) sisältää toimintoja, jotka eivät voi käyttää niille valittuja integraatioita.\n\n{config_entries}\n\nLöysin valinnan, jota ei enää ole tai joka kuuluu eri integraatioon. Sitä käyttävä askel ei voi suorittua.\n\n[Muokkaa automaatiota]({edit}) ja valitse integraatio uudelleen jokaisessa toiminnossa, jota asia koskee.\n\nSpook Kamusi.",
             "title": "{automation} sisältää toimintoja, joille sinun pitää valita integraatio uudelleen"
         },
         "automation_unknown_icons": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää kuvakkeita, joita en löytänyt.\n\n{icons}\n\nNämä kuvakkeet näkyvät tyhjinä kohtina.\n\n[Muokkaa automaatiota]({edit}) ja valitse korvaavat kuvakkeet kuvakevalitsimesta.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää kuvakkeita, joita en löytänyt.\n\n{icons}\n\nNämä kuvakkeet näkyvät tyhjinä kohtina.\n\n[Muokkaa automaatiota]({edit}) ja valitse korvaavat kuvakkeet kuvakevalitsimesta.\n\nSpook Kamusi.",
             "title": "{automation} käyttää kuvakkeita, joita en löytänyt"
         },
         "automation_unknown_user_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) mainitsee yhä käyttäjätilejä, joita ei enää ole.\n\n{users}\n\nJotain näistä käyttäjistä tarkistava ehto ei voi enää täsmätä kehenkään.\n\n[Muokkaa automaatiota]({edit}) ja valitse nykyiset käyttäjät, tai poista tarkistus.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) mainitsee yhä käyttäjätilejä, joita ei enää ole.\n\n{users}\n\nJotain näistä käyttäjistä tarkistava ehto ei voi enää täsmätä kehenkään.\n\n[Muokkaa automaatiota]({edit}) ja valitse nykyiset käyttäjät, tai poista tarkistus.\n\nSpook Kamusi.",
             "title": "{automation} mainitsee käyttäjätilejä, joita ei enää ole"
         },
         "lovelace_unknown_icons": {
-            "description": "[{dashboard}]({edit}) käyttää kuvakkeita, joita en löytänyt.\n\n{icons}\n\nNämä kuvakkeet näkyvät tyhjinä kohtina. Tarkistin Home Assistantin mukana tulevat Material Design Icons -kuvakkeet (versio {version}).\n\n[Muokkaa kojelautaa]({edit}) ja valitse korvaavat kuvakkeet. Sivupalkin kuvaketta varten avaa kojelaudan asetukset.\n\nSpook 👻 Kamusi.",
+            "description": "[{dashboard}]({edit}) käyttää kuvakkeita, joita en löytänyt.\n\n{icons}\n\nNämä kuvakkeet näkyvät tyhjinä kohtina. Tarkistin Home Assistantin mukana tulevat Material Design Icons -kuvakkeet (versio {version}).\n\n[Muokkaa kojelautaa]({edit}) ja valitse korvaavat kuvakkeet. Sivupalkin kuvaketta varten avaa kojelaudan asetukset.\n\nSpook Kamusi.",
             "title": "{dashboard} käyttää kuvakkeita, joita en löytänyt"
         },
         "lovelace_unknown_user_references": {
-            "description": "[{dashboard}]({edit}) mainitsee yhä käyttäjätilejä, joita ei enää ole.\n\n{users}\n\nKaikki, mikä näkyy vain näille käyttäjille, on piilossa kaikilta. Heitä koskeva vahvistuspoikkeus ei enää päde.\n\n[Muokkaa kojelautaa]({edit}) ja päivitä käyttäjät asetuksissa, joita asia koskee, tai poista asetukset, joita et enää tarvitse.\n\nSpook 👻 Kamusi.",
+            "description": "[{dashboard}]({edit}) mainitsee yhä käyttäjätilejä, joita ei enää ole.\n\n{users}\n\nKaikki, mikä näkyy vain näille käyttäjille, on piilossa kaikilta. Heitä koskeva vahvistuspoikkeus ei enää päde.\n\n[Muokkaa kojelautaa]({edit}) ja päivitä käyttäjät asetuksissa, joita asia koskee, tai poista asetukset, joita et enää tarvitse.\n\nSpook Kamusi.",
             "title": "{dashboard} mainitsee käyttäjätilejä, joita ei enää ole"
         },
         "lovelace_unknown_theme_references": {
             "title": "{dashboard} käyttää teemoja, joita ei enää ole",
-            "description": "[{dashboard}]({edit}) pyytää teemoja, joita en löytänyt.\n\n{themes}\n\nNäitä teemoja käyttävät kortit, osiot ja näkymät saavat oletusulkoasun.\n\n[Muokkaa kojelautaa]({edit}) ja valitse toinen teema, tai lisää puuttuva teema takaisin.\n\nSpook 👻 Kamusi."
+            "description": "[{dashboard}]({edit}) pyytää teemoja, joita en löytänyt.\n\n{themes}\n\nNäitä teemoja käyttävät kortit, osiot ja näkymät saavat oletusulkoasun.\n\n[Muokkaa kojelautaa]({edit}) ja valitse toinen teema, tai lisää puuttuva teema takaisin.\n\nSpook Kamusi."
         },
         "script_never_true_templates": {
-            "description": "[{script}]({edit}) (`{entity_id}`) sisältää mallipohjia, jotka eivät voi koskaan toteutua, tapahtui kodissasi mitä tahansa.\n\n{templates}\n\nSiten kuin ne on kirjoitettu, ne eivät koskaan tuota tulosta `true`. Ehto, jossa sellainen on, ei koskaan toteudu, ja odotus päättyy vain aikakatkaisuunsa. Kohdassa `not_to` tai `not_from` odotus päättyy mihin tahansa muutokseen.\n\nTavallisesti syynä on lainausmerkit mallipohjan ympärillä, puuttuvat aaltosulkeet tai `on` siellä, missä ehto tarvitsee arvon `true`. Lue lisää -linkki luettelee kaikki syyt.\n\n[Muokkaa skriptiä]({edit}) ja saa jokainen mallipohja tuottamaan `true`, kun sen pitää toteutua. Tilalaukaisin tai tilaehto ei koskaan laske mallipohjaa kohdissa `to`, `from`, `not_to`, `not_from` tai `state`: käytä siellä sen sijaan mallipohjalaukaisinta tai -ehtoa.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) sisältää mallipohjia, jotka eivät voi koskaan toteutua, tapahtui kodissasi mitä tahansa.\n\n{templates}\n\nSiten kuin ne on kirjoitettu, ne eivät koskaan tuota tulosta `true`. Ehto, jossa sellainen on, ei koskaan toteudu, ja odotus päättyy vain aikakatkaisuunsa. Kohdassa `not_to` tai `not_from` odotus päättyy mihin tahansa muutokseen.\n\nTavallisesti syynä on lainausmerkit mallipohjan ympärillä, puuttuvat aaltosulkeet tai `on` siellä, missä ehto tarvitsee arvon `true`. Lue lisää -linkki luettelee kaikki syyt.\n\n[Muokkaa skriptiä]({edit}) ja saa jokainen mallipohja tuottamaan `true`, kun sen pitää toteutua. Tilalaukaisin tai tilaehto ei koskaan laske mallipohjaa kohdissa `to`, `from`, `not_to`, `not_from` tai `state`: käytä siellä sen sijaan mallipohjalaukaisinta tai -ehtoa.\n\nSpook Kamusi.",
             "title": "{script} sisältää mallipohjia, jotka eivät voi koskaan toteutua"
         },
         "script_unknown_config_entry_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) sisältää toimintoja, jotka eivät voi käyttää niille valittuja integraatioita.\n\n{config_entries}\n\nLöysin valinnan, jota ei enää ole tai joka kuuluu eri integraatioon. Sitä käyttävä askel ei voi suorittua.\n\n[Muokkaa skriptiä]({edit}) ja valitse integraatio uudelleen jokaisessa toiminnossa, jota asia koskee.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) sisältää toimintoja, jotka eivät voi käyttää niille valittuja integraatioita.\n\n{config_entries}\n\nLöysin valinnan, jota ei enää ole tai joka kuuluu eri integraatioon. Sitä käyttävä askel ei voi suorittua.\n\n[Muokkaa skriptiä]({edit}) ja valitse integraatio uudelleen jokaisessa toiminnossa, jota asia koskee.\n\nSpook Kamusi.",
             "title": "{script} sisältää toimintoja, joille sinun pitää valita integraatio uudelleen"
         },
         "script_unknown_icons": {
-            "description": "[{script}]({edit}) (`{entity_id}`) käyttää kuvakkeita, joita en löytänyt.\n\n{icons}\n\nNämä kuvakkeet näkyvät tyhjinä kohtina.\n\n[Muokkaa skriptiä]({edit}) ja valitse korvaavat kuvakkeet kuvakevalitsimesta.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) käyttää kuvakkeita, joita en löytänyt.\n\n{icons}\n\nNämä kuvakkeet näkyvät tyhjinä kohtina.\n\n[Muokkaa skriptiä]({edit}) ja valitse korvaavat kuvakkeet kuvakevalitsimesta.\n\nSpook Kamusi.",
             "title": "{script} käyttää kuvakkeita, joita en löytänyt"
         },
         "script_unknown_user_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) mainitsee yhä käyttäjätilejä, joita ei enää ole.\n\n{users}\n\nJotain näistä käyttäjistä tarkistava ehto ei voi enää täsmätä kehenkään.\n\n[Muokkaa skriptiä]({edit}) ja valitse nykyiset käyttäjät, tai poista tarkistus.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) mainitsee yhä käyttäjätilejä, joita ei enää ole.\n\n{users}\n\nJotain näistä käyttäjistä tarkistava ehto ei voi enää täsmätä kehenkään.\n\n[Muokkaa skriptiä]({edit}) ja valitse nykyiset käyttäjät, tai poista tarkistus.\n\nSpook Kamusi.",
             "title": "{script} mainitsee käyttäjätilejä, joita ei enää ole"
         },
         "template_unknown_attribute_references_yaml": {
-            "description": "{name} (`{entity_id}`) lukee attribuutteja, joita en löytänyt.\n\n{attributes}\n\nMallipohja ei saa arvoa, kun se lukee jotain näistä attribuuteista.\n\nKäytä YAML-konfiguraatiosi `template:`-osiossa attribuutteja, jotka entiteeteillä on. Lataa sitten mallipohjaentiteettisi uudelleen.\n\nSpook 👻 Kamusi.",
+            "description": "{name} (`{entity_id}`) lukee attribuutteja, joita en löytänyt.\n\n{attributes}\n\nMallipohja ei saa arvoa, kun se lukee jotain näistä attribuuteista.\n\nKäytä YAML-konfiguraatiosi `template:`-osiossa attribuutteja, jotka entiteeteillä on. Lataa sitten mallipohjaentiteettisi uudelleen.\n\nSpook Kamusi.",
             "title": "{name} lukee attribuutteja, joita en löytänyt"
         },
         "template_unknown_entity_references_yaml": {
-            "description": "{name} (`{entity_id}`) käyttää yhä entiteettien nimiä, joita en löytänyt kodistasi.\n\n{entities}\n\nMallipohja ei voi lukea näistä entiteeteistä nykyistä arvoa.\n\nKäytä YAML-konfiguraatiosi `template:`-osiossa nykyisiä entiteetti-ID:itä, tai poista vanhat. Lataa sitten mallipohjaentiteettisi uudelleen.\n\nSpook 👻 Kamusi.",
+            "description": "{name} (`{entity_id}`) käyttää yhä entiteettien nimiä, joita en löytänyt kodistasi.\n\n{entities}\n\nMallipohja ei voi lukea näistä entiteeteistä nykyistä arvoa.\n\nKäytä YAML-konfiguraatiosi `template:`-osiossa nykyisiä entiteetti-ID:itä, tai poista vanhat. Lataa sitten mallipohjaentiteettisi uudelleen.\n\nSpook Kamusi.",
             "title": "{name} käyttää asioita, joita ei enää ole"
         },
         "template_unknown_service_references_yaml": {
-            "description": "{name} (`{entity_id}`) kutsuu toimintoja, joita en löytänyt Home Assistantista.\n\n{services}\n\nMallipohja ei voi suorittaa näitä toimintoja.\n\nValitse YAML-konfiguraatiosi `template:`-osiossa korvaavat toiminnot, tai palauta integraatio, joka tarjosi ne. Lataa sitten mallipohjaentiteettisi uudelleen.\n\nSpook 👻 Kamusi.",
+            "description": "{name} (`{entity_id}`) kutsuu toimintoja, joita en löytänyt Home Assistantista.\n\n{services}\n\nMallipohja ei voi suorittaa näitä toimintoja.\n\nValitse YAML-konfiguraatiosi `template:`-osiossa korvaavat toiminnot, tai palauta integraatio, joka tarjosi ne. Lataa sitten mallipohjaentiteettisi uudelleen.\n\nSpook Kamusi.",
             "title": "{name} kutsuu toimintoja, joita ei enää ole"
         },
         "unknown_icons": {
-            "description": "Asetuksesi käyttävät kuvakkeita, joita en löytänyt Home Assistantin mukana tulevista Material Design Icons -kuvakkeista (versio {version}).\n\n{icons}\n\nJokaisen kuvakkeen tilalla näkyy tyhjä kohta.\n\nValitse korvaaja siellä, missä kuvake asetettiin. Entiteetille, apurille, vyöhykkeelle, alueelle, kerrokselle tai tunnisteelle avaa sen asetukset. Kategorialle avaa luettelo, jossa käytät sitä. YAML-mukautukselle muokkaa `customize:`-osiota.\n\nSpook 👻 Kamusi.",
+            "description": "Asetuksesi käyttävät kuvakkeita, joita en löytänyt Home Assistantin mukana tulevista Material Design Icons -kuvakkeista (versio {version}).\n\n{icons}\n\nJokaisen kuvakkeen tilalla näkyy tyhjä kohta.\n\nValitse korvaaja siellä, missä kuvake asetettiin. Entiteetille, apurille, vyöhykkeelle, alueelle, kerrokselle tai tunnisteelle avaa sen asetukset. Kategorialle avaa luettelo, jossa käytät sitä. YAML-mukautukselle muokkaa `customize:`-osiota.\n\nSpook Kamusi.",
             "title": "Asetuksesi käyttävät kuvakkeita, jotka eivät näy"
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää mallipohjafunktioita kohdassa, jossa mallipohjat eivät voi käyttää niitä.\n\n{limited_functions}\n\nMuutama mallipohja lasketaan paikassa, jossa kodistasi ei voi hakea mitään: `trigger_variables`, laukaisimen osat kuten aikalaukaisimen `at`, mallipohjaksi tehty `enabled` sekä `wait_for_trigger`-askeleen laukaisimet. Siellä nämä epäonnistuvat joka kerta. Kohdassa `trigger_variables` automaatio ei koskaan käynnisty. Laukaisimessa se laukaisin ei koskaan laukea.\n\n[Muokkaa automaatiota]({edit}). Käytä kohdissa `trigger_variables` ja laukaisimissa kiinteää arvoa, tai laukaise sen sijaan sen perusteella, mikä muuttuu. Ehdon `enabled`-kohdalle laita sen viereen mallipohjaehto. Laske `wait_for_trigger`-askeleen arvo sitä edeltävässä `variables`-askeleessa.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää mallipohjafunktioita kohdassa, jossa mallipohjat eivät voi käyttää niitä.\n\n{limited_functions}\n\nMuutama mallipohja lasketaan paikassa, jossa kodistasi ei voi hakea mitään: `trigger_variables`, laukaisimen osat kuten aikalaukaisimen `at`, mallipohjaksi tehty `enabled` sekä `wait_for_trigger`-askeleen laukaisimet. Siellä nämä epäonnistuvat joka kerta. Kohdassa `trigger_variables` automaatio ei koskaan käynnisty. Laukaisimessa se laukaisin ei koskaan laukea.\n\n[Muokkaa automaatiota]({edit}). Käytä kohdissa `trigger_variables` ja laukaisimissa kiinteää arvoa, tai laukaise sen sijaan sen perusteella, mikä muuttuu. Ehdon `enabled`-kohdalle laita sen viereen mallipohjaehto. Laske `wait_for_trigger`-askeleen arvo sitä edeltävässä `variables`-askeleessa.\n\nSpook Kamusi.",
             "title": "{automation} käyttää mallipohjafunktioita, joissa ne eivät voi toimia"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) sisältää tapahtumalaukaisimia, jotka odottavat laitetta, jonka Home Assistant jakoi yhdeksi laitteeksi integraatiota kohden.\n\n{split_device_event_triggers}\n\nHome Assistant 2026.8:sta lähtien jokaisella osalla on oma ID:nsä, ja tapahtumat tulevat uudella ID:llä. Nämä laukaisimet eivät koskaan laukea.\n\n[Muokkaa automaatiota]({edit}) ja korvaa jokaisen laukaisimen tapahtumatiedoissa vanha `device_id` yllä luetellulla uudella. Tee samoin kaikille toimintojen `wait_for_trigger`-askelille.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) sisältää tapahtumalaukaisimia, jotka odottavat laitetta, jonka Home Assistant jakoi yhdeksi laitteeksi integraatiota kohden.\n\n{split_device_event_triggers}\n\nHome Assistant 2026.8:sta lähtien jokaisella osalla on oma ID:nsä, ja tapahtumat tulevat uudella ID:llä. Nämä laukaisimet eivät koskaan laukea.\n\n[Muokkaa automaatiota]({edit}) ja korvaa jokaisen laukaisimen tapahtumatiedoissa vanha `device_id` yllä luetellulla uudella. Tee samoin kaikille toimintojen `wait_for_trigger`-askelille.\n\nSpook Kamusi.",
             "title": "{automation} odottaa tapahtumia laitteilta, jotka jaettiin"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää laitteita, jotka Home Assistant jakoi yhdeksi laitteeksi integraatiota kohden.\n\n{split_devices}\n\nHome Assistant 2026.8:sta lähtien laite, joka kuului useampaan kuin yhteen integraatioon, on yksi laite integraatiota kohden, jokaisella oma ID:nsä. Toistaiseksi vanha ID tavoittaa vielä uudet laitteet, joten tämä toimii Home Assistant 2027.8:aan asti.\n\n[Muokkaa automaatiota]({edit}) ja valitse laite uudelleen: editori tarjoaa sen, joka tuli sen tilalle.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) käyttää laitteita, jotka Home Assistant jakoi yhdeksi laitteeksi integraatiota kohden.\n\n{split_devices}\n\nHome Assistant 2026.8:sta lähtien laite, joka kuului useampaan kuin yhteen integraatioon, on yksi laite integraatiota kohden, jokaisella oma ID:nsä. Toistaiseksi vanha ID tavoittaa vielä uudet laitteet, joten tämä toimii Home Assistant 2027.8:aan asti.\n\n[Muokkaa automaatiota]({edit}) ja valitse laite uudelleen: editori tarjoaa sen, joka tuli sen tilalle.\n\nSpook Kamusi.",
             "title": "{automation} käyttää laitteita, jotka jaettiin"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) sisältää mallipohjia, jotka vertaavat tilaa lukuun tai arvoon `true` tai `false`.\n\n{states_compared}\n\nTila on aina tekstiä, vaikka se näyttäisi luvulta. Siksi tarkistus antaa aina saman tuloksen, eikä laukaisin, ehto tai askel, jossa se on, koskaan tee sitä, miltä se näyttää.\n\n[Muokkaa automaatiota]({edit}) ja vertaa tekstiin, kuten `is_state('switch.kitchen', 'on')`, tai muuta tila ensin luvuksi: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) sisältää mallipohjia, jotka vertaavat tilaa lukuun tai arvoon `true` tai `false`.\n\n{states_compared}\n\nTila on aina tekstiä, vaikka se näyttäisi luvulta. Siksi tarkistus antaa aina saman tuloksen, eikä laukaisin, ehto tai askel, jossa se on, koskaan tee sitä, miltä se näyttää.\n\n[Muokkaa automaatiota]({edit}) ja vertaa tekstiin, kuten `is_state('switch.kitchen', 'on')`, tai muuta tila ensin luvuksi: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Kamusi.",
             "title": "{automation} vertaa tiloja lukuihin"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) sisältää mallipohjia, jotka laskevat tilalla sellaisenaan.\n\n{states_as_numbers}\n\nTila on aina tekstiä, vaikka se näyttäisi luvulta. Mallipohja pysähtyy siihen, joten laukaisin, ehto tai askel, jossa se on, epäonnistuu joka kerta.\n\n[Muokkaa automaatiota]({edit}) ja muuta tila ensin luvuksi oletusarvon kanssa sitä varten, kun se ei ole luku: `states('sensor.temperature') | float(0) > 20`, tai `| int(0)` kokonaisluvuille.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) sisältää mallipohjia, jotka laskevat tilalla sellaisenaan.\n\n{states_as_numbers}\n\nTila on aina tekstiä, vaikka se näyttäisi luvulta. Mallipohja pysähtyy siihen, joten laukaisin, ehto tai askel, jossa se on, epäonnistuu joka kerta.\n\n[Muokkaa automaatiota]({edit}) ja muuta tila ensin luvuksi oletusarvon kanssa sitä varten, kun se ei ole luku: `states('sensor.temperature') | float(0) > 20`, tai `| int(0)` kokonaisluvuille.\n\nSpook Kamusi.",
             "title": "{automation} käyttää tiloja lukuina"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) sisältää mallipohjia, jotka kutsuvat funktioita, joita Home Assistantissa ei ole.\n\n{functions}\n\nMallipohja pysähtyy, kun se kohtaa jonkin näistä, joten laukaisin, ehto tai askel, jossa se on, epäonnistuu joka kerta.\n\nTavallisesti kyse on kirjoitusvirheestä, kuten `state()` siellä, missä tarkoitettiin `states()`, tai sellaisen integraation funktiosta, joka ei ole enää asennettuna.\n\n[Muokkaa automaatiota]({edit}) ja käytä funktiota, joka Home Assistantissa on, tai asenna sen lisäävä integraatio uudelleen.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) sisältää mallipohjia, jotka kutsuvat funktioita, joita Home Assistantissa ei ole.\n\n{functions}\n\nMallipohja pysähtyy, kun se kohtaa jonkin näistä, joten laukaisin, ehto tai askel, jossa se on, epäonnistuu joka kerta.\n\nTavallisesti kyse on kirjoitusvirheestä, kuten `state()` siellä, missä tarkoitettiin `states()`, tai sellaisen integraation funktiosta, joka ei ole enää asennettuna.\n\n[Muokkaa automaatiota]({edit}) ja käytä funktiota, joka Home Assistantissa on, tai asenna sen lisäävä integraatio uudelleen.\n\nSpook Kamusi.",
             "title": "{automation} kutsuu mallipohjafunktioita, joita Home Assistantissa ei ole"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) sisältää mallipohjia, jotka lukevat nimiä, joille mikään ei anna arvoa.\n\n{variables}\n\nTällainen nimi on tyhjä, joten vertailu sen kanssa päättyy joka kerta samalla tavalla. Jos siitä luetaan yksi taso syvemmälle, kuten `sensor.temperature`, mallipohja pysähtyy.\n\nTavallisesti kyse on tekstistä ilman lainausmerkkejä, kuten `off` siellä, missä tarkoitettiin `'off'`, tai muuttujasta, jota automaatio ei koskaan aseta.\n\n[Muokkaa automaatiota]({edit}) ja laita tekstin ympärille lainausmerkit, tai anna muuttujalle arvo kohdassa `variables`.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) sisältää mallipohjia, jotka lukevat nimiä, joille mikään ei anna arvoa.\n\n{variables}\n\nTällainen nimi on tyhjä, joten vertailu sen kanssa päättyy joka kerta samalla tavalla. Jos siitä luetaan yksi taso syvemmälle, kuten `sensor.temperature`, mallipohja pysähtyy.\n\nTavallisesti kyse on tekstistä ilman lainausmerkkejä, kuten `off` siellä, missä tarkoitettiin `'off'`, tai muuttujasta, jota automaatio ei koskaan aseta.\n\n[Muokkaa automaatiota]({edit}) ja laita tekstin ympärille lainausmerkit, tai anna muuttujalle arvo kohdassa `variables`.\n\nSpook Kamusi.",
             "title": "{automation} lukee mallipohjamuuttujia, jotka eivät koskaan saa arvoa"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) antaa toiminnoille entiteettejä, jotka toimivat vain toisenlaisilla entiteeteillä.\n\n{targets}\n\nToiminto kuten `input_number.set_value` toimii vain `input_number`-entiteeteillä. Jos sille annetaan `number`-entiteetti, se ei tee mitään, ja automaatio jatkaa kuin se olisi toiminut.\n\n[Muokkaa automaatiota]({edit}) ja käytä entiteetin oman lajin toimintoa, kuten `number.set_value` `number`-entiteetille, tai valitse entiteetti, jolle toiminto oli tarkoitettu.\n\nSpook 👻 Kamusi.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) antaa toiminnoille entiteettejä, jotka toimivat vain toisenlaisilla entiteeteillä.\n\n{targets}\n\nToiminto kuten `input_number.set_value` toimii vain `input_number`-entiteeteillä. Jos sille annetaan `number`-entiteetti, se ei tee mitään, ja automaatio jatkaa kuin se olisi toiminut.\n\n[Muokkaa automaatiota]({edit}) ja käytä entiteetin oman lajin toimintoa, kuten `number.set_value` `number`-entiteetille, tai valitse entiteetti, jolle toiminto oli tarkoitettu.\n\nSpook Kamusi.",
             "title": "{automation} antaa toiminnoille vääränlaisen entiteetin"
         },
         "energy_unknown_solar_forecasts": {
@@ -1818,7 +1818,7 @@
                 "step": {
                     "init": {
                         "title": "Energiakojelautasi käyttää aurinkoennusteita, joita ei enää ole",
-                        "description": "Aurinkopaneelisi hakevat ennusteensa integraatioista, joita ei enää ole.\n\n{config_entries}\n\nEnergiakojelauta ei näytä niille ennustetta. Energia-asetukset luettelevat vain olemassa olevat ennusteet, joten siellä ei ole mitään, mistä poistaa valinta.\n\nLisäsitkö integraation uudelleen? Valitse se [energia-asetuksissa](/config/energy) aurinkopaneeliesi kohdalla. Tai poistan vanhat puolestasi. Aurinkopaneelisi ja niiden historia säilyvät.\n\nSpook 👻 Kamusi.",
+                        "description": "Aurinkopaneelisi hakevat ennusteensa integraatioista, joita ei enää ole.\n\n{config_entries}\n\nEnergiakojelauta ei näytä niille ennustetta. Energia-asetukset luettelevat vain olemassa olevat ennusteet, joten siellä ei ole mitään, mistä poistaa valinta.\n\nLisäsitkö integraation uudelleen? Valitse se [energia-asetuksissa](/config/energy) aurinkopaneeliesi kohdalla. Tai poistan vanhat puolestasi. Aurinkopaneelisi ja niiden historia säilyvät.\n\nSpook Kamusi.",
                         "menu_options": {
                             "remove": "Poista ne energiakonfiguraatiosta",
                             "manage": "Teen sen itse",
@@ -1835,47 +1835,47 @@
         },
         "lovelace_public_www_files": {
             "title": "Kuka tahansa voi ladata kansion {folder} tiedostot",
-            "description": "Kansiossa `{folder}` on tiedostoja, jotka eivät ole kojelautakoodia, enkä löytänyt niihin linkkiä. Tiedostoja: {count}\n\n{files}\n\nHome Assistant jakaa `www`-kansion osoitteessa `/local/` ilman kirjautumista. Kuka tahansa, joka tavoittaa Home Assistantisi ja tietää tai arvaa tiedoston nimen, voi ladata sen. Tavallisesti jokin integraatio tallentaa tänne tiedostoja kojelautaa varten, kuten kameran tilannekuvia.\n\nSelvitä, mikä integraatio kirjoittaa tänne ja voiko se tallentaa tiedostonsa muualle. Käytössä jossain, mihin en katsonut, tai saa olla julkinen? Sivuuta tämä korjaus, niin jätän tämän kansion rauhaan. Lue lisää -linkki kertoo, mihin katsoin.\n\nSpook 👻 Kamusi."
+            "description": "Kansiossa `{folder}` on tiedostoja, jotka eivät ole kojelautakoodia, enkä löytänyt niihin linkkiä. Tiedostoja: {count}\n\n{files}\n\nHome Assistant jakaa `www`-kansion osoitteessa `/local/` ilman kirjautumista. Kuka tahansa, joka tavoittaa Home Assistantisi ja tietää tai arvaa tiedoston nimen, voi ladata sen. Tavallisesti jokin integraatio tallentaa tänne tiedostoja kojelautaa varten, kuten kameran tilannekuvia.\n\nSelvitä, mikä integraatio kirjoittaa tänne ja voiko se tallentaa tiedostonsa muualle. Käytössä jossain, mihin en katsonut, tai saa olla julkinen? Sivuuta tämä korjaus, niin jätän tämän kansion rauhaan. Lue lisää -linkki kertoo, mihin katsoin.\n\nSpook Kamusi."
         },
         "lovelace_unknown_device_references": {
-            "description": "Kojelauta [{dashboard}]({edit}) käyttää laitteita, joita en löytänyt kodistasi.\n\n{devices}\n\nToiminto niille ei tee mitään, eikä kortti näytä niistä mitään.\n\n[Muokkaa kojelautaa]({edit}) ja valitse laite, joka tuli niiden tilalle, tai poista ne.\n\nSpook 👻 Kamusi.",
+            "description": "Kojelauta [{dashboard}]({edit}) käyttää laitteita, joita en löytänyt kodistasi.\n\n{devices}\n\nToiminto niille ei tee mitään, eikä kortti näytä niistä mitään.\n\n[Muokkaa kojelautaa]({edit}) ja valitse laite, joka tuli niiden tilalle, tai poista ne.\n\nSpook Kamusi.",
             "title": "{dashboard} käyttää laitteita, joita ei enää ole"
         },
         "lovelace_unknown_floor_references": {
-            "description": "Kojelauta [{dashboard}]({edit}) käyttää kerroksia, joita en löytänyt kodistasi.\n\n{floors}\n\nToiminto niille ei tee mitään, eikä kortti näytä niistä mitään.\n\n[Muokkaa kojelautaa]({edit}) ja valitse tarkoittamasi kerrokset, tai poista ne.\n\nSpook 👻 Kamusi.",
+            "description": "Kojelauta [{dashboard}]({edit}) käyttää kerroksia, joita en löytänyt kodistasi.\n\n{floors}\n\nToiminto niille ei tee mitään, eikä kortti näytä niistä mitään.\n\n[Muokkaa kojelautaa]({edit}) ja valitse tarkoittamasi kerrokset, tai poista ne.\n\nSpook Kamusi.",
             "title": "{dashboard} käyttää kerroksia, joita ei enää ole"
         },
         "lovelace_unknown_label_references": {
-            "description": "Kojelauta [{dashboard}]({edit}) käyttää tunnisteita, joita en löytänyt kodistasi.\n\n{labels}\n\nToiminto niille ei tee mitään, eikä kortti näytä niistä mitään.\n\n[Muokkaa kojelautaa]({edit}) ja valitse tarkoittamasi tunnisteet, tai poista ne.\n\nSpook 👻 Kamusi.",
+            "description": "Kojelauta [{dashboard}]({edit}) käyttää tunnisteita, joita en löytänyt kodistasi.\n\n{labels}\n\nToiminto niille ei tee mitään, eikä kortti näytä niistä mitään.\n\n[Muokkaa kojelautaa]({edit}) ja valitse tarkoittamasi tunnisteet, tai poista ne.\n\nSpook Kamusi.",
             "title": "{dashboard} käyttää tunnisteita, joita ei enää ole"
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) käyttää mallipohjafunktioita kohdassa, jossa mallipohjat eivät voi käyttää niitä.\n\n{limited_functions}\n\nEhdon mallipohjaksi tehty `enabled` sekä `wait_for_trigger`-askeleen laukaisimet lasketaan ennen kuin kodistasi voi hakea mitään. Siellä nämä epäonnistuvat joka kerta: ehdon askel epäonnistuu, tai laukaisinta ei koskaan oteta käyttöön.\n\n[Muokkaa skriptiä]({edit}). Ehdon `enabled`-kohdalle laita sen sijaan sen viereen mallipohjaehto. Laske `wait_for_trigger`-askeleen arvo sitä edeltävässä `variables`-askeleessa.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) käyttää mallipohjafunktioita kohdassa, jossa mallipohjat eivät voi käyttää niitä.\n\n{limited_functions}\n\nEhdon mallipohjaksi tehty `enabled` sekä `wait_for_trigger`-askeleen laukaisimet lasketaan ennen kuin kodistasi voi hakea mitään. Siellä nämä epäonnistuvat joka kerta: ehdon askel epäonnistuu, tai laukaisinta ei koskaan oteta käyttöön.\n\n[Muokkaa skriptiä]({edit}). Ehdon `enabled`-kohdalle laita sen sijaan sen viereen mallipohjaehto. Laske `wait_for_trigger`-askeleen arvo sitä edeltävässä `variables`-askeleessa.\n\nSpook Kamusi.",
             "title": "{script} käyttää mallipohjafunktioita, joissa ne eivät voi toimia"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) käyttää laitteita, jotka Home Assistant jakoi yhdeksi laitteeksi integraatiota kohden.\n\n{split_devices}\n\nHome Assistant 2026.8:sta lähtien laite, joka kuului useampaan kuin yhteen integraatioon, on yksi laite integraatiota kohden, jokaisella oma ID:nsä. Toistaiseksi vanha ID tavoittaa vielä uudet laitteet, joten tämä toimii Home Assistant 2027.8:aan asti.\n\n[Muokkaa skriptiä]({edit}) ja valitse laite uudelleen: editori tarjoaa sen, joka tuli sen tilalle.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) käyttää laitteita, jotka Home Assistant jakoi yhdeksi laitteeksi integraatiota kohden.\n\n{split_devices}\n\nHome Assistant 2026.8:sta lähtien laite, joka kuului useampaan kuin yhteen integraatioon, on yksi laite integraatiota kohden, jokaisella oma ID:nsä. Toistaiseksi vanha ID tavoittaa vielä uudet laitteet, joten tämä toimii Home Assistant 2027.8:aan asti.\n\n[Muokkaa skriptiä]({edit}) ja valitse laite uudelleen: editori tarjoaa sen, joka tuli sen tilalle.\n\nSpook Kamusi.",
             "title": "{script} käyttää laitteita, jotka jaettiin"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) sisältää mallipohjia, jotka vertaavat tilaa lukuun tai arvoon `true` tai `false`.\n\n{states_compared}\n\nTila on aina tekstiä, vaikka se näyttäisi luvulta. Siksi tarkistus antaa aina saman tuloksen, eikä askel, jossa se on, koskaan tee sitä, miltä se näyttää.\n\n[Muokkaa skriptiä]({edit}) ja vertaa tekstiin, kuten `is_state('switch.kitchen', 'on')`, tai muuta tila ensin luvuksi: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) sisältää mallipohjia, jotka vertaavat tilaa lukuun tai arvoon `true` tai `false`.\n\n{states_compared}\n\nTila on aina tekstiä, vaikka se näyttäisi luvulta. Siksi tarkistus antaa aina saman tuloksen, eikä askel, jossa se on, koskaan tee sitä, miltä se näyttää.\n\n[Muokkaa skriptiä]({edit}) ja vertaa tekstiin, kuten `is_state('switch.kitchen', 'on')`, tai muuta tila ensin luvuksi: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Kamusi.",
             "title": "{script} vertaa tiloja lukuihin"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) sisältää mallipohjia, jotka laskevat tilalla sellaisenaan.\n\n{states_as_numbers}\n\nTila on aina tekstiä, vaikka se näyttäisi luvulta. Mallipohja pysähtyy siihen, joten askel, jossa se on, epäonnistuu joka kerta.\n\n[Muokkaa skriptiä]({edit}) ja muuta tila ensin luvuksi oletusarvon kanssa sitä varten, kun se ei ole luku: `states('sensor.temperature') | float(0) > 20`, tai `| int(0)` kokonaisluvuille.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) sisältää mallipohjia, jotka laskevat tilalla sellaisenaan.\n\n{states_as_numbers}\n\nTila on aina tekstiä, vaikka se näyttäisi luvulta. Mallipohja pysähtyy siihen, joten askel, jossa se on, epäonnistuu joka kerta.\n\n[Muokkaa skriptiä]({edit}) ja muuta tila ensin luvuksi oletusarvon kanssa sitä varten, kun se ei ole luku: `states('sensor.temperature') | float(0) > 20`, tai `| int(0)` kokonaisluvuille.\n\nSpook Kamusi.",
             "title": "{script} käyttää tiloja lukuina"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) sisältää mallipohjia, jotka kutsuvat funktioita, joita Home Assistantissa ei ole.\n\n{functions}\n\nMallipohja pysähtyy, kun se kohtaa jonkin näistä, joten askel, jossa se on, epäonnistuu joka kerta.\n\nTavallisesti kyse on kirjoitusvirheestä, kuten `state()` siellä, missä tarkoitettiin `states()`, tai sellaisen integraation funktiosta, joka ei ole enää asennettuna.\n\n[Muokkaa skriptiä]({edit}) ja käytä funktiota, joka Home Assistantissa on, tai asenna sen lisäävä integraatio uudelleen.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) sisältää mallipohjia, jotka kutsuvat funktioita, joita Home Assistantissa ei ole.\n\n{functions}\n\nMallipohja pysähtyy, kun se kohtaa jonkin näistä, joten askel, jossa se on, epäonnistuu joka kerta.\n\nTavallisesti kyse on kirjoitusvirheestä, kuten `state()` siellä, missä tarkoitettiin `states()`, tai sellaisen integraation funktiosta, joka ei ole enää asennettuna.\n\n[Muokkaa skriptiä]({edit}) ja käytä funktiota, joka Home Assistantissa on, tai asenna sen lisäävä integraatio uudelleen.\n\nSpook Kamusi.",
             "title": "{script} kutsuu mallipohjafunktioita, joita Home Assistantissa ei ole"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) antaa toiminnoille entiteettejä, jotka toimivat vain toisenlaisilla entiteeteillä.\n\n{targets}\n\nToiminto kuten `input_number.set_value` toimii vain `input_number`-entiteeteillä. Jos sille annetaan `number`-entiteetti, se ei tee mitään, ja skripti jatkaa kuin se olisi toiminut.\n\n[Muokkaa skriptiä]({edit}) ja käytä entiteetin oman lajin toimintoa, kuten `number.set_value` `number`-entiteetille, tai valitse entiteetti, jolle toiminto oli tarkoitettu.\n\nSpook 👻 Kamusi.",
+            "description": "[{script}]({edit}) (`{entity_id}`) antaa toiminnoille entiteettejä, jotka toimivat vain toisenlaisilla entiteeteillä.\n\n{targets}\n\nToiminto kuten `input_number.set_value` toimii vain `input_number`-entiteeteillä. Jos sille annetaan `number`-entiteetti, se ei tee mitään, ja skripti jatkaa kuin se olisi toiminut.\n\n[Muokkaa skriptiä]({edit}) ja käytä entiteetin oman lajin toimintoa, kuten `number.set_value` `number`-entiteetille, tai valitse entiteetti, jolle toiminto oli tarkoitettu.\n\nSpook Kamusi.",
             "title": "{script} antaa toiminnoille vääränlaisen entiteetin"
         },
         "spook_tools_not_selected": {
             "title": "Kohteessa {name} on avustajia ilman Spookin työkaluja",
-            "description": "Kohteessa {name} näillä on valittuna **Home Assistant** -API eikä **Spook**-API.\n\n{assistants}\n\nTyökaluni tulivat ennen **Home Assistant** -API:n mukana. Nyt ne ovat oma API:nsa, **Spook**, ja avustaja saa ne vasta, kun se on valittu.\n\n[Avaa {name}]({edit}) ja valitse jokaisen asetuksissa **Spook**-API **Home Assistant** -API:n viereen. Etkö kaipaa työkalujani siellä? Sivuuta tämä korjaus.\n\nSpook 👻 Kamusi."
+            "description": "Kohteessa {name} näillä on valittuna **Home Assistant** -API eikä **Spook**-API.\n\n{assistants}\n\nTyökaluni tulivat ennen **Home Assistant** -API:n mukana. Nyt ne ovat oma API:nsa, **Spook**, ja avustaja saa ne vasta, kun se on valittu.\n\n[Avaa {name}]({edit}) ja valitse jokaisen asetuksissa **Spook**-API **Home Assistant** -API:n viereen. Etkö kaipaa työkalujani siellä? Sivuuta tämä korjaus.\n\nSpook Kamusi."
         },
         "spook_unusable_icon_files": {
             "title": "En voi käyttää kuvaketiedostoa {file}",
@@ -1883,7 +1883,7 @@
                 "step": {
                     "init": {
                         "title": "En voi käyttää kuvaketiedostoa {file}",
-                        "description": "Jokainen konfiguraatiosi `{folder}`-kansion SVG-tiedosto on kuvake, tämä on `{icon}`. En voi käyttää sitä sellaisenaan.\n\n`{folder}/{file}`: {reason}.\n\nKunnes voin, `{icon}` näkyy tyhjänä kohtana kaikkialla, missä sitä käytetään.\n\nVoin siivota sen paneelissani: muodot ja viivat täytetyiksi poluiksi, muunnokset sovellettuina, värit pois, skaalattuna ruudukkoon. Näet tuloksen ennen kuin mitään tallennetaan. Tai muuta tiedostoa itse. Eikö sen ole tarkoitus olla kuvake? Siirrä se pois kansiosta.\n\nSpook 👻 Kamusi.",
+                        "description": "Jokainen konfiguraatiosi `{folder}`-kansion SVG-tiedosto on kuvake, tämä on `{icon}`. En voi käyttää sitä sellaisenaan.\n\n`{folder}/{file}`: {reason}.\n\nKunnes voin, `{icon}` näkyy tyhjänä kohtana kaikkialla, missä sitä käytetään.\n\nVoin siivota sen paneelissani: muodot ja viivat täytetyiksi poluiksi, muunnokset sovellettuina, värit pois, skaalattuna ruudukkoon. Näet tuloksen ennen kuin mitään tallennetaan. Tai muuta tiedostoa itse. Eikö sen ole tarkoitus olla kuvake? Siirrä se pois kansiosta.\n\nSpook Kamusi.",
                         "menu_options": {
                             "clean_up": "Siivoa se Spookin paneelissa",
                             "manage": "Muutan tiedostoa itse",
@@ -1900,64 +1900,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) sisältää toiminnoissaan mallipohjia, jotka eivät voi koskaan toteutua, tapahtui kodissasi mitä tahansa.\n\n{templates}\n\nSiten kuin ne on kirjoitettu, ne eivät koskaan tuota tulosta `true`. Ehto, jossa sellainen on, pysäyttää toiminnon siihen paikkaan, ja odotus päättyy vain aikakatkaisuunsa. Kohdassa `not_to` tai `not_from` odotus päättyy mihin tahansa muutokseen.\n\nTavallisesti syynä on lainausmerkit mallipohjan ympärillä, puuttuvat aaltosulkeet tai `on` siellä, missä ehto tarvitsee arvon `true`. Lue lisää -linkki luettelee kaikki syyt.\n\n[Muokkaa mallipohja-apuria]({edit}) ja saa jokainen mallipohja tuottamaan `true`, kun sen pitää toteutua. Tilalaukaisin tai tilaehto ei koskaan laske mallipohjaa kohdissa `to`, `from`, `not_to`, `not_from` tai `state`: käytä siellä sen sijaan mallipohjalaukaisinta tai -ehtoa.\n\nSpook 👻 Kamusi.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) sisältää toiminnoissaan mallipohjia, jotka eivät voi koskaan toteutua, tapahtui kodissasi mitä tahansa.\n\n{templates}\n\nSiten kuin ne on kirjoitettu, ne eivät koskaan tuota tulosta `true`. Ehto, jossa sellainen on, pysäyttää toiminnon siihen paikkaan, ja odotus päättyy vain aikakatkaisuunsa. Kohdassa `not_to` tai `not_from` odotus päättyy mihin tahansa muutokseen.\n\nTavallisesti syynä on lainausmerkit mallipohjan ympärillä, puuttuvat aaltosulkeet tai `on` siellä, missä ehto tarvitsee arvon `true`. Lue lisää -linkki luettelee kaikki syyt.\n\n[Muokkaa mallipohja-apuria]({edit}) ja saa jokainen mallipohja tuottamaan `true`, kun sen pitää toteutua. Tilalaukaisin tai tilaehto ei koskaan laske mallipohjaa kohdissa `to`, `from`, `not_to`, `not_from` tai `state`: käytä siellä sen sijaan mallipohjalaukaisinta tai -ehtoa.\n\nSpook Kamusi.",
             "title": "{helper} sisältää mallipohjia, jotka eivät voi koskaan toteutua"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) sisältää laukaisimissaan, ehdoissaan tai toiminnoissaan mallipohjia, jotka eivät voi koskaan toteutua, tapahtui kodissasi mitä tahansa.\n\n{templates}\n\nSiten kuin ne on kirjoitettu, ne eivät koskaan tuota tulosta `true`. Laukaisin, jossa sellainen on, ei koskaan laukea, joten entiteetti ei koskaan päivity. Ehto ei koskaan toteudu, ja odotus päättyy vain aikakatkaisuunsa. Kohdassa `not_to` tai `not_from` ne laukeavat jokaisesta muutoksesta.\n\nTavallisesti syynä on lainausmerkit mallipohjan ympärillä, puuttuvat aaltosulkeet tai `on` siellä, missä ehto tarvitsee arvon `true`. Lue lisää -linkki luettelee kaikki syyt.\n\nTämä mallipohjaentiteetti on YAML-konfiguraatiossasi. Saa sen `template:`-osiossa jokainen mallipohja tuottamaan `true`, kun sen pitää toteutua, ja lataa sitten mallipohjaentiteettisi uudelleen. Tilalaukaisin tai tilaehto ei koskaan laske mallipohjaa kohdissa `to`, `from`, `not_to`, `not_from` tai `state`: käytä siellä sen sijaan mallipohjalaukaisinta tai -ehtoa.\n\nSpook 👻 Kamusi.",
+            "description": "{name} (`{entity_id}`) sisältää laukaisimissaan, ehdoissaan tai toiminnoissaan mallipohjia, jotka eivät voi koskaan toteutua, tapahtui kodissasi mitä tahansa.\n\n{templates}\n\nSiten kuin ne on kirjoitettu, ne eivät koskaan tuota tulosta `true`. Laukaisin, jossa sellainen on, ei koskaan laukea, joten entiteetti ei koskaan päivity. Ehto ei koskaan toteudu, ja odotus päättyy vain aikakatkaisuunsa. Kohdassa `not_to` tai `not_from` ne laukeavat jokaisesta muutoksesta.\n\nTavallisesti syynä on lainausmerkit mallipohjan ympärillä, puuttuvat aaltosulkeet tai `on` siellä, missä ehto tarvitsee arvon `true`. Lue lisää -linkki luettelee kaikki syyt.\n\nTämä mallipohjaentiteetti on YAML-konfiguraatiossasi. Saa sen `template:`-osiossa jokainen mallipohja tuottamaan `true`, kun sen pitää toteutua, ja lataa sitten mallipohjaentiteettisi uudelleen. Tilalaukaisin tai tilaehto ei koskaan laske mallipohjaa kohdissa `to`, `from`, `not_to`, `not_from` tai `state`: käytä siellä sen sijaan mallipohjalaukaisinta tai -ehtoa.\n\nSpook Kamusi.",
             "title": "{name} sisältää mallipohjia, jotka eivät voi koskaan toteutua"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) käyttää alueita, joita en löytänyt kodistasi.\n\n{areas}\n\nSellaista hakeva mallipohja ei saa mitään, ja sitä kohdistava toiminto ohittaa sen.\n\n[Muokkaa mallipohja-apuria]({edit}) ja valitse tarkoittamasi alueet, tai poista vanhat.\n\nSpook 👻 Kamusi.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) käyttää alueita, joita en löytänyt kodistasi.\n\n{areas}\n\nSellaista hakeva mallipohja ei saa mitään, ja sitä kohdistava toiminto ohittaa sen.\n\n[Muokkaa mallipohja-apuria]({edit}) ja valitse tarkoittamasi alueet, tai poista vanhat.\n\nSpook Kamusi.",
             "title": "{helper} käyttää alueita, joita ei enää ole"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) käyttää alueita, joita en löytänyt kodistasi.\n\n{areas}\n\nSellaista hakeva mallipohja ei saa mitään, ja sitä kohdistava toiminto ohittaa sen.\n\nTämä mallipohjaentiteetti on YAML-konfiguraatiossasi. Valitse sen `template:`-osiossa tarkoittamasi alueet tai poista vanhat, ja lataa sitten mallipohjaentiteettisi uudelleen.\n\nSpook 👻 Kamusi.",
+            "description": "{name} (`{entity_id}`) käyttää alueita, joita en löytänyt kodistasi.\n\n{areas}\n\nSellaista hakeva mallipohja ei saa mitään, ja sitä kohdistava toiminto ohittaa sen.\n\nTämä mallipohjaentiteetti on YAML-konfiguraatiossasi. Valitse sen `template:`-osiossa tarkoittamasi alueet tai poista vanhat, ja lataa sitten mallipohjaentiteettisi uudelleen.\n\nSpook Kamusi.",
             "title": "{name} käyttää alueita, joita ei enää ole"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) käyttää laitteita, joita en löytänyt kodistasi.\n\n{devices}\n\nSellaista hakeva mallipohja ei saa mitään, sitä kohdistava toiminto ohittaa sen, ja siihen linkitetty apuri menettää linkkinsä.\n\nUseimmiten laite vaihdettiin. [Muokkaa mallipohja-apuria]({edit}) ja valitse uusi, tai poista vanhat.\n\nSpook 👻 Kamusi.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) käyttää laitteita, joita en löytänyt kodistasi.\n\n{devices}\n\nSellaista hakeva mallipohja ei saa mitään, sitä kohdistava toiminto ohittaa sen, ja siihen linkitetty apuri menettää linkkinsä.\n\nUseimmiten laite vaihdettiin. [Muokkaa mallipohja-apuria]({edit}) ja valitse uusi, tai poista vanhat.\n\nSpook Kamusi.",
             "title": "{helper} käyttää laitteita, joita ei enää ole"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) käyttää laitteita, joita en löytänyt kodistasi.\n\n{devices}\n\nSellaista hakeva mallipohja ei saa mitään, ja sitä kohdistava toiminto ohittaa sen. Laitelaukaisin, -ehto tai -toiminto tarkistetaan, kun mallipohjaentiteettisi latautuvat: seuraavan uudelleenlatauksen tai uudelleenkäynnistyksen jälkeen tämä entiteetti, tai laukaisimen tai ehdon kohdalla kaikki mallipohjaentiteettisi, ei ehkä lataudu.\n\nTämä mallipohjaentiteetti on YAML-konfiguraatiossasi. Valitse sen `template:`-osiossa laite, joka tuli sen tilalle, tai poista vanhat, ja lataa sitten mallipohjaentiteettisi uudelleen.\n\nSpook 👻 Kamusi.",
+            "description": "{name} (`{entity_id}`) käyttää laitteita, joita en löytänyt kodistasi.\n\n{devices}\n\nSellaista hakeva mallipohja ei saa mitään, ja sitä kohdistava toiminto ohittaa sen. Laitelaukaisin, -ehto tai -toiminto tarkistetaan, kun mallipohjaentiteettisi latautuvat: seuraavan uudelleenlatauksen tai uudelleenkäynnistyksen jälkeen tämä entiteetti, tai laukaisimen tai ehdon kohdalla kaikki mallipohjaentiteettisi, ei ehkä lataudu.\n\nTämä mallipohjaentiteetti on YAML-konfiguraatiossasi. Valitse sen `template:`-osiossa laite, joka tuli sen tilalle, tai poista vanhat, ja lataa sitten mallipohjaentiteettisi uudelleen.\n\nSpook Kamusi.",
             "title": "{name} käyttää laitteita, joita ei enää ole"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) käyttää kerroksia, joita en löytänyt kodistasi.\n\n{floors}\n\nSellaista hakeva mallipohja ei saa mitään, ja sitä kohdistava toiminto ohittaa sen.\n\n[Muokkaa mallipohja-apuria]({edit}) ja valitse tarkoittamasi kerrokset, tai poista vanhat.\n\nSpook 👻 Kamusi.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) käyttää kerroksia, joita en löytänyt kodistasi.\n\n{floors}\n\nSellaista hakeva mallipohja ei saa mitään, ja sitä kohdistava toiminto ohittaa sen.\n\n[Muokkaa mallipohja-apuria]({edit}) ja valitse tarkoittamasi kerrokset, tai poista vanhat.\n\nSpook Kamusi.",
             "title": "{helper} käyttää kerroksia, joita ei enää ole"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) käyttää kerroksia, joita en löytänyt kodistasi.\n\n{floors}\n\nSellaista hakeva mallipohja ei saa mitään, ja sitä kohdistava toiminto ohittaa sen.\n\nTämä mallipohjaentiteetti on YAML-konfiguraatiossasi. Valitse sen `template:`-osiossa tarkoittamasi kerrokset tai poista vanhat, ja lataa sitten mallipohjaentiteettisi uudelleen.\n\nSpook 👻 Kamusi.",
+            "description": "{name} (`{entity_id}`) käyttää kerroksia, joita en löytänyt kodistasi.\n\n{floors}\n\nSellaista hakeva mallipohja ei saa mitään, ja sitä kohdistava toiminto ohittaa sen.\n\nTämä mallipohjaentiteetti on YAML-konfiguraatiossasi. Valitse sen `template:`-osiossa tarkoittamasi kerrokset tai poista vanhat, ja lataa sitten mallipohjaentiteettisi uudelleen.\n\nSpook Kamusi.",
             "title": "{name} käyttää kerroksia, joita ei enää ole"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) käyttää tunnisteita, joita en löytänyt kodistasi.\n\n{labels}\n\nSellaista hakeva mallipohja ei saa mitään, ja sitä kohdistava toiminto ohittaa sen.\n\n[Muokkaa mallipohja-apuria]({edit}) ja valitse tarkoittamasi tunnisteet, tai poista vanhat.\n\nSpook 👻 Kamusi.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) käyttää tunnisteita, joita en löytänyt kodistasi.\n\n{labels}\n\nSellaista hakeva mallipohja ei saa mitään, ja sitä kohdistava toiminto ohittaa sen.\n\n[Muokkaa mallipohja-apuria]({edit}) ja valitse tarkoittamasi tunnisteet, tai poista vanhat.\n\nSpook Kamusi.",
             "title": "{helper} käyttää tunnisteita, joita ei enää ole"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) käyttää tunnisteita, joita en löytänyt kodistasi.\n\n{labels}\n\nSellaista hakeva mallipohja ei saa mitään, ja sitä kohdistava toiminto ohittaa sen.\n\nTämä mallipohjaentiteetti on YAML-konfiguraatiossasi. Valitse sen `template:`-osiossa tarkoittamasi tunnisteet tai poista vanhat, ja lataa sitten mallipohjaentiteettisi uudelleen.\n\nSpook 👻 Kamusi.",
+            "description": "{name} (`{entity_id}`) käyttää tunnisteita, joita en löytänyt kodistasi.\n\n{labels}\n\nSellaista hakeva mallipohja ei saa mitään, ja sitä kohdistava toiminto ohittaa sen.\n\nTämä mallipohjaentiteetti on YAML-konfiguraatiossasi. Valitse sen `template:`-osiossa tarkoittamasi tunnisteet tai poista vanhat, ja lataa sitten mallipohjaentiteettisi uudelleen.\n\nSpook Kamusi.",
             "title": "{name} käyttää tunnisteita, joita ei enää ole"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) tarkistaa tiloja, joita en ole nähnyt.\n\n{states}\n\nMallipohja, joka vertaa entiteettiä johonkin näistä, ei ole koskaan tosi, eikä sen toiminnoissa sellaista etsivä ehto koskaan toteudu.\n\n[Muokkaa mallipohja-apuria]({edit}) ja vertaa kirjoitusasua entiteetin todelliseen tilaan. `On` ja `on` ovat eri asioita.\n\nSpook 👻 Kamusi.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) tarkistaa tiloja, joita en ole nähnyt.\n\n{states}\n\nMallipohja, joka vertaa entiteettiä johonkin näistä, ei ole koskaan tosi, eikä sen toiminnoissa sellaista etsivä ehto koskaan toteudu.\n\n[Muokkaa mallipohja-apuria]({edit}) ja vertaa kirjoitusasua entiteetin todelliseen tilaan. `On` ja `on` ovat eri asioita.\n\nSpook Kamusi.",
             "title": "{helper} tarkistaa tiloja, joita en ole nähnyt"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) tarkistaa tiloja, joita en ole nähnyt.\n\n{states}\n\nMallipohja, joka vertaa entiteettiä johonkin näistä, ei ole koskaan tosi, sellaista odottava laukaisin ei koskaan laukea, eikä sellaista etsivä ehto koskaan toteudu.\n\nTämä mallipohjaentiteetti on YAML-konfiguraatiossasi. Vertaa sen `template:`-osiossa kirjoitusasua entiteetin todelliseen tilaan, ja lataa sitten mallipohjaentiteettisi uudelleen. `On` ja `on` ovat eri asioita.\n\nSpook 👻 Kamusi.",
+            "description": "{name} (`{entity_id}`) tarkistaa tiloja, joita en ole nähnyt.\n\n{states}\n\nMallipohja, joka vertaa entiteettiä johonkin näistä, ei ole koskaan tosi, sellaista odottava laukaisin ei koskaan laukea, eikä sellaista etsivä ehto koskaan toteudu.\n\nTämä mallipohjaentiteetti on YAML-konfiguraatiossasi. Vertaa sen `template:`-osiossa kirjoitusasua entiteetin todelliseen tilaan, ja lataa sitten mallipohjaentiteettisi uudelleen. `On` ja `on` ovat eri asioita.\n\nSpook Kamusi.",
             "title": "{name} tarkistaa tiloja, joita en ole nähnyt"
         },
         "unknown_integration_entities": {
             "title": "Integraation {domain} jälkeensä jättämät entiteetit",
-            "description": "Home Assistant ei löydä integraatiota `{domain}`, mutta sillä on yhä nämä sen entiteetit.\n\n{entities}\n\nMikään ei enää päivitä niitä. Yleensä integraatio on poistettu kansiosta `custom_components`, sen versio on estetty, tai sen manifestia ei voi lukea. Kahdessa jälkimmäisessä tapauksessa Home Assistant kirjaa virheen jokaisella käynnistyksellä.\n\nKäytätkö sitä vielä? Asenna se uudelleen, tai versio, jota ei ole estetty, ja käynnistä Home Assistant uudelleen. Etkö tarvitse sitä enää? Poista jokainen entiteetti [Entiteetit-sivulla](/config/entities): valitse se, avaa sen asetukset ja valitse **Poista**.\n\nSpook 👻 Kamusi."
+            "description": "Home Assistant ei löydä integraatiota `{domain}`, mutta sillä on yhä nämä sen entiteetit.\n\n{entities}\n\nMikään ei enää päivitä niitä. Yleensä integraatio on poistettu kansiosta `custom_components`, sen versio on estetty, tai sen manifestia ei voi lukea. Kahdessa jälkimmäisessä tapauksessa Home Assistant kirjaa virheen jokaisella käynnistyksellä.\n\nKäytätkö sitä vielä? Asenna se uudelleen, tai versio, jota ei ole estetty, ja käynnistä Home Assistant uudelleen. Etkö tarvitse sitä enää? Poista jokainen entiteetti [Entiteetit-sivulla](/config/entities): valitse se, avaa sen asetukset ja valitse **Poista**.\n\nSpook Kamusi."
         },
         "unknown_integration_option_references": {
             "title": "{title} käyttää asetuksissaan entiteettejä, joita ei enää ole",
-            "description": "Integraation {title} ({integration}) asetukset käyttävät entiteettejä, joita ei enää ole.\n\n{entities}\n\nIntegraatio ei saa tietää asetuksissaan olevan entiteetin poistamisesta tai uudelleennimeämisestä. Se jatkaa työskentelyä entiteetin kanssa, jota ei ole.\n\nAvaa [integraatio {integration}](/config/integrations/integration/{domain}), valitse **Määritä** kohdassa {title} ja valitse entiteetit, joita sen pitäisi nyt käyttää. En muuta toisen integraation asetuksia.\n\nSpook 👻 Kamusi."
+            "description": "Integraation {title} ({integration}) asetukset käyttävät entiteettejä, joita ei enää ole.\n\n{entities}\n\nIntegraatio ei saa tietää asetuksissaan olevan entiteetin poistamisesta tai uudelleennimeämisestä. Se jatkaa työskentelyä entiteetin kanssa, jota ei ole.\n\nAvaa [integraatio {integration}](/config/integrations/integration/{domain}), valitse **Määritä** kohdassa {title} ja valitse entiteetit, joita sen pitäisi nyt käyttää. En muuta toisen integraation asetuksia.\n\nSpook Kamusi."
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper} käyttää lähde-entiteettejä, joita en löytänyt",
-            "description": "Apuri {helper} (`{domain}`, `{entity_id}`) käyttää lähde-entiteettejä, joita en löytänyt.\n\n{sources}\n\nIlman lähteitään tämä apuri ei toimi. Vielä käynnistyvän integraation lähde näyttää samalta: silloin tämä korjaus katoaa itsestään.\n\nOsoita YAML-määrityksissäsi apuri entiteettiin, joka tuli sen tilalle, tai poista apuri. Käynnistä sitten Home Assistant uudelleen, tai lataa apuri uudelleen, jos sen voi ladata uudelleen.\n\nSpook 👻 Kamusi."
+            "description": "Apuri {helper} (`{domain}`, `{entity_id}`) käyttää lähde-entiteettejä, joita en löytänyt.\n\n{sources}\n\nIlman lähteitään tämä apuri ei toimi. Vielä käynnistyvän integraation lähde näyttää samalta: silloin tämä korjaus katoaa itsestään.\n\nOsoita YAML-määrityksissäsi apuri entiteettiin, joka tuli sen tilalle, tai poista apuri. Käynnistä sitten Home Assistant uudelleen, tai lataa apuri uudelleen, jos sen voi ladata uudelleen.\n\nSpook Kamusi."
         },
         "unused_custom_integrations": {
             "title": "{integration} on asennettu, eikä mikään käytä sitä",
@@ -1965,7 +1965,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} on asennettu, eikä mikään käytä sitä",
-                        "description": "Mukautettu integraatio {integration} (`{domain}`) on ollut asennettuna {since} lähtien, tai kauemmin, eikä mikään käytä sitä. Sitä ei ole lisätty Integraatiot-sivulla, se ei ole YAML-määrityksissäsi, eikä mikään muu integraatio tarvitse sitä.\n\nAsensit sen Marketplacesta. Etkö tarvitse sitä enää? Valitse **Poista se Marketplacen kautta**. Tarkistan vielä kerran, ettei mikään käytä sitä, ja pyydän sitten Marketplacea poistamaan sen asennuksen, samoin kuin [sen sivulla Marketplacessa](/marketplace/repository/{repository_id}).\n\nAiotko vielä käyttää sitä? Säilytä se, niin jätän sen rauhaan.\n\nSpook 👻 Kamusi.",
+                        "description": "Mukautettu integraatio {integration} (`{domain}`) on ollut asennettuna {since} lähtien, tai kauemmin, eikä mikään käytä sitä. Sitä ei ole lisätty Integraatiot-sivulla, se ei ole YAML-määrityksissäsi, eikä mikään muu integraatio tarvitse sitä.\n\nAsensit sen Marketplacesta. Etkö tarvitse sitä enää? Valitse **Poista se Marketplacen kautta**. Tarkistan vielä kerran, ettei mikään käytä sitä, ja pyydän sitten Marketplacea poistamaan sen asennuksen, samoin kuin [sen sivulla Marketplacessa](/marketplace/repository/{repository_id}).\n\nAiotko vielä käyttää sitä? Säilytä se, niin jätän sen rauhaan.\n\nSpook Kamusi.",
                         "menu_options": {
                             "remove": "Poista se Marketplacen kautta",
                             "ignore": "Säilytä se, lopeta asiasta ilmoittelu",
@@ -1982,7 +1982,7 @@
                     "ignored_entry": "Integraatiolla {integration} on yhä sivuutettu merkintä [Integraatiot-sivulla](/config/integrations/dashboard), ja Marketplace pitää integraation, jolla on minkä tahansa tyyppinen merkintä. Poista ensin tuo sivuutettu merkintä ja yritä sitten uudelleen."
                 },
                 "create_entry": {
-                    "removed": "Marketplace poisti integraation {integration} asennuksen. Kun Home Assistant tarvitsee uudelleenkäynnistyksen viimeistelyyn, Marketplace pyytää sitä Korjauksissa.\n\nSpook 👻 Kamusi."
+                    "removed": "Marketplace poisti integraation {integration} asennuksen. Kun Home Assistant tarvitsee uudelleenkäynnistyksen viimeistelyyn, Marketplace pyytää sitä Korjauksissa.\n\nSpook Kamusi."
                 }
             }
         },
@@ -1992,7 +1992,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} on asennettu, eikä mikään käytä sitä",
-                        "description": "Mukautettu integraatio {integration} (`{domain}`) on ollut asennettuna {since} lähtien, tai kauemmin, eikä mikään käytä sitä. Sitä ei ole lisätty Integraatiot-sivulla, se ei ole YAML-määrityksissäsi, eikä mikään muu integraatio tarvitse sitä.\n\nSe on määrityksesi kansiossa `{folder}`. Etkö tarvitse sitä enää? Valitse **Poista tämä kansio**. Tarkistan vielä kerran, ettei mikään käytä sitä, ja poistan sitten kansion. Home Assistantin uudelleenkäynnistys viimeistelee työn.\n\nAiotko vielä käyttää sitä? Säilytä se, niin jätän sen rauhaan.\n\nSpook 👻 Kamusi.",
+                        "description": "Mukautettu integraatio {integration} (`{domain}`) on ollut asennettuna {since} lähtien, tai kauemmin, eikä mikään käytä sitä. Sitä ei ole lisätty Integraatiot-sivulla, se ei ole YAML-määrityksissäsi, eikä mikään muu integraatio tarvitse sitä.\n\nSe on määrityksesi kansiossa `{folder}`. Etkö tarvitse sitä enää? Valitse **Poista tämä kansio**. Tarkistan vielä kerran, ettei mikään käytä sitä, ja poistan sitten kansion. Home Assistantin uudelleenkäynnistys viimeistelee työn.\n\nAiotko vielä käyttää sitä? Säilytä se, niin jätän sen rauhaan.\n\nSpook Kamusi.",
                         "menu_options": {
                             "remove": "Poista tämä kansio",
                             "ignore": "Säilytä se, lopeta asiasta ilmoittelu",
@@ -2010,7 +2010,7 @@
                     "failed": "En pystynyt poistamaan kansiota `{folder}`. Lokista näkyy miksi. Poista se itse ja käynnistä Home Assistant uudelleen."
                 },
                 "create_entry": {
-                    "removed": "Poistin kansion `{folder}`. Viimeistele käynnistämällä Home Assistant uudelleen: siihen asti se listaa integraation {integration} yhä asennetuksi.\n\nSpook 👻 Kamusi."
+                    "removed": "Poistin kansion `{folder}`. Viimeistele käynnistämällä Home Assistant uudelleen: siihen asti se listaa integraation {integration} yhä asennetuksi.\n\nSpook Kamusi."
                 }
             }
         },
@@ -2018,13 +2018,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Katselen ensimmäistä kertaa ympärilleni kodissasi. Mitä löydän, näkyy täällä Korjauksissa, heti tämän viestin alla.\n\nKaikki se oli olemassa jo ennen kuin tulin. Mikään ei hajonnut tänään, eikä mikään siitä ole kiireellistä. Ota rauhassa.\n\nAvoinna juuri nyt: {count}\n\nHelpoin tapa käydä ne läpi on [paneelini](/spook/repairs): yksi luettelo, jossa kerrotaan mitä kukin tarkoittaa, ja tapa ohittaa se, mistä et välitä. Tai poimi ne yksi kerrallaan täältä.\n\nValitse **Selvä** pannaksesi tämän viestin pois. Viikon kuluttua se katoaa itsestään.\n\nSpook 👻 Kamusi.",
+                        "description": "Katselen ensimmäistä kertaa ympärilleni kodissasi. Mitä löydän, näkyy täällä Korjauksissa, heti tämän viestin alla.\n\nKaikki se oli olemassa jo ennen kuin tulin. Mikään ei hajonnut tänään, eikä mikään siitä ole kiireellistä. Ota rauhassa.\n\nAvoinna juuri nyt: {count}\n\nHelpoin tapa käydä ne läpi on [paneelini](/spook/repairs): yksi luettelo, jossa kerrotaan mitä kukin tarkoittaa, ja tapa ohittaa se, mistä et välitä. Tai poimi ne yksi kerrallaan täältä.\n\nValitse **Selvä** pannaksesi tämän viestin pois. Viikon kuluttua se katoaa itsestään.\n\nSpook Kamusi.",
                         "submit": "Selvä",
-                        "title": "Spook muutti taloon 👻"
+                        "title": "Spook muutti taloon"
                     }
                 },
                 "create_entry": {
-                    "default": "Viesti pantu pois. Löydökseni pysyvät täällä Korjauksissa ja [paneelissani](/spook/repairs).\n\nSpook 👻 Kamusi."
+                    "default": "Viesti pantu pois. Löydökseni pysyvät täällä Korjauksissa ja [paneelissani](/spook/repairs).\n\nSpook Kamusi."
                 }
             },
             "title": "Spook muutti taloon: aloita tästä"
@@ -8868,10 +8868,10 @@
                 "label": "Valitse väri"
             },
             "format": {
-                "label": "👻 Muotoile templaatti"
+                "label": "Muotoile templaatti"
             },
             "problems": {
-                "label": "👻 Näytä löydetyt ongelmat: {count}"
+                "label": "Näytä löydetyt ongelmat: {count}"
             },
             "action_help": {
                 "required": "Pakollinen",

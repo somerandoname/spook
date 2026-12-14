@@ -41,7 +41,7 @@
       "source": "cd16107f5204fbd0",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "To-do list: Add items 👻": "To-do-Liste: Einträge hinzufügen 👻",
+        "To-do list: Add items": "To-do-Liste: Einträge hinzufügen",
         "Targets": "Ziele",
         "Items": "Einträge",
         "Due date": "Fälligkeitsdatum",
@@ -67,7 +67,7 @@
       "source": "d982ce02d15fe53c",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "To-do list: Set items status 👻": "To-do-Liste: Status von Einträgen festlegen 👻",
+        "To-do list: Set items status": "To-do-Liste: Status von Einträgen festlegen",
         "Targets": "Ziele",
         "Status": "Status",
         "Completed": "Erledigt",
@@ -92,7 +92,7 @@
       "source": "f549b83b430657e0",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "To-do list: Move item 👻": "To-do-Liste: Eintrag verschieben 👻",
+        "To-do list: Move item": "To-do-Liste: Eintrag verschieben",
         "Targets": "Ziele",
         "Item": "Eintrag",
         "Position": "Position",
@@ -118,7 +118,7 @@
       "source": "ba6f8165eb61de15",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "To-do list: Copy items 👻": "To-do-Liste: Einträge kopieren 👻",
+        "To-do list: Copy items": "To-do-Liste: Einträge kopieren",
         "Targets": "Ziele",
         "Destination list": "Zielliste",
         "Items": "Einträge",
@@ -146,7 +146,7 @@
       "source": "644382de55692a7d",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "To-do list: Move items 👻": "To-do-Liste: Einträge verschieben 👻",
+        "To-do list: Move items": "To-do-Liste: Einträge verschieben",
         "Targets": "Ziele",
         "Destination list": "Zielliste",
         "Items": "Einträge",
@@ -171,7 +171,7 @@
       "source": "4c9fc5ca6b79541a",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "To-do list: Shift due 👻": "To-do-Liste: Fälligkeit verschieben 👻",
+        "To-do list: Shift due": "To-do-Liste: Fälligkeit verschieben",
         "Targets": "Ziele",
         "Duration": "Dauer",
         "Items": "Einträge",

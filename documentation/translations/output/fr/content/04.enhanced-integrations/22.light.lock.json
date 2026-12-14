@@ -40,7 +40,7 @@
       "source": "879caff6232509b9",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Light: Set brightness 👻": "Lumière: Régler la luminosité 👻",
+        "Light: Set brightness": "Lumière: Régler la luminosité",
         "Targets": "Cibles",
         "Brightness": "Luminosité",
         "Transition": "Transition",
@@ -80,7 +80,7 @@
       "source": "0af1c8e49955b221",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Light: Increase brightness 👻": "Lumière: Augmenter la luminosité 👻",
+        "Light: Increase brightness": "Lumière: Augmenter la luminosité",
         "Targets": "Cibles",
         "Step": "Palier",
         "Transition": "Transition",
@@ -120,7 +120,7 @@
       "source": "ab49e59fae48ee7a",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Light: Decrease brightness 👻": "Lumière: Diminuer la luminosité 👻",
+        "Light: Decrease brightness": "Lumière: Diminuer la luminosité",
         "Targets": "Cibles",
         "Step": "Palier",
         "Transition": "Transition",
@@ -160,7 +160,7 @@
       "source": "c7a5a7e0482a133a",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Light: Set color 👻": "Lumière: Régler la couleur 👻",
+        "Light: Set color": "Lumière: Régler la couleur",
         "Targets": "Cibles",
         "Color": "Couleur",
         "Transition": "Transition",
@@ -200,7 +200,7 @@
       "source": "ab3e80fd1fd9e2d0",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Light: Set color temperature 👻": "Lumière: Régler la température de couleur 👻",
+        "Light: Set color temperature": "Lumière: Régler la température de couleur",
         "Targets": "Cibles",
         "Color temperature": "Température de couleur",
         "Transition": "Transition",
@@ -239,7 +239,7 @@
       "source": "bd8042e4f5374c08",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Light: Increase color temperature 👻": "Lumière: Augmenter la température de couleur 👻",
+        "Light: Increase color temperature": "Lumière: Augmenter la température de couleur",
         "Targets": "Cibles",
         "Step": "Palier",
         "Transition": "Transition",
@@ -278,7 +278,7 @@
       "source": "309056dcf21a62ee",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Light: Decrease color temperature 👻": "Lumière: Diminuer la température de couleur 👻",
+        "Light: Decrease color temperature": "Lumière: Diminuer la température de couleur",
         "Targets": "Cibles",
         "Step": "Palier",
         "Transition": "Transition",
@@ -317,7 +317,7 @@
       "source": "b78e0693e297e3f3",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Light: Set effect 👻": "Lumière: Régler l'effet 👻",
+        "Light: Set effect": "Lumière: Régler l'effet",
         "Targets": "Cibles",
         "Effect": "Effet",
         "Save": "Enregistrer",
@@ -357,8 +357,8 @@
       "glossary": {
         "Options": "Options",
         "Add action": "Ajouter une action",
-        "Light: Next effect 👻": "Lumière: Effet suivant 👻",
-        "Light: Previous effect 👻": "Lumière: Effet précédent 👻",
+        "Light: Next effect": "Lumière: Effet suivant",
+        "Light: Previous effect": "Lumière: Effet précédent",
         "Targets": "Cibles",
         "Cycle": "Cyclique",
         "Save": "Enregistrer",
@@ -399,7 +399,7 @@
       "source": "cb16387567d64cc0",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Light: Turn on for 👻": "Lumière: Allumer pendant 👻",
+        "Light: Turn on for": "Lumière: Allumer pendant",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Save": "Enregistrer",
@@ -441,7 +441,7 @@
       "source": "08b6f7494fea7ece",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Light: Turn off for 👻": "Lumière: Éteindre pendant 👻",
+        "Light: Turn off for": "Lumière: Éteindre pendant",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Save": "Enregistrer",
@@ -483,7 +483,7 @@
       "source": "da506e7b91e85003",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Light: Fade 👻": "Lumière: Variation progressive 👻",
+        "Light: Fade": "Lumière: Variation progressive",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Brightness": "Luminosité",
@@ -530,7 +530,7 @@
       "source": "911630daf3169c4a",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Light: Stop fade 👻": "Lumière: Arrêter la variation 👻",
+        "Light: Stop fade": "Lumière: Arrêter la variation",
         "Targets": "Cibles",
         "Save": "Enregistrer",
         "action": "action",

@@ -20,7 +20,7 @@
                     "source": "Un sensor que va sumant, com el total d'hores que ha funcionat una bomba de calor. Compta això en lloc dels dies del calendari. Opcional."
                 },
                 "description": "Una tasca que es repeteix, com canviar el filtre d'aire cada 90 dies. Obtens un sensor que diu quan toca, i un botó per prémer quan estigui feta.",
-                "title": "Tasca recurrent 👻"
+                "title": "Tasca recurrent"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Torna a començar a comptar quan estigui feta, o mantén un ritme fix.",
                     "source": "Un sensor que va sumant, com el total d'hores que ha funcionat una bomba de calor. Compta això en lloc dels dies del calendari. Opcional."
                 },
-                "title": "Tasca recurrent 👻"
+                "title": "Tasca recurrent"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Tasca recurrent 👻"
+    "title": "Tasca recurrent"
 }

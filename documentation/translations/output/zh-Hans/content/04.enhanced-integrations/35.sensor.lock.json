@@ -41,7 +41,7 @@
       "glossary": {
         "Display precision": "显示精度",
         "Add action": "添加动作",
-        "Sensor: Set display precision 👻": "传感器: 设置显示精度 👻",
+        "Sensor: Set display precision": "传感器: 设置显示精度",
         "Entity": "实体",
         "Save": "保存",
         "Attribute": "属性",
@@ -85,7 +85,7 @@
       "glossary": {
         "Unit of measurement": "计量单位",
         "Add action": "添加动作",
-        "Sensor: Set unit of measurement 👻": "传感器: 设置计量单位 👻",
+        "Sensor: Set unit of measurement": "传感器: 设置计量单位",
         "Entity": "实体",
         "Save": "保存",
         "Attribute": "属性",

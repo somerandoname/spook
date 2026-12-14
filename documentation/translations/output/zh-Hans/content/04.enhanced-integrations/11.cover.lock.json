@@ -42,7 +42,7 @@
       "source": "944e6a0d0b661cc7",
       "glossary": {
         "Add action": "添加动作",
-        "Cover: Increase position 👻": "卷帘: 增加位置 👻",
+        "Cover: Increase position": "卷帘: 增加位置",
         "Targets": "目标",
         "Step": "步长",
         "Save": "保存",
@@ -82,7 +82,7 @@
       "source": "3ba67e97f52b4154",
       "glossary": {
         "Add action": "添加动作",
-        "Cover: Decrease position 👻": "卷帘: 减少位置 👻",
+        "Cover: Decrease position": "卷帘: 减少位置",
         "Targets": "目标",
         "Step": "步长",
         "Save": "保存",
@@ -121,7 +121,7 @@
       "source": "f4afa446fddda0ef",
       "glossary": {
         "Add action": "添加动作",
-        "Cover: Increase tilt position 👻": "卷帘: 增大倾斜位置 👻",
+        "Cover: Increase tilt position": "卷帘: 增大倾斜位置",
         "Targets": "目标",
         "Step": "步长",
         "Save": "保存",
@@ -160,7 +160,7 @@
       "source": "b5b2f641e745386c",
       "glossary": {
         "Add action": "添加动作",
-        "Cover: Decrease tilt position 👻": "卷帘: 减小倾斜位置 👻",
+        "Cover: Decrease tilt position": "卷帘: 减小倾斜位置",
         "Targets": "目标",
         "Step": "步长",
         "Save": "保存",

@@ -39,7 +39,7 @@
       "source": "310fc99dc1ae3365",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Humidifier: Increase humidity 👻": "Luchtbevochtiger: Vochtigheid verhogen 👻",
+        "Humidifier: Increase humidity": "Luchtbevochtiger: Vochtigheid verhogen",
         "Targets": "Doelen",
         "Step": "Stap",
         "Save": "Opslaan",
@@ -62,7 +62,7 @@
       "source": "0d02bd1420b969a9",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Humidifier: Decrease humidity 👻": "Luchtbevochtiger: Vochtigheid verlagen 👻",
+        "Humidifier: Decrease humidity": "Luchtbevochtiger: Vochtigheid verlagen",
         "Targets": "Doelen",
         "Step": "Stap",
         "Save": "Opslaan",
@@ -85,7 +85,7 @@
       "source": "319cd5155855a236",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Humidifier: Turn on for 👻": "Luchtbevochtiger: Aanzetten voor 👻",
+        "Humidifier: Turn on for": "Luchtbevochtiger: Aanzetten voor",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Save": "Opslaan",
@@ -111,7 +111,7 @@
       "source": "1653d854c86f979e",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Humidifier: Turn off for 👻": "Luchtbevochtiger: Uitzetten voor 👻",
+        "Humidifier: Turn off for": "Luchtbevochtiger: Uitzetten voor",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Save": "Opslaan",
@@ -137,8 +137,8 @@
       "source": "5dfbcf026b9620f9",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Humidifier: Next mode 👻": "Luchtbevochtiger: Volgende modus 👻",
-        "Humidifier: Previous mode 👻": "Luchtbevochtiger: Vorige modus 👻",
+        "Humidifier: Next mode": "Luchtbevochtiger: Volgende modus",
+        "Humidifier: Previous mode": "Luchtbevochtiger: Vorige modus",
         "Targets": "Doelen",
         "Cycle": "Cyclisch",
         "Options": "Opties",

@@ -13,7 +13,7 @@ menu:
   description: Disparadores, condiciones y acciones para el editor de automatización.
 
 hero:
-  headline: Disparadores, condiciones y acciones 🧰
+  headline: Disparadores, condiciones y acciones
   title: Automatizaciones, sin apaños.
   description: Spook añade {triggers} disparadores, {conditions} condiciones y {actions} acciones para todo aquello para lo que no parabas de crear ayudantes. Viven en el editor de automatización, justo al lado de los que trae Home Assistant.
   screenshot: automation-editor
@@ -43,7 +43,7 @@ sections:
     alt: El cuadro de diálogo Añadir acción del editor de automatización, con la búsqueda Posponer y la acción Posponer de Spook resaltada.
     features:
       - title: Busca, selecciona, listo
-        description: Las acciones de Spook aparecen cuando añades una acción, cada una marcada con un 👻.
+        description: Las acciones de Spook aparecen cuando añades una acción, cada una marcada con un.
         icon: i-mdi-magnify
       - title: Sobrevive a un reinicio
         description: Pospuesto es pospuesto. Que Home Assistant se reinicie entre medias no la despierta antes de tiempo.

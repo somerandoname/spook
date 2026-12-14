@@ -13,7 +13,7 @@ menu:
   description: Schede, temi e icone. Niente YAML.
 
 hero:
-  headline: Proprio lì, sulla tua plancia 👻
+  headline: Proprio lì, sulla tua plancia
   title: Tutto quello che ha bisogno di te, in una pagina.
   description: Batterie scariche, dispositivi che sono spariti, un'integrazione che non è partita, un'automazione rimandata. La plancia Spook li mette insieme e si riempie da sola. Aggiungila, e non c'è niente da configurare. Una scheda che non ha niente da dire non c'è.
   screenshot: spook-dashboard
@@ -43,7 +43,7 @@ sections:
     alt: Una plancia di Home Assistant con il tema Spook, e le luci del soggiorno, della cucina e del piano di sopra in riquadri.
     features:
       - title: Facili da trovare
-        description: Ognuno finisce con 👻, così li trovi subito nella scelta del tema.
+        description: Ognuno finisce con, così li trovi subito nella scelta del tema.
         icon: i-mdi-palette-outline
       - title: Per i tuoi occhi
         description: Versioni ad alto contrasto, per il daltonismo, attenuate e di mezzanotte, per i tuoi occhi e il tuo schermo.

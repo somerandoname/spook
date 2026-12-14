@@ -13,7 +13,7 @@ menu:
   description: 一个数字，看你的家状况如何。
 
 hero:
-  headline: 家里怎么样？👻
+  headline: 家里怎么样？
   title: 整个家，一个数字。
   description: 超过 120 项检查会查看你搭建的东西、正在运行的东西、更新、备份、安全，以及底下的那台机器。只有出错的地方才扣分。Spook 把这些变成一个 0 到 100 的数字，上面加上它的心情，并告诉你什么最能让它开心。
   screenshot: panel-guide-home

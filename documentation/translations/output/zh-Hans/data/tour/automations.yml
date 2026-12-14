@@ -13,7 +13,7 @@ menu:
   description: 为自动化编辑器带来的触发条件、条件和动作。
 
 hero:
-  headline: 触发条件、条件和动作 🧰
+  headline: 触发条件、条件和动作
   title: 自动化，不用变通办法。
   description: Spook 添加了 {triggers} 个触发条件、{conditions} 个条件和 {actions} 个动作，用在那些你一直靠搭辅助元素来解决的事情上。它们就在自动化编辑器里，紧挨着 Home Assistant 自带的那些。
   screenshot: automation-editor
@@ -43,7 +43,7 @@ sections:
     alt: 自动化编辑器中的“添加动作”对话框，搜索了“打盹”，Spook 的“自动化：打盹”动作被框了出来。
     features:
       - title: 搜索、选择、完成
-        description: 添加动作时就能看到 Spook 的动作，每个都标着 👻。
+        description: 添加动作时就能看到 Spook 的动作，每个都标着。
         icon: i-mdi-magnify
       - title: 重启也不怕
         description: 打盹就是打盹。中途 Home Assistant 重启，也不会提前把它叫醒。

@@ -1,10 +1,10 @@
 {
     "config": {
         "abort": {
-            "already_spooked": "Spook 已經在這裡鬧鬼了 👻\n\n一棟房子有一個幽靈就夠了。您可以在[裝置與服務](/config/integrations/integration/spook)中找到 Spook。",
-            "enabled_existing": "Spook 又醒過來了 👻\n\n給它一點時間四處看看。它發現的任何問題都會顯示在[修復](/config/repairs)中。",
-            "enable_failed": "Spook 沒能醒過來 👻\n\n請嘗試在[裝置與服務](/config/integrations/integration/spook)中手動重新啟用它。",
-            "kept_sleeping": "Spook 繼續睡覺 👻\n\n想念它了嗎？您隨時可以在[裝置與服務](/config/integrations/integration/spook)中喚醒它。",
+            "already_spooked": "Spook 已經在這裡鬧鬼了\n\n一棟房子有一個幽靈就夠了。您可以在[裝置與服務](/config/integrations/integration/spook)中找到 Spook。",
+            "enabled_existing": "Spook 又醒過來了\n\n給它一點時間四處看看。它發現的任何問題都會顯示在[修復](/config/repairs)中。",
+            "enable_failed": "Spook 沒能醒過來\n\n請嘗試在[裝置與服務](/config/integrations/integration/spook)中手動重新啟用它。",
+            "kept_sleeping": "Spook 繼續睡覺\n\n想念它了嗎？您隨時可以在[裝置與服務](/config/integrations/integration/spook)中喚醒它。",
             "not_needed": "這裡已經沒什麼可設定的了：已經有別的東西負責這臺裝置了。",
             "handed_off": "接下來由 {name} 的設定接手。",
             "not_accepted": "{name} 已安裝，但它沒有接受這臺裝置：{reason}\n\n在 Home Assistant 重啟之前，Spook 不會再為這臺裝置推薦它。",
@@ -22,7 +22,7 @@
         "step": {
             "user": {
                 "description": "Spook 在您的 Home Assistant 裡四處飄蕩，尋找幽靈：指向已不存在之物的參照，以及沒人清理的殘留。它發現的一切都會在「修復」中回報。\n\n它還擴充了您的自動化和腳本的能力，提供額外的動作、觸發條件、條件和輔助項目，讓自動化更加強大。\n\n先說清楚：Spook 不是 Home Assistant 的一部分。它是一個自訂整合，會鑽進一些從未邀請過它的地方。如果出現奇怪的情況，請先懷疑 Spook，並[告訴我們]({issue_tracker_url})。\n\n準備好被 Spook 纏上了嗎？",
-                "title": "哇！來認識一下 Spook，您的好夥伴 👻"
+                "title": "哇！來認識一下 Spook，您的好夥伴"
             },
             "already_configured": {
                 "description": "Spook 已經設定好了，但有人把它關掉了。要叫醒它嗎？",
@@ -30,7 +30,7 @@
                     "enable_existing": "叫醒 Spook",
                     "keep_sleeping": "讓它繼續睡"
                 },
-                "title": "Spook 正在睡覺 👻"
+                "title": "Spook 正在睡覺"
             },
             "choose": {
                 "title": "選擇一個整合",
@@ -58,7 +58,7 @@
             }
         },
         "create_entry": {
-            "welcome": "我來了 👻\n\n給我幾分鐘四處看看。我很可能會發現一些東西。它們本來就存在。今天沒有什麼壞掉。您可以在[修復](/config/repairs)中找到它們。\n\n想用一個數字看看您家的情況嗎？[打開我的面板](/spook)。之後，您可以在側邊欄中找到它，名稱是 **Spook**。沒看到？前往**設定** > **裝置與服務** > **Spook**，然後選擇 **Spook 設定**。\n\n第一次見我？[您的最初十分鐘]({documentation_url}/usage)會帶您熟悉一下。"
+            "welcome": "我來了\n\n給我幾分鐘四處看看。我很可能會發現一些東西。它們本來就存在。今天沒有什麼壞掉。您可以在[修復](/config/repairs)中找到它們。\n\n想用一個數字看看您家的情況嗎？[打開我的面板](/spook)。之後，您可以在側邊欄中找到它，名稱是 **Spook**。沒看到？前往**設定** > **裝置與服務** > **Spook**，然後選擇 **Spook 設定**。\n\n第一次見我？[您的最初十分鐘]({documentation_url}/usage)會帶您熟悉一下。"
         },
         "error": {
             "not_installed": "{name} 尚未安裝。請先在市場中安裝它，然後選擇「繼續」。"
@@ -462,7 +462,7 @@
             "message": "請提供要變更的最小值、最大值或步進值。"
         },
         "spooked": {
-            "message": "嚇到了吧！👻"
+            "message": "嚇到了吧！"
         },
         "timer_not_editable": {
             "message": "此計時器無法編輯：{entity_id}。"
@@ -1226,27 +1226,27 @@
     },
     "issues": {
         "automation_unknown_area_references": {
-            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化引用了以下 Home Assistant 無法辨識的區域：\n\n{areas}\n\n\n\n要修復此錯誤，請 [編輯此自動化]({edit}) 並移除這些不存在的區域。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化引用了以下 Home Assistant 無法辨識的區域：\n\n{areas}\n\n\n\n要修復此錯誤，請 [編輯此自動化]({edit}) 並移除這些不存在的區域。\n\nSpook 您的好夥伴。",
             "title": "在以下項目中使用了未知區域：{automation}"
         },
         "automation_unknown_device_references": {
-            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化引用了以下 Home Assistant 無法辨識的裝置：\n\n{devices}\n\n\n\n要修復此錯誤，請 [編輯此自動化]({edit}) 並移除這些不存在的裝置。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化引用了以下 Home Assistant 無法辨識的裝置：\n\n{devices}\n\n\n\n要修復此錯誤，請 [編輯此自動化]({edit}) 並移除這些不存在的裝置。\n\nSpook 您的好夥伴。",
             "title": "在以下項目中使用了未知裝置：{automation}"
         },
         "automation_unknown_entity_references": {
-            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化引用了以下 Home Assistant 無法辨識的實體：\n\n{entities}\n\n\n\n要修復此錯誤，請 [編輯此自動化]({edit}) 並移除這些不存在的實體。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化引用了以下 Home Assistant 無法辨識的實體：\n\n{entities}\n\n\n\n要修復此錯誤，請 [編輯此自動化]({edit}) 並移除這些不存在的實體。\n\nSpook 您的好夥伴。",
             "title": "在以下項目中使用了未知實體：{automation}"
         },
         "automation_unknown_floor_references": {
-            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化引用了以下 Home Assistant 無法辨識的樓層：\n\n{floors}\n\n\n\n要修復此錯誤，請 [編輯此自動化]({edit}) 並移除這些不存在的樓層。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化引用了以下 Home Assistant 無法辨識的樓層：\n\n{floors}\n\n\n\n要修復此錯誤，請 [編輯此自動化]({edit}) 並移除這些不存在的樓層。\n\nSpook 您的好夥伴。",
             "title": "在以下項目中使用了未知樓層：{automation}"
         },
         "automation_unknown_label_references": {
-            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化引用了以下 Home Assistant 無法辨識的標籤：\n\n{labels}\n\n\n\n要修復此錯誤，請 [編輯此自動化]({edit}) 並移除這些不存在的標籤。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化引用了以下 Home Assistant 無法辨識的標籤：\n\n{labels}\n\n\n\n要修復此錯誤，請 [編輯此自動化]({edit}) 並移除這些不存在的標籤。\n\nSpook 您的好夥伴。",
             "title": "在以下項目中使用了未知標籤：{automation}"
         },
         "automation_unknown_service_references": {
-            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化引用了以下 Home Assistant 無法辨識的動作：\n\n{services}\n\n\n\n要修復此錯誤，請 [編輯此自動化]({edit}) 並移除這些不存在的動作。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化引用了以下 Home Assistant 無法辨識的動作：\n\n{services}\n\n\n\n要修復此錯誤，請 [編輯此自動化]({edit}) 並移除這些不存在的動作。\n\nSpook 您的好夥伴。",
             "title": "在以下項目中使用了未知動作：{automation}"
         },
         "group_unknown_members": {
@@ -1255,7 +1255,7 @@
                 "step": {
                     "init": {
                         "title": "群組 {group} 中存在未知成員",
-                        "description": "Spook 在您的群組中發現了一個幽靈\n\n群組 {group} (`{entity_id}`) 包含以下 Home Assistant 無法辨識的成員：\n\n{entities}\n\n將其從群組中移除，或者保留它們（Spook 將不再提示）。\n\nSpook 👻 您的好夥伴。",
+                        "description": "Spook 在您的群組中發現了一個幽靈\n\n群組 {group} (`{entity_id}`) 包含以下 Home Assistant 無法辨識的成員：\n\n{entities}\n\n將其從群組中移除，或者保留它們（Spook 將不再提示）。\n\nSpook 您的好夥伴。",
                         "menu_options": {
                             "remove": "移除這些成員",
                             "manage": "讓我自己處理",
@@ -1274,47 +1274,47 @@
             }
         },
         "lovelace_unknown_entity_references": {
-            "description": "Spook 在您的儀表板中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下儀表板：\n\n[{dashboard}]({edit})\n\n該儀表板引用了以下 Home Assistant 無法辨識的實體：\n\n{entities}\n\n\n\n要修復此錯誤，請 [編輯該儀表板]({edit}) 並移除這些不存在的實體。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的儀表板中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下儀表板：\n\n[{dashboard}]({edit})\n\n該儀表板引用了以下 Home Assistant 無法辨識的實體：\n\n{entities}\n\n\n\n要修復此錯誤，請 [編輯該儀表板]({edit}) 並移除這些不存在的實體。\n\nSpook 您的好夥伴。",
             "title": "在以下儀表板中使用了未知實體：{dashboard}"
         },
         "proximity_unknown_ignored_zones": {
-            "description": "Spook 在您的鄰近感應配置中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下鄰近感應配置：\n\n{name}\n\n該配置忽略了以下 Home Assistant 無法辨識的區域：\n\n{zones}\n\n\n\n要修復此錯誤，請編輯該配置並移除這些區域。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的鄰近感應配置中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下鄰近感應配置：\n\n{name}\n\n該配置忽略了以下 Home Assistant 無法辨識的區域：\n\n{zones}\n\n\n\n要修復此錯誤，請編輯該配置並移除這些區域。\n\nSpook 您的好夥伴。",
             "title": "未知的忽略區域：{name}"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "Spook 在您的鄰近感應配置中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下鄰近感應配置：\n\n{name}\n\n該配置正在追蹤以下 Home Assistant 無法辨識的人員或裝置追蹤器：\n\n{entities}\n\n\n\n要修復此錯誤，請編輯該配置並移除這些實體。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的鄰近感應配置中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下鄰近感應配置：\n\n{name}\n\n該配置正在追蹤以下 Home Assistant 無法辨識的人員或裝置追蹤器：\n\n{entities}\n\n\n\n要修復此錯誤，請編輯該配置並移除這些實體。\n\nSpook 您的好夥伴。",
             "title": "未知的追蹤實體：{name}"
         },
         "proximity_unknown_zone": {
-            "description": "Spook 在您的鄰近感應配置中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下鄰近感應配置：\n\n{name}\n\n該配置基於一個 Home Assistant 無法辨識的區域：\n\n`{zone}`\n\n\n\n要修復此錯誤，由於您無法更改鄰近感應配置的區域，唯一的選擇是移除該特定的鄰近感應整合執行個體。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的鄰近感應配置中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下鄰近感應配置：\n\n{name}\n\n該配置基於一個 Home Assistant 無法辨識的區域：\n\n`{zone}`\n\n\n\n要修復此錯誤，由於您無法更改鄰近感應配置的區域，唯一的選擇是移除該特定的鄰近感應整合執行個體。\n\nSpook 您的好夥伴。",
             "title": "未知區域：{zone}"
         },
         "scene_unknown_entity_references": {
-            "description": "Spook 在您的場景中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下場景：\n\n[{scene}]({edit})\n\n該場景引用了以下 Home Assistant 無法辨識的實體：\n\n{entities}\n\n\n\n要修復此錯誤，請 [編輯該場景]({edit}) 並移除這些不存在的實體。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的場景中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下場景：\n\n[{scene}]({edit})\n\n該場景引用了以下 Home Assistant 無法辨識的實體：\n\n{entities}\n\n\n\n要修復此錯誤，請 [編輯該場景]({edit}) 並移除這些不存在的實體。\n\nSpook 您的好夥伴。",
             "title": "在以下場景中使用了未知實體：{scene}"
         },
         "script_unknown_area_references": {
-            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n該腳本引用了以下 Home Assistant 無法辨識的區域：\n\n{areas}\n\n\n\n要修復此錯誤，請 [編輯該腳本]({edit}) 並移除這些不存在的區域。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n該腳本引用了以下 Home Assistant 無法辨識的區域：\n\n{areas}\n\n\n\n要修復此錯誤，請 [編輯該腳本]({edit}) 並移除這些不存在的區域。\n\nSpook 您的好夥伴。",
             "title": "在以下腳本中使用了未知區域：{script}"
         },
         "script_unknown_device_references": {
-            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n該腳本引用了以下 Home Assistant 無法辨識的裝置：\n\n{devices}\n\n\n\n要修復此錯誤，請 [編輯該腳本]({edit}) 並移除這些不存在的裝置。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n該腳本引用了以下 Home Assistant 無法辨識的裝置：\n\n{devices}\n\n\n\n要修復此錯誤，請 [編輯該腳本]({edit}) 並移除這些不存在的裝置。\n\nSpook 您的好夥伴。",
             "title": "在以下腳本中使用了未知裝置：{script}"
         },
         "script_unknown_entity_references": {
-            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n該腳本引用了以下 Home Assistant 無法辨識的實體：\n\n{entities}\n\n\n\n要修復此錯誤，請 [編輯該腳本]({edit}) 並移除這些不存在的實體。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n該腳本引用了以下 Home Assistant 無法辨識的實體：\n\n{entities}\n\n\n\n要修復此錯誤，請 [編輯該腳本]({edit}) 並移除這些不存在的實體。\n\nSpook 您的好夥伴。",
             "title": "在以下腳本中使用了未知實體：{script}"
         },
         "script_unknown_floor_references": {
-            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n該腳本引用了以下 Home Assistant 無法辨識的樓層：\n\n{floors}\n\n\n\n要修復此錯誤，請 [編輯該腳本]({edit}) 並移除這些不存在的樓層。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n該腳本引用了以下 Home Assistant 無法辨識的樓層：\n\n{floors}\n\n\n\n要修復此錯誤，請 [編輯該腳本]({edit}) 並移除這些不存在的樓層。\n\nSpook 您的好夥伴。",
             "title": "在以下腳本中使用了未知樓層：{script}"
         },
         "script_unknown_label_references": {
-            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n該腳本引用了以下 Home Assistant 無法辨識的標籤：\n\n{labels}\n\n\n\n要修復此錯誤，請 [編輯該腳本]({edit}) 並移除這些不存在的標籤。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n該腳本引用了以下 Home Assistant 無法辨識的標籤：\n\n{labels}\n\n\n\n要修復此錯誤，請 [編輯該腳本]({edit}) 並移除這些不存在的標籤。\n\nSpook 您的好夥伴。",
             "title": "在以下腳本中使用了未知標籤：{script}"
         },
         "script_unknown_service_references": {
-            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處飄蕩時，Spook 遇到了以下腳本：\n\n[{script}]({edit})（`{entity_id}`）\n\n該腳本引用了以下 Home Assistant 無法辨識的動作：\n\n{services}\n\n要修復此問題，請 [編輯腳本]({edit}) 並移除這些不存在的動作。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處飄蕩時，Spook 遇到了以下腳本：\n\n[{script}]({edit})（`{entity_id}`）\n\n該腳本引用了以下 Home Assistant 無法辨識的動作：\n\n{services}\n\n要修復此問題，請 [編輯腳本]({edit}) 並移除這些不存在的動作。\n\nSpook 您的好夥伴。",
             "title": "使用了未知動作：{script}"
         },
         "user_issue": {
@@ -1334,17 +1334,17 @@
                 "step": {
                     "confirm_restart": {
                         "title": "需要重新啟動",
-                        "description": "為了讓 Spook 👻 完成設定，需要重新啟動 Home Assistant。\n\n選擇提交以立即重新啟動 Home Assistant。\n\nSpook 👻 您的好夥伴。"
+                        "description": "為了讓 Spook 完成設定，需要重新啟動 Home Assistant。\n\n選擇提交以立即重新啟動 Home Assistant。\n\nSpook 您的好夥伴。"
                     }
                 }
             }
         },
         "automation_unknown_condition_references": {
-            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇見了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化使用了以下條件，但 Home Assistant 中沒有任何可用的整合能提供這些條件：\n\n{conditions}\n\n\n\n這通常發生在提供條件的整合被移除時。要修正此錯誤，請 [編輯自動化]({edit}) 並移除這些不可用的條件，或者還原提供這些條件的整合。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇見了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化使用了以下條件，但 Home Assistant 中沒有任何可用的整合能提供這些條件：\n\n{conditions}\n\n\n\n這通常發生在提供條件的整合被移除時。要修正此錯誤，請 [編輯自動化]({edit}) 並移除這些不可用的條件，或者還原提供這些條件的整合。\n\nSpook 您的好夥伴。",
             "title": "在以下項目中使用了未知條件：{automation}"
         },
         "automation_unknown_trigger_references": {
-            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇見了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化使用了以下觸發條件，但 Home Assistant 中沒有任何可用的整合能提供這些觸發條件：\n\n{triggers}\n\n\n\n這通常發生在提供觸發條件的整合被移除時。要修正此錯誤，請 [編輯自動化]({edit}) 並移除這些不可用的觸發條件，或者還原提供這些條件的整合。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇見了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化使用了以下觸發條件，但 Home Assistant 中沒有任何可用的整合能提供這些觸發條件：\n\n{triggers}\n\n\n\n這通常發生在提供觸發條件的整合被移除時。要修正此錯誤，請 [編輯自動化]({edit}) 並移除這些不可用的觸發條件，或者還原提供這些條件的整合。\n\nSpook 您的好夥伴。",
             "title": "在以下項目中使用了未知觸發條件：{automation}"
         },
         "empty_areas": {
@@ -1353,7 +1353,7 @@
                 "step": {
                     "init": {
                         "title": "空區域：{area}",
-                        "description": "區域 {area} 沒有任何關聯的裝置、實體，也沒有任何自動化或腳本以其為目標。\n\n移除它，或者保留它（Spook 將不再提示）。\n\nSpook 👻 您的好夥伴。",
+                        "description": "區域 {area} 沒有任何關聯的裝置、實體，也沒有任何自動化或腳本以其為目標。\n\n移除它，或者保留它（Spook 將不再提示）。\n\nSpook 您的好夥伴。",
                         "menu_options": {
                             "remove": "移除此空區域",
                             "ignore": "保留，不要再提示我",
@@ -1374,7 +1374,7 @@
                 "step": {
                     "init": {
                         "title": "空樓層：{floor}",
-                        "description": "樓層 {floor} 沒有任何關聯的區域，也沒有任何自動化或腳本以其為目標。\n\n移除它，或者保留它（Spook 將不再提示）。\n\nSpook 👻 您的好夥伴。",
+                        "description": "樓層 {floor} 沒有任何關聯的區域，也沒有任何自動化或腳本以其為目標。\n\n移除它，或者保留它（Spook 將不再提示）。\n\nSpook 您的好夥伴。",
                         "menu_options": {
                             "remove": "移除此空樓層",
                             "ignore": "保留，不要再提示我",
@@ -1395,7 +1395,7 @@
                 "step": {
                     "init": {
                         "title": "能源儀表板中使用了未知實體",
-                        "description": "Spook 在您的能源儀表板中發現了一個幽靈\n\n能源儀表板引用了以下 Home Assistant 無法辨識的實體：\n\n{entities}\n\n這通常發生在能源設定中使用的實體被重新命名或移除時。是重新命名嗎？那就開啟 [設定 > 儀表板 > 能源](/config/energy) 並選擇新的實體，讓它的歷史紀錄繼續留在儀表板上。\n\n已經永久移除了嗎？Spook 可以幫您將它們從能源設定中移除。遺失的電錶會連同其來源或裝置一起移除，遺失的價格或費用則只會被清除。之後儀表板將不再顯示被移除項目的歷史紀錄，但統計數據本身會保留。\n\nSpook 👻 您的好夥伴。",
+                        "description": "Spook 在您的能源儀表板中發現了一個幽靈\n\n能源儀表板引用了以下 Home Assistant 無法辨識的實體：\n\n{entities}\n\n這通常發生在能源設定中使用的實體被重新命名或移除時。是重新命名嗎？那就開啟 [設定 > 儀表板 > 能源](/config/energy) 並選擇新的實體，讓它的歷史紀錄繼續留在儀表板上。\n\n已經永久移除了嗎？Spook 可以幫您將它們從能源設定中移除。遺失的電錶會連同其來源或裝置一起移除，遺失的價格或費用則只會被清除。之後儀表板將不再顯示被移除項目的歷史紀錄，但統計數據本身會保留。\n\nSpook 您的好夥伴。",
                         "menu_options": {
                             "remove": "將它們從能源設定中移除",
                             "manage": "讓我自己處理",
@@ -1412,11 +1412,11 @@
             }
         },
         "lovelace_missing_resources": {
-            "description": "這些儀錶盤資源指向我找不到的檔案。\n\n{resources}\n\n需要其中某個資源的卡片不會載入。通常是自訂卡片已被移除，而它的資源還留著。\n\n打開[資源頁面](/config/lovelace/resources)，修正或移除這些資源。它在「儀錶盤」頁面右上角的三個點後面。\n\nSpook 👻 您的好夥伴。",
+            "description": "這些儀錶盤資源指向我找不到的檔案。\n\n{resources}\n\n需要其中某個資源的卡片不會載入。通常是自訂卡片已被移除，而它的資源還留著。\n\n打開[資源頁面](/config/lovelace/resources)，修正或移除這些資源。它在「儀錶盤」頁面右上角的三個點後面。\n\nSpook 您的好夥伴。",
             "title": "儀錶盤資源指向已經不在的檔案"
         },
         "lovelace_unknown_area_references": {
-            "description": "Spook 在您的儀表板中發現了一個幽靈\n\n在四處漂浮時，Spook 遇見了以下儀表板：\n\n{dashboard}\n\n此儀表板引用了以下 Home Assistant 無法辨識的區域：\n\n{areas}\n\n\n\n這通常發生在區域被重新命名或移除。要修正此錯誤，請 [編輯儀表板]({edit}) 並移除這些不存在的區域。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的儀表板中發現了一個幽靈\n\n在四處漂浮時，Spook 遇見了以下儀表板：\n\n{dashboard}\n\n此儀表板引用了以下 Home Assistant 無法辨識的區域：\n\n{areas}\n\n\n\n這通常發生在區域被重新命名或移除。要修正此錯誤，請 [編輯儀表板]({edit}) 並移除這些不存在的區域。\n\nSpook 您的好夥伴。",
             "title": "儀表板 {dashboard} 中使用了未知區域"
         },
         "min_max_unknown_sources": {
@@ -1425,7 +1425,7 @@
                 "step": {
                     "init": {
                         "title": "最大值/最小值輔助項目 {helper} 中使用了未知成員",
-                        "description": "Spook 在您的輔助項目中發現了一個幽靈\n\n最大值/最小值輔助項目 {helper} (`{entity_id}`) 組合了以下 Home Assistant 無法辨識的成員：\n\n{sources}\n\n移除它們以便輔助項目繼續使用剩餘成員，或者保留它們（Spook 將不再提示）。\n\nSpook 👻 您的好夥伴。",
+                        "description": "Spook 在您的輔助項目中發現了一個幽靈\n\n最大值/最小值輔助項目 {helper} (`{entity_id}`) 組合了以下 Home Assistant 無法辨識的成員：\n\n{sources}\n\n移除它們以便輔助項目繼續使用剩餘成員，或者保留它們（Spook 將不再提示）。\n\nSpook 您的好夥伴。",
                         "menu_options": {
                             "remove": "移除這些成員",
                             "manage": "讓我自己處理",
@@ -1447,7 +1447,7 @@
                 "step": {
                     "init": {
                         "title": "沒有實體的長期統計",
-                        "description": "Home Assistant 為這些保留著長期統計，但已經沒有任何實體與它們對應。\n\n{statistics}\n\n通常是某個傳感器被移除了，而它的歷史還留著。它們佔用您資料庫的空間，還會作為選項出現在圖表和能源儀錶盤中。\n\n我可以清除它們。這會永久丟棄這些歷史，所以我會先再檢查一次，並放過在此期間回來的任何東西。\n\nSpook 👻 您的好夥伴。",
+                        "description": "Home Assistant 為這些保留著長期統計，但已經沒有任何實體與它們對應。\n\n{statistics}\n\n通常是某個傳感器被移除了，而它的歷史還留著。它們佔用您資料庫的空間，還會作為選項出現在圖表和能源儀錶盤中。\n\n我可以清除它們。這會永久丟棄這些歷史，所以我會先再檢查一次，並放過在此期間回來的任何東西。\n\nSpook 您的好夥伴。",
                         "menu_options": {
                             "remove": "清除這些統計數據",
                             "manage": "讓我自己處理",
@@ -1470,7 +1470,7 @@
                 "step": {
                     "init": {
                         "title": "{person} 追蹤了未知的裝置追蹤器",
-                        "description": "Spook 在您的人員設置中發現了一個幽靈\n\n{person} 正在追蹤以下 Home Assistant 無法辨識的裝置追蹤器：\n\n{device_trackers}\n\n這通常發生在裝置追蹤器被重新命名或其整合已被移除。\n\n將其從 {person} 中移除，或者保留它們（Spook 將不再提示）。\n\nSpook 👻 您的好夥伴。",
+                        "description": "Spook 在您的人員設置中發現了一個幽靈\n\n{person} 正在追蹤以下 Home Assistant 無法辨識的裝置追蹤器：\n\n{device_trackers}\n\n這通常發生在裝置追蹤器被重新命名或其整合已被移除。\n\n將其從 {person} 中移除，或者保留它們（Spook 將不再提示）。\n\nSpook 您的好夥伴。",
                         "menu_options": {
                             "remove": "移除這些裝置追蹤器",
                             "ignore": "保留，不要再提示我",
@@ -1487,24 +1487,24 @@
             }
         },
         "script_unknown_condition_references": {
-            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇見了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n此腳本使用了以下條件，但 Home Assistant 中沒有任何可用的整合能提供這些條件：\n\n{conditions}\n\n\n\n這通常發生在提供條件的整合被移除時。要修正此錯誤，請 [編輯腳本]({edit}) 並移除這些不可用的條件，或者還原提供這些條件的整合。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇見了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n此腳本使用了以下條件，但 Home Assistant 中沒有任何可用的整合能提供這些條件：\n\n{conditions}\n\n\n\n這通常發生在提供條件的整合被移除時。要修正此錯誤，請 [編輯腳本]({edit}) 並移除這些不可用的條件，或者還原提供這些條件的整合。\n\nSpook 您的好夥伴。",
             "title": "在以下腳本中使用了未知條件：{script}"
         },
         "script_unknown_trigger_references": {
-            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇見了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n此腳本使用了以下觸發條件，但 Home Assistant 中沒有任何可用的整合能提供這些觸發條件：\n\n{triggers}\n\n\n\n這通常發生在提供觸發條件的整合被移除時。要修正此錯誤，請 [編輯腳本]({edit}) 並移除這些不可用的觸發條件，或者還原提供這些條件的整合。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇見了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n此腳本使用了以下觸發條件，但 Home Assistant 中沒有任何可用的整合能提供這些觸發條件：\n\n{triggers}\n\n\n\n這通常發生在提供觸發條件的整合被移除時。要修正此錯誤，請 [編輯腳本]({edit}) 並移除這些不可用的觸發條件，或者還原提供這些條件的整合。\n\nSpook 您的好夥伴。",
             "title": "在以下腳本中使用了未知觸發條件：{script}"
         },
         "template_unknown_entity_references": {
-            "description": "Spook 在您的模板輔助項目中發現了一個幽靈\n\n在四處漂浮時，Spook 遇見了以下模板輔助項目：\n\n[{helper}]({edit}) (`{entity_id}`)\n\n其模板引用了以下 Home Assistant 無法辨識的實體：\n\n{entities}\n\n\n\n這通常發生在實體被重新命名或移除時。要修正此錯誤，請重新配置該模板輔助項目以引用現有的實體。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的模板輔助項目中發現了一個幽靈\n\n在四處漂浮時，Spook 遇見了以下模板輔助項目：\n\n[{helper}]({edit}) (`{entity_id}`)\n\n其模板引用了以下 Home Assistant 無法辨識的實體：\n\n{entities}\n\n\n\n這通常發生在實體被重新命名或移除時。要修正此錯誤，請重新配置該模板輔助項目以引用現有的實體。\n\nSpook 您的好夥伴。",
             "title": "模板輔助項目 {helper} 中使用了未知實體"
         },
         "unknown_customized_entities": {
-            "description": "Spook 在您的自定義設定中發現了一個幽靈\n\n`customize:` 區段在以下實體上固定了屬性，但 Home Assistant 無法辨識這些實體：\n\n{entities}\n\n\n\n這通常發生在實體被重新命名或移除，但其自定義設定仍保留在系統中。要修正此錯誤，請編輯配置中的 `customize:` 區段並移除這些實體。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的自定義設定中發現了一個幽靈\n\n`customize:` 區段在以下實體上固定了屬性，但 Home Assistant 無法辨識這些實體：\n\n{entities}\n\n\n\n這通常發生在實體被重新命名或移除，但其自定義設定仍保留在系統中。要修正此錯誤，請編輯配置中的 `customize:` 區段並移除這些實體。\n\nSpook 您的好夥伴。",
             "title": "自定義設定中存在未知實體"
         },
         "unknown_engines": {
             "title": "Assist 流程使用了已不存在的引擎：{pipeline}",
-            "description": "Spook 在您的語音助理中發現了一個幽靈\n\nAssist 流程 {pipeline} 使用了以下 Home Assistant 無法辨識的項目：\n\n{engines}\n\n這通常表示其背後的整合已被移除。流程並沒有收到通知，因此下次使用時會失敗，並顯示缺少提供者或代理的錯誤，而在那之前沒有任何跡象指向這裡。\n\n要修復此問題，請在 [語音助理](/config/voice-assistants/assistants) 中開啟此助理的設定，並為每一項選擇仍然存在的引擎。\n\nSpook 👻 您的好夥伴。"
+            "description": "Spook 在您的語音助理中發現了一個幽靈\n\nAssist 流程 {pipeline} 使用了以下 Home Assistant 無法辨識的項目：\n\n{engines}\n\n這通常表示其背後的整合已被移除。流程並沒有收到通知，因此下次使用時會失敗，並顯示缺少提供者或代理的錯誤，而在那之前沒有任何跡象指向這裡。\n\n要修復此問題，請在 [語音助理](/config/voice-assistants/assistants) 中開啟此助理的設定，並為每一項選擇仍然存在的引擎。\n\nSpook 您的好夥伴。"
         },
         "unknown_helper_source_references": {
             "title": "輔助項目 {helper} 中使用了未知來源實體",
@@ -1512,7 +1512,7 @@
                 "step": {
                     "init": {
                         "title": "輔助項目 {helper} 中使用了未知來源實體",
-                        "description": "Spook 在您的輔助項目中發現了一個幽靈\n\n輔助項目 {helper} (`{domain}`, `{entity_id}`) 引用了以下 Home Assistant 無會辨識的來源實體：\n\n{sources}\n\n少了來源實體，此輔助項目將無法運作。{usage}\n\n移除該輔助項目，或者保留它（Spook 將不再提示）。\n\nSpook 👻 您的好夥伴。",
+                        "description": "Spook 在您的輔助項目中發現了一個幽靈\n\n輔助項目 {helper} (`{domain}`, `{entity_id}`) 引用了以下 Home Assistant 無會辨識的來源實體：\n\n{sources}\n\n少了來源實體，此輔助項目將無法運作。{usage}\n\n移除該輔助項目，或者保留它（Spook 將不再提示）。\n\nSpook 您的好夥伴。",
                         "menu_options": {
                             "remove": "移除此輔助項目",
                             "manage": "讓我自己處理",
@@ -1533,7 +1533,7 @@
                 "step": {
                     "init": {
                         "title": "未使用的藍圖：{blueprint}",
-                        "description": "藍圖 {blueprint} 並未被任何 {domain} 使用。\n\n移除它，或者保留它（Spook 將不再提示）。\n\nSpook 👻 您的好夥伴。",
+                        "description": "藍圖 {blueprint} 並未被任何 {domain} 使用。\n\n移除它，或者保留它（Spook 將不再提示）。\n\nSpook 您的好夥伴。",
                         "menu_options": {
                             "remove": "移除此未使用的藍圖",
                             "ignore": "保留，不要再提示我",
@@ -1553,7 +1553,7 @@
                 "step": {
                     "init": {
                         "title": "未使用的標籤：{label}",
-                        "description": "標籤 {label} 未應用於任何實體、裝置或區域，也沒有任何自動化或腳本以其為目標。\n\n移除它，或者保留它（Spook 將不再提示）。\n\nSpook 👻 您的好夥伴。",
+                        "description": "標籤 {label} 未應用於任何實體、裝置或區域，也沒有任何自動化或腳本以其為目標。\n\n移除它，或者保留它（Spook 將不再提示）。\n\nSpook 您的好夥伴。",
                         "menu_options": {
                             "remove": "移除此未使用的標籤",
                             "ignore": "保留，不要再提示我",
@@ -1569,19 +1569,19 @@
             }
         },
         "alert_unknown_entity_references": {
-            "description": "Spook 在您的警報中發現了一個幽靈\n\n警報 {alert}（`{entity_id}`）正在監視一個 Home Assistant 無法辨識的實體：\n\n{entities}\n\n警報只能由它所監視的實體觸發，所以這個警報再也不會觸發了。從外面看，它和一個沒什麼要報告的警報完全一樣。\n\n要修復此錯誤，請編輯設定中的 `alert:` 區段，讓此警報指向一個存在的實體。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的警報中發現了一個幽靈\n\n警報 {alert}（`{entity_id}`）正在監視一個 Home Assistant 無法辨識的實體：\n\n{entities}\n\n警報只能由它所監視的實體觸發，所以這個警報再也不會觸發了。從外面看，它和一個沒什麼要報告的警報完全一樣。\n\n要修復此錯誤，請編輯設定中的 `alert:` 區段，讓此警報指向一個存在的實體。\n\nSpook 您的好夥伴。",
             "title": "警報監視的實體未知：{alert}"
         },
         "alert_unknown_notifiers": {
-            "description": "Spook 在您的警報中發現了一個幽靈\n\n警報 {alert}（`{entity_id}`）透過以下 Home Assistant 無法辨識的動作發送通知：\n\n{notifiers}\n\n警報仍會觸發，也仍會按間隔重複，但這些通知不會送到任何地方。Home Assistant 只會在警報觸發的那一刻記錄這件事，而那正是發現沒人在聽的最糟時機。\n\n要修復此錯誤，請編輯設定中此警報的 `notifiers:` 清單，移除或修正這些項目。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的警報中發現了一個幽靈\n\n警報 {alert}（`{entity_id}`）透過以下 Home Assistant 無法辨識的動作發送通知：\n\n{notifiers}\n\n警報仍會觸發，也仍會按間隔重複，但這些通知不會送到任何地方。Home Assistant 只會在警報觸發的那一刻記錄這件事，而那正是發現沒人在聽的最糟時機。\n\n要修復此錯誤，請編輯設定中此警報的 `notifiers:` 清單，移除或修正這些項目。\n\nSpook 您的好夥伴。",
             "title": "警報使用了未知的通知器：{alert}"
         },
         "template_unknown_service_references": {
-            "description": "Spook 在您的範本助手中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下範本助手：\n\n[{helper}]({edit}) (`{entity_id}`)\n\n它引用了以下 Home Assistant 無法辨識的動作：\n\n{services}\n\n這通常是因為提供某個動作的整合已被移除，或某個腳本被重新命名或刪除了。要修復此錯誤，請重新設定該範本助手，使其使用存在的動作。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的範本助手中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下範本助手：\n\n[{helper}]({edit}) (`{entity_id}`)\n\n它引用了以下 Home Assistant 無法辨識的動作：\n\n{services}\n\n這通常是因為提供某個動作的整合已被移除，或某個腳本被重新命名或刪除了。要修復此錯誤，請重新設定該範本助手，使其使用存在的動作。\n\nSpook 您的好夥伴。",
             "title": "範本助手中使用了未知動作：{helper}"
         },
         "notify_unknown_group_members": {
-            "description": "Spook 在您的通知群組中發現了一個幽靈\n\n通知群組 `{group}` 會轉發到以下 Home Assistant 無法辨識的動作：\n\n{members}\n\n該群組仍會投遞給其餘成員，也仍會向呼叫方回報成功，因此上游察覺不到任何異常。這個故障只會在日誌裡留下一條孤零零的 \"Task exception was never retrieved\"，它不會指明是哪個群組，讀起來就像一個程式缺陷。原本在該成員背後的人，就這樣再也收不到通知了。\n\n要修復此錯誤，請編輯設定中該群組的 `services:` 清單，移除或更正這些項目。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的通知群組中發現了一個幽靈\n\n通知群組 `{group}` 會轉發到以下 Home Assistant 無法辨識的動作：\n\n{members}\n\n該群組仍會投遞給其餘成員，也仍會向呼叫方回報成功，因此上游察覺不到任何異常。這個故障只會在日誌裡留下一條孤零零的 \"Task exception was never retrieved\"，它不會指明是哪個群組，讀起來就像一個程式缺陷。原本在該成員背後的人，就這樣再也收不到通知了。\n\n要修復此錯誤，請編輯設定中該群組的 `services:` 清單，移除或更正這些項目。\n\nSpook 您的好夥伴。",
             "title": "以下通知群組中存在未知成員：{group}"
         },
         "lovelace_duplicate_resources": {
@@ -1590,7 +1590,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} 不只一次被列為儀錶盤資源",
-                        "description": "這個儀錶盤資源被列出了不只一次。列出次數：{count}\n\n{resources}\n\n瀏覽器會載入每一份副本。卡片在第一份上註冊自己，下一份就會失敗，看起來就像卡片壞了。通常是新版本的資源被加在舊版本旁邊。\n\n我可以清除多餘的副本，保留最後新增的那一份。\n\nSpook 👻 您的好夥伴。",
+                        "description": "這個儀錶盤資源被列出了不只一次。列出次數：{count}\n\n{resources}\n\n瀏覽器會載入每一份副本。卡片在第一份上註冊自己，下一份就會失敗，看起來就像卡片壞了。通常是新版本的資源被加在舊版本旁邊。\n\n我可以清除多餘的副本，保留最後新增的那一份。\n\nSpook 您的好夥伴。",
                         "menu_options": {
                             "remove": "清除多餘副本，保留最新的",
                             "ignore": "保留，不要再提示我",
@@ -1606,20 +1606,20 @@
             }
         },
         "lovelace_missing_resources_yaml": {
-            "description": "這些儀錶盤資源指向我找不到的檔案。\n\n{resources}\n\n需要其中某個資源的卡片不會載入。通常是自訂卡片已被移除，而它的資源還留著。\n\n這些資源位於您的 YAML 設定中。請在儀錶盤設定的 `resources:` 區段中修正或移除它們。\n\nSpook 👻 您的好夥伴。",
+            "description": "這些儀錶盤資源指向我找不到的檔案。\n\n{resources}\n\n需要其中某個資源的卡片不會載入。通常是自訂卡片已被移除，而它的資源還留著。\n\n這些資源位於您的 YAML 設定中。請在儀錶盤設定的 `resources:` 區段中修正或移除它們。\n\nSpook 您的好夥伴。",
             "title": "儀錶盤資源指向已經不在的檔案"
         },
         "lovelace_unknown_service_references": {
             "title": "儀表板 {dashboard} 中使用了未知動作",
-            "description": "Spook 在您的儀表板中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下儀表板：\n\n[{dashboard}]({edit})\n\n該儀表板執行了以下 Home Assistant 無法辨識的動作：\n\n{services}\n\n\n\n使用這些動作的按鈕或卡片在點擊時不會有任何反應。這通常發生在腳本被重新命名或刪除，或者某個整合被刪除之後。要修復此錯誤，請 [編輯該儀表板]({edit}) 並移除或替換這些不存在的動作。\n\nSpook 👻 您的好夥伴。"
+            "description": "Spook 在您的儀表板中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下儀表板：\n\n[{dashboard}]({edit})\n\n該儀表板執行了以下 Home Assistant 無法辨識的動作：\n\n{services}\n\n\n\n使用這些動作的按鈕或卡片在點擊時不會有任何反應。這通常發生在腳本被重新命名或刪除，或者某個整合被刪除之後。要修復此錯誤，請 [編輯該儀表板]({edit}) 並移除或替換這些不存在的動作。\n\nSpook 您的好夥伴。"
         },
         "homekit_unknown_entity_references": {
             "title": "HomeKit 橋接器 {bridge} 中使用了未知實體",
-            "description": "Spook 在您的 HomeKit 橋接器中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下 HomeKit 橋接器：\n\n{bridge}\n\n該橋接器列出了以下 Home Assistant 無法辨識的實體：\n\n{entities}\n\n\n\nHomeKit 不會跟隨被重新命名的實體。被包含的實體在重新命名或刪除後會從「家庭」App 中消失。被排除的實體在重新命名後會重新出現在其中。\n\n要修復此錯誤，請前往 [HomeKit Bridge 整合](/config/integrations/integration/homekit)，在此橋接器上選擇**設定**，然後重新選擇實體。\n\nSpook 👻 您的好夥伴。"
+            "description": "Spook 在您的 HomeKit 橋接器中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下 HomeKit 橋接器：\n\n{bridge}\n\n該橋接器列出了以下 Home Assistant 無法辨識的實體：\n\n{entities}\n\n\n\nHomeKit 不會跟隨被重新命名的實體。被包含的實體在重新命名或刪除後會從「家庭」App 中消失。被排除的實體在重新命名後會重新出現在其中。\n\n要修復此錯誤，請前往 [HomeKit Bridge 整合](/config/integrations/integration/homekit)，在此橋接器上選擇**設定**，然後重新選擇實體。\n\nSpook 您的好夥伴。"
         },
         "homekit_unknown_entity_references_yaml": {
             "title": "HomeKit 橋接器 {bridge} 中使用了未知實體",
-            "description": "Spook 在您的 HomeKit 橋接器中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下 HomeKit 橋接器：\n\n{bridge}\n\n該橋接器列出了以下 Home Assistant 無法識別的實體：\n\n{entities}\n\n\n\nHomeKit 不會跟隨被重命名的實體。被包含的實體在重命名或刪除後會從「家庭」App 中消失。被排除的實體在重命名後會重新出現在其中。與配件關聯的傳感器（例如它的電池或門鈴）會隨該配件一起消失。\n\n此橋接器是在您的 YAML 設定中設定的。要修復此錯誤，請編輯 `homekit:` 下此橋接器的 `filter`，並移除或更正這些實體。關聯的傳感器位於它所關聯配件的 `entity_config` 中。\n\nSpook 👻 您的好哥們。"
+            "description": "Spook 在您的 HomeKit 橋接器中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下 HomeKit 橋接器：\n\n{bridge}\n\n該橋接器列出了以下 Home Assistant 無法識別的實體：\n\n{entities}\n\n\n\nHomeKit 不會跟隨被重命名的實體。被包含的實體在重命名或刪除後會從「家庭」App 中消失。被排除的實體在重命名後會重新出現在其中。與配件關聯的傳感器（例如它的電池或門鈴）會隨該配件一起消失。\n\n此橋接器是在您的 YAML 設定中設定的。要修復此錯誤，請編輯 `homekit:` 下此橋接器的 `filter`，並移除或更正這些實體。關聯的傳感器位於它所關聯配件的 `entity_config` 中。\n\nSpook 您的好哥們。"
         },
         "unknown_area_sensors_temperature": {
             "title": "區域 {area} 使用了未知的溫度感測器",
@@ -1627,7 +1627,7 @@
                 "step": {
                     "init": {
                         "title": "區域 {area} 使用了未知的溫度感測器",
-                        "description": "Spook 在您的區域中發現了一個幽靈\n\n區域 {area} 使用了一個 Home Assistant 無法辨識的溫度感測器：\n\n{entities}\n\nHome Assistant 只會在選擇此感測器時檢查它，因此當它被移除或重新命名後，該區域就一直指向不存在的東西。Assist 和區域卡片將無法再從它取得溫度讀數。\n\n清除此設定以便重新選擇感測器，或者保留它（Spook 將不再提示）。\n\nSpook 👻 您的好夥伴。",
+                        "description": "Spook 在您的區域中發現了一個幽靈\n\n區域 {area} 使用了一個 Home Assistant 無法辨識的溫度感測器：\n\n{entities}\n\nHome Assistant 只會在選擇此感測器時檢查它，因此當它被移除或重新命名後，該區域就一直指向不存在的東西。Assist 和區域卡片將無法再從它取得溫度讀數。\n\n清除此設定以便重新選擇感測器，或者保留它（Spook 將不再提示）。\n\nSpook 您的好夥伴。",
                         "menu_options": {
                             "remove": "清除此設定",
                             "manage": "讓我自己處理",
@@ -1648,7 +1648,7 @@
                 "step": {
                     "init": {
                         "title": "區域 {area} 使用了未知的濕度感測器",
-                        "description": "Spook 在您的區域中發現了一個幽靈\n\n區域 {area} 使用了一個 Home Assistant 無法辨識的濕度感測器：\n\n{entities}\n\nHome Assistant 只會在選擇此感測器時檢查它，因此當它被移除或重新命名後，該區域就一直指向不存在的東西。Assist 和區域卡片將無法再從它取得濕度讀數。\n\n清除此設定以便重新選擇感測器，或者保留它（Spook 將不再提示）。\n\nSpook 👻 您的好夥伴。",
+                        "description": "Spook 在您的區域中發現了一個幽靈\n\n區域 {area} 使用了一個 Home Assistant 無法辨識的濕度感測器：\n\n{entities}\n\nHome Assistant 只會在選擇此感測器時檢查它，因此當它被移除或重新命名後，該區域就一直指向不存在的東西。Assist 和區域卡片將無法再從它取得濕度讀數。\n\n清除此設定以便重新選擇感測器，或者保留它（Spook 將不再提示）。\n\nSpook 您的好夥伴。",
                         "menu_options": {
                             "remove": "清除此設定",
                             "manage": "讓我自己處理",
@@ -1669,7 +1669,7 @@
                 "step": {
                     "init": {
                         "title": "區域 {area} 使用了未知的溫度和濕度感測器",
-                        "description": "Spook 在您的區域中發現了一個幽靈\n\n區域 {area} 使用了 Home Assistant 無法辨識的溫度感測器和濕度感測器：\n\n{entities}\n\nHome Assistant 只會在選擇這些感測器時檢查它們，因此當它們被移除或重新命名後，該區域就一直指向不存在的東西。Assist 和區域卡片將無法再從它們取得讀數。\n\n清除這些設定以便重新選擇感測器，或者保留它們（Spook 將不再提示）。\n\nSpook 👻 您的好夥伴。",
+                        "description": "Spook 在您的區域中發現了一個幽靈\n\n區域 {area} 使用了 Home Assistant 無法辨識的溫度感測器和濕度感測器：\n\n{entities}\n\nHome Assistant 只會在選擇這些感測器時檢查它們，因此當它們被移除或重新命名後，該區域就一直指向不存在的東西。Assist 和區域卡片將無法再從它們取得讀數。\n\n清除這些設定以便重新選擇感測器，或者保留它們（Spook 將不再提示）。\n\nSpook 您的好夥伴。",
                         "menu_options": {
                             "remove": "清除這些設定",
                             "manage": "讓我自己處理",
@@ -1685,131 +1685,131 @@
             }
         },
         "automation_unknown_attribute_references": {
-            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化使用了以下屬性，但這些實體並沒有這些屬性。現在沒有，這類實體本身也不提供，記錄器所記得的歷史中也從未出現過：\n\n{attributes}\n\n\n\n等待一個從不出現的屬性的觸發條件或條件永遠不會觸發，也不會告訴您。讀取它的模板什麼也得不到。要修正此問題，請 [編輯此自動化]({edit}) 並使用實體擁有的屬性。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化使用了以下屬性，但這些實體並沒有這些屬性。現在沒有，這類實體本身也不提供，記錄器所記得的歷史中也從未出現過：\n\n{attributes}\n\n\n\n等待一個從不出現的屬性的觸發條件或條件永遠不會觸發，也不會告訴您。讀取它的模板什麼也得不到。要修正此問題，請 [編輯此自動化]({edit}) 並使用實體擁有的屬性。\n\nSpook 您的好夥伴。",
             "title": "在以下項目中使用了未知屬性：{automation}"
         },
         "automation_unknown_state_references": {
-            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化等待或檢查以下狀態，但這些實體從不會處於這些狀態。這類實體不可能有這種狀態，實體提供的選項中也沒有，記錄器所記得的歷史中也從未出現過：\n\n{states}\n\n\n\n等待一個永遠不會到來的狀態的觸發條件永遠不會觸發，檢查它的條件永遠不會通過，而且兩者都不會告訴您。狀態區分大小寫：`On` 不是 `on`。要修正此問題，請 [編輯此自動化]({edit}) 並使用實體可能處於的狀態。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化等待或檢查以下狀態，但這些實體從不會處於這些狀態。這類實體不可能有這種狀態，實體提供的選項中也沒有，記錄器所記得的歷史中也從未出現過：\n\n{states}\n\n\n\n等待一個永遠不會到來的狀態的觸發條件永遠不會觸發，檢查它的條件永遠不會通過，而且兩者都不會告訴您。狀態區分大小寫：`On` 不是 `on`。要修正此問題，請 [編輯此自動化]({edit}) 並使用實體可能處於的狀態。\n\nSpook 您的好夥伴。",
             "title": "在以下項目中使用了未知狀態：{automation}"
         },
         "automation_unknown_trigger_id_references": {
-            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化檢查以下觸發 ID，但它自己的觸發條件都沒有這些 ID：\n\n{trigger_ids}\n\n\n\n檢查一個沒有任何觸發條件會傳遞的 ID，結果總是一樣：要求它的觸發條件判斷永遠不會通過，因此它所保護的部分永遠不會執行，也沒有任何提示。觸發 ID 區分大小寫，沒有自己 ID 的觸發條件以它在清單中的位置作為 ID，從 `0` 開始計數。要修正此問題，請 [編輯此自動化]({edit}) 並使用其某個觸發條件的 ID，或者為觸發條件設定自動化所要求的 ID。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化檢查以下觸發 ID，但它自己的觸發條件都沒有這些 ID：\n\n{trigger_ids}\n\n\n\n檢查一個沒有任何觸發條件會傳遞的 ID，結果總是一樣：要求它的觸發條件判斷永遠不會通過，因此它所保護的部分永遠不會執行，也沒有任何提示。觸發 ID 區分大小寫，沒有自己 ID 的觸發條件以它在清單中的位置作為 ID，從 `0` 開始計數。要修正此問題，請 [編輯此自動化]({edit}) 並使用其某個觸發條件的 ID，或者為觸發條件設定自動化所要求的 ID。\n\nSpook 您的好夥伴。",
             "title": "在以下項目中使用了未知觸發 ID：{automation}"
         },
         "lovelace_unknown_attribute_references": {
-            "description": "Spook 在您的儀表板中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下儀表板：\n\n[{dashboard}]({edit})\n\n該儀表板顯示或檢查以下屬性，但這些實體並沒有這些屬性。現在沒有，這類實體本身也不提供，記錄器所記得的歷史中也從未出現過：\n\n{attributes}\n\n\n\n顯示一個從不出現的屬性的卡片會一直是空的，檢查它的可見性條件或篩選器永遠不會通過。兩者都不會告訴您。要修正此問題，請 [編輯該儀表板]({edit}) 並使用實體擁有的屬性。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的儀表板中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下儀表板：\n\n[{dashboard}]({edit})\n\n該儀表板顯示或檢查以下屬性，但這些實體並沒有這些屬性。現在沒有，這類實體本身也不提供，記錄器所記得的歷史中也從未出現過：\n\n{attributes}\n\n\n\n顯示一個從不出現的屬性的卡片會一直是空的，檢查它的可見性條件或篩選器永遠不會通過。兩者都不會告訴您。要修正此問題，請 [編輯該儀表板]({edit}) 並使用實體擁有的屬性。\n\nSpook 您的好夥伴。",
             "title": "在以下儀表板中使用了未知屬性：{dashboard}"
         },
         "lovelace_unknown_state_references": {
-            "description": "Spook 在您的儀表板中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下儀表板：\n\n[{dashboard}]({edit})\n\n該儀表板檢查以下狀態，但這些實體從不會處於這些狀態。這類實體不可能有這種狀態，實體提供的選項中也沒有，記錄器所記得的歷史中也從未出現過：\n\n{states}\n\n\n\n檢查一個永遠不會到來的狀態的可見性條件或篩選器永遠不會通過，為它設定的圖片也永遠不會顯示。它們都不會告訴您。狀態區分大小寫：`On` 不是 `on`。要修正此問題，請 [編輯該儀表板]({edit}) 並使用實體可能處於的狀態。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的儀表板中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下儀表板：\n\n[{dashboard}]({edit})\n\n該儀表板檢查以下狀態，但這些實體從不會處於這些狀態。這類實體不可能有這種狀態，實體提供的選項中也沒有，記錄器所記得的歷史中也從未出現過：\n\n{states}\n\n\n\n檢查一個永遠不會到來的狀態的可見性條件或篩選器永遠不會通過，為它設定的圖片也永遠不會顯示。它們都不會告訴您。狀態區分大小寫：`On` 不是 `on`。要修正此問題，請 [編輯該儀表板]({edit}) 並使用實體可能處於的狀態。\n\nSpook 您的好夥伴。",
             "title": "在以下儀表板中使用了未知狀態：{dashboard}"
         },
         "lovelace_unknown_view_references": {
-            "description": "Spook 在您的儀表板中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下儀表板：\n\n[{dashboard}]({edit})\n\n該儀表板會導覽到以下不存在的視圖：\n\n{paths}\n\n\n\n導覽到其中某個視圖的按鈕或卡片會悄無聲息地開啟該儀表板的第一個視圖。這通常發生在視圖被重新命名、移動或移除之後。要修復此錯誤，請 [編輯該儀表板]({edit}) 並讓它們指向存在的視圖。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的儀表板中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下儀表板：\n\n[{dashboard}]({edit})\n\n該儀表板會導覽到以下不存在的視圖：\n\n{paths}\n\n\n\n導覽到其中某個視圖的按鈕或卡片會悄無聲息地開啟該儀表板的第一個視圖。這通常發生在視圖被重新命名、移動或移除之後。要修復此錯誤，請 [編輯該儀表板]({edit}) 並讓它們指向存在的視圖。\n\nSpook 您的好夥伴。",
             "title": "在以下儀表板中導覽到未知視圖：{dashboard}"
         },
         "script_unknown_attribute_references": {
-            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n該腳本使用了以下屬性，但這些實體並沒有這些屬性。現在沒有，這類實體本身也不提供，記錄器所記得的歷史中也從未出現過：\n\n{attributes}\n\n\n\n等待一個從不出現的屬性的觸發條件或條件永遠不會觸發，也不會告訴您。讀取它的模板什麼也得不到。要修正此問題，請 [編輯腳本]({edit}) 並使用實體擁有的屬性。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n該腳本使用了以下屬性，但這些實體並沒有這些屬性。現在沒有，這類實體本身也不提供，記錄器所記得的歷史中也從未出現過：\n\n{attributes}\n\n\n\n等待一個從不出現的屬性的觸發條件或條件永遠不會觸發，也不會告訴您。讀取它的模板什麼也得不到。要修正此問題，請 [編輯腳本]({edit}) 並使用實體擁有的屬性。\n\nSpook 您的好夥伴。",
             "title": "在以下腳本中使用了未知屬性：{script}"
         },
         "script_unknown_state_references": {
-            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n該腳本等待或檢查以下狀態，但這些實體從不會處於這些狀態。這類實體不可能有這種狀態，實體提供的選項中也沒有，記錄器所記得的歷史中也從未出現過：\n\n{states}\n\n\n\n等待一個永遠不會到來的狀態的觸發條件永遠不會觸發，檢查它的條件永遠不會通過，而且兩者都不會告訴您。狀態區分大小寫：`On` 不是 `on`。要修正此問題，請 [編輯腳本]({edit}) 並使用實體可能處於的狀態。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n該腳本等待或檢查以下狀態，但這些實體從不會處於這些狀態。這類實體不可能有這種狀態，實體提供的選項中也沒有，記錄器所記得的歷史中也從未出現過：\n\n{states}\n\n\n\n等待一個永遠不會到來的狀態的觸發條件永遠不會觸發，檢查它的條件永遠不會通過，而且兩者都不會告訴您。狀態區分大小寫：`On` 不是 `on`。要修正此問題，請 [編輯腳本]({edit}) 並使用實體可能處於的狀態。\n\nSpook 您的好夥伴。",
             "title": "在以下腳本中使用了未知狀態：{script}"
         },
         "template_unknown_attribute_references": {
-            "description": "Spook 在您的模板輔助項目中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下模板輔助項目：\n\n[{helper}]({edit}) (`{entity_id}`)\n\n該模板輔助項目使用了以下屬性，但這些實體並沒有這些屬性。現在沒有，這類實體本身也不提供，記錄器所記得的歷史中也從未出現過：\n\n{attributes}\n\n\n\n讀取一個從不出現的屬性的模板什麼也得不到，它的動作中等待該屬性的條件永遠不會通過。兩者都不會告訴您。要修正此問題，請 [編輯該模板輔助項目]({edit}) 並使用實體擁有的屬性。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的模板輔助項目中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下模板輔助項目：\n\n[{helper}]({edit}) (`{entity_id}`)\n\n該模板輔助項目使用了以下屬性，但這些實體並沒有這些屬性。現在沒有，這類實體本身也不提供，記錄器所記得的歷史中也從未出現過：\n\n{attributes}\n\n\n\n讀取一個從不出現的屬性的模板什麼也得不到，它的動作中等待該屬性的條件永遠不會通過。兩者都不會告訴您。要修正此問題，請 [編輯該模板輔助項目]({edit}) 並使用實體擁有的屬性。\n\nSpook 您的好夥伴。",
             "title": "模板輔助項目 {helper} 中使用了未知屬性"
         },
         "automation_never_true_templates": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 有一些無論您家裡發生什麼都永遠無法通過的模板。\n\n{templates}\n\n照它們的寫法，結果永遠不會是 `true`。包含這種模板的條件永遠不會通過，觸發條件永遠不會觸發，等待只會在逾時後結束。在 `not_to` 或 `not_from` 中，它們什麼也不會跳過。\n\n通常是模板外面加了引號、少了大括號，或者在條件需要 `true` 的地方用了 `on`。「了解更多」裡列出了所有原因。\n\n[編輯該自動化]({edit})，讓每個模板在應該通過時給出 `true`。狀態觸發條件或狀態條件從不渲染其 `to`、`from`、`not_to`、`not_from` 或 `state` 中的模板：請改用模板觸發條件或模板條件。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 有一些無論您家裡發生什麼都永遠無法通過的模板。\n\n{templates}\n\n照它們的寫法，結果永遠不會是 `true`。包含這種模板的條件永遠不會通過，觸發條件永遠不會觸發，等待只會在逾時後結束。在 `not_to` 或 `not_from` 中，它們什麼也不會跳過。\n\n通常是模板外面加了引號、少了大括號，或者在條件需要 `true` 的地方用了 `on`。「了解更多」裡列出了所有原因。\n\n[編輯該自動化]({edit})，讓每個模板在應該通過時給出 `true`。狀態觸發條件或狀態條件從不渲染其 `to`、`from`、`not_to`、`not_from` 或 `state` 中的模板：請改用模板觸發條件或模板條件。\n\nSpook 您的好夥伴。",
             "title": "{automation} 有永遠無法通過的模板"
         },
         "automation_unknown_config_entry_references": {
-            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化向其動作傳遞了以下整合條目，但 Home Assistant 無法辨識它們，或者它們屬於與動作要求不同的整合：\n\n{config_entries}\n\nHome Assistant 會在該步驟執行時拒絕它們。這通常發生在某個整合被移除後又重新新增時：它得到了一個新的整合條目，以及新的 ID。\n\n要修復此錯誤，請 [編輯此自動化]({edit}) 並在這些動作中重新選擇整合條目。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化向其動作傳遞了以下整合條目，但 Home Assistant 無法辨識它們，或者它們屬於與動作要求不同的整合：\n\n{config_entries}\n\nHome Assistant 會在該步驟執行時拒絕它們。這通常發生在某個整合被移除後又重新新增時：它得到了一個新的整合條目，以及新的 ID。\n\n要修復此錯誤，請 [編輯此自動化]({edit}) 並在這些動作中重新選擇整合條目。\n\nSpook 您的好夥伴。",
             "title": "在以下項目中使用了未知整合條目：{automation}"
         },
         "automation_unknown_icons": {
-            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化傳出了以下圖示，但它們不存在於 Home Assistant 內建的 Material Design Icons 中：\n\n{icons}\n\n\n\n這些圖示都會悄無聲息地顯示為空白。這通常是因為圖示名稱拼錯、圖示被重新命名或移除，或者選自比 Home Assistant 內建版本更新的 Material Design Icons。要修復此錯誤，請 [編輯此自動化]({edit}) 並把它們替換為存在的圖示。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化傳出了以下圖示，但它們不存在於 Home Assistant 內建的 Material Design Icons 中：\n\n{icons}\n\n\n\n這些圖示都會悄無聲息地顯示為空白。這通常是因為圖示名稱拼錯、圖示被重新命名或移除，或者選自比 Home Assistant 內建版本更新的 Material Design Icons。要修復此錯誤，請 [編輯此自動化]({edit}) 並把它們替換為存在的圖示。\n\nSpook 您的好夥伴。",
             "title": "在以下項目中使用了未知圖示：{automation}"
         },
         "automation_unknown_user_references": {
-            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化提到了以下已不存在的使用者：\n\n{users}\n\n\n\nHome Assistant 不會重複分配同一個使用者 ID，所以這些使用者已被移除。等待其中某個使用者的觸發條件永遠不會為他們觸發，與其中某個使用者比較的模板永遠不會相符，而且都沒有任何提示。要修正此問題，請 [編輯此自動化]({edit}) 並使用存在的使用者的 ID，或者移除該檢查。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的自動化中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下自動化：\n\n[{automation}]({edit}) (`{entity_id}`)\n\n此自動化提到了以下已不存在的使用者：\n\n{users}\n\n\n\nHome Assistant 不會重複分配同一個使用者 ID，所以這些使用者已被移除。等待其中某個使用者的觸發條件永遠不會為他們觸發，與其中某個使用者比較的模板永遠不會相符，而且都沒有任何提示。要修正此問題，請 [編輯此自動化]({edit}) 並使用存在的使用者的 ID，或者移除該檢查。\n\nSpook 您的好夥伴。",
             "title": "以下項目中提到了已移除的使用者：{automation}"
         },
         "lovelace_unknown_icons": {
-            "description": "Spook 在您的儀表板中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下儀表板：\n\n[{dashboard}]({edit})\n\n該儀表板使用了以下圖示，但它們不存在於 Home Assistant 內建的 Material Design Icons（版本 {version}）中：\n\n{icons}\n\n\n\n這些圖示都會悄無聲息地顯示為空白。這通常是因為圖示名稱拼錯、圖示被重新命名或移除，或者選自比 Home Assistant 內建版本更新的 Material Design Icons。要修復此錯誤，請 [編輯該儀表板]({edit}) 並把它們替換為存在的圖示。側邊欄中儀表板的圖示需要在儀表板設定中變更。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的儀表板中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下儀表板：\n\n[{dashboard}]({edit})\n\n該儀表板使用了以下圖示，但它們不存在於 Home Assistant 內建的 Material Design Icons（版本 {version}）中：\n\n{icons}\n\n\n\n這些圖示都會悄無聲息地顯示為空白。這通常是因為圖示名稱拼錯、圖示被重新命名或移除，或者選自比 Home Assistant 內建版本更新的 Material Design Icons。要修復此錯誤，請 [編輯該儀表板]({edit}) 並把它們替換為存在的圖示。側邊欄中儀表板的圖示需要在儀表板設定中變更。\n\nSpook 您的好夥伴。",
             "title": "在以下儀表板中使用了未知圖示：{dashboard}"
         },
         "lovelace_unknown_user_references": {
-            "description": "Spook 在您的儀表板中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下儀表板：\n\n[{dashboard}]({edit})\n\n該儀表板提到了以下已不存在的使用者：\n\n{users}\n\n\n\nHome Assistant 不會重複分配同一個使用者 ID，所以這些使用者已被移除。只對他們顯示的卡片、徽章、區段或視圖現在對誰都不顯示了，而且沒有任何提示。為他們設定的確認豁免也不再起作用。要修正此問題，請 [編輯該儀表板]({edit}) 並選擇應該看到它的使用者，或者移除該條件。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的儀表板中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下儀表板：\n\n[{dashboard}]({edit})\n\n該儀表板提到了以下已不存在的使用者：\n\n{users}\n\n\n\nHome Assistant 不會重複分配同一個使用者 ID，所以這些使用者已被移除。只對他們顯示的卡片、徽章、區段或視圖現在對誰都不顯示了，而且沒有任何提示。為他們設定的確認豁免也不再起作用。要修正此問題，請 [編輯該儀表板]({edit}) 並選擇應該看到它的使用者，或者移除該條件。\n\nSpook 您的好夥伴。",
             "title": "以下儀表板中提到了已移除的使用者：{dashboard}"
         },
         "lovelace_unknown_theme_references": {
-            "description": "Spook 在您的儀表板中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下儀表板：\n\n[{dashboard}]({edit})\n\n該儀表板使用了以下不存在的主題：\n\n{themes}\n\n\n\n使用這些主題之一的卡片、區段或視圖會悄無聲息地改用預設外觀。這通常發生在主題被重新命名或移除之後。要修復此錯誤，請 [編輯該儀表板]({edit}) 並選擇一個存在的主題，或者把該主題加回來。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的儀表板中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下儀表板：\n\n[{dashboard}]({edit})\n\n該儀表板使用了以下不存在的主題：\n\n{themes}\n\n\n\n使用這些主題之一的卡片、區段或視圖會悄無聲息地改用預設外觀。這通常發生在主題被重新命名或移除之後。要修復此錯誤，請 [編輯該儀表板]({edit}) 並選擇一個存在的主題，或者把該主題加回來。\n\nSpook 您的好夥伴。",
             "title": "在以下儀表板中使用了未知主題：{dashboard}"
         },
         "script_never_true_templates": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 有一些無論您家裡發生什麼都永遠無法通過的模板。\n\n{templates}\n\n照它們的寫法，結果永遠不會是 `true`。包含這種模板的條件永遠不會通過，等待只會在逾時後結束。在 `not_to` 或 `not_from` 中，等待會在任何變化時結束。\n\n通常是模板外面加了引號、少了大括號，或者在條件需要 `true` 的地方用了 `on`。「了解更多」裡列出了所有原因。\n\n[編輯該腳本]({edit})，讓每個模板在應該通過時給出 `true`。狀態觸發條件或狀態條件從不渲染其 `to`、`from`、`not_to`、`not_from` 或 `state` 中的模板：請改用模板觸發條件或模板條件。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 有一些無論您家裡發生什麼都永遠無法通過的模板。\n\n{templates}\n\n照它們的寫法，結果永遠不會是 `true`。包含這種模板的條件永遠不會通過，等待只會在逾時後結束。在 `not_to` 或 `not_from` 中，等待會在任何變化時結束。\n\n通常是模板外面加了引號、少了大括號，或者在條件需要 `true` 的地方用了 `on`。「了解更多」裡列出了所有原因。\n\n[編輯該腳本]({edit})，讓每個模板在應該通過時給出 `true`。狀態觸發條件或狀態條件從不渲染其 `to`、`from`、`not_to`、`not_from` 或 `state` 中的模板：請改用模板觸發條件或模板條件。\n\nSpook 您的好夥伴。",
             "title": "{script} 有永遠無法通過的模板"
         },
         "script_unknown_config_entry_references": {
-            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n此腳本向其動作傳遞了以下整合條目，但 Home Assistant 無法辨識它們，或者它們屬於與動作要求不同的整合：\n\n{config_entries}\n\nHome Assistant 會在該步驟執行時拒絕它們。這通常發生在某個整合被移除後又重新新增時：它得到了一個新的整合條目，以及新的 ID。\n\n要修復此錯誤，請 [編輯腳本]({edit}) 並在這些動作中重新選擇整合條目。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n此腳本向其動作傳遞了以下整合條目，但 Home Assistant 無法辨識它們，或者它們屬於與動作要求不同的整合：\n\n{config_entries}\n\nHome Assistant 會在該步驟執行時拒絕它們。這通常發生在某個整合被移除後又重新新增時：它得到了一個新的整合條目，以及新的 ID。\n\n要修復此錯誤，請 [編輯腳本]({edit}) 並在這些動作中重新選擇整合條目。\n\nSpook 您的好夥伴。",
             "title": "在以下腳本中使用了未知整合條目：{script}"
         },
         "script_unknown_icons": {
-            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n該腳本使用或傳出了以下圖示，但它們不存在於 Home Assistant 內建的 Material Design Icons 中：\n\n{icons}\n\n\n\n這些圖示都會悄無聲息地顯示為空白。這通常是因為圖示名稱拼錯、圖示被重新命名或移除，或者選自比 Home Assistant 內建版本更新的 Material Design Icons。要修復此錯誤，請 [編輯腳本]({edit}) 並把它們替換為存在的圖示。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n該腳本使用或傳出了以下圖示，但它們不存在於 Home Assistant 內建的 Material Design Icons 中：\n\n{icons}\n\n\n\n這些圖示都會悄無聲息地顯示為空白。這通常是因為圖示名稱拼錯、圖示被重新命名或移除，或者選自比 Home Assistant 內建版本更新的 Material Design Icons。要修復此錯誤，請 [編輯腳本]({edit}) 並把它們替換為存在的圖示。\n\nSpook 您的好夥伴。",
             "title": "在以下腳本中使用了未知圖示：{script}"
         },
         "script_unknown_user_references": {
-            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n該腳本提到了以下已不存在的使用者：\n\n{users}\n\n\n\nHome Assistant 不會重複分配同一個使用者 ID，所以這些使用者已被移除。與其中某個使用者比較的模板永遠不會相符，等待其中某個使用者的觸發條件永遠不會為他們觸發，而且都沒有任何提示。要修正此問題，請 [編輯腳本]({edit}) 並使用存在的使用者的 ID，或者移除該檢查。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的腳本中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下腳本：\n\n[{script}]({edit}) (`{entity_id}`)\n\n該腳本提到了以下已不存在的使用者：\n\n{users}\n\n\n\nHome Assistant 不會重複分配同一個使用者 ID，所以這些使用者已被移除。與其中某個使用者比較的模板永遠不會相符，等待其中某個使用者的觸發條件永遠不會為他們觸發，而且都沒有任何提示。要修正此問題，請 [編輯腳本]({edit}) 並使用存在的使用者的 ID，或者移除該檢查。\n\nSpook 您的好夥伴。",
             "title": "以下腳本中提到了已移除的使用者：{script}"
         },
         "template_unknown_attribute_references_yaml": {
-            "description": "Spook 在您的模板實體中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下模板實體：\n\n{name} (`{entity_id}`)\n\n該模板實體使用了以下屬性，但這些實體並沒有這些屬性。現在沒有，這類實體本身也不提供，記錄器所記得的歷史中也從未出現過：\n\n{attributes}\n\n\n\n讀取一個從不出現的屬性的模板什麼也得不到，等待它的觸發條件或條件永遠不會觸發或通過。它們都不會告訴您。\n\n該模板實體是在您的 YAML 設定中設置的。要修正此問題，請在設定的 `template:` 區段編輯它，使用實體擁有的屬性，然後重新載入模板實體。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的模板實體中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下模板實體：\n\n{name} (`{entity_id}`)\n\n該模板實體使用了以下屬性，但這些實體並沒有這些屬性。現在沒有，這類實體本身也不提供，記錄器所記得的歷史中也從未出現過：\n\n{attributes}\n\n\n\n讀取一個從不出現的屬性的模板什麼也得不到，等待它的觸發條件或條件永遠不會觸發或通過。它們都不會告訴您。\n\n該模板實體是在您的 YAML 設定中設置的。要修正此問題，請在設定的 `template:` 區段編輯它，使用實體擁有的屬性，然後重新載入模板實體。\n\nSpook 您的好夥伴。",
             "title": "模板實體 {name} 中使用了未知屬性"
         },
         "template_unknown_entity_references_yaml": {
-            "description": "Spook 在您的模板實體中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下模板實體：\n\n{name} (`{entity_id}`)\n\n其設定引用了以下 Home Assistant 無法辨識的實體：\n\n{entities}\n\n\n\n這通常發生在實體被重新命名或移除時。讀取它的模板什麼也得不到，等待它的觸發條件永遠不會觸發。\n\n該模板實體是在您的 YAML 設定中設置的。要修正此錯誤，請在設定的 `template:` 區段編輯它，引用現有的實體，然後重新載入模板實體。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的模板實體中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下模板實體：\n\n{name} (`{entity_id}`)\n\n其設定引用了以下 Home Assistant 無法辨識的實體：\n\n{entities}\n\n\n\n這通常發生在實體被重新命名或移除時。讀取它的模板什麼也得不到，等待它的觸發條件永遠不會觸發。\n\n該模板實體是在您的 YAML 設定中設置的。要修正此錯誤，請在設定的 `template:` 區段編輯它，引用現有的實體，然後重新載入模板實體。\n\nSpook 您的好夥伴。",
             "title": "模板實體 {name} 中使用了未知實體"
         },
         "template_unknown_service_references_yaml": {
-            "description": "Spook 在您的模板實體中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下模板實體：\n\n{name} (`{entity_id}`)\n\n它引用了以下 Home Assistant 無法辨識的動作：\n\n{services}\n\n\n\n這通常發生在動作的提供者被移除，或者腳本被重新命名或刪除時。\n\n該模板實體是在您的 YAML 設定中設置的。要修正此錯誤，請在設定的 `template:` 區段編輯它，使用現有的動作，然後重新載入模板實體。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的模板實體中發現了一個幽靈\n\n在四處漂浮時，Spook 遇到了以下模板實體：\n\n{name} (`{entity_id}`)\n\n它引用了以下 Home Assistant 無法辨識的動作：\n\n{services}\n\n\n\n這通常發生在動作的提供者被移除，或者腳本被重新命名或刪除時。\n\n該模板實體是在您的 YAML 設定中設置的。要修正此錯誤，請在設定的 `template:` 區段編輯它，使用現有的動作，然後重新載入模板實體。\n\nSpook 您的好夥伴。",
             "title": "模板實體 {name} 中使用了未知動作"
         },
         "unknown_icons": {
-            "description": "Spook 在您的設定中發現了一個幽靈\n\n以下圖示不存在於 Home Assistant 內建的 Material Design Icons（版本 {version}）中：\n\n{icons}\n\n\n\n這些圖示都會悄無聲息地顯示為空白。這通常是因為圖示名稱拼錯、圖示被重新命名或移除，或者選自比 Home Assistant 內建版本更新的 Material Design Icons。要修復此錯誤，請為每一項設定一個存在的圖示：實體、輔助項目或空間在各自的設定中變更，區域、樓層或標籤在區域、標籤與空間的設定中變更，分類在使用它的地方變更，另外還有設定中的 `customize:`。\n\nSpook 👻 您的好夥伴。",
+            "description": "Spook 在您的設定中發現了一個幽靈\n\n以下圖示不存在於 Home Assistant 內建的 Material Design Icons（版本 {version}）中：\n\n{icons}\n\n\n\n這些圖示都會悄無聲息地顯示為空白。這通常是因為圖示名稱拼錯、圖示被重新命名或移除，或者選自比 Home Assistant 內建版本更新的 Material Design Icons。要修復此錯誤，請為每一項設定一個存在的圖示：實體、輔助項目或空間在各自的設定中變更，區域、樓層或標籤在區域、標籤與空間的設定中變更，分類在使用它的地方變更，另外還有設定中的 `customize:`。\n\nSpook 您的好夥伴。",
             "title": "您的設定中有未知圖示"
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 在模板無法使用模板函數的地方使用了它們。\n\n{limited_functions}\n\n有少數模板是在無法查詢您家裡任何東西的地方算出來的：`trigger_variables`、觸發條件的某些部分（例如時間觸發條件的 `at`）、模板化的 `enabled`，以及 `wait_for_trigger` 的觸發條件。在那裡，這些函數每次都會失敗。在 `trigger_variables` 中，自動化永遠不會運行。在觸發條件中，該觸發條件永遠不會觸發。\n\n[編輯該自動化]({edit})。對於 `trigger_variables` 和觸發條件，請使用固定值，或改為對會變化的東西觸發。對於條件的 `enabled`，請在它旁邊放一個模板條件。對於 `wait_for_trigger`，請先在它之前的 `variables` 步驟中算出該值。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 在模板無法使用模板函數的地方使用了它們。\n\n{limited_functions}\n\n有少數模板是在無法查詢您家裡任何東西的地方算出來的：`trigger_variables`、觸發條件的某些部分（例如時間觸發條件的 `at`）、模板化的 `enabled`，以及 `wait_for_trigger` 的觸發條件。在那裡，這些函數每次都會失敗。在 `trigger_variables` 中，自動化永遠不會運行。在觸發條件中，該觸發條件永遠不會觸發。\n\n[編輯該自動化]({edit})。對於 `trigger_variables` 和觸發條件，請使用固定值，或改為對會變化的東西觸發。對於條件的 `enabled`，請在它旁邊放一個模板條件。對於 `wait_for_trigger`，請先在它之前的 `variables` 步驟中算出該值。\n\nSpook 您的好夥伴。",
             "title": "{automation} 在無法運作的地方使用了模板函數"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 有一些事件觸發條件，在等待一臺已被 Home Assistant 按整合拆分成多臺的裝置。\n\n{split_device_event_triggers}\n\n從 Home Assistant 2026.8 起，每個部分都有自己的 ID，事件也會帶著新的 ID。這些觸發條件永遠不會觸發。\n\n[編輯該自動化]({edit})，在每個觸發條件的事件資料中，把舊的 `device_id` 替換為上面列出的新 ID。動作中的任何 `wait_for_trigger` 也要這樣處理。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 有一些事件觸發條件，在等待一臺已被 Home Assistant 按整合拆分成多臺的裝置。\n\n{split_device_event_triggers}\n\n從 Home Assistant 2026.8 起，每個部分都有自己的 ID，事件也會帶著新的 ID。這些觸發條件永遠不會觸發。\n\n[編輯該自動化]({edit})，在每個觸發條件的事件資料中，把舊的 `device_id` 替換為上面列出的新 ID。動作中的任何 `wait_for_trigger` 也要這樣處理。\n\nSpook 您的好夥伴。",
             "title": "{automation} 在等待來自已拆分裝置的事件"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 使用了被 Home Assistant 按整合拆分成多臺的裝置。\n\n{split_devices}\n\n從 Home Assistant 2026.8 起，屬於多個整合的裝置會按整合拆分成多臺裝置，每臺都有自己的 ID。目前舊 ID 仍能到達新裝置，所以在 Home Assistant 2027.8 之前這還能繼續運作。\n\n[編輯該自動化]({edit})並重新選擇裝置：編輯器會提供取代它的那臺裝置。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 使用了被 Home Assistant 按整合拆分成多臺的裝置。\n\n{split_devices}\n\n從 Home Assistant 2026.8 起，屬於多個整合的裝置會按整合拆分成多臺裝置，每臺都有自己的 ID。目前舊 ID 仍能到達新裝置，所以在 Home Assistant 2027.8 之前這還能繼續運作。\n\n[編輯該自動化]({edit})並重新選擇裝置：編輯器會提供取代它的那臺裝置。\n\nSpook 您的好夥伴。",
             "title": "{automation} 使用了已拆分的裝置"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 有一些模板把狀態與數字，或與 `true` 或 `false` 進行比較。\n\n{states_compared}\n\n狀態始終是文字，即使它看起來像數字。所以這個檢查的結果永遠一樣，它所在的觸發條件、條件或步驟永遠不會照字面意思運作。\n\n[編輯該自動化]({edit})，改為與文字比較，例如 `is_state('switch.kitchen', 'on')`，或先把狀態轉換為數字：`states('sensor.people_home') | int(0) == 2`。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 有一些模板把狀態與數字，或與 `true` 或 `false` 進行比較。\n\n{states_compared}\n\n狀態始終是文字，即使它看起來像數字。所以這個檢查的結果永遠一樣，它所在的觸發條件、條件或步驟永遠不會照字面意思運作。\n\n[編輯該自動化]({edit})，改為與文字比較，例如 `is_state('switch.kitchen', 'on')`，或先把狀態轉換為數字：`states('sensor.people_home') | int(0) == 2`。\n\nSpook 您的好夥伴。",
             "title": "{automation} 把狀態與數字比較"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 有一些模板直接拿狀態做數學運算。\n\n{states_as_numbers}\n\n狀態始終是文字，即使它看起來像數字。模板會在這裡停下，所以它所在的觸發條件、條件或步驟每次都會失敗。\n\n[編輯該自動化]({edit})，先把狀態轉換為數字，並為它不是數字的情況提供預設值：`states('sensor.temperature') | float(0) > 20`，整數則用 `| int(0)`。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 有一些模板直接拿狀態做數學運算。\n\n{states_as_numbers}\n\n狀態始終是文字，即使它看起來像數字。模板會在這裡停下，所以它所在的觸發條件、條件或步驟每次都會失敗。\n\n[編輯該自動化]({edit})，先把狀態轉換為數字，並為它不是數字的情況提供預設值：`states('sensor.temperature') | float(0) > 20`，整數則用 `| int(0)`。\n\nSpook 您的好夥伴。",
             "title": "{automation} 把狀態當作數字使用"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 有一些模板呼叫了 Home Assistant 沒有的函數。\n\n{functions}\n\n模板執行到其中一個就會停下，所以它所在的觸發條件、條件或步驟每次都會失敗。\n\n通常是筆誤，例如本意是 `states()` 卻寫成了 `state()`，或者是某個已不再安裝的整合提供的函數。\n\n[編輯該自動化]({edit})，改用 Home Assistant 具有的函數，或重新安裝提供該函數的整合。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 有一些模板呼叫了 Home Assistant 沒有的函數。\n\n{functions}\n\n模板執行到其中一個就會停下，所以它所在的觸發條件、條件或步驟每次都會失敗。\n\n通常是筆誤，例如本意是 `states()` 卻寫成了 `state()`，或者是某個已不再安裝的整合提供的函數。\n\n[編輯該自動化]({edit})，改用 Home Assistant 具有的函數，或重新安裝提供該函數的整合。\n\nSpook 您的好夥伴。",
             "title": "{automation} 呼叫了 Home Assistant 沒有的模板函數"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 有一些模板讀取了沒有任何東西賦值的名稱。\n\n{variables}\n\n這樣的名稱會是空的，所以和它的比較每次結果都一樣。再往下讀一層，例如 `sensor.temperature`，模板就會停下。\n\n通常是文字沒加引號，例如本意是 `'off'` 卻寫成了 `off`，或者是自動化從未設定的變數。\n\n[編輯該自動化]({edit})，給文字加上引號，或在 `variables` 下為變數賦值。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 有一些模板讀取了沒有任何東西賦值的名稱。\n\n{variables}\n\n這樣的名稱會是空的，所以和它的比較每次結果都一樣。再往下讀一層，例如 `sensor.temperature`，模板就會停下。\n\n通常是文字沒加引號，例如本意是 `'off'` 卻寫成了 `off`，或者是自動化從未設定的變數。\n\n[編輯該自動化]({edit})，給文字加上引號，或在 `variables` 下為變數賦值。\n\nSpook 您的好夥伴。",
             "title": "{automation} 讀取了從未賦值的模板變數"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 把實體交給了只適用於另一種實體的動作。\n\n{targets}\n\n像 `input_number.set_value` 這樣的動作只適用於 `input_number` 實體。交給它一個 `number` 實體，它什麼也不做，而自動化會像成功了一樣繼續執行。\n\n[編輯該自動化]({edit})，改用該實體自己那一類的動作，例如 `number` 實體用 `number.set_value`，或選擇該動作原本要用的實體。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 把實體交給了只適用於另一種實體的動作。\n\n{targets}\n\n像 `input_number.set_value` 這樣的動作只適用於 `input_number` 實體。交給它一個 `number` 實體，它什麼也不做，而自動化會像成功了一樣繼續執行。\n\n[編輯該自動化]({edit})，改用該實體自己那一類的動作，例如 `number` 實體用 `number.set_value`，或選擇該動作原本要用的實體。\n\nSpook 您的好夥伴。",
             "title": "{automation} 把錯誤種類的實體交給了動作"
         },
         "energy_unknown_solar_forecasts": {
@@ -1818,7 +1818,7 @@
                 "step": {
                     "init": {
                         "title": "您的能源儀錶盤使用了已經不在的太陽能預測",
-                        "description": "您的太陽能板從已經不在的整合取得預測。\n\n{config_entries}\n\n能源儀錶盤不會為它們顯示預測。能源設定只列出存在的預測，所以在那裡沒有可以取消勾選的東西。\n\n重新新增了該整合？請在[能源設定](/config/energy)中您的太陽能板下選擇它。或者由我幫您把舊的移除。您的太陽能板和它們的歷史記錄都會保留。\n\nSpook 👻 您的好夥伴。",
+                        "description": "您的太陽能板從已經不在的整合取得預測。\n\n{config_entries}\n\n能源儀錶盤不會為它們顯示預測。能源設定只列出存在的預測，所以在那裡沒有可以取消勾選的東西。\n\n重新新增了該整合？請在[能源設定](/config/energy)中您的太陽能板下選擇它。或者由我幫您把舊的移除。您的太陽能板和它們的歷史記錄都會保留。\n\nSpook 您的好夥伴。",
                         "menu_options": {
                             "remove": "從能源設定中移除它們",
                             "manage": "讓我自己來",
@@ -1835,47 +1835,47 @@
         },
         "lovelace_public_www_files": {
             "title": "任何人都能下載 {folder} 中的檔案",
-            "description": "資料夾 `{folder}` 中有一些不是儀錶盤程式碼的檔案，而且我沒找到指向它們的連結。檔案：{count}\n\n{files}\n\nHome Assistant 會在 `/local/` 提供 `www` 資料夾，不需要登入。任何能連到您的 Home Assistant、並且知道或猜到檔名的人，都能下載它。通常是某個整合在這裡為儀錶盤儲存檔案，例如攝影機快照。\n\n找出是哪個整合寫入這裡，以及它能否把檔案存到別處。在我沒看過的地方用到了，或者公開也沒關係？忽略這個修復，我就不再管這個資料夾。「了解更多」說明了我看過哪些地方。\n\nSpook 👻 您的好夥伴。"
+            "description": "資料夾 `{folder}` 中有一些不是儀錶盤程式碼的檔案，而且我沒找到指向它們的連結。檔案：{count}\n\n{files}\n\nHome Assistant 會在 `/local/` 提供 `www` 資料夾，不需要登入。任何能連到您的 Home Assistant、並且知道或猜到檔名的人，都能下載它。通常是某個整合在這裡為儀錶盤儲存檔案，例如攝影機快照。\n\n找出是哪個整合寫入這裡，以及它能否把檔案存到別處。在我沒看過的地方用到了，或者公開也沒關係？忽略這個修復，我就不再管這個資料夾。「了解更多」說明了我看過哪些地方。\n\nSpook 您的好夥伴。"
         },
         "lovelace_unknown_device_references": {
-            "description": "儀錶盤 [{dashboard}]({edit}) 使用了我在您家裡找不到的裝置。\n\n{devices}\n\n對它們執行的動作什麼也不做，卡片也不會顯示它們的任何內容。\n\n[編輯該儀錶盤]({edit})，選擇取代它們的裝置，或把它們移除。\n\nSpook 👻 您的好夥伴。",
+            "description": "儀錶盤 [{dashboard}]({edit}) 使用了我在您家裡找不到的裝置。\n\n{devices}\n\n對它們執行的動作什麼也不做，卡片也不會顯示它們的任何內容。\n\n[編輯該儀錶盤]({edit})，選擇取代它們的裝置，或把它們移除。\n\nSpook 您的好夥伴。",
             "title": "{dashboard} 使用了已經不在的裝置"
         },
         "lovelace_unknown_floor_references": {
-            "description": "儀錶盤 [{dashboard}]({edit}) 使用了我在您家裡找不到的樓層。\n\n{floors}\n\n對它們執行的動作什麼也不做，卡片也不會顯示它們的任何內容。\n\n[編輯該儀錶盤]({edit})，選擇您原本想要的樓層，或把它們移除。\n\nSpook 👻 您的好夥伴。",
+            "description": "儀錶盤 [{dashboard}]({edit}) 使用了我在您家裡找不到的樓層。\n\n{floors}\n\n對它們執行的動作什麼也不做，卡片也不會顯示它們的任何內容。\n\n[編輯該儀錶盤]({edit})，選擇您原本想要的樓層，或把它們移除。\n\nSpook 您的好夥伴。",
             "title": "{dashboard} 使用了已經不在的樓層"
         },
         "lovelace_unknown_label_references": {
-            "description": "儀錶盤 [{dashboard}]({edit}) 使用了我在您家裡找不到的標籤。\n\n{labels}\n\n對它們執行的動作什麼也不做，卡片也不會顯示它們的任何內容。\n\n[編輯該儀錶盤]({edit})，選擇您原本想要的標籤，或把它們移除。\n\nSpook 👻 您的好夥伴。",
+            "description": "儀錶盤 [{dashboard}]({edit}) 使用了我在您家裡找不到的標籤。\n\n{labels}\n\n對它們執行的動作什麼也不做，卡片也不會顯示它們的任何內容。\n\n[編輯該儀錶盤]({edit})，選擇您原本想要的標籤，或把它們移除。\n\nSpook 您的好夥伴。",
             "title": "{dashboard} 使用了已經不在的標籤"
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 在模板無法使用模板函數的地方使用了它們。\n\n{limited_functions}\n\n條件的模板化 `enabled`，以及 `wait_for_trigger` 的觸發條件，會在能查詢您家裡任何東西之前就被算出來。在那裡，這些函數每次都會失敗：條件所在的步驟會失敗，或者觸發條件永遠不會被設定。\n\n[編輯該腳本]({edit})。對於條件的 `enabled`，請改為在它旁邊放一個模板條件。對於 `wait_for_trigger`，請先在它之前的 `variables` 步驟中算出該值。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 在模板無法使用模板函數的地方使用了它們。\n\n{limited_functions}\n\n條件的模板化 `enabled`，以及 `wait_for_trigger` 的觸發條件，會在能查詢您家裡任何東西之前就被算出來。在那裡，這些函數每次都會失敗：條件所在的步驟會失敗，或者觸發條件永遠不會被設定。\n\n[編輯該腳本]({edit})。對於條件的 `enabled`，請改為在它旁邊放一個模板條件。對於 `wait_for_trigger`，請先在它之前的 `variables` 步驟中算出該值。\n\nSpook 您的好夥伴。",
             "title": "{script} 在無法運作的地方使用了模板函數"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 使用了被 Home Assistant 按整合拆分成多臺的裝置。\n\n{split_devices}\n\n從 Home Assistant 2026.8 起，屬於多個整合的裝置會按整合拆分成多臺裝置，每臺都有自己的 ID。目前舊 ID 仍能到達新裝置，所以在 Home Assistant 2027.8 之前這還能繼續運作。\n\n[編輯該腳本]({edit})並重新選擇裝置：編輯器會提供取代它的那臺裝置。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 使用了被 Home Assistant 按整合拆分成多臺的裝置。\n\n{split_devices}\n\n從 Home Assistant 2026.8 起，屬於多個整合的裝置會按整合拆分成多臺裝置，每臺都有自己的 ID。目前舊 ID 仍能到達新裝置，所以在 Home Assistant 2027.8 之前這還能繼續運作。\n\n[編輯該腳本]({edit})並重新選擇裝置：編輯器會提供取代它的那臺裝置。\n\nSpook 您的好夥伴。",
             "title": "{script} 使用了已拆分的裝置"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 有一些模板把狀態與數字，或與 `true` 或 `false` 進行比較。\n\n{states_compared}\n\n狀態始終是文字，即使它看起來像數字。所以這個檢查的結果永遠一樣，它所在的步驟永遠不會照字面意思運作。\n\n[編輯該腳本]({edit})，改為與文字比較，例如 `is_state('switch.kitchen', 'on')`，或先把狀態轉換為數字：`states('sensor.people_home') | int(0) == 2`。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 有一些模板把狀態與數字，或與 `true` 或 `false` 進行比較。\n\n{states_compared}\n\n狀態始終是文字，即使它看起來像數字。所以這個檢查的結果永遠一樣，它所在的步驟永遠不會照字面意思運作。\n\n[編輯該腳本]({edit})，改為與文字比較，例如 `is_state('switch.kitchen', 'on')`，或先把狀態轉換為數字：`states('sensor.people_home') | int(0) == 2`。\n\nSpook 您的好夥伴。",
             "title": "{script} 把狀態與數字比較"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 有一些模板直接拿狀態做數學運算。\n\n{states_as_numbers}\n\n狀態始終是文字，即使它看起來像數字。模板會在這裡停下，所以它所在的步驟每次都會失敗。\n\n[編輯該腳本]({edit})，先把狀態轉換為數字，並為它不是數字的情況提供預設值：`states('sensor.temperature') | float(0) > 20`，整數則用 `| int(0)`。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 有一些模板直接拿狀態做數學運算。\n\n{states_as_numbers}\n\n狀態始終是文字，即使它看起來像數字。模板會在這裡停下，所以它所在的步驟每次都會失敗。\n\n[編輯該腳本]({edit})，先把狀態轉換為數字，並為它不是數字的情況提供預設值：`states('sensor.temperature') | float(0) > 20`，整數則用 `| int(0)`。\n\nSpook 您的好夥伴。",
             "title": "{script} 把狀態當作數字使用"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 有一些模板呼叫了 Home Assistant 沒有的函數。\n\n{functions}\n\n模板執行到其中一個就會停下，所以它所在的步驟每次都會失敗。\n\n通常是筆誤，例如本意是 `states()` 卻寫成了 `state()`，或者是某個已不再安裝的整合提供的函數。\n\n[編輯該腳本]({edit})，改用 Home Assistant 具有的函數，或重新安裝提供該函數的整合。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 有一些模板呼叫了 Home Assistant 沒有的函數。\n\n{functions}\n\n模板執行到其中一個就會停下，所以它所在的步驟每次都會失敗。\n\n通常是筆誤，例如本意是 `states()` 卻寫成了 `state()`，或者是某個已不再安裝的整合提供的函數。\n\n[編輯該腳本]({edit})，改用 Home Assistant 具有的函數，或重新安裝提供該函數的整合。\n\nSpook 您的好夥伴。",
             "title": "{script} 呼叫了 Home Assistant 沒有的模板函數"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 把實體交給了只適用於另一種實體的動作。\n\n{targets}\n\n像 `input_number.set_value` 這樣的動作只適用於 `input_number` 實體。交給它一個 `number` 實體，它什麼也不做，而腳本會像成功了一樣繼續執行。\n\n[編輯該腳本]({edit})，改用該實體自己那一類的動作，例如 `number` 實體用 `number.set_value`，或選擇該動作原本要用的實體。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 把實體交給了只適用於另一種實體的動作。\n\n{targets}\n\n像 `input_number.set_value` 這樣的動作只適用於 `input_number` 實體。交給它一個 `number` 實體，它什麼也不做，而腳本會像成功了一樣繼續執行。\n\n[編輯該腳本]({edit})，改用該實體自己那一類的動作，例如 `number` 實體用 `number.set_value`，或選擇該動作原本要用的實體。\n\nSpook 您的好夥伴。",
             "title": "{script} 把錯誤種類的實體交給了動作"
         },
         "spook_tools_not_selected": {
             "title": "{name} 有沒有 Spook 工具的助手",
-            "description": "在 {name} 中，這些選擇了 **Home Assistant** API，而沒有選擇 **Spook** API。\n\n{assistants}\n\n我的工具以前會隨著 **Home Assistant** API 一起提供。現在它們是一個獨立的 API，叫 **Spook**，助手只有在選擇了它之後才能取得這些工具。\n\n[打開 {name}]({edit})，在每一個的設定中，於 **Home Assistant** 旁邊選擇 **Spook** API。不想在那裡使用我的工具？忽略這個修復。\n\nSpook 👻 您的好夥伴。"
+            "description": "在 {name} 中，這些選擇了 **Home Assistant** API，而沒有選擇 **Spook** API。\n\n{assistants}\n\n我的工具以前會隨著 **Home Assistant** API 一起提供。現在它們是一個獨立的 API，叫 **Spook**，助手只有在選擇了它之後才能取得這些工具。\n\n[打開 {name}]({edit})，在每一個的設定中，於 **Home Assistant** 旁邊選擇 **Spook** API。不想在那裡使用我的工具？忽略這個修復。\n\nSpook 您的好夥伴。"
         },
         "spook_unusable_icon_files": {
             "title": "我無法使用圖示檔案 {file}",
@@ -1883,7 +1883,7 @@
                 "step": {
                     "init": {
                         "title": "我無法使用圖示檔案 {file}",
-                        "description": "您設定的 `{folder}` 資料夾中的每個 SVG 檔案都是一個圖示，這一個是 `{icon}`。我無法照原樣使用它。\n\n`{folder}/{file}`：{reason}。\n\n在我能使用它之前，無論 `{icon}` 用在哪裡，都會顯示為一塊空白。\n\n我可以在我的面板中清理它：把形狀和描邊轉成填滿的路徑、套用變形、去掉顏色、縮放到網格上。在儲存任何東西之前，您都會先看到結果。或者您自己更改這個檔案。它本來就不是要當圖示的？把它移出這個資料夾。\n\nSpook 👻 您的好夥伴。",
+                        "description": "您設定的 `{folder}` 資料夾中的每個 SVG 檔案都是一個圖示，這一個是 `{icon}`。我無法照原樣使用它。\n\n`{folder}/{file}`：{reason}。\n\n在我能使用它之前，無論 `{icon}` 用在哪裡，都會顯示為一塊空白。\n\n我可以在我的面板中清理它：把形狀和描邊轉成填滿的路徑、套用變形、去掉顏色、縮放到網格上。在儲存任何東西之前，您都會先看到結果。或者您自己更改這個檔案。它本來就不是要當圖示的？把它移出這個資料夾。\n\nSpook 您的好夥伴。",
                         "menu_options": {
                             "clean_up": "在 Spook 面板中清理它",
                             "manage": "讓我自己變更檔案",
@@ -1900,64 +1900,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) 的動作中有一些無論您家裡發生什麼都永遠無法通過的模板。\n\n{templates}\n\n照它們的寫法，結果永遠不會是 `true`。包含這種模板的條件會讓動作就此停下，等待只會在逾時後結束。在 `not_to` 或 `not_from` 中，等待會在任何變化時結束。\n\n通常是模板外面加了引號、少了大括號，或者在條件需要 `true` 的地方用了 `on`。「了解更多」裡列出了所有原因。\n\n[編輯該模板輔助項目]({edit})，讓每個模板在應該通過時給出 `true`。狀態觸發條件或狀態條件從不渲染其 `to`、`from`、`not_to`、`not_from` 或 `state` 中的模板：請改用模板觸發條件或模板條件。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{helper}]({edit}) (`{entity_id}`) 的動作中有一些無論您家裡發生什麼都永遠無法通過的模板。\n\n{templates}\n\n照它們的寫法，結果永遠不會是 `true`。包含這種模板的條件會讓動作就此停下，等待只會在逾時後結束。在 `not_to` 或 `not_from` 中，等待會在任何變化時結束。\n\n通常是模板外面加了引號、少了大括號，或者在條件需要 `true` 的地方用了 `on`。「了解更多」裡列出了所有原因。\n\n[編輯該模板輔助項目]({edit})，讓每個模板在應該通過時給出 `true`。狀態觸發條件或狀態條件從不渲染其 `to`、`from`、`not_to`、`not_from` 或 `state` 中的模板：請改用模板觸發條件或模板條件。\n\nSpook 您的好夥伴。",
             "title": "{helper} 有永遠無法通過的模板"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) 的觸發條件、條件或動作中有一些無論您家裡發生什麼都永遠無法通過的模板。\n\n{templates}\n\n照它們的寫法，結果永遠不會是 `true`。包含這種模板的觸發條件永遠不會觸發，所以這個實體永遠不會更新。條件永遠不會通過，等待只會在逾時後結束。在 `not_to` 或 `not_from` 中，它們會在每次變化時觸發。\n\n通常是模板外面加了引號、少了大括號，或者在條件需要 `true` 的地方用了 `on`。「了解更多」裡列出了所有原因。\n\n這個模板實體位於您的 YAML 設定中。請在它的 `template:` 區段中，讓每個模板在應該通過時給出 `true`，然後重新載入您的模板實體。狀態觸發條件或狀態條件從不渲染其 `to`、`from`、`not_to`、`not_from` 或 `state` 中的模板：請改用模板觸發條件或模板條件。\n\nSpook 👻 您的好夥伴。",
+            "description": "{name} (`{entity_id}`) 的觸發條件、條件或動作中有一些無論您家裡發生什麼都永遠無法通過的模板。\n\n{templates}\n\n照它們的寫法，結果永遠不會是 `true`。包含這種模板的觸發條件永遠不會觸發，所以這個實體永遠不會更新。條件永遠不會通過，等待只會在逾時後結束。在 `not_to` 或 `not_from` 中，它們會在每次變化時觸發。\n\n通常是模板外面加了引號、少了大括號，或者在條件需要 `true` 的地方用了 `on`。「了解更多」裡列出了所有原因。\n\n這個模板實體位於您的 YAML 設定中。請在它的 `template:` 區段中，讓每個模板在應該通過時給出 `true`，然後重新載入您的模板實體。狀態觸發條件或狀態條件從不渲染其 `to`、`from`、`not_to`、`not_from` 或 `state` 中的模板：請改用模板觸發條件或模板條件。\n\nSpook 您的好夥伴。",
             "title": "{name} 有永遠無法通過的模板"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) 使用了我在您家裡找不到的區域。\n\n{areas}\n\n查詢它們的模板什麼也得不到，以它們為目標的動作會跳過它們。\n\n[編輯該模板輔助項目]({edit})，選擇您原本想要的區域，或把舊的移除。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{helper}]({edit}) (`{entity_id}`) 使用了我在您家裡找不到的區域。\n\n{areas}\n\n查詢它們的模板什麼也得不到，以它們為目標的動作會跳過它們。\n\n[編輯該模板輔助項目]({edit})，選擇您原本想要的區域，或把舊的移除。\n\nSpook 您的好夥伴。",
             "title": "{helper} 使用了已經不在的區域"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) 使用了我在您家裡找不到的區域。\n\n{areas}\n\n查詢它們的模板什麼也得不到，以它們為目標的動作會跳過它們。\n\n這個模板實體位於您的 YAML 設定中。請在它的 `template:` 區段中，選擇您原本想要的區域或把舊的移除，然後重新載入您的模板實體。\n\nSpook 👻 您的好夥伴。",
+            "description": "{name} (`{entity_id}`) 使用了我在您家裡找不到的區域。\n\n{areas}\n\n查詢它們的模板什麼也得不到，以它們為目標的動作會跳過它們。\n\n這個模板實體位於您的 YAML 設定中。請在它的 `template:` 區段中，選擇您原本想要的區域或把舊的移除，然後重新載入您的模板實體。\n\nSpook 您的好夥伴。",
             "title": "{name} 使用了已經不在的區域"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) 使用了我在您家裡找不到的裝置。\n\n{devices}\n\n查詢它們的模板什麼也得不到，以它們為目標的動作會跳過它們，連結到它們的輔助項目也會失去這個連結。\n\n大多數情況是某臺裝置被替換了。[編輯該模板輔助項目]({edit})，選擇新的裝置，或把舊的移除。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{helper}]({edit}) (`{entity_id}`) 使用了我在您家裡找不到的裝置。\n\n{devices}\n\n查詢它們的模板什麼也得不到，以它們為目標的動作會跳過它們，連結到它們的輔助項目也會失去這個連結。\n\n大多數情況是某臺裝置被替換了。[編輯該模板輔助項目]({edit})，選擇新的裝置，或把舊的移除。\n\nSpook 您的好夥伴。",
             "title": "{helper} 使用了已經不在的裝置"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) 使用了我在您家裡找不到的裝置。\n\n{devices}\n\n查詢它們的模板什麼也得不到，以它們為目標的動作會跳過它們。裝置觸發條件、條件或動作會在您的模板實體載入時接受檢查：在下一次重新載入或重新啟動之後，這個實體可能無法載入；如果是觸發條件或條件，則您所有的模板實體都可能無法載入。\n\n這個模板實體位於您的 YAML 設定中。請在它的 `template:` 區段中，選擇取代它的裝置或把舊的移除，然後重新載入您的模板實體。\n\nSpook 👻 您的好夥伴。",
+            "description": "{name} (`{entity_id}`) 使用了我在您家裡找不到的裝置。\n\n{devices}\n\n查詢它們的模板什麼也得不到，以它們為目標的動作會跳過它們。裝置觸發條件、條件或動作會在您的模板實體載入時接受檢查：在下一次重新載入或重新啟動之後，這個實體可能無法載入；如果是觸發條件或條件，則您所有的模板實體都可能無法載入。\n\n這個模板實體位於您的 YAML 設定中。請在它的 `template:` 區段中，選擇取代它的裝置或把舊的移除，然後重新載入您的模板實體。\n\nSpook 您的好夥伴。",
             "title": "{name} 使用了已經不在的裝置"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) 使用了我在您家裡找不到的樓層。\n\n{floors}\n\n查詢它們的模板什麼也得不到，以它們為目標的動作會跳過它們。\n\n[編輯該模板輔助項目]({edit})，選擇您原本想要的樓層，或把舊的移除。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{helper}]({edit}) (`{entity_id}`) 使用了我在您家裡找不到的樓層。\n\n{floors}\n\n查詢它們的模板什麼也得不到，以它們為目標的動作會跳過它們。\n\n[編輯該模板輔助項目]({edit})，選擇您原本想要的樓層，或把舊的移除。\n\nSpook 您的好夥伴。",
             "title": "{helper} 使用了已經不在的樓層"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) 使用了我在您家裡找不到的樓層。\n\n{floors}\n\n查詢它們的模板什麼也得不到，以它們為目標的動作會跳過它們。\n\n這個模板實體位於您的 YAML 設定中。請在它的 `template:` 區段中，選擇您原本想要的樓層或把舊的移除，然後重新載入您的模板實體。\n\nSpook 👻 您的好夥伴。",
+            "description": "{name} (`{entity_id}`) 使用了我在您家裡找不到的樓層。\n\n{floors}\n\n查詢它們的模板什麼也得不到，以它們為目標的動作會跳過它們。\n\n這個模板實體位於您的 YAML 設定中。請在它的 `template:` 區段中，選擇您原本想要的樓層或把舊的移除，然後重新載入您的模板實體。\n\nSpook 您的好夥伴。",
             "title": "{name} 使用了已經不在的樓層"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) 使用了我在您家裡找不到的標籤。\n\n{labels}\n\n查詢它們的模板什麼也得不到，以它們為目標的動作會跳過它們。\n\n[編輯該模板輔助項目]({edit})，選擇您原本想要的標籤，或把舊的移除。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{helper}]({edit}) (`{entity_id}`) 使用了我在您家裡找不到的標籤。\n\n{labels}\n\n查詢它們的模板什麼也得不到，以它們為目標的動作會跳過它們。\n\n[編輯該模板輔助項目]({edit})，選擇您原本想要的標籤，或把舊的移除。\n\nSpook 您的好夥伴。",
             "title": "{helper} 使用了已經不在的標籤"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) 使用了我在您家裡找不到的標籤。\n\n{labels}\n\n查詢它們的模板什麼也得不到，以它們為目標的動作會跳過它們。\n\n這個模板實體位於您的 YAML 設定中。請在它的 `template:` 區段中，選擇您原本想要的標籤或把舊的移除，然後重新載入您的模板實體。\n\nSpook 👻 您的好夥伴。",
+            "description": "{name} (`{entity_id}`) 使用了我在您家裡找不到的標籤。\n\n{labels}\n\n查詢它們的模板什麼也得不到，以它們為目標的動作會跳過它們。\n\n這個模板實體位於您的 YAML 設定中。請在它的 `template:` 區段中，選擇您原本想要的標籤或把舊的移除，然後重新載入您的模板實體。\n\nSpook 您的好夥伴。",
             "title": "{name} 使用了已經不在的標籤"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) 在檢查我從未見過的狀態。\n\n{states}\n\n把實體與其中某個狀態比對的模板永遠不會為真，它動作中尋找其中某個狀態的條件也永遠不會通過。\n\n[編輯該模板輔助項目]({edit})，對照實體的實際狀態檢查拼寫。`On` 和 `on` 是不同的。\n\nSpook 👻 您的好夥伴。",
+            "description": "[{helper}]({edit}) (`{entity_id}`) 在檢查我從未見過的狀態。\n\n{states}\n\n把實體與其中某個狀態比對的模板永遠不會為真，它動作中尋找其中某個狀態的條件也永遠不會通過。\n\n[編輯該模板輔助項目]({edit})，對照實體的實際狀態檢查拼寫。`On` 和 `on` 是不同的。\n\nSpook 您的好夥伴。",
             "title": "{helper} 在檢查我從未見過的狀態"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) 在檢查我從未見過的狀態。\n\n{states}\n\n把實體與其中某個狀態比對的模板永遠不會為真，等待其中某個狀態的觸發條件永遠不會觸發，尋找其中某個狀態的條件也永遠不會通過。\n\n這個模板實體位於您的 YAML 設定中。請在它的 `template:` 區段中，對照實體的實際狀態檢查拼寫，然後重新載入您的模板實體。`On` 和 `on` 是不同的。\n\nSpook 👻 您的好夥伴。",
+            "description": "{name} (`{entity_id}`) 在檢查我從未見過的狀態。\n\n{states}\n\n把實體與其中某個狀態比對的模板永遠不會為真，等待其中某個狀態的觸發條件永遠不會觸發，尋找其中某個狀態的條件也永遠不會通過。\n\n這個模板實體位於您的 YAML 設定中。請在它的 `template:` 區段中，對照實體的實際狀態檢查拼寫，然後重新載入您的模板實體。`On` 和 `on` 是不同的。\n\nSpook 您的好夥伴。",
             "title": "{name} 在檢查我從未見過的狀態"
         },
         "unknown_integration_entities": {
             "title": "{domain} 留下的實體",
-            "description": "Home Assistant 找不到整合 `{domain}`，卻還留著它的這些實體。\n\n{entities}\n\n已經沒有任何東西會更新它們。通常是該整合已從 `custom_components` 中移除、它的版本被封鎖，或者它的 manifest 無法讀取。後兩種情況下，Home Assistant 每次啟動都會記錄一條錯誤。\n\n還在用它？重新安裝它，或安裝一個沒被封鎖的版本，然後重新啟動 Home Assistant。不用了？在[實體頁面](/config/entities)上逐一刪除這些實體：選擇它，打開它的設定，然後選擇 **刪除**。\n\nSpook 👻 您的好夥伴。"
+            "description": "Home Assistant 找不到整合 `{domain}`，卻還留著它的這些實體。\n\n{entities}\n\n已經沒有任何東西會更新它們。通常是該整合已從 `custom_components` 中移除、它的版本被封鎖，或者它的 manifest 無法讀取。後兩種情況下，Home Assistant 每次啟動都會記錄一條錯誤。\n\n還在用它？重新安裝它，或安裝一個沒被封鎖的版本，然後重新啟動 Home Assistant。不用了？在[實體頁面](/config/entities)上逐一刪除這些實體：選擇它，打開它的設定，然後選擇 **刪除**。\n\nSpook 您的好夥伴。"
         },
         "unknown_integration_option_references": {
             "title": "{title} 的選項中使用了已經不在的實體",
-            "description": "{title}（{integration}）的選項使用了已經不在的實體。\n\n{entities}\n\n整合不會得知它選項中的實體被刪除或重新命名。它會繼續使用一個不存在的實體。\n\n打開 [{integration} 整合](/config/integrations/integration/{domain})，在 {title} 上選擇 **設定**，然後選擇它現在應該使用的實體。我不會更改其他整合的選項。\n\nSpook 👻 您的好夥伴。"
+            "description": "{title}（{integration}）的選項使用了已經不在的實體。\n\n{entities}\n\n整合不會得知它選項中的實體被刪除或重新命名。它會繼續使用一個不存在的實體。\n\n打開 [{integration} 整合](/config/integrations/integration/{domain})，在 {title} 上選擇 **設定**，然後選擇它現在應該使用的實體。我不會更改其他整合的選項。\n\nSpook 您的好夥伴。"
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper} 使用了我找不到的來源實體",
-            "description": "輔助項目 {helper}（`{domain}`，`{entity_id}`）使用了我找不到的來源實體。\n\n{sources}\n\n沒有來源，這個輔助項目就無法運作。來自仍在啟動中的整合的來源，看起來也是一樣的：那樣的話，這個修復會自行消失。\n\n請在您的 YAML 設定中，把這個輔助項目指向取代它的實體，或移除這個輔助項目。然後重新啟動 Home Assistant，或者如果這個輔助項目可以重新載入，就重新載入它。\n\nSpook 👻 您的好夥伴。"
+            "description": "輔助項目 {helper}（`{domain}`，`{entity_id}`）使用了我找不到的來源實體。\n\n{sources}\n\n沒有來源，這個輔助項目就無法運作。來自仍在啟動中的整合的來源，看起來也是一樣的：那樣的話，這個修復會自行消失。\n\n請在您的 YAML 設定中，把這個輔助項目指向取代它的實體，或移除這個輔助項目。然後重新啟動 Home Assistant，或者如果這個輔助項目可以重新載入，就重新載入它。\n\nSpook 您的好夥伴。"
         },
         "unused_custom_integrations": {
             "title": "{integration} 已安裝，卻沒有任何東西使用它",
@@ -1965,7 +1965,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} 已安裝，卻沒有任何東西使用它",
-                        "description": "自訂整合 {integration}（`{domain}`）從 {since} 或更早就已安裝，卻沒有任何東西使用它。它沒有在「整合」頁面上新增，不在您的 YAML 設定中，也沒有其他整合需要它。\n\n您是從市場安裝它的。不再需要了？選擇 **透過市場移除它**。我會再檢查一次確定沒有東西使用它，然後讓市場解除安裝它，和在[它在市場中的頁面](/marketplace/repository/{repository_id})上操作一樣。\n\n還打算用它？保留它，我就不會再管它。\n\nSpook 👻 您的好夥伴。",
+                        "description": "自訂整合 {integration}（`{domain}`）從 {since} 或更早就已安裝，卻沒有任何東西使用它。它沒有在「整合」頁面上新增，不在您的 YAML 設定中，也沒有其他整合需要它。\n\n您是從市場安裝它的。不再需要了？選擇 **透過市場移除它**。我會再檢查一次確定沒有東西使用它，然後讓市場解除安裝它，和在[它在市場中的頁面](/marketplace/repository/{repository_id})上操作一樣。\n\n還打算用它？保留它，我就不會再管它。\n\nSpook 您的好夥伴。",
                         "menu_options": {
                             "remove": "透過市場移除它",
                             "ignore": "保留它，不要再提示我",
@@ -1982,7 +1982,7 @@
                     "ignored_entry": "{integration} 在[整合頁面](/config/integrations/dashboard)上仍有一個被忽略的條目，而市場會保留任何有此類條目的整合。請先刪除那個被忽略的條目，然後重試。"
                 },
                 "create_entry": {
-                    "removed": "市場已卸載 {integration}。當 Home Assistant 需要重啟才能完成時，市場會在修復中請求重啟。\n\nSpook 👻 您的好哥們。"
+                    "removed": "市場已卸載 {integration}。當 Home Assistant 需要重啟才能完成時，市場會在修復中請求重啟。\n\nSpook 您的好哥們。"
                 }
             }
         },
@@ -1992,7 +1992,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} 已安裝，卻沒有任何東西使用它",
-                        "description": "自訂整合 {integration}（`{domain}`）從 {since} 或更早就已安裝，卻沒有任何東西使用它。它沒有在「整合」頁面上新增，不在您的 YAML 設定中，也沒有其他整合需要它。\n\n它位於您設定的 `{folder}` 資料夾中。不再需要了？選擇 **移除這個資料夾**。我會再檢查一次確定沒有東西使用它，然後移除這個資料夾。重新啟動 Home Assistant 就完成了。\n\n還打算用它？保留它，我就不會再管它。\n\nSpook 👻 您的好夥伴。",
+                        "description": "自訂整合 {integration}（`{domain}`）從 {since} 或更早就已安裝，卻沒有任何東西使用它。它沒有在「整合」頁面上新增，不在您的 YAML 設定中，也沒有其他整合需要它。\n\n它位於您設定的 `{folder}` 資料夾中。不再需要了？選擇 **移除這個資料夾**。我會再檢查一次確定沒有東西使用它，然後移除這個資料夾。重新啟動 Home Assistant 就完成了。\n\n還打算用它？保留它，我就不會再管它。\n\nSpook 您的好夥伴。",
                         "menu_options": {
                             "remove": "移除此檔案夾",
                             "ignore": "保留它，不要再提示我",
@@ -2010,7 +2010,7 @@
                     "failed": "我無法移除資料夾 `{folder}`。日誌裡有原因。請自己移除它，然後重新啟動 Home Assistant。"
                 },
                 "create_entry": {
-                    "removed": "我已移除資料夾 `{folder}`。重新啟動 Home Assistant 來完成：在那之前，它仍會把 {integration} 列為已安裝。\n\nSpook 👻 您的好夥伴。"
+                    "removed": "我已移除資料夾 `{folder}`。重新啟動 Home Assistant 來完成：在那之前，它仍會把 {integration} 列為已安裝。\n\nSpook 您的好夥伴。"
                 }
             }
         },
@@ -2018,13 +2018,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "我正在第一次巡視您的家。我發現的東西會出現在「修復」這裡，就在這張便條下面。\n\n這些在我來之前就已經存在了。今天沒有任何東西壞掉，也沒有一件是緊急的。慢慢來。\n\n目前待處理：{count}\n\n最輕鬆的處理方式是[我的面板](/spook/repairs)：一份清單，說明每一項是什麼意思，還能跳過您不在意的東西。或者就在這裡一項一項處理。\n\n選擇 **知道了** 收起這張便條。一週後它會自己離開。\n\nSpook 👻 您的好夥伴。",
+                        "description": "我正在第一次巡視您的家。我發現的東西會出現在「修復」這裡，就在這張便條下面。\n\n這些在我來之前就已經存在了。今天沒有任何東西壞掉，也沒有一件是緊急的。慢慢來。\n\n目前待處理：{count}\n\n最輕鬆的處理方式是[我的面板](/spook/repairs)：一份清單，說明每一項是什麼意思，還能跳過您不在意的東西。或者就在這裡一項一項處理。\n\n選擇 **知道了** 收起這張便條。一週後它會自己離開。\n\nSpook 您的好夥伴。",
                         "submit": "知道了",
-                        "title": "Spook 搬進來了 👻"
+                        "title": "Spook 搬進來了"
                     }
                 },
                 "create_entry": {
-                    "default": "便條收起來了。您的發現會一直留在「修復」這裡，也在[我的面板](/spook/repairs)中。\n\nSpook 👻 您的好夥伴。"
+                    "default": "便條收起來了。您的發現會一直留在「修復」這裡，也在[我的面板](/spook/repairs)中。\n\nSpook 您的好夥伴。"
                 }
             },
             "title": "Spook 搬進來了：從這裡開始"
@@ -10569,10 +10569,10 @@
                 "replace": "取代"
             },
             "format": {
-                "label": "👻 格式化模板"
+                "label": "格式化模板"
             },
             "problems": {
-                "label": "👻 顯示發現的 {count} 個問題"
+                "label": "顯示發現的 {count} 個問題"
             },
             "check": {
                 "unknown_entity": "{entity_id} 不存在。",

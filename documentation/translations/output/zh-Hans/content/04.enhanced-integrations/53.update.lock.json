@@ -50,7 +50,7 @@
       "glossary": {
         "Backup": "备份",
         "Add action": "添加动作",
-        "Update: Install all updates 👻": "更新: 安装所有更新 👻",
+        "Update: Install all updates": "更新: 安装所有更新",
         "Targets": "目标",
         "Save": "保存",
         "Attribute": "属性",
@@ -98,7 +98,7 @@
       "source": "b049f5b7877eaa33",
       "glossary": {
         "Add action": "添加动作",
-        "Update: Get release notes 👻": "更新: 获取发行说明 👻",
+        "Update: Get release notes": "更新: 获取发行说明",
         "Targets": "目标",
         "Response variable": "响应变量",
         "Save": "保存",

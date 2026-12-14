@@ -28,7 +28,7 @@ class RepairsSpookEntity(SpookEntity):
         version = async_get_loaded_integration(self.hass, DOMAIN).version
         return DeviceInfo(
             identifiers={(DOMAIN, repairs.DOMAIN)},
-            manufacturer="Spook 👻",
+            manufacturer="Spook",
             name="Repairs",
             sw_version=str(version) if version else None,
             configuration_url="https://spook.boo/repairs",

@@ -50,7 +50,7 @@
       "source": "a3257f851520ece2",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Input button: Create an input button 👻": "Pulsante di input: Crea un input pulsante 👻",
+        "Input button: Create an input button": "Pulsante di input: Crea un input pulsante",
         "Name": "Nome",
         "Input button entity ID": "ID entità dell'input pulsante",
         "Icon": "Icona",
@@ -94,7 +94,7 @@
       "source": "500ee89b17deec78",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Input button: Delete an input button 👻": "Pulsante di input: Elimina un input pulsante 👻",
+        "Input button: Delete an input button": "Pulsante di input: Elimina un input pulsante",
         "Entity ID": "ID entità",
         "Save": "Salva",
         "Attribute": "Attributo",
@@ -138,7 +138,7 @@
       "source": "8cccd3d124016bfe",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Input button: Update an input button 👻": "Pulsante di input: Aggiorna un input pulsante 👻",
+        "Input button: Update an input button": "Pulsante di input: Aggiorna un input pulsante",
         "Targets": "Destinatari",
         "Name": "Nome",
         "Icon": "Icona",

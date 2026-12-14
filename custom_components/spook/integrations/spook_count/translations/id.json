@@ -24,7 +24,7 @@
                     "target": "Entitas, perangkat, area, lantai, atau label. Entitas tersembunyi, konfigurasi, dan diagnostik hanya dihitung jika dipilih langsung, atau sebagai anggota grup yang dipilih. Grup menghitung anggotanya, tidak pernah dirinya sendiri."
                 },
                 "description": "Pembantu ini menghitung entitas yang cocok dengan sebuah aturan: berapa lampu yang menyala, jendela yang terbuka, atau benda yang tidak tersedia. Anda mendapat sensor berisi jumlahnya, dan sensor biner yang menyala saat ada entitas yang terhitung.",
-                "title": "Hitungan 👻"
+                "title": "Hitungan"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "Untuk \"Dalam salah satu status ini\", seperti `on` atau `open`.",
                     "target": "Entitas, perangkat, area, lantai, atau label. Entitas tersembunyi, konfigurasi, dan diagnostik hanya dihitung jika dipilih langsung, atau sebagai anggota grup yang dipilih. Grup menghitung anggotanya, tidak pernah dirinya sendiri."
                 },
-                "title": "Hitungan 👻"
+                "title": "Hitungan"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Hitungan 👻"
+    "title": "Hitungan"
 }

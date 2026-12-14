@@ -119,7 +119,7 @@ async def test_a_discovery_without_unique_id_is_skipped(
 
     await _ignore_all(hass, hass_admin_user)
 
-    assert _ignored(hass) == {"AB12": "Desk gadget 👻"}
+    assert _ignored(hass) == {"AB12": "Desk gadget"}
 
     remaining = hass.config_entries.flow.async_progress_by_handler(_DOMAIN)
     assert [flow["context"].get("unique_id") for flow in remaining] == [None]
@@ -142,7 +142,7 @@ async def test_a_flow_title_formats_with_its_placeholders(
 
     await _ignore_all(hass, hass_admin_user)
 
-    assert _ignored(hass) == {"AB12": "Desk gadget at 10.0.0.2 👻"}
+    assert _ignored(hass) == {"AB12": "Desk gadget at 10.0.0.2"}
 
 
 async def test_a_flow_title_missing_a_placeholder_falls_back_to_the_name(
@@ -156,7 +156,7 @@ async def test_a_flow_title_missing_a_placeholder_falls_back_to_the_name(
 
     await _ignore_all(hass, hass_admin_user)
 
-    assert _ignored(hass) == {"AB12": "Desk gadget 👻"}
+    assert _ignored(hass) == {"AB12": "Desk gadget"}
 
 
 async def test_a_flow_title_without_placeholders_falls_back_to_spook(
@@ -172,6 +172,6 @@ async def test_a_flow_title_without_placeholders_falls_back_to_spook(
     await _ignore_all(hass, hass_admin_user)
 
     assert _ignored(hass) == {
-        "AB12": "Ignored by Spook 👻",
-        "CD34": "Desk gadget 👻",
+        "AB12": "Ignored by Spook",
+        "CD34": "Desk gadget",
     }

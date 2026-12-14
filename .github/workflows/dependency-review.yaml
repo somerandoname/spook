@@ -19,10 +19,10 @@ jobs:
     name: Dependency review
     runs-on: ubuntu-latest
     steps:
-      - name: ⤵️ Check out code from GitHub
+      - name: Check out code from GitHub
         uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
 
-      - name: 🚀 Review dependency changes
+      - name: Review dependency changes
         uses: actions/dependency-review-action@v5.0.1

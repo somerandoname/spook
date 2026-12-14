@@ -346,9 +346,9 @@ Een actie is iets wat een automatisering voor je doet, zoals een lamp aanzetten.
 | Alle updates in één keer installeren, behalve Home Assistant zelf                | [`update.install_all`](/update#install-all-updates)                    |
 | Je eigen telefoon weer binnenlaten na te veel foute wachtwoorden                 | [`http.unban_ip`](/http#unban-ip-address)                              |
 
-Je vindt ze in de automatiseringseditor, tussen alle andere. Die met een 👻 achter hun naam zijn van Spook.
+Je vindt ze in de automatiseringseditor, tussen alle andere. Die met een achter hun naam zijn van Spook.
 
-::screenshot{name="action-light-fade" alt="Het hulpmiddel Acties met Faden 👻 gekozen en ingevuld met een voorbeeld."}
+::screenshot{name="action-light-fade" alt="Het hulpmiddel Acties met Faden gekozen en ingevuld met een voorbeeld."}
 Deze maakt de lamp in de slaapkamer langzaam feller, een half uur lang. Geen code nodig.
 
 ::

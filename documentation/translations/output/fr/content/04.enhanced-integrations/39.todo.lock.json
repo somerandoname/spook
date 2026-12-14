@@ -44,7 +44,7 @@
       "source": "cd16107f5204fbd0",
       "glossary": {
         "Add action": "Ajouter une action",
-        "To-do list: Add items 👻": "Liste de tâches: Ajouter des éléments 👻",
+        "To-do list: Add items": "Liste de tâches: Ajouter des éléments",
         "Targets": "Cibles",
         "Items": "Éléments",
         "Due date": "Date d'échéance",
@@ -88,7 +88,7 @@
       "source": "d982ce02d15fe53c",
       "glossary": {
         "Add action": "Ajouter une action",
-        "To-do list: Set items status 👻": "Liste de tâches: Définir le statut des éléments 👻",
+        "To-do list: Set items status": "Liste de tâches: Définir le statut des éléments",
         "Targets": "Cibles",
         "Status": "Statut",
         "Completed": "Terminé",
@@ -129,7 +129,7 @@
       "source": "f549b83b430657e0",
       "glossary": {
         "Add action": "Ajouter une action",
-        "To-do list: Move item 👻": "Liste de tâches: Déplacer un élément 👻",
+        "To-do list: Move item": "Liste de tâches: Déplacer un élément",
         "Targets": "Cibles",
         "Item": "Élément",
         "Position": "Position",
@@ -172,7 +172,7 @@
       "source": "ba6f8165eb61de15",
       "glossary": {
         "Add action": "Ajouter une action",
-        "To-do list: Copy items 👻": "Liste de tâches: Copier des éléments 👻",
+        "To-do list: Copy items": "Liste de tâches: Copier des éléments",
         "Targets": "Cibles",
         "Destination list": "Liste de destination",
         "Items": "Éléments",
@@ -217,7 +217,7 @@
       "source": "644382de55692a7d",
       "glossary": {
         "Add action": "Ajouter une action",
-        "To-do list: Move items 👻": "Liste de tâches: Déplacer des éléments 👻",
+        "To-do list: Move items": "Liste de tâches: Déplacer des éléments",
         "Targets": "Cibles",
         "Destination list": "Liste de destination",
         "Items": "Éléments",
@@ -259,7 +259,7 @@
       "source": "4c9fc5ca6b79541a",
       "glossary": {
         "Add action": "Ajouter une action",
-        "To-do list: Shift due 👻": "Liste de tâches: Décaler l'échéance 👻",
+        "To-do list: Shift due": "Liste de tâches: Décaler l'échéance",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Items": "Éléments",

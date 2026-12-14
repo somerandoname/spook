@@ -514,7 +514,7 @@ def spook_said(
         text = (references / reference).read_text(encoding="utf-8")
         for name, title in re.findall(r"^### `([a-z_.]+)`: (.+)$", text, re.MULTILINE):
             for words in (
-                title.replace("👻", "").strip().casefold().removeprefix("spook's "),
+                title.replace("", "").strip().casefold().removeprefix("spook's "),
                 re.split(r"[._]", name, maxsplit=1)[-1].replace("_", " "),
                 re.sub(r"[._]", " ", name),
             ):

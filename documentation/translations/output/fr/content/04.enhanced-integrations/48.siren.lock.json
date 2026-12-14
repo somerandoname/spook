@@ -42,7 +42,7 @@
       "source": "76d2a23d92e009af",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Siren: Turn on for 👻": "Sirène: Allumer pendant 👻",
+        "Siren: Turn on for": "Sirène: Allumer pendant",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Save": "Enregistrer",
@@ -84,7 +84,7 @@
       "source": "d25326d6efa9bdde",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Siren: Turn off for 👻": "Sirène: Éteindre pendant 👻",
+        "Siren: Turn off for": "Sirène: Éteindre pendant",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Save": "Enregistrer",

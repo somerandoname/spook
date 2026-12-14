@@ -1,6 +1,6 @@
 ![Spook, your homie](https://raw.githubusercontent.com/frenck/spook/main/logos/logo_wordmark_catchphrase_2048x512.png)
 
-# A scary powerful toolbox for Home Assistant 👻
+# A scary powerful toolbox for Home Assistant
 
 Hundreds of extras for your Home Assistant: actions, helpers, themes, icons and more. And Spook tells you when something quietly broke, like an automation that still points at a device you removed months ago.
 
@@ -25,21 +25,21 @@ Nothing crashes. Things just stop. Spook finds them.
 
 ## What you get
 
-**🔦 It finds what broke.** Spook looks through your automations, scripts, dashboards and helpers for things that are gone, and puts what it finds where you already look: Home Assistant's repairs. Nearly a hundred kinds of problems. Some come with a button that fixes it. [See what it finds](https://spook.boo/all-repairs)
+**It finds what broke.** Spook looks through your automations, scripts, dashboards and helpers for things that are gone, and puts what it finds where you already look: Home Assistant's repairs. Nearly a hundred kinds of problems. Some come with a button that fixes it. [See what it finds](https://spook.boo/all-repairs)
 
-**💛 It tells you how your home is doing.** One number from 0 to 100, and a ghost with a mood to match. Is Home Assistant up to date? Is there a backup that works? Are batteries running low? When the number drops, Spook tells you why, and what to fix first. [How the number works](https://spook.boo/happiness)
+**It tells you how your home is doing.** One number from 0 to 100, and a ghost with a mood to match. Is Home Assistant up to date? Is there a backup that works? Are batteries running low? When the number drops, Spook tells you why, and what to fix first. [How the number works](https://spook.boo/happiness)
 
-**🩻 It shows how your home hangs together.** X-ray draws your home, room by room: what uses a device, and what you would lose if a hub went away. [X-ray](https://spook.boo/xray)
+**It shows how your home hangs together.** X-ray draws your home, room by room: what uses a device, and what you would lose if a hub went away. [X-ray](https://spook.boo/xray)
 
-**📡 It knows what that new device needs.** Something new on your network that needs an integration you have not set up yet? Spook shows it as discovered. Select **Add**, and it tells you which integration is made for it. [How discovery works](https://spook.boo/discovery)
+**It knows what that new device needs.** Something new on your network that needs an integration you have not set up yet? Spook shows it as discovered. Select **Add**, and it tells you which integration is made for it. [How discovery works](https://spook.boo/discovery)
 
-**⚡ It teaches your automations new tricks.** Turn an automation off for two hours, and it comes back on by itself. Do something when a sensor has gone quiet. Run on the last Friday of every month. Almost 300 extra actions, plus triggers and conditions, all in the automation editor you already know. Rather write YAML? Spook [reads along](https://spook.boo/code-editor). [Actions](https://spook.boo/actions), [triggers](https://spook.boo/triggers), [conditions](https://spook.boo/conditions)
+**It teaches your automations new tricks.** Turn an automation off for two hours, and it comes back on by itself. Do something when a sensor has gone quiet. Run on the last Friday of every month. Almost 300 extra actions, plus triggers and conditions, all in the automation editor you already know. Rather write YAML? Spook [reads along](https://spook.boo/code-editor). [Actions](https://spook.boo/actions), [triggers](https://spook.boo/triggers), [conditions](https://spook.boo/conditions)
 
-**🧩 It has little helpers for little annoyances.** Flip a switch that works the wrong way round. Correct a thermometer that reads a degree too high. Know since when the door has been shut. Keep track of when the filter needs changing. [Meet the helpers](https://spook.boo/helpers)
+**It has little helpers for little annoyances.** Flip a switch that works the wrong way round. Correct a thermometer that reads a degree too high. Know since when the door has been shut. Keep track of when the filter needs changing. [Meet the helpers](https://spook.boo/helpers)
 
-**🎨 It looks good.** Over 30 themes, light and dark, from high contrast and colour blind friendly to Christmas. Over 4,000 `spook:` icons, made to sit next to the ones you know. And cards and badges for what needs you, for your own dashboard or as a whole dashboard of them. [Themes](https://spook.boo/themes), [icons](https://spook.boo/icons), [cards and badges](https://spook.boo/dashboards)
+**It looks good.** Over 30 themes, light and dark, from high contrast and colour blind friendly to Christmas. Over 4,000 `spook:` icons, made to sit next to the ones you know. And cards and badges for what needs you, for your own dashboard or as a whole dashboard of them. [Themes](https://spook.boo/themes), [icons](https://spook.boo/icons), [cards and badges](https://spook.boo/dashboards)
 
-**🤖 It works with your AI app.** Connect ChatGPT, Claude, Copilot or another AI app you already use, and ask what is broken, where a light is used, or why an automation did not run. For administrators only, not for Assist, and you choose what it may do. [Connect your AI app](https://spook.boo/connect-your-ai-app)
+**It works with your AI app.** Connect ChatGPT, Claude, Copilot or another AI app you already use, and ask what is broken, where a light is used, or why an automation did not run. For administrators only, not for Assist, and you choose what it may do. [Connect your AI app](https://spook.boo/connect-your-ai-app)
 
 ## Safe to try
 
@@ -63,7 +63,7 @@ Done. Spook is haunting your home. [Your first ten minutes with Spook](https://s
 
 ## Like Spook?
 
-A ⭐ on [GitHub](https://github.com/frenck/spook) helps others find Spook. [Sponsoring Frenck](https://github.com/sponsors/frenck) keeps this ghost well fed. And his free bi-weekly [newsletter](https://frenck.dev/newsletter/) keeps your inner ghost well fed.
+A on [GitHub](https://github.com/frenck/spook) helps others find Spook. [Sponsoring Frenck](https://github.com/sponsors/frenck) keeps this ghost well fed. And his free bi-weekly [newsletter](https://frenck.dev/newsletter/) keeps your inner ghost well fed.
 
 ## More
 
@@ -74,6 +74,6 @@ A ⭐ on [GitHub](https://github.com/frenck/spook) helps others find Spook. [Spo
 - **AI coding agents:** Spook ships an [agent skill](https://github.com/frenck/spook/tree/main/plugins/spook/skills/spook). In Claude Code: `/plugin marketplace add frenck/spook`, then `/plugin install spook@spook`.
 - **License:** [MIT](https://github.com/frenck/spook/blob/main/LICENSE.md), copyright 2023-2026 Franck Nijhof.
 
-Thanks to everyone who already contributed! ❤️
+Thanks to everyone who already contributed!
 
 [![Spook's contributors](https://contrib.rocks/image?repo=frenck/spook)](https://github.com/frenck/spook/graphs/contributors)

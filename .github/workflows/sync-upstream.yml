@@ -1,0 +1,211 @@
+name: Sync upstream release
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: sync-upstream
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.SYNC_TOKEN }}
+      UPSTREAM: frenck/spook
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          token: ${{ secrets.SYNC_TOKEN }}
+          fetch-depth: 0
+
+      - name: Set up the emoji remover
+        run: |
+          set -euo pipefail
+          # The regex module knows the Unicode emoji properties; re does not.
+          python3 -m pip install --quiet --user --break-system-packages 'regex>=2024.4.16'
+          cat > "$RUNNER_TEMP/strip_emoji.py" <<'PYTHON'
+          """Remove every emoji from the given files, or from every tracked text file."""
+
+          import os
+          import subprocess
+          import sys
+
+          import regex
+
+          # Characters that are always an emoji: those shown as an emoji by
+          # default, and those of the symbol blocks and the planes past the
+          # first that are emoji at all (like U+2764 heavy black heart, U+23F2
+          # timer clock and U+1F56F candle). Arrows, letterlike symbols, geometric shapes and
+          # the like count only when they ask for emoji style (U+FE0F).
+          ALWAYS = (
+              r"\p{Emoji_Presentation}"
+              r"|\p{Emoji_Modifier}"
+              r"|[\p{Emoji}--[\x00-\x7F©® -⋿␀-◿⤀-⯿　-㏿]]"
+          )
+          ELEMENT = (
+              rf"(?:\p{{Emoji}}️|{ALWAYS})"
+              r"(?:\p{Emoji_Modifier}|️|⃣|[\U000E0020-\U000E007F])*"
+          )
+          SEQUENCE = rf"{ELEMENT}(?:‍{ELEMENT})*"
+          # A run of emoji, with the spaces and tabs around it.
+          RUN = regex.compile(
+              rf"(?V1)(?P<before>[ \t]*){SEQUENCE}(?:[ \t]*{SEQUENCE})*(?P<after>[ \t]*)"
+          )
+
+
+          def tidy(match: regex.Match) -> str:
+              """Keep one space where there was one, and no space where none belongs."""
+              text = match.string
+              before, after = match["before"], match["after"]
+              line_start = match.start() == 0 or text[match.start() - 1] == "\n"
+              line_end = match.end() == len(text) or text[match.end()] in "\r\n"
+              if line_end:
+                  # An emoji at the end of a line, or a line of nothing else.
+                  return ""
+              if line_start:
+                  # An emoji first on a line keeps the indentation, not the space after.
+                  return before
+              if before and after:
+                  # Between two words: one space stays.
+                  return before
+              if before:
+                  # Before a full stop or a closing quote: no space.
+                  return ""
+              # Stuck to a word: the space after it stays. Stuck to an opening
+              # like "**", "(" or a quote: it goes, so "**(emoji) Bold**" stays bold.
+              return after if text[match.start() - 1].isalnum() else ""
+
+
+          def strip(text: str) -> str:
+              return RUN.sub(tidy, text)
+
+
+          def tracked_files() -> list[str]:
+              out = subprocess.run(
+                  ["git", "ls-files", "-z"], check=True, capture_output=True
+              ).stdout
+              return [name for name in out.decode().split("\0") if name]
+
+
+          def main() -> None:
+              changed = 0
+              for name in sys.argv[1:] or tracked_files():
+                  if os.path.islink(name) or not os.path.isfile(name):
+                      continue
+                  with open(name, "rb") as handle:
+                      raw = handle.read()
+                  if b"\0" in raw:
+                      continue
+                  try:
+                      text = raw.decode("utf-8")
+                  except UnicodeDecodeError:
+                      continue
+                  new = strip(text)
+                  if new != text:
+                      with open(name, "wb") as handle:
+                          handle.write(new.encode("utf-8"))
+                      changed += 1
+              print(f"Removed emoji from {changed} file(s)", file=sys.stderr)
+
+
+          if __name__ == "__main__":
+              main()
+          PYTHON
+
+      - name: Sync new upstream tags
+        run: |
+          set -euo pipefail
+          URL="https://github.com/$UPSTREAM.git"
+          STRIP=(python3 "$RUNNER_TEMP/strip_emoji.py")
+
+          # Version-sorted upstream tags. The suffixes make a pre-release like
+          # v5.0.0.beta1 or v6.0.0b1 sort before its release.
+          TAGS=$(git -c versionsort.suffix=- -c versionsort.suffix=.beta -c versionsort.suffix=.rc \
+            -c versionsort.suffix=b -c versionsort.suffix=rc \
+            ls-remote --tags --refs --sort=v:refname "$URL" | awk -F/ '{print $3}')
+          if [ -z "$TAGS" ]; then
+            echo "No upstream tags found"
+            exit 0
+          fi
+          STABLE_RE='^v?[0-9]+(\.[0-9]+)*$'
+          STABLE=$(grep -E -- "$STABLE_RE" <<<"$TAGS" | tail -n1 || true)
+          LATEST=$(tail -n1 <<<"$TAGS")
+          echo "Latest stable upstream tag: ${STABLE:-none}"
+          echo "Latest upstream tag: $LATEST"
+
+          cp .github/workflows/sync-upstream.yml "$RUNNER_TEMP/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Stable first, then a newer pre-release if there is one.
+          for TAG in $(printf '%s\n' "$STABLE" "$LATEST" | awk 'NF && !seen[$0]++'); do
+            if git ls-remote --exit-code --tags origin "refs/tags/$TAG" >/dev/null; then
+              echo "Already synced $TAG"
+              continue
+            fi
+            echo "Syncing $TAG"
+
+            git fetch -q --no-tags "$URL" "refs/tags/$TAG:refs/tags/upstream-$TAG"
+            git checkout -q --detach "upstream-$TAG"
+            git tag -d "upstream-$TAG"
+
+            mkdir -p .github/workflows
+            cp "$RUNNER_TEMP/sync-upstream.yml" .github/workflows/
+
+            # Every emoji out of every tracked text file, this workflow too.
+            "${STRIP[@]}"
+
+            # Nothing the emoji removal touched may stop parsing.
+            git diff --name-only -z -- '*.py' | xargs -0 -r python3 -m py_compile
+            git diff --name-only -z -- '*.json' | xargs -0 -r -n1 jq empty
+
+            MIN=$(jq -r '.homeassistant // empty' hacs.json)
+            jq --indent 2 'del(.homeassistant)' hacs.json > hacs.tmp && mv hacs.tmp hacs.json
+
+            git add -A
+            git commit -q -m "Sync upstream $TAG, remove emoji and the minimum Home Assistant version from hacs.json"
+            git tag "$TAG"
+            git push -q origin "refs/tags/$TAG"
+
+            # Release info from upstream, if the release has been published.
+            NOTES="$RUNNER_TEMP/notes-$TAG.md"
+            TITLE_FILE="$RUNNER_TEMP/title-$TAG.txt"
+            if INFO=$(gh release view "$TAG" -R "$UPSTREAM" --json name,body,isPrerelease 2>/dev/null); then
+              TITLE=$(jq -r '.name // empty' <<<"$INFO")
+              PRE=$(jq -r '.isPrerelease' <<<"$INFO")
+              BODY=$(jq -r '.body // empty' <<<"$INFO")
+            else
+              TITLE=""; PRE=false; BODY=""
+            fi
+            if [[ ! $TAG =~ $STABLE_RE ]]; then PRE=true; fi
+
+            printf '%s' "$TITLE" > "$TITLE_FILE"
+            "${STRIP[@]}" "$TITLE_FILE"
+            TITLE=$(cat "$TITLE_FILE")
+            [ -z "$TITLE" ] && TITLE="$TAG"
+
+            {
+              if [ -n "$MIN" ]; then
+                printf '> [!IMPORTANT]\n> Requires Home Assistant %s or newer.\n\n' "$MIN"
+              fi
+              printf '%s\n' "$BODY"
+            } > "$NOTES"
+            "${STRIP[@]}" "$NOTES"
+
+            # Publishing the release starts the release workflow of the tag,
+            # which builds spook.zip and attaches it for HACS.
+            if [ "$PRE" = "true" ]; then
+              gh release create "$TAG" -R "$GITHUB_REPOSITORY" --title "$TITLE" \
+                --notes-file "$NOTES" --verify-tag --prerelease --latest=false
+            else
+              git push -q --force origin HEAD:main
+              gh release create "$TAG" -R "$GITHUB_REPOSITORY" --title "$TITLE" \
+                --notes-file "$NOTES" --verify-tag --latest
+            fi
+          done

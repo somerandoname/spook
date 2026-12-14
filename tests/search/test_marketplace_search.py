@@ -50,7 +50,7 @@ def _repository(  # noqa: PLR0913
 CATALOG = (
     _repository(
         "frenck/spook",
-        "Spook 👻 Your homie",
+        "Spook Your homie",
         description="Spook: Not your homie. A toolbox for Home Assistant.",
         topics=("home-assistant", "toolbox", "repairs"),
         authors=("@frenck",),
@@ -635,7 +635,7 @@ def test_words() -> None:
         "0",
         "extra",
     ]
-    assert words("Spook 👻 Your homie") == ["spook", "your", "homie"]
+    assert words("Spook Your homie") == ["spook", "your", "homie"]
 
 
 def test_has_words() -> None:

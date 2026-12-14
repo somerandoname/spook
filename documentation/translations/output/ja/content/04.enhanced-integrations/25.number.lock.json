@@ -43,7 +43,7 @@
       "source": "0ee74d4b1ec3afc1",
       "glossary": {
         "Add action": "アクションを追加",
-        "Number: Decrease value 👻": "数: 値を減らす 👻",
+        "Number: Decrease value": "数: 値を減らす",
         "Targets": "対象",
         "Amount": "量",
         "Save": "保存",
@@ -84,7 +84,7 @@
       "source": "6fe51e37f178c6bc",
       "glossary": {
         "Add action": "アクションを追加",
-        "Number: Increase value 👻": "数: 値を増やす 👻",
+        "Number: Increase value": "数: 値を増やす",
         "Targets": "対象",
         "Amount": "量",
         "Save": "保存",
@@ -124,7 +124,7 @@
       "source": "ae8c85f9bb68f620",
       "glossary": {
         "Add action": "アクションを追加",
-        "Number: Set maximum value 👻": "数: 最大値に設定 👻",
+        "Number: Set maximum value": "数: 最大値に設定",
         "Targets": "対象",
         "Save": "保存",
         "action": "アクション",
@@ -154,7 +154,7 @@
       "source": "f701dde5d850c64d",
       "glossary": {
         "Add action": "アクションを追加",
-        "Number: Set minimum value 👻": "数: 最小値に設定 👻",
+        "Number: Set minimum value": "数: 最小値に設定",
         "Targets": "対象",
         "Save": "保存",
         "action": "アクション",
@@ -185,7 +185,7 @@
       "glossary": {
         "Unit of measurement": "測定単位",
         "Add action": "アクションを追加",
-        "Number: Set unit of measurement 👻": "数: 測定単位を設定 👻",
+        "Number: Set unit of measurement": "数: 測定単位を設定",
         "Entity": "エンティティ",
         "Save": "保存",
         "Attribute": "属性",

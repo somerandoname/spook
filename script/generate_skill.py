@@ -66,7 +66,7 @@ _DOCUMENTED = re.compile(
 _BOILERPLATE = (
     "Spook has found a ghost",
     "While floating around",
-    "Spook 👻 Your homie.",
+    "Spook Your homie.",
 )
 
 

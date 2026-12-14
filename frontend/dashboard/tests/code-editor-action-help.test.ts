@@ -69,7 +69,7 @@ const context: ActionHelpContext = {
   translate: (key, values) =>
     (TRANSLATED[key] ?? "").replace("{example}", String(values?.example ?? "")),
   stringKey: (key) => `spook.${key.replace("action_help.", "")}`,
-  source: "👻 Spook",
+  source: "Spook",
 };
 
 // The cursor is where the `‸` is.
@@ -99,7 +99,7 @@ describe("completionsAt", () => {
     // Translated, or from `hass.services`, or nothing when it is the key.
     expect(result?.options[0]).toMatchObject({
       detail: "Switch on",
-      section: "👻 Spook",
+      section: "Spook",
     });
     expect(result?.options[1].detail).toBeUndefined();
   });
@@ -165,13 +165,13 @@ describe("completionsAt", () => {
         label: "long",
         detail: "Long flash",
         apply: "long",
-        section: "👻 Spook",
+        section: "Spook",
       },
       {
         label: "short",
         detail: undefined,
         apply: "short",
-        section: "👻 Spook",
+        section: "Spook",
       },
     ]);
     expect(labels("- action: light.turn_on\n  data:\n    white: ‸")).toEqual([
@@ -427,7 +427,7 @@ describe("helpCard", () => {
       example: "60",
     });
     expect(card.textContent).toBe(
-      "brightness_pct BrightnessHow bright <b>it</b> gets.RequiredExample: 60👻 Spook",
+      "brightness_pct BrightnessHow bright <b>it</b> gets.RequiredExample: 60 Spook",
     );
   });
 });

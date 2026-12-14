@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        **Thanks for telling us! 👻**
+        **Thanks for telling us!**
 
         Spook only suggests an integration when it is sure the device is the one that integration is made for. A wrong suggestion breaks that promise, so it gets fixed first: one confirmed wrong suggestion and the rule comes out, questions come after.
 
@@ -95,11 +95,11 @@ body:
     attributes:
       label: Anything else?
       description: >-
-        A screenshot of the card helps, you can paste it right here. 📸
+        A screenshot of the card helps, you can paste it right here.
 
   - type: markdown
     attributes:
       value: |
-        Thanks! 🙌
+        Thanks!
 
         ../Frenck

@@ -52,7 +52,7 @@
       "source": "648e055e0b28a9b9",
       "glossary": {
         "Add action": "Añadir acción",
-        "Input boolean: Create an input boolean 👻": "Entrada booleana: Crear una entrada booleana 👻",
+        "Input boolean: Create an input boolean": "Entrada booleana: Crear una entrada booleana",
         "Name": "Nombre",
         "Input boolean entity ID": "ID de entidad de la entrada booleana",
         "Initial value": "Valor inicial",
@@ -97,7 +97,7 @@
       "source": "2da9edc5f18393c5",
       "glossary": {
         "Add action": "Añadir acción",
-        "Input boolean: Delete an input boolean 👻": "Entrada booleana: Eliminar una entrada booleana 👻",
+        "Input boolean: Delete an input boolean": "Entrada booleana: Eliminar una entrada booleana",
         "Entity ID": "ID de entidad",
         "Save": "Guardar",
         "Attribute": "Atributo",
@@ -140,7 +140,7 @@
       "source": "a634e3de880b83e5",
       "glossary": {
         "Add action": "Añadir acción",
-        "Input boolean: Update an input boolean 👻": "Entrada booleana: Actualizar una entrada booleana 👻",
+        "Input boolean: Update an input boolean": "Entrada booleana: Actualizar una entrada booleana",
         "Targets": "Objetivos",
         "Name": "Nombre",
         "Initial value": "Valor inicial",
@@ -185,7 +185,7 @@
       "source": "fe7bce3b726f79f9",
       "glossary": {
         "Add action": "Añadir acción",
-        "Input boolean: Turn on for 👻": "Entrada booleana: Encender durante 👻",
+        "Input boolean: Turn on for": "Entrada booleana: Encender durante",
         "Targets": "Objetivos",
         "Duration": "Duración",
         "Save": "Guardar",
@@ -227,7 +227,7 @@
       "source": "948a23896d9891ba",
       "glossary": {
         "Add action": "Añadir acción",
-        "Input boolean: Turn off for 👻": "Entrada booleana: Apagar durante 👻",
+        "Input boolean: Turn off for": "Entrada booleana: Apagar durante",
         "Targets": "Objetivos",
         "Duration": "Duración",
         "Save": "Guardar",

@@ -52,7 +52,7 @@
       "source": "b5ddaeb6339e11ac",
       "glossary": {
         "Add action": "アクションを追加",
-        "Scene: Snapshot 👻": "シーン: スナップショット 👻",
+        "Scene: Snapshot": "シーン: スナップショット",
         "Targets": "対象",
         "Snapshot ID": "スナップショット ID",
         "Save": "保存",
@@ -101,7 +101,7 @@
       "source": "2905ca2d40ff5838",
       "glossary": {
         "Add action": "アクションを追加",
-        "Scene: Restore 👻": "シーン: 復元 👻",
+        "Scene: Restore": "シーン: 復元",
         "Snapshot ID": "スナップショット ID",
         "Transition": "トランジション",
         "Save": "保存",
@@ -146,7 +146,7 @@
       "source": "497cae403a4dc833",
       "glossary": {
         "Add action": "アクションを追加",
-        "Scene: Forget 👻": "シーン: 削除 👻",
+        "Scene: Forget": "シーン: 削除",
         "Snapshot ID": "スナップショット ID",
         "Save": "保存",
         "Attribute": "属性",

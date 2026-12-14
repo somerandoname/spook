@@ -53,7 +53,7 @@
       "source": "d26c66427a99fb90",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Input datetime: Create an input datetime 👻": "Input di data/ora: Crea un input data/ora 👻",
+        "Input datetime: Create an input datetime": "Input di data/ora: Crea un input data/ora",
         "Name": "Nome",
         "Has a date": "Ha una data",
         "Has a time": "Ha un orario",
@@ -102,7 +102,7 @@
       "source": "7db69b744f1fd53d",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Input datetime: Delete an input datetime 👻": "Input di data/ora: Elimina un input data/ora 👻",
+        "Input datetime: Delete an input datetime": "Input di data/ora: Elimina un input data/ora",
         "Entity ID": "ID entità",
         "Save": "Salva",
         "Attribute": "Attributo",
@@ -147,7 +147,7 @@
       "source": "62af925ffb230eaf",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Input datetime: Update an input datetime 👻": "Input di data/ora: Aggiorna un input data/ora 👻",
+        "Input datetime: Update an input datetime": "Input di data/ora: Aggiorna un input data/ora",
         "Targets": "Destinatari",
         "Name": "Nome",
         "Has a date": "Ha una data",

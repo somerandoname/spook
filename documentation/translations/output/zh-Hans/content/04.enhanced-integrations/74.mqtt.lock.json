@@ -49,7 +49,7 @@
         "Wait": "等待",
         "Dry run": "试运行",
         "Add action": "添加动作",
-        "MQTT: Clear retained messages 👻": "MQTT: 清除保留消息 👻",
+        "MQTT: Clear retained messages": "MQTT: 清除保留消息",
         "Topic filter": "主题过滤器",
         "Save": "保存",
         "Attribute": "属性",

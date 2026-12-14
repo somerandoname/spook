@@ -48,7 +48,7 @@
       "source": "7f141e7bfc34f6ec",
       "glossary": {
         "Add action": "添加动作",
-        "Input select: Create an input select 👻": "输入选择表: 创建下拉选择辅助元素 👻",
+        "Input select: Create an input select": "输入选择表: 创建下拉选择辅助元素",
         "Name": "名称",
         "Options": "选项",
         "Input select entity ID": "下拉选择辅助元素实体 ID",
@@ -95,7 +95,7 @@
       "source": "169753f42545fd32",
       "glossary": {
         "Add action": "添加动作",
-        "Input select: Delete an input select 👻": "输入选择表: 删除下拉选择辅助元素 👻",
+        "Input select: Delete an input select": "输入选择表: 删除下拉选择辅助元素",
         "Entity ID": "实体 ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -138,7 +138,7 @@
       "source": "7d75bd37999108f3",
       "glossary": {
         "Add action": "添加动作",
-        "Input select: Update an input select 👻": "输入选择表: 更新输入选择 👻",
+        "Input select: Update an input select": "输入选择表: 更新输入选择",
         "Targets": "目标",
         "Name": "名称",
         "Options": "选项",
@@ -186,7 +186,7 @@
       "source": "03e3cbcea4187e2a",
       "glossary": {
         "Add action": "添加动作",
-        "Input select: Add options 👻": "输入选择表: 添加选项 👻",
+        "Input select: Add options": "输入选择表: 添加选项",
         "Targets": "目标",
         "Options": "选项",
         "Save": "保存",
@@ -228,7 +228,7 @@
       "source": "5d3cb6cf66830f21",
       "glossary": {
         "Add action": "添加动作",
-        "Input select: Remove options 👻": "输入选择表: 移除选项 👻",
+        "Input select: Remove options": "输入选择表: 移除选项",
         "Targets": "目标",
         "Options": "选项",
         "Save": "保存",
@@ -270,7 +270,7 @@
       "source": "8dfb384bea4e7fef",
       "glossary": {
         "Add action": "添加动作",
-        "Input select: Select random option 👻": "输入选择表: 选择随机选项 👻",
+        "Input select: Select random option": "输入选择表: 选择随机选项",
         "Targets": "目标",
         "Options": "选项",
         "Save": "保存",
@@ -312,7 +312,7 @@
       "source": "136aeba5514f924f",
       "glossary": {
         "Add action": "添加动作",
-        "Input select: Reverse options 👻": "输入选择表: 反转选项 👻",
+        "Input select: Reverse options": "输入选择表: 反转选项",
         "Targets": "目标",
         "Save": "保存",
         "action": "动作",
@@ -344,7 +344,7 @@
       "source": "b3230d17d0e58575",
       "glossary": {
         "Add action": "添加动作",
-        "Input select: Shuffle options 👻": "输入选择表: 打乱选项 👻",
+        "Input select: Shuffle options": "输入选择表: 打乱选项",
         "Targets": "目标",
         "Save": "保存",
         "action": "动作",
@@ -376,7 +376,7 @@
       "source": "1b288c4850489bb3",
       "glossary": {
         "Add action": "添加动作",
-        "Input select: Sort options 👻": "输入选择表: 排序选项 👻",
+        "Input select: Sort options": "输入选择表: 排序选项",
         "Targets": "目标",
         "Save": "保存",
         "action": "动作",

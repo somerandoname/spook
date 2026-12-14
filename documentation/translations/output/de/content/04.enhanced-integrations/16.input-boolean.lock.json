@@ -49,7 +49,7 @@
       "source": "648e055e0b28a9b9",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input boolean: Create an input boolean 👻": "Boolesche Eingabe: Schalter-Helfer anlegen 👻",
+        "Input boolean: Create an input boolean": "Boolesche Eingabe: Schalter-Helfer anlegen",
         "Name": "Name",
         "Input boolean entity ID": "Schalter-Entitäts-ID",
         "Initial value": "Startwert",
@@ -77,7 +77,7 @@
       "source": "2da9edc5f18393c5",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input boolean: Delete an input boolean 👻": "Boolesche Eingabe: Schalter-Helfer löschen 👻",
+        "Input boolean: Delete an input boolean": "Boolesche Eingabe: Schalter-Helfer löschen",
         "Entity ID": "Entitäts-ID",
         "Save": "Speichern",
         "Attribute": "Attribut",
@@ -101,7 +101,7 @@
       "source": "a634e3de880b83e5",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input boolean: Update an input boolean 👻": "Boolesche Eingabe: Schalter-Helfer aktualisieren 👻",
+        "Input boolean: Update an input boolean": "Boolesche Eingabe: Schalter-Helfer aktualisieren",
         "Targets": "Ziele",
         "Name": "Name",
         "Initial value": "Startwert",
@@ -130,7 +130,7 @@
       "source": "fe7bce3b726f79f9",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input boolean: Turn on for 👻": "Boolesche Eingabe: Einschalten für 👻",
+        "Input boolean: Turn on for": "Boolesche Eingabe: Einschalten für",
         "Targets": "Ziele",
         "Duration": "Dauer",
         "Save": "Speichern",
@@ -156,7 +156,7 @@
       "source": "948a23896d9891ba",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input boolean: Turn off for 👻": "Boolesche Eingabe: Ausschalten für 👻",
+        "Input boolean: Turn off for": "Boolesche Eingabe: Ausschalten für",
         "Targets": "Ziele",
         "Duration": "Dauer",
         "Save": "Speichern",

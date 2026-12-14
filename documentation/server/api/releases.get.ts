@@ -36,7 +36,7 @@ function forThisPage(notes: string): string {
     notes
       .replace(/\r\n/g, "\n")
       .replace(/^Enjoying Spook\?.*$/m, "")
-      .replace(/^#\s*(?:👻\s*)+$/gm, "")
+      .replace(/^#\s*(?:\s*)+$/gm, "")
       // The signature: everything from the icons up to the newsletter line.
       .replace(/\n<p>\s*<a [\s\S]*?<\/p>\s*/g, "\n")
       .replace(
@@ -45,7 +45,7 @@ function forThisPage(notes: string): string {
       )
       // Dependency updates: a heading and its list, up to the next heading.
       .replace(
-        /^#{1,3} ⬆️ Dependency updates\n[\s\S]*?(?=^#{1,3} |(?![\s\S]))/gm,
+        /^#{1,3} Dependency updates\n[\s\S]*?(?=^#{1,3} |(?![\s\S]))/gm,
         "",
       )
       // On the page, the version is the heading. What the notes call a

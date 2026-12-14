@@ -13,7 +13,7 @@
 #
 # Every bit of text reads at level AA, 4.5:1 or more, apart from
 # grayed-out text.
-Halloween 👻:
+Halloween:
   # Pumpkin orange, and the steps of the frontend around it.
   ha-color-primary-05: "#2a0e00"
   ha-color-primary-10: "#3d1700"

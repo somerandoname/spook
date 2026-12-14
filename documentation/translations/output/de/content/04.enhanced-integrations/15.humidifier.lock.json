@@ -39,7 +39,7 @@
       "source": "310fc99dc1ae3365",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Humidifier: Increase humidity 👻": "Luftbefeuchter: Luftfeuchtigkeit erhöhen 👻",
+        "Humidifier: Increase humidity": "Luftbefeuchter: Luftfeuchtigkeit erhöhen",
         "Targets": "Ziele",
         "Step": "Schritt",
         "Save": "Speichern",
@@ -62,7 +62,7 @@
       "source": "0d02bd1420b969a9",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Humidifier: Decrease humidity 👻": "Luftbefeuchter: Luftfeuchtigkeit verringern 👻",
+        "Humidifier: Decrease humidity": "Luftbefeuchter: Luftfeuchtigkeit verringern",
         "Targets": "Ziele",
         "Step": "Schritt",
         "Save": "Speichern",
@@ -85,7 +85,7 @@
       "source": "319cd5155855a236",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Humidifier: Turn on for 👻": "Luftbefeuchter: Einschalten für 👻",
+        "Humidifier: Turn on for": "Luftbefeuchter: Einschalten für",
         "Targets": "Ziele",
         "Duration": "Dauer",
         "Save": "Speichern",
@@ -111,7 +111,7 @@
       "source": "1653d854c86f979e",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Humidifier: Turn off for 👻": "Luftbefeuchter: Ausschalten für 👻",
+        "Humidifier: Turn off for": "Luftbefeuchter: Ausschalten für",
         "Targets": "Ziele",
         "Duration": "Dauer",
         "Save": "Speichern",
@@ -137,8 +137,8 @@
       "source": "5dfbcf026b9620f9",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Humidifier: Next mode 👻": "Luftbefeuchter: Nächster Modus 👻",
-        "Humidifier: Previous mode 👻": "Luftbefeuchter: Vorheriger Modus 👻",
+        "Humidifier: Next mode": "Luftbefeuchter: Nächster Modus",
+        "Humidifier: Previous mode": "Luftbefeuchter: Vorheriger Modus",
         "Targets": "Ziele",
         "Cycle": "Umlaufend",
         "Options": "Optionen",

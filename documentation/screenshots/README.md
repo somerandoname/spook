@@ -57,10 +57,10 @@ themselves: a run ends with saving those as AVIF too.
 
 ## The look of Home Assistant
 
-Every shot shows Home Assistant in the theme "Spook 👻", in its light and its
+Every shot shows Home Assistant in the theme "Spook", in its light and its
 dark mode. The tool selects it on every page, and a page that does not get it
 fails instead of making a picture in the wrong colors. Only a shot about
-another theme names it, with `theme: "Nord 👻"`, or `theme: "default"` for
+another theme names it, with `theme: "Nord"`, or `theme: "default"` for
 the look Home Assistant has by itself.
 
 ## The four homes
@@ -132,7 +132,7 @@ home shows it this way.
 - Docker.
 - Google Chrome. Playwright uses the one installed on the machine:
   `npx playwright install chrome` installs it.
-- A color emoji font on Linux, or every 👻 is an empty box. On Debian and
+- A color emoji font on Linux, or every is an empty box. On Debian and
   Ubuntu, that is `fonts-noto-color-emoji`. The run stops early without one.
 - A Chinese and Japanese font on Linux for the Chinese and Japanese shots,
   or the text comes out in whatever font the system falls back to, or as

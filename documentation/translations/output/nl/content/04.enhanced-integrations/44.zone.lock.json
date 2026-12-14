@@ -46,7 +46,7 @@
       "source": "e98086016572884f",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Zone: Create a zone 👻": "Zone: Een zone aanmaken 👻",
+        "Zone: Create a zone": "Zone: Een zone aanmaken",
         "Name": "Naam",
         "Latitude": "Breedtegraad",
         "Longitude": "Lengtegraad",
@@ -74,7 +74,7 @@
       "source": "745bc50f98baac46",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Zone: Update a zone 👻": "Zone: Een zone bijwerken 👻",
+        "Zone: Update a zone": "Zone: Een zone bijwerken",
         "Entity ID": "Entiteit-ID",
         "Latitude": "Breedtegraad",
         "Longitude": "Lengtegraad",
@@ -101,7 +101,7 @@
       "source": "612717d00ca0d26b",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Zone: Delete a zone 👻": "Zone: Een zone verwijderen 👻",
+        "Zone: Delete a zone": "Zone: Een zone verwijderen",
         "Entity ID": "Entiteit-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",

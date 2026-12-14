@@ -42,7 +42,7 @@
       "glossary": {
         "Display precision": "Précision d'affichage",
         "Add action": "Ajouter une action",
-        "Sensor: Set display precision 👻": "Capteur: Définir la précision d'affichage 👻",
+        "Sensor: Set display precision": "Capteur: Définir la précision d'affichage",
         "Entity": "Entité",
         "Save": "Enregistrer",
         "Attribute": "Attribut",
@@ -87,7 +87,7 @@
       "glossary": {
         "Unit of measurement": "Unité de mesure",
         "Add action": "Ajouter une action",
-        "Sensor: Set unit of measurement 👻": "Capteur: Définir l'unité de mesure 👻",
+        "Sensor: Set unit of measurement": "Capteur: Définir l'unité de mesure",
         "Entity": "Entité",
         "Save": "Enregistrer",
         "Attribute": "Attribut",

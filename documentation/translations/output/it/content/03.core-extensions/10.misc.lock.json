@@ -42,7 +42,7 @@
       "glossary": {
         "Force restart": "Forza il riavvio",
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Restart 👻": "Home Assistant Core Integration: Riavvia 👻",
+        "Home Assistant Core Integration: Restart": "Home Assistant Core Integration: Riavvia",
         "Safe mode": "Modalità sicura",
         "Save": "Salva",
         "Attribute": "Attributo",
@@ -82,7 +82,7 @@
       "source": "4fb093d0310cfa75",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Turn on for 👻": "Home Assistant Core Integration: Accendi per 👻",
+        "Home Assistant Core Integration: Turn on for": "Home Assistant Core Integration: Accendi per",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Save": "Salva",
@@ -129,7 +129,7 @@
       "source": "05298b3aca9c5144",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Turn off for 👻": "Home Assistant Core Integration: Spegni per 👻",
+        "Home Assistant Core Integration: Turn off for": "Home Assistant Core Integration: Spegni per",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Save": "Salva",
@@ -173,7 +173,7 @@
       "source": "79e8adea5b68c115",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Set time zone 👻": "Home Assistant Core Integration: Imposta il fuso orario 👻",
+        "Home Assistant Core Integration: Set time zone": "Home Assistant Core Integration: Imposta il fuso orario",
         "Time zone": "Fuso orario",
         "Save": "Salva",
         "Attribute": "Attributo",
@@ -219,7 +219,7 @@
       "source": "54f11df925ba249d",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: List devices and entities 👻": "Home Assistant Core Integration: Elenca dispositivi ed entità 👻",
+        "Home Assistant Core Integration: List devices and entities": "Home Assistant Core Integration: Elenca dispositivi ed entità",
         "Response variable": "Variabile di risposta",
         "Save": "Salva",
         "Attribute": "Attributo",

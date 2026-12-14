@@ -46,7 +46,7 @@
       "source": "7f141e7bfc34f6ec",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input select: Create an input select 👻": "Invoer selecteren: Een invoerselectie aanmaken 👻",
+        "Input select: Create an input select": "Invoer selecteren: Een invoerselectie aanmaken",
         "Name": "Naam",
         "Options": "Opties",
         "Input select entity ID": "Entiteits-ID van invoerselectie",
@@ -75,7 +75,7 @@
       "source": "169753f42545fd32",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input select: Delete an input select 👻": "Invoer selecteren: Een invoerselectie verwijderen 👻",
+        "Input select: Delete an input select": "Invoer selecteren: Een invoerselectie verwijderen",
         "Entity ID": "Entiteit-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -99,7 +99,7 @@
       "source": "7d75bd37999108f3",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input select: Update an input select 👻": "Invoer selecteren: Een invoerselectie bijwerken 👻",
+        "Input select: Update an input select": "Invoer selecteren: Een invoerselectie bijwerken",
         "Targets": "Doelen",
         "Name": "Naam",
         "Options": "Opties",
@@ -129,7 +129,7 @@
       "source": "03e3cbcea4187e2a",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input select: Add options 👻": "Invoer selecteren: Opties toevoegen 👻",
+        "Input select: Add options": "Invoer selecteren: Opties toevoegen",
         "Targets": "Doelen",
         "Options": "Opties",
         "Save": "Opslaan",
@@ -153,7 +153,7 @@
       "source": "5d3cb6cf66830f21",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input select: Remove options 👻": "Invoer selecteren: Opties verwijderen 👻",
+        "Input select: Remove options": "Invoer selecteren: Opties verwijderen",
         "Targets": "Doelen",
         "Options": "Opties",
         "Save": "Opslaan",
@@ -177,7 +177,7 @@
       "source": "8dfb384bea4e7fef",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input select: Select random option 👻": "Invoer selecteren: Willekeurige optie selecteren 👻",
+        "Input select: Select random option": "Invoer selecteren: Willekeurige optie selecteren",
         "Targets": "Doelen",
         "Options": "Opties",
         "Save": "Opslaan",
@@ -200,7 +200,7 @@
       "source": "136aeba5514f924f",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input select: Reverse options 👻": "Invoer selecteren: Opties omkeren 👻",
+        "Input select: Reverse options": "Invoer selecteren: Opties omkeren",
         "Targets": "Doelen",
         "Save": "Opslaan",
         "action": "actie",
@@ -218,7 +218,7 @@
       "source": "b3230d17d0e58575",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input select: Shuffle options 👻": "Invoer selecteren: Opties husselen 👻",
+        "Input select: Shuffle options": "Invoer selecteren: Opties husselen",
         "Targets": "Doelen",
         "Save": "Opslaan",
         "action": "actie",
@@ -237,7 +237,7 @@
       "source": "1b288c4850489bb3",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input select: Sort options 👻": "Invoer selecteren: Opties sorteren 👻",
+        "Input select: Sort options": "Invoer selecteren: Opties sorteren",
         "Targets": "Doelen",
         "Save": "Opslaan",
         "action": "actie",

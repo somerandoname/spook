@@ -53,7 +53,7 @@ const NOT_STEPS = new Set(["data", "event_data", "variables", "input"]);
 // `BlockLiteral`, `Comment`, `FlowMapping` or `Interpolation`, and the
 // lines do not say what the place is. The canary reads this list.
 //
-// `⚠` is the node of what the parser could not read: a key half typed, at
+// `` is the node of what the parser could not read: a key half typed, at
 // the end of the text, is one. The lines judge that place; a string or a
 // template around it still has its own node higher up.
 export const PLAIN_YAML_NODES = new Set([
@@ -69,7 +69,7 @@ export const PLAIN_YAML_NODES = new Set([
   "Literal",
   ":",
   "-",
-  "⚠",
+  "",
 ]);
 
 const HOVER_DELAY_IN_MS = 300;

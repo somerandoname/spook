@@ -7,7 +7,7 @@
                     "entity_id": "Kilde entitet",
                     "hide_source": "Gjem kilde entitet"
                 },
-                "title": "Reverser 👻"
+                "title": "Reverser"
             },
             "switch": {
                 "data": {
@@ -15,7 +15,7 @@
                     "hide_source": "Gjem kilde entitet",
                     "name": "Navn"
                 },
-                "title": "Reverser 👻"
+                "title": "Reverser"
             },
             "user": {
                 "description": "Denne hjelperen lar deg reversere oppførselen til en entitet. For eksempel, reverser åpne/lukke eller på/av for binære sensorer og brytere.",
@@ -23,7 +23,7 @@
                     "binary_sensor": "inverter en binær sensor",
                     "switch": "inverter en bryter"
                 },
-                "title": "inverter 👻"
+                "title": "inverter"
             }
         }
     },
@@ -35,7 +35,7 @@
                     "entity_id": "Kilde entitet",
                     "name": "Navn"
                 },
-                "title": "inverter👻"
+                "title": "inverter"
             },
             "switch": {
                 "data": {
@@ -43,9 +43,9 @@
                     "hide_source": "Gjem kilde entitet",
                     "name": "Navn"
                 },
-                "title": "Inverter👻"
+                "title": "Inverter"
             }
         }
     },
-    "title": "Inverter 👻"
+    "title": "Inverter"
 }

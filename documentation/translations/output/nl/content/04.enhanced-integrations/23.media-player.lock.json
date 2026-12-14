@@ -40,7 +40,7 @@
       "source": "f2941e63ad6b4927",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Media player: Increase volume 👻": "Mediaspeler: Volume verhogen 👻",
+        "Media player: Increase volume": "Mediaspeler: Volume verhogen",
         "Targets": "Doelen",
         "Step": "Stap",
         "Save": "Opslaan",
@@ -63,7 +63,7 @@
       "source": "eaeaf912f532d49a",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Media player: Decrease volume 👻": "Mediaspeler: Volume verlagen 👻",
+        "Media player: Decrease volume": "Mediaspeler: Volume verlagen",
         "Targets": "Doelen",
         "Step": "Stap",
         "Save": "Opslaan",
@@ -85,7 +85,7 @@
       "source": "980a47269cedf2e7",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Media player: Fade volume 👻": "Mediaspeler: Volume faden 👻",
+        "Media player: Fade volume": "Mediaspeler: Volume faden",
         "Targets": "Doelen",
         "Volume": "Volume",
         "Duration": "Duur",
@@ -114,7 +114,7 @@
       "source": "624708d72291c8a9",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Media player: Stop fade volume 👻": "Mediaspeler: Volumefade stoppen 👻",
+        "Media player: Stop fade volume": "Mediaspeler: Volumefade stoppen",
         "Targets": "Doelen",
         "Save": "Opslaan",
         "action": "actie",
@@ -133,7 +133,7 @@
       "source": "655912901d08a498",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Media player: Announce 👻": "Mediaspeler: Aankondigen 👻",
+        "Media player: Announce": "Mediaspeler: Aankondigen",
         "Targets": "Doelen",
         "Media": "Media",
         "Volume": "Volume",
@@ -163,7 +163,7 @@
       "source": "a3e0caa6700f0361",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Media player: Turn on for 👻": "Mediaspeler: Aanzetten voor 👻",
+        "Media player: Turn on for": "Mediaspeler: Aanzetten voor",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Save": "Opslaan",
@@ -189,7 +189,7 @@
       "source": "edc11bdfc68fd08f",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Media player: Turn off for 👻": "Mediaspeler: Uitzetten voor 👻",
+        "Media player: Turn off for": "Mediaspeler: Uitzetten voor",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Save": "Opslaan",
@@ -215,8 +215,8 @@
       "source": "6b2642711c625d86",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Media player: Next source 👻": "Mediaspeler: Volgende bron 👻",
-        "Media player: Previous source 👻": "Mediaspeler: Vorige bron 👻",
+        "Media player: Next source": "Mediaspeler: Volgende bron",
+        "Media player: Previous source": "Mediaspeler: Vorige bron",
         "Targets": "Doelen",
         "Cycle": "Cyclisch",
         "Options": "Opties",
@@ -243,8 +243,8 @@
       "source": "d3ffb253652b7371",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Media player: Next sound mode 👻": "Mediaspeler: Volgende geluidsmodus 👻",
-        "Media player: Previous sound mode 👻": "Mediaspeler: Vorige geluidsmodus 👻",
+        "Media player: Next sound mode": "Mediaspeler: Volgende geluidsmodus",
+        "Media player: Previous sound mode": "Mediaspeler: Vorige geluidsmodus",
         "Targets": "Doelen",
         "Cycle": "Cyclisch",
         "Options": "Opties",
@@ -271,8 +271,8 @@
       "source": "be578a5897b99b6b",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Media player: Seek forward 👻": "Mediaspeler: Vooruitspoelen 👻",
-        "Media player: Seek backward 👻": "Mediaspeler: Terugspoelen 👻",
+        "Media player: Seek forward": "Mediaspeler: Vooruitspoelen",
+        "Media player: Seek backward": "Mediaspeler: Terugspoelen",
         "Targets": "Doelen",
         "Seconds": "Seconden",
         "Save": "Opslaan",

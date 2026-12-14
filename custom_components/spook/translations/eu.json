@@ -579,10 +579,10 @@
     },
     "config": {
         "abort": {
-            "already_spooked": "Spook dagoeneko hemen dabil mamuka 👻\n\nEtxe bakoitzeko mamu bat nahikoa da. Spook [Gailuak eta zerbitzuak](/config/integrations/integration/spook) atalean aurki dezakezu.",
-            "enabled_existing": "Spook esna dago berriro 👻\n\nUtzi une bat inguruan begiratzeko. Aurkitzen duen guztia [Konponketak](/config/repairs) atalean agertuko da.",
-            "enable_failed": "Spookek ez du esnatu nahi izan 👻\n\nSaiatu zuk zeuk berriro pizten [Gailuak eta zerbitzuak](/config/integrations/integration/spook) atalean.",
-            "kept_sleeping": "Spook lo geratzen da 👻\n\nFaltan botatzen duzu? Edozein unetan esna dezakezu [Gailuak eta zerbitzuak](/config/integrations/integration/spook) atalean.",
+            "already_spooked": "Spook dagoeneko hemen dabil mamuka\n\nEtxe bakoitzeko mamu bat nahikoa da. Spook [Gailuak eta zerbitzuak](/config/integrations/integration/spook) atalean aurki dezakezu.",
+            "enabled_existing": "Spook esna dago berriro\n\nUtzi une bat inguruan begiratzeko. Aurkitzen duen guztia [Konponketak](/config/repairs) atalean agertuko da.",
+            "enable_failed": "Spookek ez du esnatu nahi izan\n\nSaiatu zuk zeuk berriro pizten [Gailuak eta zerbitzuak](/config/integrations/integration/spook) atalean.",
+            "kept_sleeping": "Spook lo geratzen da\n\nFaltan botatzen duzu? Edozein unetan esna dezakezu [Gailuak eta zerbitzuak](/config/integrations/integration/spook) atalean.",
             "not_needed": "Hemen ez dago jada ezer konfiguratzeko: beste zerbaitek hartu du gailu hau bere gain.",
             "handed_off": "Hemendik aurrera {name} integrazioaren konfigurazioak jarraitzen du.",
             "not_accepted": "{name} instalatuta dago, baina ez du gailu hau onartu: {reason}\n\nSpookek ez du gailu honetarako berriro proposatuko Home Assistant berrabiarazi arte.",
@@ -599,11 +599,11 @@
         },
         "step": {
             "user": {
-                "title": "Bu! Spook naiz, zure laguna 👻",
+                "title": "Bu! Spook naiz, zure laguna",
                 "description": "Zure Home Assistant miatzen dut mamuen bila: zure automatizazioek, scriptek eta aginte-panelek oraindik erabiltzen dituzten baina jada ez dauden gauzak. Eta inork garbitu ez dituen hondarrak. Nik aurkitzen dudana, zuk Konponketak atalean aurkituko duzu.\n\nZure automatizazioetarako ekintza, abiarazle, baldintza eta laguntzaile gehigarriak ere ekartzen ditut.\n\nGauza bat, zintzotasunez: ni ez naiz Home Assistant-en parte. Barrura utzi ondoren zerbaitek portaera arraroa badu, [esan niri]({issue_tracker_url}).\n\nHegan sartuko naiz?"
             },
             "already_configured": {
-                "title": "Spook lotan dago 👻",
+                "title": "Spook lotan dago",
                 "description": "Spook dagoeneko konfiguratuta dago, baina norbaitek itzali egin du. Esnatu?",
                 "menu_options": {
                     "enable_existing": "Esnatu Spook",
@@ -636,7 +636,7 @@
             }
         },
         "create_entry": {
-            "welcome": "Barruan nago 👻\n\nEman minutu batzuk inguruan begiratzeko. Ziurrenik gauza batzuk aurkituko ditut. Lehendik zeuden hor. Gaur ez da ezer hautsi. [Konponketak](/config/repairs) atalean aurkituko dituzu.\n\nZure etxea zer moduz dagoen ikusi nahi duzu, zenbaki batekin? [Ireki nire panela](/spook). Gero, alboko barran aurkituko duzu, **Spook** izenarekin. Ez dago hor? Joan **Ezarpenak** > **Gailuak eta zerbitzuak** > **Spook** atalera eta hautatu **Spooken ezarpenak**.\n\nBerria naiz zuretzat? [Zure lehen hamar minutuak]({documentation_url}/usage) gidak erakutsiko dizu dena."
+            "welcome": "Barruan nago\n\nEman minutu batzuk inguruan begiratzeko. Ziurrenik gauza batzuk aurkituko ditut. Lehendik zeuden hor. Gaur ez da ezer hautsi. [Konponketak](/config/repairs) atalean aurkituko dituzu.\n\nZure etxea zer moduz dagoen ikusi nahi duzu, zenbaki batekin? [Ireki nire panela](/spook). Gero, alboko barran aurkituko duzu, **Spook** izenarekin. Ez dago hor? Joan **Ezarpenak** > **Gailuak eta zerbitzuak** > **Spook** atalera eta hautatu **Spooken ezarpenak**.\n\nBerria naiz zuretzat? [Zure lehen hamar minutuak]({documentation_url}/usage) gidak erakutsiko dizu dena."
         },
         "error": {
             "not_installed": "{name} ez dago oraindik instalatuta. Instalatu lehenik Marketplace-n, eta gero hautatu Jarraitu."
@@ -1040,7 +1040,7 @@
             "message": "Eman aldatu beharreko minimo, maximo edo urrats bat."
         },
         "spooked": {
-            "message": "Spooked! 👻"
+            "message": "Spooked!"
         },
         "timer_not_editable": {
             "message": "Tenporizadore hau ez da editagarria: {entity_id}."
@@ -1805,42 +1805,42 @@
     "issues": {
         "alert_unknown_entity_references": {
             "title": "{alert} alertak desagertutako entitate bat zaintzen du",
-            "description": "{alert} (`{entity_id}`) alertak aurkitu ez dudan entitate bat zaintzen du.\n\n{entities}\n\nAlerta isilik geratzen da, abiaraztea espero zenukeenean ere.\n\nZure konfigurazioko `alert:` atalean, zuzendu alerta zaindu dezan nahi duzun entitatera.\n\nSpook 👻 Zure laguna."
+            "description": "{alert} (`{entity_id}`) alertak aurkitu ez dudan entitate bat zaintzen du.\n\n{entities}\n\nAlerta isilik geratzen da, abiaraztea espero zenukeenean ere.\n\nZure konfigurazioko `alert:` atalean, zuzendu alerta zaindu dezan nahi duzun entitatera.\n\nSpook Zure laguna."
         },
         "alert_unknown_notifiers": {
             "title": "{alert} alertak desagertutako ekintzen bidez bidaltzen ditu jakinarazpenak",
-            "description": "{alert} (`{entity_id}`) alertak aurkitu ez ditudan ekintzen bidez bidaltzen ditu jakinarazpenak.\n\n{notifiers}\n\nAlerta abiarazi egiten da oraindik, baina jakinarazpen hauek ez dira inoiz iristen.\n\nAlertaren `notifiers:` zerrendan, aukeratu ordezko jakinarazpen-ekintzak edo atera zaharrak.\n\nSpook 👻 Zure laguna."
+            "description": "{alert} (`{entity_id}`) alertak aurkitu ez ditudan ekintzen bidez bidaltzen ditu jakinarazpenak.\n\n{notifiers}\n\nAlerta abiarazi egiten da oraindik, baina jakinarazpen hauek ez dira inoiz iristen.\n\nAlertaren `notifiers:` zerrendan, aukeratu ordezko jakinarazpen-ekintzak edo atera zaharrak.\n\nSpook Zure laguna."
         },
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak zure etxean aurkitu ez ditudan guneak erabiltzen ditu.\n\n{areas}\n\nGune hauek jada ez diote urrats bati esaten zein gailu erabili.\n\n[Editatu automatizazioa]({edit}) eta aukeratu nahi zenituen guneak, edo kendu zaharrak.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak zure etxean aurkitu ez ditudan guneak erabiltzen ditu.\n\n{areas}\n\nGune hauek jada ez diote urrats bati esaten zein gailu erabili.\n\n[Editatu automatizazioa]({edit}) eta aukeratu nahi zenituen guneak, edo kendu zaharrak.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioak desagertutako guneak erabiltzen ditu"
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak aurkitu ez ditudan baldintzak erabiltzen ditu.\n\n{conditions}\n\nHome Assistant-ek ezin du automatizazio hau kargatu baldintza mota bat falta den bitartean.\n\n[Editatu automatizazioa]({edit}) eta aukeratu beste baldintza bat, edo berrezarri hura ematen zuen integrazioa.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak aurkitu ez ditudan baldintzak erabiltzen ditu.\n\n{conditions}\n\nHome Assistant-ek ezin du automatizazio hau kargatu baldintza mota bat falta den bitartean.\n\n[Editatu automatizazioa]({edit}) eta aukeratu beste baldintza bat, edo berrezarri hura ematen zuen integrazioa.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioak aurkitu ez ditudan baldintzak erabiltzen ditu"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak zure etxean aurkitu ez ditudan gailuak erabiltzen ditu.\n\n{devices}\n\nGailu hauek erabiltzen dituzten urratsak ezin dira jada haietara iritsi.\n\n[Editatu automatizazioa]({edit}) eta aukeratu ordezko gailuak, edo kendu jada zentzurik ez duten urratsak.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak zure etxean aurkitu ez ditudan gailuak erabiltzen ditu.\n\n{devices}\n\nGailu hauek erabiltzen dituzten urratsak ezin dira jada haietara iritsi.\n\n[Editatu automatizazioa]({edit}) eta aukeratu ordezko gailuak, edo kendu jada zentzurik ez duten urratsak.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioak desagertutako gailuak erabiltzen ditu"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak zure etxean aurkitu ez ditudan entitate-izenak erabiltzen ditu oraindik.\n\n{entities}\n\nIzen hauek erabiltzen dituzten urratsak ezin dira jada beren helburuetara iritsi.\n\n[Editatu automatizazioa]({edit}) eta aukeratu haien lekua hartu dutenak, edo kendu erabiltzen dituzten urratsetatik.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak zure etxean aurkitu ez ditudan entitate-izenak erabiltzen ditu oraindik.\n\n{entities}\n\nIzen hauek erabiltzen dituzten urratsak ezin dira jada beren helburuetara iritsi.\n\n[Editatu automatizazioa]({edit}) eta aukeratu haien lekua hartu dutenak, edo kendu erabiltzen dituzten urratsetatik.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioak desagertutako gauzak erabiltzen ditu"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak zure etxean aurkitu ez ditudan solairuak erabiltzen ditu.\n\n{floors}\n\nSolairu hauek jada ez diote urrats bati esaten zein gailu erabili.\n\n[Editatu automatizazioa]({edit}) eta aukeratu nahi zenituen solairuak, edo kendu zaharrak.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak zure etxean aurkitu ez ditudan solairuak erabiltzen ditu.\n\n{floors}\n\nSolairu hauek jada ez diote urrats bati esaten zein gailu erabili.\n\n[Editatu automatizazioa]({edit}) eta aukeratu nahi zenituen solairuak, edo kendu zaharrak.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioak desagertutako solairuak erabiltzen ditu"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak zure etxean aurkitu ez ditudan etiketak erabiltzen ditu.\n\n{labels}\n\nEtiketa hauek erabiltzen dituzten urratsek ezin dute jada ezer aurkitu etiketa horien bidez.\n\n[Editatu automatizazioa]({edit}) eta aukeratu nahi zenituen etiketak, edo kendu zaharrak.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak zure etxean aurkitu ez ditudan etiketak erabiltzen ditu.\n\n{labels}\n\nEtiketa hauek erabiltzen dituzten urratsek ezin dute jada ezer aurkitu etiketa horien bidez.\n\n[Editatu automatizazioa]({edit}) eta aukeratu nahi zenituen etiketak, edo kendu zaharrak.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioak desagertutako etiketak erabiltzen ditu"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak Home Assistant-en aurkitu ez ditudan ekintzei deitzen die.\n\n{services}\n\nEkintza hauetako bati deitzen dion urrats batek ezin du hura exekutatu.\n\n[Editatu automatizazioa]({edit}) eta aukeratu ordezko ekintzak, edo berrezarri haiek ematen zituen integrazioa.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak Home Assistant-en aurkitu ez ditudan ekintzei deitzen die.\n\n{services}\n\nEkintza hauetako bati deitzen dion urrats batek ezin du hura exekutatu.\n\n[Editatu automatizazioa]({edit}) eta aukeratu ordezko ekintzak, edo berrezarri haiek ematen zituen integrazioa.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioak desagertutako ekintzei deitzen die"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak aurkitu ez ditudan abiarazleak erabiltzen ditu.\n\n{triggers}\n\nHome Assistant-ek ezin du automatizazio hau kargatu abiarazle mota bat falta den bitartean.\n\n[Editatu automatizazioa]({edit}) eta aukeratu beste abiarazle bat, edo berrezarri hura ematen zuen integrazioa.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak aurkitu ez ditudan abiarazleak erabiltzen ditu.\n\n{triggers}\n\nHome Assistant-ek ezin du automatizazio hau kargatu abiarazle mota bat falta den bitartean.\n\n[Editatu automatizazioa]({edit}) eta aukeratu beste abiarazle bat, edo berrezarri hura ematen zuen integrazioa.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioak aurkitu ez ditudan abiarazleak erabiltzen ditu"
         },
         "empty_areas": {
@@ -1849,7 +1849,7 @@
                 "step": {
                     "init": {
                         "title": "Gune hutsa: {area}",
-                        "description": "{area} guneak ez du gailurik, ez entitaterik, eta ezerk ez du aipatzen.\n\nKendu, edo mantendu eta Spookek ez du gehiago aipatuko.\n\nSpook 👻 Zure laguna.",
+                        "description": "{area} guneak ez du gailurik, ez entitaterik, eta ezerk ez du aipatzen.\n\nKendu, edo mantendu eta Spookek ez du gehiago aipatuko.\n\nSpook Zure laguna.",
                         "menu_options": {
                             "remove": "Kendu gune huts hau",
                             "ignore": "Mantendu, ez esan gehiago",
@@ -1870,7 +1870,7 @@
                 "step": {
                     "init": {
                         "title": "Solairu hutsa: {floor}",
-                        "description": "{floor} solairuak ez du gunerik, eta ezerk ez du aipatzen.\n\nKendu, edo mantendu eta Spookek ez du gehiago aipatuko.\n\nSpook 👻 Zure laguna.",
+                        "description": "{floor} solairuak ez du gunerik, eta ezerk ez du aipatzen.\n\nKendu, edo mantendu eta Spookek ez du gehiago aipatuko.\n\nSpook Zure laguna.",
                         "menu_options": {
                             "remove": "Kendu solairu huts hau",
                             "ignore": "Mantendu, ez esan gehiago",
@@ -1891,7 +1891,7 @@
                 "step": {
                     "init": {
                         "title": "Zure energia-panelak aurkitu ez ditudan entitateak erabiltzen ditu",
-                        "description": "Zure energia-panelak aurkitu ez ditudan entitateak erabiltzen ditu.\n\n{entities}\n\nPanelak ez du haien irakurketa berririk jasotzen. Sentsore bat izenez aldatu bada, aukeratu berriro [Energia-ezarpenetan](/config/energy), haren historia panelean gera dadin.\n\nEzabatuta gisa markatutako sarrerak atera ditzaket. Neurgailu bat kentzeak haren iturria edo gailua panelatik ateratzen du, historia barne. Prezio edo kostu bat kentzeak ezarpen hori garbitzen du bakarrik. Estatistikak gordeta geratzen dira. Egiaztatu gainerako sarrerak zuk zeuk, edo esadazu haiek alde batera uzteko.\n\nSpook 👻 Zure laguna.",
+                        "description": "Zure energia-panelak aurkitu ez ditudan entitateak erabiltzen ditu.\n\n{entities}\n\nPanelak ez du haien irakurketa berririk jasotzen. Sentsore bat izenez aldatu bada, aukeratu berriro [Energia-ezarpenetan](/config/energy), haren historia panelean gera dadin.\n\nEzabatuta gisa markatutako sarrerak atera ditzaket. Neurgailu bat kentzeak haren iturria edo gailua panelatik ateratzen du, historia barne. Prezio edo kostu bat kentzeak ezarpen hori garbitzen du bakarrik. Estatistikak gordeta geratzen dira. Egiaztatu gainerako sarrerak zuk zeuk, edo esadazu haiek alde batera uzteko.\n\nSpook Zure laguna.",
                         "menu_options": {
                             "remove": "Atera ezabatutakoak energia-konfiguraziotik",
                             "manage": "Utzi nik neuk egiten",
@@ -1913,7 +1913,7 @@
                 "step": {
                     "init": {
                         "title": "{group} taldeari kideak falta zaizkio",
-                        "description": "{group} (`{entity_id}`) taldeak aurkitu ez ditudan kideak ditu.\n\n{entities}\n\nFalta diren kideek ezin diote beren egoera taldeari eman.\n\nInterfazean egindako talde batean, izenez aldatutako kide bat haren entitate ID berriarekin ordeztu dezaket. Kide bat Home Assistant-ek ezabatuta gisa markatu duenean bakarrik kentzen dut. Beste edozein agian ez dago hor oraindik, adibidez abiarazten ari den integrazio baten entitate bat; beraz, egiaztatu horiek zuk zeuk. Edo esadazu haiek alde batera uzteko.\n\nSpook 👻 Zure laguna.",
+                        "description": "{group} (`{entity_id}`) taldeak aurkitu ez ditudan kideak ditu.\n\n{entities}\n\nFalta diren kideek ezin diote beren egoera taldeari eman.\n\nInterfazean egindako talde batean, izenez aldatutako kide bat haren entitate ID berriarekin ordeztu dezaket. Kide bat Home Assistant-ek ezabatuta gisa markatu duenean bakarrik kentzen dut. Beste edozein agian ez dago hor oraindik, adibidez abiarazten ari den integrazio baten entitate bat; beraz, egiaztatu horiek zuk zeuk. Edo esadazu haiek alde batera uzteko.\n\nSpook Zure laguna.",
                         "menu_options": {
                             "remove": "Kendu ezabatutako kideak",
                             "manage": "Utzi nik neuk konpontzen",
@@ -1932,19 +1932,19 @@
             }
         },
         "homekit_unknown_entity_references": {
-            "description": "{bridge} zubiak aurkitu ez ditudan entitate-izenak dituen iragazki bat erabiltzen du.\n\n{entities}\n\nBere izen zaharrarekin barneratutako entitate bat Home aplikaziotik desagertzen da. Bere izen zaharrarekin ezkutatutako bat berriro ager daiteke. Osagarri bati lotutako sentsore batek, adibidez haren bateriak edo txirrinak, osagarriaren zati hori berarekin eramaten du desagertzean.\n\nIreki [HomeKit Bridge](/config/integrations/integration/homekit), hautatu **Konfiguratu** zubi honetan eta aukeratu entitateak berriro. HomeKit-ek bere kabuz lotzen ditu sentsoreak osagarri batera, eta **Konfiguratu** aukerak ez ditu lotura horiek erakusten: eman sentsoreari berriro bere entitate ID zaharra, edo kendu zubi hau eta gehitu berriro.\n\nSpook 👻 Zure laguna.",
+            "description": "{bridge} zubiak aurkitu ez ditudan entitate-izenak dituen iragazki bat erabiltzen du.\n\n{entities}\n\nBere izen zaharrarekin barneratutako entitate bat Home aplikaziotik desagertzen da. Bere izen zaharrarekin ezkutatutako bat berriro ager daiteke. Osagarri bati lotutako sentsore batek, adibidez haren bateriak edo txirrinak, osagarriaren zati hori berarekin eramaten du desagertzean.\n\nIreki [HomeKit Bridge](/config/integrations/integration/homekit), hautatu **Konfiguratu** zubi honetan eta aukeratu entitateak berriro. HomeKit-ek bere kabuz lotzen ditu sentsoreak osagarri batera, eta **Konfiguratu** aukerak ez ditu lotura horiek erakusten: eman sentsoreari berriro bere entitate ID zaharra, edo kendu zubi hau eta gehitu berriro.\n\nSpook Zure laguna.",
             "title": "{bridge} zubiak desagertutako entitateak aipatzen ditu"
         },
         "homekit_unknown_entity_references_yaml": {
-            "description": "{bridge} zubiak aurkitu ez ditudan entitate-izenak dituen iragazki bat erabiltzen du.\n\n{entities}\n\nBere izen zaharrarekin barneratutako entitate bat Home aplikaziotik desagertzen da. Bere izen zaharrarekin ezkutatutako bat berriro ager daiteke. Osagarri bati lotutako sentsore batek, adibidez haren bateriak edo txirrinak, osagarriaren zati hori berarekin eramaten du desagertzean.\n\nEditatu zubi honen `filter` zure YAML konfigurazioko `homekit:` atalean. Ordeztu izen zaharrak edo atera itzazu. Lotutako sentsore bat lotuta dagoen osagarriaren `entity_config` atalean dago.\n\nSpook 👻 Zure laguna.",
+            "description": "{bridge} zubiak aurkitu ez ditudan entitate-izenak dituen iragazki bat erabiltzen du.\n\n{entities}\n\nBere izen zaharrarekin barneratutako entitate bat Home aplikaziotik desagertzen da. Bere izen zaharrarekin ezkutatutako bat berriro ager daiteke. Osagarri bati lotutako sentsore batek, adibidez haren bateriak edo txirrinak, osagarriaren zati hori berarekin eramaten du desagertzean.\n\nEditatu zubi honen `filter` zure YAML konfigurazioko `homekit:` atalean. Ordeztu izen zaharrak edo atera itzazu. Lotutako sentsore bat lotuta dagoen osagarriaren `entity_config` atalean dago.\n\nSpook Zure laguna.",
             "title": "{bridge} zubiak desagertutako entitateak aipatzen ditu"
         },
         "lovelace_missing_resources": {
-            "description": "Aginte-panelaren baliabide hauek aurkitu ez ditudan fitxategiak seinalatzen dituzte.\n\n{resources}\n\nHaietako bat behar duen txartel bat ez da kargatzen. Normalean, txartel pertsonalizatua kendu da, eta haren baliabidea atzean geratu da.\n\nIreki [Baliabideak orria](/config/lovelace/resources) eta zuzendu edo kendu baliabide hauek. Hiru puntuen atzean dago, goian eskuinean, Aginte-panelak orrian.\n\nSpook 👻 Zure laguna.",
+            "description": "Aginte-panelaren baliabide hauek aurkitu ez ditudan fitxategiak seinalatzen dituzte.\n\n{resources}\n\nHaietako bat behar duen txartel bat ez da kargatzen. Normalean, txartel pertsonalizatua kendu da, eta haren baliabidea atzean geratu da.\n\nIreki [Baliabideak orria](/config/lovelace/resources) eta zuzendu edo kendu baliabide hauek. Hiru puntuen atzean dago, goian eskuinean, Aginte-panelak orrian.\n\nSpook Zure laguna.",
             "title": "Aginte-panelaren baliabideek desagertutako fitxategiak seinalatzen dituzte"
         },
         "lovelace_missing_resources_yaml": {
-            "description": "Aginte-panelaren baliabide hauek aurkitu ez ditudan fitxategiak seinalatzen dituzte.\n\n{resources}\n\nHaietako bat behar duen txartel bat ez da kargatzen. Normalean, txartel pertsonalizatua kendu da, eta haren baliabidea atzean geratu da.\n\nBaliabide hauek zure YAML konfigurazioan daude. Zure aginte-panelen konfigurazioko `resources:` atalean, zuzendu edo kendu itzazu.\n\nSpook 👻 Zure laguna.",
+            "description": "Aginte-panelaren baliabide hauek aurkitu ez ditudan fitxategiak seinalatzen dituzte.\n\n{resources}\n\nHaietako bat behar duen txartel bat ez da kargatzen. Normalean, txartel pertsonalizatua kendu da, eta haren baliabidea atzean geratu da.\n\nBaliabide hauek zure YAML konfigurazioan daude. Zure aginte-panelen konfigurazioko `resources:` atalean, zuzendu edo kendu itzazu.\n\nSpook Zure laguna.",
             "title": "Aginte-panelaren baliabideek desagertutako fitxategiak seinalatzen dituzte"
         },
         "lovelace_duplicate_resources": {
@@ -1953,7 +1953,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} behin baino gehiagotan dago aginte-panelaren baliabide gisa",
-                        "description": "Aginte-panelaren baliabide hau behin baino gehiagotan dago zerrendatuta. Zenbat aldiz: {count}\n\n{resources}\n\nNabigatzaileak kopia guztiak kargatzen ditu. Txartelak lehenengoan erregistratzen du bere burua, eta hurrengoak huts egiten du; horrek txartel hautsi baten itxura du. Normalean, bertsio berri baterako baliabide bat gehitu da zaharraren ondoan.\n\nKopia gehigarriak garbi ditzaket eta azken gehitutakoa mantendu.\n\nSpook 👻 Zure laguna.",
+                        "description": "Aginte-panelaren baliabide hau behin baino gehiagotan dago zerrendatuta. Zenbat aldiz: {count}\n\n{resources}\n\nNabigatzaileak kopia guztiak kargatzen ditu. Txartelak lehenengoan erregistratzen du bere burua, eta hurrengoak huts egiten du; horrek txartel hautsi baten itxura du. Normalean, bertsio berri baterako baliabide bat gehitu da zaharraren ondoan.\n\nKopia gehigarriak garbi ditzaket eta azken gehitutakoa mantendu.\n\nSpook Zure laguna.",
                         "menu_options": {
                             "remove": "Garbitu kopia gehigarriak, mantendu azkena",
                             "ignore": "Utzi horrela, ez esan gehiago",
@@ -1969,15 +1969,15 @@
             }
         },
         "lovelace_unknown_area_references": {
-            "description": "{dashboard} aginte-panelak zure etxean aurkitu ez ditudan guneak erabiltzen ditu.\n\n{areas}\n\nGune hauek erabiltzen dituzten txartelek ezin dituzte bertako gailuak aurkitu.\n\n[Editatu aginte-panela]({edit}) eta aukeratu nahi zenituen guneak, edo kendu zaharrak.\n\nSpook 👻 Zure laguna.",
+            "description": "{dashboard} aginte-panelak zure etxean aurkitu ez ditudan guneak erabiltzen ditu.\n\n{areas}\n\nGune hauek erabiltzen dituzten txartelek ezin dituzte bertako gailuak aurkitu.\n\n[Editatu aginte-panela]({edit}) eta aukeratu nahi zenituen guneak, edo kendu zaharrak.\n\nSpook Zure laguna.",
             "title": "{dashboard} aginte-panelak desagertutako guneak erabiltzen ditu"
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) aginte-panelak zure etxean aurkitu ez ditudan entitate-izenak erabiltzen ditu oraindik.\n\n{entities}\n\nIzen hauek erabiltzen dituzten txartelek ezin dute uneko baliorik erakutsi, ezta ezer kontrolatu ere.\n\n[Editatu aginte-panela]({edit}) eta aukeratu oraingo entitateak, edo kendu zaharrak erabiltzen dituzten txarteletatik.\n\nSpook 👻 Zure laguna.",
+            "description": "[{dashboard}]({edit}) aginte-panelak zure etxean aurkitu ez ditudan entitate-izenak erabiltzen ditu oraindik.\n\n{entities}\n\nIzen hauek erabiltzen dituzten txartelek ezin dute uneko baliorik erakutsi, ezta ezer kontrolatu ere.\n\n[Editatu aginte-panela]({edit}) eta aukeratu oraingo entitateak, edo kendu zaharrak erabiltzen dituzten txarteletatik.\n\nSpook Zure laguna.",
             "title": "{dashboard} aginte-panelak desagertutako gauzak erabiltzen ditu"
         },
         "lovelace_unknown_service_references": {
-            "description": "[{dashboard}]({edit}) aginte-panelak Home Assistant-en aurkitu ez ditudan ekintzei deitzen die.\n\n{services}\n\nEkintza hauetako bati deitzen dion botoi batek ez du ezer egiten hautatzen duzunean.\n\n[Editatu aginte-panela]({edit}) eta aukeratu ordezko ekintzak, edo berrezarri haiek ematen zituen integrazioa.\n\nSpook 👻 Zure laguna.",
+            "description": "[{dashboard}]({edit}) aginte-panelak Home Assistant-en aurkitu ez ditudan ekintzei deitzen die.\n\n{services}\n\nEkintza hauetako bati deitzen dion botoi batek ez du ezer egiten hautatzen duzunean.\n\n[Editatu aginte-panela]({edit}) eta aukeratu ordezko ekintzak, edo berrezarri haiek ematen zituen integrazioa.\n\nSpook Zure laguna.",
             "title": "{dashboard} aginte-panelak desagertutako ekintzei deitzen die"
         },
         "min_max_unknown_sources": {
@@ -1986,7 +1986,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} laguntzaileak aurkitu ez ditudan sentsoreak erabiltzen ditu",
-                        "description": "{helper} (`{entity_id}`) laguntzaileak aurkitu ez ditudan sentsoreen irakurketak konbinatzen ditu.\n\n{sources}\n\nSentsore hauek ez diote irakurketarik ematen emaitzari.\n\nAukeratu ordezko sentsoreak laguntzailearen ezarpenetan, utzi niri ezabatuta gisa markatutakoak kentzen, edo esadazu haiek alde batera uzteko.\n\nSpook 👻 Zure laguna.",
+                        "description": "{helper} (`{entity_id}`) laguntzaileak aurkitu ez ditudan sentsoreen irakurketak konbinatzen ditu.\n\n{sources}\n\nSentsore hauek ez diote irakurketarik ematen emaitzari.\n\nAukeratu ordezko sentsoreak laguntzailearen ezarpenetan, utzi niri ezabatuta gisa markatutakoak kentzen, edo esadazu haiek alde batera uzteko.\n\nSpook Zure laguna.",
                         "menu_options": {
                             "remove": "Kendu ezabatutako kideak",
                             "manage": "Utzi nik neuk konpontzen",
@@ -2003,7 +2003,7 @@
             }
         },
         "notify_unknown_group_members": {
-            "description": "`{group}` jakinarazpen-taldeak aurkitu ez ditudan ekintzen bidez bidaltzen ditu mezuak.\n\n{members}\n\nGainerako kideek beren jakinarazpenak jasotzen dituzte oraindik. Hartzaile hauek ez dute ezer jasotzen.\n\nTaldearen `services:` zerrendan, erabili oraingo jakinarazpen-ekintzak edo atera zaharrak.\n\nSpook 👻 Zure laguna.",
+            "description": "`{group}` jakinarazpen-taldeak aurkitu ez ditudan ekintzen bidez bidaltzen ditu mezuak.\n\n{members}\n\nGainerako kideek beren jakinarazpenak jasotzen dituzte oraindik. Hartzaile hauek ez dute ezer jasotzen.\n\nTaldearen `services:` zerrendan, erabili oraingo jakinarazpen-ekintzak edo atera zaharrak.\n\nSpook Zure laguna.",
             "title": "{group} taldeak desagertutako ekintzen bidez bidaltzen ditu jakinarazpenak"
         },
         "orphaned_statistics": {
@@ -2012,7 +2012,7 @@
                 "step": {
                     "init": {
                         "title": "Entitaterik gabeko epe luzeko estatistikak",
-                        "description": "Home Assistant-ek epe luzeko estatistikak gordetzen ditu hauentzat, eta jada ez dago haiei dagokien entitaterik.\n\n{statistics}\n\nNormalean, sentsore bat kendu da eta haren historia geratu egin da. Lekua hartzen dute zure datu-basean, eta aukera gisa agertzen dira grafikoetan eta energia-panelean.\n\nGarbi ditzaket. Horrek historia betiko botatzen du; beraz, berriro begiratzen dut lehenik, eta bitartean itzuli dena bakean uzten dut.\n\nSpook 👻 Zure laguna.",
+                        "description": "Home Assistant-ek epe luzeko estatistikak gordetzen ditu hauentzat, eta jada ez dago haiei dagokien entitaterik.\n\n{statistics}\n\nNormalean, sentsore bat kendu da eta haren historia geratu egin da. Lekua hartzen dute zure datu-basean, eta aukera gisa agertzen dira grafikoetan eta energia-panelean.\n\nGarbi ditzaket. Horrek historia betiko botatzen du; beraz, berriro begiratzen dut lehenik, eta bitartean itzuli dena bakean uzten dut.\n\nSpook Zure laguna.",
                         "menu_options": {
                             "remove": "Garbitu estatistika hauek",
                             "manage": "Utzi nik neuk egiten",
@@ -2035,7 +2035,7 @@
                 "step": {
                     "init": {
                         "title": "{person} pertsonak aurkitu ez ditudan jarraitzaileak erabiltzen ditu",
-                        "description": "{person} pertsonak aurkitu ez ditudan gailu-jarraitzaileak erabiltzen ditu.\n\n{device_trackers}\n\nJarraitzaile hauek ezin dute pertsona honen kokapena eguneratu.\n\nEguneratu jarraitzaileak zuk zeuk, utzi niri ezabatuta gisa markatutakoak kentzen, edo esadazu haiek alde batera uzteko.\n\nSpook 👻 Zure laguna.",
+                        "description": "{person} pertsonak aurkitu ez ditudan gailu-jarraitzaileak erabiltzen ditu.\n\n{device_trackers}\n\nJarraitzaile hauek ezin dute pertsona honen kokapena eguneratu.\n\nEguneratu jarraitzaileak zuk zeuk, utzi niri ezabatuta gisa markatutakoak kentzen, edo esadazu haiek alde batera uzteko.\n\nSpook Zure laguna.",
                         "menu_options": {
                             "remove": "Kendu ezabatutako gailu-jarraitzaileak",
                             "ignore": "Mantendu, ez esan gehiago",
@@ -2052,68 +2052,68 @@
             }
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name} aurkitu ez ditudan tokiak baztertzeko ezarrita dago.\n\n{zones}\n\nIzen hauek ez dute eraginik. Toki bat izenez aldatu bada, bertan dauden pertsonak ez dira jada baztertzen.\n\nEditatu hurbiltasun-ezarpenak eta hautatu baztertu nahi dituzun tokiak, edo atera izen zaharrak.\n\nSpook 👻 Zure laguna.",
+            "description": "{name} aurkitu ez ditudan tokiak baztertzeko ezarrita dago.\n\n{zones}\n\nIzen hauek ez dute eraginik. Toki bat izenez aldatu bada, bertan dauden pertsonak ez dira jada baztertzen.\n\nEditatu hurbiltasun-ezarpenak eta hautatu baztertu nahi dituzun tokiak, edo atera izen zaharrak.\n\nSpook Zure laguna.",
             "title": "{name} konfigurazioak desagertutako tokiak baztertzen ditu"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name} konfigurazioak aurkitu ez ditudan pertsonak edo gailu-jarraitzaileak jarraitzen ditu.\n\n{entities}\n\nHurbiltasunak ezin ditu haien distantziak eguneratu.\n\nEditatu hurbiltasun-ezarpenak eta aukeratu oraingo pertsonak edo jarraitzaileak, edo atera zaharrak.\n\nSpook 👻 Zure laguna.",
+            "description": "{name} konfigurazioak aurkitu ez ditudan pertsonak edo gailu-jarraitzaileak jarraitzen ditu.\n\n{entities}\n\nHurbiltasunak ezin ditu haien distantziak eguneratu.\n\nEditatu hurbiltasun-ezarpenak eta aukeratu oraingo pertsonak edo jarraitzaileak, edo atera zaharrak.\n\nSpook Zure laguna.",
             "title": "{name} konfigurazioak desagertutako pertsonak edo gailuak jarraitzen ditu"
         },
         "proximity_unknown_zone": {
-            "description": "{name} konfigurazioak aurkitu ez dudan toki baterainoko distantzia neurtzen du: `{zone}`.\n\nToki hori gabe, Hurbiltasunak ezin du esan inor zein urrun dagoen.\n\nTokia finko geratzen da Hurbiltasuna konfiguratzen duzunean. Kendu Hurbiltasun-konfigurazio hau eta, oraindik behar baduzu, konfiguratu berriro oraingo tokiarekin.\n\nSpook 👻 Zure laguna.",
+            "description": "{name} konfigurazioak aurkitu ez dudan toki baterainoko distantzia neurtzen du: `{zone}`.\n\nToki hori gabe, Hurbiltasunak ezin du esan inor zein urrun dagoen.\n\nTokia finko geratzen da Hurbiltasuna konfiguratzen duzunean. Kendu Hurbiltasun-konfigurazio hau eta, oraindik behar baduzu, konfiguratu berriro oraingo tokiarekin.\n\nSpook Zure laguna.",
             "title": "{zone} desagertu da"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) eszenak zure etxean aurkitu ez ditudan entitate-izenak erabiltzen ditu oraindik.\n\n{entities}\n\nEszena aktibatzeak ezin ditu entitate hauek aldatu.\n\n[Editatu eszena]({edit}) eta aukeratu haiek ordeztu dituzten entitateak, edo atera eszenatik.\n\nSpook 👻 Zure laguna.",
+            "description": "[{scene}]({edit}) eszenak zure etxean aurkitu ez ditudan entitate-izenak erabiltzen ditu oraindik.\n\n{entities}\n\nEszena aktibatzeak ezin ditu entitate hauek aldatu.\n\n[Editatu eszena]({edit}) eta aukeratu haiek ordeztu dituzten entitateak, edo atera eszenatik.\n\nSpook Zure laguna.",
             "title": "{scene} eszenak desagertutako gauzak erabiltzen ditu"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak zure etxean aurkitu ez ditudan guneak erabiltzen ditu.\n\n{areas}\n\nGune hauek jada ez diote urrats bati esaten zein gailu erabili.\n\n[Editatu scripta]({edit}) eta aukeratu nahi zenituen guneak, edo kendu zaharrak.\n\nSpook 👻 Zure laguna.",
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak zure etxean aurkitu ez ditudan guneak erabiltzen ditu.\n\n{areas}\n\nGune hauek jada ez diote urrats bati esaten zein gailu erabili.\n\n[Editatu scripta]({edit}) eta aukeratu nahi zenituen guneak, edo kendu zaharrak.\n\nSpook Zure laguna.",
             "title": "{script} scriptak desagertutako guneak erabiltzen ditu"
         },
         "script_unknown_condition_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak aurkitu ez ditudan baldintzak erabiltzen ditu.\n\n{conditions}\n\nHome Assistant-ek ezin du script hau kargatu baldintza mota bat falta den bitartean.\n\n[Editatu scripta]({edit}) eta aukeratu beste baldintza bat, edo berrezarri hura ematen zuen integrazioa.\n\nSpook 👻 Zure laguna.",
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak aurkitu ez ditudan baldintzak erabiltzen ditu.\n\n{conditions}\n\nHome Assistant-ek ezin du script hau kargatu baldintza mota bat falta den bitartean.\n\n[Editatu scripta]({edit}) eta aukeratu beste baldintza bat, edo berrezarri hura ematen zuen integrazioa.\n\nSpook Zure laguna.",
             "title": "{script} scriptak aurkitu ez ditudan baldintzak erabiltzen ditu"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak zure etxean aurkitu ez ditudan gailuak erabiltzen ditu.\n\n{devices}\n\nGailu hauek erabiltzen dituzten urratsak ezin dira jada haietara iritsi.\n\n[Editatu scripta]({edit}) eta aukeratu ordezko gailuak, edo kendu jada zentzurik ez duten urratsak.\n\nSpook 👻 Zure laguna.",
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak zure etxean aurkitu ez ditudan gailuak erabiltzen ditu.\n\n{devices}\n\nGailu hauek erabiltzen dituzten urratsak ezin dira jada haietara iritsi.\n\n[Editatu scripta]({edit}) eta aukeratu ordezko gailuak, edo kendu jada zentzurik ez duten urratsak.\n\nSpook Zure laguna.",
             "title": "{script} scriptak desagertutako gailuak erabiltzen ditu"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak zure etxean aurkitu ez ditudan entitate-izenak erabiltzen ditu oraindik.\n\n{entities}\n\nIzen hauek erabiltzen dituzten urratsak ezin dira jada beren helburuetara iritsi.\n\n[Editatu scripta]({edit}) eta aukeratu haien lekua hartu dutenak, edo kendu erabiltzen dituzten urratsetatik.\n\nSpook 👻 Zure laguna.",
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak zure etxean aurkitu ez ditudan entitate-izenak erabiltzen ditu oraindik.\n\n{entities}\n\nIzen hauek erabiltzen dituzten urratsak ezin dira jada beren helburuetara iritsi.\n\n[Editatu scripta]({edit}) eta aukeratu haien lekua hartu dutenak, edo kendu erabiltzen dituzten urratsetatik.\n\nSpook Zure laguna.",
             "title": "{script} scriptak desagertutako gauzak erabiltzen ditu"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak zure etxean aurkitu ez ditudan solairuak erabiltzen ditu.\n\n{floors}\n\nSolairu hauek jada ez diote urrats bati esaten zein gailu erabili.\n\n[Editatu scripta]({edit}) eta aukeratu nahi zenituen solairuak, edo kendu zaharrak.\n\nSpook 👻 Zure laguna.",
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak zure etxean aurkitu ez ditudan solairuak erabiltzen ditu.\n\n{floors}\n\nSolairu hauek jada ez diote urrats bati esaten zein gailu erabili.\n\n[Editatu scripta]({edit}) eta aukeratu nahi zenituen solairuak, edo kendu zaharrak.\n\nSpook Zure laguna.",
             "title": "{script} scriptak desagertutako solairuak erabiltzen ditu"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak zure etxean aurkitu ez ditudan etiketak erabiltzen ditu.\n\n{labels}\n\nEtiketa hauek erabiltzen dituzten urratsek ezin dute jada ezer aurkitu etiketa horien bidez.\n\n[Editatu scripta]({edit}) eta aukeratu nahi zenituen etiketak, edo kendu zaharrak.\n\nSpook 👻 Zure laguna.",
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak zure etxean aurkitu ez ditudan etiketak erabiltzen ditu.\n\n{labels}\n\nEtiketa hauek erabiltzen dituzten urratsek ezin dute jada ezer aurkitu etiketa horien bidez.\n\n[Editatu scripta]({edit}) eta aukeratu nahi zenituen etiketak, edo kendu zaharrak.\n\nSpook Zure laguna.",
             "title": "{script} scriptak desagertutako etiketak erabiltzen ditu"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak Home Assistant-en aurkitu ez ditudan ekintzei deitzen die.\n\n{services}\n\nEkintza hauetako bati deitzen dion urrats batek ezin du hura exekutatu.\n\n[Editatu scripta]({edit}) eta aukeratu ordezko ekintzak, edo berrezarri haiek ematen zituen integrazioa.\n\nSpook 👻 Zure laguna.",
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak Home Assistant-en aurkitu ez ditudan ekintzei deitzen die.\n\n{services}\n\nEkintza hauetako bati deitzen dion urrats batek ezin du hura exekutatu.\n\n[Editatu scripta]({edit}) eta aukeratu ordezko ekintzak, edo berrezarri haiek ematen zituen integrazioa.\n\nSpook Zure laguna.",
             "title": "{script} scriptak desagertutako ekintzei deitzen die"
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak aurkitu ez ditudan abiarazleak erabiltzen ditu.\n\n{triggers}\n\nHome Assistant-ek ezin du script hau kargatu abiarazle mota bat falta den bitartean.\n\n[Editatu scripta]({edit}) eta aukeratu beste abiarazle bat, edo berrezarri hura ematen zuen integrazioa.\n\nSpook 👻 Zure laguna.",
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak aurkitu ez ditudan abiarazleak erabiltzen ditu.\n\n{triggers}\n\nHome Assistant-ek ezin du script hau kargatu abiarazle mota bat falta den bitartean.\n\n[Editatu scripta]({edit}) eta aukeratu beste abiarazle bat, edo berrezarri hura ematen zuen integrazioa.\n\nSpook Zure laguna.",
             "title": "{script} scriptak aurkitu ez ditudan abiarazleak erabiltzen ditu"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) laguntzaileak zure etxean aurkitu ez ditudan entitate-izenak erabiltzen ditu oraindik.\n\n{entities}\n\nTxantiloiak ezin du uneko baliorik irakurri entitate hauetatik.\n\nEditatu txantiloi-laguntzailea eta erabili oraingo entitate IDak, edo kendu zaharrak.\n\nSpook 👻 Zure laguna.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) laguntzaileak zure etxean aurkitu ez ditudan entitate-izenak erabiltzen ditu oraindik.\n\n{entities}\n\nTxantiloiak ezin du uneko baliorik irakurri entitate hauetatik.\n\nEditatu txantiloi-laguntzailea eta erabili oraingo entitate IDak, edo kendu zaharrak.\n\nSpook Zure laguna.",
             "title": "{helper} laguntzaileak desagertutako gauzak erabiltzen ditu"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) laguntzaileak Home Assistant-en aurkitu ez ditudan ekintzei deitzen die.\n\n{services}\n\nTxantiloiak ezin ditu ekintza hauek exekutatu.\n\nEditatu txantiloi-laguntzailea eta aukeratu ordezko ekintzak, edo berrezarri haiek ematen zituen integrazioa.\n\nSpook 👻 Zure laguna.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) laguntzaileak Home Assistant-en aurkitu ez ditudan ekintzei deitzen die.\n\n{services}\n\nTxantiloiak ezin ditu ekintza hauek exekutatu.\n\nEditatu txantiloi-laguntzailea eta aukeratu ordezko ekintzak, edo berrezarri haiek ematen zituen integrazioa.\n\nSpook Zure laguna.",
             "title": "{helper} laguntzaileak desagertutako ekintzei deitzen die"
         },
         "unknown_customized_entities": {
-            "description": "Zure `customize:` ezarpenek aurkitu ez ditudan entitateak aipatzen dituzte.\n\n{entities}\n\nHemen aukeratu zenituen izenak, ikonoak edo beste ezarpenak jada ez zaizkio ezeri aplikatzen.\n\nEditatu `customize:` zure konfigurazioan. Eraman ezarpenak uneko entitate IDetara, edo kendu jada behar ez dituzun sarrerak.\n\nSpook 👻 Zure laguna.",
+            "description": "Zure `customize:` ezarpenek aurkitu ez ditudan entitateak aipatzen dituzte.\n\n{entities}\n\nHemen aukeratu zenituen izenak, ikonoak edo beste ezarpenak jada ez zaizkio ezeri aplikatzen.\n\nEditatu `customize:` zure konfigurazioan. Eraman ezarpenak uneko entitate IDetara, edo kendu jada behar ez dituzun sarrerak.\n\nSpook Zure laguna.",
             "title": "Zure pertsonalizazioek desagertutako entitateak aipatzen dituzte"
         },
         "unknown_engines": {
             "title": "{pipeline} prozesu-kateak desagertutako ahots-motorrak erabiltzen ditu",
-            "description": "{pipeline} prozesu-kateak aurkitu ez ditudan ahots-motorrak behar ditu.\n\n{engines}\n\nAhots-eskaera bat gelditu egiten da motor hauetako bat behar duen urrats batera iristean.\n\nIreki laguntzaile hau [Ahots-laguntzaileak](/config/voice-assistants/assistants) atalean eta aukeratu ordezko bat falta den motor bakoitzerako.\n\nSpook 👻 Zure laguna."
+            "description": "{pipeline} prozesu-kateak aurkitu ez ditudan ahots-motorrak behar ditu.\n\n{engines}\n\nAhots-eskaera bat gelditu egiten da motor hauetako bat behar duen urrats batera iristean.\n\nIreki laguntzaile hau [Ahots-laguntzaileak](/config/voice-assistants/assistants) atalean eta aukeratu ordezko bat falta den motor bakoitzerako.\n\nSpook Zure laguna."
         },
         "unknown_helper_source_references": {
             "title": "{helper} laguntzaileak aurkitu ez ditudan iturburuak erabiltzen ditu",
@@ -2121,7 +2121,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} laguntzaileak aurkitu ez ditudan iturburuak erabiltzen ditu",
-                        "description": "{helper} laguntzaileak (`{domain}`, `{entity_id}`) aurkitu ez ditudan iturburuak erabiltzen ditu.\n\n{sources}\n\nLaguntzaileak ezin du eguneraketarik jaso iturburu hauetatik. {usage}\n\nEgiaztatu iturburuen ezarpenak zuk zeuk, edo esan iezadazu laguntzaile hau saltatzeko. Falta den iturburu oro ezabatuta gisa markatuta badago, laguntzaile osoa ken dezaket.\n\nSpook 👻 Zure laguna.",
+                        "description": "{helper} laguntzaileak (`{domain}`, `{entity_id}`) aurkitu ez ditudan iturburuak erabiltzen ditu.\n\n{sources}\n\nLaguntzaileak ezin du eguneraketarik jaso iturburu hauetatik. {usage}\n\nEgiaztatu iturburuen ezarpenak zuk zeuk, edo esan iezadazu laguntzaile hau saltatzeko. Falta den iturburu oro ezabatuta gisa markatuta badago, laguntzaile osoa ken dezaket.\n\nSpook Zure laguna.",
                         "menu_options": {
                             "remove": "Kendu laguntzaile hau",
                             "manage": "Utzi nik neuk konpontzen",
@@ -2142,7 +2142,7 @@
                 "step": {
                     "init": {
                         "title": "Erabili gabeko mapa: {blueprint}",
-                        "description": "{blueprint} mapa ez du inongo {domain}(e)k erabiltzen.\n\nKendu, edo mantendu eta Spookek ez du gehiago aipatuko.\n\nSpook 👻 Zure laguna.",
+                        "description": "{blueprint} mapa ez du inongo {domain}(e)k erabiltzen.\n\nKendu, edo mantendu eta Spookek ez du gehiago aipatuko.\n\nSpook Zure laguna.",
                         "menu_options": {
                             "remove": "Kendu erabili gabeko mapa hau",
                             "ignore": "Mantendu, ez esan gehiago",
@@ -2162,7 +2162,7 @@
                 "step": {
                     "init": {
                         "title": "Erabili gabeko etiketa: {label}",
-                        "description": "{label} etiketa ez zaio inongo entitate, gailu edo guneri aplikatzen, eta ezerk ez du aipatzen.\n\nKendu, edo mantendu eta Spookek ez du gehiago aipatuko.\n\nSpook 👻 Zure laguna.",
+                        "description": "{label} etiketa ez zaio inongo entitate, gailu edo guneri aplikatzen, eta ezerk ez du aipatzen.\n\nKendu, edo mantendu eta Spookek ez du gehiago aipatuko.\n\nSpook Zure laguna.",
                         "menu_options": {
                             "remove": "Kendu erabili gabeko etiketa hau",
                             "ignore": "Mantendu, ez esan gehiago",
@@ -2194,7 +2194,7 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Berrabiaraztea beharrezkoa",
-                        "description": "Spook 👻 konfiguratzen amaitu dadin, Home Assistant berrabiarazi behar da.\n\nHautatu bidali Home Assistant orain berrabiarazteko.\n\nSpook 👻 Zure laguna."
+                        "description": "Spook konfiguratzen amaitu dadin, Home Assistant berrabiarazi behar da.\n\nHautatu bidali Home Assistant orain berrabiarazteko.\n\nSpook Zure laguna."
                     }
                 }
             }
@@ -2205,7 +2205,7 @@
                 "step": {
                     "init": {
                         "title": "{area} gunearen tenperatura-sentsorea ez da aurkitzen",
-                        "description": "{area} guneak aurkitu ez dudan tenperatura-sentsore bat erabiltzen du.\n\n{entities}\n\nAssist-ek eta gune-txartelek ezin dute tenperatura-irakurketarik jaso hartatik.\n\nAukeratu ordezko sentsore bat gunearen ezarpenetan, edo esan iezadazu hau saltatzeko. Ezarpen bat garbitu dezaket, haren sentsorea ezabatuta gisa markatuta badago.\n\nSpook 👻 Zure laguna.",
+                        "description": "{area} guneak aurkitu ez dudan tenperatura-sentsore bat erabiltzen du.\n\n{entities}\n\nAssist-ek eta gune-txartelek ezin dute tenperatura-irakurketarik jaso hartatik.\n\nAukeratu ordezko sentsore bat gunearen ezarpenetan, edo esan iezadazu hau saltatzeko. Ezarpen bat garbitu dezaket, haren sentsorea ezabatuta gisa markatuta badago.\n\nSpook Zure laguna.",
                         "menu_options": {
                             "remove": "Garbitu ezarpena",
                             "manage": "Utzi nik neuk konpontzen",
@@ -2226,7 +2226,7 @@
                 "step": {
                     "init": {
                         "title": "{area} gunearen hezetasun-sentsorea ez da aurkitzen",
-                        "description": "{area} guneak aurkitu ez dudan hezetasun-sentsore bat erabiltzen du.\n\n{entities}\n\nAssist-ek eta gune-txartelek ezin dute hezetasun-irakurketarik jaso hartatik.\n\nAukeratu ordezko sentsore bat gunearen ezarpenetan, edo esadazu hau alde batera uzteko. Ezarpen bat garbi dezaket haren sentsorea ezabatuta gisa markatuta badago.\n\nSpook 👻 Zure laguna.",
+                        "description": "{area} guneak aurkitu ez dudan hezetasun-sentsore bat erabiltzen du.\n\n{entities}\n\nAssist-ek eta gune-txartelek ezin dute hezetasun-irakurketarik jaso hartatik.\n\nAukeratu ordezko sentsore bat gunearen ezarpenetan, edo esadazu hau alde batera uzteko. Ezarpen bat garbi dezaket haren sentsorea ezabatuta gisa markatuta badago.\n\nSpook Zure laguna.",
                         "menu_options": {
                             "remove": "Garbitu ezarpena",
                             "manage": "Utzi nik neuk konpontzen",
@@ -2247,7 +2247,7 @@
                 "step": {
                     "init": {
                         "title": "{area} guneari tenperatura- eta hezetasun-sentsoreak falta zaizkio",
-                        "description": "{area} guneak aurkitu ez ditudan tenperatura- eta hezetasun-sentsoreak erabiltzen ditu.\n\n{entities}\n\nAssist-ek eta gune-txartelek ezin dituzte irakurketa hauek haietatik jaso.\n\nAukeratu ordezko sentsoreak gunearen ezarpenetan, edo esadazu hau alde batera uzteko. Ezarpen bat garbi dezaket haren sentsorea ezabatuta gisa markatuta badago.\n\nSpook 👻 Zure laguna.",
+                        "description": "{area} guneak aurkitu ez ditudan tenperatura- eta hezetasun-sentsoreak erabiltzen ditu.\n\n{entities}\n\nAssist-ek eta gune-txartelek ezin dituzte irakurketa hauek haietatik jaso.\n\nAukeratu ordezko sentsoreak gunearen ezarpenetan, edo esadazu hau alde batera uzteko. Ezarpen bat garbi dezaket haren sentsorea ezabatuta gisa markatuta badago.\n\nSpook Zure laguna.",
                         "menu_options": {
                             "remove": "Garbitu ezabatutako sentsoreen ezarpenak",
                             "manage": "Utzi nik neuk konpontzen",
@@ -2263,131 +2263,131 @@
             }
         },
         "automation_unknown_attribute_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak aurkitu ez ditudan atributuak irakurtzen ditu.\n\n{attributes}\n\nAtributu hauetako bat egiaztatzean, aldaketa bat oharkabean pasa daiteke. Hura irakurtzen duen txantiloi batek ez du baliorik jasotzen.\n\n[Editatu automatizazioa]({edit}) eta erabili entitateak eskaintzen duen atributu bat.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak aurkitu ez ditudan atributuak irakurtzen ditu.\n\n{attributes}\n\nAtributu hauetako bat egiaztatzean, aldaketa bat oharkabean pasa daiteke. Hura irakurtzen duen txantiloi batek ez du baliorik jasotzen.\n\n[Editatu automatizazioa]({edit}) eta erabili entitateak eskaintzen duen atributu bat.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioak aurkitu ez ditudan atributuak irakurtzen ditu"
         },
         "automation_unknown_state_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak ikusi ez ditudan egoerak egiaztatzen ditu.\n\n{states}\n\nEgoera hauetako baten zain dagoen abiarazle bat agian ez da inoiz abiaraziko. Haren bila dabilen baldintza bat agian ez da inoiz beteko.\n\n[Editatu automatizazioa]({edit}) eta alderatu idazkera entitatearen benetako egoerarekin. `On` eta `on` desberdinak dira.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak ikusi ez ditudan egoerak egiaztatzen ditu.\n\n{states}\n\nEgoera hauetako baten zain dagoen abiarazle bat agian ez da inoiz abiaraziko. Haren bila dabilen baldintza bat agian ez da inoiz beteko.\n\n[Editatu automatizazioa]({edit}) eta alderatu idazkera entitatearen benetako egoerarekin. `On` eta `on` desberdinak dira.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioak ikusi ez ditudan egoerak egiaztatzen ditu"
         },
         "automation_unknown_config_entry_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak haientzat aukeratutako integrazioak erabili ezin dituzten ekintzak ditu.\n\n{config_entries}\n\nDesagertu den edo beste integrazio batena den aukera bat aurkitu dut. Hura erabiltzen duen urrats bat ezin da exekutatu.\n\n[Editatu automatizazioa]({edit}) eta aukeratu berriro integrazioa eragindako ekintza bakoitzean.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak haientzat aukeratutako integrazioak erabili ezin dituzten ekintzak ditu.\n\n{config_entries}\n\nDesagertu den edo beste integrazio batena den aukera bat aurkitu dut. Hura erabiltzen duen urrats bat ezin da exekutatu.\n\n[Editatu automatizazioa]({edit}) eta aukeratu berriro integrazioa eragindako ekintza bakoitzean.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioak integrazio bat berriro aukeratzea behar duten ekintzak ditu"
         },
         "automation_unknown_icons": {
             "title": "{automation} automatizazioak aurkitu ez ditudan ikonoak erabiltzen ditu",
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak aurkitu ez ditudan ikonoak erabiltzen ditu.\n\n{icons}\n\nIkono hauek leku huts gisa agertzen dira.\n\n[Editatu automatizazioa]({edit}) eta aukeratu ordezkoak ikono-hautatzailean.\n\nSpook 👻 Zure laguna."
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak aurkitu ez ditudan ikonoak erabiltzen ditu.\n\n{icons}\n\nIkono hauek leku huts gisa agertzen dira.\n\n[Editatu automatizazioa]({edit}) eta aukeratu ordezkoak ikono-hautatzailean.\n\nSpook Zure laguna."
         },
         "automation_unknown_user_references": {
             "title": "{automation} automatizazioak desagertutako erabiltzaile-kontuak aipatzen ditu",
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak desagertutako erabiltzaile-kontuak aipatzen ditu oraindik.\n\n{users}\n\nErabiltzaile hauetako baten egiaztapen bat ezin da jada inorekin bat etorri.\n\n[Editatu automatizazioa]({edit}) eta aukeratu oraingo erabiltzaileak, edo kendu egiaztapena.\n\nSpook 👻 Zure laguna."
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak desagertutako erabiltzaile-kontuak aipatzen ditu oraindik.\n\n{users}\n\nErabiltzaile hauetako baten egiaztapen bat ezin da jada inorekin bat etorri.\n\n[Editatu automatizazioa]({edit}) eta aukeratu oraingo erabiltzaileak, edo kendu egiaztapena.\n\nSpook Zure laguna."
         },
         "automation_never_true_templates": {
             "title": "{automation} automatizazioak inoiz bete ezin diren txantiloiak ditu",
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak inoiz bete ezin diren txantiloiak ditu, zure etxean gertatzen dena gertatzen dela.\n\n{templates}\n\nIdatzita dauden moduagatik, ez dute inoiz `true` ematen. Halako bat duen baldintza bat ez da inoiz betetzen, abiarazle bat ez da inoiz abiarazten, eta itxaronaldi bat bere denbora-mugarekin bakarrik amaitzen da. `not_to` edo `not_from` batean, ez dute ezer baztertzen.\n\nNormalean, txantiloiaren inguruko komatxoak izaten dira arrazoia, falta diren giltzak, edo `on` jartzea baldintza batek `true` behar duen lekuan. Informazio gehiago atalak arrazoi guztiak zerrendatzen ditu.\n\n[Editatu automatizazioa]({edit}) eta egin txantiloi bakoitzak `true` eman dezan bete behar denean. Egoera-abiarazle edo egoera-baldintza batek ez du inoiz txantiloirik errendatzen bere `to`, `from`, `not_to`, `not_from` edo `state` eremuetan: erabili txantiloi-abiarazle edo txantiloi-baldintza bat haren ordez.\n\nSpook 👻 Zure laguna."
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak inoiz bete ezin diren txantiloiak ditu, zure etxean gertatzen dena gertatzen dela.\n\n{templates}\n\nIdatzita dauden moduagatik, ez dute inoiz `true` ematen. Halako bat duen baldintza bat ez da inoiz betetzen, abiarazle bat ez da inoiz abiarazten, eta itxaronaldi bat bere denbora-mugarekin bakarrik amaitzen da. `not_to` edo `not_from` batean, ez dute ezer baztertzen.\n\nNormalean, txantiloiaren inguruko komatxoak izaten dira arrazoia, falta diren giltzak, edo `on` jartzea baldintza batek `true` behar duen lekuan. Informazio gehiago atalak arrazoi guztiak zerrendatzen ditu.\n\n[Editatu automatizazioa]({edit}) eta egin txantiloi bakoitzak `true` eman dezan bete behar denean. Egoera-abiarazle edo egoera-baldintza batek ez du inoiz txantiloirik errendatzen bere `to`, `from`, `not_to`, `not_from` edo `state` eremuetan: erabili txantiloi-abiarazle edo txantiloi-baldintza bat haren ordez.\n\nSpook Zure laguna."
         },
         "script_unknown_attribute_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak aurkitu ez ditudan atributuak irakurtzen ditu.\n\n{attributes}\n\nAtributu hauetako bat egiaztatzean, aldaketa bat oharkabean pasa daiteke. Hura irakurtzen duen txantiloi batek ez du baliorik jasotzen.\n\n[Editatu scripta]({edit}) eta erabili entitateak eskaintzen duen atributu bat.\n\nSpook 👻 Zure laguna.",
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak aurkitu ez ditudan atributuak irakurtzen ditu.\n\n{attributes}\n\nAtributu hauetako bat egiaztatzean, aldaketa bat oharkabean pasa daiteke. Hura irakurtzen duen txantiloi batek ez du baliorik jasotzen.\n\n[Editatu scripta]({edit}) eta erabili entitateak eskaintzen duen atributu bat.\n\nSpook Zure laguna.",
             "title": "{script} scriptak aurkitu ez ditudan atributuak irakurtzen ditu"
         },
         "script_unknown_state_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak ikusi ez ditudan egoerak egiaztatzen ditu.\n\n{states}\n\nEgoera hauetako baten zain dagoen abiarazle bat agian ez da inoiz abiaraziko. Haren bila dabilen baldintza bat agian ez da inoiz beteko.\n\n[Editatu scripta]({edit}) eta alderatu idazkera entitatearen benetako egoerarekin. `On` eta `on` desberdinak dira.\n\nSpook 👻 Zure laguna.",
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak ikusi ez ditudan egoerak egiaztatzen ditu.\n\n{states}\n\nEgoera hauetako baten zain dagoen abiarazle bat agian ez da inoiz abiaraziko. Haren bila dabilen baldintza bat agian ez da inoiz beteko.\n\n[Editatu scripta]({edit}) eta alderatu idazkera entitatearen benetako egoerarekin. `On` eta `on` desberdinak dira.\n\nSpook Zure laguna.",
             "title": "{script} scriptak ikusi ez ditudan egoerak egiaztatzen ditu"
         },
         "script_unknown_config_entry_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak haientzat aukeratutako integrazioak erabili ezin dituzten ekintzak ditu.\n\n{config_entries}\n\nDesagertu den edo beste integrazio batena den aukera bat aurkitu dut. Hura erabiltzen duen urrats bat ezin da exekutatu.\n\n[Editatu scripta]({edit}) eta aukeratu berriro integrazioa eragindako ekintza bakoitzean.\n\nSpook 👻 Zure laguna.",
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak haientzat aukeratutako integrazioak erabili ezin dituzten ekintzak ditu.\n\n{config_entries}\n\nDesagertu den edo beste integrazio batena den aukera bat aurkitu dut. Hura erabiltzen duen urrats bat ezin da exekutatu.\n\n[Editatu scripta]({edit}) eta aukeratu berriro integrazioa eragindako ekintza bakoitzean.\n\nSpook Zure laguna.",
             "title": "{script} scriptak integrazio bat berriro aukeratzea behar duten ekintzak ditu"
         },
         "script_unknown_icons": {
             "title": "{script} scriptak aurkitu ez ditudan ikonoak erabiltzen ditu",
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak aurkitu ez ditudan ikonoak erabiltzen ditu.\n\n{icons}\n\nIkono hauek leku huts gisa agertzen dira.\n\n[Editatu scripta]({edit}) eta aukeratu ordezkoak ikono-hautatzailean.\n\nSpook 👻 Zure laguna."
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak aurkitu ez ditudan ikonoak erabiltzen ditu.\n\n{icons}\n\nIkono hauek leku huts gisa agertzen dira.\n\n[Editatu scripta]({edit}) eta aukeratu ordezkoak ikono-hautatzailean.\n\nSpook Zure laguna."
         },
         "script_unknown_user_references": {
             "title": "{script} scriptak desagertutako erabiltzaile-kontuak aipatzen ditu",
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak desagertutako erabiltzaile-kontuak aipatzen ditu oraindik.\n\n{users}\n\nErabiltzaile hauetako baten egiaztapen bat ezin da jada inorekin bat etorri.\n\n[Editatu scripta]({edit}) eta aukeratu oraingo erabiltzaileak, edo kendu egiaztapena.\n\nSpook 👻 Zure laguna."
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak desagertutako erabiltzaile-kontuak aipatzen ditu oraindik.\n\n{users}\n\nErabiltzaile hauetako baten egiaztapen bat ezin da jada inorekin bat etorri.\n\n[Editatu scripta]({edit}) eta aukeratu oraingo erabiltzaileak, edo kendu egiaztapena.\n\nSpook Zure laguna."
         },
         "script_never_true_templates": {
             "title": "{script} scriptak inoiz bete ezin diren txantiloiak ditu",
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak inoiz bete ezin diren txantiloiak ditu, zure etxean gertatzen dena gertatzen dela.\n\n{templates}\n\nIdatzita dauden moduagatik, ez dute inoiz `true` ematen. Halako bat duen baldintza bat ez da inoiz betetzen, eta itxaronaldi bat bere denbora-mugarekin bakarrik amaitzen da. `not_to` edo `not_from` batean, itxaronaldia edozein aldaketarekin amaitzen da.\n\nNormalean, txantiloiaren inguruko komatxoak izaten dira arrazoia, falta diren giltzak, edo `on` jartzea baldintza batek `true` behar duen lekuan. Informazio gehiago atalak arrazoi guztiak zerrendatzen ditu.\n\n[Editatu scripta]({edit}) eta egin txantiloi bakoitzak `true` eman dezan bete behar denean. Egoera-abiarazle edo egoera-baldintza batek ez du inoiz txantiloirik errendatzen bere `to`, `from`, `not_to`, `not_from` edo `state` eremuetan: erabili txantiloi-abiarazle edo txantiloi-baldintza bat haren ordez.\n\nSpook 👻 Zure laguna."
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak inoiz bete ezin diren txantiloiak ditu, zure etxean gertatzen dena gertatzen dela.\n\n{templates}\n\nIdatzita dauden moduagatik, ez dute inoiz `true` ematen. Halako bat duen baldintza bat ez da inoiz betetzen, eta itxaronaldi bat bere denbora-mugarekin bakarrik amaitzen da. `not_to` edo `not_from` batean, itxaronaldia edozein aldaketarekin amaitzen da.\n\nNormalean, txantiloiaren inguruko komatxoak izaten dira arrazoia, falta diren giltzak, edo `on` jartzea baldintza batek `true` behar duen lekuan. Informazio gehiago atalak arrazoi guztiak zerrendatzen ditu.\n\n[Editatu scripta]({edit}) eta egin txantiloi bakoitzak `true` eman dezan bete behar denean. Egoera-abiarazle edo egoera-baldintza batek ez du inoiz txantiloirik errendatzen bere `to`, `from`, `not_to`, `not_from` edo `state` eremuetan: erabili txantiloi-abiarazle edo txantiloi-baldintza bat haren ordez.\n\nSpook Zure laguna."
         },
         "lovelace_unknown_icons": {
-            "description": "[{dashboard}]({edit}) aginte-panelak aurkitu ez ditudan ikonoak erabiltzen ditu.\n\n{icons}\n\nIkono hauek leku huts gisa agertzen dira. Home Assistant-ekin datozen Material Design Icons ikonoak egiaztatu ditut ({version} bertsioa).\n\n[Editatu aginte-panela]({edit}) eta aukeratu ordezko ikonoak. Alboko barrako ikonorako, ireki aginte-panelaren ezarpenak.\n\nSpook 👻 Zure laguna.",
+            "description": "[{dashboard}]({edit}) aginte-panelak aurkitu ez ditudan ikonoak erabiltzen ditu.\n\n{icons}\n\nIkono hauek leku huts gisa agertzen dira. Home Assistant-ekin datozen Material Design Icons ikonoak egiaztatu ditut ({version} bertsioa).\n\n[Editatu aginte-panela]({edit}) eta aukeratu ordezko ikonoak. Alboko barrako ikonorako, ireki aginte-panelaren ezarpenak.\n\nSpook Zure laguna.",
             "title": "{dashboard} aginte-panelak aurkitu ez ditudan ikonoak erabiltzen ditu"
         },
         "unknown_icons": {
-            "description": "Zure ezarpenek Home Assistant-ekin datozen Material Design Icons ikonoetan ({version} bertsioa) aurkitu ez ditudan ikonoak erabiltzen dituzte.\n\n{icons}\n\nLeku huts bat agertzen da ikono bakoitzaren ordez.\n\nAukeratu ordezko bat ikonoa ezarri zen lekuan. Entitate, laguntzaile, toki, gune, solairu edo etiketa baten kasuan, ireki haren ezarpenak. Kategoria baten kasuan, ireki erabiltzen duzun zerrenda. YAML pertsonalizazio baten kasuan, editatu `customize:`.\n\nSpook 👻 Zure laguna.",
+            "description": "Zure ezarpenek Home Assistant-ekin datozen Material Design Icons ikonoetan ({version} bertsioa) aurkitu ez ditudan ikonoak erabiltzen dituzte.\n\n{icons}\n\nLeku huts bat agertzen da ikono bakoitzaren ordez.\n\nAukeratu ordezko bat ikonoa ezarri zen lekuan. Entitate, laguntzaile, toki, gune, solairu edo etiketa baten kasuan, ireki haren ezarpenak. Kategoria baten kasuan, ireki erabiltzen duzun zerrenda. YAML pertsonalizazio baten kasuan, editatu `customize:`.\n\nSpook Zure laguna.",
             "title": "Zure ezarpenek agertuko ez diren ikonoak erabiltzen dituzte"
         },
         "lovelace_unknown_user_references": {
-            "description": "[{dashboard}]({edit}) aginte-panelak desagertutako erabiltzaile-kontuak aipatzen ditu oraindik.\n\n{users}\n\nErabiltzaile hauek bakarrik ikus zezaketen guztia denontzat ezkutatuta dago. Haientzako berrespen-salbuespen bat ez da jada aplikatzen.\n\n[Editatu aginte-panela]({edit}) eta eguneratu erabiltzaileak eragindako ezarpenetan, edo kendu jada behar ez dituzun ezarpenak.\n\nSpook 👻 Zure laguna.",
+            "description": "[{dashboard}]({edit}) aginte-panelak desagertutako erabiltzaile-kontuak aipatzen ditu oraindik.\n\n{users}\n\nErabiltzaile hauek bakarrik ikus zezaketen guztia denontzat ezkutatuta dago. Haientzako berrespen-salbuespen bat ez da jada aplikatzen.\n\n[Editatu aginte-panela]({edit}) eta eguneratu erabiltzaileak eragindako ezarpenetan, edo kendu jada behar ez dituzun ezarpenak.\n\nSpook Zure laguna.",
             "title": "{dashboard} aginte-panelak desagertutako erabiltzaile-kontuak aipatzen ditu"
         },
         "lovelace_unknown_attribute_references": {
-            "description": "[{dashboard}]({edit}) aginte-panelak aurkitu ez ditudan atributuak irakurtzen ditu.\n\n{attributes}\n\nTxartelek ez dute baliorik jasotzen atributu hauetatik. Balio horiek behar dituzten ikusgaitasun-egiaztapenak ezin dira haiekin bat etorri.\n\n[Editatu aginte-panela]({edit}) eta erabili entitateak eskaintzen duen atributu bat.\n\nSpook 👻 Zure laguna.",
+            "description": "[{dashboard}]({edit}) aginte-panelak aurkitu ez ditudan atributuak irakurtzen ditu.\n\n{attributes}\n\nTxartelek ez dute baliorik jasotzen atributu hauetatik. Balio horiek behar dituzten ikusgaitasun-egiaztapenak ezin dira haiekin bat etorri.\n\n[Editatu aginte-panela]({edit}) eta erabili entitateak eskaintzen duen atributu bat.\n\nSpook Zure laguna.",
             "title": "{dashboard} aginte-panelak aurkitu ez ditudan atributuak irakurtzen ditu"
         },
         "lovelace_unknown_state_references": {
-            "description": "[{dashboard}]({edit}) aginte-panelak ikusi ez ditudan egoerak egiaztatzen ditu.\n\n{states}\n\nEgoera hauetako baten bila dabilen ikusgaitasun-baldintza bat agian ez da inoiz bat etorriko. Egoera horretarako aukeratutako irudi bat agian ez da inoiz agertuko.\n\n[Editatu aginte-panela]({edit}) eta alderatu idazkera entitatearen benetako egoerarekin. `On` eta `on` desberdinak dira.\n\nSpook 👻 Zure laguna.",
+            "description": "[{dashboard}]({edit}) aginte-panelak ikusi ez ditudan egoerak egiaztatzen ditu.\n\n{states}\n\nEgoera hauetako baten bila dabilen ikusgaitasun-baldintza bat agian ez da inoiz bat etorriko. Egoera horretarako aukeratutako irudi bat agian ez da inoiz agertuko.\n\n[Editatu aginte-panela]({edit}) eta alderatu idazkera entitatearen benetako egoerarekin. `On` eta `on` desberdinak dira.\n\nSpook Zure laguna.",
             "title": "{dashboard} aginte-panelak ikusi ez ditudan egoerak egiaztatzen ditu"
         },
         "lovelace_unknown_view_references": {
-            "description": "[{dashboard}]({edit}) aginte-panelak aurkitu ez ditudan aginte-panelen ikuspegietarako estekak ditu.\n\n{paths}\n\nEsteka hauek helburuko aginte-panelaren lehen ikuspegia irekitzen dute horren ordez.\n\n[Editatu aginte-panela]({edit}) eta zuzendu esteka bakoitza ireki dezan nahi duzun ikuspegira.\n\nSpook 👻 Zure laguna.",
+            "description": "[{dashboard}]({edit}) aginte-panelak aurkitu ez ditudan aginte-panelen ikuspegietarako estekak ditu.\n\n{paths}\n\nEsteka hauek helburuko aginte-panelaren lehen ikuspegia irekitzen dute horren ordez.\n\n[Editatu aginte-panela]({edit}) eta zuzendu esteka bakoitza ireki dezan nahi duzun ikuspegira.\n\nSpook Zure laguna.",
             "title": "{dashboard} aginte-panelak desagertutako ikuspegietarako estekak ditu"
         },
         "lovelace_unknown_theme_references": {
-            "description": "[{dashboard}]({edit}) aginte-panelak aurkitu ez ditudan gaiak eskatzen ditu.\n\n{themes}\n\nGai hauek erabiltzen dituzten txartelek, atalek eta ikuspegiek itxura lehenetsia hartzen dute.\n\n[Editatu aginte-panela]({edit}) eta aukeratu beste gai bat, edo gehitu berriro falta den gaia.\n\nSpook 👻 Zure laguna.",
+            "description": "[{dashboard}]({edit}) aginte-panelak aurkitu ez ditudan gaiak eskatzen ditu.\n\n{themes}\n\nGai hauek erabiltzen dituzten txartelek, atalek eta ikuspegiek itxura lehenetsia hartzen dute.\n\n[Editatu aginte-panela]({edit}) eta aukeratu beste gai bat, edo gehitu berriro falta den gaia.\n\nSpook Zure laguna.",
             "title": "{dashboard} aginte-panelak desagertutako gaiak erabiltzen ditu"
         },
         "template_unknown_attribute_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) laguntzaileak aurkitu ez ditudan atributuak irakurtzen ditu.\n\n{attributes}\n\nTxantiloiak ez du baliorik jasotzen atributu hauetako bat irakurtzen duenean.\n\n[Editatu txantiloi-laguntzailea]({edit}) eta erabili entitateek eskaintzen dituzten atributuak.\n\nSpook 👻 Zure laguna.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) laguntzaileak aurkitu ez ditudan atributuak irakurtzen ditu.\n\n{attributes}\n\nTxantiloiak ez du baliorik jasotzen atributu hauetako bat irakurtzen duenean.\n\n[Editatu txantiloi-laguntzailea]({edit}) eta erabili entitateek eskaintzen dituzten atributuak.\n\nSpook Zure laguna.",
             "title": "{helper} laguntzaileak aurkitu ez ditudan atributuak irakurtzen ditu"
         },
         "automation_unknown_trigger_id_references": {
             "title": "{automation} automatizazioak inoiz bidaltzen ez dituen abiarazle-IDak egiaztatzen ditu",
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak bere abiarazleetako batean ere aurkitu ez ditudan IDak egiaztatzen ditu.\n\n{trigger_ids}\n\nHaren abiarazleetako batek ere ez ditu ID hauek, beraz haietako baten zain dagoen baldintza bat ezin da bat etorri.\n\n[Editatu automatizazioa]({edit}) eta erabili lehendik dagoen abiarazle baten IDa, edo eman dagokion IDa nahi zenuen abiarazleari.\n\nSpook 👻 Zure laguna."
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak bere abiarazleetako batean ere aurkitu ez ditudan IDak egiaztatzen ditu.\n\n{trigger_ids}\n\nHaren abiarazleetako batek ere ez ditu ID hauek, beraz haietako baten zain dagoen baldintza bat ezin da bat etorri.\n\n[Editatu automatizazioa]({edit}) eta erabili lehendik dagoen abiarazle baten IDa, edo eman dagokion IDa nahi zenuen abiarazleari.\n\nSpook Zure laguna."
         },
         "template_unknown_attribute_references_yaml": {
-            "description": "{name} (`{entity_id}`) entitateak aurkitu ez ditudan atributuak irakurtzen ditu.\n\n{attributes}\n\nTxantiloiak ez du baliorik jasotzen atributu hauetako bat irakurtzen duenean.\n\nZure YAML konfigurazioko `template:` atalean, erabili entitateek eskaintzen dituzten atributuak. Ondoren, birkargatu zure txantiloi-entitateak.\n\nSpook 👻 Zure laguna.",
+            "description": "{name} (`{entity_id}`) entitateak aurkitu ez ditudan atributuak irakurtzen ditu.\n\n{attributes}\n\nTxantiloiak ez du baliorik jasotzen atributu hauetako bat irakurtzen duenean.\n\nZure YAML konfigurazioko `template:` atalean, erabili entitateek eskaintzen dituzten atributuak. Ondoren, birkargatu zure txantiloi-entitateak.\n\nSpook Zure laguna.",
             "title": "{name} entitateak aurkitu ez ditudan atributuak irakurtzen ditu"
         },
         "template_unknown_entity_references_yaml": {
-            "description": "{name} (`{entity_id}`) entitateak zure etxean aurkitu ez ditudan entitate-izenak erabiltzen ditu oraindik.\n\n{entities}\n\nTxantiloiak ezin du uneko baliorik irakurri entitate hauetatik.\n\nZure YAML konfigurazioko `template:` atalean, erabili oraingo entitate IDak, edo kendu zaharrak. Ondoren, birkargatu zure txantiloi-entitateak.\n\nSpook 👻 Zure laguna.",
+            "description": "{name} (`{entity_id}`) entitateak zure etxean aurkitu ez ditudan entitate-izenak erabiltzen ditu oraindik.\n\n{entities}\n\nTxantiloiak ezin du uneko baliorik irakurri entitate hauetatik.\n\nZure YAML konfigurazioko `template:` atalean, erabili oraingo entitate IDak, edo kendu zaharrak. Ondoren, birkargatu zure txantiloi-entitateak.\n\nSpook Zure laguna.",
             "title": "{name} entitateak desagertutako gauzak erabiltzen ditu"
         },
         "template_unknown_service_references_yaml": {
-            "description": "{name} (`{entity_id}`) entitateak Home Assistant-en aurkitu ez ditudan ekintzei deitzen die.\n\n{services}\n\nTxantiloiak ezin ditu ekintza hauek exekutatu.\n\nZure YAML konfigurazioko `template:` atalean, aukeratu ordezko ekintzak, edo berrezarri haiek ematen zituen integrazioa. Ondoren, birkargatu zure txantiloi-entitateak.\n\nSpook 👻 Zure laguna.",
+            "description": "{name} (`{entity_id}`) entitateak Home Assistant-en aurkitu ez ditudan ekintzei deitzen die.\n\n{services}\n\nTxantiloiak ezin ditu ekintza hauek exekutatu.\n\nZure YAML konfigurazioko `template:` atalean, aukeratu ordezko ekintzak, edo berrezarri haiek ematen zituen integrazioa. Ondoren, birkargatu zure txantiloi-entitateak.\n\nSpook Zure laguna.",
             "title": "{name} entitateak desagertutako ekintzei deitzen die"
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak txantiloiek erabili ezin dituzten leku batean erabiltzen ditu txantiloi-funtzioak.\n\n{limited_functions}\n\nTxantiloi batzuk zure etxeko ezer kontsultatu ezin den leku batean kalkulatzen dira: `trigger_variables`, abiarazle baten zati batzuk (adibidez, denbora-abiarazle baten `at`), txantiloi bidezko `enabled` bat, eta `wait_for_trigger` baten abiarazleak. Horietan, funtzio hauek huts egiten dute beti. `trigger_variables` barruan, automatizazioa ez da inoiz exekutatzen. Abiarazle batean, abiarazle hori ez da inoiz abiarazten.\n\n[Editatu automatizazioa]({edit}). `trigger_variables` eta abiarazleetarako, erabili balio finko bat, edo jarri abiarazlea aldatzen den horretan. Baldintza baten `enabled` eremurako, jarri txantiloi-baldintza bat haren ondoan. `wait_for_trigger` baterako, kalkulatu balioa aurreko `variables` urrats batean.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak txantiloiek erabili ezin dituzten leku batean erabiltzen ditu txantiloi-funtzioak.\n\n{limited_functions}\n\nTxantiloi batzuk zure etxeko ezer kontsultatu ezin den leku batean kalkulatzen dira: `trigger_variables`, abiarazle baten zati batzuk (adibidez, denbora-abiarazle baten `at`), txantiloi bidezko `enabled` bat, eta `wait_for_trigger` baten abiarazleak. Horietan, funtzio hauek huts egiten dute beti. `trigger_variables` barruan, automatizazioa ez da inoiz exekutatzen. Abiarazle batean, abiarazle hori ez da inoiz abiarazten.\n\n[Editatu automatizazioa]({edit}). `trigger_variables` eta abiarazleetarako, erabili balio finko bat, edo jarri abiarazlea aldatzen den horretan. Baldintza baten `enabled` eremurako, jarri txantiloi-baldintza bat haren ondoan. `wait_for_trigger` baterako, kalkulatu balioa aurreko `variables` urrats batean.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioak funtzionatu ezin duten lekuan erabiltzen ditu txantiloi-funtzioak"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak gertaera-abiarazleak ditu Home Assistant-ek integrazio bakoitzeko gailu batean zatitu duen gailu baten zain.\n\n{split_device_event_triggers}\n\nHome Assistant 2026.8 bertsiotik, zati bakoitzak bere IDa du, eta gertaerak ID berriarekin datoz. Abiarazle hauek ez dira inoiz abiarazten.\n\n[Editatu automatizazioa]({edit}) eta, abiarazle bakoitzaren gertaera-datuetan, ordeztu `device_id` zaharra goian zerrendatutako berriarekin. Egin gauza bera ekintzetako `wait_for_trigger` guztiekin.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak gertaera-abiarazleak ditu Home Assistant-ek integrazio bakoitzeko gailu batean zatitu duen gailu baten zain.\n\n{split_device_event_triggers}\n\nHome Assistant 2026.8 bertsiotik, zati bakoitzak bere IDa du, eta gertaerak ID berriarekin datoz. Abiarazle hauek ez dira inoiz abiarazten.\n\n[Editatu automatizazioa]({edit}) eta, abiarazle bakoitzaren gertaera-datuetan, ordeztu `device_id` zaharra goian zerrendatutako berriarekin. Egin gauza bera ekintzetako `wait_for_trigger` guztiekin.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioa zatitutako gailuen gertaeren zain dago"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak Home Assistant-ek integrazio bakoitzeko gailu batean zatitu dituen gailuak erabiltzen ditu.\n\n{split_devices}\n\nHome Assistant 2026.8 bertsiotik, integrazio bat baino gehiagorena zen gailu bat integrazio bakoitzeko gailu bat da, bakoitza bere IDarekin. Oraingoz, ID zaharra gailu berrietara iristen da oraindik, beraz honek funtzionatzen jarraituko du Home Assistant 2027.8 arte.\n\n[Editatu automatizazioa]({edit}) eta aukeratu gailua berriro: editoreak haren lekua hartu duena eskaintzen du.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak Home Assistant-ek integrazio bakoitzeko gailu batean zatitu dituen gailuak erabiltzen ditu.\n\n{split_devices}\n\nHome Assistant 2026.8 bertsiotik, integrazio bat baino gehiagorena zen gailu bat integrazio bakoitzeko gailu bat da, bakoitza bere IDarekin. Oraingoz, ID zaharra gailu berrietara iristen da oraindik, beraz honek funtzionatzen jarraituko du Home Assistant 2027.8 arte.\n\n[Editatu automatizazioa]({edit}) eta aukeratu gailua berriro: editoreak haren lekua hartu duena eskaintzen du.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioak zatitutako gailuak erabiltzen ditu"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak egoera bat zenbaki batekin, edo `true` edo `false` balioekin, alderatzen duten txantiloiak ditu.\n\n{states_compared}\n\nEgoera bat beti testua da, zenbaki baten itxura duenean ere. Beraz, egiaztapenak beti emaitza bera ematen du, eta hura duen abiarazleak, baldintzak edo urratsak ez du inoiz egiten dirudiena.\n\n[Editatu automatizazioa]({edit}) eta alderatu testuarekin, adibidez `is_state('switch.kitchen', 'on')`, edo bihurtu egoera zenbaki lehenik: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak egoera bat zenbaki batekin, edo `true` edo `false` balioekin, alderatzen duten txantiloiak ditu.\n\n{states_compared}\n\nEgoera bat beti testua da, zenbaki baten itxura duenean ere. Beraz, egiaztapenak beti emaitza bera ematen du, eta hura duen abiarazleak, baldintzak edo urratsak ez du inoiz egiten dirudiena.\n\n[Editatu automatizazioa]({edit}) eta alderatu testuarekin, adibidez `is_state('switch.kitchen', 'on')`, edo bihurtu egoera zenbaki lehenik: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioak egoerak zenbakiekin alderatzen ditu"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak egoera batekin, dagoen bezala, kalkuluak egiten dituzten txantiloiak ditu.\n\n{states_as_numbers}\n\nEgoera bat beti testua da, zenbaki baten itxura duenean ere. Txantiloia bertan gelditzen da, beraz hura duen abiarazleak, baldintzak edo urratsak huts egiten du beti.\n\n[Editatu automatizazioa]({edit}) eta bihurtu egoera zenbaki lehenik, zenbakia ez denerako balio lehenetsi batekin: `states('sensor.temperature') | float(0) > 20`, edo `| int(0)` zenbaki osoetarako.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak egoera batekin, dagoen bezala, kalkuluak egiten dituzten txantiloiak ditu.\n\n{states_as_numbers}\n\nEgoera bat beti testua da, zenbaki baten itxura duenean ere. Txantiloia bertan gelditzen da, beraz hura duen abiarazleak, baldintzak edo urratsak huts egiten du beti.\n\n[Editatu automatizazioa]({edit}) eta bihurtu egoera zenbaki lehenik, zenbakia ez denerako balio lehenetsi batekin: `states('sensor.temperature') | float(0) > 20`, edo `| int(0)` zenbaki osoetarako.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioak egoerak zenbaki gisa erabiltzen ditu"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak Home Assistant-ek ez dituen funtzioei deitzen dieten txantiloiak ditu.\n\n{functions}\n\nTxantiloi bat gelditu egiten da hauetako batera iristean, beraz hura duen abiarazleak, baldintzak edo urratsak huts egiten du beti.\n\nNormalean idazketa-akats bat izaten da, adibidez `state()` jartzea `states()` behar zen lekuan, edo jada instalatuta ez dagoen integrazio baten funtzio bat.\n\n[Editatu automatizazioa]({edit}) eta erabili Home Assistant-ek duen funtzio bat, edo instalatu berriro hura gehitzen duen integrazioa.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak Home Assistant-ek ez dituen funtzioei deitzen dieten txantiloiak ditu.\n\n{functions}\n\nTxantiloi bat gelditu egiten da hauetako batera iristean, beraz hura duen abiarazleak, baldintzak edo urratsak huts egiten du beti.\n\nNormalean idazketa-akats bat izaten da, adibidez `state()` jartzea `states()` behar zen lekuan, edo jada instalatuta ez dagoen integrazio baten funtzio bat.\n\n[Editatu automatizazioa]({edit}) eta erabili Home Assistant-ek duen funtzio bat, edo instalatu berriro hura gehitzen duen integrazioa.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioak Home Assistant-ek ez dituen txantiloi-funtzioei deitzen die"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak ezerk baliorik ematen ez dien izenak irakurtzen dituzten txantiloiak ditu.\n\n{variables}\n\nHalako izen bat hutsik geratzen da, beraz harekin egindako alderaketa bat beti berdin amaitzen da. Maila bat sakonago irakurriz gero, adibidez `sensor.temperature`, txantiloia gelditu egiten da.\n\nNormalean komatxorik gabeko testua izaten da, adibidez `off` jartzea `'off'` behar zen lekuan, edo automatizazioak inoiz ezartzen ez duen aldagai bat.\n\n[Editatu automatizazioa]({edit}) eta jarri komatxoak testuaren inguruan, edo eman balio bat aldagaiari `variables` atalean.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak ezerk baliorik ematen ez dien izenak irakurtzen dituzten txantiloiak ditu.\n\n{variables}\n\nHalako izen bat hutsik geratzen da, beraz harekin egindako alderaketa bat beti berdin amaitzen da. Maila bat sakonago irakurriz gero, adibidez `sensor.temperature`, txantiloia gelditu egiten da.\n\nNormalean komatxorik gabeko testua izaten da, adibidez `off` jartzea `'off'` behar zen lekuan, edo automatizazioak inoiz ezartzen ez duen aldagai bat.\n\n[Editatu automatizazioa]({edit}) eta jarri komatxoak testuaren inguruan, edo eman balio bat aldagaiari `variables` atalean.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioak inoiz baliorik jasotzen ez duten txantiloi-aldagaiak irakurtzen ditu"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak beste entitate mota batekin bakarrik funtzionatzen duten ekintzei ematen dizkie entitateak.\n\n{targets}\n\n`input_number.set_value` bezalako ekintza batek `input_number` entitateekin bakarrik funtzionatzen du. `number` entitate bat emanez gero, ez du ezer egiten, eta automatizazioak funtzionatu balu bezala jarraitzen du.\n\n[Editatu automatizazioa]({edit}) eta erabili entitatearen motari dagokion ekintza, adibidez `number.set_value` `number` entitate baterako, edo aukeratu ekintzari zegokion entitatea.\n\nSpook 👻 Zure laguna.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) automatizazioak beste entitate mota batekin bakarrik funtzionatzen duten ekintzei ematen dizkie entitateak.\n\n{targets}\n\n`input_number.set_value` bezalako ekintza batek `input_number` entitateekin bakarrik funtzionatzen du. `number` entitate bat emanez gero, ez du ezer egiten, eta automatizazioak funtzionatu balu bezala jarraitzen du.\n\n[Editatu automatizazioa]({edit}) eta erabili entitatearen motari dagokion ekintza, adibidez `number.set_value` `number` entitate baterako, edo aukeratu ekintzari zegokion entitatea.\n\nSpook Zure laguna.",
             "title": "{automation} automatizazioak entitate mota okerra ematen die ekintzei"
         },
         "energy_unknown_solar_forecasts": {
@@ -2396,7 +2396,7 @@
                 "step": {
                     "init": {
                         "title": "Zure energia-panelak desagertutako eguzki-iragarpenak erabiltzen ditu",
-                        "description": "Zure eguzki-panelek desagertutako integrazioetatik hartzen dute iragarpena.\n\n{config_entries}\n\nEnergia-panelak ez du haientzako iragarpenik erakusten. Energia-ezarpenek existitzen diren iragarpenak bakarrik zerrendatzen dituzte, beraz han ez dago zer desmarkatu.\n\nIntegrazioa berriro gehitu duzu? Aukeratu [Energia-ezarpenetan](/config/energy), zure eguzki-panelen barruan. Edo nik aterako ditut zaharrak zure partez. Zure eguzki-panelak eta haien historia geratu egiten dira.\n\nSpook 👻 Zure laguna.",
+                        "description": "Zure eguzki-panelek desagertutako integrazioetatik hartzen dute iragarpena.\n\n{config_entries}\n\nEnergia-panelak ez du haientzako iragarpenik erakusten. Energia-ezarpenek existitzen diren iragarpenak bakarrik zerrendatzen dituzte, beraz han ez dago zer desmarkatu.\n\nIntegrazioa berriro gehitu duzu? Aukeratu [Energia-ezarpenetan](/config/energy), zure eguzki-panelen barruan. Edo nik aterako ditut zaharrak zure partez. Zure eguzki-panelak eta haien historia geratu egiten dira.\n\nSpook Zure laguna.",
                         "menu_options": {
                             "remove": "Atera hauek energia-konfiguraziotik",
                             "manage": "Utzi nik neuk egiten",
@@ -2413,47 +2413,47 @@
         },
         "lovelace_public_www_files": {
             "title": "Edonork deskarga ditzake {folder} karpetako fitxategiak",
-            "description": "`{folder}` karpetak aginte-panelen kodea ez diren fitxategiak ditu, eta ez dut haietarako estekarik aurkitu. Fitxategiak: {count}\n\n{files}\n\nHome Assistant-ek `www` karpeta `/local/` helbidean zerbitzatzen du, saioa hasi beharrik gabe. Zure Home Assistant-era iritsi daitekeen eta fitxategi-izen bat dakien edo asmatzen duen edonork deskarga dezake. Normalean, integrazio batek aginte-panel baterako fitxategiak gordetzen ditu hemen, adibidez kameren argazkiak.\n\nJakin ezazu zein integraziok idazten duen hemen, eta bere fitxategiak beste nonbait gorde ditzakeen. Begiratu ez dudan nonbait erabiltzen dira, edo ez dago arazorik publikoak izateko? Baztertu konponketa hau, eta karpeta hau bakean utziko dut. Informazio gehiago atalak esaten du non begiratu dudan.\n\nSpook 👻 Zure laguna."
+            "description": "`{folder}` karpetak aginte-panelen kodea ez diren fitxategiak ditu, eta ez dut haietarako estekarik aurkitu. Fitxategiak: {count}\n\n{files}\n\nHome Assistant-ek `www` karpeta `/local/` helbidean zerbitzatzen du, saioa hasi beharrik gabe. Zure Home Assistant-era iritsi daitekeen eta fitxategi-izen bat dakien edo asmatzen duen edonork deskarga dezake. Normalean, integrazio batek aginte-panel baterako fitxategiak gordetzen ditu hemen, adibidez kameren argazkiak.\n\nJakin ezazu zein integraziok idazten duen hemen, eta bere fitxategiak beste nonbait gorde ditzakeen. Begiratu ez dudan nonbait erabiltzen dira, edo ez dago arazorik publikoak izateko? Baztertu konponketa hau, eta karpeta hau bakean utziko dut. Informazio gehiago atalak esaten du non begiratu dudan.\n\nSpook Zure laguna."
         },
         "lovelace_unknown_device_references": {
-            "description": "[{dashboard}]({edit}) aginte-panelak zure etxean aurkitu ez ditudan gailuak erabiltzen ditu.\n\n{devices}\n\nHauen gaineko ekintza batek ez du ezer egiten, eta txartel batek ez du haien ezer erakusten.\n\n[Editatu aginte-panela]({edit}) eta aukeratu haien lekua hartu duen gailua, edo atera itzazu.\n\nSpook 👻 Zure laguna.",
+            "description": "[{dashboard}]({edit}) aginte-panelak zure etxean aurkitu ez ditudan gailuak erabiltzen ditu.\n\n{devices}\n\nHauen gaineko ekintza batek ez du ezer egiten, eta txartel batek ez du haien ezer erakusten.\n\n[Editatu aginte-panela]({edit}) eta aukeratu haien lekua hartu duen gailua, edo atera itzazu.\n\nSpook Zure laguna.",
             "title": "{dashboard} aginte-panelak desagertutako gailuak erabiltzen ditu"
         },
         "lovelace_unknown_floor_references": {
-            "description": "[{dashboard}]({edit}) aginte-panelak zure etxean aurkitu ez ditudan solairuak erabiltzen ditu.\n\n{floors}\n\nHauen gaineko ekintza batek ez du ezer egiten, eta txartel batek ez du haien ezer erakusten.\n\n[Editatu aginte-panela]({edit}) eta aukeratu nahi zenituen solairuak, edo atera itzazu.\n\nSpook 👻 Zure laguna.",
+            "description": "[{dashboard}]({edit}) aginte-panelak zure etxean aurkitu ez ditudan solairuak erabiltzen ditu.\n\n{floors}\n\nHauen gaineko ekintza batek ez du ezer egiten, eta txartel batek ez du haien ezer erakusten.\n\n[Editatu aginte-panela]({edit}) eta aukeratu nahi zenituen solairuak, edo atera itzazu.\n\nSpook Zure laguna.",
             "title": "{dashboard} aginte-panelak desagertutako solairuak erabiltzen ditu"
         },
         "lovelace_unknown_label_references": {
-            "description": "[{dashboard}]({edit}) aginte-panelak zure etxean aurkitu ez ditudan etiketak erabiltzen ditu.\n\n{labels}\n\nHauen gaineko ekintza batek ez du ezer egiten, eta txartel batek ez du haien ezer erakusten.\n\n[Editatu aginte-panela]({edit}) eta aukeratu nahi zenituen etiketak, edo atera itzazu.\n\nSpook 👻 Zure laguna.",
+            "description": "[{dashboard}]({edit}) aginte-panelak zure etxean aurkitu ez ditudan etiketak erabiltzen ditu.\n\n{labels}\n\nHauen gaineko ekintza batek ez du ezer egiten, eta txartel batek ez du haien ezer erakusten.\n\n[Editatu aginte-panela]({edit}) eta aukeratu nahi zenituen etiketak, edo atera itzazu.\n\nSpook Zure laguna.",
             "title": "{dashboard} aginte-panelak desagertutako etiketak erabiltzen ditu"
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak txantiloiek erabili ezin dituzten leku batean erabiltzen ditu txantiloi-funtzioak.\n\n{limited_functions}\n\nBaldintza baten txantiloi bidezko `enabled`, eta `wait_for_trigger` baten abiarazleak, zure etxeko ezer kontsultatu ahal izan aurretik kalkulatzen dira. Horietan, funtzio hauek huts egiten dute beti: baldintzaren urratsak huts egiten du, edo abiarazlea ez da inoiz konfiguratzen.\n\n[Editatu scripta]({edit}). Baldintza baten `enabled` eremurako, jarri txantiloi-baldintza bat haren ondoan horren ordez. `wait_for_trigger` baterako, kalkulatu balioa aurreko `variables` urrats batean.\n\nSpook 👻 Zure laguna.",
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak txantiloiek erabili ezin dituzten leku batean erabiltzen ditu txantiloi-funtzioak.\n\n{limited_functions}\n\nBaldintza baten txantiloi bidezko `enabled`, eta `wait_for_trigger` baten abiarazleak, zure etxeko ezer kontsultatu ahal izan aurretik kalkulatzen dira. Horietan, funtzio hauek huts egiten dute beti: baldintzaren urratsak huts egiten du, edo abiarazlea ez da inoiz konfiguratzen.\n\n[Editatu scripta]({edit}). Baldintza baten `enabled` eremurako, jarri txantiloi-baldintza bat haren ondoan horren ordez. `wait_for_trigger` baterako, kalkulatu balioa aurreko `variables` urrats batean.\n\nSpook Zure laguna.",
             "title": "{script} scriptak funtzionatu ezin duten lekuan erabiltzen ditu txantiloi-funtzioak"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak Home Assistant-ek integrazio bakoitzeko gailu batean zatitu dituen gailuak erabiltzen ditu.\n\n{split_devices}\n\nHome Assistant 2026.8 bertsiotik, integrazio bat baino gehiagorena zen gailu bat integrazio bakoitzeko gailu bat da, bakoitza bere IDarekin. Oraingoz, ID zaharra gailu berrietara iristen da oraindik, beraz honek funtzionatzen jarraituko du Home Assistant 2027.8 arte.\n\n[Editatu scripta]({edit}) eta aukeratu gailua berriro: editoreak haren lekua hartu duena eskaintzen du.\n\nSpook 👻 Zure laguna.",
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak Home Assistant-ek integrazio bakoitzeko gailu batean zatitu dituen gailuak erabiltzen ditu.\n\n{split_devices}\n\nHome Assistant 2026.8 bertsiotik, integrazio bat baino gehiagorena zen gailu bat integrazio bakoitzeko gailu bat da, bakoitza bere IDarekin. Oraingoz, ID zaharra gailu berrietara iristen da oraindik, beraz honek funtzionatzen jarraituko du Home Assistant 2027.8 arte.\n\n[Editatu scripta]({edit}) eta aukeratu gailua berriro: editoreak haren lekua hartu duena eskaintzen du.\n\nSpook Zure laguna.",
             "title": "{script} scriptak zatitutako gailuak erabiltzen ditu"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak egoera bat zenbaki batekin, edo `true` edo `false` balioekin, alderatzen duten txantiloiak ditu.\n\n{states_compared}\n\nEgoera bat beti testua da, zenbaki baten itxura duenean ere. Beraz, egiaztapenak beti emaitza bera ematen du, eta hura duen urratsak ez du inoiz egiten dirudiena.\n\n[Editatu scripta]({edit}) eta alderatu testuarekin, adibidez `is_state('switch.kitchen', 'on')`, edo bihurtu egoera zenbaki lehenik: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Zure laguna.",
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak egoera bat zenbaki batekin, edo `true` edo `false` balioekin, alderatzen duten txantiloiak ditu.\n\n{states_compared}\n\nEgoera bat beti testua da, zenbaki baten itxura duenean ere. Beraz, egiaztapenak beti emaitza bera ematen du, eta hura duen urratsak ez du inoiz egiten dirudiena.\n\n[Editatu scripta]({edit}) eta alderatu testuarekin, adibidez `is_state('switch.kitchen', 'on')`, edo bihurtu egoera zenbaki lehenik: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Zure laguna.",
             "title": "{script} scriptak egoerak zenbakiekin alderatzen ditu"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak egoera batekin, dagoen bezala, kalkuluak egiten dituzten txantiloiak ditu.\n\n{states_as_numbers}\n\nEgoera bat beti testua da, zenbaki baten itxura duenean ere. Txantiloia bertan gelditzen da, beraz hura duen urratsak huts egiten du beti.\n\n[Editatu scripta]({edit}) eta bihurtu egoera zenbaki lehenik, zenbakia ez denerako balio lehenetsi batekin: `states('sensor.temperature') | float(0) > 20`, edo `| int(0)` zenbaki osoetarako.\n\nSpook 👻 Zure laguna.",
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak egoera batekin, dagoen bezala, kalkuluak egiten dituzten txantiloiak ditu.\n\n{states_as_numbers}\n\nEgoera bat beti testua da, zenbaki baten itxura duenean ere. Txantiloia bertan gelditzen da, beraz hura duen urratsak huts egiten du beti.\n\n[Editatu scripta]({edit}) eta bihurtu egoera zenbaki lehenik, zenbakia ez denerako balio lehenetsi batekin: `states('sensor.temperature') | float(0) > 20`, edo `| int(0)` zenbaki osoetarako.\n\nSpook Zure laguna.",
             "title": "{script} scriptak egoerak zenbaki gisa erabiltzen ditu"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak Home Assistant-ek ez dituen funtzioei deitzen dieten txantiloiak ditu.\n\n{functions}\n\nTxantiloi bat gelditu egiten da hauetako batera iristean, beraz hura duen urratsak huts egiten du beti.\n\nNormalean idazketa-akats bat izaten da, adibidez `state()` jartzea `states()` behar zen lekuan, edo jada instalatuta ez dagoen integrazio baten funtzio bat.\n\n[Editatu scripta]({edit}) eta erabili Home Assistant-ek duen funtzio bat, edo instalatu berriro hura gehitzen duen integrazioa.\n\nSpook 👻 Zure laguna.",
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak Home Assistant-ek ez dituen funtzioei deitzen dieten txantiloiak ditu.\n\n{functions}\n\nTxantiloi bat gelditu egiten da hauetako batera iristean, beraz hura duen urratsak huts egiten du beti.\n\nNormalean idazketa-akats bat izaten da, adibidez `state()` jartzea `states()` behar zen lekuan, edo jada instalatuta ez dagoen integrazio baten funtzio bat.\n\n[Editatu scripta]({edit}) eta erabili Home Assistant-ek duen funtzio bat, edo instalatu berriro hura gehitzen duen integrazioa.\n\nSpook Zure laguna.",
             "title": "{script} scriptak Home Assistant-ek ez dituen txantiloi-funtzioei deitzen die"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) scriptak beste entitate mota batekin bakarrik funtzionatzen duten ekintzei ematen dizkie entitateak.\n\n{targets}\n\n`input_number.set_value` bezalako ekintza batek `input_number` entitateekin bakarrik funtzionatzen du. `number` entitate bat emanez gero, ez du ezer egiten, eta scriptak funtzionatu balu bezala jarraitzen du.\n\n[Editatu scripta]({edit}) eta erabili entitatearen motari dagokion ekintza, adibidez `number.set_value` `number` entitate baterako, edo aukeratu ekintzari zegokion entitatea.\n\nSpook 👻 Zure laguna.",
+            "description": "[{script}]({edit}) (`{entity_id}`) scriptak beste entitate mota batekin bakarrik funtzionatzen duten ekintzei ematen dizkie entitateak.\n\n{targets}\n\n`input_number.set_value` bezalako ekintza batek `input_number` entitateekin bakarrik funtzionatzen du. `number` entitate bat emanez gero, ez du ezer egiten, eta scriptak funtzionatu balu bezala jarraitzen du.\n\n[Editatu scripta]({edit}) eta erabili entitatearen motari dagokion ekintza, adibidez `number.set_value` `number` entitate baterako, edo aukeratu ekintzari zegokion entitatea.\n\nSpook Zure laguna.",
             "title": "{script} scriptak entitate mota okerra ematen die ekintzei"
         },
         "spook_tools_not_selected": {
             "title": "{name} integrazioak Spooken tresnarik gabeko laguntzaileak ditu",
-            "description": "{name} integrazioan, hauek **Home Assistant** APIa dute hautatuta, eta ez **Spook** APIa.\n\n{assistants}\n\nNire tresnak **Home Assistant** APIarekin batera etortzen ziren lehen. Orain API propio bat dira, **Spook**, eta laguntzaile batek hura hautatuta dagoenean bakarrik jasotzen ditu.\n\n[Ireki {name}]({edit}) eta hautatu **Spook** APIa bakoitzaren ezarpenetan, **Home Assistant** aukeraren ondoan. Ez zaizkizu nire tresnak han interesatzen? Baztertu konponketa hau.\n\nSpook 👻 Zure laguna."
+            "description": "{name} integrazioan, hauek **Home Assistant** APIa dute hautatuta, eta ez **Spook** APIa.\n\n{assistants}\n\nNire tresnak **Home Assistant** APIarekin batera etortzen ziren lehen. Orain API propio bat dira, **Spook**, eta laguntzaile batek hura hautatuta dagoenean bakarrik jasotzen ditu.\n\n[Ireki {name}]({edit}) eta hautatu **Spook** APIa bakoitzaren ezarpenetan, **Home Assistant** aukeraren ondoan. Ez zaizkizu nire tresnak han interesatzen? Baztertu konponketa hau.\n\nSpook Zure laguna."
         },
         "spook_unusable_icon_files": {
             "title": "Ezin dut {file} ikono-fitxategia erabili",
@@ -2461,7 +2461,7 @@
                 "step": {
                     "init": {
                         "title": "Ezin dut {file} ikono-fitxategia erabili",
-                        "description": "Zure konfigurazioko `{folder}` karpetako SVG fitxategi bakoitza ikono bat da, `{icon}` honen kasuan. Ezin dut dagoen bezala erabili.\n\n`{folder}/{file}`: {reason}.\n\nErabili ahal izan arte, `{icon}` leku huts gisa agertuko da, erabiltzen den leku guztietan.\n\nNire panelean garbi dezaket: formak eta trazuak bide bete bihurtuta, transformazioak aplikatuta, koloreak kenduta, saretara eskalatuta. Emaitza ikusten duzu ezer gorde aurretik. Edo aldatu fitxategia zuk zeuk. Ez zen ikono bat izateko? Atera karpetatik.\n\nSpook 👻 Zure laguna.",
+                        "description": "Zure konfigurazioko `{folder}` karpetako SVG fitxategi bakoitza ikono bat da, `{icon}` honen kasuan. Ezin dut dagoen bezala erabili.\n\n`{folder}/{file}`: {reason}.\n\nErabili ahal izan arte, `{icon}` leku huts gisa agertuko da, erabiltzen den leku guztietan.\n\nNire panelean garbi dezaket: formak eta trazuak bide bete bihurtuta, transformazioak aplikatuta, koloreak kenduta, saretara eskalatuta. Emaitza ikusten duzu ezer gorde aurretik. Edo aldatu fitxategia zuk zeuk. Ez zen ikono bat izateko? Atera karpetatik.\n\nSpook Zure laguna.",
                         "menu_options": {
                             "clean_up": "Garbitu Spooken panelean",
                             "manage": "Utzi nik neuk fitxategia aldatzen",
@@ -2478,64 +2478,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) laguntzaileak inoiz bete ezin diren txantiloiak ditu bere ekintzetan, zure etxean gertatzen dena gertatzen dela.\n\n{templates}\n\nIdatzita dauden moduagatik, ez dute inoiz `true` ematen. Halako bat duen baldintza batek bertan gelditzen du ekintza, eta itxaronaldi bat bere denbora-mugarekin bakarrik amaitzen da. `not_to` edo `not_from` batean, itxaronaldia edozein aldaketarekin amaitzen da.\n\nNormalean, txantiloiaren inguruko komatxoak izaten dira arrazoia, falta diren giltzak, edo `on` jartzea baldintza batek `true` behar duen lekuan. Informazio gehiago atalak arrazoi guztiak zerrendatzen ditu.\n\n[Editatu txantiloi-laguntzailea]({edit}) eta egin txantiloi bakoitzak `true` eman dezan bete behar denean. Egoera-abiarazle edo egoera-baldintza batek ez du inoiz txantiloirik errendatzen bere `to`, `from`, `not_to`, `not_from` edo `state` eremuetan: erabili txantiloi-abiarazle edo txantiloi-baldintza bat haren ordez.\n\nSpook 👻 Zure laguna.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) laguntzaileak inoiz bete ezin diren txantiloiak ditu bere ekintzetan, zure etxean gertatzen dena gertatzen dela.\n\n{templates}\n\nIdatzita dauden moduagatik, ez dute inoiz `true` ematen. Halako bat duen baldintza batek bertan gelditzen du ekintza, eta itxaronaldi bat bere denbora-mugarekin bakarrik amaitzen da. `not_to` edo `not_from` batean, itxaronaldia edozein aldaketarekin amaitzen da.\n\nNormalean, txantiloiaren inguruko komatxoak izaten dira arrazoia, falta diren giltzak, edo `on` jartzea baldintza batek `true` behar duen lekuan. Informazio gehiago atalak arrazoi guztiak zerrendatzen ditu.\n\n[Editatu txantiloi-laguntzailea]({edit}) eta egin txantiloi bakoitzak `true` eman dezan bete behar denean. Egoera-abiarazle edo egoera-baldintza batek ez du inoiz txantiloirik errendatzen bere `to`, `from`, `not_to`, `not_from` edo `state` eremuetan: erabili txantiloi-abiarazle edo txantiloi-baldintza bat haren ordez.\n\nSpook Zure laguna.",
             "title": "{helper} laguntzaileak inoiz bete ezin diren txantiloiak ditu"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) entitateak inoiz bete ezin diren txantiloiak ditu bere abiarazle, baldintza edo ekintzetan, zure etxean gertatzen dena gertatzen dela.\n\n{templates}\n\nIdatzita dauden moduagatik, ez dute inoiz `true` ematen. Halako bat duen abiarazle bat ez da inoiz abiarazten, beraz entitatea ez da inoiz eguneratzen. Baldintza bat ez da inoiz betetzen, eta itxaronaldi bat bere denbora-mugarekin bakarrik amaitzen da. `not_to` edo `not_from` batean, aldaketa guztiekin abiarazten dira.\n\nNormalean, txantiloiaren inguruko komatxoak izaten dira arrazoia, falta diren giltzak, edo `on` jartzea baldintza batek `true` behar duen lekuan. Informazio gehiago atalak arrazoi guztiak zerrendatzen ditu.\n\nTxantiloi-entitate hau zure YAML konfigurazioan dago. Bere `template:` atalean, egin txantiloi bakoitzak `true` eman dezan bete behar denean; ondoren, birkargatu zure txantiloi-entitateak. Egoera-abiarazle edo egoera-baldintza batek ez du inoiz txantiloirik errendatzen bere `to`, `from`, `not_to`, `not_from` edo `state` eremuetan: erabili txantiloi-abiarazle edo txantiloi-baldintza bat haren ordez.\n\nSpook 👻 Zure laguna.",
+            "description": "{name} (`{entity_id}`) entitateak inoiz bete ezin diren txantiloiak ditu bere abiarazle, baldintza edo ekintzetan, zure etxean gertatzen dena gertatzen dela.\n\n{templates}\n\nIdatzita dauden moduagatik, ez dute inoiz `true` ematen. Halako bat duen abiarazle bat ez da inoiz abiarazten, beraz entitatea ez da inoiz eguneratzen. Baldintza bat ez da inoiz betetzen, eta itxaronaldi bat bere denbora-mugarekin bakarrik amaitzen da. `not_to` edo `not_from` batean, aldaketa guztiekin abiarazten dira.\n\nNormalean, txantiloiaren inguruko komatxoak izaten dira arrazoia, falta diren giltzak, edo `on` jartzea baldintza batek `true` behar duen lekuan. Informazio gehiago atalak arrazoi guztiak zerrendatzen ditu.\n\nTxantiloi-entitate hau zure YAML konfigurazioan dago. Bere `template:` atalean, egin txantiloi bakoitzak `true` eman dezan bete behar denean; ondoren, birkargatu zure txantiloi-entitateak. Egoera-abiarazle edo egoera-baldintza batek ez du inoiz txantiloirik errendatzen bere `to`, `from`, `not_to`, `not_from` edo `state` eremuetan: erabili txantiloi-abiarazle edo txantiloi-baldintza bat haren ordez.\n\nSpook Zure laguna.",
             "title": "{name} entitateak inoiz bete ezin diren txantiloiak ditu"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) laguntzaileak zure etxean aurkitu ez ditudan guneak erabiltzen ditu.\n\n{areas}\n\nHaietako bat bilatzen duen txantiloi batek ez du ezer jasotzen, eta haietako bat helburu duen ekintza batek saltatu egiten du.\n\n[Editatu txantiloi-laguntzailea]({edit}) eta aukeratu nahi zenituen guneak, edo atera zaharrak.\n\nSpook 👻 Zure laguna.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) laguntzaileak zure etxean aurkitu ez ditudan guneak erabiltzen ditu.\n\n{areas}\n\nHaietako bat bilatzen duen txantiloi batek ez du ezer jasotzen, eta haietako bat helburu duen ekintza batek saltatu egiten du.\n\n[Editatu txantiloi-laguntzailea]({edit}) eta aukeratu nahi zenituen guneak, edo atera zaharrak.\n\nSpook Zure laguna.",
             "title": "{helper} laguntzaileak desagertutako guneak erabiltzen ditu"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) entitateak zure etxean aurkitu ez ditudan guneak erabiltzen ditu.\n\n{areas}\n\nHaietako bat bilatzen duen txantiloi batek ez du ezer jasotzen, eta haietako bat helburu duen ekintza batek saltatu egiten du.\n\nTxantiloi-entitate hau zure YAML konfigurazioan dago. Bere `template:` atalean, aukeratu nahi zenituen guneak edo atera zaharrak; ondoren, birkargatu zure txantiloi-entitateak.\n\nSpook 👻 Zure laguna.",
+            "description": "{name} (`{entity_id}`) entitateak zure etxean aurkitu ez ditudan guneak erabiltzen ditu.\n\n{areas}\n\nHaietako bat bilatzen duen txantiloi batek ez du ezer jasotzen, eta haietako bat helburu duen ekintza batek saltatu egiten du.\n\nTxantiloi-entitate hau zure YAML konfigurazioan dago. Bere `template:` atalean, aukeratu nahi zenituen guneak edo atera zaharrak; ondoren, birkargatu zure txantiloi-entitateak.\n\nSpook Zure laguna.",
             "title": "{name} entitateak desagertutako guneak erabiltzen ditu"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) laguntzaileak zure etxean aurkitu ez ditudan gailuak erabiltzen ditu.\n\n{devices}\n\nHaietako bat bilatzen duen txantiloi batek ez du ezer jasotzen, haietako bat helburu duen ekintza batek saltatu egiten du, eta haietako bati lotutako laguntzaile batek lotura hori galtzen du.\n\nGehienetan, gailu bat ordeztu egin da. [Editatu txantiloi-laguntzailea]({edit}) eta aukeratu berria, edo atera zaharrak.\n\nSpook 👻 Zure laguna.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) laguntzaileak zure etxean aurkitu ez ditudan gailuak erabiltzen ditu.\n\n{devices}\n\nHaietako bat bilatzen duen txantiloi batek ez du ezer jasotzen, haietako bat helburu duen ekintza batek saltatu egiten du, eta haietako bati lotutako laguntzaile batek lotura hori galtzen du.\n\nGehienetan, gailu bat ordeztu egin da. [Editatu txantiloi-laguntzailea]({edit}) eta aukeratu berria, edo atera zaharrak.\n\nSpook Zure laguna.",
             "title": "{helper} laguntzaileak desagertutako gailuak erabiltzen ditu"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) entitateak zure etxean aurkitu ez ditudan gailuak erabiltzen ditu.\n\n{devices}\n\nHaietako bat bilatzen duen txantiloi batek ez du ezer jasotzen, eta haietako bat helburu duen ekintza batek saltatu egiten du. Gailu-abiarazle, gailu-baldintza edo gailu-ekintza bat zure txantiloi-entitateak kargatzean egiaztatzen da: hurrengo birkargatze edo berrabiaraztearen ondoren, baliteke entitate hau ez kargatzea, edo, abiarazle edo baldintza baten kasuan, zure txantiloi-entitate bat ere ez kargatzea.\n\nTxantiloi-entitate hau zure YAML konfigurazioan dago. Bere `template:` atalean, aukeratu haren lekua hartu duen gailua edo atera zaharrak; ondoren, birkargatu zure txantiloi-entitateak.\n\nSpook 👻 Zure laguna.",
+            "description": "{name} (`{entity_id}`) entitateak zure etxean aurkitu ez ditudan gailuak erabiltzen ditu.\n\n{devices}\n\nHaietako bat bilatzen duen txantiloi batek ez du ezer jasotzen, eta haietako bat helburu duen ekintza batek saltatu egiten du. Gailu-abiarazle, gailu-baldintza edo gailu-ekintza bat zure txantiloi-entitateak kargatzean egiaztatzen da: hurrengo birkargatze edo berrabiaraztearen ondoren, baliteke entitate hau ez kargatzea, edo, abiarazle edo baldintza baten kasuan, zure txantiloi-entitate bat ere ez kargatzea.\n\nTxantiloi-entitate hau zure YAML konfigurazioan dago. Bere `template:` atalean, aukeratu haren lekua hartu duen gailua edo atera zaharrak; ondoren, birkargatu zure txantiloi-entitateak.\n\nSpook Zure laguna.",
             "title": "{name} entitateak desagertutako gailuak erabiltzen ditu"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) laguntzaileak zure etxean aurkitu ez ditudan solairuak erabiltzen ditu.\n\n{floors}\n\nHaietako bat bilatzen duen txantiloi batek ez du ezer jasotzen, eta haietako bat helburu duen ekintza batek saltatu egiten du.\n\n[Editatu txantiloi-laguntzailea]({edit}) eta aukeratu nahi zenituen solairuak, edo atera zaharrak.\n\nSpook 👻 Zure laguna.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) laguntzaileak zure etxean aurkitu ez ditudan solairuak erabiltzen ditu.\n\n{floors}\n\nHaietako bat bilatzen duen txantiloi batek ez du ezer jasotzen, eta haietako bat helburu duen ekintza batek saltatu egiten du.\n\n[Editatu txantiloi-laguntzailea]({edit}) eta aukeratu nahi zenituen solairuak, edo atera zaharrak.\n\nSpook Zure laguna.",
             "title": "{helper} laguntzaileak desagertutako solairuak erabiltzen ditu"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) entitateak zure etxean aurkitu ez ditudan solairuak erabiltzen ditu.\n\n{floors}\n\nHaietako bat bilatzen duen txantiloi batek ez du ezer jasotzen, eta haietako bat helburu duen ekintza batek saltatu egiten du.\n\nTxantiloi-entitate hau zure YAML konfigurazioan dago. Bere `template:` atalean, aukeratu nahi zenituen solairuak edo atera zaharrak; ondoren, birkargatu zure txantiloi-entitateak.\n\nSpook 👻 Zure laguna.",
+            "description": "{name} (`{entity_id}`) entitateak zure etxean aurkitu ez ditudan solairuak erabiltzen ditu.\n\n{floors}\n\nHaietako bat bilatzen duen txantiloi batek ez du ezer jasotzen, eta haietako bat helburu duen ekintza batek saltatu egiten du.\n\nTxantiloi-entitate hau zure YAML konfigurazioan dago. Bere `template:` atalean, aukeratu nahi zenituen solairuak edo atera zaharrak; ondoren, birkargatu zure txantiloi-entitateak.\n\nSpook Zure laguna.",
             "title": "{name} entitateak desagertutako solairuak erabiltzen ditu"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) laguntzaileak zure etxean aurkitu ez ditudan etiketak erabiltzen ditu.\n\n{labels}\n\nHaietako bat bilatzen duen txantiloi batek ez du ezer jasotzen, eta haietako bat helburu duen ekintza batek saltatu egiten du.\n\n[Editatu txantiloi-laguntzailea]({edit}) eta aukeratu nahi zenituen etiketak, edo atera zaharrak.\n\nSpook 👻 Zure laguna.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) laguntzaileak zure etxean aurkitu ez ditudan etiketak erabiltzen ditu.\n\n{labels}\n\nHaietako bat bilatzen duen txantiloi batek ez du ezer jasotzen, eta haietako bat helburu duen ekintza batek saltatu egiten du.\n\n[Editatu txantiloi-laguntzailea]({edit}) eta aukeratu nahi zenituen etiketak, edo atera zaharrak.\n\nSpook Zure laguna.",
             "title": "{helper} laguntzaileak desagertutako etiketak erabiltzen ditu"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) entitateak zure etxean aurkitu ez ditudan etiketak erabiltzen ditu.\n\n{labels}\n\nHaietako bat bilatzen duen txantiloi batek ez du ezer jasotzen, eta haietako bat helburu duen ekintza batek saltatu egiten du.\n\nTxantiloi-entitate hau zure YAML konfigurazioan dago. Bere `template:` atalean, aukeratu nahi zenituen etiketak edo atera zaharrak; ondoren, birkargatu zure txantiloi-entitateak.\n\nSpook 👻 Zure laguna.",
+            "description": "{name} (`{entity_id}`) entitateak zure etxean aurkitu ez ditudan etiketak erabiltzen ditu.\n\n{labels}\n\nHaietako bat bilatzen duen txantiloi batek ez du ezer jasotzen, eta haietako bat helburu duen ekintza batek saltatu egiten du.\n\nTxantiloi-entitate hau zure YAML konfigurazioan dago. Bere `template:` atalean, aukeratu nahi zenituen etiketak edo atera zaharrak; ondoren, birkargatu zure txantiloi-entitateak.\n\nSpook Zure laguna.",
             "title": "{name} entitateak desagertutako etiketak erabiltzen ditu"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) laguntzaileak ikusi ez ditudan egoerak egiaztatzen ditu.\n\n{states}\n\nEntitate bat hauetako batekin alderatzen duen txantiloi bat ez da inoiz egia, eta haietako baten bila dabilen baldintza bat, bere ekintzetan, ez da inoiz betetzen.\n\n[Editatu txantiloi-laguntzailea]({edit}) eta alderatu idazkera entitatearen benetako egoerarekin. `On` eta `on` desberdinak dira.\n\nSpook 👻 Zure laguna.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) laguntzaileak ikusi ez ditudan egoerak egiaztatzen ditu.\n\n{states}\n\nEntitate bat hauetako batekin alderatzen duen txantiloi bat ez da inoiz egia, eta haietako baten bila dabilen baldintza bat, bere ekintzetan, ez da inoiz betetzen.\n\n[Editatu txantiloi-laguntzailea]({edit}) eta alderatu idazkera entitatearen benetako egoerarekin. `On` eta `on` desberdinak dira.\n\nSpook Zure laguna.",
             "title": "{helper} laguntzaileak ikusi ez ditudan egoerak egiaztatzen ditu"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) entitateak ikusi ez ditudan egoerak egiaztatzen ditu.\n\n{states}\n\nEntitate bat hauetako batekin alderatzen duen txantiloi bat ez da inoiz egia, haietako baten zain dagoen abiarazle bat ez da inoiz abiarazten, eta haietako baten bila dabilen baldintza bat ez da inoiz betetzen.\n\nTxantiloi-entitate hau zure YAML konfigurazioan dago. Bere `template:` atalean, alderatu idazkera entitatearen benetako egoerarekin; ondoren, birkargatu zure txantiloi-entitateak. `On` eta `on` desberdinak dira.\n\nSpook 👻 Zure laguna.",
+            "description": "{name} (`{entity_id}`) entitateak ikusi ez ditudan egoerak egiaztatzen ditu.\n\n{states}\n\nEntitate bat hauetako batekin alderatzen duen txantiloi bat ez da inoiz egia, haietako baten zain dagoen abiarazle bat ez da inoiz abiarazten, eta haietako baten bila dabilen baldintza bat ez da inoiz betetzen.\n\nTxantiloi-entitate hau zure YAML konfigurazioan dago. Bere `template:` atalean, alderatu idazkera entitatearen benetako egoerarekin; ondoren, birkargatu zure txantiloi-entitateak. `On` eta `on` desberdinak dira.\n\nSpook Zure laguna.",
             "title": "{name} entitateak ikusi ez ditudan egoerak egiaztatzen ditu"
         },
         "unknown_integration_entities": {
             "title": "{domain} integrazioak atzean utzitako entitateak",
-            "description": "Home Assistant-ek ezin du `{domain}` integrazioa aurkitu, eta oraindik haren entitate hauek ditu.\n\n{entities}\n\nJada ezerk ez ditu eguneratzen. Normalean integrazioa `custom_components` karpetatik kendu da, haren bertsioa blokeatuta dago, edo haren manifestua ezin da irakurri. Azken bi kasuetan, Home Assistant-ek errore bat erregistratzen du abiarazte bakoitzean.\n\nOraindik erabiltzen duzu? Instalatu berriro, edo instalatu blokeatuta ez dagoen bertsio bat, eta berrabiarazi Home Assistant. Amaitu duzu harekin? Ezabatu entitate bakoitza [Entitateak orrian](/config/entities): hautatu, ireki haren ezarpenak eta hautatu **Ezabatu**.\n\nSpook 👻 Zure laguna."
+            "description": "Home Assistant-ek ezin du `{domain}` integrazioa aurkitu, eta oraindik haren entitate hauek ditu.\n\n{entities}\n\nJada ezerk ez ditu eguneratzen. Normalean integrazioa `custom_components` karpetatik kendu da, haren bertsioa blokeatuta dago, edo haren manifestua ezin da irakurri. Azken bi kasuetan, Home Assistant-ek errore bat erregistratzen du abiarazte bakoitzean.\n\nOraindik erabiltzen duzu? Instalatu berriro, edo instalatu blokeatuta ez dagoen bertsio bat, eta berrabiarazi Home Assistant. Amaitu duzu harekin? Ezabatu entitate bakoitza [Entitateak orrian](/config/entities): hautatu, ireki haren ezarpenak eta hautatu **Ezabatu**.\n\nSpook Zure laguna."
         },
         "unknown_integration_option_references": {
             "title": "{title} sarrerak desagertutako entitateak erabiltzen ditu bere aukeretan",
-            "description": "{title} sarreraren aukerek ({integration}) desagertutako entitateak erabiltzen dituzte.\n\n{entities}\n\nIntegrazio batek ez du jakiten bere aukeretako entitate bat ezabatu edo izenez aldatu dela. Hor ez dagoen batekin lanean jarraitzen du.\n\nIreki [{integration} integrazioa](/config/integrations/integration/{domain}), hautatu **Konfiguratu** {title} sarreran, eta aukeratu orain erabili behar dituen entitateak. Nik ez ditut beste integrazio baten aukerak aldatzen.\n\nSpook 👻 Zure laguna."
+            "description": "{title} sarreraren aukerek ({integration}) desagertutako entitateak erabiltzen dituzte.\n\n{entities}\n\nIntegrazio batek ez du jakiten bere aukeretako entitate bat ezabatu edo izenez aldatu dela. Hor ez dagoen batekin lanean jarraitzen du.\n\nIreki [{integration} integrazioa](/config/integrations/integration/{domain}), hautatu **Konfiguratu** {title} sarreran, eta aukeratu orain erabili behar dituen entitateak. Nik ez ditut beste integrazio baten aukerak aldatzen.\n\nSpook Zure laguna."
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper} laguntzaileak aurkitu ez ditudan iturburu-entitateak erabiltzen ditu",
-            "description": "{helper} laguntzaileak (`{domain}`, `{entity_id}`) aurkitu ez ditudan iturburu-entitateak erabiltzen ditu.\n\n{sources}\n\nBere iturburuak gabe laguntzaile honek ez du funtzionatzen. Oraindik abiarazten ari den integrazio baten iturburu batek itxura bera du: orduan konponketa hau bere kabuz desagertzen da.\n\nZure YAML konfigurazioan, zuzendu laguntzailea haren lekua hartu duen entitatera, edo kendu laguntzailea. Gero berrabiarazi Home Assistant, edo birkargatu laguntzailea, birkarga badaiteke.\n\nSpook 👻 Zure laguna."
+            "description": "{helper} laguntzaileak (`{domain}`, `{entity_id}`) aurkitu ez ditudan iturburu-entitateak erabiltzen ditu.\n\n{sources}\n\nBere iturburuak gabe laguntzaile honek ez du funtzionatzen. Oraindik abiarazten ari den integrazio baten iturburu batek itxura bera du: orduan konponketa hau bere kabuz desagertzen da.\n\nZure YAML konfigurazioan, zuzendu laguntzailea haren lekua hartu duen entitatera, edo kendu laguntzailea. Gero berrabiarazi Home Assistant, edo birkargatu laguntzailea, birkarga badaiteke.\n\nSpook Zure laguna."
         },
         "unused_custom_integrations": {
             "title": "{integration} instalatuta dago, eta ezerk ez du erabiltzen",
@@ -2543,7 +2543,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} instalatuta dago, eta ezerk ez du erabiltzen",
-                        "description": "{integration} integrazio pertsonalizatua (`{domain}`) data honetatik dago instalatuta, edo lehenagotik: {since}. Eta ezerk ez du erabiltzen. Ez dago gehituta Integrazioak orrian, ezta zure YAML konfigurazioan ere, eta beste integrazio batek ere ez du behar.\n\nMarketplace-tik instalatu zenuen. Jada ez duzu behar? Hautatu **Kendu Marketplace-ren bidez**. Beste behin egiaztatuko dut ezerk ez duela erabiltzen, eta gero Marketplace-ri desinstalaraziko diot, [Marketplace-n duen orrian](/marketplace/repository/{repository_id}) bezala.\n\nOraindik erabiltzeko asmoa duzu? Mantendu, eta bakean utziko dut.\n\nSpook 👻 Zure laguna.",
+                        "description": "{integration} integrazio pertsonalizatua (`{domain}`) data honetatik dago instalatuta, edo lehenagotik: {since}. Eta ezerk ez du erabiltzen. Ez dago gehituta Integrazioak orrian, ezta zure YAML konfigurazioan ere, eta beste integrazio batek ere ez du behar.\n\nMarketplace-tik instalatu zenuen. Jada ez duzu behar? Hautatu **Kendu Marketplace-ren bidez**. Beste behin egiaztatuko dut ezerk ez duela erabiltzen, eta gero Marketplace-ri desinstalaraziko diot, [Marketplace-n duen orrian](/marketplace/repository/{repository_id}) bezala.\n\nOraindik erabiltzeko asmoa duzu? Mantendu, eta bakean utziko dut.\n\nSpook Zure laguna.",
                         "menu_options": {
                             "remove": "Kendu Marketplace-ren bidez",
                             "ignore": "Mantendu, ez esan gehiago",
@@ -2560,7 +2560,7 @@
                     "ignored_entry": "{integration} integrazioak oraindik baztertutako sarrera bat du [Integrazioak orrian](/config/integrations/dashboard), eta Marketplace-k mantendu egiten du edozein motatako sarrera bat duen integrazioa. Ezabatu lehenik baztertutako sarrera hori, eta saiatu berriro."
                 },
                 "create_entry": {
-                    "removed": "Marketplace-k {integration} desinstalatu du. Amaitzeko Home Assistant berrabiarazi behar denean, Marketplace-k Konponketak atalean eskatzen du.\n\nSpook 👻 Zure laguna."
+                    "removed": "Marketplace-k {integration} desinstalatu du. Amaitzeko Home Assistant berrabiarazi behar denean, Marketplace-k Konponketak atalean eskatzen du.\n\nSpook Zure laguna."
                 }
             }
         },
@@ -2570,7 +2570,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} instalatuta dago, eta ezerk ez du erabiltzen",
-                        "description": "{integration} integrazio pertsonalizatua (`{domain}`) data honetatik dago instalatuta, edo lehenagotik: {since}. Eta ezerk ez du erabiltzen. Ez dago gehituta Integrazioak orrian, ezta zure YAML konfigurazioan ere, eta beste integrazio batek ere ez du behar.\n\nZure konfigurazioko `{folder}` karpetan dago. Jada ez duzu behar? Hautatu **Kendu karpeta hau**. Beste behin egiaztatuko dut ezerk ez duela erabiltzen, eta gero karpeta kenduko dut. Home Assistant berrabiarazteak amaitzen du lana.\n\nOraindik erabiltzeko asmoa duzu? Mantendu, eta bakean utziko dut.\n\nSpook 👻 Zure laguna.",
+                        "description": "{integration} integrazio pertsonalizatua (`{domain}`) data honetatik dago instalatuta, edo lehenagotik: {since}. Eta ezerk ez du erabiltzen. Ez dago gehituta Integrazioak orrian, ezta zure YAML konfigurazioan ere, eta beste integrazio batek ere ez du behar.\n\nZure konfigurazioko `{folder}` karpetan dago. Jada ez duzu behar? Hautatu **Kendu karpeta hau**. Beste behin egiaztatuko dut ezerk ez duela erabiltzen, eta gero karpeta kenduko dut. Home Assistant berrabiarazteak amaitzen du lana.\n\nOraindik erabiltzeko asmoa duzu? Mantendu, eta bakean utziko dut.\n\nSpook Zure laguna.",
                         "menu_options": {
                             "remove": "Kendu karpeta hau",
                             "ignore": "Mantendu, ez esan gehiago",
@@ -2588,7 +2588,7 @@
                     "failed": "Ezin izan dut `{folder}` karpeta kendu. Erregistroak dio zergatik. Kendu zuk zeuk, eta berrabiarazi Home Assistant."
                 },
                 "create_entry": {
-                    "removed": "`{folder}` karpeta kendu dut. Berrabiarazi Home Assistant amaitzeko: ordura arte, oraindik {integration} instalatuta gisa zerrendatuko du.\n\nSpook 👻 Zure laguna."
+                    "removed": "`{folder}` karpeta kendu dut. Berrabiarazi Home Assistant amaitzeko: ordura arte, oraindik {integration} instalatuta gisa zerrendatuko du.\n\nSpook Zure laguna."
                 }
             }
         },
@@ -2596,13 +2596,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Zure etxeari lehen begiratua ematen ari naiz. Aurkitzen dudana hemen agertzen da, Konponketak atalean, ohar honen azpian bertan.\n\nDena hor zegoen ni etorri aurretik. Gaur ez da ezer hautsi, eta ezer ez da premiazkoa. Hartu behar duzun denbora.\n\nOrain irekita: {count}\n\nHorietan aurrera egiteko modurik errazena [nire panela](/spook/repairs) da: zerrenda bakarra, bakoitzak zer esan nahi duen adierazita, eta axola ez zaizuna saltatzeko modua. Edo hartu banan-banan, hementxe bertan.\n\nHautatu **Ulertuta** ohar hau gordetzeko. Astebete igarotakoan, bere kabuz desagertzen da.\n\nSpook 👻 Zure laguna.",
+                        "description": "Zure etxeari lehen begiratua ematen ari naiz. Aurkitzen dudana hemen agertzen da, Konponketak atalean, ohar honen azpian bertan.\n\nDena hor zegoen ni etorri aurretik. Gaur ez da ezer hautsi, eta ezer ez da premiazkoa. Hartu behar duzun denbora.\n\nOrain irekita: {count}\n\nHorietan aurrera egiteko modurik errazena [nire panela](/spook/repairs) da: zerrenda bakarra, bakoitzak zer esan nahi duen adierazita, eta axola ez zaizuna saltatzeko modua. Edo hartu banan-banan, hementxe bertan.\n\nHautatu **Ulertuta** ohar hau gordetzeko. Astebete igarotakoan, bere kabuz desagertzen da.\n\nSpook Zure laguna.",
                         "submit": "Ulertuta",
-                        "title": "Spook etxera etorri da 👻"
+                        "title": "Spook etxera etorri da"
                     }
                 },
                 "create_entry": {
-                    "default": "Oharra gordeta. Aurkitutakoak hementxe geratzen dira, Konponketak atalean, eta [nire panelean](/spook/repairs).\n\nSpook 👻 Zure laguna."
+                    "default": "Oharra gordeta. Aurkitutakoak hementxe geratzen dira, Konponketak atalean, eta [nire panelean](/spook/repairs).\n\nSpook Zure laguna."
                 }
             },
             "title": "Spook etxera etorri da: hasi hemendik"
@@ -8868,10 +8868,10 @@
                 "label": "Aukeratu kolore bat"
             },
             "format": {
-                "label": "👻 Eman formatua txantiloiari"
+                "label": "Eman formatua txantiloiari"
             },
             "problems": {
-                "label": "👻 Erakutsi aurkitutako {count} arazo"
+                "label": "Erakutsi aurkitutako {count} arazo"
             },
             "action_help": {
                 "required": "Beharrezkoa",

@@ -43,7 +43,7 @@
       "source": "35511680723a71b4",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Remote: Turn on for 👻": "Télécommande: Allumer pendant 👻",
+        "Remote: Turn on for": "Télécommande: Allumer pendant",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Save": "Enregistrer",
@@ -85,7 +85,7 @@
       "source": "64cbbfcffcdda537",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Remote: Turn off for 👻": "Télécommande: Éteindre pendant 👻",
+        "Remote: Turn off for": "Télécommande: Éteindre pendant",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Save": "Enregistrer",
@@ -127,8 +127,8 @@
       "source": "12f050cf91e8d634",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Remote: Next activity 👻": "Télécommande: Activité suivante 👻",
-        "Remote: Previous activity 👻": "Télécommande: Activité précédente 👻",
+        "Remote: Next activity": "Télécommande: Activité suivante",
+        "Remote: Previous activity": "Télécommande: Activité précédente",
         "Targets": "Cibles",
         "Cycle": "Cyclique",
         "Options": "Options",

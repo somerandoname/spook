@@ -53,7 +53,7 @@
       "source": "d26c66427a99fb90",
       "glossary": {
         "Add action": "Añadir acción",
-        "Input datetime: Create an input datetime 👻": "Entrada de fecha y hora: Crear una entrada de fecha y hora 👻",
+        "Input datetime: Create an input datetime": "Entrada de fecha y hora: Crear una entrada de fecha y hora",
         "Name": "Nombre",
         "Has a date": "Tiene fecha",
         "Has a time": "Tiene hora",
@@ -101,7 +101,7 @@
       "source": "7db69b744f1fd53d",
       "glossary": {
         "Add action": "Añadir acción",
-        "Input datetime: Delete an input datetime 👻": "Entrada de fecha y hora: Eliminar una entrada de fecha y hora 👻",
+        "Input datetime: Delete an input datetime": "Entrada de fecha y hora: Eliminar una entrada de fecha y hora",
         "Entity ID": "ID de entidad",
         "Save": "Guardar",
         "Attribute": "Atributo",
@@ -144,7 +144,7 @@
       "source": "62af925ffb230eaf",
       "glossary": {
         "Add action": "Añadir acción",
-        "Input datetime: Update an input datetime 👻": "Entrada de fecha y hora: Actualizar una entrada de fecha y hora 👻",
+        "Input datetime: Update an input datetime": "Entrada de fecha y hora: Actualizar una entrada de fecha y hora",
         "Targets": "Objetivos",
         "Name": "Nombre",
         "Has a date": "Tiene fecha",

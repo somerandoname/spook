@@ -11,7 +11,7 @@
 #
 # Every bit of text reads at level AA, 4.5:1 or more, apart from
 # grayed-out text.
-Blueprint 👻:
+Blueprint:
   # Blue: the ink of the whiteprint at 40, the pale blue of the lines on
   # the blueprint at 60, and the steps of the frontend around them.
   ha-color-primary-05: "#001536"

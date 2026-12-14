@@ -59,7 +59,7 @@ Every kind of issue Spook raises in Repairs, under the `spook` domain. An issue 
 - `proximity_unknown_ignored_zones`: "{name} skips zones that are gone". {name} is set to skip zones I couldn't find. Documentation: https://spook.boo/proximity#unknown-ignored-zones
 - `proximity_unknown_tracked_entities`: "{name} tracks people or devices that are gone". {name} tracks people or device trackers I couldn't find. Documentation: https://spook.boo/proximity#unknown-tracked-devices-or-persons
 - `proximity_unknown_zone`: "{zone} is gone". {name} measures distance to a zone I couldn't find, `{zone}`. Documentation: https://spook.boo/proximity#unknown-zone
-- `restart_required`: "Restart required". In order for Spook 👻 to finish setting up, Home Assistant needs to be restarted. Fixable.
+- `restart_required`: "Restart required". In order for Spook to finish setting up, Home Assistant needs to be restarted. Fixable.
 - `scene_unknown_entity_references`: "{scene} uses things that are gone". [{scene}]({edit}) still uses entity names I couldn't find in your home. Documentation: https://spook.boo/scene#unknown-referenced-entities
 - `script_limited_template_functions`: "{script} uses template functions where they cannot work". [{script}]({edit}) (`{entity_id}`) uses template functions in a place where templates cannot use them. Documentation: https://spook.boo/script#functions-limited-templates-cannot-use
 - `script_never_true_templates`: "{script} has templates that can never pass". [{script}]({edit}) (`{entity_id}`) has templates that can never pass, whatever happens in your home. Documentation: https://spook.boo/script#templates-that-can-never-pass

@@ -46,7 +46,7 @@
       "source": "9b5e8a8c2c4cead0",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input number: Create an input number 👻": "数値入力: 数値入力を作成 👻",
+        "Input number: Create an input number": "数値入力: 数値入力を作成",
         "Name": "名前",
         "Input number entity ID": "数値入力のエンティティ ID",
         "Minimum": "最小値",
@@ -98,7 +98,7 @@
       "source": "cbbe9f01203207c2",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input number: Delete an input number 👻": "数値入力: 数値入力を削除 👻",
+        "Input number: Delete an input number": "数値入力: 数値入力を削除",
         "Entity ID": "エンティティ ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -141,7 +141,7 @@
       "source": "133094283e5a6a80",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input number: Update an input number 👻": "数値入力: 数値入力を更新 👻",
+        "Input number: Update an input number": "数値入力: 数値入力を更新",
         "Targets": "対象",
         "Name": "名前",
         "Minimum": "最小値",
@@ -194,7 +194,7 @@
         "Amount": "量",
         "Cycle": "循環",
         "Add action": "アクションを追加",
-        "Input number: Decrease value 👻": "数値入力: 値を減らす 👻",
+        "Input number: Decrease value": "数値入力: 値を減らす",
         "Targets": "対象",
         "Save": "保存",
         "Attribute": "属性",
@@ -234,7 +234,7 @@
       "glossary": {
         "Cycle": "循環",
         "Add action": "アクションを追加",
-        "Input number: Increase value 👻": "数値入力: 値を増やす 👻",
+        "Input number: Increase value": "数値入力: 値を増やす",
         "Targets": "対象",
         "Amount": "量",
         "Save": "保存",
@@ -273,7 +273,7 @@
       "source": "72a0388075d8021f",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input number: Set maximum value 👻": "数値入力: 最大値に設定 👻",
+        "Input number: Set maximum value": "数値入力: 最大値に設定",
         "Targets": "対象",
         "Save": "保存",
         "action": "アクション",
@@ -303,7 +303,7 @@
       "source": "98115b72908bc14b",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input number: Set minimum value 👻": "数値入力: 最小値に設定 👻",
+        "Input number: Set minimum value": "数値入力: 最小値に設定",
         "Targets": "対象",
         "Save": "保存",
         "action": "アクション",
@@ -332,7 +332,7 @@
       "source": "8f2c6fc5cef95621",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input number: Set range 👻": "数値入力: 範囲を設定 👻",
+        "Input number: Set range": "数値入力: 範囲を設定",
         "Targets": "対象",
         "Minimum": "最小値",
         "Maximum": "最大値",

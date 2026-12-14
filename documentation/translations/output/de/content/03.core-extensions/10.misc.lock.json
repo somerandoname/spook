@@ -41,7 +41,7 @@
       "glossary": {
         "Force restart": "Neustart erzwingen",
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: Restart 👻": "Home Assistant Core Integration: Neu starten 👻",
+        "Home Assistant Core Integration: Restart": "Home Assistant Core Integration: Neu starten",
         "Safe mode": "Safe Mode",
         "Save": "Speichern",
         "Attribute": "Attribut",
@@ -66,7 +66,7 @@
       "source": "4fb093d0310cfa75",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: Turn on for 👻": "Home Assistant Core Integration: Einschalten für 👻",
+        "Home Assistant Core Integration: Turn on for": "Home Assistant Core Integration: Einschalten für",
         "Targets": "Ziele",
         "Duration": "Dauer",
         "Save": "Speichern",
@@ -95,7 +95,7 @@
       "source": "05298b3aca9c5144",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: Turn off for 👻": "Home Assistant Core Integration: Ausschalten für 👻",
+        "Home Assistant Core Integration: Turn off for": "Home Assistant Core Integration: Ausschalten für",
         "Targets": "Ziele",
         "Duration": "Dauer",
         "Save": "Speichern",
@@ -122,7 +122,7 @@
       "source": "79e8adea5b68c115",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: Set time zone 👻": "Home Assistant Core Integration: Zeitzone setzen 👻",
+        "Home Assistant Core Integration: Set time zone": "Home Assistant Core Integration: Zeitzone setzen",
         "Time zone": "Zeitzone",
         "Save": "Speichern",
         "Attribute": "Attribut",
@@ -151,7 +151,7 @@
       "source": "54f11df925ba249d",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: List devices and entities 👻": "Home Assistant Core Integration: Geräte und Entitäten auflisten 👻",
+        "Home Assistant Core Integration: List devices and entities": "Home Assistant Core Integration: Geräte und Entitäten auflisten",
         "Response variable": "Antwortvariable",
         "Save": "Speichern",
         "Attribute": "Attribut",

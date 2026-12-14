@@ -13,7 +13,7 @@ menu:
   description: 卡片、主题和图标。不用写 YAML。
 
 hero:
-  headline: 就在你的仪表盘上 👻
+  headline: 就在你的仪表盘上
   title: 需要你处理的一切，都在一页上。
   description: 电量低的电池、掉线的设备、失败的集成、正在打盹的自动化。Spook 仪表盘把它们放在一起，并自己填满内容。添加它，然后什么都不用设置。没话可说的卡片不会出现。
   screenshot: spook-dashboard
@@ -43,7 +43,7 @@ sections:
     alt: Home Assistant 里一个使用 Spook 主题的仪表盘，用磁贴卡片显示客厅、厨房和楼上的灯。
     features:
       - title: 一眼就能找到
-        description: 每个主题都以 👻 结尾，所以在主题选择器里一下就能找到。
+        description: 每个主题都以 结尾，所以在主题选择器里一下就能找到。
         icon: i-mdi-palette-outline
       - title: 为你的眼睛
         description: 高对比度、色盲友好、调暗和午夜版本，照顾你的眼睛和你的屏幕。

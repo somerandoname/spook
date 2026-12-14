@@ -50,7 +50,7 @@
       "glossary": {
         "Backup": "Backup",
         "Add action": "Adicionar ação",
-        "Update: Install all updates 👻": "Atualização: Instalar todas as atualizações 👻",
+        "Update: Install all updates": "Atualização: Instalar todas as atualizações",
         "Targets": "Alvos",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -82,7 +82,7 @@
       "source": "b049f5b7877eaa33",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Update: Get release notes 👻": "Atualização: Obter notas de versão 👻",
+        "Update: Get release notes": "Atualização: Obter notas de versão",
         "Targets": "Alvos",
         "Response variable": "Variável de resposta",
         "Save": "Salvar",

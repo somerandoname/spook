@@ -41,9 +41,9 @@ Sentences that come back on many pages, written one way. Chosen for consistency 
 - "New to repairs?" is "Primeira vez com reparos?".
 - "How to fix it:" is "**Como resolver:**", and the sentence after it starts lowercase, as after any colon.
 - The badge alt text describes what the badge does, in the third person: "Abre sua instância do Home Assistant e mostra …", never "Abra … e mostre".
-- "You find it wherever you add an action, marked with a 👻." is "Você a encontra em qualquer lugar onde adiciona uma ação, marcada com um 👻.", and "them" is "Você as encontra …, marcadas com um 👻.".
+- "You find it wherever you add an action, marked with a." is "Você a encontra em qualquer lugar onde adiciona uma ação, marcada com um.", and "them" is "Você as encontra …, marcadas com um.".
 - "Mind that it really deletes." is "Atenção: ela exclui de verdade.".
-- "Let us know, and we'll add it to the list! 🙏" is "[Conte para nós], e a gente coloca na lista! 🙏". "Let us know" alone is "Conte para nós".
+- "Let us know, and we'll add it to the list!" is "[Conte para nós], e a gente coloca na lista!". "Let us know" alone is "Conte para nós".
 - "Run by hand, these actions need a user that is an administrator." is "Executadas à mão, essas ações precisam de um usuário que seja administrador.".
 - "This one Spook can fix for you, straight from the repair." is "Este o Spook consegue resolver para você, direto do reparo.".
 - "Add one directly to your own instance" is "Adicione um direto na sua instância".

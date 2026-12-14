@@ -1,6 +1,6 @@
 {
   "domain": "spook_count",
-  "name": "Count 👻",
+  "name": "Count",
   "codeowners": ["@frenck"],
   "config_flow": true,
   "documentation": "https://spook.boo/count",

@@ -1,5 +1,5 @@
 ```yaml [automations.yaml]
-# The same automation as in the editor 👻
+# The same automation as in the editor
 alias: Weekday morning lights
 triggers:
   - trigger: spook.cron

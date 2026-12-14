@@ -45,7 +45,7 @@
       "source": "856bc38b4f5c982a",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Schedule: Create a schedule 👻": "Calendarizzazione: Crea una calendarizzazione 👻",
+        "Schedule: Create a schedule": "Calendarizzazione: Crea una calendarizzazione",
         "Name": "Nome",
         "Monday": "Lunedì",
         "Schedule entity ID": "ID entità della calendarizzazione",
@@ -92,7 +92,7 @@
       "source": "e267aac0b0416dda",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Schedule: Delete a schedule 👻": "Calendarizzazione: Elimina una calendarizzazione 👻",
+        "Schedule: Delete a schedule": "Calendarizzazione: Elimina una calendarizzazione",
         "Entity ID": "ID entità",
         "Save": "Salva",
         "Attribute": "Attributo",
@@ -136,7 +136,7 @@
       "source": "8823ff37419864f7",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Schedule: Set the time blocks of a day 👻": "Calendarizzazione: Imposta le fasce orarie di un giorno 👻",
+        "Schedule: Set the time blocks of a day": "Calendarizzazione: Imposta le fasce orarie di un giorno",
         "Targets": "Destinatari",
         "Day": "Giorno",
         "Time blocks": "Fasce orarie",

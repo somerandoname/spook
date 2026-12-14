@@ -50,7 +50,7 @@
       "source": "a3257f851520ece2",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input button: Create an input button 👻": "Tasten-Eingabe: Tasten-Helfer anlegen 👻",
+        "Input button: Create an input button": "Tasten-Eingabe: Tasten-Helfer anlegen",
         "Name": "Name",
         "Input button entity ID": "Tasten-Entitäts-ID",
         "Icon": "Symbol",
@@ -77,7 +77,7 @@
       "source": "500ee89b17deec78",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input button: Delete an input button 👻": "Tasten-Eingabe: Tasten-Helfer löschen 👻",
+        "Input button: Delete an input button": "Tasten-Eingabe: Tasten-Helfer löschen",
         "Entity ID": "Entitäts-ID",
         "Save": "Speichern",
         "Attribute": "Attribut",
@@ -101,7 +101,7 @@
       "source": "8cccd3d124016bfe",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input button: Update an input button 👻": "Tasten-Eingabe: Tasten-Helfer aktualisieren 👻",
+        "Input button: Update an input button": "Tasten-Eingabe: Tasten-Helfer aktualisieren",
         "Targets": "Ziele",
         "Name": "Name",
         "Icon": "Symbol",

@@ -66,7 +66,7 @@
       "source": "c4367716fd405a05",
       "glossary": {
         "Add action": "アクションを追加",
-        "Script: Run in 👻": "スクリプト: 一定時間後に実行 👻",
+        "Script: Run in": "スクリプト: 一定時間後に実行",
         "Targets": "対象",
         "Duration": "期間",
         "Variables": "変数",
@@ -113,7 +113,7 @@
       "source": "cd2bbd51419136f8",
       "glossary": {
         "Add action": "アクションを追加",
-        "Script: Run at 👻": "スクリプト: 指定時刻に実行 👻",
+        "Script: Run at": "スクリプト: 指定時刻に実行",
         "Targets": "対象",
         "At": "時刻",
         "Save": "保存",
@@ -156,7 +156,7 @@
       "source": "726e82aeaa7f026a",
       "glossary": {
         "Add action": "アクションを追加",
-        "Script: Cancel scheduled run 👻": "スクリプト: スケジュールした実行をキャンセル 👻",
+        "Script: Cancel scheduled run": "スクリプト: スケジュールした実行をキャンセル",
         "Targets": "対象",
         "Save": "保存",
         "action": "アクション",
@@ -186,7 +186,7 @@
       "source": "e6a05f5f7c760964",
       "glossary": {
         "Add action": "アクションを追加",
-        "Script: List scheduled runs 👻": "スクリプト: スケジュールした実行を一覧表示 👻",
+        "Script: List scheduled runs": "スクリプト: スケジュールした実行を一覧表示",
         "Response variable": "応答変数",
         "Save": "保存",
         "action": "アクション",
@@ -216,7 +216,7 @@
       "source": "868674630c4e397e",
       "glossary": {
         "Add action": "アクションを追加",
-        "Script: Get traces 👻": "スクリプト: トレースを取得 👻",
+        "Script: Get traces": "スクリプト: トレースを取得",
         "Targets": "対象",
         "Response variable": "応答変数",
         "Save": "保存",

@@ -9,7 +9,7 @@
     "enabled": true,
     "automerge": true
   },
-  "commitMessagePrefix": "⬆️",
+  "commitMessagePrefix": "",
   "constraints": {
     "ghActionsLock": "v0.5.1"
   },

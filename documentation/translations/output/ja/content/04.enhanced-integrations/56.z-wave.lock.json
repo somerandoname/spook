@@ -47,7 +47,7 @@
       "glossary": {
         "Rebuild routes": "ルートを再構築する",
         "Add action": "アクションを追加",
-        "Z-Wave: Rebuild device routes 👻": "Z-Wave: デバイスのルートを再構築 👻",
+        "Z-Wave: Rebuild device routes": "Z-Wave: デバイスのルートを再構築",
         "Save": "保存",
         "Attribute": "属性",
         "Type": "タイプ",
@@ -93,7 +93,7 @@
         "Rebuild": "再構築",
         "Network": "ネットワーク",
         "Add action": "アクションを追加",
-        "Z-Wave: Rebuild network routes 👻": "Z-Wave: ネットワークのルートを再構築 👻",
+        "Z-Wave: Rebuild network routes": "Z-Wave: ネットワークのルートを再構築",
         "Save": "保存",
         "Attribute": "属性",
         "Type": "タイプ",
@@ -133,7 +133,7 @@
       "glossary": {
         "Re-interview": "再インタビュー",
         "Add action": "アクションを追加",
-        "Z-Wave: Re-interview devices 👻": "Z-Wave: デバイスを再インタビュー 👻",
+        "Z-Wave: Re-interview devices": "Z-Wave: デバイスを再インタビュー",
         "Save": "保存",
         "Attribute": "属性",
         "Type": "タイプ",

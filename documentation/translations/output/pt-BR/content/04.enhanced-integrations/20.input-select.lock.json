@@ -46,7 +46,7 @@
       "source": "7f141e7bfc34f6ec",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Input select: Create an input select 👻": "Entrada de seleção: Criar uma entrada de seleção 👻",
+        "Input select: Create an input select": "Entrada de seleção: Criar uma entrada de seleção",
         "Name": "Nome",
         "Options": "Opções",
         "Input select entity ID": "ID de entidade da entrada de seleção",
@@ -79,7 +79,7 @@
       "source": "169753f42545fd32",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Input select: Delete an input select 👻": "Entrada de seleção: Excluir uma entrada de seleção 👻",
+        "Input select: Delete an input select": "Entrada de seleção: Excluir uma entrada de seleção",
         "Entity ID": "ID da entidade",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -107,7 +107,7 @@
       "source": "7d75bd37999108f3",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Input select: Update an input select 👻": "Entrada de seleção: Atualizar uma entrada de seleção 👻",
+        "Input select: Update an input select": "Entrada de seleção: Atualizar uma entrada de seleção",
         "Targets": "Alvos",
         "Name": "Nome",
         "Options": "Opções",
@@ -141,7 +141,7 @@
       "source": "03e3cbcea4187e2a",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Input select: Add options 👻": "Entrada de seleção: Adicionar opções 👻",
+        "Input select: Add options": "Entrada de seleção: Adicionar opções",
         "Targets": "Alvos",
         "Options": "Opções",
         "Save": "Salvar",
@@ -169,7 +169,7 @@
       "source": "5d3cb6cf66830f21",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Input select: Remove options 👻": "Entrada de seleção: Remover opções 👻",
+        "Input select: Remove options": "Entrada de seleção: Remover opções",
         "Targets": "Alvos",
         "Options": "Opções",
         "Save": "Salvar",
@@ -197,7 +197,7 @@
       "source": "8dfb384bea4e7fef",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Input select: Select random option 👻": "Entrada de seleção: Selecionar uma opção ao acaso 👻",
+        "Input select: Select random option": "Entrada de seleção: Selecionar uma opção ao acaso",
         "Targets": "Alvos",
         "Options": "Opções",
         "Save": "Salvar",
@@ -223,7 +223,7 @@
       "source": "136aeba5514f924f",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Input select: Reverse options 👻": "Entrada de seleção: Inverter as opções 👻",
+        "Input select: Reverse options": "Entrada de seleção: Inverter as opções",
         "Targets": "Alvos",
         "Save": "Salvar",
         "action": "ação",
@@ -242,7 +242,7 @@
       "source": "b3230d17d0e58575",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Input select: Shuffle options 👻": "Entrada de seleção: Embaralhar as opções 👻",
+        "Input select: Shuffle options": "Entrada de seleção: Embaralhar as opções",
         "Targets": "Alvos",
         "Save": "Salvar",
         "action": "ação",
@@ -262,7 +262,7 @@
       "source": "1b288c4850489bb3",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Input select: Sort options 👻": "Entrada de seleção: Ordenar as opções 👻",
+        "Input select: Sort options": "Entrada de seleção: Ordenar as opções",
         "Targets": "Alvos",
         "Save": "Salvar",
         "action": "ação",

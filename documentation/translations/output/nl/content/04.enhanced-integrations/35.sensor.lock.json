@@ -41,7 +41,7 @@
       "glossary": {
         "Display precision": "Weergaveprecisie",
         "Add action": "Actie toevoegen",
-        "Sensor: Set display precision 👻": "Sensor: Weergaveprecisie instellen 👻",
+        "Sensor: Set display precision": "Sensor: Weergaveprecisie instellen",
         "Entity": "Entiteit",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -67,7 +67,7 @@
       "glossary": {
         "Unit of measurement": "Meeteenheid",
         "Add action": "Actie toevoegen",
-        "Sensor: Set unit of measurement 👻": "Sensor: Meeteenheid instellen 👻",
+        "Sensor: Set unit of measurement": "Sensor: Meeteenheid instellen",
         "Entity": "Entiteit",
         "Save": "Opslaan",
         "Attribute": "Attribuut",

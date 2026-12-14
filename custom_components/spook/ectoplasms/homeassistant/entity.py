@@ -28,7 +28,7 @@ class HomeAssistantSpookEntity(SpookEntity):
         version = async_get_loaded_integration(self.hass, DOMAIN).version
         return DeviceInfo(
             identifiers={(DOMAIN, homeassistant.DOMAIN)},
-            manufacturer="Spook 👻",
+            manufacturer="Spook",
             name="Home Assistant",
             sw_version=str(version) if version else None,
             configuration_url="https://spook.boo/devices-entities",

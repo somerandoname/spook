@@ -1449,7 +1449,7 @@ def test_the_fingerprint_ignores_how_the_yaml_was_laid_out() -> None:
         "blueprint:\n"
         "  name: Sensor Light\n"
         "  domain: automation\n"
-        "  description: Lights 💡 and a line long enough that a dumper is free to fold\n"
+        "  description: Lights and a line long enough that a dumper is free to fold\n"
         "    it wherever it likes.\n"
         "triggers: []\n"
     )

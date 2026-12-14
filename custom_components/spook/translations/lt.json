@@ -579,10 +579,10 @@
     },
     "config": {
         "abort": {
-            "already_spooked": "Spook jau vaidenasi šioje vietoje 👻\n\nVieno vaiduoklio namams visiškai pakanka. Spook rasite skiltyje [Prietaisai ir paslaugos](/config/integrations/integration/spook).",
-            "enabled_existing": "Spook vėl pabudo 👻\n\nDuokite jam akimirką apsidairyti. Viskas, ką jis randa, atsiranda skiltyje [Remontai](/config/repairs).",
-            "enable_failed": "Spook nenorėjo pabusti 👻\n\nPabandykite jį vėl įjungti patys skiltyje [Prietaisai ir paslaugos](/config/integrations/integration/spook).",
-            "kept_sleeping": "Spook toliau miega 👻\n\nPasiilgote? Pažadinti jį galite bet kada skiltyje [Prietaisai ir paslaugos](/config/integrations/integration/spook).",
+            "already_spooked": "Spook jau vaidenasi šioje vietoje\n\nVieno vaiduoklio namams visiškai pakanka. Spook rasite skiltyje [Prietaisai ir paslaugos](/config/integrations/integration/spook).",
+            "enabled_existing": "Spook vėl pabudo\n\nDuokite jam akimirką apsidairyti. Viskas, ką jis randa, atsiranda skiltyje [Remontai](/config/repairs).",
+            "enable_failed": "Spook nenorėjo pabusti\n\nPabandykite jį vėl įjungti patys skiltyje [Prietaisai ir paslaugos](/config/integrations/integration/spook).",
+            "kept_sleeping": "Spook toliau miega\n\nPasiilgote? Pažadinti jį galite bet kada skiltyje [Prietaisai ir paslaugos](/config/integrations/integration/spook).",
             "not_needed": "Čia nebėra ko nustatyti: šiuo prietaisu jau rūpinasi kažkas kitas.",
             "handed_off": "Toliau viską perima {name} sąranka.",
             "not_accepted": "Integracija {name} įdiegta, bet šio prietaiso nepriėmė: {reason}\n\nSpook jos šiam prietaisui nebesiūlys, kol Home Assistant nebus paleistas iš naujo.",
@@ -599,11 +599,11 @@
         },
         "step": {
             "user": {
-                "title": "Bū! Aš Spook, jūsų bičiulis 👻",
+                "title": "Bū! Aš Spook, jūsų bičiulis",
                 "description": "Naršau po jūsų Home Assistant ieškodamas vaiduoklių: dalykų, kuriuos jūsų automatizacijos, scenarijai ir prietaisų skydeliai vis dar naudoja, nors jų nebėra. Ir likučių, kurių niekas nesutvarkė. Ką randu aš, tą jūs rasite skiltyje „Remontai“.\n\nDar atsinešu papildomų veiksmų, sukėliklių, sąlygų ir pagalbininkų jūsų automatizacijoms.\n\nPasakysiu atvirai: aš nesu paties Home Assistant dalis. Jei mane įsileidus kas nors ims elgtis keistai, [pasakykite man]({issue_tracker_url}).\n\nAr galiu įsklęsti?"
             },
             "already_configured": {
-                "title": "Spook miega 👻",
+                "title": "Spook miega",
                 "description": "Spook jau nustatytas, bet kažkas jį išjungė. Pažadinti?",
                 "menu_options": {
                     "enable_existing": "Pažadinti Spook",
@@ -636,7 +636,7 @@
             }
         },
         "create_entry": {
-            "welcome": "Aš jau viduje 👻\n\nDuokite man kelias minutes apsidairyti. Greičiausiai šį bei tą rasiu. Visa tai jau buvo ir anksčiau. Šiandien niekas nesugedo. Radinius rasite skiltyje [Remontai](/config/repairs).\n\nNorite pamatyti, kaip laikosi jūsų namai, išreikšta skaičiumi? [Atidarykite mano skydelį](/spook). Vėliau jį rasite šoninėje juostoje pavadinimu **Spook**. Jo ten nėra? Eikite į **Nustatymai** > **Prietaisai ir paslaugos** > **Spook** ir pasirinkite **Spook nustatymai**.\n\nDar manęs nepažįstate? [Jūsų pirmos dešimt minučių]({documentation_url}/usage) viską aprodys."
+            "welcome": "Aš jau viduje\n\nDuokite man kelias minutes apsidairyti. Greičiausiai šį bei tą rasiu. Visa tai jau buvo ir anksčiau. Šiandien niekas nesugedo. Radinius rasite skiltyje [Remontai](/config/repairs).\n\nNorite pamatyti, kaip laikosi jūsų namai, išreikšta skaičiumi? [Atidarykite mano skydelį](/spook). Vėliau jį rasite šoninėje juostoje pavadinimu **Spook**. Jo ten nėra? Eikite į **Nustatymai** > **Prietaisai ir paslaugos** > **Spook** ir pasirinkite **Spook nustatymai**.\n\nDar manęs nepažįstate? [Jūsų pirmos dešimt minučių]({documentation_url}/usage) viską aprodys."
         },
         "error": {
             "not_installed": "Integracija {name} dar neįdiegta. Pirmiausia įdiekite ją Marketplace, tada pasirinkite „Tęsti“."
@@ -1040,7 +1040,7 @@
             "message": "Nurodykite keistiną minimumą, maksimumą arba žingsnį."
         },
         "spooked": {
-            "message": "Išgąsdinta! 👻"
+            "message": "Išgąsdinta!"
         },
         "timer_not_editable": {
             "message": "Šio laikmačio redaguoti negalima: {entity_id}."
@@ -1805,42 +1805,42 @@
     "issues": {
         "alert_unknown_entity_references": {
             "title": "{alert} stebi subjektą, kurio nebėra",
-            "description": "{alert} (`{entity_id}`) stebi subjektą, kurio neradau.\n\n{entities}\n\nĮspėjimas tyli net tada, kai tikėtumėtės, kad jis suveiks.\n\nSavo konfigūracijos skiltyje `alert:` nukreipkite įspėjimą į subjektą, kurį jis turi stebėti.\n\nSpook 👻 Jūsų bičiulis."
+            "description": "{alert} (`{entity_id}`) stebi subjektą, kurio neradau.\n\n{entities}\n\nĮspėjimas tyli net tada, kai tikėtumėtės, kad jis suveiks.\n\nSavo konfigūracijos skiltyje `alert:` nukreipkite įspėjimą į subjektą, kurį jis turi stebėti.\n\nSpook Jūsų bičiulis."
         },
         "alert_unknown_notifiers": {
             "title": "{alert} siunčia pranešimus per veiksmus, kurių nebėra",
-            "description": "{alert} (`{entity_id}`) siunčia pranešimus per veiksmus, kurių neradau.\n\n{notifiers}\n\nĮspėjimas vis tiek suveikia, bet šie pranešimai niekada neateina.\n\nĮspėjimo sąraše `notifiers:` pasirinkite juos pakeičiančius pranešimų veiksmus arba išimkite senuosius.\n\nSpook 👻 Jūsų bičiulis."
+            "description": "{alert} (`{entity_id}`) siunčia pranešimus per veiksmus, kurių neradau.\n\n{notifiers}\n\nĮspėjimas vis tiek suveikia, bet šie pranešimai niekada neateina.\n\nĮspėjimo sąraše `notifiers:` pasirinkite juos pakeičiančius pranešimų veiksmus arba išimkite senuosius.\n\nSpook Jūsų bičiulis."
         },
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) naudoja sritis, kurių jūsų namuose neradau.\n\n{areas}\n\nŠios sritys žingsniui nebepasako, kuriuos prietaisus naudoti.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite sritis, kurias turėjote omenyje, arba pašalinkite senąsias.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) naudoja sritis, kurių jūsų namuose neradau.\n\n{areas}\n\nŠios sritys žingsniui nebepasako, kuriuos prietaisus naudoti.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite sritis, kurias turėjote omenyje, arba pašalinkite senąsias.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} naudoja sritis, kurių nebėra"
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) naudoja sąlygas, kurių neradau.\n\n{conditions}\n\nHome Assistant negali įkelti šios automatizacijos, kol trūksta sąlygos tipo.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite kitą sąlygą arba atkurkite ją teikusią integraciją.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) naudoja sąlygas, kurių neradau.\n\n{conditions}\n\nHome Assistant negali įkelti šios automatizacijos, kol trūksta sąlygos tipo.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite kitą sąlygą arba atkurkite ją teikusią integraciją.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} naudoja sąlygas, kurių neradau"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) naudoja prietaisus, kurių jūsų namuose neradau.\n\n{devices}\n\nŠiuos prietaisus naudojantys žingsniai jų nebepasiekia.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite juos pakeitusius prietaisus arba pašalinkite nebeaktualius žingsnius.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) naudoja prietaisus, kurių jūsų namuose neradau.\n\n{devices}\n\nŠiuos prietaisus naudojantys žingsniai jų nebepasiekia.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite juos pakeitusius prietaisus arba pašalinkite nebeaktualius žingsnius.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} naudoja prietaisus, kurių nebėra"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) vis dar naudoja subjektų pavadinimus, kurių jūsų namuose neradau.\n\n{entities}\n\nŠiuos pavadinimus naudojantys žingsniai nebepasiekia savo tikslų.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite tai, kas juos pakeitė, arba pašalinkite juos iš žingsnių, kurie juos naudoja.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) vis dar naudoja subjektų pavadinimus, kurių jūsų namuose neradau.\n\n{entities}\n\nŠiuos pavadinimus naudojantys žingsniai nebepasiekia savo tikslų.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite tai, kas juos pakeitė, arba pašalinkite juos iš žingsnių, kurie juos naudoja.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} naudoja dalykus, kurių nebėra"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) naudoja aukštus, kurių jūsų namuose neradau.\n\n{floors}\n\nŠie aukštai žingsniui nebepasako, kuriuos prietaisus naudoti.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite aukštus, kuriuos turėjote omenyje, arba pašalinkite senuosius.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) naudoja aukštus, kurių jūsų namuose neradau.\n\n{floors}\n\nŠie aukštai žingsniui nebepasako, kuriuos prietaisus naudoti.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite aukštus, kuriuos turėjote omenyje, arba pašalinkite senuosius.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} naudoja aukštus, kurių nebėra"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) naudoja etiketes, kurių jūsų namuose neradau.\n\n{labels}\n\nŠias etiketes naudojantys žingsniai pagal jas nieko neberanda.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite etiketes, kurias turėjote omenyje, arba pašalinkite senąsias.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) naudoja etiketes, kurių jūsų namuose neradau.\n\n{labels}\n\nŠias etiketes naudojantys žingsniai pagal jas nieko neberanda.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite etiketes, kurias turėjote omenyje, arba pašalinkite senąsias.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} naudoja etiketes, kurių nebėra"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) kviečia veiksmus, kurių Home Assistant neradau.\n\n{services}\n\nVieną iš šių veiksmų kviečiantis žingsnis negali jo įvykdyti.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite juos pakeičiančius veiksmus arba atkurkite juos teikusią integraciją.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) kviečia veiksmus, kurių Home Assistant neradau.\n\n{services}\n\nVieną iš šių veiksmų kviečiantis žingsnis negali jo įvykdyti.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite juos pakeičiančius veiksmus arba atkurkite juos teikusią integraciją.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} kviečia veiksmus, kurių nebėra"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) naudoja sukėliklius, kurių neradau.\n\n{triggers}\n\nHome Assistant negali įkelti šios automatizacijos, kol trūksta sukėliklio tipo.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite kitą sukėliklį arba atkurkite jį teikusią integraciją.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) naudoja sukėliklius, kurių neradau.\n\n{triggers}\n\nHome Assistant negali įkelti šios automatizacijos, kol trūksta sukėliklio tipo.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite kitą sukėliklį arba atkurkite jį teikusią integraciją.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} naudoja sukėliklius, kurių neradau"
         },
         "empty_areas": {
@@ -1849,7 +1849,7 @@
                 "step": {
                     "init": {
                         "title": "Tuščia sritis: {area}",
-                        "description": "Sritis {area} neturi nei prietaisų, nei subjektų, ir niekas jos nemini.\n\nPašalinkite ją arba palikite, ir Spook liausis apie ją priminęs.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "Sritis {area} neturi nei prietaisų, nei subjektų, ir niekas jos nemini.\n\nPašalinkite ją arba palikite, ir Spook liausis apie ją priminęs.\n\nSpook Jūsų bičiulis.",
                         "menu_options": {
                             "remove": "Pašalinti šią tuščią sritį",
                             "ignore": "Palikti, nebeprimink",
@@ -1870,7 +1870,7 @@
                 "step": {
                     "init": {
                         "title": "Tuščias aukštas: {floor}",
-                        "description": "Aukštas {floor} neturi sričių, ir niekas jo nemini.\n\nPašalinkite jį arba palikite, ir Spook liausis apie jį priminęs.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "Aukštas {floor} neturi sričių, ir niekas jo nemini.\n\nPašalinkite jį arba palikite, ir Spook liausis apie jį priminęs.\n\nSpook Jūsų bičiulis.",
                         "menu_options": {
                             "remove": "Pašalinti šį tuščią aukštą",
                             "ignore": "Palikti, nebeprimink",
@@ -1891,7 +1891,7 @@
                 "step": {
                     "init": {
                         "title": "Jūsų energijos prietaisų skydelis naudoja subjektus, kurių neradau",
-                        "description": "Jūsų energijos prietaisų skydelis naudoja subjektus, kurių neradau.\n\n{entities}\n\nSkydelis iš jų nebegauna naujų rodmenų. Jei jutiklis buvo pervadintas, pasirinkite jį iš naujo [energijos nustatymuose](/config/energy), kad jo istorija liktų skydelyje.\n\nGaliu išimti įrašus, pažymėtus kaip ištrintus. Pašalinus skaitiklį, iš skydelio dingsta jo šaltinis ar prietaisas kartu su istorija. Pašalinus kainą ar išlaidas, tik išvalomas tas nustatymas. Statistika lieka išsaugota. Kitus įrašus patikrinkite patys arba pasakykite man juos praleisti.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "Jūsų energijos prietaisų skydelis naudoja subjektus, kurių neradau.\n\n{entities}\n\nSkydelis iš jų nebegauna naujų rodmenų. Jei jutiklis buvo pervadintas, pasirinkite jį iš naujo [energijos nustatymuose](/config/energy), kad jo istorija liktų skydelyje.\n\nGaliu išimti įrašus, pažymėtus kaip ištrintus. Pašalinus skaitiklį, iš skydelio dingsta jo šaltinis ar prietaisas kartu su istorija. Pašalinus kainą ar išlaidas, tik išvalomas tas nustatymas. Statistika lieka išsaugota. Kitus įrašus patikrinkite patys arba pasakykite man juos praleisti.\n\nSpook Jūsų bičiulis.",
                         "menu_options": {
                             "remove": "Išimti ištrintuosius iš energijos konfigūracijos",
                             "manage": "Padarysiu savarankiškai",
@@ -1913,7 +1913,7 @@
                 "step": {
                     "init": {
                         "title": "{group} turi trūkstamų narių",
-                        "description": "{group} (`{entity_id}`) turi narių, kurių neradau.\n\n{entities}\n\nTrūkstami nariai negali perduoti grupei savo būsenos.\n\nSąsajoje sukurtoje grupėje galiu pakeisti pervadintą narį nauju jo subjekto ID. Narį šalinu tik tada, kai Home Assistant pažymėjo jį kaip ištrintą. Bet kurio kito gali tiesiog dar nebūti, pavyzdžiui, jei tai vis dar paleidžiamos integracijos subjektas, todėl tokius patikrinkite patys. Arba pasakykite man juos praleisti.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "{group} (`{entity_id}`) turi narių, kurių neradau.\n\n{entities}\n\nTrūkstami nariai negali perduoti grupei savo būsenos.\n\nSąsajoje sukurtoje grupėje galiu pakeisti pervadintą narį nauju jo subjekto ID. Narį šalinu tik tada, kai Home Assistant pažymėjo jį kaip ištrintą. Bet kurio kito gali tiesiog dar nebūti, pavyzdžiui, jei tai vis dar paleidžiamos integracijos subjektas, todėl tokius patikrinkite patys. Arba pasakykite man juos praleisti.\n\nSpook Jūsų bičiulis.",
                         "menu_options": {
                             "remove": "Pašalinti ištrintus narius",
                             "manage": "Sutvarkysiu savarankiškai",
@@ -1932,19 +1932,19 @@
             }
         },
         "homekit_unknown_entity_references": {
-            "description": "{bridge} naudoja filtrą su subjektų pavadinimais, kurių neradau.\n\n{entities}\n\nSenuoju pavadinimu įtrauktas subjektas dingsta iš programėlės Home. Senuoju pavadinimu paslėptas subjektas joje gali vėl atsirasti. Kai dingsta su priedu susietas jutiklis, pavyzdžiui, jo baterijos ar durų skambučio, kartu dingsta ir ta priedo dalis.\n\nAtidarykite [HomeKit Bridge](/config/integrations/integration/homekit), prie šio tilto pasirinkite **Konfigūruoti** ir iš naujo pasirinkite subjektus. HomeKit jutiklius su priedu susieja pats, o **Konfigūruoti** tų sąsajų nerodo: grąžinkite jutikliui senąjį subjekto ID arba pašalinkite šį tiltą ir pridėkite jį iš naujo.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "{bridge} naudoja filtrą su subjektų pavadinimais, kurių neradau.\n\n{entities}\n\nSenuoju pavadinimu įtrauktas subjektas dingsta iš programėlės Home. Senuoju pavadinimu paslėptas subjektas joje gali vėl atsirasti. Kai dingsta su priedu susietas jutiklis, pavyzdžiui, jo baterijos ar durų skambučio, kartu dingsta ir ta priedo dalis.\n\nAtidarykite [HomeKit Bridge](/config/integrations/integration/homekit), prie šio tilto pasirinkite **Konfigūruoti** ir iš naujo pasirinkite subjektus. HomeKit jutiklius su priedu susieja pats, o **Konfigūruoti** tų sąsajų nerodo: grąžinkite jutikliui senąjį subjekto ID arba pašalinkite šį tiltą ir pridėkite jį iš naujo.\n\nSpook Jūsų bičiulis.",
             "title": "{bridge} nurodo subjektus, kurių nebėra"
         },
         "homekit_unknown_entity_references_yaml": {
-            "description": "{bridge} naudoja filtrą su subjektų pavadinimais, kurių neradau.\n\n{entities}\n\nSenuoju pavadinimu įtrauktas subjektas dingsta iš programėlės Home. Senuoju pavadinimu paslėptas subjektas joje gali vėl atsirasti. Kai dingsta su priedu susietas jutiklis, pavyzdžiui, jo baterijos ar durų skambučio, kartu dingsta ir ta priedo dalis.\n\nRedaguokite šio tilto `filter` skiltyje `homekit:` savo YAML konfigūracijoje. Pakeiskite senuosius pavadinimus arba išimkite juos. Susietas jutiklis yra to priedo, su kuriuo jis susietas, `entity_config` dalyje.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "{bridge} naudoja filtrą su subjektų pavadinimais, kurių neradau.\n\n{entities}\n\nSenuoju pavadinimu įtrauktas subjektas dingsta iš programėlės Home. Senuoju pavadinimu paslėptas subjektas joje gali vėl atsirasti. Kai dingsta su priedu susietas jutiklis, pavyzdžiui, jo baterijos ar durų skambučio, kartu dingsta ir ta priedo dalis.\n\nRedaguokite šio tilto `filter` skiltyje `homekit:` savo YAML konfigūracijoje. Pakeiskite senuosius pavadinimus arba išimkite juos. Susietas jutiklis yra to priedo, su kuriuo jis susietas, `entity_config` dalyje.\n\nSpook Jūsų bičiulis.",
             "title": "{bridge} nurodo subjektus, kurių nebėra"
         },
         "lovelace_missing_resources": {
-            "description": "Šie prietaisų skydelių ištekliai rodo į failus, kurių neradau.\n\n{resources}\n\nKortelė, kuriai reikia vieno iš jų, neįkeliama. Dažniausiai pasirinktinė kortelė buvo pašalinta, o jos išteklius liko.\n\nAtidarykite [Išteklių puslapį](/config/lovelace/resources) ir pataisykite arba pašalinkite šiuos išteklius. Jis slepiasi po trimis taškais viršuje dešinėje, prietaisų skydelių puslapyje.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "Šie prietaisų skydelių ištekliai rodo į failus, kurių neradau.\n\n{resources}\n\nKortelė, kuriai reikia vieno iš jų, neįkeliama. Dažniausiai pasirinktinė kortelė buvo pašalinta, o jos išteklius liko.\n\nAtidarykite [Išteklių puslapį](/config/lovelace/resources) ir pataisykite arba pašalinkite šiuos išteklius. Jis slepiasi po trimis taškais viršuje dešinėje, prietaisų skydelių puslapyje.\n\nSpook Jūsų bičiulis.",
             "title": "Prietaisų skydelių ištekliai rodo į failus, kurių nebėra"
         },
         "lovelace_missing_resources_yaml": {
-            "description": "Šie prietaisų skydelių ištekliai rodo į failus, kurių neradau.\n\n{resources}\n\nKortelė, kuriai reikia vieno iš jų, neįkeliama. Dažniausiai pasirinktinė kortelė buvo pašalinta, o jos išteklius liko.\n\nŠie ištekliai yra jūsų YAML konfigūracijoje. Pataisykite arba pašalinkite juos savo prietaisų skydelių konfigūracijos skiltyje `resources:`.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "Šie prietaisų skydelių ištekliai rodo į failus, kurių neradau.\n\n{resources}\n\nKortelė, kuriai reikia vieno iš jų, neįkeliama. Dažniausiai pasirinktinė kortelė buvo pašalinta, o jos išteklius liko.\n\nŠie ištekliai yra jūsų YAML konfigūracijoje. Pataisykite arba pašalinkite juos savo prietaisų skydelių konfigūracijos skiltyje `resources:`.\n\nSpook Jūsų bičiulis.",
             "title": "Prietaisų skydelių ištekliai rodo į failus, kurių nebėra"
         },
         "lovelace_duplicate_resources": {
@@ -1953,7 +1953,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} yra prietaisų skydelio išteklius daugiau nei kartą",
-                        "description": "Šis prietaisų skydelio išteklius nurodytas daugiau nei kartą. Kiek kartų: {count}\n\n{resources}\n\nNaršyklė įkelia kiekvieną kopiją. Kortelė užsiregistruoja su pirmąja, o kita nepavyksta, ir tai atrodo kaip sugedusi kortelė. Dažniausiai naujos versijos išteklius buvo pridėtas greta senojo.\n\nGaliu išvalyti papildomas kopijas ir palikti paskutinę pridėtą.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "Šis prietaisų skydelio išteklius nurodytas daugiau nei kartą. Kiek kartų: {count}\n\n{resources}\n\nNaršyklė įkelia kiekvieną kopiją. Kortelė užsiregistruoja su pirmąja, o kita nepavyksta, ir tai atrodo kaip sugedusi kortelė. Dažniausiai naujos versijos išteklius buvo pridėtas greta senojo.\n\nGaliu išvalyti papildomas kopijas ir palikti paskutinę pridėtą.\n\nSpook Jūsų bičiulis.",
                         "menu_options": {
                             "remove": "Išvalyti papildomas kopijas, palikti naujausią",
                             "ignore": "Palikti, nebeprimink",
@@ -1969,15 +1969,15 @@
             }
         },
         "lovelace_unknown_area_references": {
-            "description": "{dashboard} naudoja sritis, kurių jūsų namuose neradau.\n\n{areas}\n\nŠias sritis naudojančios kortelės neranda jose esančių prietaisų.\n\n[Redaguokite prietaisų skydelį]({edit}) ir pasirinkite sritis, kurias turėjote omenyje, arba pašalinkite senąsias.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "{dashboard} naudoja sritis, kurių jūsų namuose neradau.\n\n{areas}\n\nŠias sritis naudojančios kortelės neranda jose esančių prietaisų.\n\n[Redaguokite prietaisų skydelį]({edit}) ir pasirinkite sritis, kurias turėjote omenyje, arba pašalinkite senąsias.\n\nSpook Jūsų bičiulis.",
             "title": "{dashboard} naudoja sritis, kurių nebėra"
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) vis dar naudoja subjektų pavadinimus, kurių jūsų namuose neradau.\n\n{entities}\n\nSu šiais pavadinimais kortelės negali nei parodyti dabartinės reikšmės, nei ko nors valdyti.\n\n[Redaguokite prietaisų skydelį]({edit}) ir pasirinkite esamus subjektus arba pašalinkite senuosius iš kortelių, kurios juos naudoja.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{dashboard}]({edit}) vis dar naudoja subjektų pavadinimus, kurių jūsų namuose neradau.\n\n{entities}\n\nSu šiais pavadinimais kortelės negali nei parodyti dabartinės reikšmės, nei ko nors valdyti.\n\n[Redaguokite prietaisų skydelį]({edit}) ir pasirinkite esamus subjektus arba pašalinkite senuosius iš kortelių, kurios juos naudoja.\n\nSpook Jūsų bičiulis.",
             "title": "{dashboard} naudoja dalykus, kurių nebėra"
         },
         "lovelace_unknown_service_references": {
-            "description": "[{dashboard}]({edit}) kviečia veiksmus, kurių Home Assistant neradau.\n\n{services}\n\nVieną iš šių veiksmų kviečiantis mygtukas jį pasirinkus nieko nedaro.\n\n[Redaguokite prietaisų skydelį]({edit}) ir pasirinkite juos pakeičiančius veiksmus arba atkurkite juos teikusią integraciją.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{dashboard}]({edit}) kviečia veiksmus, kurių Home Assistant neradau.\n\n{services}\n\nVieną iš šių veiksmų kviečiantis mygtukas jį pasirinkus nieko nedaro.\n\n[Redaguokite prietaisų skydelį]({edit}) ir pasirinkite juos pakeičiančius veiksmus arba atkurkite juos teikusią integraciją.\n\nSpook Jūsų bičiulis.",
             "title": "{dashboard} kviečia veiksmus, kurių nebėra"
         },
         "min_max_unknown_sources": {
@@ -1986,7 +1986,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} naudoja jutiklius, kurių neradau",
-                        "description": "{helper} (`{entity_id}`) jungia jutiklių, kurių neradau, rodmenis.\n\n{sources}\n\nŠie jutikliai prie rezultato jokiais rodmenimis neprisideda.\n\nPasirinkite juos pakeičiančius jutiklius pagalbininko nustatymuose, leiskite man pašalinti tuos, kurie pažymėti kaip ištrinti, arba pasakykite man juos praleisti.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "{helper} (`{entity_id}`) jungia jutiklių, kurių neradau, rodmenis.\n\n{sources}\n\nŠie jutikliai prie rezultato jokiais rodmenimis neprisideda.\n\nPasirinkite juos pakeičiančius jutiklius pagalbininko nustatymuose, leiskite man pašalinti tuos, kurie pažymėti kaip ištrinti, arba pasakykite man juos praleisti.\n\nSpook Jūsų bičiulis.",
                         "menu_options": {
                             "remove": "Pašalinti ištrintus narius",
                             "manage": "Sutvarkysiu savarankiškai",
@@ -2003,7 +2003,7 @@
             }
         },
         "notify_unknown_group_members": {
-            "description": "Pranešimų grupė `{group}` siunčia pranešimus per veiksmus, kurių neradau.\n\n{members}\n\nKiti nariai savo pranešimus vis tiek gauna. Šie gavėjai negauna nieko.\n\nGrupės sąraše `services:` naudokite esamus pranešimų veiksmus arba išimkite senuosius.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "Pranešimų grupė `{group}` siunčia pranešimus per veiksmus, kurių neradau.\n\n{members}\n\nKiti nariai savo pranešimus vis tiek gauna. Šie gavėjai negauna nieko.\n\nGrupės sąraše `services:` naudokite esamus pranešimų veiksmus arba išimkite senuosius.\n\nSpook Jūsų bičiulis.",
             "title": "{group} siunčia pranešimus per veiksmus, kurių nebėra"
         },
         "orphaned_statistics": {
@@ -2012,7 +2012,7 @@
                 "step": {
                     "init": {
                         "title": "Ilgalaikė statistika be subjekto",
-                        "description": "Home Assistant saugo ilgalaikę šių dalykų statistiką, bet jokio subjekto prie jos nebėra.\n\n{statistics}\n\nDažniausiai jutiklis buvo pašalintas, o jo istorija liko. Ji užima vietą jūsų duomenų bazėje ir siūloma kaip pasirinkimas grafikuose bei energijos prietaisų skydelyje.\n\nGaliu ją išvalyti. Tada ta istorija prarandama visam laikui, todėl pirma pažiūriu dar kartą ir neliečiu nieko, kas per tą laiką sugrįžo.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "Home Assistant saugo ilgalaikę šių dalykų statistiką, bet jokio subjekto prie jos nebėra.\n\n{statistics}\n\nDažniausiai jutiklis buvo pašalintas, o jo istorija liko. Ji užima vietą jūsų duomenų bazėje ir siūloma kaip pasirinkimas grafikuose bei energijos prietaisų skydelyje.\n\nGaliu ją išvalyti. Tada ta istorija prarandama visam laikui, todėl pirma pažiūriu dar kartą ir neliečiu nieko, kas per tą laiką sugrįžo.\n\nSpook Jūsų bičiulis.",
                         "menu_options": {
                             "remove": "Išvalyti šią statistiką",
                             "manage": "Padarysiu savarankiškai",
@@ -2035,7 +2035,7 @@
                 "step": {
                     "init": {
                         "title": "{person} naudoja sekiklius, kurių neradau",
-                        "description": "{person} naudoja įrenginių sekiklius, kurių neradau.\n\n{device_trackers}\n\nŠie sekikliai negali atnaujinti šio asmens buvimo vietos.\n\nAtnaujinkite sekiklius patys, leiskite man pašalinti tuos, kurie pažymėti kaip ištrinti, arba pasakykite man juos praleisti.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "{person} naudoja įrenginių sekiklius, kurių neradau.\n\n{device_trackers}\n\nŠie sekikliai negali atnaujinti šio asmens buvimo vietos.\n\nAtnaujinkite sekiklius patys, leiskite man pašalinti tuos, kurie pažymėti kaip ištrinti, arba pasakykite man juos praleisti.\n\nSpook Jūsų bičiulis.",
                         "menu_options": {
                             "remove": "Pašalinti ištrintus įrenginių sekiklius",
                             "ignore": "Palikti, nebeprimink",
@@ -2052,68 +2052,68 @@
             }
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name} turi praleisti zonas, kurių neradau.\n\n{zones}\n\nŠie pavadinimai nieko nedaro. Jei zona buvo pervadinta, joje esantys žmonės nebepraleidžiami.\n\nRedaguokite artumo nustatymus ir pasirinkite zonas, kurias norite praleisti, arba išimkite senuosius pavadinimus.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "{name} turi praleisti zonas, kurių neradau.\n\n{zones}\n\nŠie pavadinimai nieko nedaro. Jei zona buvo pervadinta, joje esantys žmonės nebepraleidžiami.\n\nRedaguokite artumo nustatymus ir pasirinkite zonas, kurias norite praleisti, arba išimkite senuosius pavadinimus.\n\nSpook Jūsų bičiulis.",
             "title": "{name} praleidžia zonas, kurių nebėra"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name} seka žmones ar įrenginių sekiklius, kurių neradau.\n\n{entities}\n\nArtumo integracija negali atnaujinti atstumų iki jų.\n\nRedaguokite artumo nustatymus ir pasirinkite esamus žmones ar sekiklius arba išimkite senuosius.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "{name} seka žmones ar įrenginių sekiklius, kurių neradau.\n\n{entities}\n\nArtumo integracija negali atnaujinti atstumų iki jų.\n\nRedaguokite artumo nustatymus ir pasirinkite esamus žmones ar sekiklius arba išimkite senuosius.\n\nSpook Jūsų bičiulis.",
             "title": "{name} seka žmones ar prietaisus, kurių nebėra"
         },
         "proximity_unknown_zone": {
-            "description": "{name} matuoja atstumą iki zonos, kurios neradau: `{zone}`.\n\nBe tos zonos artumo integracija negali pasakyti, kaip toli kas nors yra.\n\nZona parenkama nustatant artumo integraciją ir vėliau nesikeičia. Pašalinkite šią artumo konfigūraciją ir, jei jos dar reikia, nustatykite ją iš naujo su esama zona.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "{name} matuoja atstumą iki zonos, kurios neradau: `{zone}`.\n\nBe tos zonos artumo integracija negali pasakyti, kaip toli kas nors yra.\n\nZona parenkama nustatant artumo integraciją ir vėliau nesikeičia. Pašalinkite šią artumo konfigūraciją ir, jei jos dar reikia, nustatykite ją iš naujo su esama zona.\n\nSpook Jūsų bičiulis.",
             "title": "Zonos {zone} nebėra"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) vis dar naudoja subjektų pavadinimus, kurių jūsų namuose neradau.\n\n{entities}\n\nSuaktyvinus sceną, šie subjektai nepasikeis.\n\n[Redaguokite sceną]({edit}) ir pasirinkite subjektus, kurie juos pakeitė, arba išimkite juos iš scenos.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{scene}]({edit}) vis dar naudoja subjektų pavadinimus, kurių jūsų namuose neradau.\n\n{entities}\n\nSuaktyvinus sceną, šie subjektai nepasikeis.\n\n[Redaguokite sceną]({edit}) ir pasirinkite subjektus, kurie juos pakeitė, arba išimkite juos iš scenos.\n\nSpook Jūsų bičiulis.",
             "title": "{scene} naudoja dalykus, kurių nebėra"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) naudoja sritis, kurių jūsų namuose neradau.\n\n{areas}\n\nŠios sritys žingsniui nebepasako, kuriuos prietaisus naudoti.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite sritis, kurias turėjote omenyje, arba pašalinkite senąsias.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) naudoja sritis, kurių jūsų namuose neradau.\n\n{areas}\n\nŠios sritys žingsniui nebepasako, kuriuos prietaisus naudoti.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite sritis, kurias turėjote omenyje, arba pašalinkite senąsias.\n\nSpook Jūsų bičiulis.",
             "title": "{script} naudoja sritis, kurių nebėra"
         },
         "script_unknown_condition_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) naudoja sąlygas, kurių neradau.\n\n{conditions}\n\nHome Assistant negali įkelti šio scenarijaus, kol trūksta sąlygos tipo.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite kitą sąlygą arba atkurkite ją teikusią integraciją.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) naudoja sąlygas, kurių neradau.\n\n{conditions}\n\nHome Assistant negali įkelti šio scenarijaus, kol trūksta sąlygos tipo.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite kitą sąlygą arba atkurkite ją teikusią integraciją.\n\nSpook Jūsų bičiulis.",
             "title": "{script} naudoja sąlygas, kurių neradau"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) naudoja prietaisus, kurių jūsų namuose neradau.\n\n{devices}\n\nŠiuos prietaisus naudojantys žingsniai jų nebepasiekia.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite juos pakeitusius prietaisus arba pašalinkite nebeaktualius žingsnius.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) naudoja prietaisus, kurių jūsų namuose neradau.\n\n{devices}\n\nŠiuos prietaisus naudojantys žingsniai jų nebepasiekia.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite juos pakeitusius prietaisus arba pašalinkite nebeaktualius žingsnius.\n\nSpook Jūsų bičiulis.",
             "title": "{script} naudoja prietaisus, kurių nebėra"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) vis dar naudoja subjektų pavadinimus, kurių jūsų namuose neradau.\n\n{entities}\n\nŠiuos pavadinimus naudojantys žingsniai nebepasiekia savo tikslų.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite tai, kas juos pakeitė, arba pašalinkite juos iš žingsnių, kurie juos naudoja.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) vis dar naudoja subjektų pavadinimus, kurių jūsų namuose neradau.\n\n{entities}\n\nŠiuos pavadinimus naudojantys žingsniai nebepasiekia savo tikslų.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite tai, kas juos pakeitė, arba pašalinkite juos iš žingsnių, kurie juos naudoja.\n\nSpook Jūsų bičiulis.",
             "title": "{script} naudoja dalykus, kurių nebėra"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) naudoja aukštus, kurių jūsų namuose neradau.\n\n{floors}\n\nŠie aukštai žingsniui nebepasako, kuriuos prietaisus naudoti.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite aukštus, kuriuos turėjote omenyje, arba pašalinkite senuosius.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) naudoja aukštus, kurių jūsų namuose neradau.\n\n{floors}\n\nŠie aukštai žingsniui nebepasako, kuriuos prietaisus naudoti.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite aukštus, kuriuos turėjote omenyje, arba pašalinkite senuosius.\n\nSpook Jūsų bičiulis.",
             "title": "{script} naudoja aukštus, kurių nebėra"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) naudoja etiketes, kurių jūsų namuose neradau.\n\n{labels}\n\nŠias etiketes naudojantys žingsniai pagal jas nieko neberanda.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite etiketes, kurias turėjote omenyje, arba pašalinkite senąsias.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) naudoja etiketes, kurių jūsų namuose neradau.\n\n{labels}\n\nŠias etiketes naudojantys žingsniai pagal jas nieko neberanda.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite etiketes, kurias turėjote omenyje, arba pašalinkite senąsias.\n\nSpook Jūsų bičiulis.",
             "title": "{script} naudoja etiketes, kurių nebėra"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) kviečia veiksmus, kurių Home Assistant neradau.\n\n{services}\n\nVieną iš šių veiksmų kviečiantis žingsnis negali jo įvykdyti.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite juos pakeičiančius veiksmus arba atkurkite juos teikusią integraciją.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) kviečia veiksmus, kurių Home Assistant neradau.\n\n{services}\n\nVieną iš šių veiksmų kviečiantis žingsnis negali jo įvykdyti.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite juos pakeičiančius veiksmus arba atkurkite juos teikusią integraciją.\n\nSpook Jūsų bičiulis.",
             "title": "{script} kviečia veiksmus, kurių nebėra"
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) naudoja sukėliklius, kurių neradau.\n\n{triggers}\n\nHome Assistant negali įkelti šio scenarijaus, kol trūksta sukėliklio tipo.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite kitą sukėliklį arba atkurkite jį teikusią integraciją.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) naudoja sukėliklius, kurių neradau.\n\n{triggers}\n\nHome Assistant negali įkelti šio scenarijaus, kol trūksta sukėliklio tipo.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite kitą sukėliklį arba atkurkite jį teikusią integraciją.\n\nSpook Jūsų bičiulis.",
             "title": "{script} naudoja sukėliklius, kurių neradau"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) vis dar naudoja subjektų pavadinimus, kurių jūsų namuose neradau.\n\n{entities}\n\nŠablonas negali nuskaityti šių subjektų dabartinės reikšmės.\n\nRedaguokite šablono pagalbininką ir naudokite esamus subjektų ID arba pašalinkite senuosius.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) vis dar naudoja subjektų pavadinimus, kurių jūsų namuose neradau.\n\n{entities}\n\nŠablonas negali nuskaityti šių subjektų dabartinės reikšmės.\n\nRedaguokite šablono pagalbininką ir naudokite esamus subjektų ID arba pašalinkite senuosius.\n\nSpook Jūsų bičiulis.",
             "title": "{helper} naudoja dalykus, kurių nebėra"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) kviečia veiksmus, kurių Home Assistant neradau.\n\n{services}\n\nŠablonas negali įvykdyti šių veiksmų.\n\nRedaguokite šablono pagalbininką ir pasirinkite juos pakeičiančius veiksmus arba atkurkite juos teikusią integraciją.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) kviečia veiksmus, kurių Home Assistant neradau.\n\n{services}\n\nŠablonas negali įvykdyti šių veiksmų.\n\nRedaguokite šablono pagalbininką ir pasirinkite juos pakeičiančius veiksmus arba atkurkite juos teikusią integraciją.\n\nSpook Jūsų bičiulis.",
             "title": "{helper} kviečia veiksmus, kurių nebėra"
         },
         "unknown_customized_entities": {
-            "description": "Jūsų `customize:` nustatymuose minimi subjektai, kurių neradau.\n\n{entities}\n\nČia pasirinkti pavadinimai, piktogramos ar kiti nustatymai nebeturi kam galioti.\n\nRedaguokite `customize:` savo konfigūracijoje. Perkelkite nustatymus dabartiniams subjektų ID arba pašalinkite įrašus, kurių nebereikia.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "Jūsų `customize:` nustatymuose minimi subjektai, kurių neradau.\n\n{entities}\n\nČia pasirinkti pavadinimai, piktogramos ar kiti nustatymai nebeturi kam galioti.\n\nRedaguokite `customize:` savo konfigūracijoje. Perkelkite nustatymus dabartiniams subjektų ID arba pašalinkite įrašus, kurių nebereikia.\n\nSpook Jūsų bičiulis.",
             "title": "Jūsų pritaikymuose minimi nebeesantys subjektai"
         },
         "unknown_engines": {
             "title": "Asistentas {pipeline} naudoja nebeesančius balso variklius",
-            "description": "Asistentas {pipeline} remiasi balso varikliais, kurių neradau.\n\n{engines}\n\nBalso užklausa sustoja pasiekusi žingsnį, kuriam reikia vieno iš šių variklių.\n\nAtidarykite šį asistentą skiltyje [Balso asistentai](/config/voice-assistants/assistants) ir kiekvienam trūkstamam varikliui pasirinkite pakaitalą.\n\nSpook 👻 Jūsų bičiulis."
+            "description": "Asistentas {pipeline} remiasi balso varikliais, kurių neradau.\n\n{engines}\n\nBalso užklausa sustoja pasiekusi žingsnį, kuriam reikia vieno iš šių variklių.\n\nAtidarykite šį asistentą skiltyje [Balso asistentai](/config/voice-assistants/assistants) ir kiekvienam trūkstamam varikliui pasirinkite pakaitalą.\n\nSpook Jūsų bičiulis."
         },
         "unknown_helper_source_references": {
             "title": "Pagalbininkas {helper} naudoja šaltinius, kurių neradau",
@@ -2121,7 +2121,7 @@
                 "step": {
                     "init": {
                         "title": "Pagalbininkas {helper} naudoja šaltinius, kurių neradau",
-                        "description": "Pagalbininkas {helper} (`{domain}`, `{entity_id}`) naudoja šaltinius, kurių neradau.\n\n{sources}\n\nIš šių šaltinių pagalbininkas negali gauti atnaujinimų. {usage}\n\nPatikrinkite šaltinių nustatymus patys arba pasakykite man šį pagalbininką praleisti. Jei kiekvienas trūkstamas šaltinis pažymėtas kaip ištrintas, galiu pašalinti visą pagalbininką.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "Pagalbininkas {helper} (`{domain}`, `{entity_id}`) naudoja šaltinius, kurių neradau.\n\n{sources}\n\nIš šių šaltinių pagalbininkas negali gauti atnaujinimų. {usage}\n\nPatikrinkite šaltinių nustatymus patys arba pasakykite man šį pagalbininką praleisti. Jei kiekvienas trūkstamas šaltinis pažymėtas kaip ištrintas, galiu pašalinti visą pagalbininką.\n\nSpook Jūsų bičiulis.",
                         "menu_options": {
                             "remove": "Pašalinti šį pagalbininką",
                             "manage": "Sutvarkysiu savarankiškai",
@@ -2142,7 +2142,7 @@
                 "step": {
                     "init": {
                         "title": "Nenaudojamas brėžinys: {blueprint}",
-                        "description": "Brėžinio {blueprint} nenaudoja joks {domain}.\n\nPašalinkite jį arba palikite, ir Spook liausis apie jį priminęs.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "Brėžinio {blueprint} nenaudoja joks {domain}.\n\nPašalinkite jį arba palikite, ir Spook liausis apie jį priminęs.\n\nSpook Jūsų bičiulis.",
                         "menu_options": {
                             "remove": "Pašalinti šį nenaudojamą brėžinį",
                             "ignore": "Palikti, nebeprimink",
@@ -2162,7 +2162,7 @@
                 "step": {
                     "init": {
                         "title": "Nenaudojama etiketė: {label}",
-                        "description": "Etiketė {label} nepriskirta jokiam subjektui, prietaisui ar sričiai, ir niekas jos nemini.\n\nPašalinkite ją arba palikite, ir Spook liausis apie ją priminęs.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "Etiketė {label} nepriskirta jokiam subjektui, prietaisui ar sričiai, ir niekas jos nemini.\n\nPašalinkite ją arba palikite, ir Spook liausis apie ją priminęs.\n\nSpook Jūsų bičiulis.",
                         "menu_options": {
                             "remove": "Pašalinti šią nenaudojamą etiketę",
                             "ignore": "Palikti, nebeprimink",
@@ -2194,7 +2194,7 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Reikia paleisti iš naujo",
-                        "description": "Kad Spook 👻 galėtų baigti sąranką, Home Assistant reikia paleisti iš naujo.\n\nPasirinkite „Pateikti“, kad Home Assistant būtų paleistas iš naujo dabar.\n\nSpook 👻 Jūsų bičiulis."
+                        "description": "Kad Spook galėtų baigti sąranką, Home Assistant reikia paleisti iš naujo.\n\nPasirinkite „Pateikti“, kad Home Assistant būtų paleistas iš naujo dabar.\n\nSpook Jūsų bičiulis."
                     }
                 }
             }
@@ -2205,7 +2205,7 @@
                 "step": {
                     "init": {
                         "title": "Srities {area} temperatūros jutiklio nebėra",
-                        "description": "Sritis {area} naudoja temperatūros jutiklį, kurio neradau.\n\n{entities}\n\nAssist ir sričių kortelės negali iš jo gauti temperatūros rodmenų.\n\nPasirinkite kitą jutiklį srities nustatymuose arba pasakykite man tai praleisti. Galiu išvalyti nustatymą, jei jo jutiklis pažymėtas kaip ištrintas.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "Sritis {area} naudoja temperatūros jutiklį, kurio neradau.\n\n{entities}\n\nAssist ir sričių kortelės negali iš jo gauti temperatūros rodmenų.\n\nPasirinkite kitą jutiklį srities nustatymuose arba pasakykite man tai praleisti. Galiu išvalyti nustatymą, jei jo jutiklis pažymėtas kaip ištrintas.\n\nSpook Jūsų bičiulis.",
                         "menu_options": {
                             "remove": "Išvalyti nustatymą",
                             "manage": "Sutvarkysiu savarankiškai",
@@ -2226,7 +2226,7 @@
                 "step": {
                     "init": {
                         "title": "Srities {area} drėgmės jutiklio nebėra",
-                        "description": "{area} naudoja drėgmės jutiklį, kurio neradau.\n\n{entities}\n\nAssist ir sričių kortelės negali gauti iš jo drėgmės rodmens.\n\nPasirinkite kitą jutiklį srities nustatymuose arba pasakykite man tai praleisti. Galiu išvalyti nustatymą, jei jo jutiklis pažymėtas kaip ištrintas.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "{area} naudoja drėgmės jutiklį, kurio neradau.\n\n{entities}\n\nAssist ir sričių kortelės negali gauti iš jo drėgmės rodmens.\n\nPasirinkite kitą jutiklį srities nustatymuose arba pasakykite man tai praleisti. Galiu išvalyti nustatymą, jei jo jutiklis pažymėtas kaip ištrintas.\n\nSpook Jūsų bičiulis.",
                         "menu_options": {
                             "remove": "Išvalyti nustatymą",
                             "manage": "Sutvarkysiu savarankiškai",
@@ -2247,7 +2247,7 @@
                 "step": {
                     "init": {
                         "title": "{area} trūksta temperatūros ir drėgmės jutiklių",
-                        "description": "{area} naudoja temperatūros ir drėgmės jutiklius, kurių neradau.\n\n{entities}\n\nAssist ir sričių kortelės negali gauti iš jų šių rodmenų.\n\nPasirinkite kitus jutiklius srities nustatymuose arba pasakykite man tai praleisti. Galiu išvalyti nustatymą, jei jo jutiklis pažymėtas kaip ištrintas.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "{area} naudoja temperatūros ir drėgmės jutiklius, kurių neradau.\n\n{entities}\n\nAssist ir sričių kortelės negali gauti iš jų šių rodmenų.\n\nPasirinkite kitus jutiklius srities nustatymuose arba pasakykite man tai praleisti. Galiu išvalyti nustatymą, jei jo jutiklis pažymėtas kaip ištrintas.\n\nSpook Jūsų bičiulis.",
                         "menu_options": {
                             "remove": "Išvalyti ištrintų jutiklių nustatymus",
                             "manage": "Sutvarkysiu savarankiškai",
@@ -2263,131 +2263,131 @@
             }
         },
         "automation_unknown_attribute_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) skaito atributus, kurių neradau.\n\n{attributes}\n\nVieno iš šių atributų patikrinimas gali praleisti pokytį. Jį skaitantis šablonas negauna jokios reikšmės.\n\n[Redaguokite automatizaciją]({edit}) ir naudokite atributą, kurį subjektas teikia.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) skaito atributus, kurių neradau.\n\n{attributes}\n\nVieno iš šių atributų patikrinimas gali praleisti pokytį. Jį skaitantis šablonas negauna jokios reikšmės.\n\n[Redaguokite automatizaciją]({edit}) ir naudokite atributą, kurį subjektas teikia.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} skaito atributus, kurių neradau"
         },
         "automation_unknown_state_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) tikrina būsenas, kurių nesu matęs.\n\n{states}\n\nVienos iš šių būsenų laukiantis sukėliklis gali niekada nesuveikti. Jos ieškanti sąlyga gali niekada nebūti tenkinama.\n\n[Redaguokite automatizaciją]({edit}) ir palyginkite rašybą su tikrąja subjekto būsena. `On` ir `on` nėra tas pats.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) tikrina būsenas, kurių nesu matęs.\n\n{states}\n\nVienos iš šių būsenų laukiantis sukėliklis gali niekada nesuveikti. Jos ieškanti sąlyga gali niekada nebūti tenkinama.\n\n[Redaguokite automatizaciją]({edit}) ir palyginkite rašybą su tikrąja subjekto būsena. `On` ir `on` nėra tas pats.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} tikrina būsenas, kurių nesu matęs"
         },
         "automation_unknown_trigger_id_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) tikrina ID, kurių neradau nė viename jos sukėliklyje.\n\n{trigger_ids}\n\nNė vienas jos sukėliklis neturi šių ID, todėl vieno iš jų laukianti sąlyga negali jo atitikti.\n\n[Redaguokite automatizaciją]({edit}) ir naudokite esamo sukėliklio ID arba suteikite norimam sukėlikliui atitinkamą ID.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) tikrina ID, kurių neradau nė viename jos sukėliklyje.\n\n{trigger_ids}\n\nNė vienas jos sukėliklis neturi šių ID, todėl vieno iš jų laukianti sąlyga negali jo atitikti.\n\n[Redaguokite automatizaciją]({edit}) ir naudokite esamo sukėliklio ID arba suteikite norimam sukėlikliui atitinkamą ID.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} tikrina sukėliklių ID, kurių niekada nesiunčia"
         },
         "lovelace_unknown_attribute_references": {
-            "description": "[{dashboard}]({edit}) skaito atributus, kurių neradau.\n\n{attributes}\n\nKortelės iš šių atributų negauna jokios reikšmės. Matomumo patikrinimai, kuriems tų reikšmių reikia, negali jų atitikti.\n\n[Redaguokite prietaisų skydelį]({edit}) ir naudokite atributą, kurį subjektas teikia.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{dashboard}]({edit}) skaito atributus, kurių neradau.\n\n{attributes}\n\nKortelės iš šių atributų negauna jokios reikšmės. Matomumo patikrinimai, kuriems tų reikšmių reikia, negali jų atitikti.\n\n[Redaguokite prietaisų skydelį]({edit}) ir naudokite atributą, kurį subjektas teikia.\n\nSpook Jūsų bičiulis.",
             "title": "{dashboard} skaito atributus, kurių neradau"
         },
         "lovelace_unknown_state_references": {
-            "description": "[{dashboard}]({edit}) tikrina būsenas, kurių nesu matęs.\n\n{states}\n\nVienos iš šių būsenų ieškanti matomumo sąlyga gali niekada nebūti tenkinama. Tai būsenai parinktas paveikslėlis gali niekada nepasirodyti.\n\n[Redaguokite prietaisų skydelį]({edit}) ir palyginkite rašybą su tikrąja subjekto būsena. `On` ir `on` nėra tas pats.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{dashboard}]({edit}) tikrina būsenas, kurių nesu matęs.\n\n{states}\n\nVienos iš šių būsenų ieškanti matomumo sąlyga gali niekada nebūti tenkinama. Tai būsenai parinktas paveikslėlis gali niekada nepasirodyti.\n\n[Redaguokite prietaisų skydelį]({edit}) ir palyginkite rašybą su tikrąja subjekto būsena. `On` ir `on` nėra tas pats.\n\nSpook Jūsų bičiulis.",
             "title": "{dashboard} tikrina būsenas, kurių nesu matęs"
         },
         "lovelace_unknown_view_references": {
-            "description": "[{dashboard}]({edit}) nukreipia į prietaisų skydelių rodinius, kurių neradau.\n\n{paths}\n\nVietoje jų šios nuorodos atidaro pirmąjį to prietaisų skydelio rodinį.\n\n[Redaguokite prietaisų skydelį]({edit}) ir nukreipkite kiekvieną nuorodą į rodinį, kurį ji turi atidaryti.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{dashboard}]({edit}) nukreipia į prietaisų skydelių rodinius, kurių neradau.\n\n{paths}\n\nVietoje jų šios nuorodos atidaro pirmąjį to prietaisų skydelio rodinį.\n\n[Redaguokite prietaisų skydelį]({edit}) ir nukreipkite kiekvieną nuorodą į rodinį, kurį ji turi atidaryti.\n\nSpook Jūsų bičiulis.",
             "title": "{dashboard} nukreipia į rodinius, kurių nebėra"
         },
         "script_unknown_attribute_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) skaito atributus, kurių neradau.\n\n{attributes}\n\nVieno iš šių atributų patikrinimas gali praleisti pokytį. Jį skaitantis šablonas negauna jokios reikšmės.\n\n[Redaguokite scenarijų]({edit}) ir naudokite atributą, kurį subjektas teikia.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) skaito atributus, kurių neradau.\n\n{attributes}\n\nVieno iš šių atributų patikrinimas gali praleisti pokytį. Jį skaitantis šablonas negauna jokios reikšmės.\n\n[Redaguokite scenarijų]({edit}) ir naudokite atributą, kurį subjektas teikia.\n\nSpook Jūsų bičiulis.",
             "title": "{script} skaito atributus, kurių neradau"
         },
         "script_unknown_state_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) tikrina būsenas, kurių nesu matęs.\n\n{states}\n\nVienos iš šių būsenų laukiantis sukėliklis gali niekada nesuveikti. Jos ieškanti sąlyga gali niekada nebūti tenkinama.\n\n[Redaguokite scenarijų]({edit}) ir palyginkite rašybą su tikrąja subjekto būsena. `On` ir `on` nėra tas pats.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) tikrina būsenas, kurių nesu matęs.\n\n{states}\n\nVienos iš šių būsenų laukiantis sukėliklis gali niekada nesuveikti. Jos ieškanti sąlyga gali niekada nebūti tenkinama.\n\n[Redaguokite scenarijų]({edit}) ir palyginkite rašybą su tikrąja subjekto būsena. `On` ir `on` nėra tas pats.\n\nSpook Jūsų bičiulis.",
             "title": "{script} tikrina būsenas, kurių nesu matęs"
         },
         "template_unknown_attribute_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) skaito atributus, kurių neradau.\n\n{attributes}\n\nSkaitydamas vieną iš šių atributų, šablonas negauna jokios reikšmės.\n\n[Redaguokite šablono pagalbininką]({edit}) ir naudokite atributus, kuriuos subjektai teikia.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) skaito atributus, kurių neradau.\n\n{attributes}\n\nSkaitydamas vieną iš šių atributų, šablonas negauna jokios reikšmės.\n\n[Redaguokite šablono pagalbininką]({edit}) ir naudokite atributus, kuriuos subjektai teikia.\n\nSpook Jūsų bičiulis.",
             "title": "{helper} skaito atributus, kurių neradau"
         },
         "automation_never_true_templates": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) turi šablonų, kurie niekada negali būti tenkinami, kad ir kas vyktų jūsų namuose.\n\n{templates}\n\nTaip, kaip jie parašyti, jie niekada nepateikia `true`. Sąlyga su tokiu šablonu niekada netenkinama, sukėliklis niekada nesuveikia, o laukimas baigiasi tik pasibaigus jo laikui. Laukuose `not_to` ar `not_from` jie nieko nepraleidžia.\n\nDažniausiai kaltos kabutės aplink šabloną, trūkstami riestiniai skliaustai arba `on` ten, kur sąlygai reikia `true`. Visos priežastys išvardytos skiltyje „Sužinoti daugiau“.\n\n[Redaguokite automatizaciją]({edit}) ir padarykite, kad kiekvienas šablonas pateiktų `true`, kai turi būti tenkinamas. Būsenos sukėliklis ar būsenos sąlyga niekada neapdoroja šablono savo laukuose `to`, `from`, `not_to`, `not_from` ar `state`: ten verčiau naudokite šablono sukėliklį ar sąlygą.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) turi šablonų, kurie niekada negali būti tenkinami, kad ir kas vyktų jūsų namuose.\n\n{templates}\n\nTaip, kaip jie parašyti, jie niekada nepateikia `true`. Sąlyga su tokiu šablonu niekada netenkinama, sukėliklis niekada nesuveikia, o laukimas baigiasi tik pasibaigus jo laikui. Laukuose `not_to` ar `not_from` jie nieko nepraleidžia.\n\nDažniausiai kaltos kabutės aplink šabloną, trūkstami riestiniai skliaustai arba `on` ten, kur sąlygai reikia `true`. Visos priežastys išvardytos skiltyje „Sužinoti daugiau“.\n\n[Redaguokite automatizaciją]({edit}) ir padarykite, kad kiekvienas šablonas pateiktų `true`, kai turi būti tenkinamas. Būsenos sukėliklis ar būsenos sąlyga niekada neapdoroja šablono savo laukuose `to`, `from`, `not_to`, `not_from` ar `state`: ten verčiau naudokite šablono sukėliklį ar sąlygą.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} turi šablonų, kurie niekada negali būti tenkinami"
         },
         "script_never_true_templates": {
-            "description": "[{script}]({edit}) (`{entity_id}`) turi šablonų, kurie niekada negali būti tenkinami, kad ir kas vyktų jūsų namuose.\n\n{templates}\n\nTaip, kaip jie parašyti, jie niekada nepateikia `true`. Sąlyga su tokiu šablonu niekada netenkinama, o laukimas baigiasi tik pasibaigus jo laikui. Kai toks šablonas yra lauke `not_to` ar `not_from`, laukimas baigiasi dėl bet kokio pokyčio.\n\nDažniausiai kaltos kabutės aplink šabloną, trūkstami riestiniai skliaustai arba `on` ten, kur sąlygai reikia `true`. Visos priežastys išvardytos skiltyje „Sužinoti daugiau“.\n\n[Redaguokite scenarijų]({edit}) ir padarykite, kad kiekvienas šablonas pateiktų `true`, kai turi būti tenkinamas. Būsenos sukėliklis ar būsenos sąlyga niekada neapdoroja šablono savo laukuose `to`, `from`, `not_to`, `not_from` ar `state`: ten verčiau naudokite šablono sukėliklį ar sąlygą.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) turi šablonų, kurie niekada negali būti tenkinami, kad ir kas vyktų jūsų namuose.\n\n{templates}\n\nTaip, kaip jie parašyti, jie niekada nepateikia `true`. Sąlyga su tokiu šablonu niekada netenkinama, o laukimas baigiasi tik pasibaigus jo laikui. Kai toks šablonas yra lauke `not_to` ar `not_from`, laukimas baigiasi dėl bet kokio pokyčio.\n\nDažniausiai kaltos kabutės aplink šabloną, trūkstami riestiniai skliaustai arba `on` ten, kur sąlygai reikia `true`. Visos priežastys išvardytos skiltyje „Sužinoti daugiau“.\n\n[Redaguokite scenarijų]({edit}) ir padarykite, kad kiekvienas šablonas pateiktų `true`, kai turi būti tenkinamas. Būsenos sukėliklis ar būsenos sąlyga niekada neapdoroja šablono savo laukuose `to`, `from`, `not_to`, `not_from` ar `state`: ten verčiau naudokite šablono sukėliklį ar sąlygą.\n\nSpook Jūsų bičiulis.",
             "title": "{script} turi šablonų, kurie niekada negali būti tenkinami"
         },
         "automation_unknown_config_entry_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) turi veiksmų, kurie negali naudoti jiems parinktų integracijų.\n\n{config_entries}\n\nRadau pasirinkimą, kurio nebėra arba kuris priklauso kitai integracijai. Jį naudojantis žingsnis negali būti vykdomas.\n\n[Redaguokite automatizaciją]({edit}) ir kiekviename paveiktame veiksme iš naujo pasirinkite integraciją.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) turi veiksmų, kurie negali naudoti jiems parinktų integracijų.\n\n{config_entries}\n\nRadau pasirinkimą, kurio nebėra arba kuris priklauso kitai integracijai. Jį naudojantis žingsnis negali būti vykdomas.\n\n[Redaguokite automatizaciją]({edit}) ir kiekviename paveiktame veiksme iš naujo pasirinkite integraciją.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} turi veiksmų, kuriems reikia iš naujo parinkti integraciją"
         },
         "script_unknown_config_entry_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) turi veiksmų, kurie negali naudoti jiems parinktų integracijų.\n\n{config_entries}\n\nRadau pasirinkimą, kurio nebėra arba kuris priklauso kitai integracijai. Jį naudojantis žingsnis negali būti vykdomas.\n\n[Redaguokite scenarijų]({edit}) ir kiekviename paveiktame veiksme iš naujo pasirinkite integraciją.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) turi veiksmų, kurie negali naudoti jiems parinktų integracijų.\n\n{config_entries}\n\nRadau pasirinkimą, kurio nebėra arba kuris priklauso kitai integracijai. Jį naudojantis žingsnis negali būti vykdomas.\n\n[Redaguokite scenarijų]({edit}) ir kiekviename paveiktame veiksme iš naujo pasirinkite integraciją.\n\nSpook Jūsų bičiulis.",
             "title": "{script} turi veiksmų, kuriems reikia iš naujo parinkti integraciją"
         },
         "automation_unknown_icons": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) naudoja piktogramas, kurių neradau.\n\n{icons}\n\nŠios piktogramos rodomos kaip tuščios vietos.\n\n[Redaguokite automatizaciją]({edit}) ir piktogramų parinkiklyje pasirinkite jų pakaitalus.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) naudoja piktogramas, kurių neradau.\n\n{icons}\n\nŠios piktogramos rodomos kaip tuščios vietos.\n\n[Redaguokite automatizaciją]({edit}) ir piktogramų parinkiklyje pasirinkite jų pakaitalus.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} naudoja piktogramas, kurių neradau"
         },
         "script_unknown_icons": {
-            "description": "[{script}]({edit}) (`{entity_id}`) naudoja piktogramas, kurių neradau.\n\n{icons}\n\nŠios piktogramos rodomos kaip tuščios vietos.\n\n[Redaguokite scenarijų]({edit}) ir piktogramų parinkiklyje pasirinkite jų pakaitalus.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) naudoja piktogramas, kurių neradau.\n\n{icons}\n\nŠios piktogramos rodomos kaip tuščios vietos.\n\n[Redaguokite scenarijų]({edit}) ir piktogramų parinkiklyje pasirinkite jų pakaitalus.\n\nSpook Jūsų bičiulis.",
             "title": "{script} naudoja piktogramas, kurių neradau"
         },
         "lovelace_unknown_icons": {
-            "description": "[{dashboard}]({edit}) naudoja piktogramas, kurių neradau.\n\n{icons}\n\nŠios piktogramos rodomos kaip tuščios vietos. Tikrinau su Home Assistant pateikiamą Material Design Icons rinkinį (versija {version}).\n\n[Redaguokite prietaisų skydelį]({edit}) ir pasirinkite kitas piktogramas. Šoninės juostos piktogramą pakeisite prietaisų skydelio nustatymuose.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{dashboard}]({edit}) naudoja piktogramas, kurių neradau.\n\n{icons}\n\nŠios piktogramos rodomos kaip tuščios vietos. Tikrinau su Home Assistant pateikiamą Material Design Icons rinkinį (versija {version}).\n\n[Redaguokite prietaisų skydelį]({edit}) ir pasirinkite kitas piktogramas. Šoninės juostos piktogramą pakeisite prietaisų skydelio nustatymuose.\n\nSpook Jūsų bičiulis.",
             "title": "{dashboard} naudoja piktogramas, kurių neradau"
         },
         "unknown_icons": {
-            "description": "Jūsų nustatymuose naudojamos piktogramos, kurių neradau su Home Assistant pateikiamame Material Design Icons rinkinyje (versija {version}).\n\n{icons}\n\nVietoj kiekvienos piktogramos matoma tuščia vieta.\n\nPasirinkite pakaitalą ten, kur piktograma buvo nustatyta. Subjekto, pagalbininko, zonos, srities, aukšto ar etiketės atveju atidarykite jų nustatymus. Kategorijos atveju atidarykite sąrašą, kuriame ją naudojate. YAML pritaikymo atveju redaguokite `customize:`.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "Jūsų nustatymuose naudojamos piktogramos, kurių neradau su Home Assistant pateikiamame Material Design Icons rinkinyje (versija {version}).\n\n{icons}\n\nVietoj kiekvienos piktogramos matoma tuščia vieta.\n\nPasirinkite pakaitalą ten, kur piktograma buvo nustatyta. Subjekto, pagalbininko, zonos, srities, aukšto ar etiketės atveju atidarykite jų nustatymus. Kategorijos atveju atidarykite sąrašą, kuriame ją naudojate. YAML pritaikymo atveju redaguokite `customize:`.\n\nSpook Jūsų bičiulis.",
             "title": "Jūsų nustatymuose naudojamos piktogramos, kurių nebus matyti"
         },
         "automation_unknown_user_references": {
             "title": "{automation} nurodo naudotojų paskyras, kurių nebėra",
-            "description": "[{automation}]({edit}) (`{entity_id}`) vis dar nurodo naudotojų paskyras, kurių nebėra.\n\n{users}\n\nVieno iš šių naudotojų patikrinimas nebegali atitikti nieko.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite esamus naudotojus arba pašalinkite patikrinimą.\n\nSpook 👻 Jūsų bičiulis."
+            "description": "[{automation}]({edit}) (`{entity_id}`) vis dar nurodo naudotojų paskyras, kurių nebėra.\n\n{users}\n\nVieno iš šių naudotojų patikrinimas nebegali atitikti nieko.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite esamus naudotojus arba pašalinkite patikrinimą.\n\nSpook Jūsų bičiulis."
         },
         "script_unknown_user_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) vis dar nurodo naudotojų paskyras, kurių nebėra.\n\n{users}\n\nVieno iš šių naudotojų patikrinimas nebegali atitikti nieko.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite esamus naudotojus arba pašalinkite patikrinimą.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) vis dar nurodo naudotojų paskyras, kurių nebėra.\n\n{users}\n\nVieno iš šių naudotojų patikrinimas nebegali atitikti nieko.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite esamus naudotojus arba pašalinkite patikrinimą.\n\nSpook Jūsų bičiulis.",
             "title": "{script} nurodo naudotojų paskyras, kurių nebėra"
         },
         "lovelace_unknown_user_references": {
-            "description": "[{dashboard}]({edit}) vis dar nurodo naudotojų paskyras, kurių nebėra.\n\n{users}\n\nVisa, kas matoma tik šiems naudotojams, dabar paslėpta nuo visų. Jiems skirta patvirtinimo išimtis nebegalioja.\n\n[Redaguokite prietaisų skydelį]({edit}) ir atnaujinkite naudotojus paveiktuose nustatymuose arba pašalinkite nebereikalingus nustatymus.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{dashboard}]({edit}) vis dar nurodo naudotojų paskyras, kurių nebėra.\n\n{users}\n\nVisa, kas matoma tik šiems naudotojams, dabar paslėpta nuo visų. Jiems skirta patvirtinimo išimtis nebegalioja.\n\n[Redaguokite prietaisų skydelį]({edit}) ir atnaujinkite naudotojus paveiktuose nustatymuose arba pašalinkite nebereikalingus nustatymus.\n\nSpook Jūsų bičiulis.",
             "title": "{dashboard} nurodo naudotojų paskyras, kurių nebėra"
         },
         "lovelace_unknown_theme_references": {
-            "description": "[{dashboard}]({edit}) prašo temų, kurių neradau.\n\n{themes}\n\nŠias temas naudojančios kortelės, sekcijos ir rodiniai gauna numatytąją išvaizdą.\n\n[Redaguokite prietaisų skydelį]({edit}) ir pasirinkite kitą temą arba vėl pridėkite trūkstamą.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{dashboard}]({edit}) prašo temų, kurių neradau.\n\n{themes}\n\nŠias temas naudojančios kortelės, sekcijos ir rodiniai gauna numatytąją išvaizdą.\n\n[Redaguokite prietaisų skydelį]({edit}) ir pasirinkite kitą temą arba vėl pridėkite trūkstamą.\n\nSpook Jūsų bičiulis.",
             "title": "{dashboard} naudoja temas, kurių nebėra"
         },
         "template_unknown_attribute_references_yaml": {
-            "description": "{name} (`{entity_id}`) skaito atributus, kurių neradau.\n\n{attributes}\n\nSkaitydamas vieną iš šių atributų, šablonas negauna jokios reikšmės.\n\nSavo YAML konfigūracijos skiltyje `template:` naudokite atributus, kuriuos subjektai teikia. Tada iš naujo įkelkite šablonų subjektus.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "{name} (`{entity_id}`) skaito atributus, kurių neradau.\n\n{attributes}\n\nSkaitydamas vieną iš šių atributų, šablonas negauna jokios reikšmės.\n\nSavo YAML konfigūracijos skiltyje `template:` naudokite atributus, kuriuos subjektai teikia. Tada iš naujo įkelkite šablonų subjektus.\n\nSpook Jūsų bičiulis.",
             "title": "{name} skaito atributus, kurių neradau"
         },
         "template_unknown_entity_references_yaml": {
-            "description": "{name} (`{entity_id}`) vis dar naudoja subjektų pavadinimus, kurių jūsų namuose neradau.\n\n{entities}\n\nŠablonas negali nuskaityti šių subjektų dabartinės reikšmės.\n\nSavo YAML konfigūracijos skiltyje `template:` naudokite esamus subjektų ID arba pašalinkite senuosius. Tada iš naujo įkelkite šablonų subjektus.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "{name} (`{entity_id}`) vis dar naudoja subjektų pavadinimus, kurių jūsų namuose neradau.\n\n{entities}\n\nŠablonas negali nuskaityti šių subjektų dabartinės reikšmės.\n\nSavo YAML konfigūracijos skiltyje `template:` naudokite esamus subjektų ID arba pašalinkite senuosius. Tada iš naujo įkelkite šablonų subjektus.\n\nSpook Jūsų bičiulis.",
             "title": "{name} naudoja dalykus, kurių nebėra"
         },
         "template_unknown_service_references_yaml": {
-            "description": "{name} (`{entity_id}`) kviečia veiksmus, kurių Home Assistant neradau.\n\n{services}\n\nŠablonas negali įvykdyti šių veiksmų.\n\nSavo YAML konfigūracijos skiltyje `template:` pasirinkite juos pakeičiančius veiksmus arba atkurkite juos teikusią integraciją. Tada iš naujo įkelkite šablonų subjektus.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "{name} (`{entity_id}`) kviečia veiksmus, kurių Home Assistant neradau.\n\n{services}\n\nŠablonas negali įvykdyti šių veiksmų.\n\nSavo YAML konfigūracijos skiltyje `template:` pasirinkite juos pakeičiančius veiksmus arba atkurkite juos teikusią integraciją. Tada iš naujo įkelkite šablonų subjektus.\n\nSpook Jūsų bičiulis.",
             "title": "{name} kviečia veiksmus, kurių nebėra"
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) naudoja šablonų funkcijas ten, kur šablonai jų naudoti negali.\n\n{limited_functions}\n\nKeli šablonai apskaičiuojami ten, kur dar nieko jūsų namuose negalima pažiūrėti: `trigger_variables`, sukėliklio dalys, pavyzdžiui, laiko sukėliklio `at`, šablonu nurodytas `enabled` ir `wait_for_trigger` sukėlikliai. Ten šios funkcijos kaskart nepavyksta. Jei jos yra `trigger_variables`, automatizacija niekada nevykdoma. Jei jos yra sukėliklyje, tas sukėliklis niekada nesuveikia.\n\n[Redaguokite automatizaciją]({edit}). `trigger_variables` ir sukėlikliams naudokite pastovią reikšmę arba verčiau reaguokite į tai, kas keičiasi. Vietoje sąlygos `enabled` greta jos įdėkite šablono sąlygą. `wait_for_trigger` reikšmę apskaičiuokite prieš jį esančiame `variables` žingsnyje.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) naudoja šablonų funkcijas ten, kur šablonai jų naudoti negali.\n\n{limited_functions}\n\nKeli šablonai apskaičiuojami ten, kur dar nieko jūsų namuose negalima pažiūrėti: `trigger_variables`, sukėliklio dalys, pavyzdžiui, laiko sukėliklio `at`, šablonu nurodytas `enabled` ir `wait_for_trigger` sukėlikliai. Ten šios funkcijos kaskart nepavyksta. Jei jos yra `trigger_variables`, automatizacija niekada nevykdoma. Jei jos yra sukėliklyje, tas sukėliklis niekada nesuveikia.\n\n[Redaguokite automatizaciją]({edit}). `trigger_variables` ir sukėlikliams naudokite pastovią reikšmę arba verčiau reaguokite į tai, kas keičiasi. Vietoje sąlygos `enabled` greta jos įdėkite šablono sąlygą. `wait_for_trigger` reikšmę apskaičiuokite prieš jį esančiame `variables` žingsnyje.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} naudoja šablonų funkcijas ten, kur jos negali veikti"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) turi įvykių sukėliklių, laukiančių prietaiso, kurį Home Assistant padalijo į atskirus prietaisus kiekvienai integracijai.\n\n{split_device_event_triggers}\n\nNuo Home Assistant 2026.8 kiekviena dalis turi savo ID, ir įvykiai ateina su naujuoju ID. Šie sukėlikliai niekada nesuveikia.\n\n[Redaguokite automatizaciją]({edit}) ir kiekvieno sukėliklio įvykio duomenyse pakeiskite senąjį `device_id` naujuoju, nurodytu aukščiau. Tą patį padarykite ir su kiekvienu `wait_for_trigger` veiksmuose.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) turi įvykių sukėliklių, laukiančių prietaiso, kurį Home Assistant padalijo į atskirus prietaisus kiekvienai integracijai.\n\n{split_device_event_triggers}\n\nNuo Home Assistant 2026.8 kiekviena dalis turi savo ID, ir įvykiai ateina su naujuoju ID. Šie sukėlikliai niekada nesuveikia.\n\n[Redaguokite automatizaciją]({edit}) ir kiekvieno sukėliklio įvykio duomenyse pakeiskite senąjį `device_id` naujuoju, nurodytu aukščiau. Tą patį padarykite ir su kiekvienu `wait_for_trigger` veiksmuose.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} laukia įvykių iš prietaisų, kurie buvo padalyti"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) naudoja prietaisus, kuriuos Home Assistant padalijo į atskirus prietaisus kiekvienai integracijai.\n\n{split_devices}\n\nNuo Home Assistant 2026.8 prietaisas, priklausęs daugiau nei vienai integracijai, yra po vieną prietaisą kiekvienai integracijai, ir kiekvienas turi savo ID. Kol kas senasis ID dar pasiekia naujuosius prietaisus, todėl tai veiks iki Home Assistant 2027.8.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite prietaisą iš naujo: redaktorius pasiūlys tą, kuris jį pakeitė.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) naudoja prietaisus, kuriuos Home Assistant padalijo į atskirus prietaisus kiekvienai integracijai.\n\n{split_devices}\n\nNuo Home Assistant 2026.8 prietaisas, priklausęs daugiau nei vienai integracijai, yra po vieną prietaisą kiekvienai integracijai, ir kiekvienas turi savo ID. Kol kas senasis ID dar pasiekia naujuosius prietaisus, todėl tai veiks iki Home Assistant 2027.8.\n\n[Redaguokite automatizaciją]({edit}) ir pasirinkite prietaisą iš naujo: redaktorius pasiūlys tą, kuris jį pakeitė.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} naudoja prietaisus, kurie buvo padalyti"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) turi šablonų, kurie lygina būseną su skaičiumi arba su `true` ar `false`.\n\n{states_compared}\n\nBūsena visada yra tekstas, net kai atrodo kaip skaičius. Todėl patikrinimas visada baigiasi taip pat, o sukėliklis, sąlyga ar žingsnis, kuriame jis yra, niekada nedaro to, ką apie jį perskaitytumėte.\n\n[Redaguokite automatizaciją]({edit}) ir lyginkite su tekstu, pavyzdžiui, `is_state('switch.kitchen', 'on')`, arba pirma paverskite būseną skaičiumi: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) turi šablonų, kurie lygina būseną su skaičiumi arba su `true` ar `false`.\n\n{states_compared}\n\nBūsena visada yra tekstas, net kai atrodo kaip skaičius. Todėl patikrinimas visada baigiasi taip pat, o sukėliklis, sąlyga ar žingsnis, kuriame jis yra, niekada nedaro to, ką apie jį perskaitytumėte.\n\n[Redaguokite automatizaciją]({edit}) ir lyginkite su tekstu, pavyzdžiui, `is_state('switch.kitchen', 'on')`, arba pirma paverskite būseną skaičiumi: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} lygina būsenas su skaičiais"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) turi šablonų, kurie skaičiuoja su būsena tokia, kokia ji yra.\n\n{states_as_numbers}\n\nBūsena visada yra tekstas, net kai atrodo kaip skaičius. Šablonas ties ja sustoja, todėl sukėliklis, sąlyga ar žingsnis, kuriame jis yra, kaskart nepavyksta.\n\n[Redaguokite automatizaciją]({edit}) ir pirma paverskite būseną skaičiumi, su numatytąja reikšme tam atvejui, kai ji nėra skaičius: `states('sensor.temperature') | float(0) > 20`, arba `| int(0)` sveikiesiems skaičiams.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) turi šablonų, kurie skaičiuoja su būsena tokia, kokia ji yra.\n\n{states_as_numbers}\n\nBūsena visada yra tekstas, net kai atrodo kaip skaičius. Šablonas ties ja sustoja, todėl sukėliklis, sąlyga ar žingsnis, kuriame jis yra, kaskart nepavyksta.\n\n[Redaguokite automatizaciją]({edit}) ir pirma paverskite būseną skaičiumi, su numatytąja reikšme tam atvejui, kai ji nėra skaičius: `states('sensor.temperature') | float(0) > 20`, arba `| int(0)` sveikiesiems skaičiams.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} naudoja būsenas kaip skaičius"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) turi šablonų, kurie kviečia funkcijas, kurių Home Assistant neturi.\n\n{functions}\n\nPriėjęs vieną iš jų, šablonas sustoja, todėl sukėliklis, sąlyga ar žingsnis, kuriame jis yra, kaskart nepavyksta.\n\nDažniausiai tai rašybos klaida, pavyzdžiui, `state()` ten, kur turėjo būti `states()`, arba nebeįdiegtos integracijos funkcija.\n\n[Redaguokite automatizaciją]({edit}) ir naudokite funkciją, kurią Home Assistant turi, arba vėl įdiekite ją pridedančią integraciją.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) turi šablonų, kurie kviečia funkcijas, kurių Home Assistant neturi.\n\n{functions}\n\nPriėjęs vieną iš jų, šablonas sustoja, todėl sukėliklis, sąlyga ar žingsnis, kuriame jis yra, kaskart nepavyksta.\n\nDažniausiai tai rašybos klaida, pavyzdžiui, `state()` ten, kur turėjo būti `states()`, arba nebeįdiegtos integracijos funkcija.\n\n[Redaguokite automatizaciją]({edit}) ir naudokite funkciją, kurią Home Assistant turi, arba vėl įdiekite ją pridedančią integraciją.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} kviečia šablonų funkcijas, kurių Home Assistant neturi"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) turi šablonų, skaitančių vardus, kuriems niekas nesuteikia reikšmės.\n\n{variables}\n\nToks vardas lieka tuščias, todėl palyginimas su juo kaskart baigiasi taip pat. O skaitant dar vienu lygiu giliau, pavyzdžiui, `sensor.temperature`, šablonas sustoja.\n\nDažniausiai tai tekstas be kabučių, pavyzdžiui, `off` ten, kur turėjo būti `'off'`, arba kintamasis, kurio automatizacija niekada nenustato.\n\n[Redaguokite automatizaciją]({edit}) ir įdėkite tekstą į kabutes arba suteikite kintamajam reikšmę skiltyje `variables`.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) turi šablonų, skaitančių vardus, kuriems niekas nesuteikia reikšmės.\n\n{variables}\n\nToks vardas lieka tuščias, todėl palyginimas su juo kaskart baigiasi taip pat. O skaitant dar vienu lygiu giliau, pavyzdžiui, `sensor.temperature`, šablonas sustoja.\n\nDažniausiai tai tekstas be kabučių, pavyzdžiui, `off` ten, kur turėjo būti `'off'`, arba kintamasis, kurio automatizacija niekada nenustato.\n\n[Redaguokite automatizaciją]({edit}) ir įdėkite tekstą į kabutes arba suteikite kintamajam reikšmę skiltyje `variables`.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} skaito šablonų kintamuosius, kurie niekada negauna reikšmės"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) perduoda subjektus veiksmams, kurie veikia tik su kitos rūšies subjektais.\n\n{targets}\n\nToks veiksmas kaip `input_number.set_value` veikia tik su `input_number` subjektais. Gavęs `number` subjektą, jis nieko nedaro, o automatizacija vykdoma toliau, lyg viskas būtų pavykę.\n\n[Redaguokite automatizaciją]({edit}) ir naudokite tos pačios rūšies subjektui skirtą veiksmą, pavyzdžiui, `number.set_value` subjektui `number`, arba pasirinkite subjektą, kuriam veiksmas buvo skirtas.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) perduoda subjektus veiksmams, kurie veikia tik su kitos rūšies subjektais.\n\n{targets}\n\nToks veiksmas kaip `input_number.set_value` veikia tik su `input_number` subjektais. Gavęs `number` subjektą, jis nieko nedaro, o automatizacija vykdoma toliau, lyg viskas būtų pavykę.\n\n[Redaguokite automatizaciją]({edit}) ir naudokite tos pačios rūšies subjektui skirtą veiksmą, pavyzdžiui, `number.set_value` subjektui `number`, arba pasirinkite subjektą, kuriam veiksmas buvo skirtas.\n\nSpook Jūsų bičiulis.",
             "title": "{automation} perduoda veiksmams netinkamos rūšies subjektus"
         },
         "energy_unknown_solar_forecasts": {
@@ -2396,7 +2396,7 @@
                 "step": {
                     "init": {
                         "title": "Jūsų energijos prietaisų skydelis naudoja saulės energijos prognozes, kurių nebėra",
-                        "description": "Jūsų saulės elektrinė ima prognozę iš integracijų, kurių nebėra.\n\n{config_entries}\n\nEnergijos prietaisų skydelis jų prognozės nerodo. Energijos nustatymuose išvardytos tik esamos prognozės, todėl ten nėra ko atžymėti.\n\nIntegraciją pridėjote iš naujo? Pasirinkite ją [energijos nustatymuose](/config/energy) prie savo saulės elektrinės. Arba aš išimsiu senąsias už jus. Jūsų saulės elektrinė ir jos istorija liks.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "Jūsų saulės elektrinė ima prognozę iš integracijų, kurių nebėra.\n\n{config_entries}\n\nEnergijos prietaisų skydelis jų prognozės nerodo. Energijos nustatymuose išvardytos tik esamos prognozės, todėl ten nėra ko atžymėti.\n\nIntegraciją pridėjote iš naujo? Pasirinkite ją [energijos nustatymuose](/config/energy) prie savo saulės elektrinės. Arba aš išimsiu senąsias už jus. Jūsų saulės elektrinė ir jos istorija liks.\n\nSpook Jūsų bičiulis.",
                         "menu_options": {
                             "remove": "Išimti jas iš energijos konfigūracijos",
                             "manage": "Padarysiu savarankiškai",
@@ -2413,47 +2413,47 @@
         },
         "lovelace_public_www_files": {
             "title": "Aplanko {folder} failus gali atsisiųsti bet kas",
-            "description": "Aplanke `{folder}` yra failų, kurie nėra prietaisų skydelių kodas, ir neradau į juos jokių nuorodų. Failų: {count}\n\n{files}\n\nHome Assistant aplanką `www` teikia adresu `/local/` be prisijungimo. Kiekvienas, kas gali pasiekti jūsų Home Assistant ir žino ar atspėja failo pavadinimą, gali jį atsisiųsti. Dažniausiai failus čia prietaisų skydeliui saugo kokia nors integracija, pavyzdžiui, kamerų momentines nuotraukas.\n\nIšsiaiškinkite, kuri integracija čia rašo ir ar ji gali saugoti savo failus kitur. Jie naudojami ten, kur nežiūrėjau, arba gali būti vieši? Ignoruokite šį remontą, ir šio aplanko nebeliesiu. Kur žiūrėjau, parašyta skiltyje „Sužinoti daugiau“.\n\nSpook 👻 Jūsų bičiulis."
+            "description": "Aplanke `{folder}` yra failų, kurie nėra prietaisų skydelių kodas, ir neradau į juos jokių nuorodų. Failų: {count}\n\n{files}\n\nHome Assistant aplanką `www` teikia adresu `/local/` be prisijungimo. Kiekvienas, kas gali pasiekti jūsų Home Assistant ir žino ar atspėja failo pavadinimą, gali jį atsisiųsti. Dažniausiai failus čia prietaisų skydeliui saugo kokia nors integracija, pavyzdžiui, kamerų momentines nuotraukas.\n\nIšsiaiškinkite, kuri integracija čia rašo ir ar ji gali saugoti savo failus kitur. Jie naudojami ten, kur nežiūrėjau, arba gali būti vieši? Ignoruokite šį remontą, ir šio aplanko nebeliesiu. Kur žiūrėjau, parašyta skiltyje „Sužinoti daugiau“.\n\nSpook Jūsų bičiulis."
         },
         "lovelace_unknown_device_references": {
-            "description": "Prietaisų skydelis [{dashboard}]({edit}) naudoja prietaisus, kurių jūsų namuose neradau.\n\n{devices}\n\nSu jais atliekamas veiksmas nieko nedaro, o kortelė nieko iš jų nerodo.\n\n[Redaguokite prietaisų skydelį]({edit}) ir pasirinkite prietaisą, kuris juos pakeitė, arba išimkite juos.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "Prietaisų skydelis [{dashboard}]({edit}) naudoja prietaisus, kurių jūsų namuose neradau.\n\n{devices}\n\nSu jais atliekamas veiksmas nieko nedaro, o kortelė nieko iš jų nerodo.\n\n[Redaguokite prietaisų skydelį]({edit}) ir pasirinkite prietaisą, kuris juos pakeitė, arba išimkite juos.\n\nSpook Jūsų bičiulis.",
             "title": "{dashboard} naudoja prietaisus, kurių nebėra"
         },
         "lovelace_unknown_floor_references": {
-            "description": "Prietaisų skydelis [{dashboard}]({edit}) naudoja aukštus, kurių jūsų namuose neradau.\n\n{floors}\n\nSu jais atliekamas veiksmas nieko nedaro, o kortelė nieko iš jų nerodo.\n\n[Redaguokite prietaisų skydelį]({edit}) ir pasirinkite aukštus, kuriuos turėjote omenyje, arba išimkite juos.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "Prietaisų skydelis [{dashboard}]({edit}) naudoja aukštus, kurių jūsų namuose neradau.\n\n{floors}\n\nSu jais atliekamas veiksmas nieko nedaro, o kortelė nieko iš jų nerodo.\n\n[Redaguokite prietaisų skydelį]({edit}) ir pasirinkite aukštus, kuriuos turėjote omenyje, arba išimkite juos.\n\nSpook Jūsų bičiulis.",
             "title": "{dashboard} naudoja aukštus, kurių nebėra"
         },
         "lovelace_unknown_label_references": {
-            "description": "Prietaisų skydelis [{dashboard}]({edit}) naudoja etiketes, kurių jūsų namuose neradau.\n\n{labels}\n\nSu jomis atliekamas veiksmas nieko nedaro, o kortelė nieko iš jų nerodo.\n\n[Redaguokite prietaisų skydelį]({edit}) ir pasirinkite etiketes, kurias turėjote omenyje, arba išimkite jas.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "Prietaisų skydelis [{dashboard}]({edit}) naudoja etiketes, kurių jūsų namuose neradau.\n\n{labels}\n\nSu jomis atliekamas veiksmas nieko nedaro, o kortelė nieko iš jų nerodo.\n\n[Redaguokite prietaisų skydelį]({edit}) ir pasirinkite etiketes, kurias turėjote omenyje, arba išimkite jas.\n\nSpook Jūsų bičiulis.",
             "title": "{dashboard} naudoja etiketes, kurių nebėra"
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) naudoja šablonų funkcijas ten, kur šablonai jų naudoti negali.\n\n{limited_functions}\n\nŠablonu nurodytas sąlygos `enabled` ir `wait_for_trigger` sukėlikliai apskaičiuojami dar prieš tai, kai ką nors jūsų namuose galima pažiūrėti. Ten šios funkcijos kaskart nepavyksta: sąlygos žingsnis baigiasi klaida arba sukėliklis taip ir nenustatomas.\n\n[Redaguokite scenarijų]({edit}). Vietoje sąlygos `enabled` greta jos įdėkite šablono sąlygą. `wait_for_trigger` reikšmę apskaičiuokite prieš jį esančiame `variables` žingsnyje.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) naudoja šablonų funkcijas ten, kur šablonai jų naudoti negali.\n\n{limited_functions}\n\nŠablonu nurodytas sąlygos `enabled` ir `wait_for_trigger` sukėlikliai apskaičiuojami dar prieš tai, kai ką nors jūsų namuose galima pažiūrėti. Ten šios funkcijos kaskart nepavyksta: sąlygos žingsnis baigiasi klaida arba sukėliklis taip ir nenustatomas.\n\n[Redaguokite scenarijų]({edit}). Vietoje sąlygos `enabled` greta jos įdėkite šablono sąlygą. `wait_for_trigger` reikšmę apskaičiuokite prieš jį esančiame `variables` žingsnyje.\n\nSpook Jūsų bičiulis.",
             "title": "{script} naudoja šablonų funkcijas ten, kur jos negali veikti"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) naudoja prietaisus, kuriuos Home Assistant padalijo į atskirus prietaisus kiekvienai integracijai.\n\n{split_devices}\n\nNuo Home Assistant 2026.8 prietaisas, priklausęs daugiau nei vienai integracijai, yra po vieną prietaisą kiekvienai integracijai, ir kiekvienas turi savo ID. Kol kas senasis ID dar pasiekia naujuosius prietaisus, todėl tai veiks iki Home Assistant 2027.8.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite prietaisą iš naujo: redaktorius pasiūlys tą, kuris jį pakeitė.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) naudoja prietaisus, kuriuos Home Assistant padalijo į atskirus prietaisus kiekvienai integracijai.\n\n{split_devices}\n\nNuo Home Assistant 2026.8 prietaisas, priklausęs daugiau nei vienai integracijai, yra po vieną prietaisą kiekvienai integracijai, ir kiekvienas turi savo ID. Kol kas senasis ID dar pasiekia naujuosius prietaisus, todėl tai veiks iki Home Assistant 2027.8.\n\n[Redaguokite scenarijų]({edit}) ir pasirinkite prietaisą iš naujo: redaktorius pasiūlys tą, kuris jį pakeitė.\n\nSpook Jūsų bičiulis.",
             "title": "{script} naudoja prietaisus, kurie buvo padalyti"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) turi šablonų, kurie lygina būseną su skaičiumi arba su `true` ar `false`.\n\n{states_compared}\n\nBūsena visada yra tekstas, net kai atrodo kaip skaičius. Todėl patikrinimas visada baigiasi taip pat, o žingsnis, kuriame jis yra, niekada nedaro to, ką apie jį perskaitytumėte.\n\n[Redaguokite scenarijų]({edit}) ir lyginkite su tekstu, pavyzdžiui, `is_state('switch.kitchen', 'on')`, arba pirma paverskite būseną skaičiumi: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) turi šablonų, kurie lygina būseną su skaičiumi arba su `true` ar `false`.\n\n{states_compared}\n\nBūsena visada yra tekstas, net kai atrodo kaip skaičius. Todėl patikrinimas visada baigiasi taip pat, o žingsnis, kuriame jis yra, niekada nedaro to, ką apie jį perskaitytumėte.\n\n[Redaguokite scenarijų]({edit}) ir lyginkite su tekstu, pavyzdžiui, `is_state('switch.kitchen', 'on')`, arba pirma paverskite būseną skaičiumi: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Jūsų bičiulis.",
             "title": "{script} lygina būsenas su skaičiais"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) turi šablonų, kurie skaičiuoja su būsena tokia, kokia ji yra.\n\n{states_as_numbers}\n\nBūsena visada yra tekstas, net kai atrodo kaip skaičius. Šablonas ties ja sustoja, todėl žingsnis, kuriame jis yra, kaskart nepavyksta.\n\n[Redaguokite scenarijų]({edit}) ir pirma paverskite būseną skaičiumi, su numatytąja reikšme tam atvejui, kai ji nėra skaičius: `states('sensor.temperature') | float(0) > 20`, arba `| int(0)` sveikiesiems skaičiams.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) turi šablonų, kurie skaičiuoja su būsena tokia, kokia ji yra.\n\n{states_as_numbers}\n\nBūsena visada yra tekstas, net kai atrodo kaip skaičius. Šablonas ties ja sustoja, todėl žingsnis, kuriame jis yra, kaskart nepavyksta.\n\n[Redaguokite scenarijų]({edit}) ir pirma paverskite būseną skaičiumi, su numatytąja reikšme tam atvejui, kai ji nėra skaičius: `states('sensor.temperature') | float(0) > 20`, arba `| int(0)` sveikiesiems skaičiams.\n\nSpook Jūsų bičiulis.",
             "title": "{script} naudoja būsenas kaip skaičius"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) turi šablonų, kurie kviečia funkcijas, kurių Home Assistant neturi.\n\n{functions}\n\nPriėjęs vieną iš jų, šablonas sustoja, todėl žingsnis, kuriame jis yra, kaskart nepavyksta.\n\nDažniausiai tai rašybos klaida, pavyzdžiui, `state()` ten, kur turėjo būti `states()`, arba nebeįdiegtos integracijos funkcija.\n\n[Redaguokite scenarijų]({edit}) ir naudokite funkciją, kurią Home Assistant turi, arba vėl įdiekite ją pridedančią integraciją.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) turi šablonų, kurie kviečia funkcijas, kurių Home Assistant neturi.\n\n{functions}\n\nPriėjęs vieną iš jų, šablonas sustoja, todėl žingsnis, kuriame jis yra, kaskart nepavyksta.\n\nDažniausiai tai rašybos klaida, pavyzdžiui, `state()` ten, kur turėjo būti `states()`, arba nebeįdiegtos integracijos funkcija.\n\n[Redaguokite scenarijų]({edit}) ir naudokite funkciją, kurią Home Assistant turi, arba vėl įdiekite ją pridedančią integraciją.\n\nSpook Jūsų bičiulis.",
             "title": "{script} kviečia šablonų funkcijas, kurių Home Assistant neturi"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) perduoda subjektus veiksmams, kurie veikia tik su kitos rūšies subjektais.\n\n{targets}\n\nToks veiksmas kaip `input_number.set_value` veikia tik su `input_number` subjektais. Gavęs `number` subjektą, jis nieko nedaro, o scenarijus vykdomas toliau, lyg viskas būtų pavykę.\n\n[Redaguokite scenarijų]({edit}) ir naudokite tos pačios rūšies subjektui skirtą veiksmą, pavyzdžiui, `number.set_value` subjektui `number`, arba pasirinkite subjektą, kuriam veiksmas buvo skirtas.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{script}]({edit}) (`{entity_id}`) perduoda subjektus veiksmams, kurie veikia tik su kitos rūšies subjektais.\n\n{targets}\n\nToks veiksmas kaip `input_number.set_value` veikia tik su `input_number` subjektais. Gavęs `number` subjektą, jis nieko nedaro, o scenarijus vykdomas toliau, lyg viskas būtų pavykę.\n\n[Redaguokite scenarijų]({edit}) ir naudokite tos pačios rūšies subjektui skirtą veiksmą, pavyzdžiui, `number.set_value` subjektui `number`, arba pasirinkite subjektą, kuriam veiksmas buvo skirtas.\n\nSpook Jūsų bičiulis.",
             "title": "{script} perduoda veiksmams netinkamos rūšies subjektus"
         },
         "spook_tools_not_selected": {
             "title": "{name} turi asistentų be Spook įrankių",
-            "description": "{name}: šie asistentai turi pasirinktą **Home Assistant** API, bet ne **Spook** API.\n\n{assistants}\n\nAnksčiau mano įrankiai ateidavo kartu su **Home Assistant** API. Dabar jie turi savo API, **Spook**, ir asistentas juos gauna tik tada, kai ši API pasirinkta.\n\n[Atidarykite {name}]({edit}) ir kiekvieno iš jų nustatymuose greta **Home Assistant** pasirinkite **Spook** API. Mano įrankiai ten nedomina? Ignoruokite šį remontą.\n\nSpook 👻 Jūsų bičiulis."
+            "description": "{name}: šie asistentai turi pasirinktą **Home Assistant** API, bet ne **Spook** API.\n\n{assistants}\n\nAnksčiau mano įrankiai ateidavo kartu su **Home Assistant** API. Dabar jie turi savo API, **Spook**, ir asistentas juos gauna tik tada, kai ši API pasirinkta.\n\n[Atidarykite {name}]({edit}) ir kiekvieno iš jų nustatymuose greta **Home Assistant** pasirinkite **Spook** API. Mano įrankiai ten nedomina? Ignoruokite šį remontą.\n\nSpook Jūsų bičiulis."
         },
         "spook_unusable_icon_files": {
             "title": "Negaliu naudoti piktogramos failo {file}",
@@ -2461,7 +2461,7 @@
                 "step": {
                     "init": {
                         "title": "Negaliu naudoti piktogramos failo {file}",
-                        "description": "Kiekvienas SVG failas jūsų konfigūracijos aplanke `{folder}` yra piktograma, šiuo atveju `{icon}`. Tokio, koks yra, jo naudoti negaliu.\n\n`{folder}/{file}`: {reason}.\n\nKol negaliu, `{icon}` visur, kur naudojama, rodoma kaip tuščia vieta.\n\nGaliu jį išvalyti savo skydelyje: figūros ir linijos paverčiamos užpildytais kontūrais, transformacijos pritaikomos, spalvos pašalinamos, mastelis priderinamas prie tinklelio. Rezultatą pamatysite prieš ką nors išsaugant. Arba pakeiskite failą patys. Tai neturėjo būti piktograma? Perkelkite failą iš šio aplanko.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "Kiekvienas SVG failas jūsų konfigūracijos aplanke `{folder}` yra piktograma, šiuo atveju `{icon}`. Tokio, koks yra, jo naudoti negaliu.\n\n`{folder}/{file}`: {reason}.\n\nKol negaliu, `{icon}` visur, kur naudojama, rodoma kaip tuščia vieta.\n\nGaliu jį išvalyti savo skydelyje: figūros ir linijos paverčiamos užpildytais kontūrais, transformacijos pritaikomos, spalvos pašalinamos, mastelis priderinamas prie tinklelio. Rezultatą pamatysite prieš ką nors išsaugant. Arba pakeiskite failą patys. Tai neturėjo būti piktograma? Perkelkite failą iš šio aplanko.\n\nSpook Jūsų bičiulis.",
                         "menu_options": {
                             "clean_up": "Išvalyti Spook skydelyje",
                             "manage": "Pakeisiu failą savarankiškai",
@@ -2478,64 +2478,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) savo veiksmuose turi šablonų, kurie niekada negali būti tenkinami, kad ir kas vyktų jūsų namuose.\n\n{templates}\n\nTaip, kaip jie parašyti, jie niekada nepateikia `true`. Sąlyga su tokiu šablonu veiksmą ten pat ir sustabdo, o laukimas baigiasi tik pasibaigus jo laikui. Kai toks šablonas yra lauke `not_to` ar `not_from`, laukimas baigiasi dėl bet kokio pokyčio.\n\nDažniausiai kaltos kabutės aplink šabloną, trūkstami riestiniai skliaustai arba `on` ten, kur sąlygai reikia `true`. Visos priežastys išvardytos skiltyje „Sužinoti daugiau“.\n\n[Redaguokite šablono pagalbininką]({edit}) ir padarykite, kad kiekvienas šablonas pateiktų `true`, kai turi būti tenkinamas. Būsenos sukėliklis ar būsenos sąlyga niekada neapdoroja šablono savo laukuose `to`, `from`, `not_to`, `not_from` ar `state`: ten verčiau naudokite šablono sukėliklį ar sąlygą.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) savo veiksmuose turi šablonų, kurie niekada negali būti tenkinami, kad ir kas vyktų jūsų namuose.\n\n{templates}\n\nTaip, kaip jie parašyti, jie niekada nepateikia `true`. Sąlyga su tokiu šablonu veiksmą ten pat ir sustabdo, o laukimas baigiasi tik pasibaigus jo laikui. Kai toks šablonas yra lauke `not_to` ar `not_from`, laukimas baigiasi dėl bet kokio pokyčio.\n\nDažniausiai kaltos kabutės aplink šabloną, trūkstami riestiniai skliaustai arba `on` ten, kur sąlygai reikia `true`. Visos priežastys išvardytos skiltyje „Sužinoti daugiau“.\n\n[Redaguokite šablono pagalbininką]({edit}) ir padarykite, kad kiekvienas šablonas pateiktų `true`, kai turi būti tenkinamas. Būsenos sukėliklis ar būsenos sąlyga niekada neapdoroja šablono savo laukuose `to`, `from`, `not_to`, `not_from` ar `state`: ten verčiau naudokite šablono sukėliklį ar sąlygą.\n\nSpook Jūsų bičiulis.",
             "title": "{helper} turi šablonų, kurie niekada negali būti tenkinami"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) savo sukėlikliuose, sąlygose ar veiksmuose turi šablonų, kurie niekada negali būti tenkinami, kad ir kas vyktų jūsų namuose.\n\n{templates}\n\nTaip, kaip jie parašyti, jie niekada nepateikia `true`. Sukėliklis su tokiu šablonu niekada nesuveikia, todėl subjektas niekada neatnaujinamas. Sąlyga niekada netenkinama, o laukimas baigiasi tik pasibaigus jo laikui. Laukuose `not_to` ar `not_from` jie suveikia dėl kiekvieno pokyčio.\n\nDažniausiai kaltos kabutės aplink šabloną, trūkstami riestiniai skliaustai arba `on` ten, kur sąlygai reikia `true`. Visos priežastys išvardytos skiltyje „Sužinoti daugiau“.\n\nŠis šablono subjektas yra jūsų YAML konfigūracijoje. Jo skiltyje `template:` padarykite, kad kiekvienas šablonas pateiktų `true`, kai turi būti tenkinamas, tada iš naujo įkelkite šablonų subjektus. Būsenos sukėliklis ar būsenos sąlyga niekada neapdoroja šablono savo laukuose `to`, `from`, `not_to`, `not_from` ar `state`: ten verčiau naudokite šablono sukėliklį ar sąlygą.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "{name} (`{entity_id}`) savo sukėlikliuose, sąlygose ar veiksmuose turi šablonų, kurie niekada negali būti tenkinami, kad ir kas vyktų jūsų namuose.\n\n{templates}\n\nTaip, kaip jie parašyti, jie niekada nepateikia `true`. Sukėliklis su tokiu šablonu niekada nesuveikia, todėl subjektas niekada neatnaujinamas. Sąlyga niekada netenkinama, o laukimas baigiasi tik pasibaigus jo laikui. Laukuose `not_to` ar `not_from` jie suveikia dėl kiekvieno pokyčio.\n\nDažniausiai kaltos kabutės aplink šabloną, trūkstami riestiniai skliaustai arba `on` ten, kur sąlygai reikia `true`. Visos priežastys išvardytos skiltyje „Sužinoti daugiau“.\n\nŠis šablono subjektas yra jūsų YAML konfigūracijoje. Jo skiltyje `template:` padarykite, kad kiekvienas šablonas pateiktų `true`, kai turi būti tenkinamas, tada iš naujo įkelkite šablonų subjektus. Būsenos sukėliklis ar būsenos sąlyga niekada neapdoroja šablono savo laukuose `to`, `from`, `not_to`, `not_from` ar `state`: ten verčiau naudokite šablono sukėliklį ar sąlygą.\n\nSpook Jūsų bičiulis.",
             "title": "{name} turi šablonų, kurie niekada negali būti tenkinami"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) naudoja sritis, kurių jūsų namuose neradau.\n\n{areas}\n\nVienos iš jų ieškantis šablonas nieko negauna, o į ją nukreiptas veiksmas ją praleidžia.\n\n[Redaguokite šablono pagalbininką]({edit}) ir pasirinkite sritis, kurias turėjote omenyje, arba išimkite senąsias.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) naudoja sritis, kurių jūsų namuose neradau.\n\n{areas}\n\nVienos iš jų ieškantis šablonas nieko negauna, o į ją nukreiptas veiksmas ją praleidžia.\n\n[Redaguokite šablono pagalbininką]({edit}) ir pasirinkite sritis, kurias turėjote omenyje, arba išimkite senąsias.\n\nSpook Jūsų bičiulis.",
             "title": "{helper} naudoja sritis, kurių nebėra"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) naudoja sritis, kurių jūsų namuose neradau.\n\n{areas}\n\nVienos iš jų ieškantis šablonas nieko negauna, o į ją nukreiptas veiksmas ją praleidžia.\n\nŠis šablono subjektas yra jūsų YAML konfigūracijoje. Jo skiltyje `template:` pasirinkite sritis, kurias turėjote omenyje, arba išimkite senąsias, tada iš naujo įkelkite šablonų subjektus.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "{name} (`{entity_id}`) naudoja sritis, kurių jūsų namuose neradau.\n\n{areas}\n\nVienos iš jų ieškantis šablonas nieko negauna, o į ją nukreiptas veiksmas ją praleidžia.\n\nŠis šablono subjektas yra jūsų YAML konfigūracijoje. Jo skiltyje `template:` pasirinkite sritis, kurias turėjote omenyje, arba išimkite senąsias, tada iš naujo įkelkite šablonų subjektus.\n\nSpook Jūsų bičiulis.",
             "title": "{name} naudoja sritis, kurių nebėra"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) naudoja prietaisus, kurių jūsų namuose neradau.\n\n{devices}\n\nVieno iš jų ieškantis šablonas nieko negauna, į jį nukreiptas veiksmas jį praleidžia, o su juo susietas pagalbininkas tą sąsają praranda.\n\nDažniausiai prietaisas buvo pakeistas kitu. [Redaguokite šablono pagalbininką]({edit}) ir pasirinkite naująjį arba išimkite senuosius.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) naudoja prietaisus, kurių jūsų namuose neradau.\n\n{devices}\n\nVieno iš jų ieškantis šablonas nieko negauna, į jį nukreiptas veiksmas jį praleidžia, o su juo susietas pagalbininkas tą sąsają praranda.\n\nDažniausiai prietaisas buvo pakeistas kitu. [Redaguokite šablono pagalbininką]({edit}) ir pasirinkite naująjį arba išimkite senuosius.\n\nSpook Jūsų bičiulis.",
             "title": "{helper} naudoja prietaisus, kurių nebėra"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) naudoja prietaisus, kurių jūsų namuose neradau.\n\n{devices}\n\nVieno iš jų ieškantis šablonas nieko negauna, o į jį nukreiptas veiksmas jį praleidžia. Prietaiso sukėliklis, sąlyga ar veiksmas tikrinamas įkeliant šablonų subjektus: po kito įkėlimo iš naujo ar paleidimo iš naujo šis subjektas, o sukėliklio ar sąlygos atveju visi jūsų šablonų subjektai, gali neįsikelti.\n\nŠis šablono subjektas yra jūsų YAML konfigūracijoje. Jo skiltyje `template:` pasirinkite prietaisą, kuris juos pakeitė, arba išimkite senuosius, tada iš naujo įkelkite šablonų subjektus.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "{name} (`{entity_id}`) naudoja prietaisus, kurių jūsų namuose neradau.\n\n{devices}\n\nVieno iš jų ieškantis šablonas nieko negauna, o į jį nukreiptas veiksmas jį praleidžia. Prietaiso sukėliklis, sąlyga ar veiksmas tikrinamas įkeliant šablonų subjektus: po kito įkėlimo iš naujo ar paleidimo iš naujo šis subjektas, o sukėliklio ar sąlygos atveju visi jūsų šablonų subjektai, gali neįsikelti.\n\nŠis šablono subjektas yra jūsų YAML konfigūracijoje. Jo skiltyje `template:` pasirinkite prietaisą, kuris juos pakeitė, arba išimkite senuosius, tada iš naujo įkelkite šablonų subjektus.\n\nSpook Jūsų bičiulis.",
             "title": "{name} naudoja prietaisus, kurių nebėra"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) naudoja aukštus, kurių jūsų namuose neradau.\n\n{floors}\n\nVieno iš jų ieškantis šablonas nieko negauna, o į jį nukreiptas veiksmas jį praleidžia.\n\n[Redaguokite šablono pagalbininką]({edit}) ir pasirinkite aukštus, kuriuos turėjote omenyje, arba išimkite senuosius.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) naudoja aukštus, kurių jūsų namuose neradau.\n\n{floors}\n\nVieno iš jų ieškantis šablonas nieko negauna, o į jį nukreiptas veiksmas jį praleidžia.\n\n[Redaguokite šablono pagalbininką]({edit}) ir pasirinkite aukštus, kuriuos turėjote omenyje, arba išimkite senuosius.\n\nSpook Jūsų bičiulis.",
             "title": "{helper} naudoja aukštus, kurių nebėra"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) naudoja aukštus, kurių jūsų namuose neradau.\n\n{floors}\n\nVieno iš jų ieškantis šablonas nieko negauna, o į jį nukreiptas veiksmas jį praleidžia.\n\nŠis šablono subjektas yra jūsų YAML konfigūracijoje. Jo skiltyje `template:` pasirinkite aukštus, kuriuos turėjote omenyje, arba išimkite senuosius, tada iš naujo įkelkite šablonų subjektus.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "{name} (`{entity_id}`) naudoja aukštus, kurių jūsų namuose neradau.\n\n{floors}\n\nVieno iš jų ieškantis šablonas nieko negauna, o į jį nukreiptas veiksmas jį praleidžia.\n\nŠis šablono subjektas yra jūsų YAML konfigūracijoje. Jo skiltyje `template:` pasirinkite aukštus, kuriuos turėjote omenyje, arba išimkite senuosius, tada iš naujo įkelkite šablonų subjektus.\n\nSpook Jūsų bičiulis.",
             "title": "{name} naudoja aukštus, kurių nebėra"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) naudoja etiketes, kurių jūsų namuose neradau.\n\n{labels}\n\nVienos iš jų ieškantis šablonas nieko negauna, o į ją nukreiptas veiksmas ją praleidžia.\n\n[Redaguokite šablono pagalbininką]({edit}) ir pasirinkite etiketes, kurias turėjote omenyje, arba išimkite senąsias.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) naudoja etiketes, kurių jūsų namuose neradau.\n\n{labels}\n\nVienos iš jų ieškantis šablonas nieko negauna, o į ją nukreiptas veiksmas ją praleidžia.\n\n[Redaguokite šablono pagalbininką]({edit}) ir pasirinkite etiketes, kurias turėjote omenyje, arba išimkite senąsias.\n\nSpook Jūsų bičiulis.",
             "title": "{helper} naudoja etiketes, kurių nebėra"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) naudoja etiketes, kurių jūsų namuose neradau.\n\n{labels}\n\nVienos iš jų ieškantis šablonas nieko negauna, o į ją nukreiptas veiksmas ją praleidžia.\n\nŠis šablono subjektas yra jūsų YAML konfigūracijoje. Jo skiltyje `template:` pasirinkite etiketes, kurias turėjote omenyje, arba išimkite senąsias, tada iš naujo įkelkite šablonų subjektus.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "{name} (`{entity_id}`) naudoja etiketes, kurių jūsų namuose neradau.\n\n{labels}\n\nVienos iš jų ieškantis šablonas nieko negauna, o į ją nukreiptas veiksmas ją praleidžia.\n\nŠis šablono subjektas yra jūsų YAML konfigūracijoje. Jo skiltyje `template:` pasirinkite etiketes, kurias turėjote omenyje, arba išimkite senąsias, tada iš naujo įkelkite šablonų subjektus.\n\nSpook Jūsų bičiulis.",
             "title": "{name} naudoja etiketes, kurių nebėra"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) tikrina būsenas, kurių nesu matęs.\n\n{states}\n\nŠablonas, lyginantis subjektą su viena iš jų, niekada nėra teisingas, o jos ieškanti sąlyga jo veiksmuose niekada netenkinama.\n\n[Redaguokite šablono pagalbininką]({edit}) ir palyginkite rašybą su tikrąja subjekto būsena. `On` ir `on` nėra tas pats.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) tikrina būsenas, kurių nesu matęs.\n\n{states}\n\nŠablonas, lyginantis subjektą su viena iš jų, niekada nėra teisingas, o jos ieškanti sąlyga jo veiksmuose niekada netenkinama.\n\n[Redaguokite šablono pagalbininką]({edit}) ir palyginkite rašybą su tikrąja subjekto būsena. `On` ir `on` nėra tas pats.\n\nSpook Jūsų bičiulis.",
             "title": "{helper} tikrina būsenas, kurių nesu matęs"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) tikrina būsenas, kurių nesu matęs.\n\n{states}\n\nŠablonas, lyginantis subjektą su viena iš jų, niekada nėra teisingas, jos laukiantis sukėliklis niekada nesuveikia, o jos ieškanti sąlyga niekada netenkinama.\n\nŠis šablono subjektas yra jūsų YAML konfigūracijoje. Jo skiltyje `template:` palyginkite rašybą su tikrąja subjekto būsena, tada iš naujo įkelkite šablonų subjektus. `On` ir `on` nėra tas pats.\n\nSpook 👻 Jūsų bičiulis.",
+            "description": "{name} (`{entity_id}`) tikrina būsenas, kurių nesu matęs.\n\n{states}\n\nŠablonas, lyginantis subjektą su viena iš jų, niekada nėra teisingas, jos laukiantis sukėliklis niekada nesuveikia, o jos ieškanti sąlyga niekada netenkinama.\n\nŠis šablono subjektas yra jūsų YAML konfigūracijoje. Jo skiltyje `template:` palyginkite rašybą su tikrąja subjekto būsena, tada iš naujo įkelkite šablonų subjektus. `On` ir `on` nėra tas pats.\n\nSpook Jūsų bičiulis.",
             "title": "{name} tikrina būsenas, kurių nesu matęs"
         },
         "unknown_integration_entities": {
             "title": "Subjektai, likę po {domain}",
-            "description": "Home Assistant neranda integracijos `{domain}`, bet vis dar turi šiuos jos subjektus.\n\n{entities}\n\nNiekas jų nebeatnaujina. Dažniausiai integracija buvo pašalinta iš `custom_components`, jos versija užblokuota arba nepavyksta perskaityti jos manifesto. Dviem pastaraisiais atvejais Home Assistant kiekvieno paleidimo metu įrašo klaidą į žurnalą.\n\nVis dar ją naudojate? Įdiekite ją iš naujo arba įdiekite neužblokuotą versiją ir paleiskite Home Assistant iš naujo. Nebereikia? Ištrinkite kiekvieną subjektą [Subjektų puslapyje](/config/entities): pasirinkite jį, atidarykite jo nustatymus ir pasirinkite **Ištrinti**.\n\nSpook 👻 Jūsų bičiulis."
+            "description": "Home Assistant neranda integracijos `{domain}`, bet vis dar turi šiuos jos subjektus.\n\n{entities}\n\nNiekas jų nebeatnaujina. Dažniausiai integracija buvo pašalinta iš `custom_components`, jos versija užblokuota arba nepavyksta perskaityti jos manifesto. Dviem pastaraisiais atvejais Home Assistant kiekvieno paleidimo metu įrašo klaidą į žurnalą.\n\nVis dar ją naudojate? Įdiekite ją iš naujo arba įdiekite neužblokuotą versiją ir paleiskite Home Assistant iš naujo. Nebereikia? Ištrinkite kiekvieną subjektą [Subjektų puslapyje](/config/entities): pasirinkite jį, atidarykite jo nustatymus ir pasirinkite **Ištrinti**.\n\nSpook Jūsų bičiulis."
         },
         "unknown_integration_option_references": {
             "title": "{title} parinktyse naudojami nebeesantys subjektai",
-            "description": "{title} ({integration}) parinktyse naudojami nebeesantys subjektai.\n\n{entities}\n\nIntegracija nesužino, kad jos parinktyse esantis subjektas buvo ištrintas ar pervadintas. Ji toliau dirba su tuo, kurio nėra.\n\nAtidarykite [{integration} integraciją](/config/integrations/integration/{domain}), prie {title} pasirinkite **Konfigūruoti** ir nurodykite subjektus, kuriuos ji turėtų naudoti dabar. Kitų integracijų parinkčių aš nekeičiu.\n\nSpook 👻 Jūsų bičiulis."
+            "description": "{title} ({integration}) parinktyse naudojami nebeesantys subjektai.\n\n{entities}\n\nIntegracija nesužino, kad jos parinktyse esantis subjektas buvo ištrintas ar pervadintas. Ji toliau dirba su tuo, kurio nėra.\n\nAtidarykite [{integration} integraciją](/config/integrations/integration/{domain}), prie {title} pasirinkite **Konfigūruoti** ir nurodykite subjektus, kuriuos ji turėtų naudoti dabar. Kitų integracijų parinkčių aš nekeičiu.\n\nSpook Jūsų bičiulis."
         },
         "unknown_yaml_helper_sources": {
             "title": "Pagalbininkas {helper} naudoja šaltinio subjektus, kurių neradau",
-            "description": "Pagalbininkas {helper} (`{domain}`, `{entity_id}`) naudoja šaltinio subjektus, kurių neradau.\n\n{sources}\n\nBe savo šaltinių šis pagalbininkas neveikia. Dar besileidžiančios integracijos šaltinis atrodo taip pat: tada šis remontas dingsta pats.\n\nSavo YAML konfigūracijoje nukreipkite pagalbininką į subjektą, kuris užėmė ankstesniojo vietą, arba pašalinkite pagalbininką. Tada paleiskite Home Assistant iš naujo arba perkraukite pagalbininką, jei jį galima perkrauti.\n\nSpook 👻 Jūsų bičiulis."
+            "description": "Pagalbininkas {helper} (`{domain}`, `{entity_id}`) naudoja šaltinio subjektus, kurių neradau.\n\n{sources}\n\nBe savo šaltinių šis pagalbininkas neveikia. Dar besileidžiančios integracijos šaltinis atrodo taip pat: tada šis remontas dingsta pats.\n\nSavo YAML konfigūracijoje nukreipkite pagalbininką į subjektą, kuris užėmė ankstesniojo vietą, arba pašalinkite pagalbininką. Tada paleiskite Home Assistant iš naujo arba perkraukite pagalbininką, jei jį galima perkrauti.\n\nSpook Jūsų bičiulis."
         },
         "unused_custom_integrations": {
             "title": "Integracija {integration} įdiegta, bet niekas jos nenaudoja",
@@ -2543,7 +2543,7 @@
                 "step": {
                     "init": {
                         "title": "Integracija {integration} įdiegta, bet niekas jos nenaudoja",
-                        "description": "Pasirinktinė integracija {integration} (`{domain}`) įdiegta nuo {since} ar dar seniau, ir niekas jos nenaudoja. Ji nepridėta Integracijų puslapyje, jos nėra jūsų YAML konfigūracijoje, ir jokiai kitai integracijai jos nereikia.\n\nJą įdiegėte iš Marketplace. Nebereikia? Pasirinkite **Pašalinti per Marketplace**. Dar kartą patikrinsiu, ar niekas jos nenaudoja, tada paprašysiu Marketplace ją pašalinti, taip pat, kaip [jos puslapyje Marketplace](/marketplace/repository/{repository_id}).\n\nVis dar ketinate ją naudoti? Palikite ją, ir aš jos neliesiu.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "Pasirinktinė integracija {integration} (`{domain}`) įdiegta nuo {since} ar dar seniau, ir niekas jos nenaudoja. Ji nepridėta Integracijų puslapyje, jos nėra jūsų YAML konfigūracijoje, ir jokiai kitai integracijai jos nereikia.\n\nJą įdiegėte iš Marketplace. Nebereikia? Pasirinkite **Pašalinti per Marketplace**. Dar kartą patikrinsiu, ar niekas jos nenaudoja, tada paprašysiu Marketplace ją pašalinti, taip pat, kaip [jos puslapyje Marketplace](/marketplace/repository/{repository_id}).\n\nVis dar ketinate ją naudoti? Palikite ją, ir aš jos neliesiu.\n\nSpook Jūsų bičiulis.",
                         "menu_options": {
                             "remove": "Pašalinti per Marketplace",
                             "ignore": "Palikti, nebeprimink",
@@ -2560,7 +2560,7 @@
                     "ignored_entry": "Integracija {integration} vis dar turi ignoruojamą įrašą [Integracijų puslapyje](/config/integrations/dashboard), o Marketplace pasilieka integraciją, turinčią bet kokį įrašą. Pirmiausia ištrinkite tą ignoruojamą įrašą, tada bandykite dar kartą."
                 },
                 "create_entry": {
-                    "removed": "Marketplace pašalino integraciją {integration}. Jei darbui užbaigti Home Assistant reikia paleisti iš naujo, Marketplace to paprašys skiltyje Remontai.\n\nSpook 👻 Jūsų bičiulis."
+                    "removed": "Marketplace pašalino integraciją {integration}. Jei darbui užbaigti Home Assistant reikia paleisti iš naujo, Marketplace to paprašys skiltyje Remontai.\n\nSpook Jūsų bičiulis."
                 }
             }
         },
@@ -2570,7 +2570,7 @@
                 "step": {
                     "init": {
                         "title": "Integracija {integration} įdiegta, bet niekas jos nenaudoja",
-                        "description": "Pasirinktinė integracija {integration} (`{domain}`) įdiegta nuo {since} ar dar seniau, ir niekas jos nenaudoja. Ji nepridėta Integracijų puslapyje, jos nėra jūsų YAML konfigūracijoje, ir jokiai kitai integracijai jos nereikia.\n\nJi yra jūsų konfigūracijos aplanke `{folder}`. Nebereikia? Pasirinkite **Pašalinti šį aplanką**. Dar kartą patikrinsiu, ar niekas jos nenaudoja, tada pašalinsiu aplanką. Darbą užbaigs Home Assistant paleidimas iš naujo.\n\nVis dar ketinate ją naudoti? Palikite ją, ir aš jos neliesiu.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "Pasirinktinė integracija {integration} (`{domain}`) įdiegta nuo {since} ar dar seniau, ir niekas jos nenaudoja. Ji nepridėta Integracijų puslapyje, jos nėra jūsų YAML konfigūracijoje, ir jokiai kitai integracijai jos nereikia.\n\nJi yra jūsų konfigūracijos aplanke `{folder}`. Nebereikia? Pasirinkite **Pašalinti šį aplanką**. Dar kartą patikrinsiu, ar niekas jos nenaudoja, tada pašalinsiu aplanką. Darbą užbaigs Home Assistant paleidimas iš naujo.\n\nVis dar ketinate ją naudoti? Palikite ją, ir aš jos neliesiu.\n\nSpook Jūsų bičiulis.",
                         "menu_options": {
                             "remove": "Pašalinti šį aplanką",
                             "ignore": "Palikti, nebeprimink",
@@ -2588,7 +2588,7 @@
                     "failed": "Nepavyko pašalinti aplanko `{folder}`. Žurnale parašyta, kodėl. Pašalinkite jį patys ir paleiskite Home Assistant iš naujo."
                 },
                 "create_entry": {
-                    "removed": "Pašalinau aplanką `{folder}`. Kad darbas būtų baigtas, paleiskite Home Assistant iš naujo: iki tol {integration} vis dar bus rodoma kaip įdiegta.\n\nSpook 👻 Jūsų bičiulis."
+                    "removed": "Pašalinau aplanką `{folder}`. Kad darbas būtų baigtas, paleiskite Home Assistant iš naujo: iki tol {integration} vis dar bus rodoma kaip įdiegta.\n\nSpook Jūsų bičiulis."
                 }
             }
         },
@@ -2596,13 +2596,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Pirmą kartą dairausi po jūsų namus. Tai, ką randu, atsiranda čia, Remontuose, iškart po šiuo rašteliu.\n\nVisa tai čia buvo dar prieš man ateinant. Šiandien niekas nesugedo, ir niekas iš to nėra skubu. Neskubėkite.\n\nŠiuo metu atvira: {count}\n\nLengviausia juos peržiūrėti [mano skydelyje](/spook/repairs): vienas sąrašas su paaiškinimu, ką kiekvienas reiškia, ir galimybe praleisti tai, kas jums nerūpi. Arba imkitės jų po vieną čia pat.\n\nPasirinkite **Supratau**, kad šis raštelis būtų padėtas į šalį. Po savaitės jis dingsta pats.\n\nSpook 👻 Jūsų bičiulis.",
+                        "description": "Pirmą kartą dairausi po jūsų namus. Tai, ką randu, atsiranda čia, Remontuose, iškart po šiuo rašteliu.\n\nVisa tai čia buvo dar prieš man ateinant. Šiandien niekas nesugedo, ir niekas iš to nėra skubu. Neskubėkite.\n\nŠiuo metu atvira: {count}\n\nLengviausia juos peržiūrėti [mano skydelyje](/spook/repairs): vienas sąrašas su paaiškinimu, ką kiekvienas reiškia, ir galimybe praleisti tai, kas jums nerūpi. Arba imkitės jų po vieną čia pat.\n\nPasirinkite **Supratau**, kad šis raštelis būtų padėtas į šalį. Po savaitės jis dingsta pats.\n\nSpook Jūsų bičiulis.",
                         "submit": "Supratau",
-                        "title": "Spook įsikraustė 👻"
+                        "title": "Spook įsikraustė"
                     }
                 },
                 "create_entry": {
-                    "default": "Raštelis padėtas į šalį. Radiniai lieka čia pat, Remontuose, ir [mano skydelyje](/spook/repairs).\n\nSpook 👻 Jūsų bičiulis."
+                    "default": "Raštelis padėtas į šalį. Radiniai lieka čia pat, Remontuose, ir [mano skydelyje](/spook/repairs).\n\nSpook Jūsų bičiulis."
                 }
             },
             "title": "Spook įsikraustė: pradėkite čia"
@@ -8868,10 +8868,10 @@
                 "label": "Pasirinkti spalvą"
             },
             "format": {
-                "label": "👻 Formatuoti šabloną"
+                "label": "Formatuoti šabloną"
             },
             "problems": {
-                "label": "👻 Rodyti rastas problemas: {count}"
+                "label": "Rodyti rastas problemas: {count}"
             },
             "action_help": {
                 "required": "Privaloma",

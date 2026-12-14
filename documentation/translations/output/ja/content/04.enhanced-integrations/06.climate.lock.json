@@ -43,7 +43,7 @@
       "source": "8c9dab759a4a116b",
       "glossary": {
         "Add action": "アクションを追加",
-        "Climate: Increase temperature 👻": "空調: 温度を上げる 👻",
+        "Climate: Increase temperature": "空調: 温度を上げる",
         "Targets": "対象",
         "Step": "ステップ",
         "Save": "保存",
@@ -87,7 +87,7 @@
       "source": "ff22daa4d903b465",
       "glossary": {
         "Add action": "アクションを追加",
-        "Climate: Decrease temperature 👻": "空調: 温度を下げる 👻",
+        "Climate: Decrease temperature": "空調: 温度を下げる",
         "Targets": "対象",
         "Step": "ステップ",
         "Save": "保存",
@@ -129,7 +129,7 @@
       "source": "a7f563c9e1fa5f6c",
       "glossary": {
         "Add action": "アクションを追加",
-        "Climate: Increase humidity 👻": "空調: 湿度を上げる 👻",
+        "Climate: Increase humidity": "空調: 湿度を上げる",
         "Targets": "対象",
         "Step": "ステップ",
         "Save": "保存",
@@ -169,7 +169,7 @@
       "source": "79c17d9ad14a42ca",
       "glossary": {
         "Add action": "アクションを追加",
-        "Climate: Decrease humidity 👻": "空調: 湿度を下げる 👻",
+        "Climate: Decrease humidity": "空調: 湿度を下げる",
         "Targets": "対象",
         "Step": "ステップ",
         "Save": "保存",
@@ -208,7 +208,7 @@
       "source": "0ad5a684076800ab",
       "glossary": {
         "Add action": "アクションを追加",
-        "Climate: Set HVAC mode for 👻": "空調: 一定時間 HVAC モードを設定 👻",
+        "Climate: Set HVAC mode for": "空調: 一定時間 HVAC モードを設定",
         "Targets": "対象",
         "HVAC mode": "HVAC モード",
         "Duration": "期間",
@@ -251,7 +251,7 @@
       "source": "0e648faa0240a236",
       "glossary": {
         "Add action": "アクションを追加",
-        "Climate: Turn on for 👻": "空調: 一定時間オンにする 👻",
+        "Climate: Turn on for": "空調: 一定時間オンにする",
         "Targets": "対象",
         "Duration": "期間",
         "Save": "保存",
@@ -293,7 +293,7 @@
       "source": "0afed51143398505",
       "glossary": {
         "Add action": "アクションを追加",
-        "Climate: Turn off for 👻": "空調: 一定時間オフにする 👻",
+        "Climate: Turn off for": "空調: 一定時間オフにする",
         "Targets": "対象",
         "Duration": "期間",
         "Save": "保存",
@@ -335,8 +335,8 @@
       "source": "4bf34660e2031292",
       "glossary": {
         "Add action": "アクションを追加",
-        "Climate: Next preset mode 👻": "空調: 次のプリセットモード 👻",
-        "Climate: Previous preset mode 👻": "空調: 前のプリセットモード 👻",
+        "Climate: Next preset mode": "空調: 次のプリセットモード",
+        "Climate: Previous preset mode": "空調: 前のプリセットモード",
         "Targets": "対象",
         "Cycle": "循環",
         "Options": "オプション",
@@ -381,8 +381,8 @@
       "glossary": {
         "Options": "オプション",
         "Add action": "アクションを追加",
-        "Climate: Next HVAC mode 👻": "空調: 次のHVAC モード 👻",
-        "Climate: Previous HVAC mode 👻": "空調: 前のHVAC モード 👻",
+        "Climate: Next HVAC mode": "空調: 次のHVAC モード",
+        "Climate: Previous HVAC mode": "空調: 前のHVAC モード",
         "Targets": "対象",
         "Cycle": "循環",
         "Save": "保存",
@@ -421,8 +421,8 @@
       "source": "9b912fb625f8f635",
       "glossary": {
         "Add action": "アクションを追加",
-        "Climate: Next fan mode 👻": "空調: 次のファンモード 👻",
-        "Climate: Previous fan mode 👻": "空調: 前のファンモード 👻",
+        "Climate: Next fan mode": "空調: 次のファンモード",
+        "Climate: Previous fan mode": "空調: 前のファンモード",
         "Targets": "対象",
         "Cycle": "循環",
         "Options": "オプション",
@@ -466,8 +466,8 @@
       "source": "3a894c342a8cb2bc",
       "glossary": {
         "Add action": "アクションを追加",
-        "Climate: Next swing mode 👻": "空調: 次のスイングモード 👻",
-        "Climate: Previous swing mode 👻": "空調: 前のスイングモード 👻",
+        "Climate: Next swing mode": "空調: 次のスイングモード",
+        "Climate: Previous swing mode": "空調: 前のスイングモード",
         "Targets": "対象",
         "Cycle": "循環",
         "Options": "オプション",
@@ -512,8 +512,8 @@
       "source": "13ca4031260fcbfe",
       "glossary": {
         "Add action": "アクションを追加",
-        "Climate: Next horizontal swing mode 👻": "空調: 次の水平スイングモード 👻",
-        "Climate: Previous horizontal swing mode 👻": "空調: 前の水平スイングモード 👻",
+        "Climate: Next horizontal swing mode": "空調: 次の水平スイングモード",
+        "Climate: Previous horizontal swing mode": "空調: 前の水平スイングモード",
         "Targets": "対象",
         "Cycle": "循環",
         "Options": "オプション",

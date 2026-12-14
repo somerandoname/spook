@@ -46,7 +46,7 @@
       "source": "7633a8e63710e63a",
       "glossary": {
         "Add action": "アクションを追加",
-        "Counter: Increment counter 👻": "カウンター: カウンターを増やす 👻",
+        "Counter: Increment counter": "カウンター: カウンターを増やす",
         "Targets": "対象",
         "Amount": "量",
         "Save": "保存",
@@ -84,7 +84,7 @@
       "source": "21df09c14d048f09",
       "glossary": {
         "Add action": "アクションを追加",
-        "Counter: Decrement counter 👻": "カウンター: カウンターを減らす 👻",
+        "Counter: Decrement counter": "カウンター: カウンターを減らす",
         "Targets": "対象",
         "Amount": "量",
         "Save": "保存",
@@ -121,7 +121,7 @@
       "source": "80d456e2c7e0c6da",
       "glossary": {
         "Add action": "アクションを追加",
-        "Counter: Create a counter 👻": "カウンター: カウンターを作成 👻",
+        "Counter: Create a counter": "カウンター: カウンターを作成",
         "Name": "名前",
         "Initial value": "初期値",
         "Minimum": "最小値",
@@ -171,7 +171,7 @@
       "source": "9639423e5733db0f",
       "glossary": {
         "Add action": "アクションを追加",
-        "Counter: Delete a counter 👻": "カウンター: カウンターを削除 👻",
+        "Counter: Delete a counter": "カウンター: カウンターを削除",
         "Entity ID": "エンティティ ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -214,7 +214,7 @@
       "source": "a793b851f77f7329",
       "glossary": {
         "Add action": "アクションを追加",
-        "Counter: Update a counter 👻": "カウンター: カウンターを更新 👻",
+        "Counter: Update a counter": "カウンター: カウンターを更新",
         "Targets": "対象",
         "Name": "名前",
         "Initial value": "初期値",

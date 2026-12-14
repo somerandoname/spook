@@ -48,7 +48,7 @@
         "Wait": "Wachten",
         "Dry run": "Proefdraaien",
         "Add action": "Actie toevoegen",
-        "MQTT: Clear retained messages 👻": "MQTT: Retained berichten wissen 👻",
+        "MQTT: Clear retained messages": "MQTT: Retained berichten wissen",
         "Topic filter": "Topicfilter",
         "Save": "Opslaan",
         "Attribute": "Attribuut",

@@ -13,7 +13,7 @@ menu:
   description: Auslöser, Bedingungen und Aktionen für den Automations-Editor.
 
 hero:
-  headline: Auslöser, Bedingungen und Aktionen 🧰
+  headline: Auslöser, Bedingungen und Aktionen
   title: Automationen, ohne Umwege.
   description: Spook fügt {triggers} Auslöser, {conditions} Bedingungen und {actions} Aktionen hinzu, für die Dinge, für die du immer wieder Helfer gebaut hast. Sie sind im Automations-Editor, direkt neben denen von Home Assistant.
   screenshot: automation-editor
@@ -43,7 +43,7 @@ sections:
     alt: Der Dialog Aktion hinzufügen im Automations-Editor, gesucht nach snooze, mit der Aktion Schlummern von Spook umrandet.
     features:
       - title: Suchen, auswählen, fertig
-        description: Die Aktionen von Spook tauchen auf, wenn du eine Aktion hinzufügst, jede mit einem 👻 markiert.
+        description: Die Aktionen von Spook tauchen auf, wenn du eine Aktion hinzufügst, jede mit einem markiert.
         icon: i-mdi-magnify
       - title: Übersteht einen Neustart
         description: Schlummern ist Schlummern. Startet Home Assistant zwischendurch neu, weckt das die Automation nicht früher.

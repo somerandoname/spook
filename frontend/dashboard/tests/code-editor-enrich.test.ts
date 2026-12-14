@@ -247,7 +247,7 @@ describe("Spook in the code editor", () => {
         { replacement: "states('light.kitchen')", entity_id: "light.kitchen" },
       )}`,
     });
-    expect(SOURCE).toBe("👻 Spook");
+    expect(SOURCE).toBe("Spook");
 
     const press = vi.fn();
     hint.actions![0].apply({ dispatch: press }, hint.from, hint.to);

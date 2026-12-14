@@ -7,7 +7,7 @@
                     "hide_source": "Ẩn thực thể nguồn",
                     "name": "Tên"
                 },
-                "title": "Đảo ngược 👻"
+                "title": "Đảo ngược"
             },
             "cover": {
                 "data": {
@@ -17,7 +17,7 @@
                     "inverse_tilt": "Đảo ngược độ nghiêng",
                     "name": "Tên"
                 },
-                "title": "Đảo ngược 👻"
+                "title": "Đảo ngược"
             },
             "switch": {
                 "data": {
@@ -25,7 +25,7 @@
                     "hide_source": "Ẩn thực thể nguồn",
                     "name": "Tên"
                 },
-                "title": "Đảo ngược 👻"
+                "title": "Đảo ngược"
             },
             "valve": {
                 "data": {
@@ -33,7 +33,7 @@
                     "hide_source": "Ẩn thực thể nguồn",
                     "name": "Tên"
                 },
-                "title": "Đảo ngược 👻"
+                "title": "Đảo ngược"
             },
             "user": {
                 "description": "Biến trợ giúp này cho phép bạn đảo ngược hành vi của một thực thể. Ví dụ: đảo ngược mở/đóng hoặc bật/tắt của cảm biến nhị phân, rèm, cửa cuốn, công tắc và van.",
@@ -43,7 +43,7 @@
                     "switch": "Đảo ngược công tắc",
                     "valve": "Đảo ngược van"
                 },
-                "title": "Đảo ngược 👻"
+                "title": "Đảo ngược"
             }
         }
     },
@@ -55,7 +55,7 @@
                     "hide_source": "Ẩn thực thể nguồn",
                     "name": "Tên"
                 },
-                "title": "Đảo ngược 👻"
+                "title": "Đảo ngược"
             },
             "cover": {
                 "data": {
@@ -65,7 +65,7 @@
                     "inverse_tilt": "Đảo ngược độ nghiêng",
                     "name": "Tên"
                 },
-                "title": "Đảo ngược 👻"
+                "title": "Đảo ngược"
             },
             "switch": {
                 "data": {
@@ -73,7 +73,7 @@
                     "hide_source": "Ẩn thực thể nguồn",
                     "name": "Tên"
                 },
-                "title": "Đảo ngược 👻"
+                "title": "Đảo ngược"
             },
             "valve": {
                 "data": {
@@ -81,9 +81,9 @@
                     "hide_source": "Ẩn thực thể nguồn",
                     "name": "Tên"
                 },
-                "title": "Đảo ngược 👻"
+                "title": "Đảo ngược"
             }
         }
     },
-    "title": "Đảo ngược 👻"
+    "title": "Đảo ngược"
 }

@@ -346,9 +346,9 @@ Eine Aktion ist etwas, das eine Automation für dich tut, etwa ein Licht einscha
 | Alle Updates auf einmal installieren, außer Home Assistant selbst           | [`update.install_all`](/update#install-all-updates)                    |
 | Dein eigenes Handy wieder hereinlassen, nach zu vielen falschen Passwörtern | [`http.unban_ip`](/http#unban-ip-address)                              |
 
-Du findest sie im Automations-Editor, zwischen all den anderen. Die mit einem 👻 hinter dem Namen sind von Spook.
+Du findest sie im Automations-Editor, zwischen all den anderen. Die mit einem hinter dem Namen sind von Spook.
 
-::screenshot{name="action-light-fade" alt="Das Werkzeug Aktionen mit Dimmen 👻 ausgewählt und mit einem Beispiel ausgefüllt."}
+::screenshot{name="action-light-fade" alt="Das Werkzeug Aktionen mit Dimmen ausgewählt und mit einem Beispiel ausgefüllt."}
 Die hier macht die Schlafzimmerlampe heller, langsam, eine halbe Stunde lang. Code brauchst du dafür nicht.
 
 ::

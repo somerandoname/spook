@@ -48,8 +48,8 @@
       "source": "63cd3b99c097b573",
       "glossary": {
         "Add action": "Añadir acción",
-        "Vacuum: Next fan speed 👻": "Aspiradora: Siguiente velocidad del ventilador 👻",
-        "Vacuum: Previous fan speed 👻": "Aspiradora: Velocidad del ventilador anterior 👻",
+        "Vacuum: Next fan speed": "Aspiradora: Siguiente velocidad del ventilador",
+        "Vacuum: Previous fan speed": "Aspiradora: Velocidad del ventilador anterior",
         "Targets": "Objetivos",
         "Cycle": "Cíclico",
         "Options": "Opciones",
@@ -93,7 +93,7 @@
       "source": "121956c27a722513",
       "glossary": {
         "Add action": "Añadir acción",
-        "Vacuum: Get segments 👻": "Aspiradora: Obtener segmentos 👻",
+        "Vacuum: Get segments": "Aspiradora: Obtener segmentos",
         "Targets": "Objetivos",
         "Response variable": "Variable de respuesta",
         "Save": "Guardar",

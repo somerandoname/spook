@@ -579,10 +579,10 @@
     },
     "config": {
         "abort": {
-            "already_spooked": "Spook spøger allerede her 👻\n\nÉt spøgelse pr. hus er rigeligt. Du kan finde Spook under [Enheder & tjenester](/config/integrations/integration/spook).",
-            "enabled_existing": "Spook er vågen igen 👻\n\nGiv den et øjeblik til at se sig omkring. Alt, hvad den finder, dukker op under [Reparationer](/config/repairs).",
-            "enable_failed": "Spook ville ikke vågne 👻\n\nPrøv selv at slå den til igen under [Enheder & tjenester](/config/integrations/integration/spook).",
-            "kept_sleeping": "Spook bliver ved med at sove 👻\n\nSavner du den? Du kan vække den når som helst under [Enheder & tjenester](/config/integrations/integration/spook).",
+            "already_spooked": "Spook spøger allerede her\n\nÉt spøgelse pr. hus er rigeligt. Du kan finde Spook under [Enheder & tjenester](/config/integrations/integration/spook).",
+            "enabled_existing": "Spook er vågen igen\n\nGiv den et øjeblik til at se sig omkring. Alt, hvad den finder, dukker op under [Reparationer](/config/repairs).",
+            "enable_failed": "Spook ville ikke vågne\n\nPrøv selv at slå den til igen under [Enheder & tjenester](/config/integrations/integration/spook).",
+            "kept_sleeping": "Spook bliver ved med at sove\n\nSavner du den? Du kan vække den når som helst under [Enheder & tjenester](/config/integrations/integration/spook).",
             "not_needed": "Intet at sætte op her længere: noget andet tager sig allerede af denne enhed.",
             "handed_off": "Opsætningen af {name} tager over herfra.",
             "not_accepted": "{name} er installeret, men den accepterede ikke denne enhed: {reason}\n\nSpook foreslår den ikke igen til denne enhed, før Home Assistant genstarter.",
@@ -599,11 +599,11 @@
         },
         "step": {
             "user": {
-                "title": "Bøh! Jeg er Spook, din kammerat 👻",
+                "title": "Bøh! Jeg er Spook, din kammerat",
                 "description": "Jeg kigger dit Home Assistant igennem efter spøgelser: ting, som dine automatiseringer, scripts og dashboards stadig bruger, men som er væk. Og efter rester, som ingen har ryddet op. Det, jeg finder, finder du under Reparationer.\n\nJeg har også ekstra handlinger, udløsere, betingelser og hjælpere med til dine automatiseringer.\n\nEn ærlig sag: Jeg er ikke en del af selve Home Assistant. Hvis noget opfører sig mærkeligt, efter du har lukket mig ind, så [sig det til mig]({issue_tracker_url}).\n\nSkal jeg svæve ind?"
             },
             "already_configured": {
-                "title": "Spook sover 👻",
+                "title": "Spook sover",
                 "description": "Spook er allerede sat op, men nogen har slået den fra. Skal den vækkes?",
                 "menu_options": {
                     "enable_existing": "Væk Spook",
@@ -636,7 +636,7 @@
             }
         },
         "create_entry": {
-            "welcome": "Jeg er inde 👻\n\nGiv mig et par minutter til at se mig omkring. Jeg finder nok et par ting. De var der allerede. Intet gik i stykker i dag. Du finder dem under [Reparationer](/config/repairs).\n\nVil du se, hvordan dit hjem har det, med et tal? [Åbn mit panel](/spook). Senere finder du det som **Spook** i sidebjælken. Er det der ikke? Gå til **Indstillinger** > **Enheder & tjenester** > **Spook**, og vælg **Spook-indstillinger**.\n\nNy her? [Dine første ti minutter]({documentation_url}/usage) viser dig rundt."
+            "welcome": "Jeg er inde\n\nGiv mig et par minutter til at se mig omkring. Jeg finder nok et par ting. De var der allerede. Intet gik i stykker i dag. Du finder dem under [Reparationer](/config/repairs).\n\nVil du se, hvordan dit hjem har det, med et tal? [Åbn mit panel](/spook). Senere finder du det som **Spook** i sidebjælken. Er det der ikke? Gå til **Indstillinger** > **Enheder & tjenester** > **Spook**, og vælg **Spook-indstillinger**.\n\nNy her? [Dine første ti minutter]({documentation_url}/usage) viser dig rundt."
         },
         "error": {
             "not_installed": "{name} er ikke installeret endnu. Installér den i Marketplace først, og vælg så Fortsæt."
@@ -1040,7 +1040,7 @@
             "message": "Angiv et minimum, et maksimum eller et trin, der skal ændres."
         },
         "spooked": {
-            "message": "Bøh! 👻"
+            "message": "Bøh!"
         },
         "timer_not_editable": {
             "message": "Denne timer kan ikke redigeres: {entity_id}."
@@ -1805,42 +1805,42 @@
     "issues": {
         "alert_unknown_entity_references": {
             "title": "{alert} overvåger en entitet, der er væk",
-            "description": "{alert} (`{entity_id}`) overvåger en entitet, jeg ikke kunne finde.\n\n{entities}\n\nAdvarslen forbliver tavs, selv når du ville forvente, at den blev udløst.\n\nI afsnittet `alert:` i din konfiguration skal du pege advarslen på den entitet, du vil have den til at overvåge.\n\nSpook 👻 er din ven."
+            "description": "{alert} (`{entity_id}`) overvåger en entitet, jeg ikke kunne finde.\n\n{entities}\n\nAdvarslen forbliver tavs, selv når du ville forvente, at den blev udløst.\n\nI afsnittet `alert:` i din konfiguration skal du pege advarslen på den entitet, du vil have den til at overvåge.\n\nSpook er din ven."
         },
         "alert_unknown_notifiers": {
             "title": "{alert} sender notifikationer gennem handlinger, der er væk",
-            "description": "{alert} (`{entity_id}`) sender notifikationer gennem handlinger, jeg ikke kunne finde.\n\n{notifiers}\n\nAdvarslen udløses stadig, men disse notifikationer kommer aldrig frem.\n\nI advarslens liste `notifiers:` skal du vælge de nye notifikationshandlinger eller tage de gamle ud.\n\nSpook 👻 er din ven."
+            "description": "{alert} (`{entity_id}`) sender notifikationer gennem handlinger, jeg ikke kunne finde.\n\n{notifiers}\n\nAdvarslen udløses stadig, men disse notifikationer kommer aldrig frem.\n\nI advarslens liste `notifiers:` skal du vælge de nye notifikationshandlinger eller tage de gamle ud.\n\nSpook er din ven."
         },
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) bruger områder, jeg ikke kunne finde i dit hjem.\n\n{areas}\n\nDisse områder fortæller ikke længere et trin, hvilke enheder det skal bruge.\n\n[Redigér automatiseringen]({edit}) og vælg de områder, du mente, eller fjern de gamle.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) bruger områder, jeg ikke kunne finde i dit hjem.\n\n{areas}\n\nDisse områder fortæller ikke længere et trin, hvilke enheder det skal bruge.\n\n[Redigér automatiseringen]({edit}) og vælg de områder, du mente, eller fjern de gamle.\n\nSpook er din ven.",
             "title": "{automation} bruger områder, der er væk"
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) bruger betingelser, jeg ikke kunne finde.\n\n{conditions}\n\nHome Assistant kan ikke indlæse denne automatisering, så længe en betingelsestype mangler.\n\n[Redigér automatiseringen]({edit}) og vælg en anden betingelse, eller gendan den integration, der leverede den.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) bruger betingelser, jeg ikke kunne finde.\n\n{conditions}\n\nHome Assistant kan ikke indlæse denne automatisering, så længe en betingelsestype mangler.\n\n[Redigér automatiseringen]({edit}) og vælg en anden betingelse, eller gendan den integration, der leverede den.\n\nSpook er din ven.",
             "title": "{automation} bruger betingelser, jeg ikke kunne finde"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) bruger enheder, jeg ikke kunne finde i dit hjem.\n\n{devices}\n\nTrin, der bruger disse enheder, kan ikke længere nå dem.\n\n[Redigér automatiseringen]({edit}) og vælg de nye enheder, eller fjern de trin, der ikke længere gælder.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) bruger enheder, jeg ikke kunne finde i dit hjem.\n\n{devices}\n\nTrin, der bruger disse enheder, kan ikke længere nå dem.\n\n[Redigér automatiseringen]({edit}) og vælg de nye enheder, eller fjern de trin, der ikke længere gælder.\n\nSpook er din ven.",
             "title": "{automation} bruger enheder, der er væk"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) bruger stadig entitetsnavne, jeg ikke kunne finde i dit hjem.\n\n{entities}\n\nTrin, der bruger disse navne, kan ikke længere nå deres mål.\n\n[Redigér automatiseringen]({edit}) og vælg det, der har taget deres plads, eller fjern dem fra de trin, der bruger dem.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) bruger stadig entitetsnavne, jeg ikke kunne finde i dit hjem.\n\n{entities}\n\nTrin, der bruger disse navne, kan ikke længere nå deres mål.\n\n[Redigér automatiseringen]({edit}) og vælg det, der har taget deres plads, eller fjern dem fra de trin, der bruger dem.\n\nSpook er din ven.",
             "title": "{automation} bruger ting, der er væk"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) bruger etager, jeg ikke kunne finde i dit hjem.\n\n{floors}\n\nDisse etager fortæller ikke længere et trin, hvilke enheder det skal bruge.\n\n[Redigér automatiseringen]({edit}) og vælg de etager, du mente, eller fjern de gamle.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) bruger etager, jeg ikke kunne finde i dit hjem.\n\n{floors}\n\nDisse etager fortæller ikke længere et trin, hvilke enheder det skal bruge.\n\n[Redigér automatiseringen]({edit}) og vælg de etager, du mente, eller fjern de gamle.\n\nSpook er din ven.",
             "title": "{automation} bruger etager, der er væk"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) bruger labels, jeg ikke kunne finde i dit hjem.\n\n{labels}\n\nTrin, der bruger disse labels, kan ikke længere finde ting ud fra dem.\n\n[Redigér automatiseringen]({edit}) og vælg de labels, du mente, eller fjern de gamle.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) bruger labels, jeg ikke kunne finde i dit hjem.\n\n{labels}\n\nTrin, der bruger disse labels, kan ikke længere finde ting ud fra dem.\n\n[Redigér automatiseringen]({edit}) og vælg de labels, du mente, eller fjern de gamle.\n\nSpook er din ven.",
             "title": "{automation} bruger labels, der er væk"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) kalder handlinger, jeg ikke kunne finde i Home Assistant.\n\n{services}\n\nEt trin, der kalder en af disse handlinger, kan ikke køre den.\n\n[Redigér automatiseringen]({edit}) og vælg de nye handlinger, eller gendan den integration, der leverede dem.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) kalder handlinger, jeg ikke kunne finde i Home Assistant.\n\n{services}\n\nEt trin, der kalder en af disse handlinger, kan ikke køre den.\n\n[Redigér automatiseringen]({edit}) og vælg de nye handlinger, eller gendan den integration, der leverede dem.\n\nSpook er din ven.",
             "title": "{automation} kalder handlinger, der er væk"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) bruger udløsere, jeg ikke kunne finde.\n\n{triggers}\n\nHome Assistant kan ikke indlæse denne automatisering, så længe en udløsertype mangler.\n\n[Redigér automatiseringen]({edit}) og vælg en anden udløser, eller gendan den integration, der leverede den.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) bruger udløsere, jeg ikke kunne finde.\n\n{triggers}\n\nHome Assistant kan ikke indlæse denne automatisering, så længe en udløsertype mangler.\n\n[Redigér automatiseringen]({edit}) og vælg en anden udløser, eller gendan den integration, der leverede den.\n\nSpook er din ven.",
             "title": "{automation} bruger udløsere, jeg ikke kunne finde"
         },
         "empty_areas": {
@@ -1849,7 +1849,7 @@
                 "step": {
                     "init": {
                         "title": "Tomt område: {area}",
-                        "description": "Området {area} har ingen enheder, ingen entiteter, og intet nævner det.\n\nFjern det, eller behold det, så holder Spook op med at påpege det.\n\nSpook 👻 er din ven.",
+                        "description": "Området {area} har ingen enheder, ingen entiteter, og intet nævner det.\n\nFjern det, eller behold det, så holder Spook op med at påpege det.\n\nSpook er din ven.",
                         "menu_options": {
                             "remove": "Fjern dette tomme område",
                             "ignore": "Behold det, og stop med at sige det",
@@ -1870,7 +1870,7 @@
                 "step": {
                     "init": {
                         "title": "Tom etage: {floor}",
-                        "description": "Etagen {floor} har ingen områder, og intet nævner den.\n\nFjern den, eller behold den, så holder Spook op med at påpege det.\n\nSpook 👻 er din ven.",
+                        "description": "Etagen {floor} har ingen områder, og intet nævner den.\n\nFjern den, eller behold den, så holder Spook op med at påpege det.\n\nSpook er din ven.",
                         "menu_options": {
                             "remove": "Fjern denne tomme etage",
                             "ignore": "Behold den, og stop med at sige det",
@@ -1891,7 +1891,7 @@
                 "step": {
                     "init": {
                         "title": "Dit energibetjeningspanel bruger entiteter, jeg ikke kunne finde",
-                        "description": "Dit energibetjeningspanel bruger entiteter, jeg ikke kunne finde.\n\n{entities}\n\nBetjeningspanelet får ingen nye målinger fra dem. Hvis en sensor er blevet omdøbt, så vælg den igen i [Energiindstillinger](/config/energy) for at beholde dens historik på betjeningspanelet.\n\nJeg kan tage poster ud, der er markeret som slettede. Fjerner du en måler, forsvinder dens kilde eller enhed fra betjeningspanelet, inklusive dens historik. Fjerner du en pris eller omkostning, ryddes kun den indstilling. Statistikkerne forbliver gemt. Tjek selv de andre poster, eller bed mig springe dem over.\n\nSpook 👻 er din ven.",
+                        "description": "Dit energibetjeningspanel bruger entiteter, jeg ikke kunne finde.\n\n{entities}\n\nBetjeningspanelet får ingen nye målinger fra dem. Hvis en sensor er blevet omdøbt, så vælg den igen i [Energiindstillinger](/config/energy) for at beholde dens historik på betjeningspanelet.\n\nJeg kan tage poster ud, der er markeret som slettede. Fjerner du en måler, forsvinder dens kilde eller enhed fra betjeningspanelet, inklusive dens historik. Fjerner du en pris eller omkostning, ryddes kun den indstilling. Statistikkerne forbliver gemt. Tjek selv de andre poster, eller bed mig springe dem over.\n\nSpook er din ven.",
                         "menu_options": {
                             "remove": "Tag de slettede ud af energikonfigurationen",
                             "manage": "Lad mig selv gøre det",
@@ -1913,7 +1913,7 @@
                 "step": {
                     "init": {
                         "title": "{group} har manglende medlemmer",
-                        "description": "{group} (`{entity_id}`) har medlemmer, jeg ikke kunne finde.\n\n{entities}\n\nManglende medlemmer kan ikke bidrage med deres tilstand til gruppen.\n\nFor en gruppe lavet i brugerfladen kan jeg bytte et omdøbt medlem ud med dets nye entitets-ID. Jeg fjerner kun et medlem, når Home Assistant har markeret det som slettet. Andre er måske bare ikke der endnu, som en entitet fra en integration, der stadig starter op, så tjek dem selv. Eller bed mig springe dem over.\n\nSpook 👻 er din ven.",
+                        "description": "{group} (`{entity_id}`) har medlemmer, jeg ikke kunne finde.\n\n{entities}\n\nManglende medlemmer kan ikke bidrage med deres tilstand til gruppen.\n\nFor en gruppe lavet i brugerfladen kan jeg bytte et omdøbt medlem ud med dets nye entitets-ID. Jeg fjerner kun et medlem, når Home Assistant har markeret det som slettet. Andre er måske bare ikke der endnu, som en entitet fra en integration, der stadig starter op, så tjek dem selv. Eller bed mig springe dem over.\n\nSpook er din ven.",
                         "menu_options": {
                             "remove": "Fjern de slettede medlemmer",
                             "manage": "Lad mig selv ordne det",
@@ -1932,19 +1932,19 @@
             }
         },
         "homekit_unknown_entity_references": {
-            "description": "{bridge} bruger et filter med entitetsnavne, jeg ikke kunne finde.\n\n{entities}\n\nEn entitet, der er inkluderet under sit gamle navn, forsvinder fra Hjem-appen. En, der er skjult under sit gamle navn, kan dukke op igen. En sensor, der er knyttet til et tilbehør, som dets batteri eller dørklokke, tager den del af tilbehøret med sig, når den forsvinder.\n\nÅbn [HomeKit Bridge](/config/integrations/integration/homekit), vælg **Konfigurer** på denne bro, og vælg entiteterne igen. HomeKit knytter selv sensorer til et tilbehør, og **Konfigurer** viser ikke de tilknytninger: giv sensoren dens gamle entitets-ID tilbage, eller fjern denne bro og tilføj den igen.\n\nSpook 👻 er din ven.",
+            "description": "{bridge} bruger et filter med entitetsnavne, jeg ikke kunne finde.\n\n{entities}\n\nEn entitet, der er inkluderet under sit gamle navn, forsvinder fra Hjem-appen. En, der er skjult under sit gamle navn, kan dukke op igen. En sensor, der er knyttet til et tilbehør, som dets batteri eller dørklokke, tager den del af tilbehøret med sig, når den forsvinder.\n\nÅbn [HomeKit Bridge](/config/integrations/integration/homekit), vælg **Konfigurer** på denne bro, og vælg entiteterne igen. HomeKit knytter selv sensorer til et tilbehør, og **Konfigurer** viser ikke de tilknytninger: giv sensoren dens gamle entitets-ID tilbage, eller fjern denne bro og tilføj den igen.\n\nSpook er din ven.",
             "title": "{bridge} nævner entiteter, der er væk"
         },
         "homekit_unknown_entity_references_yaml": {
-            "description": "{bridge} bruger et filter med entitetsnavne, jeg ikke kunne finde.\n\n{entities}\n\nEn entitet, der er inkluderet under sit gamle navn, forsvinder fra Hjem-appen. En, der er skjult under sit gamle navn, kan dukke op igen. En sensor, der er knyttet til et tilbehør, som dets batteri eller dørklokke, tager den del af tilbehøret med sig, når den forsvinder.\n\nRedigér denne bros `filter` under `homekit:` i din YAML-konfiguration. Erstat de gamle navne, eller tag dem ud. En tilknyttet sensor står i `entity_config` for det tilbehør, den er knyttet til.\n\nSpook 👻 er din ven.",
+            "description": "{bridge} bruger et filter med entitetsnavne, jeg ikke kunne finde.\n\n{entities}\n\nEn entitet, der er inkluderet under sit gamle navn, forsvinder fra Hjem-appen. En, der er skjult under sit gamle navn, kan dukke op igen. En sensor, der er knyttet til et tilbehør, som dets batteri eller dørklokke, tager den del af tilbehøret med sig, når den forsvinder.\n\nRedigér denne bros `filter` under `homekit:` i din YAML-konfiguration. Erstat de gamle navne, eller tag dem ud. En tilknyttet sensor står i `entity_config` for det tilbehør, den er knyttet til.\n\nSpook er din ven.",
             "title": "{bridge} nævner entiteter, der er væk"
         },
         "lovelace_missing_resources": {
-            "description": "Disse betjeningspanel-ressourcer peger på filer, jeg ikke kunne finde.\n\n{resources}\n\nEt kort, der har brug for en af dem, indlæses ikke. Oftest er det brugerdefinerede kort blevet fjernet, og dets ressource er blevet tilbage.\n\nÅbn [siden Ressourcer](/config/lovelace/resources), og ret eller fjern disse ressourcer. Den ligger bag de tre prikker øverst til højre på siden Betjeningspaneler.\n\nSpook 👻 er din ven.",
+            "description": "Disse betjeningspanel-ressourcer peger på filer, jeg ikke kunne finde.\n\n{resources}\n\nEt kort, der har brug for en af dem, indlæses ikke. Oftest er det brugerdefinerede kort blevet fjernet, og dets ressource er blevet tilbage.\n\nÅbn [siden Ressourcer](/config/lovelace/resources), og ret eller fjern disse ressourcer. Den ligger bag de tre prikker øverst til højre på siden Betjeningspaneler.\n\nSpook er din ven.",
             "title": "Betjeningspanel-ressourcer peger på filer, der er væk"
         },
         "lovelace_missing_resources_yaml": {
-            "description": "Disse betjeningspanel-ressourcer peger på filer, jeg ikke kunne finde.\n\n{resources}\n\nEt kort, der har brug for en af dem, indlæses ikke. Oftest er det brugerdefinerede kort blevet fjernet, og dets ressource er blevet tilbage.\n\nDisse ressourcer ligger i din YAML-konfiguration. I afsnittet `resources:` i konfigurationen af dit betjeningspanel skal du rette eller fjerne dem.\n\nSpook 👻 er din ven.",
+            "description": "Disse betjeningspanel-ressourcer peger på filer, jeg ikke kunne finde.\n\n{resources}\n\nEt kort, der har brug for en af dem, indlæses ikke. Oftest er det brugerdefinerede kort blevet fjernet, og dets ressource er blevet tilbage.\n\nDisse ressourcer ligger i din YAML-konfiguration. I afsnittet `resources:` i konfigurationen af dit betjeningspanel skal du rette eller fjerne dem.\n\nSpook er din ven.",
             "title": "Betjeningspanel-ressourcer peger på filer, der er væk"
         },
         "lovelace_duplicate_resources": {
@@ -1953,7 +1953,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} er en betjeningspanel-ressource mere end én gang",
-                        "description": "Denne betjeningspanel-ressource står på listen mere end én gang. Antal gange: {count}\n\n{resources}\n\nBrowseren indlæser hver kopi. Kortet registrerer sig selv ved den første, og den næste fejler, hvilket ligner et ødelagt kort. Oftest er en ressource til en ny version blevet tilføjet ved siden af den gamle.\n\nJeg kan rydde de ekstra kopier og beholde den, der blev tilføjet sidst.\n\nSpook 👻 er din ven.",
+                        "description": "Denne betjeningspanel-ressource står på listen mere end én gang. Antal gange: {count}\n\n{resources}\n\nBrowseren indlæser hver kopi. Kortet registrerer sig selv ved den første, og den næste fejler, hvilket ligner et ødelagt kort. Oftest er en ressource til en ny version blevet tilføjet ved siden af den gamle.\n\nJeg kan rydde de ekstra kopier og beholde den, der blev tilføjet sidst.\n\nSpook er din ven.",
                         "menu_options": {
                             "remove": "Ryd de ekstra kopier, behold den nyeste",
                             "ignore": "Lad dem være, og stop med at sige det",
@@ -1969,15 +1969,15 @@
             }
         },
         "lovelace_unknown_area_references": {
-            "description": "{dashboard} bruger områder, jeg ikke kunne finde i dit hjem.\n\n{areas}\n\nKort, der bruger disse områder, kan ikke finde enhederne i dem.\n\n[Redigér betjeningspanelet]({edit}) og vælg de områder, du mente, eller fjern de gamle.\n\nSpook 👻 er din ven.",
+            "description": "{dashboard} bruger områder, jeg ikke kunne finde i dit hjem.\n\n{areas}\n\nKort, der bruger disse områder, kan ikke finde enhederne i dem.\n\n[Redigér betjeningspanelet]({edit}) og vælg de områder, du mente, eller fjern de gamle.\n\nSpook er din ven.",
             "title": "{dashboard} bruger områder, der er væk"
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) bruger stadig entitetsnavne, jeg ikke kunne finde i dit hjem.\n\n{entities}\n\nKort kan ikke vise en aktuel værdi eller styre noget med disse navne.\n\n[Redigér betjeningspanelet]({edit}) og vælg de nuværende entiteter, eller fjern de gamle fra de kort, der bruger dem.\n\nSpook 👻 er din ven.",
+            "description": "[{dashboard}]({edit}) bruger stadig entitetsnavne, jeg ikke kunne finde i dit hjem.\n\n{entities}\n\nKort kan ikke vise en aktuel værdi eller styre noget med disse navne.\n\n[Redigér betjeningspanelet]({edit}) og vælg de nuværende entiteter, eller fjern de gamle fra de kort, der bruger dem.\n\nSpook er din ven.",
             "title": "{dashboard} bruger ting, der er væk"
         },
         "lovelace_unknown_service_references": {
-            "description": "[{dashboard}]({edit}) kalder handlinger, jeg ikke kunne finde i Home Assistant.\n\n{services}\n\nEn knap, der kalder en af disse handlinger, gør ingenting, når du vælger den.\n\n[Redigér betjeningspanelet]({edit}) og vælg de nye handlinger, eller gendan den integration, der leverede dem.\n\nSpook 👻 er din ven.",
+            "description": "[{dashboard}]({edit}) kalder handlinger, jeg ikke kunne finde i Home Assistant.\n\n{services}\n\nEn knap, der kalder en af disse handlinger, gør ingenting, når du vælger den.\n\n[Redigér betjeningspanelet]({edit}) og vælg de nye handlinger, eller gendan den integration, der leverede dem.\n\nSpook er din ven.",
             "title": "{dashboard} kalder handlinger, der er væk"
         },
         "min_max_unknown_sources": {
@@ -1986,7 +1986,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} bruger sensorer, jeg ikke kunne finde",
-                        "description": "{helper} (`{entity_id}`) kombinerer målinger fra sensorer, jeg ikke kunne finde.\n\n{sources}\n\nDisse sensorer bidrager ikke med målinger til resultatet.\n\nVælg nye sensorer i hjælperens indstillinger, lad mig fjerne dem, der er markeret som slettede, eller bed mig springe dem over.\n\nSpook 👻 er din ven.",
+                        "description": "{helper} (`{entity_id}`) kombinerer målinger fra sensorer, jeg ikke kunne finde.\n\n{sources}\n\nDisse sensorer bidrager ikke med målinger til resultatet.\n\nVælg nye sensorer i hjælperens indstillinger, lad mig fjerne dem, der er markeret som slettede, eller bed mig springe dem over.\n\nSpook er din ven.",
                         "menu_options": {
                             "remove": "Fjern de slettede medlemmer",
                             "manage": "Lad mig selv ordne det",
@@ -2003,7 +2003,7 @@
             }
         },
         "notify_unknown_group_members": {
-            "description": "Notifikationsgruppen `{group}` sender beskeder gennem handlinger, jeg ikke kunne finde.\n\n{members}\n\nAndre medlemmer får stadig deres notifikationer. Disse modtagere får ingenting.\n\nI gruppens liste `services:` skal du bruge de nuværende notifikationshandlinger eller tage de gamle ud.\n\nSpook 👻 er din ven.",
+            "description": "Notifikationsgruppen `{group}` sender beskeder gennem handlinger, jeg ikke kunne finde.\n\n{members}\n\nAndre medlemmer får stadig deres notifikationer. Disse modtagere får ingenting.\n\nI gruppens liste `services:` skal du bruge de nuværende notifikationshandlinger eller tage de gamle ud.\n\nSpook er din ven.",
             "title": "{group} sender notifikationer gennem handlinger, der er væk"
         },
         "orphaned_statistics": {
@@ -2012,7 +2012,7 @@
                 "step": {
                     "init": {
                         "title": "Langtidsstatistikker uden en entitet",
-                        "description": "Home Assistant gemmer langtidsstatistikker for disse, og ingen entitet hører til dem længere.\n\n{statistics}\n\nOftest er en sensor blevet fjernet, og dens historik er blevet tilbage. De fylder i din database og dukker op som valgmuligheder i grafer og på energibetjeningspanelet.\n\nJeg kan rydde dem. Det smider historikken væk for altid, så jeg kigger først igen og lader alt være, der er kommet tilbage i mellemtiden.\n\nSpook 👻 er din ven.",
+                        "description": "Home Assistant gemmer langtidsstatistikker for disse, og ingen entitet hører til dem længere.\n\n{statistics}\n\nOftest er en sensor blevet fjernet, og dens historik er blevet tilbage. De fylder i din database og dukker op som valgmuligheder i grafer og på energibetjeningspanelet.\n\nJeg kan rydde dem. Det smider historikken væk for altid, så jeg kigger først igen og lader alt være, der er kommet tilbage i mellemtiden.\n\nSpook er din ven.",
                         "menu_options": {
                             "remove": "Ryd disse statistikker",
                             "manage": "Lad mig selv gøre det",
@@ -2035,7 +2035,7 @@
                 "step": {
                     "init": {
                         "title": "{person} bruger sporinger, jeg ikke kunne finde",
-                        "description": "{person} bruger enhedssporinger, jeg ikke kunne finde.\n\n{device_trackers}\n\nDisse sporinger kan ikke opdatere denne persons placering.\n\nOpdatér selv sporingerne, lad mig fjerne dem, der er markeret som slettede, eller bed mig springe dem over.\n\nSpook 👻 er din ven.",
+                        "description": "{person} bruger enhedssporinger, jeg ikke kunne finde.\n\n{device_trackers}\n\nDisse sporinger kan ikke opdatere denne persons placering.\n\nOpdatér selv sporingerne, lad mig fjerne dem, der er markeret som slettede, eller bed mig springe dem over.\n\nSpook er din ven.",
                         "menu_options": {
                             "remove": "Fjern de slettede enhedssporinger",
                             "ignore": "Behold dem, og stop med at sige det",
@@ -2052,68 +2052,68 @@
             }
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name} er sat til at springe zoner over, som jeg ikke kunne finde.\n\n{zones}\n\nDisse navne har ingen virkning. Hvis en zone er blevet omdøbt, springes folk i den ikke længere over.\n\nRedigér Proximity-indstillingerne og vælg de zoner, du vil springe over, eller tag de gamle navne ud.\n\nSpook 👻 er din ven.",
+            "description": "{name} er sat til at springe zoner over, som jeg ikke kunne finde.\n\n{zones}\n\nDisse navne har ingen virkning. Hvis en zone er blevet omdøbt, springes folk i den ikke længere over.\n\nRedigér Proximity-indstillingerne og vælg de zoner, du vil springe over, eller tag de gamle navne ud.\n\nSpook er din ven.",
             "title": "{name} springer zoner over, der er væk"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name} sporer personer eller enhedssporinger, jeg ikke kunne finde.\n\n{entities}\n\nProximity kan ikke opdatere afstande for dem.\n\nRedigér Proximity-indstillingerne og vælg de nuværende personer eller sporinger, eller tag de gamle ud.\n\nSpook 👻 er din ven.",
+            "description": "{name} sporer personer eller enhedssporinger, jeg ikke kunne finde.\n\n{entities}\n\nProximity kan ikke opdatere afstande for dem.\n\nRedigér Proximity-indstillingerne og vælg de nuværende personer eller sporinger, eller tag de gamle ud.\n\nSpook er din ven.",
             "title": "{name} sporer personer eller enheder, der er væk"
         },
         "proximity_unknown_zone": {
-            "description": "{name} måler afstanden til en zone, jeg ikke kunne finde, `{zone}`.\n\nUden den zone kan Proximity ikke se, hvor langt væk nogen er.\n\nZonen ligger fast, når du sætter Proximity op. Fjern denne Proximity-opsætning, og sæt den op igen med den nuværende zone, hvis du stadig har brug for den.\n\nSpook 👻 er din ven.",
+            "description": "{name} måler afstanden til en zone, jeg ikke kunne finde, `{zone}`.\n\nUden den zone kan Proximity ikke se, hvor langt væk nogen er.\n\nZonen ligger fast, når du sætter Proximity op. Fjern denne Proximity-opsætning, og sæt den op igen med den nuværende zone, hvis du stadig har brug for den.\n\nSpook er din ven.",
             "title": "{zone} er væk"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) bruger stadig entitetsnavne, jeg ikke kunne finde i dit hjem.\n\n{entities}\n\nNår scenen aktiveres, kan den ikke ændre disse entiteter.\n\n[Redigér scenen]({edit}) og vælg de entiteter, der erstattede dem, eller tag dem ud af scenen.\n\nSpook 👻 er din ven.",
+            "description": "[{scene}]({edit}) bruger stadig entitetsnavne, jeg ikke kunne finde i dit hjem.\n\n{entities}\n\nNår scenen aktiveres, kan den ikke ændre disse entiteter.\n\n[Redigér scenen]({edit}) og vælg de entiteter, der erstattede dem, eller tag dem ud af scenen.\n\nSpook er din ven.",
             "title": "{scene} bruger ting, der er væk"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) bruger områder, jeg ikke kunne finde i dit hjem.\n\n{areas}\n\nDisse områder fortæller ikke længere et trin, hvilke enheder det skal bruge.\n\n[Redigér scriptet]({edit}) og vælg de områder, du mente, eller fjern de gamle.\n\nSpook 👻 er din ven.",
+            "description": "[{script}]({edit}) (`{entity_id}`) bruger områder, jeg ikke kunne finde i dit hjem.\n\n{areas}\n\nDisse områder fortæller ikke længere et trin, hvilke enheder det skal bruge.\n\n[Redigér scriptet]({edit}) og vælg de områder, du mente, eller fjern de gamle.\n\nSpook er din ven.",
             "title": "{script} bruger områder, der er væk"
         },
         "script_unknown_condition_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) bruger betingelser, jeg ikke kunne finde.\n\n{conditions}\n\nHome Assistant kan ikke indlæse dette script, så længe en betingelsestype mangler.\n\n[Redigér scriptet]({edit}) og vælg en anden betingelse, eller gendan den integration, der leverede den.\n\nSpook 👻 er din ven.",
+            "description": "[{script}]({edit}) (`{entity_id}`) bruger betingelser, jeg ikke kunne finde.\n\n{conditions}\n\nHome Assistant kan ikke indlæse dette script, så længe en betingelsestype mangler.\n\n[Redigér scriptet]({edit}) og vælg en anden betingelse, eller gendan den integration, der leverede den.\n\nSpook er din ven.",
             "title": "{script} bruger betingelser, jeg ikke kunne finde"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) bruger enheder, jeg ikke kunne finde i dit hjem.\n\n{devices}\n\nTrin, der bruger disse enheder, kan ikke længere nå dem.\n\n[Redigér scriptet]({edit}) og vælg de nye enheder, eller fjern de trin, der ikke længere gælder.\n\nSpook 👻 er din ven.",
+            "description": "[{script}]({edit}) (`{entity_id}`) bruger enheder, jeg ikke kunne finde i dit hjem.\n\n{devices}\n\nTrin, der bruger disse enheder, kan ikke længere nå dem.\n\n[Redigér scriptet]({edit}) og vælg de nye enheder, eller fjern de trin, der ikke længere gælder.\n\nSpook er din ven.",
             "title": "{script} bruger enheder, der er væk"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) bruger stadig entitetsnavne, jeg ikke kunne finde i dit hjem.\n\n{entities}\n\nTrin, der bruger disse navne, kan ikke længere nå deres mål.\n\n[Redigér scriptet]({edit}) og vælg det, der har taget deres plads, eller fjern dem fra de trin, der bruger dem.\n\nSpook 👻 er din ven.",
+            "description": "[{script}]({edit}) (`{entity_id}`) bruger stadig entitetsnavne, jeg ikke kunne finde i dit hjem.\n\n{entities}\n\nTrin, der bruger disse navne, kan ikke længere nå deres mål.\n\n[Redigér scriptet]({edit}) og vælg det, der har taget deres plads, eller fjern dem fra de trin, der bruger dem.\n\nSpook er din ven.",
             "title": "{script} bruger ting, der er væk"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) bruger etager, jeg ikke kunne finde i dit hjem.\n\n{floors}\n\nDisse etager fortæller ikke længere et trin, hvilke enheder det skal bruge.\n\n[Redigér scriptet]({edit}) og vælg de etager, du mente, eller fjern de gamle.\n\nSpook 👻 er din ven.",
+            "description": "[{script}]({edit}) (`{entity_id}`) bruger etager, jeg ikke kunne finde i dit hjem.\n\n{floors}\n\nDisse etager fortæller ikke længere et trin, hvilke enheder det skal bruge.\n\n[Redigér scriptet]({edit}) og vælg de etager, du mente, eller fjern de gamle.\n\nSpook er din ven.",
             "title": "{script} bruger etager, der er væk"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) bruger labels, jeg ikke kunne finde i dit hjem.\n\n{labels}\n\nTrin, der bruger disse labels, kan ikke længere finde ting ud fra dem.\n\n[Redigér scriptet]({edit}) og vælg de labels, du mente, eller fjern de gamle.\n\nSpook 👻 er din ven.",
+            "description": "[{script}]({edit}) (`{entity_id}`) bruger labels, jeg ikke kunne finde i dit hjem.\n\n{labels}\n\nTrin, der bruger disse labels, kan ikke længere finde ting ud fra dem.\n\n[Redigér scriptet]({edit}) og vælg de labels, du mente, eller fjern de gamle.\n\nSpook er din ven.",
             "title": "{script} bruger labels, der er væk"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) kalder handlinger, jeg ikke kunne finde i Home Assistant.\n\n{services}\n\nEt trin, der kalder en af disse handlinger, kan ikke køre den.\n\n[Redigér scriptet]({edit}) og vælg de nye handlinger, eller gendan den integration, der leverede dem.\n\nSpook 👻 er din ven.",
+            "description": "[{script}]({edit}) (`{entity_id}`) kalder handlinger, jeg ikke kunne finde i Home Assistant.\n\n{services}\n\nEt trin, der kalder en af disse handlinger, kan ikke køre den.\n\n[Redigér scriptet]({edit}) og vælg de nye handlinger, eller gendan den integration, der leverede dem.\n\nSpook er din ven.",
             "title": "{script} kalder handlinger, der er væk"
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) bruger udløsere, jeg ikke kunne finde.\n\n{triggers}\n\nHome Assistant kan ikke indlæse dette script, så længe en udløsertype mangler.\n\n[Redigér scriptet]({edit}) og vælg en anden udløser, eller gendan den integration, der leverede den.\n\nSpook 👻 er din ven.",
+            "description": "[{script}]({edit}) (`{entity_id}`) bruger udløsere, jeg ikke kunne finde.\n\n{triggers}\n\nHome Assistant kan ikke indlæse dette script, så længe en udløsertype mangler.\n\n[Redigér scriptet]({edit}) og vælg en anden udløser, eller gendan den integration, der leverede den.\n\nSpook er din ven.",
             "title": "{script} bruger udløsere, jeg ikke kunne finde"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) bruger stadig entitetsnavne, jeg ikke kunne finde i dit hjem.\n\n{entities}\n\nSkabelonen kan ikke læse en aktuel værdi fra disse entiteter.\n\nRedigér skabelonhjælperen og brug de nuværende entitets-ID'er, eller fjern de gamle.\n\nSpook 👻 er din ven.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) bruger stadig entitetsnavne, jeg ikke kunne finde i dit hjem.\n\n{entities}\n\nSkabelonen kan ikke læse en aktuel værdi fra disse entiteter.\n\nRedigér skabelonhjælperen og brug de nuværende entitets-ID'er, eller fjern de gamle.\n\nSpook er din ven.",
             "title": "{helper} bruger ting, der er væk"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) kalder handlinger, jeg ikke kunne finde i Home Assistant.\n\n{services}\n\nSkabelonen kan ikke køre disse handlinger.\n\nRedigér skabelonhjælperen og vælg nye handlinger, eller gendan den integration, der leverede dem.\n\nSpook 👻 er din ven.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) kalder handlinger, jeg ikke kunne finde i Home Assistant.\n\n{services}\n\nSkabelonen kan ikke køre disse handlinger.\n\nRedigér skabelonhjælperen og vælg nye handlinger, eller gendan den integration, der leverede dem.\n\nSpook er din ven.",
             "title": "{helper} kalder handlinger, der er væk"
         },
         "unknown_customized_entities": {
-            "description": "Dine `customize:`-indstillinger nævner entiteter, som jeg ikke kunne finde.\n\n{entities}\n\nDe navne, ikoner eller andre indstillinger, du valgte her, gælder ikke længere for noget.\n\nRediger `customize:` i din konfiguration. Flyt indstillingerne til de nuværende entitets-ID'er, eller fjern de poster, du ikke længere har brug for.\n\nSpook 👻 er din ven.",
+            "description": "Dine `customize:`-indstillinger nævner entiteter, som jeg ikke kunne finde.\n\n{entities}\n\nDe navne, ikoner eller andre indstillinger, du valgte her, gælder ikke længere for noget.\n\nRediger `customize:` i din konfiguration. Flyt indstillingerne til de nuværende entitets-ID'er, eller fjern de poster, du ikke længere har brug for.\n\nSpook er din ven.",
             "title": "Dine tilpasninger nævner entiteter, der er væk"
         },
         "unknown_engines": {
             "title": "{pipeline} bruger stemmemotorer, der er væk",
-            "description": "{pipeline} er afhængig af stemmemotorer, som jeg ikke kunne finde.\n\n{engines}\n\nEn stemmeforespørgsel stopper, når den når et trin, der har brug for en af disse motorer.\n\nÅbn denne assistent under [Stemmeassistenter](/config/voice-assistants/assistants), og vælg en erstatning for hver manglende motor.\n\nSpook 👻 er din ven."
+            "description": "{pipeline} er afhængig af stemmemotorer, som jeg ikke kunne finde.\n\n{engines}\n\nEn stemmeforespørgsel stopper, når den når et trin, der har brug for en af disse motorer.\n\nÅbn denne assistent under [Stemmeassistenter](/config/voice-assistants/assistants), og vælg en erstatning for hver manglende motor.\n\nSpook er din ven."
         },
         "unknown_helper_source_references": {
             "title": "{helper} bruger kilder, som jeg ikke kunne finde",
@@ -2121,7 +2121,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} bruger kilder, som jeg ikke kunne finde",
-                        "description": "{helper} (`{domain}`, `{entity_id}`) bruger kilder, som jeg ikke kunne finde.\n\n{sources}\n\nHjælperen kan ikke få opdateringer fra disse kilder. {usage}\n\nTjek selv kildeindstillingerne, eller bed mig om at springe denne hjælper over. Hvis hver manglende kilde er markeret som slettet, kan jeg fjerne hele hjælperen.\n\nSpook 👻 er din ven.",
+                        "description": "{helper} (`{domain}`, `{entity_id}`) bruger kilder, som jeg ikke kunne finde.\n\n{sources}\n\nHjælperen kan ikke få opdateringer fra disse kilder. {usage}\n\nTjek selv kildeindstillingerne, eller bed mig om at springe denne hjælper over. Hvis hver manglende kilde er markeret som slettet, kan jeg fjerne hele hjælperen.\n\nSpook er din ven.",
                         "menu_options": {
                             "remove": "Fjern denne hjælper",
                             "manage": "Lad mig selv ordne det",
@@ -2142,7 +2142,7 @@
                 "step": {
                     "init": {
                         "title": "Ubrugt blueprint: {blueprint}",
-                        "description": "Blueprintet {blueprint} bruges ikke af nogen {domain}.\n\nFjern det, eller behold det, så holder Spook op med at påpege det.\n\nSpook 👻 er din ven.",
+                        "description": "Blueprintet {blueprint} bruges ikke af nogen {domain}.\n\nFjern det, eller behold det, så holder Spook op med at påpege det.\n\nSpook er din ven.",
                         "menu_options": {
                             "remove": "Fjern dette ubrugte blueprint",
                             "ignore": "Behold det, og stop med at sige det",
@@ -2162,7 +2162,7 @@
                 "step": {
                     "init": {
                         "title": "Ubrugt label: {label}",
-                        "description": "Labelen {label} er ikke sat på nogen entitet, enhed eller noget område, og intet nævner den.\n\nFjern den, eller behold den, så holder Spook op med at påpege den.\n\nSpook 👻 er din ven.",
+                        "description": "Labelen {label} er ikke sat på nogen entitet, enhed eller noget område, og intet nævner den.\n\nFjern den, eller behold den, så holder Spook op med at påpege den.\n\nSpook er din ven.",
                         "menu_options": {
                             "remove": "Fjern denne ubrugte label",
                             "ignore": "Behold den, og stop med at sige det",
@@ -2194,7 +2194,7 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Genstart påkrævet",
-                        "description": "For at Spook 👻 kan afslutte opsætningen, skal Home Assistant genstartes.\n\nVælg Indsend for at genstarte Home Assistant nu.\n\nSpook 👻 er din ven."
+                        "description": "For at Spook kan afslutte opsætningen, skal Home Assistant genstartes.\n\nVælg Indsend for at genstarte Home Assistant nu.\n\nSpook er din ven."
                     }
                 }
             }
@@ -2205,7 +2205,7 @@
                 "step": {
                     "init": {
                         "title": "{area} mangler en temperatursensor",
-                        "description": "{area} bruger en temperatursensor, som jeg ikke kunne finde.\n\n{entities}\n\nAssist og områdekort kan ikke få en temperaturmåling fra den.\n\nVælg en anden sensor i områdets indstillinger, eller bed mig om at springe dette over. Jeg kan rydde en indstilling, hvis dens sensor er markeret som slettet.\n\nSpook 👻 er din ven.",
+                        "description": "{area} bruger en temperatursensor, som jeg ikke kunne finde.\n\n{entities}\n\nAssist og områdekort kan ikke få en temperaturmåling fra den.\n\nVælg en anden sensor i områdets indstillinger, eller bed mig om at springe dette over. Jeg kan rydde en indstilling, hvis dens sensor er markeret som slettet.\n\nSpook er din ven.",
                         "menu_options": {
                             "remove": "Ryd indstillingen",
                             "manage": "Lad mig selv ordne det",
@@ -2226,7 +2226,7 @@
                 "step": {
                     "init": {
                         "title": "{area} mangler en luftfugtighedssensor",
-                        "description": "{area} bruger en luftfugtighedssensor, jeg ikke kunne finde.\n\n{entities}\n\nAssist og områdekort kan ikke få en luftfugtighedsmåling fra den.\n\nVælg en ny sensor i områdets indstillinger, eller bed mig springe dette over. Jeg kan rydde en indstilling, hvis dens sensor er markeret som slettet.\n\nSpook 👻 er din ven.",
+                        "description": "{area} bruger en luftfugtighedssensor, jeg ikke kunne finde.\n\n{entities}\n\nAssist og områdekort kan ikke få en luftfugtighedsmåling fra den.\n\nVælg en ny sensor i områdets indstillinger, eller bed mig springe dette over. Jeg kan rydde en indstilling, hvis dens sensor er markeret som slettet.\n\nSpook er din ven.",
                         "menu_options": {
                             "remove": "Ryd indstillingen",
                             "manage": "Lad mig selv ordne det",
@@ -2247,7 +2247,7 @@
                 "step": {
                     "init": {
                         "title": "{area} mangler temperatur- og luftfugtighedssensorer",
-                        "description": "{area} bruger temperatur- og luftfugtighedssensorer, jeg ikke kunne finde.\n\n{entities}\n\nAssist og områdekort kan ikke få disse målinger fra dem.\n\nVælg nye sensorer i områdets indstillinger, eller bed mig springe dette over. Jeg kan rydde en indstilling, hvis dens sensor er markeret som slettet.\n\nSpook 👻 er din ven.",
+                        "description": "{area} bruger temperatur- og luftfugtighedssensorer, jeg ikke kunne finde.\n\n{entities}\n\nAssist og områdekort kan ikke få disse målinger fra dem.\n\nVælg nye sensorer i områdets indstillinger, eller bed mig springe dette over. Jeg kan rydde en indstilling, hvis dens sensor er markeret som slettet.\n\nSpook er din ven.",
                         "menu_options": {
                             "remove": "Ryd indstillingerne for slettede sensorer",
                             "manage": "Lad mig selv ordne det",
@@ -2264,130 +2264,130 @@
         },
         "automation_unknown_attribute_references": {
             "title": "{automation} læser attributter, jeg ikke kunne finde",
-            "description": "[{automation}]({edit}) (`{entity_id}`) læser attributter, jeg ikke kunne finde.\n\n{attributes}\n\nEt tjek af en af disse attributter kan overse en ændring. En skabelon, der læser den, får ingen værdi.\n\n[Redigér automatiseringen]({edit}) og brug en attribut, som entiteten har.\n\nSpook 👻 er din ven."
+            "description": "[{automation}]({edit}) (`{entity_id}`) læser attributter, jeg ikke kunne finde.\n\n{attributes}\n\nEt tjek af en af disse attributter kan overse en ændring. En skabelon, der læser den, får ingen værdi.\n\n[Redigér automatiseringen]({edit}) og brug en attribut, som entiteten har.\n\nSpook er din ven."
         },
         "automation_unknown_state_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) tjekker for tilstande, jeg ikke har set.\n\n{states}\n\nEn udløser, der venter på en af disse tilstande, bliver måske aldrig udløst. En betingelse, der leder efter den, bliver måske aldrig opfyldt.\n\n[Redigér automatiseringen]({edit}) og tjek stavningen mod entitetens faktiske tilstand. `On` og `on` er ikke det samme.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) tjekker for tilstande, jeg ikke har set.\n\n{states}\n\nEn udløser, der venter på en af disse tilstande, bliver måske aldrig udløst. En betingelse, der leder efter den, bliver måske aldrig opfyldt.\n\n[Redigér automatiseringen]({edit}) og tjek stavningen mod entitetens faktiske tilstand. `On` og `on` er ikke det samme.\n\nSpook er din ven.",
             "title": "{automation} tjekker for tilstande, jeg ikke har set"
         },
         "automation_unknown_trigger_id_references": {
             "title": "{automation} tjekker for udløser-ID'er, den aldrig sender",
-            "description": "[{automation}]({edit}) (`{entity_id}`) tjekker for ID'er, jeg ikke kunne finde på nogen af dens udløsere.\n\n{trigger_ids}\n\nIngen af dens udløsere har disse ID'er, så en betingelse, der venter på et af dem, kan ikke matche det.\n\n[Redigér automatiseringen]({edit}) og brug ID'et for en eksisterende udløser, eller giv den tiltænkte udløser det matchende ID.\n\nSpook 👻 er din ven."
+            "description": "[{automation}]({edit}) (`{entity_id}`) tjekker for ID'er, jeg ikke kunne finde på nogen af dens udløsere.\n\n{trigger_ids}\n\nIngen af dens udløsere har disse ID'er, så en betingelse, der venter på et af dem, kan ikke matche det.\n\n[Redigér automatiseringen]({edit}) og brug ID'et for en eksisterende udløser, eller giv den tiltænkte udløser det matchende ID.\n\nSpook er din ven."
         },
         "lovelace_unknown_attribute_references": {
             "title": "{dashboard} læser attributter, jeg ikke kunne finde",
-            "description": "[{dashboard}]({edit}) læser attributter, jeg ikke kunne finde.\n\n{attributes}\n\nKort får ingen værdi fra disse attributter. Synlighedstjek, der har brug for de værdier, kan ikke matche dem.\n\n[Redigér betjeningspanelet]({edit}) og brug en attribut, som entiteten har.\n\nSpook 👻 er din ven."
+            "description": "[{dashboard}]({edit}) læser attributter, jeg ikke kunne finde.\n\n{attributes}\n\nKort får ingen værdi fra disse attributter. Synlighedstjek, der har brug for de værdier, kan ikke matche dem.\n\n[Redigér betjeningspanelet]({edit}) og brug en attribut, som entiteten har.\n\nSpook er din ven."
         },
         "lovelace_unknown_state_references": {
             "title": "{dashboard} tjekker for tilstande, jeg ikke har set",
-            "description": "[{dashboard}]({edit}) tjekker for tilstande, jeg ikke har set.\n\n{states}\n\nEn synlighedsbetingelse, der leder efter en af disse tilstande, matcher måske aldrig. Et billede valgt til den tilstand vises måske aldrig.\n\n[Redigér betjeningspanelet]({edit}) og tjek stavningen mod entitetens faktiske tilstand. `On` og `on` er ikke det samme.\n\nSpook 👻 er din ven."
+            "description": "[{dashboard}]({edit}) tjekker for tilstande, jeg ikke har set.\n\n{states}\n\nEn synlighedsbetingelse, der leder efter en af disse tilstande, matcher måske aldrig. Et billede valgt til den tilstand vises måske aldrig.\n\n[Redigér betjeningspanelet]({edit}) og tjek stavningen mod entitetens faktiske tilstand. `On` og `on` er ikke det samme.\n\nSpook er din ven."
         },
         "lovelace_unknown_view_references": {
             "title": "{dashboard} linker til visninger, der er væk",
-            "description": "[{dashboard}]({edit}) linker til betjeningspanelvisninger, jeg ikke kunne finde.\n\n{paths}\n\nDisse links åbner i stedet den første visning af det betjeningspanel, de peger på.\n\n[Redigér betjeningspanelet]({edit}) og peg hvert link på den visning, det skal åbne.\n\nSpook 👻 er din ven."
+            "description": "[{dashboard}]({edit}) linker til betjeningspanelvisninger, jeg ikke kunne finde.\n\n{paths}\n\nDisse links åbner i stedet den første visning af det betjeningspanel, de peger på.\n\n[Redigér betjeningspanelet]({edit}) og peg hvert link på den visning, det skal åbne.\n\nSpook er din ven."
         },
         "script_unknown_attribute_references": {
             "title": "{script} læser attributter, jeg ikke kunne finde",
-            "description": "[{script}]({edit}) (`{entity_id}`) læser attributter, jeg ikke kunne finde.\n\n{attributes}\n\nEt tjek af en af disse attributter kan overse en ændring. En skabelon, der læser den, får ingen værdi.\n\n[Redigér scriptet]({edit}) og brug en attribut, som entiteten har.\n\nSpook 👻 er din ven."
+            "description": "[{script}]({edit}) (`{entity_id}`) læser attributter, jeg ikke kunne finde.\n\n{attributes}\n\nEt tjek af en af disse attributter kan overse en ændring. En skabelon, der læser den, får ingen værdi.\n\n[Redigér scriptet]({edit}) og brug en attribut, som entiteten har.\n\nSpook er din ven."
         },
         "script_unknown_state_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) tjekker for tilstande, jeg ikke har set.\n\n{states}\n\nEn udløser, der venter på en af disse tilstande, bliver måske aldrig udløst. En betingelse, der leder efter den, bliver måske aldrig opfyldt.\n\n[Redigér scriptet]({edit}) og tjek stavningen mod entitetens faktiske tilstand. `On` og `on` er ikke det samme.\n\nSpook 👻 er din ven.",
+            "description": "[{script}]({edit}) (`{entity_id}`) tjekker for tilstande, jeg ikke har set.\n\n{states}\n\nEn udløser, der venter på en af disse tilstande, bliver måske aldrig udløst. En betingelse, der leder efter den, bliver måske aldrig opfyldt.\n\n[Redigér scriptet]({edit}) og tjek stavningen mod entitetens faktiske tilstand. `On` og `on` er ikke det samme.\n\nSpook er din ven.",
             "title": "{script} tjekker for tilstande, jeg ikke har set"
         },
         "template_unknown_attribute_references": {
             "title": "{helper} læser attributter, jeg ikke kunne finde",
-            "description": "[{helper}]({edit}) (`{entity_id}`) læser attributter, jeg ikke kunne finde.\n\n{attributes}\n\nSkabelonen får ingen værdi, når den læser en af disse attributter.\n\n[Redigér skabelonhjælperen]({edit}) og brug attributter, som entiteterne har.\n\nSpook 👻 er din ven."
+            "description": "[{helper}]({edit}) (`{entity_id}`) læser attributter, jeg ikke kunne finde.\n\n{attributes}\n\nSkabelonen får ingen værdi, når den læser en af disse attributter.\n\n[Redigér skabelonhjælperen]({edit}) og brug attributter, som entiteterne har.\n\nSpook er din ven."
         },
         "automation_never_true_templates": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) har skabeloner, der aldrig kan blive opfyldt, uanset hvad der sker i dit hjem.\n\n{templates}\n\nSom de er skrevet, giver de aldrig `true`. En betingelse med en af dem bliver aldrig opfyldt, en udløser bliver aldrig udløst, og en ventetid slutter kun ved sin timeout. I en `not_to` eller `not_from` springer de intet over.\n\nOftest er det anførselstegn omkring skabelonen, manglende krøllede parenteser eller `on`, hvor en betingelse skal have `true`. Læs mere viser alle årsagerne.\n\n[Redigér automatiseringen]({edit}) og få hver skabelon til at give `true`, når den skal være opfyldt. En tilstandsudløser eller tilstandsbetingelse renderer aldrig en skabelon i sin `to`, `from`, `not_to`, `not_from` eller `state`: brug en skabelonudløser eller -betingelse der i stedet.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) har skabeloner, der aldrig kan blive opfyldt, uanset hvad der sker i dit hjem.\n\n{templates}\n\nSom de er skrevet, giver de aldrig `true`. En betingelse med en af dem bliver aldrig opfyldt, en udløser bliver aldrig udløst, og en ventetid slutter kun ved sin timeout. I en `not_to` eller `not_from` springer de intet over.\n\nOftest er det anførselstegn omkring skabelonen, manglende krøllede parenteser eller `on`, hvor en betingelse skal have `true`. Læs mere viser alle årsagerne.\n\n[Redigér automatiseringen]({edit}) og få hver skabelon til at give `true`, når den skal være opfyldt. En tilstandsudløser eller tilstandsbetingelse renderer aldrig en skabelon i sin `to`, `from`, `not_to`, `not_from` eller `state`: brug en skabelonudløser eller -betingelse der i stedet.\n\nSpook er din ven.",
             "title": "{automation} har skabeloner, der aldrig kan blive opfyldt"
         },
         "script_never_true_templates": {
             "title": "{script} har skabeloner, der aldrig kan blive opfyldt",
-            "description": "[{script}]({edit}) (`{entity_id}`) har skabeloner, der aldrig kan blive opfyldt, uanset hvad der sker i dit hjem.\n\n{templates}\n\nSom de er skrevet, giver de aldrig `true`. En betingelse med en af dem bliver aldrig opfyldt, og en ventetid slutter kun ved sin timeout. I en `not_to` eller `not_from` slutter en ventetid ved enhver ændring.\n\nOftest er det anførselstegn omkring skabelonen, manglende krøllede parenteser eller `on`, hvor en betingelse skal have `true`. Læs mere viser alle årsagerne.\n\n[Redigér scriptet]({edit}) og få hver skabelon til at give `true`, når den skal være opfyldt. En tilstandsudløser eller tilstandsbetingelse renderer aldrig en skabelon i sin `to`, `from`, `not_to`, `not_from` eller `state`: brug en skabelonudløser eller -betingelse der i stedet.\n\nSpook 👻 er din ven."
+            "description": "[{script}]({edit}) (`{entity_id}`) har skabeloner, der aldrig kan blive opfyldt, uanset hvad der sker i dit hjem.\n\n{templates}\n\nSom de er skrevet, giver de aldrig `true`. En betingelse med en af dem bliver aldrig opfyldt, og en ventetid slutter kun ved sin timeout. I en `not_to` eller `not_from` slutter en ventetid ved enhver ændring.\n\nOftest er det anførselstegn omkring skabelonen, manglende krøllede parenteser eller `on`, hvor en betingelse skal have `true`. Læs mere viser alle årsagerne.\n\n[Redigér scriptet]({edit}) og få hver skabelon til at give `true`, når den skal være opfyldt. En tilstandsudløser eller tilstandsbetingelse renderer aldrig en skabelon i sin `to`, `from`, `not_to`, `not_from` eller `state`: brug en skabelonudløser eller -betingelse der i stedet.\n\nSpook er din ven."
         },
         "automation_unknown_config_entry_references": {
             "title": "{automation} har handlinger, hvor du skal vælge en integration igen",
-            "description": "[{automation}]({edit}) (`{entity_id}`) har handlinger, der ikke kan bruge de integrationer, der er valgt til dem.\n\n{config_entries}\n\nJeg fandt et valg, der er væk eller hører til en anden integration. Et trin, der bruger det, kan ikke køre.\n\n[Redigér automatiseringen]({edit}) og vælg integrationen igen i hver berørt handling.\n\nSpook 👻 er din ven."
+            "description": "[{automation}]({edit}) (`{entity_id}`) har handlinger, der ikke kan bruge de integrationer, der er valgt til dem.\n\n{config_entries}\n\nJeg fandt et valg, der er væk eller hører til en anden integration. Et trin, der bruger det, kan ikke køre.\n\n[Redigér automatiseringen]({edit}) og vælg integrationen igen i hver berørt handling.\n\nSpook er din ven."
         },
         "script_unknown_config_entry_references": {
             "title": "{script} har handlinger, hvor du skal vælge en integration igen",
-            "description": "[{script}]({edit}) (`{entity_id}`) har handlinger, der ikke kan bruge de integrationer, der er valgt til dem.\n\n{config_entries}\n\nJeg fandt et valg, der er væk eller hører til en anden integration. Et trin, der bruger det, kan ikke køre.\n\n[Redigér scriptet]({edit}) og vælg integrationen igen i hver berørt handling.\n\nSpook 👻 er din ven."
+            "description": "[{script}]({edit}) (`{entity_id}`) har handlinger, der ikke kan bruge de integrationer, der er valgt til dem.\n\n{config_entries}\n\nJeg fandt et valg, der er væk eller hører til en anden integration. Et trin, der bruger det, kan ikke køre.\n\n[Redigér scriptet]({edit}) og vælg integrationen igen i hver berørt handling.\n\nSpook er din ven."
         },
         "automation_unknown_icons": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) bruger ikoner, jeg ikke kunne finde.\n\n{icons}\n\nDisse ikoner vises som tomme pladser.\n\n[Redigér automatiseringen]({edit}) og vælg nye ikoner i ikonvælgeren.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) bruger ikoner, jeg ikke kunne finde.\n\n{icons}\n\nDisse ikoner vises som tomme pladser.\n\n[Redigér automatiseringen]({edit}) og vælg nye ikoner i ikonvælgeren.\n\nSpook er din ven.",
             "title": "{automation} bruger ikoner, jeg ikke kunne finde"
         },
         "script_unknown_icons": {
             "title": "{script} bruger ikoner, jeg ikke kunne finde",
-            "description": "[{script}]({edit}) (`{entity_id}`) bruger ikoner, jeg ikke kunne finde.\n\n{icons}\n\nDisse ikoner vises som tomme pladser.\n\n[Redigér scriptet]({edit}) og vælg nye ikoner i ikonvælgeren.\n\nSpook 👻 er din ven."
+            "description": "[{script}]({edit}) (`{entity_id}`) bruger ikoner, jeg ikke kunne finde.\n\n{icons}\n\nDisse ikoner vises som tomme pladser.\n\n[Redigér scriptet]({edit}) og vælg nye ikoner i ikonvælgeren.\n\nSpook er din ven."
         },
         "lovelace_unknown_icons": {
             "title": "{dashboard} bruger ikoner, jeg ikke kunne finde",
-            "description": "[{dashboard}]({edit}) bruger ikoner, jeg ikke kunne finde.\n\n{icons}\n\nDisse ikoner vises som tomme pladser. Jeg tjekkede de Material Design Icons, der følger med Home Assistant (version {version}).\n\n[Redigér betjeningspanelet]({edit}) og vælg nye ikoner. Ikonet i sidepanelet ændrer du i betjeningspanelets indstillinger.\n\nSpook 👻 er din ven."
+            "description": "[{dashboard}]({edit}) bruger ikoner, jeg ikke kunne finde.\n\n{icons}\n\nDisse ikoner vises som tomme pladser. Jeg tjekkede de Material Design Icons, der følger med Home Assistant (version {version}).\n\n[Redigér betjeningspanelet]({edit}) og vælg nye ikoner. Ikonet i sidepanelet ændrer du i betjeningspanelets indstillinger.\n\nSpook er din ven."
         },
         "automation_unknown_user_references": {
             "title": "{automation} nævner brugerkonti, der er væk",
-            "description": "[{automation}]({edit}) (`{entity_id}`) nævner stadig brugerkonti, der er væk.\n\n{users}\n\nEt tjek af en af disse brugere kan ikke længere matche nogen.\n\n[Redigér automatiseringen]({edit}) og vælg de nuværende brugere, eller fjern tjekket.\n\nSpook 👻 er din ven."
+            "description": "[{automation}]({edit}) (`{entity_id}`) nævner stadig brugerkonti, der er væk.\n\n{users}\n\nEt tjek af en af disse brugere kan ikke længere matche nogen.\n\n[Redigér automatiseringen]({edit}) og vælg de nuværende brugere, eller fjern tjekket.\n\nSpook er din ven."
         },
         "script_unknown_user_references": {
             "title": "{script} nævner brugerkonti, der er væk",
-            "description": "[{script}]({edit}) (`{entity_id}`) nævner stadig brugerkonti, der er væk.\n\n{users}\n\nEt tjek af en af disse brugere kan ikke længere matche nogen.\n\n[Redigér scriptet]({edit}) og vælg de nuværende brugere, eller fjern tjekket.\n\nSpook 👻 er din ven."
+            "description": "[{script}]({edit}) (`{entity_id}`) nævner stadig brugerkonti, der er væk.\n\n{users}\n\nEt tjek af en af disse brugere kan ikke længere matche nogen.\n\n[Redigér scriptet]({edit}) og vælg de nuværende brugere, eller fjern tjekket.\n\nSpook er din ven."
         },
         "lovelace_unknown_user_references": {
             "title": "{dashboard} nævner brugerkonti, der er væk",
-            "description": "[{dashboard}]({edit}) nævner stadig brugerkonti, der er væk.\n\n{users}\n\nAlt, der kun er synligt for disse brugere, er skjult for alle. En undtagelse fra bekræftelse for dem gælder ikke længere.\n\n[Redigér betjeningspanelet]({edit}) og opdatér brugerne i de berørte indstillinger, eller fjern de indstillinger, du ikke længere har brug for.\n\nSpook 👻 er din ven."
+            "description": "[{dashboard}]({edit}) nævner stadig brugerkonti, der er væk.\n\n{users}\n\nAlt, der kun er synligt for disse brugere, er skjult for alle. En undtagelse fra bekræftelse for dem gælder ikke længere.\n\n[Redigér betjeningspanelet]({edit}) og opdatér brugerne i de berørte indstillinger, eller fjern de indstillinger, du ikke længere har brug for.\n\nSpook er din ven."
         },
         "lovelace_unknown_theme_references": {
             "title": "{dashboard} bruger temaer, der er væk",
-            "description": "[{dashboard}]({edit}) beder om temaer, jeg ikke kunne finde.\n\n{themes}\n\nKort, sektioner og visninger, der bruger disse temaer, får standardudseendet.\n\n[Redigér betjeningspanelet]({edit}) og vælg et andet tema, eller tilføj det manglende tema igen.\n\nSpook 👻 er din ven."
+            "description": "[{dashboard}]({edit}) beder om temaer, jeg ikke kunne finde.\n\n{themes}\n\nKort, sektioner og visninger, der bruger disse temaer, får standardudseendet.\n\n[Redigér betjeningspanelet]({edit}) og vælg et andet tema, eller tilføj det manglende tema igen.\n\nSpook er din ven."
         },
         "template_unknown_attribute_references_yaml": {
             "title": "{name} læser attributter, jeg ikke kunne finde",
-            "description": "{name} (`{entity_id}`) læser attributter, jeg ikke kunne finde.\n\n{attributes}\n\nSkabelonen får ingen værdi, når den læser en af disse attributter.\n\nI afsnittet `template:` i din YAML-konfiguration skal du bruge attributter, som entiteterne har. Genindlæs derefter dine skabelonentiteter.\n\nSpook 👻 er din ven."
+            "description": "{name} (`{entity_id}`) læser attributter, jeg ikke kunne finde.\n\n{attributes}\n\nSkabelonen får ingen værdi, når den læser en af disse attributter.\n\nI afsnittet `template:` i din YAML-konfiguration skal du bruge attributter, som entiteterne har. Genindlæs derefter dine skabelonentiteter.\n\nSpook er din ven."
         },
         "template_unknown_entity_references_yaml": {
             "title": "{name} bruger ting, der er væk",
-            "description": "{name} (`{entity_id}`) bruger stadig entitetsnavne, jeg ikke kunne finde i dit hjem.\n\n{entities}\n\nSkabelonen kan ikke læse en aktuel værdi fra disse entiteter.\n\nI afsnittet `template:` i din YAML-konfiguration skal du bruge de nuværende entitets-ID'er eller fjerne de gamle. Genindlæs derefter dine skabelonentiteter.\n\nSpook 👻 er din ven."
+            "description": "{name} (`{entity_id}`) bruger stadig entitetsnavne, jeg ikke kunne finde i dit hjem.\n\n{entities}\n\nSkabelonen kan ikke læse en aktuel værdi fra disse entiteter.\n\nI afsnittet `template:` i din YAML-konfiguration skal du bruge de nuværende entitets-ID'er eller fjerne de gamle. Genindlæs derefter dine skabelonentiteter.\n\nSpook er din ven."
         },
         "template_unknown_service_references_yaml": {
             "title": "{name} kalder handlinger, der er væk",
-            "description": "{name} (`{entity_id}`) kalder handlinger, jeg ikke kunne finde i Home Assistant.\n\n{services}\n\nSkabelonen kan ikke køre disse handlinger.\n\nI afsnittet `template:` i din YAML-konfiguration skal du vælge nye handlinger eller gendanne den integration, der leverede dem. Genindlæs derefter dine skabelonentiteter.\n\nSpook 👻 er din ven."
+            "description": "{name} (`{entity_id}`) kalder handlinger, jeg ikke kunne finde i Home Assistant.\n\n{services}\n\nSkabelonen kan ikke køre disse handlinger.\n\nI afsnittet `template:` i din YAML-konfiguration skal du vælge nye handlinger eller gendanne den integration, der leverede dem. Genindlæs derefter dine skabelonentiteter.\n\nSpook er din ven."
         },
         "unknown_icons": {
             "title": "Dine indstillinger bruger ikoner, der ikke vises",
-            "description": "Dine indstillinger bruger ikoner, som jeg ikke kunne finde i de Material Design Icons, der følger med Home Assistant (version {version}).\n\n{icons}\n\nDer vises en tom plads i stedet for hvert ikon.\n\nVælg en erstatning der, hvor ikonet blev sat. For en entitet, hjælper, zone, et område, en etage eller en label skal du åbne dens indstillinger. For en kategori skal du åbne listen, hvor du bruger den. For en YAML-tilpasning skal du redigere `customize:`.\n\nSpook 👻 er din ven."
+            "description": "Dine indstillinger bruger ikoner, som jeg ikke kunne finde i de Material Design Icons, der følger med Home Assistant (version {version}).\n\n{icons}\n\nDer vises en tom plads i stedet for hvert ikon.\n\nVælg en erstatning der, hvor ikonet blev sat. For en entitet, hjælper, zone, et område, en etage eller en label skal du åbne dens indstillinger. For en kategori skal du åbne listen, hvor du bruger den. For en YAML-tilpasning skal du redigere `customize:`.\n\nSpook er din ven."
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) bruger skabelonfunktioner et sted, hvor skabeloner ikke kan bruge dem.\n\n{limited_functions}\n\nNogle få skabeloner regnes ud, hvor intet i dit hjem kan slås op: `trigger_variables`, dele af en udløser som `at` i en tidsudløser, en skabelonbaseret `enabled` og udløserne i en `wait_for_trigger`. Der fejler disse hver gang. I `trigger_variables` kører automatiseringen aldrig. I en udløser bliver den udløser aldrig udløst.\n\n[Redigér automatiseringen]({edit}). Til `trigger_variables` og udløserne skal du bruge en fast værdi eller i stedet udløse på det, der ændrer sig. Til `enabled` for en betingelse skal du sætte en skabelonbetingelse ved siden af. Til en `wait_for_trigger` skal du regne værdien ud i et `variables`-trin før den.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) bruger skabelonfunktioner et sted, hvor skabeloner ikke kan bruge dem.\n\n{limited_functions}\n\nNogle få skabeloner regnes ud, hvor intet i dit hjem kan slås op: `trigger_variables`, dele af en udløser som `at` i en tidsudløser, en skabelonbaseret `enabled` og udløserne i en `wait_for_trigger`. Der fejler disse hver gang. I `trigger_variables` kører automatiseringen aldrig. I en udløser bliver den udløser aldrig udløst.\n\n[Redigér automatiseringen]({edit}). Til `trigger_variables` og udløserne skal du bruge en fast værdi eller i stedet udløse på det, der ændrer sig. Til `enabled` for en betingelse skal du sætte en skabelonbetingelse ved siden af. Til en `wait_for_trigger` skal du regne værdien ud i et `variables`-trin før den.\n\nSpook er din ven.",
             "title": "{automation} bruger skabelonfunktioner, hvor de ikke kan virke"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) har hændelsesudløsere, der venter på en enhed, som Home Assistant har delt op i én enhed pr. integration.\n\n{split_device_event_triggers}\n\nSiden Home Assistant 2026.8 har hver del sit eget ID, og hændelserne kommer med det nye ID. Disse udløsere bliver aldrig udløst.\n\n[Redigér automatiseringen]({edit}) og erstat i hændelsesdataene for hver udløser det gamle `device_id` med det nye, der står ovenfor. Gør det samme for enhver `wait_for_trigger` i handlingerne.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) har hændelsesudløsere, der venter på en enhed, som Home Assistant har delt op i én enhed pr. integration.\n\n{split_device_event_triggers}\n\nSiden Home Assistant 2026.8 har hver del sit eget ID, og hændelserne kommer med det nye ID. Disse udløsere bliver aldrig udløst.\n\n[Redigér automatiseringen]({edit}) og erstat i hændelsesdataene for hver udløser det gamle `device_id` med det nye, der står ovenfor. Gør det samme for enhver `wait_for_trigger` i handlingerne.\n\nSpook er din ven.",
             "title": "{automation} venter på hændelser fra enheder, der er blevet delt op"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) bruger enheder, som Home Assistant har delt op i én enhed pr. integration.\n\n{split_devices}\n\nSiden Home Assistant 2026.8 er en enhed, der hørte til mere end én integration, én enhed pr. integration, hver med sit eget ID. Indtil videre når det gamle ID stadig frem til de nye enheder, så det virker frem til Home Assistant 2027.8.\n\n[Redigér automatiseringen]({edit}) og vælg enheden igen: editoren tilbyder den, der har taget dens plads.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) bruger enheder, som Home Assistant har delt op i én enhed pr. integration.\n\n{split_devices}\n\nSiden Home Assistant 2026.8 er en enhed, der hørte til mere end én integration, én enhed pr. integration, hver med sit eget ID. Indtil videre når det gamle ID stadig frem til de nye enheder, så det virker frem til Home Assistant 2027.8.\n\n[Redigér automatiseringen]({edit}) og vælg enheden igen: editoren tilbyder den, der har taget dens plads.\n\nSpook er din ven.",
             "title": "{automation} bruger enheder, der er blevet delt op"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) har skabeloner, der sammenligner en tilstand med et tal eller med `true` eller `false`.\n\n{states_compared}\n\nEn tilstand er altid tekst, også når den ligner et tal. Så tjekket giver altid det samme, og udløseren, betingelsen eller trinnet, det sidder i, gør aldrig det, det ser ud til.\n\n[Redigér automatiseringen]({edit}) og sammenlign med tekst, som `is_state('switch.kitchen', 'on')`, eller lav først tilstanden om til et tal: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) har skabeloner, der sammenligner en tilstand med et tal eller med `true` eller `false`.\n\n{states_compared}\n\nEn tilstand er altid tekst, også når den ligner et tal. Så tjekket giver altid det samme, og udløseren, betingelsen eller trinnet, det sidder i, gør aldrig det, det ser ud til.\n\n[Redigér automatiseringen]({edit}) og sammenlign med tekst, som `is_state('switch.kitchen', 'on')`, eller lav først tilstanden om til et tal: `states('sensor.people_home') | int(0) == 2`.\n\nSpook er din ven.",
             "title": "{automation} sammenligner tilstande med tal"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) har skabeloner, der regner med en tilstand, som den er.\n\n{states_as_numbers}\n\nEn tilstand er altid tekst, også når den ligner et tal. Skabelonen stopper ved den, så udløseren, betingelsen eller trinnet, den sidder i, fejler hver gang.\n\n[Redigér automatiseringen]({edit}) og lav først tilstanden om til et tal, med en standardværdi til når den ikke er et: `states('sensor.temperature') | float(0) > 20`, eller `| int(0)` for hele tal.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) har skabeloner, der regner med en tilstand, som den er.\n\n{states_as_numbers}\n\nEn tilstand er altid tekst, også når den ligner et tal. Skabelonen stopper ved den, så udløseren, betingelsen eller trinnet, den sidder i, fejler hver gang.\n\n[Redigér automatiseringen]({edit}) og lav først tilstanden om til et tal, med en standardværdi til når den ikke er et: `states('sensor.temperature') | float(0) > 20`, eller `| int(0)` for hele tal.\n\nSpook er din ven.",
             "title": "{automation} bruger tilstande som tal"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) har skabeloner, der kalder funktioner, Home Assistant ikke har.\n\n{functions}\n\nEn skabelon stopper, når den når til en af dem, så udløseren, betingelsen eller trinnet, den sidder i, fejler hver gang.\n\nOftest er det en tastefejl, som `state()` hvor `states()` var ment, eller en funktion fra en integration, der ikke længere er installeret.\n\n[Redigér automatiseringen]({edit}) og brug en funktion, Home Assistant har, eller installér den integration, der tilføjer den, igen.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) har skabeloner, der kalder funktioner, Home Assistant ikke har.\n\n{functions}\n\nEn skabelon stopper, når den når til en af dem, så udløseren, betingelsen eller trinnet, den sidder i, fejler hver gang.\n\nOftest er det en tastefejl, som `state()` hvor `states()` var ment, eller en funktion fra en integration, der ikke længere er installeret.\n\n[Redigér automatiseringen]({edit}) og brug en funktion, Home Assistant har, eller installér den integration, der tilføjer den, igen.\n\nSpook er din ven.",
             "title": "{automation} kalder skabelonfunktioner, Home Assistant ikke har"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) har skabeloner, der læser navne, som intet giver en værdi.\n\n{variables}\n\nSådan et navn bliver tomt, så en sammenligning med det ender på samme måde hver gang. Læs et niveau dybere, som `sensor.temperature`, og skabelonen stopper.\n\nOftest er det tekst uden anførselstegn, som `off` hvor `'off'` var ment, eller en variabel, automatiseringen aldrig sætter.\n\n[Redigér automatiseringen]({edit}) og sæt anførselstegn omkring teksten, eller giv variablen en værdi under `variables`.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) har skabeloner, der læser navne, som intet giver en værdi.\n\n{variables}\n\nSådan et navn bliver tomt, så en sammenligning med det ender på samme måde hver gang. Læs et niveau dybere, som `sensor.temperature`, og skabelonen stopper.\n\nOftest er det tekst uden anførselstegn, som `off` hvor `'off'` var ment, eller en variabel, automatiseringen aldrig sætter.\n\n[Redigér automatiseringen]({edit}) og sæt anførselstegn omkring teksten, eller giv variablen en værdi under `variables`.\n\nSpook er din ven.",
             "title": "{automation} læser skabelonvariabler, der aldrig får en værdi"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) giver entiteter til handlinger, der kun virker på en anden slags entitet.\n\n{targets}\n\nEn handling som `input_number.set_value` virker kun på `input_number`-entiteter. Får den en `number`-entitet, gør den ingenting, og automatiseringen fortsætter, som om det virkede.\n\n[Redigér automatiseringen]({edit}) og brug handlingen for entitetens egen slags, som `number.set_value` for en `number`-entitet, eller vælg den entitet, handlingen var tænkt til.\n\nSpook 👻 er din ven.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) giver entiteter til handlinger, der kun virker på en anden slags entitet.\n\n{targets}\n\nEn handling som `input_number.set_value` virker kun på `input_number`-entiteter. Får den en `number`-entitet, gør den ingenting, og automatiseringen fortsætter, som om det virkede.\n\n[Redigér automatiseringen]({edit}) og brug handlingen for entitetens egen slags, som `number.set_value` for en `number`-entitet, eller vælg den entitet, handlingen var tænkt til.\n\nSpook er din ven.",
             "title": "{automation} giver handlinger den forkerte slags entitet"
         },
         "energy_unknown_solar_forecasts": {
@@ -2396,7 +2396,7 @@
                 "step": {
                     "init": {
                         "title": "Dit energibetjeningspanel bruger solprognoser, der er væk",
-                        "description": "Dine solpaneler får deres prognose fra integrationer, der er væk.\n\n{config_entries}\n\nEnergibetjeningspanelet viser ingen prognose for dem. Energiindstillingerne viser kun prognoser, der findes, så der er intet at fjerne fluebenet fra der.\n\nHar du tilføjet integrationen igen? Vælg den i [Energiindstillinger](/config/energy) under dine solpaneler. Ellers tager jeg de gamle ud for dig. Dine solpaneler og deres historik bliver.\n\nSpook 👻 er din ven.",
+                        "description": "Dine solpaneler får deres prognose fra integrationer, der er væk.\n\n{config_entries}\n\nEnergibetjeningspanelet viser ingen prognose for dem. Energiindstillingerne viser kun prognoser, der findes, så der er intet at fjerne fluebenet fra der.\n\nHar du tilføjet integrationen igen? Vælg den i [Energiindstillinger](/config/energy) under dine solpaneler. Ellers tager jeg de gamle ud for dig. Dine solpaneler og deres historik bliver.\n\nSpook er din ven.",
                         "menu_options": {
                             "remove": "Tag dem ud af energikonfigurationen",
                             "manage": "Lad mig selv gøre det",
@@ -2413,47 +2413,47 @@
         },
         "lovelace_public_www_files": {
             "title": "Alle kan downloade filerne i {folder}",
-            "description": "Mappen `{folder}` indeholder filer, der ikke er betjeningspanel-kode, og jeg fandt intet link til dem. Filer: {count}\n\n{files}\n\nHome Assistant serverer mappen `www` på `/local/` uden login. Alle, der kan nå din Home Assistant og kender eller gætter et filnavn, kan downloade filen. Oftest gemmer en integration filer her til et betjeningspanel, som kamerasnapshots.\n\nFind ud af, hvilken integration der skriver her, og om den kan gemme sine filer et andet sted. I brug et sted, jeg ikke kiggede, eller i orden at være offentlig? Ignorér denne reparation, så lader jeg denne mappe være. Læs mere fortæller, hvor jeg kiggede.\n\nSpook 👻 er din ven."
+            "description": "Mappen `{folder}` indeholder filer, der ikke er betjeningspanel-kode, og jeg fandt intet link til dem. Filer: {count}\n\n{files}\n\nHome Assistant serverer mappen `www` på `/local/` uden login. Alle, der kan nå din Home Assistant og kender eller gætter et filnavn, kan downloade filen. Oftest gemmer en integration filer her til et betjeningspanel, som kamerasnapshots.\n\nFind ud af, hvilken integration der skriver her, og om den kan gemme sine filer et andet sted. I brug et sted, jeg ikke kiggede, eller i orden at være offentlig? Ignorér denne reparation, så lader jeg denne mappe være. Læs mere fortæller, hvor jeg kiggede.\n\nSpook er din ven."
         },
         "lovelace_unknown_device_references": {
-            "description": "Betjeningspanelet [{dashboard}]({edit}) bruger enheder, jeg ikke kunne finde i dit hjem.\n\n{devices}\n\nEn handling på dem gør ingenting, og et kort viser intet af dem.\n\n[Redigér betjeningspanelet]({edit}) og vælg den enhed, der har taget deres plads, eller tag dem ud.\n\nSpook 👻 er din ven.",
+            "description": "Betjeningspanelet [{dashboard}]({edit}) bruger enheder, jeg ikke kunne finde i dit hjem.\n\n{devices}\n\nEn handling på dem gør ingenting, og et kort viser intet af dem.\n\n[Redigér betjeningspanelet]({edit}) og vælg den enhed, der har taget deres plads, eller tag dem ud.\n\nSpook er din ven.",
             "title": "{dashboard} bruger enheder, der er væk"
         },
         "lovelace_unknown_floor_references": {
-            "description": "Betjeningspanelet [{dashboard}]({edit}) bruger etager, jeg ikke kunne finde i dit hjem.\n\n{floors}\n\nEn handling på dem gør ingenting, og et kort viser intet af dem.\n\n[Redigér betjeningspanelet]({edit}) og vælg de etager, du mente, eller tag dem ud.\n\nSpook 👻 er din ven.",
+            "description": "Betjeningspanelet [{dashboard}]({edit}) bruger etager, jeg ikke kunne finde i dit hjem.\n\n{floors}\n\nEn handling på dem gør ingenting, og et kort viser intet af dem.\n\n[Redigér betjeningspanelet]({edit}) og vælg de etager, du mente, eller tag dem ud.\n\nSpook er din ven.",
             "title": "{dashboard} bruger etager, der er væk"
         },
         "lovelace_unknown_label_references": {
-            "description": "Betjeningspanelet [{dashboard}]({edit}) bruger labels, jeg ikke kunne finde i dit hjem.\n\n{labels}\n\nEn handling på dem gør ingenting, og et kort viser intet af dem.\n\n[Redigér betjeningspanelet]({edit}) og vælg de labels, du mente, eller tag dem ud.\n\nSpook 👻 er din ven.",
+            "description": "Betjeningspanelet [{dashboard}]({edit}) bruger labels, jeg ikke kunne finde i dit hjem.\n\n{labels}\n\nEn handling på dem gør ingenting, og et kort viser intet af dem.\n\n[Redigér betjeningspanelet]({edit}) og vælg de labels, du mente, eller tag dem ud.\n\nSpook er din ven.",
             "title": "{dashboard} bruger labels, der er væk"
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) bruger skabelonfunktioner et sted, hvor skabeloner ikke kan bruge dem.\n\n{limited_functions}\n\nEn skabelonbaseret `enabled` for en betingelse og udløserne i en `wait_for_trigger` regnes ud, før noget i dit hjem kan slås op. Der fejler disse hver gang: betingelsens trin fejler, eller udløseren bliver aldrig sat op.\n\n[Redigér scriptet]({edit}). Til `enabled` for en betingelse skal du i stedet sætte en skabelonbetingelse ved siden af. Til en `wait_for_trigger` skal du regne værdien ud i et `variables`-trin før den.\n\nSpook 👻 er din ven.",
+            "description": "[{script}]({edit}) (`{entity_id}`) bruger skabelonfunktioner et sted, hvor skabeloner ikke kan bruge dem.\n\n{limited_functions}\n\nEn skabelonbaseret `enabled` for en betingelse og udløserne i en `wait_for_trigger` regnes ud, før noget i dit hjem kan slås op. Der fejler disse hver gang: betingelsens trin fejler, eller udløseren bliver aldrig sat op.\n\n[Redigér scriptet]({edit}). Til `enabled` for en betingelse skal du i stedet sætte en skabelonbetingelse ved siden af. Til en `wait_for_trigger` skal du regne værdien ud i et `variables`-trin før den.\n\nSpook er din ven.",
             "title": "{script} bruger skabelonfunktioner, hvor de ikke kan virke"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) bruger enheder, som Home Assistant har delt op i én enhed pr. integration.\n\n{split_devices}\n\nSiden Home Assistant 2026.8 er en enhed, der hørte til mere end én integration, én enhed pr. integration, hver med sit eget ID. Indtil videre når det gamle ID stadig frem til de nye enheder, så det virker frem til Home Assistant 2027.8.\n\n[Redigér scriptet]({edit}) og vælg enheden igen: editoren tilbyder den, der har taget dens plads.\n\nSpook 👻 er din ven.",
+            "description": "[{script}]({edit}) (`{entity_id}`) bruger enheder, som Home Assistant har delt op i én enhed pr. integration.\n\n{split_devices}\n\nSiden Home Assistant 2026.8 er en enhed, der hørte til mere end én integration, én enhed pr. integration, hver med sit eget ID. Indtil videre når det gamle ID stadig frem til de nye enheder, så det virker frem til Home Assistant 2027.8.\n\n[Redigér scriptet]({edit}) og vælg enheden igen: editoren tilbyder den, der har taget dens plads.\n\nSpook er din ven.",
             "title": "{script} bruger enheder, der er blevet delt op"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) har skabeloner, der sammenligner en tilstand med et tal eller med `true` eller `false`.\n\n{states_compared}\n\nEn tilstand er altid tekst, også når den ligner et tal. Så tjekket giver altid det samme, og trinnet, det sidder i, gør aldrig det, det ser ud til.\n\n[Redigér scriptet]({edit}) og sammenlign med tekst, som `is_state('switch.kitchen', 'on')`, eller lav først tilstanden om til et tal: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 er din ven.",
+            "description": "[{script}]({edit}) (`{entity_id}`) har skabeloner, der sammenligner en tilstand med et tal eller med `true` eller `false`.\n\n{states_compared}\n\nEn tilstand er altid tekst, også når den ligner et tal. Så tjekket giver altid det samme, og trinnet, det sidder i, gør aldrig det, det ser ud til.\n\n[Redigér scriptet]({edit}) og sammenlign med tekst, som `is_state('switch.kitchen', 'on')`, eller lav først tilstanden om til et tal: `states('sensor.people_home') | int(0) == 2`.\n\nSpook er din ven.",
             "title": "{script} sammenligner tilstande med tal"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) har skabeloner, der regner med en tilstand, som den er.\n\n{states_as_numbers}\n\nEn tilstand er altid tekst, også når den ligner et tal. Skabelonen stopper ved den, så trinnet, den sidder i, fejler hver gang.\n\n[Redigér scriptet]({edit}) og lav først tilstanden om til et tal, med en standardværdi til når den ikke er et: `states('sensor.temperature') | float(0) > 20`, eller `| int(0)` for hele tal.\n\nSpook 👻 er din ven.",
+            "description": "[{script}]({edit}) (`{entity_id}`) har skabeloner, der regner med en tilstand, som den er.\n\n{states_as_numbers}\n\nEn tilstand er altid tekst, også når den ligner et tal. Skabelonen stopper ved den, så trinnet, den sidder i, fejler hver gang.\n\n[Redigér scriptet]({edit}) og lav først tilstanden om til et tal, med en standardværdi til når den ikke er et: `states('sensor.temperature') | float(0) > 20`, eller `| int(0)` for hele tal.\n\nSpook er din ven.",
             "title": "{script} bruger tilstande som tal"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) har skabeloner, der kalder funktioner, Home Assistant ikke har.\n\n{functions}\n\nEn skabelon stopper, når den når til en af dem, så trinnet, den sidder i, fejler hver gang.\n\nOftest er det en tastefejl, som `state()` hvor `states()` var ment, eller en funktion fra en integration, der ikke længere er installeret.\n\n[Redigér scriptet]({edit}) og brug en funktion, Home Assistant har, eller installér den integration, der tilføjer den, igen.\n\nSpook 👻 er din ven.",
+            "description": "[{script}]({edit}) (`{entity_id}`) har skabeloner, der kalder funktioner, Home Assistant ikke har.\n\n{functions}\n\nEn skabelon stopper, når den når til en af dem, så trinnet, den sidder i, fejler hver gang.\n\nOftest er det en tastefejl, som `state()` hvor `states()` var ment, eller en funktion fra en integration, der ikke længere er installeret.\n\n[Redigér scriptet]({edit}) og brug en funktion, Home Assistant har, eller installér den integration, der tilføjer den, igen.\n\nSpook er din ven.",
             "title": "{script} kalder skabelonfunktioner, Home Assistant ikke har"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) giver entiteter til handlinger, der kun virker på en anden slags entitet.\n\n{targets}\n\nEn handling som `input_number.set_value` virker kun på `input_number`-entiteter. Får den en `number`-entitet, gør den ingenting, og scriptet fortsætter, som om det virkede.\n\n[Redigér scriptet]({edit}) og brug handlingen for entitetens egen slags, som `number.set_value` for en `number`-entitet, eller vælg den entitet, handlingen var tænkt til.\n\nSpook 👻 er din ven.",
+            "description": "[{script}]({edit}) (`{entity_id}`) giver entiteter til handlinger, der kun virker på en anden slags entitet.\n\n{targets}\n\nEn handling som `input_number.set_value` virker kun på `input_number`-entiteter. Får den en `number`-entitet, gør den ingenting, og scriptet fortsætter, som om det virkede.\n\n[Redigér scriptet]({edit}) og brug handlingen for entitetens egen slags, som `number.set_value` for en `number`-entitet, eller vælg den entitet, handlingen var tænkt til.\n\nSpook er din ven.",
             "title": "{script} giver handlinger den forkerte slags entitet"
         },
         "spook_tools_not_selected": {
             "title": "{name} har assistenter uden Spooks værktøjer",
-            "description": "I {name} har disse API'en **Home Assistant** valgt og ikke API'en **Spook**.\n\n{assistants}\n\nMine værktøjer fulgte tidligere med API'en **Home Assistant**. Nu er de en API for sig, **Spook**, og en assistent får dem først, når den er valgt.\n\n[Åbn {name}]({edit}) og vælg API'en **Spook** i indstillingerne for hver af dem, ved siden af **Home Assistant**. Ikke interesseret i mine værktøjer der? Ignorér denne reparation.\n\nSpook 👻 er din ven."
+            "description": "I {name} har disse API'en **Home Assistant** valgt og ikke API'en **Spook**.\n\n{assistants}\n\nMine værktøjer fulgte tidligere med API'en **Home Assistant**. Nu er de en API for sig, **Spook**, og en assistent får dem først, når den er valgt.\n\n[Åbn {name}]({edit}) og vælg API'en **Spook** i indstillingerne for hver af dem, ved siden af **Home Assistant**. Ikke interesseret i mine værktøjer der? Ignorér denne reparation.\n\nSpook er din ven."
         },
         "spook_unusable_icon_files": {
             "title": "Jeg kan ikke bruge ikonfilen {file}",
@@ -2461,7 +2461,7 @@
                 "step": {
                     "init": {
                         "title": "Jeg kan ikke bruge ikonfilen {file}",
-                        "description": "Hver SVG-fil i mappen `{folder}` i din konfiguration er et ikon, `{icon}` for denne. Jeg kan ikke bruge den, som den er.\n\n`{folder}/{file}`: {reason}.\n\nIndtil jeg kan, vises `{icon}` som en tom plads, uanset hvor det bruges.\n\nJeg kan rydde op i den i mit panel: former og streger bliver til udfyldte stier, transformationer anvendes, farver fjernes, og den skaleres til gitteret. Du ser resultatet, før noget gemmes. Eller ændr filen selv. Ikke ment som et ikon? Flyt den ud af mappen.\n\nSpook 👻 er din ven.",
+                        "description": "Hver SVG-fil i mappen `{folder}` i din konfiguration er et ikon, `{icon}` for denne. Jeg kan ikke bruge den, som den er.\n\n`{folder}/{file}`: {reason}.\n\nIndtil jeg kan, vises `{icon}` som en tom plads, uanset hvor det bruges.\n\nJeg kan rydde op i den i mit panel: former og streger bliver til udfyldte stier, transformationer anvendes, farver fjernes, og den skaleres til gitteret. Du ser resultatet, før noget gemmes. Eller ændr filen selv. Ikke ment som et ikon? Flyt den ud af mappen.\n\nSpook er din ven.",
                         "menu_options": {
                             "clean_up": "Ryd op i den i Spooks panel",
                             "manage": "Lad mig selv ændre filen",
@@ -2478,64 +2478,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) har skabeloner i sine handlinger, der aldrig kan blive opfyldt, uanset hvad der sker i dit hjem.\n\n{templates}\n\nSom de er skrevet, giver de aldrig `true`. En betingelse med en af dem stopper handlingen lige der, og en ventetid slutter kun ved sin timeout. I en `not_to` eller `not_from` slutter en ventetid ved enhver ændring.\n\nOftest er det anførselstegn omkring skabelonen, manglende krøllede parenteser eller `on`, hvor en betingelse skal have `true`. Læs mere viser alle årsagerne.\n\n[Redigér skabelonhjælperen]({edit}) og få hver skabelon til at give `true`, når den skal være opfyldt. En tilstandsudløser eller tilstandsbetingelse renderer aldrig en skabelon i sin `to`, `from`, `not_to`, `not_from` eller `state`: brug en skabelonudløser eller -betingelse der i stedet.\n\nSpook 👻 er din ven.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) har skabeloner i sine handlinger, der aldrig kan blive opfyldt, uanset hvad der sker i dit hjem.\n\n{templates}\n\nSom de er skrevet, giver de aldrig `true`. En betingelse med en af dem stopper handlingen lige der, og en ventetid slutter kun ved sin timeout. I en `not_to` eller `not_from` slutter en ventetid ved enhver ændring.\n\nOftest er det anførselstegn omkring skabelonen, manglende krøllede parenteser eller `on`, hvor en betingelse skal have `true`. Læs mere viser alle årsagerne.\n\n[Redigér skabelonhjælperen]({edit}) og få hver skabelon til at give `true`, når den skal være opfyldt. En tilstandsudløser eller tilstandsbetingelse renderer aldrig en skabelon i sin `to`, `from`, `not_to`, `not_from` eller `state`: brug en skabelonudløser eller -betingelse der i stedet.\n\nSpook er din ven.",
             "title": "{helper} har skabeloner, der aldrig kan blive opfyldt"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) har skabeloner i sine udløsere, betingelser eller handlinger, der aldrig kan blive opfyldt, uanset hvad der sker i dit hjem.\n\n{templates}\n\nSom de er skrevet, giver de aldrig `true`. En udløser med en af dem bliver aldrig udløst, så entiteten opdateres aldrig. En betingelse bliver aldrig opfyldt, og en ventetid slutter kun ved sin timeout. I en `not_to` eller `not_from` udløses de ved hver ændring.\n\nOftest er det anførselstegn omkring skabelonen, manglende krøllede parenteser eller `on`, hvor en betingelse skal have `true`. Læs mere viser alle årsagerne.\n\nDenne skabelonentitet ligger i din YAML-konfiguration. I dens afsnit `template:` skal du få hver skabelon til at give `true`, når den skal være opfyldt, og derefter genindlæse dine skabelonentiteter. En tilstandsudløser eller tilstandsbetingelse renderer aldrig en skabelon i sin `to`, `from`, `not_to`, `not_from` eller `state`: brug en skabelonudløser eller -betingelse der i stedet.\n\nSpook 👻 er din ven.",
+            "description": "{name} (`{entity_id}`) har skabeloner i sine udløsere, betingelser eller handlinger, der aldrig kan blive opfyldt, uanset hvad der sker i dit hjem.\n\n{templates}\n\nSom de er skrevet, giver de aldrig `true`. En udløser med en af dem bliver aldrig udløst, så entiteten opdateres aldrig. En betingelse bliver aldrig opfyldt, og en ventetid slutter kun ved sin timeout. I en `not_to` eller `not_from` udløses de ved hver ændring.\n\nOftest er det anførselstegn omkring skabelonen, manglende krøllede parenteser eller `on`, hvor en betingelse skal have `true`. Læs mere viser alle årsagerne.\n\nDenne skabelonentitet ligger i din YAML-konfiguration. I dens afsnit `template:` skal du få hver skabelon til at give `true`, når den skal være opfyldt, og derefter genindlæse dine skabelonentiteter. En tilstandsudløser eller tilstandsbetingelse renderer aldrig en skabelon i sin `to`, `from`, `not_to`, `not_from` eller `state`: brug en skabelonudløser eller -betingelse der i stedet.\n\nSpook er din ven.",
             "title": "{name} har skabeloner, der aldrig kan blive opfyldt"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) bruger områder, jeg ikke kunne finde i dit hjem.\n\n{areas}\n\nEn skabelon, der slår et af dem op, får intet, og en handling, der har et af dem som mål, springer det over.\n\n[Redigér skabelonhjælperen]({edit}) og vælg de områder, du mente, eller tag de gamle ud.\n\nSpook 👻 er din ven.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) bruger områder, jeg ikke kunne finde i dit hjem.\n\n{areas}\n\nEn skabelon, der slår et af dem op, får intet, og en handling, der har et af dem som mål, springer det over.\n\n[Redigér skabelonhjælperen]({edit}) og vælg de områder, du mente, eller tag de gamle ud.\n\nSpook er din ven.",
             "title": "{helper} bruger områder, der er væk"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) bruger områder, jeg ikke kunne finde i dit hjem.\n\n{areas}\n\nEn skabelon, der slår et af dem op, får intet, og en handling, der har et af dem som mål, springer det over.\n\nDenne skabelonentitet ligger i din YAML-konfiguration. I dens afsnit `template:` skal du vælge de områder, du mente, eller tage de gamle ud og derefter genindlæse dine skabelonentiteter.\n\nSpook 👻 er din ven.",
+            "description": "{name} (`{entity_id}`) bruger områder, jeg ikke kunne finde i dit hjem.\n\n{areas}\n\nEn skabelon, der slår et af dem op, får intet, og en handling, der har et af dem som mål, springer det over.\n\nDenne skabelonentitet ligger i din YAML-konfiguration. I dens afsnit `template:` skal du vælge de områder, du mente, eller tage de gamle ud og derefter genindlæse dine skabelonentiteter.\n\nSpook er din ven.",
             "title": "{name} bruger områder, der er væk"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) bruger enheder, jeg ikke kunne finde i dit hjem.\n\n{devices}\n\nEn skabelon, der slår en af dem op, får intet, en handling, der har en af dem som mål, springer den over, og en hjælper, der er knyttet til en af dem, mister den tilknytning.\n\nOftest er en enhed blevet udskiftet. [Redigér skabelonhjælperen]({edit}) og vælg den nye, eller tag de gamle ud.\n\nSpook 👻 er din ven.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) bruger enheder, jeg ikke kunne finde i dit hjem.\n\n{devices}\n\nEn skabelon, der slår en af dem op, får intet, en handling, der har en af dem som mål, springer den over, og en hjælper, der er knyttet til en af dem, mister den tilknytning.\n\nOftest er en enhed blevet udskiftet. [Redigér skabelonhjælperen]({edit}) og vælg den nye, eller tag de gamle ud.\n\nSpook er din ven.",
             "title": "{helper} bruger enheder, der er væk"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) bruger enheder, jeg ikke kunne finde i dit hjem.\n\n{devices}\n\nEn skabelon, der slår en af dem op, får intet, og en handling, der har en af dem som mål, springer den over. En enhedsudløser, -betingelse eller -handling tjekkes, når dine skabelonentiteter indlæses: efter næste genindlæsning eller genstart bliver denne entitet, eller for en udløser eller betingelse alle dine skabelonentiteter, måske ikke indlæst.\n\nDenne skabelonentitet ligger i din YAML-konfiguration. I dens afsnit `template:` skal du vælge den enhed, der har taget dens plads, eller tage de gamle ud og derefter genindlæse dine skabelonentiteter.\n\nSpook 👻 er din ven.",
+            "description": "{name} (`{entity_id}`) bruger enheder, jeg ikke kunne finde i dit hjem.\n\n{devices}\n\nEn skabelon, der slår en af dem op, får intet, og en handling, der har en af dem som mål, springer den over. En enhedsudløser, -betingelse eller -handling tjekkes, når dine skabelonentiteter indlæses: efter næste genindlæsning eller genstart bliver denne entitet, eller for en udløser eller betingelse alle dine skabelonentiteter, måske ikke indlæst.\n\nDenne skabelonentitet ligger i din YAML-konfiguration. I dens afsnit `template:` skal du vælge den enhed, der har taget dens plads, eller tage de gamle ud og derefter genindlæse dine skabelonentiteter.\n\nSpook er din ven.",
             "title": "{name} bruger enheder, der er væk"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) bruger etager, jeg ikke kunne finde i dit hjem.\n\n{floors}\n\nEn skabelon, der slår en af dem op, får intet, og en handling, der har en af dem som mål, springer den over.\n\n[Redigér skabelonhjælperen]({edit}) og vælg de etager, du mente, eller tag de gamle ud.\n\nSpook 👻 er din ven.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) bruger etager, jeg ikke kunne finde i dit hjem.\n\n{floors}\n\nEn skabelon, der slår en af dem op, får intet, og en handling, der har en af dem som mål, springer den over.\n\n[Redigér skabelonhjælperen]({edit}) og vælg de etager, du mente, eller tag de gamle ud.\n\nSpook er din ven.",
             "title": "{helper} bruger etager, der er væk"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) bruger etager, jeg ikke kunne finde i dit hjem.\n\n{floors}\n\nEn skabelon, der slår en af dem op, får intet, og en handling, der har en af dem som mål, springer den over.\n\nDenne skabelonentitet ligger i din YAML-konfiguration. I dens afsnit `template:` skal du vælge de etager, du mente, eller tage de gamle ud og derefter genindlæse dine skabelonentiteter.\n\nSpook 👻 er din ven.",
+            "description": "{name} (`{entity_id}`) bruger etager, jeg ikke kunne finde i dit hjem.\n\n{floors}\n\nEn skabelon, der slår en af dem op, får intet, og en handling, der har en af dem som mål, springer den over.\n\nDenne skabelonentitet ligger i din YAML-konfiguration. I dens afsnit `template:` skal du vælge de etager, du mente, eller tage de gamle ud og derefter genindlæse dine skabelonentiteter.\n\nSpook er din ven.",
             "title": "{name} bruger etager, der er væk"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) bruger labels, jeg ikke kunne finde i dit hjem.\n\n{labels}\n\nEn skabelon, der slår en af dem op, får intet, og en handling, der har en af dem som mål, springer den over.\n\n[Redigér skabelonhjælperen]({edit}) og vælg de labels, du mente, eller tag de gamle ud.\n\nSpook 👻 er din ven.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) bruger labels, jeg ikke kunne finde i dit hjem.\n\n{labels}\n\nEn skabelon, der slår en af dem op, får intet, og en handling, der har en af dem som mål, springer den over.\n\n[Redigér skabelonhjælperen]({edit}) og vælg de labels, du mente, eller tag de gamle ud.\n\nSpook er din ven.",
             "title": "{helper} bruger labels, der er væk"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) bruger labels, jeg ikke kunne finde i dit hjem.\n\n{labels}\n\nEn skabelon, der slår en af dem op, får intet, og en handling, der har en af dem som mål, springer den over.\n\nDenne skabelonentitet ligger i din YAML-konfiguration. I dens afsnit `template:` skal du vælge de labels, du mente, eller tage de gamle ud og derefter genindlæse dine skabelonentiteter.\n\nSpook 👻 er din ven.",
+            "description": "{name} (`{entity_id}`) bruger labels, jeg ikke kunne finde i dit hjem.\n\n{labels}\n\nEn skabelon, der slår en af dem op, får intet, og en handling, der har en af dem som mål, springer den over.\n\nDenne skabelonentitet ligger i din YAML-konfiguration. I dens afsnit `template:` skal du vælge de labels, du mente, eller tage de gamle ud og derefter genindlæse dine skabelonentiteter.\n\nSpook er din ven.",
             "title": "{name} bruger labels, der er væk"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) tjekker for tilstande, jeg ikke har set.\n\n{states}\n\nEn skabelon, der holder en entitet op mod en af disse, er aldrig sand, og en betingelse i dens handlinger, der leder efter en af dem, bliver aldrig opfyldt.\n\n[Redigér skabelonhjælperen]({edit}) og tjek stavningen mod entitetens faktiske tilstand. `On` og `on` er ikke det samme.\n\nSpook 👻 er din ven.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) tjekker for tilstande, jeg ikke har set.\n\n{states}\n\nEn skabelon, der holder en entitet op mod en af disse, er aldrig sand, og en betingelse i dens handlinger, der leder efter en af dem, bliver aldrig opfyldt.\n\n[Redigér skabelonhjælperen]({edit}) og tjek stavningen mod entitetens faktiske tilstand. `On` og `on` er ikke det samme.\n\nSpook er din ven.",
             "title": "{helper} tjekker for tilstande, jeg ikke har set"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) tjekker for tilstande, jeg ikke har set.\n\n{states}\n\nEn skabelon, der holder en entitet op mod en af disse, er aldrig sand, en udløser, der venter på en af dem, bliver aldrig udløst, og en betingelse, der leder efter en af dem, bliver aldrig opfyldt.\n\nDenne skabelonentitet ligger i din YAML-konfiguration. I dens afsnit `template:` skal du tjekke stavningen mod entitetens faktiske tilstand og derefter genindlæse dine skabelonentiteter. `On` og `on` er ikke det samme.\n\nSpook 👻 er din ven.",
+            "description": "{name} (`{entity_id}`) tjekker for tilstande, jeg ikke har set.\n\n{states}\n\nEn skabelon, der holder en entitet op mod en af disse, er aldrig sand, en udløser, der venter på en af dem, bliver aldrig udløst, og en betingelse, der leder efter en af dem, bliver aldrig opfyldt.\n\nDenne skabelonentitet ligger i din YAML-konfiguration. I dens afsnit `template:` skal du tjekke stavningen mod entitetens faktiske tilstand og derefter genindlæse dine skabelonentiteter. `On` og `on` er ikke det samme.\n\nSpook er din ven.",
             "title": "{name} tjekker for tilstande, jeg ikke har set"
         },
         "unknown_integration_entities": {
             "title": "Entiteter efterladt af {domain}",
-            "description": "Home Assistant kan ikke finde integrationen `{domain}` og har stadig disse entiteter fra den.\n\n{entities}\n\nIntet opdaterer dem længere. Som regel er integrationen fjernet fra `custom_components`, dens version er blokeret, eller dens manifest kan ikke læses. I de to sidste tilfælde logger Home Assistant en fejl ved hver opstart.\n\nBruger du den stadig? Installer den igen, eller en version, der ikke er blokeret, og genstart Home Assistant. Færdig med den? Slet hver entitet på [siden Entiteter](/config/entities): vælg den, åbn dens indstillinger, og vælg **Slet**.\n\nSpook 👻 er din ven."
+            "description": "Home Assistant kan ikke finde integrationen `{domain}` og har stadig disse entiteter fra den.\n\n{entities}\n\nIntet opdaterer dem længere. Som regel er integrationen fjernet fra `custom_components`, dens version er blokeret, eller dens manifest kan ikke læses. I de to sidste tilfælde logger Home Assistant en fejl ved hver opstart.\n\nBruger du den stadig? Installer den igen, eller en version, der ikke er blokeret, og genstart Home Assistant. Færdig med den? Slet hver entitet på [siden Entiteter](/config/entities): vælg den, åbn dens indstillinger, og vælg **Slet**.\n\nSpook er din ven."
         },
         "unknown_integration_option_references": {
             "title": "{title} bruger entiteter i sine indstillinger, der er væk",
-            "description": "Indstillingerne for {title} ({integration}) bruger entiteter, der er væk.\n\n{entities}\n\nEn integration hører ikke om en slettet eller omdøbt entitet i sine indstillinger. Den bliver ved med at arbejde med en, der ikke er der.\n\nÅbn [integrationen {integration}](/config/integrations/integration/{domain}), vælg **Konfigurer** på {title}, og vælg de entiteter, den skal bruge nu. Jeg ændrer ikke en anden integrations indstillinger.\n\nSpook 👻 er din ven."
+            "description": "Indstillingerne for {title} ({integration}) bruger entiteter, der er væk.\n\n{entities}\n\nEn integration hører ikke om en slettet eller omdøbt entitet i sine indstillinger. Den bliver ved med at arbejde med en, der ikke er der.\n\nÅbn [integrationen {integration}](/config/integrations/integration/{domain}), vælg **Konfigurer** på {title}, og vælg de entiteter, den skal bruge nu. Jeg ændrer ikke en anden integrations indstillinger.\n\nSpook er din ven."
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper} bruger kildeentiteter, som jeg ikke kunne finde",
-            "description": "Hjælperen {helper} (`{domain}`, `{entity_id}`) bruger kildeentiteter, som jeg ikke kunne finde.\n\n{sources}\n\nUden sine kilder virker denne hjælper ikke. En kilde fra en integration, der stadig er ved at starte op, ser ens ud: så forsvinder denne reparation af sig selv.\n\nPeg i din YAML-konfiguration hjælperen på den entitet, der tog dens plads, eller fjern hjælperen. Genstart derefter Home Assistant, eller genindlæs hjælperen, hvis den kan genindlæses.\n\nSpook 👻 er din ven."
+            "description": "Hjælperen {helper} (`{domain}`, `{entity_id}`) bruger kildeentiteter, som jeg ikke kunne finde.\n\n{sources}\n\nUden sine kilder virker denne hjælper ikke. En kilde fra en integration, der stadig er ved at starte op, ser ens ud: så forsvinder denne reparation af sig selv.\n\nPeg i din YAML-konfiguration hjælperen på den entitet, der tog dens plads, eller fjern hjælperen. Genstart derefter Home Assistant, eller genindlæs hjælperen, hvis den kan genindlæses.\n\nSpook er din ven."
         },
         "unused_custom_integrations": {
             "title": "{integration} er installeret, og intet bruger den",
@@ -2543,7 +2543,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} er installeret, og intet bruger den",
-                        "description": "Den brugerdefinerede integration {integration} (`{domain}`) har været installeret siden {since} eller længere, og intet bruger den. Den er ikke tilføjet på siden Integrationer, ikke i din YAML-konfiguration, og ingen anden integration har brug for den.\n\nDu installerede den fra Marketplace. Har du ikke længere brug for den? Vælg **Fjern den via Marketplace**. Jeg tjekker en gang til, at intet bruger den, og får derefter Marketplace til at afinstallere den, på samme måde som på [dens side i Marketplace](/marketplace/repository/{repository_id}).\n\nHar du stadig planer om at bruge den? Behold den, så lader jeg den være.\n\nSpook 👻 er din ven.",
+                        "description": "Den brugerdefinerede integration {integration} (`{domain}`) har været installeret siden {since} eller længere, og intet bruger den. Den er ikke tilføjet på siden Integrationer, ikke i din YAML-konfiguration, og ingen anden integration har brug for den.\n\nDu installerede den fra Marketplace. Har du ikke længere brug for den? Vælg **Fjern den via Marketplace**. Jeg tjekker en gang til, at intet bruger den, og får derefter Marketplace til at afinstallere den, på samme måde som på [dens side i Marketplace](/marketplace/repository/{repository_id}).\n\nHar du stadig planer om at bruge den? Behold den, så lader jeg den være.\n\nSpook er din ven.",
                         "menu_options": {
                             "remove": "Fjern den via Marketplace",
                             "ignore": "Behold den, og stop med at sige det",
@@ -2560,7 +2560,7 @@
                     "ignored_entry": "{integration} har stadig en ignoreret post på [siden Integrationer](/config/integrations/dashboard), og Marketplace beholder en integration, der har en post af nogen art. Slet først den ignorerede post, og prøv så igen."
                 },
                 "create_entry": {
-                    "removed": "Marketplace afinstallerede {integration}. Når Home Assistant skal genstartes for at blive færdig, beder Marketplace om det under Reparationer.\n\nSpook 👻 er din ven."
+                    "removed": "Marketplace afinstallerede {integration}. Når Home Assistant skal genstartes for at blive færdig, beder Marketplace om det under Reparationer.\n\nSpook er din ven."
                 }
             }
         },
@@ -2570,7 +2570,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} er installeret, og intet bruger den",
-                        "description": "Den brugerdefinerede integration {integration} (`{domain}`) har været installeret siden {since} eller længere, og intet bruger den. Den er ikke tilføjet på siden Integrationer, ikke i din YAML-konfiguration, og ingen anden integration har brug for den.\n\nDen ligger i mappen `{folder}` i din konfiguration. Har du ikke længere brug for den? Vælg **Fjern denne mappe**. Jeg tjekker en gang til, at intet bruger den, og fjerner derefter mappen. En genstart af Home Assistant gør arbejdet færdigt.\n\nHar du stadig planer om at bruge den? Behold den, så lader jeg den være.\n\nSpook 👻 er din ven.",
+                        "description": "Den brugerdefinerede integration {integration} (`{domain}`) har været installeret siden {since} eller længere, og intet bruger den. Den er ikke tilføjet på siden Integrationer, ikke i din YAML-konfiguration, og ingen anden integration har brug for den.\n\nDen ligger i mappen `{folder}` i din konfiguration. Har du ikke længere brug for den? Vælg **Fjern denne mappe**. Jeg tjekker en gang til, at intet bruger den, og fjerner derefter mappen. En genstart af Home Assistant gør arbejdet færdigt.\n\nHar du stadig planer om at bruge den? Behold den, så lader jeg den være.\n\nSpook er din ven.",
                         "menu_options": {
                             "remove": "Fjern denne mappe",
                             "ignore": "Behold den, og stop med at sige det",
@@ -2588,7 +2588,7 @@
                     "failed": "Jeg kunne ikke fjerne mappen `{folder}`. Loggen siger hvorfor. Fjern den selv, og genstart Home Assistant."
                 },
                 "create_entry": {
-                    "removed": "Jeg fjernede mappen `{folder}`. Genstart Home Assistant for at gøre det færdigt: indtil da viser den stadig {integration} som installeret.\n\nSpook 👻 er din ven."
+                    "removed": "Jeg fjernede mappen `{folder}`. Genstart Home Assistant for at gøre det færdigt: indtil da viser den stadig {integration} som installeret.\n\nSpook er din ven."
                 }
             }
         },
@@ -2596,13 +2596,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Jeg kigger mig omkring i dit hjem for første gang. Det, jeg finder, dukker op her i Reparationer, lige under denne note.\n\nDet hele var der, før jeg kom. Intet gik i stykker i dag, og intet af det haster. Tag dig god tid.\n\nÅbne lige nu: {count}\n\nDen nemmeste vej igennem dem er [mit panel](/spook/repairs): én liste, med hvad hver af dem betyder, og en måde at springe over det, du er ligeglad med. Eller tag dem én ad gangen, lige her.\n\nVælg **Forstået** for at lægge denne note væk. Efter en uge forsvinder den af sig selv.\n\nSpook 👻 er din ven.",
+                        "description": "Jeg kigger mig omkring i dit hjem for første gang. Det, jeg finder, dukker op her i Reparationer, lige under denne note.\n\nDet hele var der, før jeg kom. Intet gik i stykker i dag, og intet af det haster. Tag dig god tid.\n\nÅbne lige nu: {count}\n\nDen nemmeste vej igennem dem er [mit panel](/spook/repairs): én liste, med hvad hver af dem betyder, og en måde at springe over det, du er ligeglad med. Eller tag dem én ad gangen, lige her.\n\nVælg **Forstået** for at lægge denne note væk. Efter en uge forsvinder den af sig selv.\n\nSpook er din ven.",
                         "submit": "Forstået",
-                        "title": "Spook er flyttet ind 👻"
+                        "title": "Spook er flyttet ind"
                     }
                 },
                 "create_entry": {
-                    "default": "Noten er lagt væk. Dine fund bliver her i Reparationer og i [mit panel](/spook/repairs).\n\nSpook 👻 er din ven."
+                    "default": "Noten er lagt væk. Dine fund bliver her i Reparationer og i [mit panel](/spook/repairs).\n\nSpook er din ven."
                 }
             },
             "title": "Spook er flyttet ind: start her"
@@ -8868,10 +8868,10 @@
                 "label": "Vælg en farve"
             },
             "format": {
-                "label": "👻 Formatér skabelonen"
+                "label": "Formatér skabelonen"
             },
             "problems": {
-                "label": "👻 Vis fundne problemer: {count}"
+                "label": "Vis fundne problemer: {count}"
             },
             "action_help": {
                 "required": "Påkrævet",

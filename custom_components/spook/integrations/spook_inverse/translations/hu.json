@@ -1,5 +1,5 @@
 {
-    "title": "Inverz 👻",
+    "title": "Inverz",
     "config": {
         "step": {
             "switch": {
@@ -8,7 +8,7 @@
                     "hide_source": "Forrás entitás elrejtése",
                     "entity_id": "Forrás entitás"
                 },
-                "title": "Inverz 👻"
+                "title": "Inverz"
             },
             "user": {
                 "description": "Ez a segítő lehetővé teszi egy entitás állapotának megfordítását. Például megfordíthatja a bináris érzékelők és kapcsolók állapotát: nyitva/zárva, illetve be-/kikapcsolt.",
@@ -16,7 +16,7 @@
                     "switch": "Egy kapcsoló állapotának megfordítása",
                     "binary_sensor": "Egy bináris érzékelő állapotának megfordítása"
                 },
-                "title": "Inverz 👻"
+                "title": "Inverz"
             },
             "binary_sensor": {
                 "data": {
@@ -24,7 +24,7 @@
                     "name": "Megnevezés",
                     "entity_id": "Forrás entitás"
                 },
-                "title": "Inverz 👻"
+                "title": "Inverz"
             },
             "cover": {
                 "data": {
@@ -32,7 +32,7 @@
                     "hide_source": "Forrás entitás elrejtése",
                     "name": "Megnevezés"
                 },
-                "title": "Inverz 👻"
+                "title": "Inverz"
             },
             "valve": {
                 "data": {
@@ -40,7 +40,7 @@
                     "hide_source": "Forrás entitás elrejtése",
                     "name": "Megnevezés"
                 },
-                "title": "Inverz 👻"
+                "title": "Inverz"
             }
         }
     },
@@ -52,10 +52,10 @@
                     "entity_id": "Forrás entitás",
                     "name": "Megnevezés"
                 },
-                "title": "Inverz 👻"
+                "title": "Inverz"
             },
             "binary_sensor": {
-                "title": "Inverz 👻",
+                "title": "Inverz",
                 "data": {
                     "name": "Megnevezés",
                     "hide_source": "Forrás entitás elrejtése",
@@ -68,7 +68,7 @@
                     "hide_source": "Forrás entitás elrejtése",
                     "name": "Megnevezés"
                 },
-                "title": "Inverz 👻"
+                "title": "Inverz"
             },
             "valve": {
                 "data": {
@@ -76,7 +76,7 @@
                     "hide_source": "Forrás entitás elrejtése",
                     "name": "Megnevezés"
                 },
-                "title": "Inverz 👻"
+                "title": "Inverz"
             }
         }
     }

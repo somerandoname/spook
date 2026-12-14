@@ -38,7 +38,7 @@
         "Devices & services": "デバイスとサービス",
         "Helpers": "ヘルパー",
         "+ Create helper": "+ ヘルパーを作成",
-        "Time in state 👻": "状態の継続時間 👻",
+        "Time in state": "状態の継続時間",
         "Name": "名前",
         "Source entity": "ソースエンティティ",
         "Only count becoming these states": "これらの状態になったときだけカウント",

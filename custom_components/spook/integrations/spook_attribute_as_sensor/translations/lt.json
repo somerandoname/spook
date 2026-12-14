@@ -20,7 +20,7 @@
                     "unit_of_measurement": "Vienetas, kuriuo pateikiamas atributas. Neprivaloma."
                 },
                 "description": "Pasirinkite atributą. Jei visa kita paliksite tuščia, jutiklis perims atributą tokį, koks yra, įskaitant tekstą. Jei nurodysite vienetą, prietaiso klasę ar būsenos klasę, jame bus skaičius.",
-                "title": "Atributas kaip jutiklis 👻"
+                "title": "Atributas kaip jutiklis"
             },
             "user": {
                 "data": {
@@ -31,7 +31,7 @@
                     "entity_id": "Subjektas, kuris turi šį atributą. Patį atributą pasirinksite kitame žingsnyje."
                 },
                 "description": "Šis pagalbininkas vieną subjekto atributą paverčia atskiru jutikliu. Pavyzdžiui, temperatūrą, į kurią nustatytas termostatas, arba vertę, kurios dabar nori tvarkaraštis. Jei norite, su matavimo vienetu, prietaiso klase ir ilgalaike statistika.",
-                "title": "Atributas kaip jutiklis 👻"
+                "title": "Atributas kaip jutiklis"
             }
         }
     },
@@ -57,9 +57,9 @@
                     "state_class": "Nustatykite, kad būtų saugoma ilgalaikė statistika. Tada jutiklis priima tik skaičius. Neprivaloma.",
                     "unit_of_measurement": "Vienetas, kuriuo pateikiamas atributas. Neprivaloma."
                 },
-                "title": "Atributas kaip jutiklis 👻"
+                "title": "Atributas kaip jutiklis"
             }
         }
     },
-    "title": "Atributas kaip jutiklis 👻"
+    "title": "Atributas kaip jutiklis"
 }

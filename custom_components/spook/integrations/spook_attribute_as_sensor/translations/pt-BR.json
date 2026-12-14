@@ -20,7 +20,7 @@
                     "unit_of_measurement": "A unidade em que o atributo está. Opcional."
                 },
                 "description": "Escolha o atributo. Se você deixar o resto vazio, o sensor mostra o atributo como ele é, mesmo que seja texto. Se preencher uma unidade, uma classe de dispositivo ou uma classe de estado, ele guarda um número.",
-                "title": "Atributo como sensor 👻"
+                "title": "Atributo como sensor"
             },
             "user": {
                 "data": {
@@ -31,7 +31,7 @@
                     "entity_id": "A entidade que tem o atributo. Você escolhe o atributo na próxima etapa."
                 },
                 "description": "Este helper transforma um atributo de uma entidade em um sensor próprio. Como a temperatura definida em um termostato, ou a que um agendamento quer neste momento. Com uma unidade, uma classe de dispositivo e estatísticas de longo prazo, se você quiser.",
-                "title": "Atributo como sensor 👻"
+                "title": "Atributo como sensor"
             }
         }
     },
@@ -57,9 +57,9 @@
                     "state_class": "Defina para guardar estatísticas de longo prazo. O sensor passa a aceitar só números. Opcional.",
                     "unit_of_measurement": "A unidade em que o atributo está. Opcional."
                 },
-                "title": "Atributo como sensor 👻"
+                "title": "Atributo como sensor"
             }
         }
     },
-    "title": "Atributo como sensor 👻"
+    "title": "Atributo como sensor"
 }

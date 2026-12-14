@@ -53,7 +53,7 @@
       "source": "0e6d096c026c92ad",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Create an area 👻": "Home Assistant Core Integration: Crear un área 👻",
+        "Home Assistant Core Integration: Create an area": "Home Assistant Core Integration: Crear un área",
         "Name": "Nombre",
         "Icon": "Icono",
         "Aliases": "Alias",
@@ -96,7 +96,7 @@
       "source": "55dc1d0adc6ba019",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Update an area 👻": "Home Assistant Core Integration: Actualizar un área 👻",
+        "Home Assistant Core Integration: Update an area": "Home Assistant Core Integration: Actualizar un área",
         "Area ID": "ID de área",
         "Name": "Nombre",
         "Floor ID": "ID de planta",
@@ -146,7 +146,7 @@
       "source": "4fb3f56057b5cf88",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Delete an area 👻": "Home Assistant Core Integration: Eliminar un área 👻",
+        "Home Assistant Core Integration: Delete an area": "Home Assistant Core Integration: Eliminar un área",
         "Area ID": "ID de área",
         "Save": "Guardar",
         "Attribute": "Atributo",
@@ -185,7 +185,7 @@
       "source": "b4fec45c5617a00a",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Add an alias to an area 👻": "Home Assistant Core Integration: Añadir un alias a un área 👻",
+        "Home Assistant Core Integration: Add an alias to an area": "Home Assistant Core Integration: Añadir un alias a un área",
         "Area ID": "ID de área",
         "Alias": "Alias",
         "Save": "Guardar",
@@ -226,7 +226,7 @@
       "source": "e69c935c22c9ada4",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Remove an alias from an area 👻": "Home Assistant Core Integration: Quitar un alias de un área 👻",
+        "Home Assistant Core Integration: Remove an alias from an area": "Home Assistant Core Integration: Quitar un alias de un área",
         "Area ID": "ID de área",
         "Alias": "Alias",
         "Save": "Guardar",
@@ -267,7 +267,7 @@
       "source": "f7796ad3bed8072b",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Sets aliases for an area 👻": "Home Assistant Core Integration: Establecer los alias de un área 👻",
+        "Home Assistant Core Integration: Sets aliases for an area": "Home Assistant Core Integration: Establecer los alias de un área",
         "Area ID": "ID de área",
         "Aliases": "Alias",
         "Save": "Guardar",
@@ -308,7 +308,7 @@
       "source": "09a058c2355cfdc5",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Add a device to an area 👻": "Home Assistant Core Integration: Añadir un dispositivo a un área 👻",
+        "Home Assistant Core Integration: Add a device to an area": "Home Assistant Core Integration: Añadir un dispositivo a un área",
         "Area ID": "ID de área",
         "Device ID": "ID de dispositivo",
         "Save": "Guardar",
@@ -351,7 +351,7 @@
       "source": "232c180e75f31485",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Remove a device from an area 👻": "Home Assistant Core Integration: Quitar un dispositivo de un área 👻",
+        "Home Assistant Core Integration: Remove a device from an area": "Home Assistant Core Integration: Quitar un dispositivo de un área",
         "Device ID": "ID de dispositivo",
         "Save": "Guardar",
         "Attribute": "Atributo",
@@ -392,7 +392,7 @@
       "source": "04b6c5764362cd2d",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Add an entity to an area 👻": "Home Assistant Core Integration: Añadir una entidad a un área 👻",
+        "Home Assistant Core Integration: Add an entity to an area": "Home Assistant Core Integration: Añadir una entidad a un área",
         "Area ID": "ID de área",
         "Entity ID": "ID de entidad",
         "Save": "Guardar",
@@ -437,7 +437,7 @@
       "source": "7b22cccac71c5b80",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Remove an entity from an area 👻": "Home Assistant Core Integration: Quitar una entidad de un área 👻",
+        "Home Assistant Core Integration: Remove an entity from an area": "Home Assistant Core Integration: Quitar una entidad de un área",
         "Entity ID": "ID de entidad",
         "Save": "Guardar",
         "Attribute": "Atributo",

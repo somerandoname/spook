@@ -579,10 +579,10 @@
     },
     "config": {
         "abort": {
-            "already_spooked": "Spook spoeket hjir al 👻\n\nIen spoek per hûs is mear as genôch. Do fynst Spook ûnder [Apparaten & tsjinsten](/config/integrations/integration/spook).",
-            "enabled_existing": "Spook is wer wekker 👻\n\nJou it efkes de tiid om om him hinne te sjen. Alles wat it fynt, komt ûnder [Reparaasjes](/config/repairs) te stean.",
-            "enable_failed": "Spook woe net wekker wurde 👻\n\nProbearje it sels wer yn te skeakeljen ûnder [Apparaten & tsjinsten](/config/integrations/integration/spook).",
-            "kept_sleeping": "Spook bliuwt sliepen 👻\n\nMiste it? Do kinst it op elk momint wekker meitsje ûnder [Apparaten & tsjinsten](/config/integrations/integration/spook).",
+            "already_spooked": "Spook spoeket hjir al\n\nIen spoek per hûs is mear as genôch. Do fynst Spook ûnder [Apparaten & tsjinsten](/config/integrations/integration/spook).",
+            "enabled_existing": "Spook is wer wekker\n\nJou it efkes de tiid om om him hinne te sjen. Alles wat it fynt, komt ûnder [Reparaasjes](/config/repairs) te stean.",
+            "enable_failed": "Spook woe net wekker wurde\n\nProbearje it sels wer yn te skeakeljen ûnder [Apparaten & tsjinsten](/config/integrations/integration/spook).",
+            "kept_sleeping": "Spook bliuwt sliepen\n\nMiste it? Do kinst it op elk momint wekker meitsje ûnder [Apparaten & tsjinsten](/config/integrations/integration/spook).",
             "not_needed": "Hjir falt neat mear yn te stellen: wat oars soarget al foar dit apparaat.",
             "handed_off": "It ynstellen fan {name} nimt it hjirwei oer.",
             "not_accepted": "{name} is ynstallearre, mar akseptearre dit apparaat net: {reason}\n\nSpook stelt it foar dit apparaat net wer foar oant Home Assistant opnij start.",
@@ -599,11 +599,11 @@
         },
         "step": {
             "user": {
-                "title": "Boe! Ik bin Spook, dyn maat 👻",
+                "title": "Boe! Ik bin Spook, dyn maat",
                 "description": "Ik sykje yn dyn Home Assistant nei spoeken: dingen dy't dyn automatisearringen, scripts en dashboerden noch brûke, mar dy't fuort binne. En nei oerbliuwsels dy't nimmen opromme hat. Wat ik fyn, fynst ûnder Reparaasjes.\n\nIk bring ek ekstra aksjes, triggers, betingsten en helpers mei foar dyn automatisearringen.\n\nIen ding earlik sein: ik bin gjin part fan Home Assistant sels. As der wat nuver docht neidatst my binnenlitten hast, [fertel it my]({issue_tracker_url}).\n\nSil ik nei binnen sweve?"
             },
             "already_configured": {
-                "title": "Spook leit te sliepen 👻",
+                "title": "Spook leit te sliepen",
                 "description": "Spook is al ynsteld, mar ien hat it útskeakele. Wekker meitsje?",
                 "menu_options": {
                     "enable_existing": "Spook wekker meitsje",
@@ -636,7 +636,7 @@
             }
         },
         "create_entry": {
-            "welcome": "Ik bin binnen 👻\n\nJou my in pear minuten om om my hinne te sjen. Ik fyn grif in pear dingen. Dy wiene der al. Der is hjoed neat stikken gien. Do fynst se ûnder [Reparaasjes](/config/repairs).\n\nWolst sjen hoe't it mei dyn hûs giet, mei in sifer? [Iepenje myn paniel](/spook). Letter fynst it as **Spook** yn de sydbalke. Stiet it dêr net? Gean nei **Ynstellingen** > **Apparaten & tsjinsten** > **Spook** en selektearje **Spook-ynstellingen**.\n\nNij mei my? [Dyn earste tsien minuten]({documentation_url}/usage) lit dy de wei sjen."
+            "welcome": "Ik bin binnen\n\nJou my in pear minuten om om my hinne te sjen. Ik fyn grif in pear dingen. Dy wiene der al. Der is hjoed neat stikken gien. Do fynst se ûnder [Reparaasjes](/config/repairs).\n\nWolst sjen hoe't it mei dyn hûs giet, mei in sifer? [Iepenje myn paniel](/spook). Letter fynst it as **Spook** yn de sydbalke. Stiet it dêr net? Gean nei **Ynstellingen** > **Apparaten & tsjinsten** > **Spook** en selektearje **Spook-ynstellingen**.\n\nNij mei my? [Dyn earste tsien minuten]({documentation_url}/usage) lit dy de wei sjen."
         },
         "error": {
             "not_installed": "{name} is noch net ynstallearre. Ynstallearje it earst yn de Marketplace, en selektearje dan Trochgean."
@@ -1040,7 +1040,7 @@
             "message": "Jou in minimum, in maksimum of in stap om te feroarjen."
         },
         "spooked": {
-            "message": "Spoekt! 👻"
+            "message": "Spoekt!"
         },
         "timer_not_editable": {
             "message": "Dizze timer kin net bewurke wurde: {entity_id}."
@@ -1805,42 +1805,42 @@
     "issues": {
         "alert_unknown_entity_references": {
             "title": "{alert} hâldt in entiteit yn 'e gaten dy't der net mear is",
-            "description": "{alert} (`{entity_id}`) hâldt in entiteit yn 'e gaten dy't ik net fine koe.\n\n{entities}\n\nIt alarm hâldt him stil, ek as'tst ferwachtest dat it ôfgiet.\n\nLit it alarm yn de seksje `alert:` fan dyn konfiguraasje wize nei de entiteit dy't it yn 'e gaten hâlde moat.\n\nSpook 👻 Dyn maat."
+            "description": "{alert} (`{entity_id}`) hâldt in entiteit yn 'e gaten dy't ik net fine koe.\n\n{entities}\n\nIt alarm hâldt him stil, ek as'tst ferwachtest dat it ôfgiet.\n\nLit it alarm yn de seksje `alert:` fan dyn konfiguraasje wize nei de entiteit dy't it yn 'e gaten hâlde moat.\n\nSpook Dyn maat."
         },
         "alert_unknown_notifiers": {
             "title": "{alert} stjoert meldingen fia aksjes dy't der net mear binne",
-            "description": "{alert} (`{entity_id}`) stjoert meldingen fia aksjes dy't ik net fine koe.\n\n{notifiers}\n\nIt alarm giet noch wol ôf, mar dizze meldingen komme noait oan.\n\nKies yn de list `notifiers:` fan it alarm de ferfangende meldingsaksjes, of helje de âlde derút.\n\nSpook 👻 Dyn maat."
+            "description": "{alert} (`{entity_id}`) stjoert meldingen fia aksjes dy't ik net fine koe.\n\n{notifiers}\n\nIt alarm giet noch wol ôf, mar dizze meldingen komme noait oan.\n\nKies yn de list `notifiers:` fan it alarm de ferfangende meldingsaksjes, of helje de âlde derút.\n\nSpook Dyn maat."
         },
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt romten dy't ik yn dyn hûs net fine koe.\n\n{areas}\n\nDizze romten fertelle in stap net mear hokker apparaten er brûke moat.\n\n[Bewurkje de automatisearring]({edit}) en kies de romten dy'tst bedoelst, of smyt de âlde fuort.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt romten dy't ik yn dyn hûs net fine koe.\n\n{areas}\n\nDizze romten fertelle in stap net mear hokker apparaten er brûke moat.\n\n[Bewurkje de automatisearring]({edit}) en kies de romten dy'tst bedoelst, of smyt de âlde fuort.\n\nSpook Dyn maat.",
             "title": "{automation} brûkt romten dy't der net mear binne"
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt betingsten dy't ik net fine koe.\n\n{conditions}\n\nHome Assistant kin dizze automatisearring net lade salang't in soarte betingst ûntbrekt.\n\n[Bewurkje de automatisearring]({edit}) en kies in oare betingst, of set de yntegraasje dy't him levere werom.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt betingsten dy't ik net fine koe.\n\n{conditions}\n\nHome Assistant kin dizze automatisearring net lade salang't in soarte betingst ûntbrekt.\n\n[Bewurkje de automatisearring]({edit}) en kies in oare betingst, of set de yntegraasje dy't him levere werom.\n\nSpook Dyn maat.",
             "title": "{automation} brûkt betingsten dy't ik net fine koe"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt apparaten dy't ik yn dyn hûs net fine koe.\n\n{devices}\n\nStappen dy't dizze apparaten brûke, kinne se net mear berikke.\n\n[Bewurkje de automatisearring]({edit}) en kies de ferfangende apparaten, of smyt de stappen dy't net mear fan tapassing binne fuort.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt apparaten dy't ik yn dyn hûs net fine koe.\n\n{devices}\n\nStappen dy't dizze apparaten brûke, kinne se net mear berikke.\n\n[Bewurkje de automatisearring]({edit}) en kies de ferfangende apparaten, of smyt de stappen dy't net mear fan tapassing binne fuort.\n\nSpook Dyn maat.",
             "title": "{automation} brûkt apparaten dy't der net mear binne"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt noch entiteitsnammen dy't ik yn dyn hûs net fine koe.\n\n{entities}\n\nStappen dy't dizze nammen brûke, kinne harren doelen net mear berikke.\n\n[Bewurkje de automatisearring]({edit}) en kies wat harren plak ynnommen hat, of helje se út de stappen dy't se brûke.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt noch entiteitsnammen dy't ik yn dyn hûs net fine koe.\n\n{entities}\n\nStappen dy't dizze nammen brûke, kinne harren doelen net mear berikke.\n\n[Bewurkje de automatisearring]({edit}) en kies wat harren plak ynnommen hat, of helje se út de stappen dy't se brûke.\n\nSpook Dyn maat.",
             "title": "{automation} brûkt dingen dy't der net mear binne"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt ferdjippingen dy't ik yn dyn hûs net fine koe.\n\n{floors}\n\nDizze ferdjippingen fertelle in stap net mear hokker apparaten er brûke moat.\n\n[Bewurkje de automatisearring]({edit}) en kies de ferdjippingen dy'tst bedoelst, of smyt de âlde fuort.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt ferdjippingen dy't ik yn dyn hûs net fine koe.\n\n{floors}\n\nDizze ferdjippingen fertelle in stap net mear hokker apparaten er brûke moat.\n\n[Bewurkje de automatisearring]({edit}) en kies de ferdjippingen dy'tst bedoelst, of smyt de âlde fuort.\n\nSpook Dyn maat.",
             "title": "{automation} brûkt ferdjippingen dy't der net mear binne"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt labels dy't ik yn dyn hûs net fine koe.\n\n{labels}\n\nStappen dy't dizze labels brûke, kinne dêr neat mear mei fine.\n\n[Bewurkje de automatisearring]({edit}) en kies de labels dy'tst bedoelst, of smyt de âlde fuort.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt labels dy't ik yn dyn hûs net fine koe.\n\n{labels}\n\nStappen dy't dizze labels brûke, kinne dêr neat mear mei fine.\n\n[Bewurkje de automatisearring]({edit}) en kies de labels dy'tst bedoelst, of smyt de âlde fuort.\n\nSpook Dyn maat.",
             "title": "{automation} brûkt labels dy't der net mear binne"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ropt aksjes oan dy't ik yn Home Assistant net fine koe.\n\n{services}\n\nIn stap dy't ien fan dizze aksjes oanropt, kin dy net útfiere.\n\n[Bewurkje de automatisearring]({edit}) en kies de ferfangende aksjes, of set de yntegraasje dy't se levere werom.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ropt aksjes oan dy't ik yn Home Assistant net fine koe.\n\n{services}\n\nIn stap dy't ien fan dizze aksjes oanropt, kin dy net útfiere.\n\n[Bewurkje de automatisearring]({edit}) en kies de ferfangende aksjes, of set de yntegraasje dy't se levere werom.\n\nSpook Dyn maat.",
             "title": "{automation} ropt aksjes oan dy't der net mear binne"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt triggers dy't ik net fine koe.\n\n{triggers}\n\nHome Assistant kin dizze automatisearring net lade salang't in soarte trigger ûntbrekt.\n\n[Bewurkje de automatisearring]({edit}) en kies in oare trigger, of set de yntegraasje dy't him levere werom.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt triggers dy't ik net fine koe.\n\n{triggers}\n\nHome Assistant kin dizze automatisearring net lade salang't in soarte trigger ûntbrekt.\n\n[Bewurkje de automatisearring]({edit}) en kies in oare trigger, of set de yntegraasje dy't him levere werom.\n\nSpook Dyn maat.",
             "title": "{automation} brûkt triggers dy't ik net fine koe"
         },
         "empty_areas": {
@@ -1849,7 +1849,7 @@
                 "step": {
                     "init": {
                         "title": "Lege romte: {area}",
-                        "description": "De romte {area} hat gjin apparaten, gjin entiteiten, en neat neamt him.\n\nSmyt him fuort, of hâld him en Spook hâldt op der oer te begjinnen.\n\nSpook 👻 Dyn maat.",
+                        "description": "De romte {area} hat gjin apparaten, gjin entiteiten, en neat neamt him.\n\nSmyt him fuort, of hâld him en Spook hâldt op der oer te begjinnen.\n\nSpook Dyn maat.",
                         "menu_options": {
                             "remove": "Dizze lege romte fuortsmite",
                             "ignore": "Hâld him, hâld der oer op",
@@ -1870,7 +1870,7 @@
                 "step": {
                     "init": {
                         "title": "Lege ferdjipping: {floor}",
-                        "description": "De ferdjipping {floor} hat gjin romten, en neat neamt him.\n\nSmyt him fuort, of hâld him en Spook hâldt op der oer te begjinnen.\n\nSpook 👻 Dyn maat.",
+                        "description": "De ferdjipping {floor} hat gjin romten, en neat neamt him.\n\nSmyt him fuort, of hâld him en Spook hâldt op der oer te begjinnen.\n\nSpook Dyn maat.",
                         "menu_options": {
                             "remove": "Dizze lege ferdjipping fuortsmite",
                             "ignore": "Hâld him, hâld der oer op",
@@ -1891,7 +1891,7 @@
                 "step": {
                     "init": {
                         "title": "Dyn enerzjydashboerd brûkt entiteiten dy't ik net fine koe",
-                        "description": "Dyn enerzjydashboerd brûkt entiteiten dy't ik net fine koe.\n\n{entities}\n\nIt dashboerd krijt der gjin nije mjittingen mear fan. Is in sensor omneamd, kies him dan opnij yn de [Enerzjy-ynstellingen](/config/energy), dan bliuwt syn skiednis op it dashboerd.\n\nIk kin items dy't as fuortsmiten markearre binne derút helje. Giet in meter fuort, dan ferdwynt syn boarne of apparaat fan it dashboerd, mei de skiednis derby. Giet in priis of kosten fuort, dan wurdt allinnich dy ynstelling leechmakke. De statistiken bliuwe bewarre. Kontrolearje de oare items sels, of sis my dat ik se oerslaan moat.\n\nSpook 👻 Dyn maat.",
+                        "description": "Dyn enerzjydashboerd brûkt entiteiten dy't ik net fine koe.\n\n{entities}\n\nIt dashboerd krijt der gjin nije mjittingen mear fan. Is in sensor omneamd, kies him dan opnij yn de [Enerzjy-ynstellingen](/config/energy), dan bliuwt syn skiednis op it dashboerd.\n\nIk kin items dy't as fuortsmiten markearre binne derút helje. Giet in meter fuort, dan ferdwynt syn boarne of apparaat fan it dashboerd, mei de skiednis derby. Giet in priis of kosten fuort, dan wurdt allinnich dy ynstelling leechmakke. De statistiken bliuwe bewarre. Kontrolearje de oare items sels, of sis my dat ik se oerslaan moat.\n\nSpook Dyn maat.",
                         "menu_options": {
                             "remove": "Helje de fuortsmiten items út de enerzjykonfiguraasje",
                             "manage": "Ik doch it sels",
@@ -1913,7 +1913,7 @@
                 "step": {
                     "init": {
                         "title": "{group} hat ûntbrekkende leden",
-                        "description": "{group} (`{entity_id}`) hat leden dy't ik net fine koe.\n\n{entities}\n\nÛntbrekkende leden kinne harren steat net oan de groep trochjaan.\n\nBy in groep dy't yn de brûkersynterface makke is, kin ik in omneamd lid ferfange troch syn nije entiteits-ID. Ik smyt in lid allinnich fuort as Home Assistant it as fuortsmiten markearre hat. In oar lid kin der gewoan noch net wêze, lykas in entiteit fan in yntegraasje dy't noch oan it opstarten is, dus kontrolearje dy sels. Of sis my dat ik se oerslaan moat.\n\nSpook 👻 Dyn maat.",
+                        "description": "{group} (`{entity_id}`) hat leden dy't ik net fine koe.\n\n{entities}\n\nÛntbrekkende leden kinne harren steat net oan de groep trochjaan.\n\nBy in groep dy't yn de brûkersynterface makke is, kin ik in omneamd lid ferfange troch syn nije entiteits-ID. Ik smyt in lid allinnich fuort as Home Assistant it as fuortsmiten markearre hat. In oar lid kin der gewoan noch net wêze, lykas in entiteit fan in yntegraasje dy't noch oan it opstarten is, dus kontrolearje dy sels. Of sis my dat ik se oerslaan moat.\n\nSpook Dyn maat.",
                         "menu_options": {
                             "remove": "De fuortsmiten leden derút helje",
                             "manage": "Ik reparearje it sels",
@@ -1932,19 +1932,19 @@
             }
         },
         "homekit_unknown_entity_references": {
-            "description": "{bridge} brûkt in filter mei entiteitsnammen dy't ik net fine koe.\n\n{entities}\n\nIn entiteit dy't ûnder syn âlde namme opnommen is, ferdwynt út de Home-app. Ien dy't ûnder syn âlde namme ferburgen is, kin wer opdûke. In sensor dy't oan in accessoire keppele is, lykas de batterij of doarbel dêrfan, nimt dat part fan it accessoire mei as er ferdwynt.\n\nIepenje [HomeKit Bridge](/config/integrations/integration/homekit), selektearje **Konfigurearje** by dizze brêge en kies de entiteiten opnij. HomeKit keppelet sensoren sels oan in accessoire, en **Konfigurearje** lit dy keppelingen net sjen: jou de sensor syn âlde entiteits-ID werom, of smyt dizze brêge fuort en foegje him opnij ta.\n\nSpook 👻 Dyn maat.",
+            "description": "{bridge} brûkt in filter mei entiteitsnammen dy't ik net fine koe.\n\n{entities}\n\nIn entiteit dy't ûnder syn âlde namme opnommen is, ferdwynt út de Home-app. Ien dy't ûnder syn âlde namme ferburgen is, kin wer opdûke. In sensor dy't oan in accessoire keppele is, lykas de batterij of doarbel dêrfan, nimt dat part fan it accessoire mei as er ferdwynt.\n\nIepenje [HomeKit Bridge](/config/integrations/integration/homekit), selektearje **Konfigurearje** by dizze brêge en kies de entiteiten opnij. HomeKit keppelet sensoren sels oan in accessoire, en **Konfigurearje** lit dy keppelingen net sjen: jou de sensor syn âlde entiteits-ID werom, of smyt dizze brêge fuort en foegje him opnij ta.\n\nSpook Dyn maat.",
             "title": "{bridge} neamt entiteiten dy't der net mear binne"
         },
         "homekit_unknown_entity_references_yaml": {
-            "description": "{bridge} brûkt in filter mei entiteitsnammen dy't ik net fine koe.\n\n{entities}\n\nIn entiteit dy't ûnder syn âlde namme opnommen is, ferdwynt út de Home-app. Ien dy't ûnder syn âlde namme ferburgen is, kin wer opdûke. In sensor dy't oan in accessoire keppele is, lykas de batterij of doarbel dêrfan, nimt dat part fan it accessoire mei as er ferdwynt.\n\nBewurkje de `filter` fan dizze brêge ûnder `homekit:` yn dyn YAML-konfiguraasje. Ferfang de âlde nammen of helje se derút. In keppele sensor stiet yn de `entity_config` fan it accessoire dêr't er oan keppele is.\n\nSpook 👻 Dyn maat.",
+            "description": "{bridge} brûkt in filter mei entiteitsnammen dy't ik net fine koe.\n\n{entities}\n\nIn entiteit dy't ûnder syn âlde namme opnommen is, ferdwynt út de Home-app. Ien dy't ûnder syn âlde namme ferburgen is, kin wer opdûke. In sensor dy't oan in accessoire keppele is, lykas de batterij of doarbel dêrfan, nimt dat part fan it accessoire mei as er ferdwynt.\n\nBewurkje de `filter` fan dizze brêge ûnder `homekit:` yn dyn YAML-konfiguraasje. Ferfang de âlde nammen of helje se derút. In keppele sensor stiet yn de `entity_config` fan it accessoire dêr't er oan keppele is.\n\nSpook Dyn maat.",
             "title": "{bridge} neamt entiteiten dy't der net mear binne"
         },
         "lovelace_missing_resources": {
-            "description": "Dizze dashboerdboarnen wize nei bestannen dy't ik net fine koe.\n\n{resources}\n\nIn kaart dy't ien fan dizze nedich hat, laadt net. Meastal is de oanpaste kaart fuortsmiten, en is syn boarne efterbleaun.\n\nIepenje de [side Boarnen](/config/lovelace/resources) en ferbetterje dizze boarnen of smyt se fuort. Dy stiet efter de trije puntsjes, rjochts boppe-oan, op de side Dashboerden.\n\nSpook 👻 Dyn maat.",
+            "description": "Dizze dashboerdboarnen wize nei bestannen dy't ik net fine koe.\n\n{resources}\n\nIn kaart dy't ien fan dizze nedich hat, laadt net. Meastal is de oanpaste kaart fuortsmiten, en is syn boarne efterbleaun.\n\nIepenje de [side Boarnen](/config/lovelace/resources) en ferbetterje dizze boarnen of smyt se fuort. Dy stiet efter de trije puntsjes, rjochts boppe-oan, op de side Dashboerden.\n\nSpook Dyn maat.",
             "title": "Dashboerdboarnen wize nei bestannen dy't der net mear binne"
         },
         "lovelace_missing_resources_yaml": {
-            "description": "Dizze dashboerdboarnen wize nei bestannen dy't ik net fine koe.\n\n{resources}\n\nIn kaart dy't ien fan dizze nedich hat, laadt net. Meastal is de oanpaste kaart fuortsmiten, en is syn boarne efterbleaun.\n\nDizze boarnen steane yn dyn YAML-konfiguraasje. Ferbetterje se yn de seksje `resources:` fan dyn dashboerdkonfiguraasje, of smyt se fuort.\n\nSpook 👻 Dyn maat.",
+            "description": "Dizze dashboerdboarnen wize nei bestannen dy't ik net fine koe.\n\n{resources}\n\nIn kaart dy't ien fan dizze nedich hat, laadt net. Meastal is de oanpaste kaart fuortsmiten, en is syn boarne efterbleaun.\n\nDizze boarnen steane yn dyn YAML-konfiguraasje. Ferbetterje se yn de seksje `resources:` fan dyn dashboerdkonfiguraasje, of smyt se fuort.\n\nSpook Dyn maat.",
             "title": "Dashboerdboarnen wize nei bestannen dy't der net mear binne"
         },
         "lovelace_duplicate_resources": {
@@ -1953,7 +1953,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} is mear as ien kear in dashboerdboarne",
-                        "description": "Dizze dashboerdboarne stiet mear as ien kear yn de list. Tal kearen: {count}\n\n{resources}\n\nDe browser laadt elke kopy. De kaart registrearret himsels by de earste, en de folgjende mislearret, wat op in stikkene kaart liket. Meastal is in boarne foar in nije ferzje neist de âlde tafoege.\n\nIk kin de ekstra kopyen opromje en de lêst tafoege hâlde.\n\nSpook 👻 Dyn maat.",
+                        "description": "Dizze dashboerdboarne stiet mear as ien kear yn de list. Tal kearen: {count}\n\n{resources}\n\nDe browser laadt elke kopy. De kaart registrearret himsels by de earste, en de folgjende mislearret, wat op in stikkene kaart liket. Meastal is in boarne foar in nije ferzje neist de âlde tafoege.\n\nIk kin de ekstra kopyen opromje en de lêst tafoege hâlde.\n\nSpook Dyn maat.",
                         "menu_options": {
                             "remove": "De ekstra kopyen opromje, de nijste hâlde",
                             "ignore": "Lit se stean, hâld der oer op",
@@ -1969,15 +1969,15 @@
             }
         },
         "lovelace_unknown_area_references": {
-            "description": "{dashboard} brûkt romten dy't ik yn dyn hûs net fine koe.\n\n{areas}\n\nKaarten dy't dizze romten brûke, kinne de apparaten dêryn net fine.\n\n[Bewurkje it dashboerd]({edit}) en kies de romten dy'tst bedoelst, of smyt de âlde fuort.\n\nSpook 👻 Dyn maat.",
+            "description": "{dashboard} brûkt romten dy't ik yn dyn hûs net fine koe.\n\n{areas}\n\nKaarten dy't dizze romten brûke, kinne de apparaten dêryn net fine.\n\n[Bewurkje it dashboerd]({edit}) en kies de romten dy'tst bedoelst, of smyt de âlde fuort.\n\nSpook Dyn maat.",
             "title": "{dashboard} brûkt romten dy't der net mear binne"
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) brûkt noch entiteitsnammen dy't ik yn dyn hûs net fine koe.\n\n{entities}\n\nKaarten kinne mei dizze nammen gjin hjoeddeiske wearde sjen litte en neat betsjinje.\n\n[Bewurkje it dashboerd]({edit}) en kies de hjoeddeiske entiteiten, of helje de âlde út de kaarten dy't se brûke.\n\nSpook 👻 Dyn maat.",
+            "description": "[{dashboard}]({edit}) brûkt noch entiteitsnammen dy't ik yn dyn hûs net fine koe.\n\n{entities}\n\nKaarten kinne mei dizze nammen gjin hjoeddeiske wearde sjen litte en neat betsjinje.\n\n[Bewurkje it dashboerd]({edit}) en kies de hjoeddeiske entiteiten, of helje de âlde út de kaarten dy't se brûke.\n\nSpook Dyn maat.",
             "title": "{dashboard} brûkt dingen dy't der net mear binne"
         },
         "lovelace_unknown_service_references": {
-            "description": "[{dashboard}]({edit}) ropt aksjes oan dy't ik yn Home Assistant net fine koe.\n\n{services}\n\nIn knop dy't ien fan dizze aksjes oanropt, docht neat as'tst him selektearrest.\n\n[Bewurkje it dashboerd]({edit}) en kies de ferfangende aksjes, of set de yntegraasje dy't se levere werom.\n\nSpook 👻 Dyn maat.",
+            "description": "[{dashboard}]({edit}) ropt aksjes oan dy't ik yn Home Assistant net fine koe.\n\n{services}\n\nIn knop dy't ien fan dizze aksjes oanropt, docht neat as'tst him selektearrest.\n\n[Bewurkje it dashboerd]({edit}) en kies de ferfangende aksjes, of set de yntegraasje dy't se levere werom.\n\nSpook Dyn maat.",
             "title": "{dashboard} ropt aksjes oan dy't der net mear binne"
         },
         "min_max_unknown_sources": {
@@ -1986,7 +1986,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} brûkt sensoren dy't ik net fine koe",
-                        "description": "{helper} (`{entity_id}`) kombinearret mjittingen fan sensoren dy't ik net fine koe.\n\n{sources}\n\nDizze sensoren drage gjin mjittingen by oan it resultaat.\n\nKies ferfangende sensoren yn de ynstellingen fan de helper, lit my dy't as fuortsmiten markearre binne derút helje, of sis my dat ik se oerslaan moat.\n\nSpook 👻 Dyn maat.",
+                        "description": "{helper} (`{entity_id}`) kombinearret mjittingen fan sensoren dy't ik net fine koe.\n\n{sources}\n\nDizze sensoren drage gjin mjittingen by oan it resultaat.\n\nKies ferfangende sensoren yn de ynstellingen fan de helper, lit my dy't as fuortsmiten markearre binne derút helje, of sis my dat ik se oerslaan moat.\n\nSpook Dyn maat.",
                         "menu_options": {
                             "remove": "De fuortsmiten leden derút helje",
                             "manage": "Ik reparearje it sels",
@@ -2003,7 +2003,7 @@
             }
         },
         "notify_unknown_group_members": {
-            "description": "De meldingsgroep `{group}` stjoert berjochten fia aksjes dy't ik net fine koe.\n\n{members}\n\nOare leden krije harren meldingen noch wol. Dizze ûntfangers krije neat.\n\nBrûk yn de list `services:` fan de groep de hjoeddeiske meldingsaksjes, of helje de âlde derút.\n\nSpook 👻 Dyn maat.",
+            "description": "De meldingsgroep `{group}` stjoert berjochten fia aksjes dy't ik net fine koe.\n\n{members}\n\nOare leden krije harren meldingen noch wol. Dizze ûntfangers krije neat.\n\nBrûk yn de list `services:` fan de groep de hjoeddeiske meldingsaksjes, of helje de âlde derút.\n\nSpook Dyn maat.",
             "title": "{group} stjoert meldingen fia aksjes dy't der net mear binne"
         },
         "orphaned_statistics": {
@@ -2012,7 +2012,7 @@
                 "step": {
                     "init": {
                         "title": "Langetermynstatistiken sûnder entiteit",
-                        "description": "Home Assistant bewarret hjir langetermynstatistiken foar, en der heart gjin entiteit mear by.\n\n{statistics}\n\nMeastal is in sensor fuortsmiten en is syn skiednis bleaun. Se nimme plak yn yn dyn database, en steane as kar yn grafiken en it enerzjydashboerd.\n\nIk kin se opromje. Dan is de skiednis foar goed fuort, dus ik sjoch earst nochris, en lit alles mei rêst dat yntusken werom kommen is.\n\nSpook 👻 Dyn maat.",
+                        "description": "Home Assistant bewarret hjir langetermynstatistiken foar, en der heart gjin entiteit mear by.\n\n{statistics}\n\nMeastal is in sensor fuortsmiten en is syn skiednis bleaun. Se nimme plak yn yn dyn database, en steane as kar yn grafiken en it enerzjydashboerd.\n\nIk kin se opromje. Dan is de skiednis foar goed fuort, dus ik sjoch earst nochris, en lit alles mei rêst dat yntusken werom kommen is.\n\nSpook Dyn maat.",
                         "menu_options": {
                             "remove": "Dizze statistiken opromje",
                             "manage": "Ik doch it sels",
@@ -2035,7 +2035,7 @@
                 "step": {
                     "init": {
                         "title": "{person} brûkt trackers dy't ik net fine koe",
-                        "description": "{person} brûkt apparaattrackers dy't ik net fine koe.\n\n{device_trackers}\n\nDizze trackers kinne de lokaasje fan dizze persoan net bywurkje.\n\nWurkje de trackers sels by, lit my dy't as fuortsmiten markearre binne derút helje, of sis my dat ik se oerslaan moat.\n\nSpook 👻 Dyn maat.",
+                        "description": "{person} brûkt apparaattrackers dy't ik net fine koe.\n\n{device_trackers}\n\nDizze trackers kinne de lokaasje fan dizze persoan net bywurkje.\n\nWurkje de trackers sels by, lit my dy't as fuortsmiten markearre binne derút helje, of sis my dat ik se oerslaan moat.\n\nSpook Dyn maat.",
                         "menu_options": {
                             "remove": "De fuortsmiten apparaattrackers derút helje",
                             "ignore": "Hâld se, hâld der oer op",
@@ -2052,68 +2052,68 @@
             }
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name} is ynsteld om sônes oer te slaan dy't ik net fine koe.\n\n{zones}\n\nDizze nammen dogge neat. Is in sône omneamd, dan wurde minsken dêryn net mear oerslein.\n\nBewurkje de neiheidsynstellingen en selektearje de sônes dy'tst oerslaan wolst, of helje de âlde nammen derút.\n\nSpook 👻 Dyn maat.",
+            "description": "{name} is ynsteld om sônes oer te slaan dy't ik net fine koe.\n\n{zones}\n\nDizze nammen dogge neat. Is in sône omneamd, dan wurde minsken dêryn net mear oerslein.\n\nBewurkje de neiheidsynstellingen en selektearje de sônes dy'tst oerslaan wolst, of helje de âlde nammen derút.\n\nSpook Dyn maat.",
             "title": "{name} slacht sônes oer dy't der net mear binne"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name} folget persoanen of apparaattrackers dy't ik net fine koe.\n\n{entities}\n\nDe neiheidsyntegraasje kin harren ôfstannen net bywurkje.\n\nBewurkje de neiheidsynstellingen en kies de hjoeddeiske persoanen of trackers, of helje de âlde derút.\n\nSpook 👻 Dyn maat.",
+            "description": "{name} folget persoanen of apparaattrackers dy't ik net fine koe.\n\n{entities}\n\nDe neiheidsyntegraasje kin harren ôfstannen net bywurkje.\n\nBewurkje de neiheidsynstellingen en kies de hjoeddeiske persoanen of trackers, of helje de âlde derút.\n\nSpook Dyn maat.",
             "title": "{name} folget persoanen of apparaten dy't der net mear binne"
         },
         "proximity_unknown_zone": {
-            "description": "{name} mjit de ôfstân ta in sône dy't ik net fine koe, `{zone}`.\n\nSûnder dy sône kin de neiheidsyntegraasje net sizze hoe fier't ien fuort is.\n\nDe sône leit fêst fan it ynstellen fan de neiheidsyntegraasje ôf. Smyt dizze neiheidskonfiguraasje fuort en stel him, as'tst him noch nedich hast, opnij yn mei de hjoeddeiske sône.\n\nSpook 👻 Dyn maat.",
+            "description": "{name} mjit de ôfstân ta in sône dy't ik net fine koe, `{zone}`.\n\nSûnder dy sône kin de neiheidsyntegraasje net sizze hoe fier't ien fuort is.\n\nDe sône leit fêst fan it ynstellen fan de neiheidsyntegraasje ôf. Smyt dizze neiheidskonfiguraasje fuort en stel him, as'tst him noch nedich hast, opnij yn mei de hjoeddeiske sône.\n\nSpook Dyn maat.",
             "title": "{zone} is der net mear"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) brûkt noch entiteitsnammen dy't ik yn dyn hûs net fine koe.\n\n{entities}\n\nIt aktivearjen fan de sêne kin dizze entiteiten net feroarje.\n\n[Bewurkje de sêne]({edit}) en kies de entiteiten dy't se ferfongen hawwe, of helje se út de sêne.\n\nSpook 👻 Dyn maat.",
+            "description": "[{scene}]({edit}) brûkt noch entiteitsnammen dy't ik yn dyn hûs net fine koe.\n\n{entities}\n\nIt aktivearjen fan de sêne kin dizze entiteiten net feroarje.\n\n[Bewurkje de sêne]({edit}) en kies de entiteiten dy't se ferfongen hawwe, of helje se út de sêne.\n\nSpook Dyn maat.",
             "title": "{scene} brûkt dingen dy't der net mear binne"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) brûkt romten dy't ik yn dyn hûs net fine koe.\n\n{areas}\n\nDizze romten fertelle in stap net mear hokker apparaten er brûke moat.\n\n[Bewurkje it script]({edit}) en kies de romten dy'tst bedoelst, of smyt de âlde fuort.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) brûkt romten dy't ik yn dyn hûs net fine koe.\n\n{areas}\n\nDizze romten fertelle in stap net mear hokker apparaten er brûke moat.\n\n[Bewurkje it script]({edit}) en kies de romten dy'tst bedoelst, of smyt de âlde fuort.\n\nSpook Dyn maat.",
             "title": "{script} brûkt romten dy't der net mear binne"
         },
         "script_unknown_condition_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) brûkt betingsten dy't ik net fine koe.\n\n{conditions}\n\nHome Assistant kin dit script net lade salang't in soarte betingst ûntbrekt.\n\n[Bewurkje it script]({edit}) en kies in oare betingst, of set de yntegraasje dy't him levere werom.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) brûkt betingsten dy't ik net fine koe.\n\n{conditions}\n\nHome Assistant kin dit script net lade salang't in soarte betingst ûntbrekt.\n\n[Bewurkje it script]({edit}) en kies in oare betingst, of set de yntegraasje dy't him levere werom.\n\nSpook Dyn maat.",
             "title": "{script} brûkt betingsten dy't ik net fine koe"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) brûkt apparaten dy't ik yn dyn hûs net fine koe.\n\n{devices}\n\nStappen dy't dizze apparaten brûke, kinne se net mear berikke.\n\n[Bewurkje it script]({edit}) en kies de ferfangende apparaten, of smyt de stappen dy't net mear fan tapassing binne fuort.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) brûkt apparaten dy't ik yn dyn hûs net fine koe.\n\n{devices}\n\nStappen dy't dizze apparaten brûke, kinne se net mear berikke.\n\n[Bewurkje it script]({edit}) en kies de ferfangende apparaten, of smyt de stappen dy't net mear fan tapassing binne fuort.\n\nSpook Dyn maat.",
             "title": "{script} brûkt apparaten dy't der net mear binne"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) brûkt noch entiteitsnammen dy't ik yn dyn hûs net fine koe.\n\n{entities}\n\nStappen dy't dizze nammen brûke, kinne harren doelen net mear berikke.\n\n[Bewurkje it script]({edit}) en kies wat harren plak ynnommen hat, of helje se út de stappen dy't se brûke.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) brûkt noch entiteitsnammen dy't ik yn dyn hûs net fine koe.\n\n{entities}\n\nStappen dy't dizze nammen brûke, kinne harren doelen net mear berikke.\n\n[Bewurkje it script]({edit}) en kies wat harren plak ynnommen hat, of helje se út de stappen dy't se brûke.\n\nSpook Dyn maat.",
             "title": "{script} brûkt dingen dy't der net mear binne"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) brûkt ferdjippingen dy't ik yn dyn hûs net fine koe.\n\n{floors}\n\nDizze ferdjippingen fertelle in stap net mear hokker apparaten er brûke moat.\n\n[Bewurkje it script]({edit}) en kies de ferdjippingen dy'tst bedoelst, of smyt de âlde fuort.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) brûkt ferdjippingen dy't ik yn dyn hûs net fine koe.\n\n{floors}\n\nDizze ferdjippingen fertelle in stap net mear hokker apparaten er brûke moat.\n\n[Bewurkje it script]({edit}) en kies de ferdjippingen dy'tst bedoelst, of smyt de âlde fuort.\n\nSpook Dyn maat.",
             "title": "{script} brûkt ferdjippingen dy't der net mear binne"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) brûkt labels dy't ik yn dyn hûs net fine koe.\n\n{labels}\n\nStappen dy't dizze labels brûke, kinne dêr neat mear mei fine.\n\n[Bewurkje it script]({edit}) en kies de labels dy'tst bedoelst, of smyt de âlde fuort.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) brûkt labels dy't ik yn dyn hûs net fine koe.\n\n{labels}\n\nStappen dy't dizze labels brûke, kinne dêr neat mear mei fine.\n\n[Bewurkje it script]({edit}) en kies de labels dy'tst bedoelst, of smyt de âlde fuort.\n\nSpook Dyn maat.",
             "title": "{script} brûkt labels dy't der net mear binne"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ropt aksjes oan dy't ik yn Home Assistant net fine koe.\n\n{services}\n\nIn stap dy't ien fan dizze aksjes oanropt, kin dy net útfiere.\n\n[Bewurkje it script]({edit}) en kies de ferfangende aksjes, of set de yntegraasje dy't se levere werom.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ropt aksjes oan dy't ik yn Home Assistant net fine koe.\n\n{services}\n\nIn stap dy't ien fan dizze aksjes oanropt, kin dy net útfiere.\n\n[Bewurkje it script]({edit}) en kies de ferfangende aksjes, of set de yntegraasje dy't se levere werom.\n\nSpook Dyn maat.",
             "title": "{script} ropt aksjes oan dy't der net mear binne"
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) brûkt triggers dy't ik net fine koe.\n\n{triggers}\n\nHome Assistant kin dit script net lade salang't in soarte trigger ûntbrekt.\n\n[Bewurkje it script]({edit}) en kies in oare trigger, of set de yntegraasje dy't him levere werom.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) brûkt triggers dy't ik net fine koe.\n\n{triggers}\n\nHome Assistant kin dit script net lade salang't in soarte trigger ûntbrekt.\n\n[Bewurkje it script]({edit}) en kies in oare trigger, of set de yntegraasje dy't him levere werom.\n\nSpook Dyn maat.",
             "title": "{script} brûkt triggers dy't ik net fine koe"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) brûkt noch entiteitsnammen dy't ik yn dyn hûs net fine koe.\n\n{entities}\n\nIt sjabloan kin gjin hjoeddeiske wearde fan dizze entiteiten lêze.\n\nBewurkje de sjabloanhelper en brûk de hjoeddeiske entiteits-ID's, of smyt de âlde fuort.\n\nSpook 👻 Dyn maat.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) brûkt noch entiteitsnammen dy't ik yn dyn hûs net fine koe.\n\n{entities}\n\nIt sjabloan kin gjin hjoeddeiske wearde fan dizze entiteiten lêze.\n\nBewurkje de sjabloanhelper en brûk de hjoeddeiske entiteits-ID's, of smyt de âlde fuort.\n\nSpook Dyn maat.",
             "title": "{helper} brûkt dingen dy't der net mear binne"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) ropt aksjes oan dy't ik yn Home Assistant net fine koe.\n\n{services}\n\nIt sjabloan kin dizze aksjes net útfiere.\n\nBewurkje de sjabloanhelper en kies ferfangende aksjes, of set de yntegraasje dy't se levere werom.\n\nSpook 👻 Dyn maat.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) ropt aksjes oan dy't ik yn Home Assistant net fine koe.\n\n{services}\n\nIt sjabloan kin dizze aksjes net útfiere.\n\nBewurkje de sjabloanhelper en kies ferfangende aksjes, of set de yntegraasje dy't se levere werom.\n\nSpook Dyn maat.",
             "title": "{helper} ropt aksjes oan dy't der net mear binne"
         },
         "unknown_customized_entities": {
-            "description": "Dyn ynstellingen ûnder `customize:` neame entiteiten dy't ik net fine koe.\n\n{entities}\n\nDe nammen, piktogrammen of oare ynstellingen dy'tst hjir keazen hast, jilde nearne mear foar.\n\nBewurkje `customize:` yn dyn konfiguraasje. Set de ynstellingen oer nei de hjoeddeiske entiteits-ID's of smyt de items fuort dy'tst net mear nedich hast.\n\nSpook 👻 Dyn maat.",
+            "description": "Dyn ynstellingen ûnder `customize:` neame entiteiten dy't ik net fine koe.\n\n{entities}\n\nDe nammen, piktogrammen of oare ynstellingen dy'tst hjir keazen hast, jilde nearne mear foar.\n\nBewurkje `customize:` yn dyn konfiguraasje. Set de ynstellingen oer nei de hjoeddeiske entiteits-ID's of smyt de items fuort dy'tst net mear nedich hast.\n\nSpook Dyn maat.",
             "title": "Dyn oanpassingen neame entiteiten dy't fuort binne"
         },
         "unknown_engines": {
             "title": "{pipeline} brûkt spraakengines dy't fuort binne",
-            "description": "{pipeline} fertrout op spraakengines dy't ik net fine koe.\n\n{engines}\n\nIn spraakfersyk stoppet as it by in stap komt dy't ien fan dizze engines nedich hat.\n\nIepenje dizze assistint ûnder [Spraakassistinten](/config/voice-assistants/assistants) en kies foar elke ûntbrekkende engine in ferfanger.\n\nSpook 👻 Dyn maat."
+            "description": "{pipeline} fertrout op spraakengines dy't ik net fine koe.\n\n{engines}\n\nIn spraakfersyk stoppet as it by in stap komt dy't ien fan dizze engines nedich hat.\n\nIepenje dizze assistint ûnder [Spraakassistinten](/config/voice-assistants/assistants) en kies foar elke ûntbrekkende engine in ferfanger.\n\nSpook Dyn maat."
         },
         "unknown_helper_source_references": {
             "title": "{helper} brûkt boarnen dy't ik net fine koe",
@@ -2121,7 +2121,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} brûkt boarnen dy't ik net fine koe",
-                        "description": "{helper} (`{domain}`, `{entity_id}`) brûkt boarnen dy't ik net fine koe.\n\n{sources}\n\nDe helper kin gjin updates fan dizze boarnen krije. {usage}\n\nKontrolearje de boarne-ynstellingen sels, of sis my dat ik dizze helper oerslaan moat. As elke ûntbrekkende boarne as fuortsmiten markearre is, kin ik de hiele helper fuortsmite.\n\nSpook 👻 Dyn maat.",
+                        "description": "{helper} (`{domain}`, `{entity_id}`) brûkt boarnen dy't ik net fine koe.\n\n{sources}\n\nDe helper kin gjin updates fan dizze boarnen krije. {usage}\n\nKontrolearje de boarne-ynstellingen sels, of sis my dat ik dizze helper oerslaan moat. As elke ûntbrekkende boarne as fuortsmiten markearre is, kin ik de hiele helper fuortsmite.\n\nSpook Dyn maat.",
                         "menu_options": {
                             "remove": "Dizze helper fuortsmite",
                             "manage": "Ik reparearje it sels",
@@ -2142,7 +2142,7 @@
                 "step": {
                     "init": {
                         "title": "Net brûkte blueprint: {blueprint}",
-                        "description": "De blueprint {blueprint} wurdt troch gjin inkele {domain} brûkt.\n\nSmyt him fuort, of hâld him en Spook hâldt op der oer te begjinnen.\n\nSpook 👻 Dyn maat.",
+                        "description": "De blueprint {blueprint} wurdt troch gjin inkele {domain} brûkt.\n\nSmyt him fuort, of hâld him en Spook hâldt op der oer te begjinnen.\n\nSpook Dyn maat.",
                         "menu_options": {
                             "remove": "Dizze net brûkte blueprint fuortsmite",
                             "ignore": "Hâld him, hâld der oer op",
@@ -2162,7 +2162,7 @@
                 "step": {
                     "init": {
                         "title": "Net brûkt label: {label}",
-                        "description": "It label {label} sit op gjin inkele entiteit, apparaat of romte, en neat neamt it.\n\nSmyt it fuort, of hâld it en Spook hâldt op der oer te begjinnen.\n\nSpook 👻 Dyn maat.",
+                        "description": "It label {label} sit op gjin inkele entiteit, apparaat of romte, en neat neamt it.\n\nSmyt it fuort, of hâld it en Spook hâldt op der oer te begjinnen.\n\nSpook Dyn maat.",
                         "menu_options": {
                             "remove": "Dit net brûkte label fuortsmite",
                             "ignore": "Hâld it, hâld der oer op",
@@ -2194,7 +2194,7 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Opnij starte fereaske",
-                        "description": "Om Spook 👻 de ynstallaasje ôfmeitsje te litten, moat Home Assistant opnij start wurde.\n\nSelektearje yntsjinje om Home Assistant no opnij te starten.\n\nSpook 👻 Dyn maat."
+                        "description": "Om Spook de ynstallaasje ôfmeitsje te litten, moat Home Assistant opnij start wurde.\n\nSelektearje yntsjinje om Home Assistant no opnij te starten.\n\nSpook Dyn maat."
                     }
                 }
             }
@@ -2205,7 +2205,7 @@
                 "step": {
                     "init": {
                         "title": "{area} mist in temperatuersensor",
-                        "description": "{area} brûkt in temperatuersensor dy't ik net fine koe.\n\n{entities}\n\nAssist en romtekaarten kinne der gjin temperatuermjitting fan krije.\n\nKies in ferfangende sensor yn de ynstellingen fan de romte, of sis my dat ik dit oerslaan moat. Ik kin in ynstelling leechmeitsje as de sensor as fuortsmiten markearre is.\n\nSpook 👻 Dyn maat.",
+                        "description": "{area} brûkt in temperatuersensor dy't ik net fine koe.\n\n{entities}\n\nAssist en romtekaarten kinne der gjin temperatuermjitting fan krije.\n\nKies in ferfangende sensor yn de ynstellingen fan de romte, of sis my dat ik dit oerslaan moat. Ik kin in ynstelling leechmeitsje as de sensor as fuortsmiten markearre is.\n\nSpook Dyn maat.",
                         "menu_options": {
                             "remove": "De ynstelling leechmeitsje",
                             "manage": "Ik reparearje it sels",
@@ -2226,7 +2226,7 @@
                 "step": {
                     "init": {
                         "title": "{area} mist in fochtigenssensor",
-                        "description": "{area} brûkt in fochtigenssensor dy't ik net fine koe.\n\n{entities}\n\nAssist en romtekaarten kinne der gjin fochtigensmjitting fan krije.\n\nKies in ferfangende sensor yn de romte-ynstellingen, of sis my dat ik dit oerslaan moat. Ik kin in ynstelling leechmeitsje as de sensor as fuortsmiten markearre is.\n\nSpook 👻 Dyn maat.",
+                        "description": "{area} brûkt in fochtigenssensor dy't ik net fine koe.\n\n{entities}\n\nAssist en romtekaarten kinne der gjin fochtigensmjitting fan krije.\n\nKies in ferfangende sensor yn de romte-ynstellingen, of sis my dat ik dit oerslaan moat. Ik kin in ynstelling leechmeitsje as de sensor as fuortsmiten markearre is.\n\nSpook Dyn maat.",
                         "menu_options": {
                             "remove": "De ynstelling leechmeitsje",
                             "manage": "Ik reparearje it sels",
@@ -2247,7 +2247,7 @@
                 "step": {
                     "init": {
                         "title": "{area} mist temperatuer- en fochtigenssensoren",
-                        "description": "{area} brûkt temperatuer- en fochtigenssensoren dy't ik net fine koe.\n\n{entities}\n\nAssist en romtekaarten kinne dizze mjittingen der net fan krije.\n\nKies ferfangende sensoren yn de romte-ynstellingen, of sis my dat ik dit oerslaan moat. Ik kin in ynstelling leechmeitsje as de sensor as fuortsmiten markearre is.\n\nSpook 👻 Dyn maat.",
+                        "description": "{area} brûkt temperatuer- en fochtigenssensoren dy't ik net fine koe.\n\n{entities}\n\nAssist en romtekaarten kinne dizze mjittingen der net fan krije.\n\nKies ferfangende sensoren yn de romte-ynstellingen, of sis my dat ik dit oerslaan moat. Ik kin in ynstelling leechmeitsje as de sensor as fuortsmiten markearre is.\n\nSpook Dyn maat.",
                         "menu_options": {
                             "remove": "De ynstellingen fan fuortsmiten sensoren leechmeitsje",
                             "manage": "Ik reparearje it sels",
@@ -2263,131 +2263,131 @@
             }
         },
         "automation_unknown_attribute_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) lêst attributen dy't ik net fine koe.\n\n{attributes}\n\nIn kontrôle op ien fan dizze attributen kin in feroaring misse. In sjabloan dat it lêst, krijt gjin wearde.\n\n[Bewurkje de automatisearring]({edit}) en brûk in attribút dat de entiteit leveret.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) lêst attributen dy't ik net fine koe.\n\n{attributes}\n\nIn kontrôle op ien fan dizze attributen kin in feroaring misse. In sjabloan dat it lêst, krijt gjin wearde.\n\n[Bewurkje de automatisearring]({edit}) en brûk in attribút dat de entiteit leveret.\n\nSpook Dyn maat.",
             "title": "{automation} lêst attributen dy't ik net fine koe"
         },
         "automation_unknown_state_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) kontrolearret op steaten dy't ik noch noait sjoen haw.\n\n{states}\n\nIn trigger dy't op ien fan dizze steaten wachtet, giet miskien noait ôf. In betingst dy't derop kontrolearret, is miskien noait wier.\n\n[Bewurkje de automatisearring]({edit}) en ferlykje de stavering mei de echte steat fan de entiteit. `On` en `on` binne net itselde.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) kontrolearret op steaten dy't ik noch noait sjoen haw.\n\n{states}\n\nIn trigger dy't op ien fan dizze steaten wachtet, giet miskien noait ôf. In betingst dy't derop kontrolearret, is miskien noait wier.\n\n[Bewurkje de automatisearring]({edit}) en ferlykje de stavering mei de echte steat fan de entiteit. `On` en `on` binne net itselde.\n\nSpook Dyn maat.",
             "title": "{automation} kontrolearret op steaten dy't ik noch noait sjoen haw"
         },
         "automation_unknown_trigger_id_references": {
             "title": "{automation} kontrolearret op trigger-ID's dy't er noait ferstjoert",
-            "description": "[{automation}]({edit}) (`{entity_id}`) kontrolearret op ID's dy't ik op gjinien fan syn triggers fine koe.\n\n{trigger_ids}\n\nGjinien fan syn triggers hat dizze ID's, dus in betingst dy't op ien wachtet, kin dêr noait mei oerienkomme.\n\n[Bewurkje de automatisearring]({edit}) en brûk de ID fan in besteande trigger, of jou de bedoelde trigger de ID dy't derby past.\n\nSpook 👻 Dyn maat."
+            "description": "[{automation}]({edit}) (`{entity_id}`) kontrolearret op ID's dy't ik op gjinien fan syn triggers fine koe.\n\n{trigger_ids}\n\nGjinien fan syn triggers hat dizze ID's, dus in betingst dy't op ien wachtet, kin dêr noait mei oerienkomme.\n\n[Bewurkje de automatisearring]({edit}) en brûk de ID fan in besteande trigger, of jou de bedoelde trigger de ID dy't derby past.\n\nSpook Dyn maat."
         },
         "lovelace_unknown_attribute_references": {
-            "description": "[{dashboard}]({edit}) lêst attributen dy't ik net fine koe.\n\n{attributes}\n\nKaarten krije gjin wearde fan dizze attributen. Sichtberenskontrôles dy't dy wearden nedich hawwe, kinne der net mei oerienkomme.\n\n[Bewurkje it dashboerd]({edit}) en brûk in attribút dat de entiteit leveret.\n\nSpook 👻 Dyn maat.",
+            "description": "[{dashboard}]({edit}) lêst attributen dy't ik net fine koe.\n\n{attributes}\n\nKaarten krije gjin wearde fan dizze attributen. Sichtberenskontrôles dy't dy wearden nedich hawwe, kinne der net mei oerienkomme.\n\n[Bewurkje it dashboerd]({edit}) en brûk in attribút dat de entiteit leveret.\n\nSpook Dyn maat.",
             "title": "{dashboard} lêst attributen dy't ik net fine koe"
         },
         "lovelace_unknown_state_references": {
-            "description": "[{dashboard}]({edit}) kontrolearret op steaten dy't ik noch noait sjoen haw.\n\n{states}\n\nIn sichtberensbetingst dy't ien fan dizze steaten siket, is miskien noait wier. In ôfbylding dy't foar dy steat keazen is, ferskynt miskien noait.\n\n[Bewurkje it dashboerd]({edit}) en ferlykje de stavering mei de echte steat fan de entiteit. `On` en `on` binne net itselde.\n\nSpook 👻 Dyn maat.",
+            "description": "[{dashboard}]({edit}) kontrolearret op steaten dy't ik noch noait sjoen haw.\n\n{states}\n\nIn sichtberensbetingst dy't ien fan dizze steaten siket, is miskien noait wier. In ôfbylding dy't foar dy steat keazen is, ferskynt miskien noait.\n\n[Bewurkje it dashboerd]({edit}) en ferlykje de stavering mei de echte steat fan de entiteit. `On` en `on` binne net itselde.\n\nSpook Dyn maat.",
             "title": "{dashboard} kontrolearret op steaten dy't ik noch noait sjoen haw"
         },
         "lovelace_unknown_view_references": {
-            "description": "[{dashboard}]({edit}) keppelet nei dashboerdwerjeften dy't ik net fine koe.\n\n{paths}\n\nDizze keppelingen iepenje ynstee de earste werjefte fan it dashboerd dêr't se hinne wize.\n\n[Bewurkje it dashboerd]({edit}) en lit elke keppeling nei de werjefte wize dy'tst iepenje wolst.\n\nSpook 👻 Dyn maat.",
+            "description": "[{dashboard}]({edit}) keppelet nei dashboerdwerjeften dy't ik net fine koe.\n\n{paths}\n\nDizze keppelingen iepenje ynstee de earste werjefte fan it dashboerd dêr't se hinne wize.\n\n[Bewurkje it dashboerd]({edit}) en lit elke keppeling nei de werjefte wize dy'tst iepenje wolst.\n\nSpook Dyn maat.",
             "title": "{dashboard} keppelet nei werjeften dy't der net mear binne"
         },
         "template_unknown_attribute_references": {
             "title": "{helper} lêst attributen dy't ik net fine koe",
-            "description": "[{helper}]({edit}) (`{entity_id}`) lêst attributen dy't ik net fine koe.\n\n{attributes}\n\nIt sjabloan krijt gjin wearde as it ien fan dizze attributen lêst.\n\n[Bewurkje de sjabloanhelper]({edit}) en brûk attributen dy't de entiteiten leverje.\n\nSpook 👻 Dyn maat."
+            "description": "[{helper}]({edit}) (`{entity_id}`) lêst attributen dy't ik net fine koe.\n\n{attributes}\n\nIt sjabloan krijt gjin wearde as it ien fan dizze attributen lêst.\n\n[Bewurkje de sjabloanhelper]({edit}) en brûk attributen dy't de entiteiten leverje.\n\nSpook Dyn maat."
         },
         "automation_never_true_templates": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) hat sjabloanen dy't noait wier wêze kinne, wat der yn dyn hûs ek bart.\n\n{templates}\n\nSa't se skreaun binne, komt der noait `true` út. In betingst mei sa'n sjabloan is noait wier, in trigger giet noait ôf, en wachtsjen hâldt allinnich op by syn tiidslimyt. Yn in `not_to` of `not_from` slane se neat oer.\n\nMeastal binne it oanhalingstekens om it sjabloan hinne, ûntbrekkende akkoladen, of `on` dêr't in betingst `true` nedich hat. Mear ynformaasje neamt alle oarsaken.\n\n[Bewurkje de automatisearring]({edit}) en soargje dat elk sjabloan `true` jout as it wier wêze moat. In steattrigger of steatbetingst rekkenet noait in sjabloan út yn syn `to`, `from`, `not_to`, `not_from` of `state`: brûk dêr ynstee in sjabloantrigger of sjabloanbetingst.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) hat sjabloanen dy't noait wier wêze kinne, wat der yn dyn hûs ek bart.\n\n{templates}\n\nSa't se skreaun binne, komt der noait `true` út. In betingst mei sa'n sjabloan is noait wier, in trigger giet noait ôf, en wachtsjen hâldt allinnich op by syn tiidslimyt. Yn in `not_to` of `not_from` slane se neat oer.\n\nMeastal binne it oanhalingstekens om it sjabloan hinne, ûntbrekkende akkoladen, of `on` dêr't in betingst `true` nedich hat. Mear ynformaasje neamt alle oarsaken.\n\n[Bewurkje de automatisearring]({edit}) en soargje dat elk sjabloan `true` jout as it wier wêze moat. In steattrigger of steatbetingst rekkenet noait in sjabloan út yn syn `to`, `from`, `not_to`, `not_from` of `state`: brûk dêr ynstee in sjabloantrigger of sjabloanbetingst.\n\nSpook Dyn maat.",
             "title": "{automation} hat sjabloanen dy't noait wier wêze kinne"
         },
         "automation_unknown_config_entry_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) hat aksjes dy't de yntegraasjes dy't dêrfoar keazen binne net brûke kinne.\n\n{config_entries}\n\nIk fûn in kar dy't der net mear is of by in oare yntegraasje heart. In stap dy't dy brûkt, kin net rinne.\n\n[Bewurkje de automatisearring]({edit}) en kies de yntegraasje opnij yn elke aksje dêr't it om giet.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) hat aksjes dy't de yntegraasjes dy't dêrfoar keazen binne net brûke kinne.\n\n{config_entries}\n\nIk fûn in kar dy't der net mear is of by in oare yntegraasje heart. In stap dy't dy brûkt, kin net rinne.\n\n[Bewurkje de automatisearring]({edit}) en kies de yntegraasje opnij yn elke aksje dêr't it om giet.\n\nSpook Dyn maat.",
             "title": "{automation} hat aksjes dêr'tst opnij in yntegraasje foar kieze moatst"
         },
         "automation_unknown_icons": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt piktogrammen dy't ik net fine koe.\n\n{icons}\n\nOp it plak fan dizze piktogrammen sjochst neat.\n\n[Bewurkje de automatisearring]({edit}) en kies ferfangers út de piktogramkiezer.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt piktogrammen dy't ik net fine koe.\n\n{icons}\n\nOp it plak fan dizze piktogrammen sjochst neat.\n\n[Bewurkje de automatisearring]({edit}) en kies ferfangers út de piktogramkiezer.\n\nSpook Dyn maat.",
             "title": "{automation} brûkt piktogrammen dy't ik net fine koe"
         },
         "automation_unknown_user_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) neamt noch brûkersakkounts dy't der net mear binne.\n\n{users}\n\nIn kontrôle op ien fan dizze brûkers kin mei nimmen mear oerienkomme.\n\n[Bewurkje de automatisearring]({edit}) en kies de hjoeddeiske brûkers, of smyt de kontrôle fuort.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) neamt noch brûkersakkounts dy't der net mear binne.\n\n{users}\n\nIn kontrôle op ien fan dizze brûkers kin mei nimmen mear oerienkomme.\n\n[Bewurkje de automatisearring]({edit}) en kies de hjoeddeiske brûkers, of smyt de kontrôle fuort.\n\nSpook Dyn maat.",
             "title": "{automation} neamt brûkersakkounts dy't der net mear binne"
         },
         "lovelace_unknown_icons": {
-            "description": "[{dashboard}]({edit}) brûkt piktogrammen dy't ik net fine koe.\n\n{icons}\n\nOp it plak fan dizze piktogrammen sjochst neat. Ik haw yn de Material Design Icons sjoen dy't by Home Assistant sitte (ferzje {version}).\n\n[Bewurkje it dashboerd]({edit}) en kies ferfangende piktogrammen. Foar it piktogram yn de sydbalke iepenest de dashboerdynstellingen.\n\nSpook 👻 Dyn maat.",
+            "description": "[{dashboard}]({edit}) brûkt piktogrammen dy't ik net fine koe.\n\n{icons}\n\nOp it plak fan dizze piktogrammen sjochst neat. Ik haw yn de Material Design Icons sjoen dy't by Home Assistant sitte (ferzje {version}).\n\n[Bewurkje it dashboerd]({edit}) en kies ferfangende piktogrammen. Foar it piktogram yn de sydbalke iepenest de dashboerdynstellingen.\n\nSpook Dyn maat.",
             "title": "{dashboard} brûkt piktogrammen dy't ik net fine koe"
         },
         "lovelace_unknown_user_references": {
-            "description": "[{dashboard}]({edit}) neamt noch brûkersakkounts dy't der net mear binne.\n\n{users}\n\nAlles wat allinnich foar dizze brûkers sichtber is, is foar elkenien ferburgen. In útsûndering op in befêstiging foar harren jildt net mear.\n\n[Bewurkje it dashboerd]({edit}) en wurkje de brûkers by yn de ynstellingen dêr't it om giet, of smyt de ynstellingen dy'tst net mear nedich hast fuort.\n\nSpook 👻 Dyn maat.",
+            "description": "[{dashboard}]({edit}) neamt noch brûkersakkounts dy't der net mear binne.\n\n{users}\n\nAlles wat allinnich foar dizze brûkers sichtber is, is foar elkenien ferburgen. In útsûndering op in befêstiging foar harren jildt net mear.\n\n[Bewurkje it dashboerd]({edit}) en wurkje de brûkers by yn de ynstellingen dêr't it om giet, of smyt de ynstellingen dy'tst net mear nedich hast fuort.\n\nSpook Dyn maat.",
             "title": "{dashboard} neamt brûkersakkounts dy't der net mear binne"
         },
         "lovelace_unknown_theme_references": {
-            "description": "[{dashboard}]({edit}) freget om tema's dy't ik net fine koe.\n\n{themes}\n\nKaarten, seksjes en werjeften dy't dizze tema's brûke, krije it standertuterlik.\n\n[Bewurkje it dashboerd]({edit}) en kies in oar tema, of foegje it ûntbrekkende tema wer ta.\n\nSpook 👻 Dyn maat.",
+            "description": "[{dashboard}]({edit}) freget om tema's dy't ik net fine koe.\n\n{themes}\n\nKaarten, seksjes en werjeften dy't dizze tema's brûke, krije it standertuterlik.\n\n[Bewurkje it dashboerd]({edit}) en kies in oar tema, of foegje it ûntbrekkende tema wer ta.\n\nSpook Dyn maat.",
             "title": "{dashboard} brûkt tema's dy't der net mear binne"
         },
         "script_never_true_templates": {
-            "description": "[{script}]({edit}) (`{entity_id}`) hat sjabloanen dy't noait wier wêze kinne, wat der yn dyn hûs ek bart.\n\n{templates}\n\nSa't se skreaun binne, komt der noait `true` út. In betingst mei sa'n sjabloan is noait wier, en wachtsjen hâldt allinnich op by syn tiidslimyt. Yn in `not_to` of `not_from` hâldt it wachtsjen op by elke feroaring.\n\nMeastal binne it oanhalingstekens om it sjabloan hinne, ûntbrekkende akkoladen, of `on` dêr't in betingst `true` nedich hat. Mear ynformaasje neamt alle oarsaken.\n\n[Bewurkje it script]({edit}) en soargje dat elk sjabloan `true` jout as it wier wêze moat. In steattrigger of steatbetingst rekkenet noait in sjabloan út yn syn `to`, `from`, `not_to`, `not_from` of `state`: brûk dêr ynstee in sjabloantrigger of sjabloanbetingst.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) hat sjabloanen dy't noait wier wêze kinne, wat der yn dyn hûs ek bart.\n\n{templates}\n\nSa't se skreaun binne, komt der noait `true` út. In betingst mei sa'n sjabloan is noait wier, en wachtsjen hâldt allinnich op by syn tiidslimyt. Yn in `not_to` of `not_from` hâldt it wachtsjen op by elke feroaring.\n\nMeastal binne it oanhalingstekens om it sjabloan hinne, ûntbrekkende akkoladen, of `on` dêr't in betingst `true` nedich hat. Mear ynformaasje neamt alle oarsaken.\n\n[Bewurkje it script]({edit}) en soargje dat elk sjabloan `true` jout as it wier wêze moat. In steattrigger of steatbetingst rekkenet noait in sjabloan út yn syn `to`, `from`, `not_to`, `not_from` of `state`: brûk dêr ynstee in sjabloantrigger of sjabloanbetingst.\n\nSpook Dyn maat.",
             "title": "{script} hat sjabloanen dy't noait wier wêze kinne"
         },
         "script_unknown_config_entry_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) hat aksjes dy't de yntegraasjes dy't dêrfoar keazen binne net brûke kinne.\n\n{config_entries}\n\nIk fûn in kar dy't der net mear is of by in oare yntegraasje heart. In stap dy't dy brûkt, kin net rinne.\n\n[Bewurkje it script]({edit}) en kies de yntegraasje opnij yn elke aksje dêr't it om giet.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) hat aksjes dy't de yntegraasjes dy't dêrfoar keazen binne net brûke kinne.\n\n{config_entries}\n\nIk fûn in kar dy't der net mear is of by in oare yntegraasje heart. In stap dy't dy brûkt, kin net rinne.\n\n[Bewurkje it script]({edit}) en kies de yntegraasje opnij yn elke aksje dêr't it om giet.\n\nSpook Dyn maat.",
             "title": "{script} hat aksjes dêr'tst opnij in yntegraasje foar kieze moatst"
         },
         "script_unknown_icons": {
             "title": "{script} brûkt piktogrammen dy't ik net fine koe",
-            "description": "[{script}]({edit}) (`{entity_id}`) brûkt piktogrammen dy't ik net fine koe.\n\n{icons}\n\nOp it plak fan dizze piktogrammen sjochst neat.\n\n[Bewurkje it script]({edit}) en kies ferfangers út de piktogramkiezer.\n\nSpook 👻 Dyn maat."
+            "description": "[{script}]({edit}) (`{entity_id}`) brûkt piktogrammen dy't ik net fine koe.\n\n{icons}\n\nOp it plak fan dizze piktogrammen sjochst neat.\n\n[Bewurkje it script]({edit}) en kies ferfangers út de piktogramkiezer.\n\nSpook Dyn maat."
         },
         "script_unknown_user_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) neamt noch brûkersakkounts dy't der net mear binne.\n\n{users}\n\nIn kontrôle op ien fan dizze brûkers kin mei nimmen mear oerienkomme.\n\n[Bewurkje it script]({edit}) en kies de hjoeddeiske brûkers, of smyt de kontrôle fuort.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) neamt noch brûkersakkounts dy't der net mear binne.\n\n{users}\n\nIn kontrôle op ien fan dizze brûkers kin mei nimmen mear oerienkomme.\n\n[Bewurkje it script]({edit}) en kies de hjoeddeiske brûkers, of smyt de kontrôle fuort.\n\nSpook Dyn maat.",
             "title": "{script} neamt brûkersakkounts dy't der net mear binne"
         },
         "template_unknown_attribute_references_yaml": {
-            "description": "{name} (`{entity_id}`) lêst attributen dy't ik net fine koe.\n\n{attributes}\n\nIt sjabloan krijt gjin wearde as it ien fan dizze attributen lêst.\n\nBrûk yn de seksje `template:` fan dyn YAML-konfiguraasje attributen dy't de entiteiten leverje. Laad dêrnei dyn sjabloanentiteiten opnij.\n\nSpook 👻 Dyn maat.",
+            "description": "{name} (`{entity_id}`) lêst attributen dy't ik net fine koe.\n\n{attributes}\n\nIt sjabloan krijt gjin wearde as it ien fan dizze attributen lêst.\n\nBrûk yn de seksje `template:` fan dyn YAML-konfiguraasje attributen dy't de entiteiten leverje. Laad dêrnei dyn sjabloanentiteiten opnij.\n\nSpook Dyn maat.",
             "title": "{name} lêst attributen dy't ik net fine koe"
         },
         "template_unknown_entity_references_yaml": {
-            "description": "{name} (`{entity_id}`) brûkt noch entiteitsnammen dy't ik yn dyn hûs net fine koe.\n\n{entities}\n\nIt sjabloan kin gjin hjoeddeiske wearde fan dizze entiteiten lêze.\n\nBrûk yn de seksje `template:` fan dyn YAML-konfiguraasje de hjoeddeiske entiteits-ID's, of smyt de âlde fuort. Laad dêrnei dyn sjabloanentiteiten opnij.\n\nSpook 👻 Dyn maat.",
+            "description": "{name} (`{entity_id}`) brûkt noch entiteitsnammen dy't ik yn dyn hûs net fine koe.\n\n{entities}\n\nIt sjabloan kin gjin hjoeddeiske wearde fan dizze entiteiten lêze.\n\nBrûk yn de seksje `template:` fan dyn YAML-konfiguraasje de hjoeddeiske entiteits-ID's, of smyt de âlde fuort. Laad dêrnei dyn sjabloanentiteiten opnij.\n\nSpook Dyn maat.",
             "title": "{name} brûkt dingen dy't der net mear binne"
         },
         "template_unknown_service_references_yaml": {
-            "description": "{name} (`{entity_id}`) ropt aksjes oan dy't ik yn Home Assistant net fine koe.\n\n{services}\n\nIt sjabloan kin dizze aksjes net útfiere.\n\nKies yn de seksje `template:` fan dyn YAML-konfiguraasje ferfangende aksjes, of set de yntegraasje dy't se levere werom. Laad dêrnei dyn sjabloanentiteiten opnij.\n\nSpook 👻 Dyn maat.",
+            "description": "{name} (`{entity_id}`) ropt aksjes oan dy't ik yn Home Assistant net fine koe.\n\n{services}\n\nIt sjabloan kin dizze aksjes net útfiere.\n\nKies yn de seksje `template:` fan dyn YAML-konfiguraasje ferfangende aksjes, of set de yntegraasje dy't se levere werom. Laad dêrnei dyn sjabloanentiteiten opnij.\n\nSpook Dyn maat.",
             "title": "{name} ropt aksjes oan dy't der net mear binne"
         },
         "unknown_icons": {
-            "description": "Dyn ynstellingen brûke piktogrammen dy't ik net fine koe yn de Material Design Icons dy't by Home Assistant sitte (ferzje {version}).\n\n{icons}\n\nOp it plak fan elk piktogram ferskynt in leech plak.\n\nKies in ferfanger dêr't it piktogram ynsteld is. Foar in entiteit, helper, sône, romte, ferdjipping of label iepenest de ynstellingen dêrfan. Foar in kategory iepenest de list dêr'tst him brûkst. Foar in oanpassing yn YAML bewurkest `customize:`.\n\nSpook 👻 Dyn maat.",
+            "description": "Dyn ynstellingen brûke piktogrammen dy't ik net fine koe yn de Material Design Icons dy't by Home Assistant sitte (ferzje {version}).\n\n{icons}\n\nOp it plak fan elk piktogram ferskynt in leech plak.\n\nKies in ferfanger dêr't it piktogram ynsteld is. Foar in entiteit, helper, sône, romte, ferdjipping of label iepenest de ynstellingen dêrfan. Foar in kategory iepenest de list dêr'tst him brûkst. Foar in oanpassing yn YAML bewurkest `customize:`.\n\nSpook Dyn maat.",
             "title": "Dyn ynstellingen brûke piktogrammen dy't net ferskine"
         },
         "script_unknown_attribute_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) lêst attributen dy't ik net fine koe.\n\n{attributes}\n\nIn kontrôle op ien fan dizze attributen kin in feroaring misse. In sjabloan dat it lêst, krijt gjin wearde.\n\n[Bewurkje it script]({edit}) en brûk in attribút dat de entiteit leveret.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) lêst attributen dy't ik net fine koe.\n\n{attributes}\n\nIn kontrôle op ien fan dizze attributen kin in feroaring misse. In sjabloan dat it lêst, krijt gjin wearde.\n\n[Bewurkje it script]({edit}) en brûk in attribút dat de entiteit leveret.\n\nSpook Dyn maat.",
             "title": "{script} lêst attributen dy't ik net fine koe"
         },
         "script_unknown_state_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) kontrolearret op steaten dy't ik noch noait sjoen haw.\n\n{states}\n\nIn trigger dy't op ien fan dizze steaten wachtet, giet miskien noait ôf. In betingst dy't derop kontrolearret, is miskien noait wier.\n\n[Bewurkje it script]({edit}) en ferlykje de stavering mei de echte steat fan de entiteit. `On` en `on` binne net itselde.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) kontrolearret op steaten dy't ik noch noait sjoen haw.\n\n{states}\n\nIn trigger dy't op ien fan dizze steaten wachtet, giet miskien noait ôf. In betingst dy't derop kontrolearret, is miskien noait wier.\n\n[Bewurkje it script]({edit}) en ferlykje de stavering mei de echte steat fan de entiteit. `On` en `on` binne net itselde.\n\nSpook Dyn maat.",
             "title": "{script} kontrolearret op steaten dy't ik noch noait sjoen haw"
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt sjabloanfunksjes op in plak dêr't sjabloanen se net brûke kinne.\n\n{limited_functions}\n\nIn pear sjabloanen wurde útrekkene dêr't neat yn dyn hûs opsocht wurde kin: de `trigger_variables`, parten fan in trigger lykas de `at` fan in tiidtrigger, in `enabled` mei in sjabloan, en de triggers fan in `wait_for_trigger`. Dêr mislearje dizze alle kearen. Yn `trigger_variables` rint de automatisearring noait. Yn in trigger giet dy trigger noait ôf.\n\n[Bewurkje de automatisearring]({edit}). Brûk foar de `trigger_variables` en de triggers in fêste wearde, of trigger ynstee op wat der feroaret. Set foar de `enabled` fan in betingst in sjabloanbetingst derneist. Rekkenje foar in `wait_for_trigger` de wearde út yn in `variables`-stap derfoar.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt sjabloanfunksjes op in plak dêr't sjabloanen se net brûke kinne.\n\n{limited_functions}\n\nIn pear sjabloanen wurde útrekkene dêr't neat yn dyn hûs opsocht wurde kin: de `trigger_variables`, parten fan in trigger lykas de `at` fan in tiidtrigger, in `enabled` mei in sjabloan, en de triggers fan in `wait_for_trigger`. Dêr mislearje dizze alle kearen. Yn `trigger_variables` rint de automatisearring noait. Yn in trigger giet dy trigger noait ôf.\n\n[Bewurkje de automatisearring]({edit}). Brûk foar de `trigger_variables` en de triggers in fêste wearde, of trigger ynstee op wat der feroaret. Set foar de `enabled` fan in betingst in sjabloanbetingst derneist. Rekkenje foar in `wait_for_trigger` de wearde út yn in `variables`-stap derfoar.\n\nSpook Dyn maat.",
             "title": "{automation} brûkt sjabloanfunksjes dêr't se net wurkje kinne"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) hat barrentriggers dy't wachtsje op in apparaat dat Home Assistant opdield hat yn ien apparaat per yntegraasje.\n\n{split_device_event_triggers}\n\nSûnt Home Assistant 2026.8 hat elk part in eigen ID, en de barrens komme mei de nije ID. Dizze triggers geane noait ôf.\n\n[Bewurkje de automatisearring]({edit}) en ferfang yn de barrensgegevens fan elke trigger de âlde `device_id` troch de nije dy't hjirboppe stiet. Doch itselde foar elke `wait_for_trigger` yn de aksjes.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) hat barrentriggers dy't wachtsje op in apparaat dat Home Assistant opdield hat yn ien apparaat per yntegraasje.\n\n{split_device_event_triggers}\n\nSûnt Home Assistant 2026.8 hat elk part in eigen ID, en de barrens komme mei de nije ID. Dizze triggers geane noait ôf.\n\n[Bewurkje de automatisearring]({edit}) en ferfang yn de barrensgegevens fan elke trigger de âlde `device_id` troch de nije dy't hjirboppe stiet. Doch itselde foar elke `wait_for_trigger` yn de aksjes.\n\nSpook Dyn maat.",
             "title": "{automation} wachtet op barrens fan apparaten dy't opdield binne"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt apparaten dy't Home Assistant opdield hat yn ien apparaat per yntegraasje.\n\n{split_devices}\n\nSûnt Home Assistant 2026.8 is in apparaat dat by mear as ien yntegraasje hearde ien apparaat per yntegraasje, elk mei in eigen ID. Foarearst berikt de âlde ID de nije apparaten noch, dus dit bliuwt wurkjen oant Home Assistant 2027.8.\n\n[Bewurkje de automatisearring]({edit}) en kies it apparaat opnij: de bewurker biedt it apparaat oan dat syn plak ynnommen hat.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) brûkt apparaten dy't Home Assistant opdield hat yn ien apparaat per yntegraasje.\n\n{split_devices}\n\nSûnt Home Assistant 2026.8 is in apparaat dat by mear as ien yntegraasje hearde ien apparaat per yntegraasje, elk mei in eigen ID. Foarearst berikt de âlde ID de nije apparaten noch, dus dit bliuwt wurkjen oant Home Assistant 2027.8.\n\n[Bewurkje de automatisearring]({edit}) en kies it apparaat opnij: de bewurker biedt it apparaat oan dat syn plak ynnommen hat.\n\nSpook Dyn maat.",
             "title": "{automation} brûkt apparaten dy't opdield binne"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) hat sjabloanen dy't in steat ferlykje mei in getal, of mei `true` of `false`.\n\n{states_compared}\n\nIn steat is altyd tekst, ek as er op in getal liket. Dus der komt altyd itselde út de kontrôle, en de trigger, betingst of stap dêr't er yn sit, docht noait wat der liket te stean.\n\n[Bewurkje de automatisearring]({edit}) en ferlykje mei tekst, lykas `is_state('switch.kitchen', 'on')`, of meitsje earst in getal fan de steat: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) hat sjabloanen dy't in steat ferlykje mei in getal, of mei `true` of `false`.\n\n{states_compared}\n\nIn steat is altyd tekst, ek as er op in getal liket. Dus der komt altyd itselde út de kontrôle, en de trigger, betingst of stap dêr't er yn sit, docht noait wat der liket te stean.\n\n[Bewurkje de automatisearring]({edit}) en ferlykje mei tekst, lykas `is_state('switch.kitchen', 'on')`, of meitsje earst in getal fan de steat: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Dyn maat.",
             "title": "{automation} ferliket steaten mei getallen"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) hat sjabloanen dy't mei in steat rekkenje sa't er is.\n\n{states_as_numbers}\n\nIn steat is altyd tekst, ek as er op in getal liket. It sjabloan rint derop fêst, dus de trigger, betingst of stap dêr't it yn sit, mislearret alle kearen.\n\n[Bewurkje de automatisearring]({edit}) en meitsje earst in getal fan de steat, mei in standertwearde foar as it gjin getal is: `states('sensor.temperature') | float(0) > 20`, of `| int(0)` foar hiele getallen.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) hat sjabloanen dy't mei in steat rekkenje sa't er is.\n\n{states_as_numbers}\n\nIn steat is altyd tekst, ek as er op in getal liket. It sjabloan rint derop fêst, dus de trigger, betingst of stap dêr't it yn sit, mislearret alle kearen.\n\n[Bewurkje de automatisearring]({edit}) en meitsje earst in getal fan de steat, mei in standertwearde foar as it gjin getal is: `states('sensor.temperature') | float(0) > 20`, of `| int(0)` foar hiele getallen.\n\nSpook Dyn maat.",
             "title": "{automation} brûkt steaten as getallen"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) hat sjabloanen dy't funksjes oanroppe dy't Home Assistant net hat.\n\n{functions}\n\nIn sjabloan hâldt op as it by ien fan dizze komt, dus de trigger, betingst of stap dêr't it yn sit, mislearret alle kearen.\n\nMeastal is it in typflater, lykas `state()` dêr't `states()` bedoeld wie, of in funksje fan in yntegraasje dy't net mear ynstallearre is.\n\n[Bewurkje de automatisearring]({edit}) en brûk in funksje dy't Home Assistant hat, of ynstallearje de yntegraasje dy't him tafoeget opnij.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) hat sjabloanen dy't funksjes oanroppe dy't Home Assistant net hat.\n\n{functions}\n\nIn sjabloan hâldt op as it by ien fan dizze komt, dus de trigger, betingst of stap dêr't it yn sit, mislearret alle kearen.\n\nMeastal is it in typflater, lykas `state()` dêr't `states()` bedoeld wie, of in funksje fan in yntegraasje dy't net mear ynstallearre is.\n\n[Bewurkje de automatisearring]({edit}) en brûk in funksje dy't Home Assistant hat, of ynstallearje de yntegraasje dy't him tafoeget opnij.\n\nSpook Dyn maat.",
             "title": "{automation} ropt sjabloanfunksjes oan dy't Home Assistant net hat"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) hat sjabloanen dy't nammen lêze dêr't neat in wearde oan jout.\n\n{variables}\n\nSa'n namme komt der leech út, dus in ferliking dêrmei einiget alle kearen itselde. Wurdt der ien nivo djipper lêzen, lykas `sensor.temperature`, dan hâldt it sjabloan op.\n\nMeastal is it tekst sûnder oanhalingstekens, lykas `off` dêr't `'off'` bedoeld wie, of in fariabele dy't de automatisearring noait ynstelt.\n\n[Bewurkje de automatisearring]({edit}) en set oanhalingstekens om de tekst hinne, of jou de fariabele in wearde ûnder `variables`.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) hat sjabloanen dy't nammen lêze dêr't neat in wearde oan jout.\n\n{variables}\n\nSa'n namme komt der leech út, dus in ferliking dêrmei einiget alle kearen itselde. Wurdt der ien nivo djipper lêzen, lykas `sensor.temperature`, dan hâldt it sjabloan op.\n\nMeastal is it tekst sûnder oanhalingstekens, lykas `off` dêr't `'off'` bedoeld wie, of in fariabele dy't de automatisearring noait ynstelt.\n\n[Bewurkje de automatisearring]({edit}) en set oanhalingstekens om de tekst hinne, of jou de fariabele in wearde ûnder `variables`.\n\nSpook Dyn maat.",
             "title": "{automation} lêst sjabloanfariabelen dy't noait in wearde krije"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) jout entiteiten oan aksjes dy't allinnich op in oar soarte entiteit wurkje.\n\n{targets}\n\nIn aksje lykas `input_number.set_value` wurket allinnich op `input_number`-entiteiten. Krijt er in `number`-entiteit, dan docht er neat, en de automatisearring giet troch as hie it wurke.\n\n[Bewurkje de automatisearring]({edit}) en brûk de aksje fan it eigen soarte fan de entiteit, lykas `number.set_value` foar in `number`-entiteit, of kies de entiteit dêr't de aksje foar bedoeld wie.\n\nSpook 👻 Dyn maat.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) jout entiteiten oan aksjes dy't allinnich op in oar soarte entiteit wurkje.\n\n{targets}\n\nIn aksje lykas `input_number.set_value` wurket allinnich op `input_number`-entiteiten. Krijt er in `number`-entiteit, dan docht er neat, en de automatisearring giet troch as hie it wurke.\n\n[Bewurkje de automatisearring]({edit}) en brûk de aksje fan it eigen soarte fan de entiteit, lykas `number.set_value` foar in `number`-entiteit, of kies de entiteit dêr't de aksje foar bedoeld wie.\n\nSpook Dyn maat.",
             "title": "{automation} jout aksjes it ferkearde soarte entiteit"
         },
         "energy_unknown_solar_forecasts": {
@@ -2396,7 +2396,7 @@
                 "step": {
                     "init": {
                         "title": "Dyn enerzjydashboerd brûkt sinneferwachtingen dy't der net mear binne",
-                        "description": "Dyn sinnepanielen helje harren ferwachting by yntegraasjes wei dy't der net mear binne.\n\n{config_entries}\n\nIt enerzjydashboerd lit der gjin ferwachting foar sjen. De enerzjy-ynstellingen neame allinnich ferwachtingen dy't besteane, dus dêr is neat út te finkjen.\n\nDe yntegraasje wer tafoege? Kies him yn de [Enerzjy-ynstellingen](/config/energy) by dyn sinnepanielen. Of ik helje de âlde foar dy derút. Dyn sinnepanielen en harren skiednis bliuwe.\n\nSpook 👻 Dyn maat.",
+                        "description": "Dyn sinnepanielen helje harren ferwachting by yntegraasjes wei dy't der net mear binne.\n\n{config_entries}\n\nIt enerzjydashboerd lit der gjin ferwachting foar sjen. De enerzjy-ynstellingen neame allinnich ferwachtingen dy't besteane, dus dêr is neat út te finkjen.\n\nDe yntegraasje wer tafoege? Kies him yn de [Enerzjy-ynstellingen](/config/energy) by dyn sinnepanielen. Of ik helje de âlde foar dy derút. Dyn sinnepanielen en harren skiednis bliuwe.\n\nSpook Dyn maat.",
                         "menu_options": {
                             "remove": "Helje se út de enerzjykonfiguraasje",
                             "manage": "Ik doch it sels",
@@ -2413,47 +2413,47 @@
         },
         "lovelace_public_www_files": {
             "title": "Elkenien kin de bestannen yn {folder} downloade",
-            "description": "Yn de map `{folder}` steane bestannen dy't gjin dashboerdkoade binne, en ik fûn der gjin keppeling nei. Bestannen: {count}\n\n{files}\n\nHome Assistant biedt de map `www` oan op `/local/`, sûnder oanmelding. Elkenien dy't by dyn Home Assistant komme kin, en in bestânsnamme wit of riedt, kin dat bestân downloade. Meastal bewarret in yntegraasje hjir bestannen foar in dashboerd, lykas kamerabylden.\n\nSykje út hokker yntegraasje hjir skriuwt, en oft dy syn bestannen earne oars bewarje kin. Wurde se brûkt op in plak dêr't ik net sjoen haw, of meie se iepenbier wêze? Negearje dizze reparaasje, dan lit ik dizze map mei rêst. Mear ynformaasje fertelt wêr't ik sjoen haw.\n\nSpook 👻 Dyn maat."
+            "description": "Yn de map `{folder}` steane bestannen dy't gjin dashboerdkoade binne, en ik fûn der gjin keppeling nei. Bestannen: {count}\n\n{files}\n\nHome Assistant biedt de map `www` oan op `/local/`, sûnder oanmelding. Elkenien dy't by dyn Home Assistant komme kin, en in bestânsnamme wit of riedt, kin dat bestân downloade. Meastal bewarret in yntegraasje hjir bestannen foar in dashboerd, lykas kamerabylden.\n\nSykje út hokker yntegraasje hjir skriuwt, en oft dy syn bestannen earne oars bewarje kin. Wurde se brûkt op in plak dêr't ik net sjoen haw, of meie se iepenbier wêze? Negearje dizze reparaasje, dan lit ik dizze map mei rêst. Mear ynformaasje fertelt wêr't ik sjoen haw.\n\nSpook Dyn maat."
         },
         "lovelace_unknown_device_references": {
-            "description": "It dashboerd [{dashboard}]({edit}) brûkt apparaten dy't ik yn dyn hûs net fine koe.\n\n{devices}\n\nIn aksje op dizze docht neat, en in kaart lit der neat fan sjen.\n\n[Bewurkje it dashboerd]({edit}) en kies it apparaat dat harren plak ynnommen hat, of helje se derút.\n\nSpook 👻 Dyn maat.",
+            "description": "It dashboerd [{dashboard}]({edit}) brûkt apparaten dy't ik yn dyn hûs net fine koe.\n\n{devices}\n\nIn aksje op dizze docht neat, en in kaart lit der neat fan sjen.\n\n[Bewurkje it dashboerd]({edit}) en kies it apparaat dat harren plak ynnommen hat, of helje se derút.\n\nSpook Dyn maat.",
             "title": "{dashboard} brûkt apparaten dy't der net mear binne"
         },
         "lovelace_unknown_floor_references": {
-            "description": "It dashboerd [{dashboard}]({edit}) brûkt ferdjippingen dy't ik yn dyn hûs net fine koe.\n\n{floors}\n\nIn aksje op dizze docht neat, en in kaart lit der neat fan sjen.\n\n[Bewurkje it dashboerd]({edit}) en kies de ferdjippingen dy'tst bedoelst, of helje se derút.\n\nSpook 👻 Dyn maat.",
+            "description": "It dashboerd [{dashboard}]({edit}) brûkt ferdjippingen dy't ik yn dyn hûs net fine koe.\n\n{floors}\n\nIn aksje op dizze docht neat, en in kaart lit der neat fan sjen.\n\n[Bewurkje it dashboerd]({edit}) en kies de ferdjippingen dy'tst bedoelst, of helje se derút.\n\nSpook Dyn maat.",
             "title": "{dashboard} brûkt ferdjippingen dy't der net mear binne"
         },
         "lovelace_unknown_label_references": {
-            "description": "It dashboerd [{dashboard}]({edit}) brûkt labels dy't ik yn dyn hûs net fine koe.\n\n{labels}\n\nIn aksje op dizze docht neat, en in kaart lit der neat fan sjen.\n\n[Bewurkje it dashboerd]({edit}) en kies de labels dy'tst bedoelst, of helje se derút.\n\nSpook 👻 Dyn maat.",
+            "description": "It dashboerd [{dashboard}]({edit}) brûkt labels dy't ik yn dyn hûs net fine koe.\n\n{labels}\n\nIn aksje op dizze docht neat, en in kaart lit der neat fan sjen.\n\n[Bewurkje it dashboerd]({edit}) en kies de labels dy'tst bedoelst, of helje se derút.\n\nSpook Dyn maat.",
             "title": "{dashboard} brûkt labels dy't der net mear binne"
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) brûkt sjabloanfunksjes op in plak dêr't sjabloanen se net brûke kinne.\n\n{limited_functions}\n\nIn `enabled` mei in sjabloan by in betingst, en de triggers fan in `wait_for_trigger`, wurde útrekkene foardat der yn dyn hûs wat opsocht wurde kin. Dêr mislearje dizze alle kearen: de stap fan de betingst mislearret, of de trigger wurdt noait ynsteld.\n\n[Bewurkje it script]({edit}). Set foar de `enabled` fan in betingst ynstee in sjabloanbetingst derneist. Rekkenje foar in `wait_for_trigger` de wearde út yn in `variables`-stap derfoar.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) brûkt sjabloanfunksjes op in plak dêr't sjabloanen se net brûke kinne.\n\n{limited_functions}\n\nIn `enabled` mei in sjabloan by in betingst, en de triggers fan in `wait_for_trigger`, wurde útrekkene foardat der yn dyn hûs wat opsocht wurde kin. Dêr mislearje dizze alle kearen: de stap fan de betingst mislearret, of de trigger wurdt noait ynsteld.\n\n[Bewurkje it script]({edit}). Set foar de `enabled` fan in betingst ynstee in sjabloanbetingst derneist. Rekkenje foar in `wait_for_trigger` de wearde út yn in `variables`-stap derfoar.\n\nSpook Dyn maat.",
             "title": "{script} brûkt sjabloanfunksjes dêr't se net wurkje kinne"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) brûkt apparaten dy't Home Assistant opdield hat yn ien apparaat per yntegraasje.\n\n{split_devices}\n\nSûnt Home Assistant 2026.8 is in apparaat dat by mear as ien yntegraasje hearde ien apparaat per yntegraasje, elk mei in eigen ID. Foarearst berikt de âlde ID de nije apparaten noch, dus dit bliuwt wurkjen oant Home Assistant 2027.8.\n\n[Bewurkje it script]({edit}) en kies it apparaat opnij: de bewurker biedt it apparaat oan dat syn plak ynnommen hat.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) brûkt apparaten dy't Home Assistant opdield hat yn ien apparaat per yntegraasje.\n\n{split_devices}\n\nSûnt Home Assistant 2026.8 is in apparaat dat by mear as ien yntegraasje hearde ien apparaat per yntegraasje, elk mei in eigen ID. Foarearst berikt de âlde ID de nije apparaten noch, dus dit bliuwt wurkjen oant Home Assistant 2027.8.\n\n[Bewurkje it script]({edit}) en kies it apparaat opnij: de bewurker biedt it apparaat oan dat syn plak ynnommen hat.\n\nSpook Dyn maat.",
             "title": "{script} brûkt apparaten dy't opdield binne"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) hat sjabloanen dy't in steat ferlykje mei in getal, of mei `true` of `false`.\n\n{states_compared}\n\nIn steat is altyd tekst, ek as er op in getal liket. Dus der komt altyd itselde út de kontrôle, en de stap dêr't er yn sit, docht noait wat der liket te stean.\n\n[Bewurkje it script]({edit}) en ferlykje mei tekst, lykas `is_state('switch.kitchen', 'on')`, of meitsje earst in getal fan de steat: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) hat sjabloanen dy't in steat ferlykje mei in getal, of mei `true` of `false`.\n\n{states_compared}\n\nIn steat is altyd tekst, ek as er op in getal liket. Dus der komt altyd itselde út de kontrôle, en de stap dêr't er yn sit, docht noait wat der liket te stean.\n\n[Bewurkje it script]({edit}) en ferlykje mei tekst, lykas `is_state('switch.kitchen', 'on')`, of meitsje earst in getal fan de steat: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Dyn maat.",
             "title": "{script} ferliket steaten mei getallen"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) hat sjabloanen dy't mei in steat rekkenje sa't er is.\n\n{states_as_numbers}\n\nIn steat is altyd tekst, ek as er op in getal liket. It sjabloan rint derop fêst, dus de stap dêr't it yn sit, mislearret alle kearen.\n\n[Bewurkje it script]({edit}) en meitsje earst in getal fan de steat, mei in standertwearde foar as it gjin getal is: `states('sensor.temperature') | float(0) > 20`, of `| int(0)` foar hiele getallen.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) hat sjabloanen dy't mei in steat rekkenje sa't er is.\n\n{states_as_numbers}\n\nIn steat is altyd tekst, ek as er op in getal liket. It sjabloan rint derop fêst, dus de stap dêr't it yn sit, mislearret alle kearen.\n\n[Bewurkje it script]({edit}) en meitsje earst in getal fan de steat, mei in standertwearde foar as it gjin getal is: `states('sensor.temperature') | float(0) > 20`, of `| int(0)` foar hiele getallen.\n\nSpook Dyn maat.",
             "title": "{script} brûkt steaten as getallen"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) hat sjabloanen dy't funksjes oanroppe dy't Home Assistant net hat.\n\n{functions}\n\nIn sjabloan hâldt op as it by ien fan dizze komt, dus de stap dêr't it yn sit, mislearret alle kearen.\n\nMeastal is it in typflater, lykas `state()` dêr't `states()` bedoeld wie, of in funksje fan in yntegraasje dy't net mear ynstallearre is.\n\n[Bewurkje it script]({edit}) en brûk in funksje dy't Home Assistant hat, of ynstallearje de yntegraasje dy't him tafoeget opnij.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) hat sjabloanen dy't funksjes oanroppe dy't Home Assistant net hat.\n\n{functions}\n\nIn sjabloan hâldt op as it by ien fan dizze komt, dus de stap dêr't it yn sit, mislearret alle kearen.\n\nMeastal is it in typflater, lykas `state()` dêr't `states()` bedoeld wie, of in funksje fan in yntegraasje dy't net mear ynstallearre is.\n\n[Bewurkje it script]({edit}) en brûk in funksje dy't Home Assistant hat, of ynstallearje de yntegraasje dy't him tafoeget opnij.\n\nSpook Dyn maat.",
             "title": "{script} ropt sjabloanfunksjes oan dy't Home Assistant net hat"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) jout entiteiten oan aksjes dy't allinnich op in oar soarte entiteit wurkje.\n\n{targets}\n\nIn aksje lykas `input_number.set_value` wurket allinnich op `input_number`-entiteiten. Krijt er in `number`-entiteit, dan docht er neat, en it script giet troch as hie it wurke.\n\n[Bewurkje it script]({edit}) en brûk de aksje fan it eigen soarte fan de entiteit, lykas `number.set_value` foar in `number`-entiteit, of kies de entiteit dêr't de aksje foar bedoeld wie.\n\nSpook 👻 Dyn maat.",
+            "description": "[{script}]({edit}) (`{entity_id}`) jout entiteiten oan aksjes dy't allinnich op in oar soarte entiteit wurkje.\n\n{targets}\n\nIn aksje lykas `input_number.set_value` wurket allinnich op `input_number`-entiteiten. Krijt er in `number`-entiteit, dan docht er neat, en it script giet troch as hie it wurke.\n\n[Bewurkje it script]({edit}) en brûk de aksje fan it eigen soarte fan de entiteit, lykas `number.set_value` foar in `number`-entiteit, of kies de entiteit dêr't de aksje foar bedoeld wie.\n\nSpook Dyn maat.",
             "title": "{script} jout aksjes it ferkearde soarte entiteit"
         },
         "spook_tools_not_selected": {
             "title": "{name} hat assistinten sûnder it ark fan Spook",
-            "description": "Yn {name} hawwe dizze de **Home Assistant**-API selektearre, en de **Spook**-API net.\n\n{assistants}\n\nMyn ark kaam earder mei de **Home Assistant**-API mei. It is no in eigen API, **Spook**, en in assistint krijt it pas as dy selektearre is.\n\n[Iepenje {name}]({edit}) en selektearje de **Spook**-API yn de ynstellingen fan elk, neist **Home Assistant**. Gjin ferlet fan myn ark dêr? Negearje dizze reparaasje.\n\nSpook 👻 Dyn maat."
+            "description": "Yn {name} hawwe dizze de **Home Assistant**-API selektearre, en de **Spook**-API net.\n\n{assistants}\n\nMyn ark kaam earder mei de **Home Assistant**-API mei. It is no in eigen API, **Spook**, en in assistint krijt it pas as dy selektearre is.\n\n[Iepenje {name}]({edit}) en selektearje de **Spook**-API yn de ynstellingen fan elk, neist **Home Assistant**. Gjin ferlet fan myn ark dêr? Negearje dizze reparaasje.\n\nSpook Dyn maat."
         },
         "spook_unusable_icon_files": {
             "title": "Ik kin it piktogrambestân {file} net brûke",
@@ -2461,7 +2461,7 @@
                 "step": {
                     "init": {
                         "title": "Ik kin it piktogrambestân {file} net brûke",
-                        "description": "Elk SVG-bestân yn de map `{folder}` fan dyn konfiguraasje is in piktogram, yn dit gefal `{icon}`. Ik kin it net brûke sa't it is.\n\n`{folder}/{file}`: {reason}.\n\nSalang't ik dat net kin, sjochst op it plak fan `{icon}` neat, wêr't it ek brûkt wurdt.\n\nIk kin it opromje yn myn paniel: foarmen en linen wurde folle paden, transformaasjes wurde tapast, kleuren geane derút, en it wurdt skale nei it raster. Do sjochst it resultaat foardat der wat bewarre wurdt. Of feroarje it bestân sels. Net as piktogram bedoeld? Helje it dan út de map wei.\n\nSpook 👻 Dyn maat.",
+                        "description": "Elk SVG-bestân yn de map `{folder}` fan dyn konfiguraasje is in piktogram, yn dit gefal `{icon}`. Ik kin it net brûke sa't it is.\n\n`{folder}/{file}`: {reason}.\n\nSalang't ik dat net kin, sjochst op it plak fan `{icon}` neat, wêr't it ek brûkt wurdt.\n\nIk kin it opromje yn myn paniel: foarmen en linen wurde folle paden, transformaasjes wurde tapast, kleuren geane derút, en it wurdt skale nei it raster. Do sjochst it resultaat foardat der wat bewarre wurdt. Of feroarje it bestân sels. Net as piktogram bedoeld? Helje it dan út de map wei.\n\nSpook Dyn maat.",
                         "menu_options": {
                             "clean_up": "Opromje yn it paniel fan Spook",
                             "manage": "Ik feroarje it bestân sels",
@@ -2478,64 +2478,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) hat sjabloanen yn syn aksjes dy't noait wier wêze kinne, wat der yn dyn hûs ek bart.\n\n{templates}\n\nSa't se skreaun binne, komt der noait `true` út. In betingst mei sa'n sjabloan stopt de aksje dêr fuortendaliks, en wachtsjen hâldt allinnich op by syn tiidslimyt. Yn in `not_to` of `not_from` hâldt it wachtsjen op by elke feroaring.\n\nMeastal binne it oanhalingstekens om it sjabloan hinne, ûntbrekkende akkoladen, of `on` dêr't in betingst `true` nedich hat. Mear ynformaasje neamt alle oarsaken.\n\n[Bewurkje de sjabloanhelper]({edit}) en soargje dat elk sjabloan `true` jout as it wier wêze moat. In steattrigger of steatbetingst rekkenet noait in sjabloan út yn syn `to`, `from`, `not_to`, `not_from` of `state`: brûk dêr ynstee in sjabloantrigger of sjabloanbetingst.\n\nSpook 👻 Dyn maat.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) hat sjabloanen yn syn aksjes dy't noait wier wêze kinne, wat der yn dyn hûs ek bart.\n\n{templates}\n\nSa't se skreaun binne, komt der noait `true` út. In betingst mei sa'n sjabloan stopt de aksje dêr fuortendaliks, en wachtsjen hâldt allinnich op by syn tiidslimyt. Yn in `not_to` of `not_from` hâldt it wachtsjen op by elke feroaring.\n\nMeastal binne it oanhalingstekens om it sjabloan hinne, ûntbrekkende akkoladen, of `on` dêr't in betingst `true` nedich hat. Mear ynformaasje neamt alle oarsaken.\n\n[Bewurkje de sjabloanhelper]({edit}) en soargje dat elk sjabloan `true` jout as it wier wêze moat. In steattrigger of steatbetingst rekkenet noait in sjabloan út yn syn `to`, `from`, `not_to`, `not_from` of `state`: brûk dêr ynstee in sjabloantrigger of sjabloanbetingst.\n\nSpook Dyn maat.",
             "title": "{helper} hat sjabloanen dy't noait wier wêze kinne"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) hat sjabloanen yn syn triggers, betingsten of aksjes dy't noait wier wêze kinne, wat der yn dyn hûs ek bart.\n\n{templates}\n\nSa't se skreaun binne, komt der noait `true` út. In trigger mei sa'n sjabloan giet noait ôf, dus de entiteit wurdt noait bywurke. In betingst is noait wier, en wachtsjen hâldt allinnich op by syn tiidslimyt. Yn in `not_to` of `not_from` geane se ôf by elke feroaring.\n\nMeastal binne it oanhalingstekens om it sjabloan hinne, ûntbrekkende akkoladen, of `on` dêr't in betingst `true` nedich hat. Mear ynformaasje neamt alle oarsaken.\n\nDizze sjabloanentiteit stiet yn dyn YAML-konfiguraasje. Soargje yn de seksje `template:` dat elk sjabloan `true` jout as it wier wêze moat, en laad dêrnei dyn sjabloanentiteiten opnij. In steattrigger of steatbetingst rekkenet noait in sjabloan út yn syn `to`, `from`, `not_to`, `not_from` of `state`: brûk dêr ynstee in sjabloantrigger of sjabloanbetingst.\n\nSpook 👻 Dyn maat.",
+            "description": "{name} (`{entity_id}`) hat sjabloanen yn syn triggers, betingsten of aksjes dy't noait wier wêze kinne, wat der yn dyn hûs ek bart.\n\n{templates}\n\nSa't se skreaun binne, komt der noait `true` út. In trigger mei sa'n sjabloan giet noait ôf, dus de entiteit wurdt noait bywurke. In betingst is noait wier, en wachtsjen hâldt allinnich op by syn tiidslimyt. Yn in `not_to` of `not_from` geane se ôf by elke feroaring.\n\nMeastal binne it oanhalingstekens om it sjabloan hinne, ûntbrekkende akkoladen, of `on` dêr't in betingst `true` nedich hat. Mear ynformaasje neamt alle oarsaken.\n\nDizze sjabloanentiteit stiet yn dyn YAML-konfiguraasje. Soargje yn de seksje `template:` dat elk sjabloan `true` jout as it wier wêze moat, en laad dêrnei dyn sjabloanentiteiten opnij. In steattrigger of steatbetingst rekkenet noait in sjabloan út yn syn `to`, `from`, `not_to`, `not_from` of `state`: brûk dêr ynstee in sjabloantrigger of sjabloanbetingst.\n\nSpook Dyn maat.",
             "title": "{name} hat sjabloanen dy't noait wier wêze kinne"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) brûkt romten dy't ik yn dyn hûs net fine koe.\n\n{areas}\n\nIn sjabloan dat ien opsiket, krijt neat, en in aksje dy't ien as doel hat, slacht dy oer.\n\n[Bewurkje de sjabloanhelper]({edit}) en kies de romten dy'tst bedoelst, of helje de âlde derút.\n\nSpook 👻 Dyn maat.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) brûkt romten dy't ik yn dyn hûs net fine koe.\n\n{areas}\n\nIn sjabloan dat ien opsiket, krijt neat, en in aksje dy't ien as doel hat, slacht dy oer.\n\n[Bewurkje de sjabloanhelper]({edit}) en kies de romten dy'tst bedoelst, of helje de âlde derút.\n\nSpook Dyn maat.",
             "title": "{helper} brûkt romten dy't der net mear binne"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) brûkt romten dy't ik yn dyn hûs net fine koe.\n\n{areas}\n\nIn sjabloan dat ien opsiket, krijt neat, en in aksje dy't ien as doel hat, slacht dy oer.\n\nDizze sjabloanentiteit stiet yn dyn YAML-konfiguraasje. Kies yn de seksje `template:` de romten dy'tst bedoelst of helje de âlde derút, en laad dêrnei dyn sjabloanentiteiten opnij.\n\nSpook 👻 Dyn maat.",
+            "description": "{name} (`{entity_id}`) brûkt romten dy't ik yn dyn hûs net fine koe.\n\n{areas}\n\nIn sjabloan dat ien opsiket, krijt neat, en in aksje dy't ien as doel hat, slacht dy oer.\n\nDizze sjabloanentiteit stiet yn dyn YAML-konfiguraasje. Kies yn de seksje `template:` de romten dy'tst bedoelst of helje de âlde derút, en laad dêrnei dyn sjabloanentiteiten opnij.\n\nSpook Dyn maat.",
             "title": "{name} brûkt romten dy't der net mear binne"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) brûkt apparaten dy't ik yn dyn hûs net fine koe.\n\n{devices}\n\nIn sjabloan dat ien opsiket, krijt neat, in aksje dy't ien as doel hat, slacht it oer, en in helper dy't oan ien keppele is, rekket dy keppeling kwyt.\n\nMeastentiids is in apparaat ferfongen. [Bewurkje de sjabloanhelper]({edit}) en kies it nije, of helje de âlde derút.\n\nSpook 👻 Dyn maat.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) brûkt apparaten dy't ik yn dyn hûs net fine koe.\n\n{devices}\n\nIn sjabloan dat ien opsiket, krijt neat, in aksje dy't ien as doel hat, slacht it oer, en in helper dy't oan ien keppele is, rekket dy keppeling kwyt.\n\nMeastentiids is in apparaat ferfongen. [Bewurkje de sjabloanhelper]({edit}) en kies it nije, of helje de âlde derút.\n\nSpook Dyn maat.",
             "title": "{helper} brûkt apparaten dy't der net mear binne"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) brûkt apparaten dy't ik yn dyn hûs net fine koe.\n\n{devices}\n\nIn sjabloan dat ien opsiket, krijt neat, en in aksje dy't ien as doel hat, slacht it oer. In apparaattrigger, -betingst of -aksje wurdt kontrolearre as dyn sjabloanentiteiten lade: nei de folgjende kear opnij laden of starten kin it wêze dat dizze entiteit, of by in trigger of betingst al dyn sjabloanentiteiten, net laadt.\n\nDizze sjabloanentiteit stiet yn dyn YAML-konfiguraasje. Kies yn de seksje `template:` it apparaat dat it plak ynnommen hat, of helje de âlde derút, en laad dêrnei dyn sjabloanentiteiten opnij.\n\nSpook 👻 Dyn maat.",
+            "description": "{name} (`{entity_id}`) brûkt apparaten dy't ik yn dyn hûs net fine koe.\n\n{devices}\n\nIn sjabloan dat ien opsiket, krijt neat, en in aksje dy't ien as doel hat, slacht it oer. In apparaattrigger, -betingst of -aksje wurdt kontrolearre as dyn sjabloanentiteiten lade: nei de folgjende kear opnij laden of starten kin it wêze dat dizze entiteit, of by in trigger of betingst al dyn sjabloanentiteiten, net laadt.\n\nDizze sjabloanentiteit stiet yn dyn YAML-konfiguraasje. Kies yn de seksje `template:` it apparaat dat it plak ynnommen hat, of helje de âlde derút, en laad dêrnei dyn sjabloanentiteiten opnij.\n\nSpook Dyn maat.",
             "title": "{name} brûkt apparaten dy't der net mear binne"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) brûkt ferdjippingen dy't ik yn dyn hûs net fine koe.\n\n{floors}\n\nIn sjabloan dat ien opsiket, krijt neat, en in aksje dy't ien as doel hat, slacht dy oer.\n\n[Bewurkje de sjabloanhelper]({edit}) en kies de ferdjippingen dy'tst bedoelst, of helje de âlde derút.\n\nSpook 👻 Dyn maat.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) brûkt ferdjippingen dy't ik yn dyn hûs net fine koe.\n\n{floors}\n\nIn sjabloan dat ien opsiket, krijt neat, en in aksje dy't ien as doel hat, slacht dy oer.\n\n[Bewurkje de sjabloanhelper]({edit}) en kies de ferdjippingen dy'tst bedoelst, of helje de âlde derút.\n\nSpook Dyn maat.",
             "title": "{helper} brûkt ferdjippingen dy't der net mear binne"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) brûkt ferdjippingen dy't ik yn dyn hûs net fine koe.\n\n{floors}\n\nIn sjabloan dat ien opsiket, krijt neat, en in aksje dy't ien as doel hat, slacht dy oer.\n\nDizze sjabloanentiteit stiet yn dyn YAML-konfiguraasje. Kies yn de seksje `template:` de ferdjippingen dy'tst bedoelst of helje de âlde derút, en laad dêrnei dyn sjabloanentiteiten opnij.\n\nSpook 👻 Dyn maat.",
+            "description": "{name} (`{entity_id}`) brûkt ferdjippingen dy't ik yn dyn hûs net fine koe.\n\n{floors}\n\nIn sjabloan dat ien opsiket, krijt neat, en in aksje dy't ien as doel hat, slacht dy oer.\n\nDizze sjabloanentiteit stiet yn dyn YAML-konfiguraasje. Kies yn de seksje `template:` de ferdjippingen dy'tst bedoelst of helje de âlde derút, en laad dêrnei dyn sjabloanentiteiten opnij.\n\nSpook Dyn maat.",
             "title": "{name} brûkt ferdjippingen dy't der net mear binne"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) brûkt labels dy't ik yn dyn hûs net fine koe.\n\n{labels}\n\nIn sjabloan dat ien opsiket, krijt neat, en in aksje dy't ien as doel hat, slacht dy oer.\n\n[Bewurkje de sjabloanhelper]({edit}) en kies de labels dy'tst bedoelst, of helje de âlde derút.\n\nSpook 👻 Dyn maat.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) brûkt labels dy't ik yn dyn hûs net fine koe.\n\n{labels}\n\nIn sjabloan dat ien opsiket, krijt neat, en in aksje dy't ien as doel hat, slacht dy oer.\n\n[Bewurkje de sjabloanhelper]({edit}) en kies de labels dy'tst bedoelst, of helje de âlde derút.\n\nSpook Dyn maat.",
             "title": "{helper} brûkt labels dy't der net mear binne"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) brûkt labels dy't ik yn dyn hûs net fine koe.\n\n{labels}\n\nIn sjabloan dat ien opsiket, krijt neat, en in aksje dy't ien as doel hat, slacht dy oer.\n\nDizze sjabloanentiteit stiet yn dyn YAML-konfiguraasje. Kies yn de seksje `template:` de labels dy'tst bedoelst of helje de âlde derút, en laad dêrnei dyn sjabloanentiteiten opnij.\n\nSpook 👻 Dyn maat.",
+            "description": "{name} (`{entity_id}`) brûkt labels dy't ik yn dyn hûs net fine koe.\n\n{labels}\n\nIn sjabloan dat ien opsiket, krijt neat, en in aksje dy't ien as doel hat, slacht dy oer.\n\nDizze sjabloanentiteit stiet yn dyn YAML-konfiguraasje. Kies yn de seksje `template:` de labels dy'tst bedoelst of helje de âlde derút, en laad dêrnei dyn sjabloanentiteiten opnij.\n\nSpook Dyn maat.",
             "title": "{name} brûkt labels dy't der net mear binne"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) kontrolearret op steaten dy't ik noch noait sjoen haw.\n\n{states}\n\nIn sjabloan dat in entiteit mei ien fan dizze ferliket, is noait wier, en in betingst yn syn aksjes dy't der ien siket, is dat ek noait.\n\n[Bewurkje de sjabloanhelper]({edit}) en ferlykje de stavering mei de echte steat fan de entiteit. `On` en `on` binne net itselde.\n\nSpook 👻 Dyn maat.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) kontrolearret op steaten dy't ik noch noait sjoen haw.\n\n{states}\n\nIn sjabloan dat in entiteit mei ien fan dizze ferliket, is noait wier, en in betingst yn syn aksjes dy't der ien siket, is dat ek noait.\n\n[Bewurkje de sjabloanhelper]({edit}) en ferlykje de stavering mei de echte steat fan de entiteit. `On` en `on` binne net itselde.\n\nSpook Dyn maat.",
             "title": "{helper} kontrolearret op steaten dy't ik noch noait sjoen haw"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) kontrolearret op steaten dy't ik noch noait sjoen haw.\n\n{states}\n\nIn sjabloan dat in entiteit mei ien fan dizze ferliket, is noait wier, in trigger dy't op ien wachtet, giet noait ôf, en in betingst dy't der ien siket, is noait wier.\n\nDizze sjabloanentiteit stiet yn dyn YAML-konfiguraasje. Ferlykje yn de seksje `template:` de stavering mei de echte steat fan de entiteit, en laad dêrnei dyn sjabloanentiteiten opnij. `On` en `on` binne net itselde.\n\nSpook 👻 Dyn maat.",
+            "description": "{name} (`{entity_id}`) kontrolearret op steaten dy't ik noch noait sjoen haw.\n\n{states}\n\nIn sjabloan dat in entiteit mei ien fan dizze ferliket, is noait wier, in trigger dy't op ien wachtet, giet noait ôf, en in betingst dy't der ien siket, is noait wier.\n\nDizze sjabloanentiteit stiet yn dyn YAML-konfiguraasje. Ferlykje yn de seksje `template:` de stavering mei de echte steat fan de entiteit, en laad dêrnei dyn sjabloanentiteiten opnij. `On` en `on` binne net itselde.\n\nSpook Dyn maat.",
             "title": "{name} kontrolearret op steaten dy't ik noch noait sjoen haw"
         },
         "unknown_integration_entities": {
             "title": "Entiteiten efterlitten troch {domain}",
-            "description": "Home Assistant kin de yntegraasje `{domain}` net fine, en hat der noch dizze entiteiten fan.\n\n{entities}\n\nNeat wurket se noch by. Meastal is de yntegraasje út `custom_components` fuortsmiten, is de ferzje blokkearre, of kin it manifest net lêzen wurde. Yn de lêste twa gefallen set Home Assistant by elke start in flater yn it log.\n\nBrûkst him noch? Ynstallearje him opnij, of in ferzje dy't net blokkearre is, en start Home Assistant opnij. Klear dermei? Smyt elke entiteit fuort op de [side Entiteiten](/config/entities): selektearje har, iepenje de ynstellingen, en selektearje **Fuortsmite**.\n\nSpook 👻 Dyn maat."
+            "description": "Home Assistant kin de yntegraasje `{domain}` net fine, en hat der noch dizze entiteiten fan.\n\n{entities}\n\nNeat wurket se noch by. Meastal is de yntegraasje út `custom_components` fuortsmiten, is de ferzje blokkearre, of kin it manifest net lêzen wurde. Yn de lêste twa gefallen set Home Assistant by elke start in flater yn it log.\n\nBrûkst him noch? Ynstallearje him opnij, of in ferzje dy't net blokkearre is, en start Home Assistant opnij. Klear dermei? Smyt elke entiteit fuort op de [side Entiteiten](/config/entities): selektearje har, iepenje de ynstellingen, en selektearje **Fuortsmite**.\n\nSpook Dyn maat."
         },
         "unknown_integration_option_references": {
             "title": "{title} brûkt yn syn opsjes entiteiten dy't fuort binne",
-            "description": "De opsjes fan {title} ({integration}) brûke entiteiten dy't fuort binne.\n\n{entities}\n\nIn yntegraasje heart neat oer in fuortsmiten of omneamde entiteit yn syn opsjes. Hy bliuwt wurkjen mei ien dy't der net is.\n\nIepenje de [yntegraasje {integration}](/config/integrations/integration/{domain}), selektearje **Konfigurearje** by {title}, en kies de entiteiten dy't er no brûke moat. Ik feroarje de opsjes fan in oare yntegraasje net.\n\nSpook 👻 Dyn maat."
+            "description": "De opsjes fan {title} ({integration}) brûke entiteiten dy't fuort binne.\n\n{entities}\n\nIn yntegraasje heart neat oer in fuortsmiten of omneamde entiteit yn syn opsjes. Hy bliuwt wurkjen mei ien dy't der net is.\n\nIepenje de [yntegraasje {integration}](/config/integrations/integration/{domain}), selektearje **Konfigurearje** by {title}, en kies de entiteiten dy't er no brûke moat. Ik feroarje de opsjes fan in oare yntegraasje net.\n\nSpook Dyn maat."
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper} brûkt boarne-entiteiten dy't ik net fine koe",
-            "description": "De helper {helper} (`{domain}`, `{entity_id}`) brûkt boarne-entiteiten dy't ik net fine koe.\n\n{sources}\n\nSûnder syn boarnen wurket dizze helper net. In boarne fan in yntegraasje dy't noch oan it opstarten is, sjocht der krekt sa út: dan giet dizze reparaasje fansels fuort.\n\nLit de helper yn dyn YAML-konfiguraasje nei de entiteit wize dy't it plak ynnommen hat, of smyt de helper fuort. Start dêrnei Home Assistant opnij, of laad de helper opnij as dat kin.\n\nSpook 👻 Dyn maat."
+            "description": "De helper {helper} (`{domain}`, `{entity_id}`) brûkt boarne-entiteiten dy't ik net fine koe.\n\n{sources}\n\nSûnder syn boarnen wurket dizze helper net. In boarne fan in yntegraasje dy't noch oan it opstarten is, sjocht der krekt sa út: dan giet dizze reparaasje fansels fuort.\n\nLit de helper yn dyn YAML-konfiguraasje nei de entiteit wize dy't it plak ynnommen hat, of smyt de helper fuort. Start dêrnei Home Assistant opnij, of laad de helper opnij as dat kin.\n\nSpook Dyn maat."
         },
         "unused_custom_integrations": {
             "title": "{integration} is ynstallearre, en neat brûkt him",
@@ -2543,7 +2543,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} is ynstallearre, en neat brûkt him",
-                        "description": "De oanpaste yntegraasje {integration} (`{domain}`) is ynstallearre sûnt {since}, of langer, en neat brûkt him. Hy is net tafoege op de side Yntegraasjes, stiet net yn dyn YAML-konfiguraasje, en gjin oare yntegraasje hat him nedich.\n\nDo hast him út de Marketplace ynstallearre. Net mear nedich? Selektearje **Fuortsmite fia de Marketplace**. Ik kontrolearje nochris dat neat him brûkt, en lit him dan troch de Marketplace deynstallearje, krekt as op [syn side yn de Marketplace](/marketplace/repository/{repository_id}).\n\nNoch fan plan om him te brûken? Hâld him, en ik lit him mei rêst.\n\nSpook 👻 Dyn maat.",
+                        "description": "De oanpaste yntegraasje {integration} (`{domain}`) is ynstallearre sûnt {since}, of langer, en neat brûkt him. Hy is net tafoege op de side Yntegraasjes, stiet net yn dyn YAML-konfiguraasje, en gjin oare yntegraasje hat him nedich.\n\nDo hast him út de Marketplace ynstallearre. Net mear nedich? Selektearje **Fuortsmite fia de Marketplace**. Ik kontrolearje nochris dat neat him brûkt, en lit him dan troch de Marketplace deynstallearje, krekt as op [syn side yn de Marketplace](/marketplace/repository/{repository_id}).\n\nNoch fan plan om him te brûken? Hâld him, en ik lit him mei rêst.\n\nSpook Dyn maat.",
                         "menu_options": {
                             "remove": "Fuortsmite fia de Marketplace",
                             "ignore": "Hâld him, hâld der oer op",
@@ -2560,7 +2560,7 @@
                     "ignored_entry": "{integration} hat noch in negearre item op de [side Yntegraasjes](/config/integrations/dashboard), en de Marketplace hâldt in yntegraasje dy't in item fan hokker soart ek hat. Smyt earst dat negearre item fuort, en besykje it dan nochris."
                 },
                 "create_entry": {
-                    "removed": "De Marketplace hat {integration} deynstallearre. As Home Assistant opnij starte moat om it ôf te meitsjen, freget de Marketplace dêrom ûnder Reparaasjes.\n\nSpook 👻 Dyn maat."
+                    "removed": "De Marketplace hat {integration} deynstallearre. As Home Assistant opnij starte moat om it ôf te meitsjen, freget de Marketplace dêrom ûnder Reparaasjes.\n\nSpook Dyn maat."
                 }
             }
         },
@@ -2570,7 +2570,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} is ynstallearre, en neat brûkt him",
-                        "description": "De oanpaste yntegraasje {integration} (`{domain}`) is ynstallearre sûnt {since}, of langer, en neat brûkt him. Hy is net tafoege op de side Yntegraasjes, stiet net yn dyn YAML-konfiguraasje, en gjin oare yntegraasje hat him nedich.\n\nHy stiet yn de map `{folder}` fan dyn konfiguraasje. Net mear nedich? Selektearje **Dizze map fuortsmite**. Ik kontrolearje nochris dat neat him brûkt, en smyt dan de map fuort. As Home Assistant opnij start is, is it klear.\n\nNoch fan plan om him te brûken? Hâld him, en ik lit him mei rêst.\n\nSpook 👻 Dyn maat.",
+                        "description": "De oanpaste yntegraasje {integration} (`{domain}`) is ynstallearre sûnt {since}, of langer, en neat brûkt him. Hy is net tafoege op de side Yntegraasjes, stiet net yn dyn YAML-konfiguraasje, en gjin oare yntegraasje hat him nedich.\n\nHy stiet yn de map `{folder}` fan dyn konfiguraasje. Net mear nedich? Selektearje **Dizze map fuortsmite**. Ik kontrolearje nochris dat neat him brûkt, en smyt dan de map fuort. As Home Assistant opnij start is, is it klear.\n\nNoch fan plan om him te brûken? Hâld him, en ik lit him mei rêst.\n\nSpook Dyn maat.",
                         "menu_options": {
                             "remove": "Dizze map fuortsmite",
                             "ignore": "Hâld him, hâld der oer op",
@@ -2588,7 +2588,7 @@
                     "failed": "Ik koe de map `{folder}` net fuortsmite. It log seit wêrom. Smyt him sels fuort, en start Home Assistant opnij."
                 },
                 "create_entry": {
-                    "removed": "Ik haw de map `{folder}` fuortsmiten. Start Home Assistant opnij om it ôf te meitsjen: oant dan stiet {integration} dêr noch as ynstallearre yn de list.\n\nSpook 👻 Dyn maat."
+                    "removed": "Ik haw de map `{folder}` fuortsmiten. Start Home Assistant opnij om it ôf te meitsjen: oant dan stiet {integration} dêr noch as ynstallearre yn de list.\n\nSpook Dyn maat."
                 }
             }
         },
@@ -2596,13 +2596,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Ik sjoch foar it earst om my hinne yn dyn hûs. Wat ik fyn, ferskynt hjir yn Reparaasjes, krekt ûnder dit briefke.\n\nIt wie der allegear al foardat ik kaam. Der is hjoed neat stikken gien, en neat dêrfan hat hast. Nim dyn tiid.\n\nNo iepen: {count}\n\nDe maklikste wei dertroch is [myn paniel](/spook/repairs): ien list, mei wat elk ding betsjut, en in manier om oer te slaan wat dy neat skele kin. Of gean se ien foar ien by del, gewoan hjir.\n\nSelektearje **Begrepen** om dit briefke op te bergjen. Nei in wike giet it fansels fuort.\n\nSpook 👻 Dyn maat.",
+                        "description": "Ik sjoch foar it earst om my hinne yn dyn hûs. Wat ik fyn, ferskynt hjir yn Reparaasjes, krekt ûnder dit briefke.\n\nIt wie der allegear al foardat ik kaam. Der is hjoed neat stikken gien, en neat dêrfan hat hast. Nim dyn tiid.\n\nNo iepen: {count}\n\nDe maklikste wei dertroch is [myn paniel](/spook/repairs): ien list, mei wat elk ding betsjut, en in manier om oer te slaan wat dy neat skele kin. Of gean se ien foar ien by del, gewoan hjir.\n\nSelektearje **Begrepen** om dit briefke op te bergjen. Nei in wike giet it fansels fuort.\n\nSpook Dyn maat.",
                         "submit": "Begrepen",
-                        "title": "Spook is by dy ynlutsen 👻"
+                        "title": "Spook is by dy ynlutsen"
                     }
                 },
                 "create_entry": {
-                    "default": "Briefke opburgen. Wat ik fyn, bliuwt gewoan hjir yn Reparaasjes stean, en yn [myn paniel](/spook/repairs).\n\nSpook 👻 Dyn maat."
+                    "default": "Briefke opburgen. Wat ik fyn, bliuwt gewoan hjir yn Reparaasjes stean, en yn [myn paniel](/spook/repairs).\n\nSpook Dyn maat."
                 }
             },
             "title": "Spook is by dy ynlutsen: begjin hjir"
@@ -8868,10 +8868,10 @@
                 "label": "Kies in kleur"
             },
             "format": {
-                "label": "👻 It sjabloan opmeitsje"
+                "label": "It sjabloan opmeitsje"
             },
             "problems": {
-                "label": "👻 {count} fûne problemen sjen litte"
+                "label": "{count} fûne problemen sjen litte"
             },
             "action_help": {
                 "required": "Ferplichte",

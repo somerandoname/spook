@@ -51,7 +51,7 @@
       "glossary": {
         "Enabled": "Ingeschakeld",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Disable an entity 👻": "Home Assistant Core Integration: Een entiteit deactiveren 👻",
+        "Home Assistant Core Integration: Disable an entity": "Home Assistant Core Integration: Een entiteit deactiveren",
         "Entity": "Entiteit",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -77,7 +77,7 @@
       "source": "7833255fbf6321ae",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Enable an entity 👻": "Home Assistant Core Integration: Een entiteit activeren 👻",
+        "Home Assistant Core Integration: Enable an entity": "Home Assistant Core Integration: Een entiteit activeren",
         "Entity": "Entiteit",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -101,7 +101,7 @@
       "glossary": {
         "Visible": "Zichtbaar",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Hide an entity 👻": "Home Assistant Core Integration: Een entiteit verbergen 👻",
+        "Home Assistant Core Integration: Hide an entity": "Home Assistant Core Integration: Een entiteit verbergen",
         "Entity": "Entiteit",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -126,7 +126,7 @@
       "source": "c88856447bd25288",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Unhide an entity 👻": "Home Assistant Core Integration: Een entiteit weer zichtbaar maken 👻",
+        "Home Assistant Core Integration: Unhide an entity": "Home Assistant Core Integration: Een entiteit weer zichtbaar maken",
         "Entity": "Entiteit",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -152,7 +152,7 @@
         "Voice assistants": "Spraakassistenten",
         "Expose": "Beschikbaar maken",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Expose an entity to assistants 👻": "Home Assistant Core Integration: Een entiteit beschikbaar maken voor assistenten 👻",
+        "Home Assistant Core Integration: Expose an entity to assistants": "Home Assistant Core Integration: Een entiteit beschikbaar maken voor assistenten",
         "Entity": "Entiteit",
         "Assistants": "Assistenten",
         "Alexa": "Alexa",
@@ -179,7 +179,7 @@
       "source": "3f31553f6ff64f73",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Stop exposing an entity to assistants 👻": "Home Assistant Core Integration: Een entiteit niet meer beschikbaar maken voor assistenten 👻",
+        "Home Assistant Core Integration: Stop exposing an entity to assistants": "Home Assistant Core Integration: Een entiteit niet meer beschikbaar maken voor assistenten",
         "Entity": "Entiteit",
         "Assistants": "Assistenten",
         "Alexa": "Alexa",
@@ -207,7 +207,7 @@
       "glossary": {
         "Entity ID": "Entiteit-ID",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Update an entity's ID 👻": "Home Assistant Core Integration: Het ID van een entiteit wijzigen 👻",
+        "Home Assistant Core Integration: Update an entity's ID": "Home Assistant Core Integration: Het ID van een entiteit wijzigen",
         "Entity": "Entiteit",
         "New Entity ID": "Nieuw entiteit-ID",
         "Save": "Opslaan",
@@ -236,7 +236,7 @@
         "Settings": "Instellingen",
         "Devices & services": "Apparaten en diensten",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Delete all orphaned entities 👻": "Home Assistant Core Integration: Alle verweesde entiteiten verwijderen 👻",
+        "Home Assistant Core Integration: Delete all orphaned entities": "Home Assistant Core Integration: Alle verweesde entiteiten verwijderen",
         "Save": "Opslaan",
         "action": "actie",
         "area": "ruimte",
@@ -257,7 +257,7 @@
       "source": "dff6b9720e1e54cd",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: List all orphaned database entities 👻": "Home Assistant Core Integration: Alle verweesde database-entiteiten tonen 👻",
+        "Home Assistant Core Integration: List all orphaned database entities": "Home Assistant Core Integration: Alle verweesde database-entiteiten tonen",
         "Response variable": "Antwoordvariabele",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -283,7 +283,7 @@
       "glossary": {
         "Name": "Naam",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Rename an entity 👻": "Home Assistant Core Integration: Een entiteit hernoemen 👻",
+        "Home Assistant Core Integration: Rename an entity": "Home Assistant Core Integration: Een entiteit hernoemen",
         "Entity": "Entiteit",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -309,7 +309,7 @@
       "glossary": {
         "Icon": "Icoon",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Set the icon of an entity 👻": "Home Assistant Core Integration: Het icoon van een entiteit instellen 👻",
+        "Home Assistant Core Integration: Set the icon of an entity": "Home Assistant Core Integration: Het icoon van een entiteit instellen",
         "Entity": "Entiteit",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -334,7 +334,7 @@
       "glossary": {
         "Show as": "Tonen als",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Set what an entity is shown as 👻": "Home Assistant Core Integration: Instellen als wat een entiteit wordt getoond 👻",
+        "Home Assistant Core Integration: Set what an entity is shown as": "Home Assistant Core Integration: Instellen als wat een entiteit wordt getoond",
         "Entity": "Entiteit",
         "Outlet": "Stopcontact",
         "Save": "Opslaan",
@@ -362,7 +362,7 @@
       "source": "ea4f9e08986d569e",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Add an alias to an entity 👻": "Home Assistant Core Integration: Een alias aan een entiteit toevoegen 👻",
+        "Home Assistant Core Integration: Add an alias to an entity": "Home Assistant Core Integration: Een alias aan een entiteit toevoegen",
         "Entity": "Entiteit",
         "Alias": "Alias",
         "Save": "Opslaan",
@@ -386,7 +386,7 @@
       "source": "1a9d60924098ef35",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Remove an alias from an entity 👻": "Home Assistant Core Integration: Een alias van een entiteit verwijderen 👻",
+        "Home Assistant Core Integration: Remove an alias from an entity": "Home Assistant Core Integration: Een alias van een entiteit verwijderen",
         "Entity": "Entiteit",
         "Alias": "Alias",
         "Save": "Opslaan",
@@ -412,7 +412,7 @@
       "source": "a6d90f8e7c778c65",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Set aliases for an entity 👻": "Home Assistant Core Integration: Aliassen voor een entiteit instellen 👻",
+        "Home Assistant Core Integration: Set aliases for an entity": "Home Assistant Core Integration: Aliassen voor een entiteit instellen",
         "Entity": "Entiteit",
         "Aliases": "Aliassen",
         "Save": "Opslaan",
@@ -437,7 +437,7 @@
       "glossary": {
         "Add action": "Actie toevoegen",
         "search entities": "entiteiten zoeken",
-        "Home Assistant Core Integration: Search entities 👻": "Home Assistant Core Integration: Entiteiten zoeken 👻",
+        "Home Assistant Core Integration: Search entities": "Home Assistant Core Integration: Entiteiten zoeken",
         "Area": "Ruimte",
         "Device class": "Apparaatklasse",
         "Response variable": "Antwoordvariabele",
@@ -476,7 +476,7 @@
       "source": "1df13ac5e291206d",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Get an entity's settings 👻": "Home Assistant Core Integration: Instellingen van een entiteit ophalen 👻",
+        "Home Assistant Core Integration: Get an entity's settings": "Home Assistant Core Integration: Instellingen van een entiteit ophalen",
         "Entity": "Entiteit",
         "Response variable": "Antwoordvariabele",
         "Save": "Opslaan",

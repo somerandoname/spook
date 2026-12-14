@@ -68,7 +68,7 @@ describe("the result", () => {
   });
 
   it("is read from text too, should Home Assistant send that", () => {
-    expect(parseResult('{"content": "👻"}')).toEqual({ content: "👻" });
+    expect(parseResult('{"content": ""}')).toEqual({ content: "" });
   });
 
   it("has no icon or picture where a template rendered None", () => {

@@ -39,7 +39,7 @@
       "source": "310fc99dc1ae3365",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Humidifier: Increase humidity 👻": "Umidificatore: Aumenta l'umidità 👻",
+        "Humidifier: Increase humidity": "Umidificatore: Aumenta l'umidità",
         "Targets": "Destinatari",
         "Step": "Passo",
         "Save": "Salva",
@@ -78,7 +78,7 @@
       "source": "0d02bd1420b969a9",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Humidifier: Decrease humidity 👻": "Umidificatore: Riduci l'umidità 👻",
+        "Humidifier: Decrease humidity": "Umidificatore: Riduci l'umidità",
         "Targets": "Destinatari",
         "Step": "Passo",
         "Save": "Salva",
@@ -118,7 +118,7 @@
       "source": "319cd5155855a236",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Humidifier: Turn on for 👻": "Umidificatore: Accendi per 👻",
+        "Humidifier: Turn on for": "Umidificatore: Accendi per",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Save": "Salva",
@@ -160,7 +160,7 @@
       "source": "1653d854c86f979e",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Humidifier: Turn off for 👻": "Umidificatore: Spegni per 👻",
+        "Humidifier: Turn off for": "Umidificatore: Spegni per",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Save": "Salva",
@@ -202,8 +202,8 @@
       "source": "5dfbcf026b9620f9",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Humidifier: Next mode 👻": "Umidificatore: Modalità successiva 👻",
-        "Humidifier: Previous mode 👻": "Umidificatore: Modalità precedente 👻",
+        "Humidifier: Next mode": "Umidificatore: Modalità successiva",
+        "Humidifier: Previous mode": "Umidificatore: Modalità precedente",
         "Targets": "Destinatari",
         "Cycle": "Ciclico",
         "Options": "Opzioni",

@@ -42,7 +42,7 @@
       "source": "8103c0345986d5cd",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Fan: Turn on for 👻": "Ventilatore: Accendi per 👻",
+        "Fan: Turn on for": "Ventilatore: Accendi per",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Save": "Salva",
@@ -84,7 +84,7 @@
       "source": "ac7e126eb5d509b3",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Fan: Turn off for 👻": "Ventilatore: Spegni per 👻",
+        "Fan: Turn off for": "Ventilatore: Spegni per",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Save": "Salva",
@@ -126,8 +126,8 @@
       "source": "fd0558c7eb4fa33c",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Fan: Next preset mode 👻": "Ventilatore: Modalità preimpostata successiva 👻",
-        "Fan: Previous preset mode 👻": "Ventilatore: Modalità preimpostata precedente 👻",
+        "Fan: Next preset mode": "Ventilatore: Modalità preimpostata successiva",
+        "Fan: Previous preset mode": "Ventilatore: Modalità preimpostata precedente",
         "Targets": "Destinatari",
         "Cycle": "Ciclico",
         "Options": "Opzioni",

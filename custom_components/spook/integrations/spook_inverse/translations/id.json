@@ -7,7 +7,7 @@
                     "hide_source": "Sembunyikan entitas sumber",
                     "name": "Nama"
                 },
-                "title": "Balikkan 👻"
+                "title": "Balikkan"
             },
             "cover": {
                 "data": {
@@ -17,7 +17,7 @@
                     "inverse_tilt": "Balikkan kemiringan",
                     "name": "Nama"
                 },
-                "title": "Balikkan 👻"
+                "title": "Balikkan"
             },
             "switch": {
                 "data": {
@@ -25,7 +25,7 @@
                     "hide_source": "Sembunyikan entitas sumber",
                     "name": "Nama"
                 },
-                "title": "Balikkan 👻"
+                "title": "Balikkan"
             },
             "valve": {
                 "data": {
@@ -33,7 +33,7 @@
                     "hide_source": "Sembunyikan entitas sumber",
                     "name": "Nama"
                 },
-                "title": "Balikkan 👻"
+                "title": "Balikkan"
             },
             "user": {
                 "description": "Pembantu ini memungkinkan Anda membalikkan perilaku sebuah entitas. Misalnya, membalikkan buka/tutup atau nyala/mati pada sensor biner, penutup, sakelar, dan katup.",
@@ -43,7 +43,7 @@
                     "switch": "Balikkan sakelar",
                     "valve": "Balikkan katup"
                 },
-                "title": "Balikkan 👻"
+                "title": "Balikkan"
             }
         }
     },
@@ -55,7 +55,7 @@
                     "hide_source": "Sembunyikan entitas sumber",
                     "name": "Nama"
                 },
-                "title": "Balikkan 👻"
+                "title": "Balikkan"
             },
             "cover": {
                 "data": {
@@ -65,7 +65,7 @@
                     "inverse_tilt": "Balikkan kemiringan",
                     "name": "Nama"
                 },
-                "title": "Balikkan 👻"
+                "title": "Balikkan"
             },
             "switch": {
                 "data": {
@@ -73,7 +73,7 @@
                     "hide_source": "Sembunyikan entitas sumber",
                     "name": "Nama"
                 },
-                "title": "Balikkan 👻"
+                "title": "Balikkan"
             },
             "valve": {
                 "data": {
@@ -81,9 +81,9 @@
                     "hide_source": "Sembunyikan entitas sumber",
                     "name": "Nama"
                 },
-                "title": "Balikkan 👻"
+                "title": "Balikkan"
             }
         }
     },
-    "title": "Balikkan 👻"
+    "title": "Balikkan"
 }

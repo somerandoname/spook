@@ -1,6 +1,6 @@
 {
   "domain": "spook_recurring_task",
-  "name": "Recurring task 👻",
+  "name": "Recurring task",
   "codeowners": ["@frenck"],
   "config_flow": true,
   "documentation": "https://spook.boo/recurring-task",

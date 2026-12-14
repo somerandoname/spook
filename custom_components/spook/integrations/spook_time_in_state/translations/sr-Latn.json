@@ -2,7 +2,7 @@
     "config": {
         "step": {
             "user": {
-                "title": "Trajanje stanja 👻",
+                "title": "Trajanje stanja",
                 "data_description": {
                     "states": "Ostavite prazno da bi se prikazivalo od kada je izvor u trenutnom stanju. Unesite, na primer, `on` da bi se prikazivalo kada je poslednji put prešao u to stanje; ta vrednost ostaje ista i kada se stanje ponovo promeni."
                 },
@@ -18,7 +18,7 @@
     "options": {
         "step": {
             "init": {
-                "title": "Trajanje stanja 👻",
+                "title": "Trajanje stanja",
                 "data_description": {
                     "states": "Ostavite prazno da bi se prikazivalo od kada je izvor u trenutnom stanju. Unesite, na primer, `on` da bi se prikazivalo kada je poslednji put prešao u to stanje; ta vrednost ostaje ista i kada se stanje ponovo promeni."
                 },
@@ -29,5 +29,5 @@
             }
         }
     },
-    "title": "Trajanje stanja 👻"
+    "title": "Trajanje stanja"
 }

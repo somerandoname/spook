@@ -8,7 +8,7 @@ menu:
   description: Finds what quietly broke.
 
 hero:
-  headline: Finds the ghosts 👻
+  headline: Finds the ghosts
   title: It finds what quietly broke.
   description: Rename a lamp, replace a sensor, remove an integration, and somewhere an automation stops working without a word. Spook notices, and tells you on your repairs dashboard. {repairs} kinds of problems, and it keeps looking.
   screenshot: repairs-list

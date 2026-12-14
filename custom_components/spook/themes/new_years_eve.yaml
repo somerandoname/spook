@@ -12,7 +12,7 @@
 #
 # Every bit of text reads at level AA, 4.5:1 or more, apart from
 # grayed-out text.
-New Year's Eve 👻:
+New Year's Eve:
   # Champagne gold, and the steps of the frontend around it.
   ha-color-primary-05: "#1e1500"
   ha-color-primary-10: "#2d2100"

@@ -53,7 +53,7 @@
       "source": "880e4c90402e1eb2",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Create a floor 👻": "Home Assistant Core Integration: Crea un piano 👻",
+        "Home Assistant Core Integration: Create a floor": "Home Assistant Core Integration: Crea un piano",
         "Name": "Nome",
         "Icon": "Icona",
         "Level": "Livello",
@@ -100,7 +100,7 @@
       "source": "b1ad1f41d72a5747",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Update a floor 👻": "Home Assistant Core Integration: Aggiorna un piano 👻",
+        "Home Assistant Core Integration: Update a floor": "Home Assistant Core Integration: Aggiorna un piano",
         "Floor ID": "ID piano",
         "Name": "Nome",
         "Aliases": "Alias",
@@ -148,7 +148,7 @@
       "source": "7a87c0eda856715b",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Delete a floor 👻": "Home Assistant Core Integration: Elimina un piano 👻",
+        "Home Assistant Core Integration: Delete a floor": "Home Assistant Core Integration: Elimina un piano",
         "Floor ID": "ID piano",
         "Save": "Salva",
         "Attribute": "Attributo",
@@ -189,7 +189,7 @@
       "source": "7aebdc9968b31b09",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Add an alias to a floor 👻": "Home Assistant Core Integration: Aggiungi un alias a un piano 👻",
+        "Home Assistant Core Integration: Add an alias to a floor": "Home Assistant Core Integration: Aggiungi un alias a un piano",
         "Floor ID": "ID piano",
         "Alias": "Alias",
         "Save": "Salva",
@@ -231,7 +231,7 @@
       "source": "7a7df9e86d9f2a3e",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Remove an alias from a floor 👻": "Home Assistant Core Integration: Rimuovi un alias da un piano 👻",
+        "Home Assistant Core Integration: Remove an alias from a floor": "Home Assistant Core Integration: Rimuovi un alias da un piano",
         "Floor ID": "ID piano",
         "Alias": "Alias",
         "Save": "Salva",
@@ -273,7 +273,7 @@
       "source": "e312d902165c252d",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Sets aliases for a floor 👻": "Home Assistant Core Integration: Imposta gli alias di un piano 👻",
+        "Home Assistant Core Integration: Sets aliases for a floor": "Home Assistant Core Integration: Imposta gli alias di un piano",
         "Floor ID": "ID piano",
         "Aliases": "Alias",
         "Save": "Salva",
@@ -315,7 +315,7 @@
       "source": "c9088a655007aa1d",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Add an area to a floor 👻": "Home Assistant Core Integration: Aggiungi un'area a un piano 👻",
+        "Home Assistant Core Integration: Add an area to a floor": "Home Assistant Core Integration: Aggiungi un'area a un piano",
         "Floor ID": "ID piano",
         "Area ID": "ID area",
         "Save": "Salva",
@@ -359,7 +359,7 @@
       "source": "7c67d4062ae900fd",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Remove an area from a floor 👻": "Home Assistant Core Integration: Rimuovi un'area da un piano 👻",
+        "Home Assistant Core Integration: Remove an area from a floor": "Home Assistant Core Integration: Rimuovi un'area da un piano",
         "Area ID": "ID area",
         "Save": "Salva",
         "Attribute": "Attributo",

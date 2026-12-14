@@ -7,7 +7,7 @@
                     "entity_id": "Entita' tal-oriġini",
                     "hide_source": "Aħbi l-entita' tal-oriġini"
                 },
-                "title": "Il-Maqlub 👻"
+                "title": "Il-Maqlub"
             },
             "user": {
                 "description": "Dan l-assistent iħallik taqleb l-imġieba ta' entita'. Per eżempju, taqleb il-propjetajiet ta' iftaħ/agħlaq jew mixgħul/mitfi ta' sensors binarji, u swiċċijiet.",
@@ -15,7 +15,7 @@
                     "binary_sensor": "Aqleb sensor binarju",
                     "switch": "Aqleb swiċċ"
                 },
-                "title": "Maqlub 👻"
+                "title": "Maqlub"
             },
             "switch": {
                 "data": {
@@ -23,7 +23,7 @@
                     "entity_id": "Entita' tal-oriġini",
                     "name": "Isem"
                 },
-                "title": "Aqleb 👻"
+                "title": "Aqleb"
             }
         }
     },

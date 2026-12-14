@@ -7,7 +7,7 @@
                     "hide_source": "Folaigh an t-aonán foinse",
                     "name": "Ainm"
                 },
-                "title": "Inbhéartú 👻"
+                "title": "Inbhéartú"
             },
             "cover": {
                 "data": {
@@ -17,7 +17,7 @@
                     "inverse_tilt": "Inbhéartaigh an claonadh",
                     "name": "Ainm"
                 },
-                "title": "Inbhéartú 👻"
+                "title": "Inbhéartú"
             },
             "switch": {
                 "data": {
@@ -25,7 +25,7 @@
                     "hide_source": "Folaigh an t-aonán foinse",
                     "name": "Ainm"
                 },
-                "title": "Inbhéartú 👻"
+                "title": "Inbhéartú"
             },
             "valve": {
                 "data": {
@@ -33,7 +33,7 @@
                     "hide_source": "Folaigh an t-aonán foinse",
                     "name": "Ainm"
                 },
-                "title": "Inbhéartú 👻"
+                "title": "Inbhéartú"
             },
             "user": {
                 "description": "Ligeann an cúntóir seo duit iompar aonáin a inbhéartú. Mar shampla, oscailte/dúnta nó air/as a mhalartú do bhraiteoirí dénártha, do chlúdaigh, do lasca agus do chomhlaí.",
@@ -43,7 +43,7 @@
                     "switch": "Inbhéartaigh lasc",
                     "valve": "Inbhéartaigh comhla"
                 },
-                "title": "Inbhéartú 👻"
+                "title": "Inbhéartú"
             }
         }
     },
@@ -55,7 +55,7 @@
                     "hide_source": "Folaigh an t-aonán foinse",
                     "name": "Ainm"
                 },
-                "title": "Inbhéartú 👻"
+                "title": "Inbhéartú"
             },
             "cover": {
                 "data": {
@@ -65,7 +65,7 @@
                     "inverse_tilt": "Inbhéartaigh an claonadh",
                     "name": "Ainm"
                 },
-                "title": "Inbhéartú 👻"
+                "title": "Inbhéartú"
             },
             "switch": {
                 "data": {
@@ -73,7 +73,7 @@
                     "hide_source": "Folaigh an t-aonán foinse",
                     "name": "Ainm"
                 },
-                "title": "Inbhéartú 👻"
+                "title": "Inbhéartú"
             },
             "valve": {
                 "data": {
@@ -81,9 +81,9 @@
                     "hide_source": "Folaigh an t-aonán foinse",
                     "name": "Ainm"
                 },
-                "title": "Inbhéartú 👻"
+                "title": "Inbhéartú"
             }
         }
     },
-    "title": "Inbhéartú 👻"
+    "title": "Inbhéartú"
 }

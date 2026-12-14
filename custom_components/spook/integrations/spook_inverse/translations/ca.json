@@ -7,7 +7,7 @@
                     "hide_source": "Amaga l'entitat d'origen",
                     "name": "Nom"
                 },
-                "title": "Inversió 👻"
+                "title": "Inversió"
             },
             "cover": {
                 "data": {
@@ -17,7 +17,7 @@
                     "inverse_tilt": "Inverteix la inclinació",
                     "name": "Nom"
                 },
-                "title": "Inversió 👻"
+                "title": "Inversió"
             },
             "switch": {
                 "data": {
@@ -25,7 +25,7 @@
                     "hide_source": "Amaga l'entitat d'origen",
                     "name": "Nom"
                 },
-                "title": "Inversió 👻"
+                "title": "Inversió"
             },
             "valve": {
                 "data": {
@@ -33,7 +33,7 @@
                     "hide_source": "Amaga l'entitat d'origen",
                     "name": "Nom"
                 },
-                "title": "Inversió 👻"
+                "title": "Inversió"
             },
             "user": {
                 "description": "Aquest ajudant et permet invertir el comportament d'una entitat. Per exemple, intercanviar obert/tancat o encès/apagat de sensors binaris, cobertes, interruptors i vàlvules.",
@@ -43,7 +43,7 @@
                     "switch": "Inverteix un interruptor",
                     "valve": "Inverteix una vàlvula"
                 },
-                "title": "Inversió 👻"
+                "title": "Inversió"
             }
         }
     },
@@ -55,7 +55,7 @@
                     "hide_source": "Amaga l'entitat d'origen",
                     "name": "Nom"
                 },
-                "title": "Inversió 👻"
+                "title": "Inversió"
             },
             "cover": {
                 "data": {
@@ -65,7 +65,7 @@
                     "inverse_tilt": "Inverteix la inclinació",
                     "name": "Nom"
                 },
-                "title": "Inversió 👻"
+                "title": "Inversió"
             },
             "switch": {
                 "data": {
@@ -73,7 +73,7 @@
                     "hide_source": "Amaga l'entitat d'origen",
                     "name": "Nom"
                 },
-                "title": "Inversió 👻"
+                "title": "Inversió"
             },
             "valve": {
                 "data": {
@@ -81,9 +81,9 @@
                     "hide_source": "Amaga l'entitat d'origen",
                     "name": "Nom"
                 },
-                "title": "Inversió 👻"
+                "title": "Inversió"
             }
         }
     },
-    "title": "Inversió 👻"
+    "title": "Inversió"
 }

@@ -20,7 +20,7 @@
                     "source": "Senzor koji broji naviše, na primer ukupan broj radnih sati toplotne pumpe. Broji se prema njemu umesto prema danima u kalendaru. Opciono."
                 },
                 "description": "Jedan zadatak koji se vraća, na primer zamena filtera za vazduh svakih 90 dana. Dobijate senzor koji kaže kada je vreme za njega i dugme koje pritisnete kada je urađeno.",
-                "title": "Ponavljajući zadatak 👻"
+                "title": "Ponavljajući zadatak"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Počni brojanje iznova kada se uradi ili zadrži stalan ritam.",
                     "source": "Senzor koji broji naviše, na primer ukupan broj radnih sati toplotne pumpe. Broji se prema njemu umesto prema danima u kalendaru. Opciono."
                 },
-                "title": "Ponavljajući zadatak 👻"
+                "title": "Ponavljajući zadatak"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Ponavljajući zadatak 👻"
+    "title": "Ponavljajući zadatak"
 }

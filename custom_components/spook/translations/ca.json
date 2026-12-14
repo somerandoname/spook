@@ -579,10 +579,10 @@
     },
     "config": {
         "abort": {
-            "already_spooked": "Spook ja ronda per aquí 👻\n\nAmb un fantasma per casa n'hi ha prou. Trobaràs Spook a [Dispositius i serveis](/config/integrations/integration/spook).",
-            "enabled_existing": "Spook torna a estar despert 👻\n\nDona-li un moment per mirar al voltant. El que trobi apareixerà a [Reparacions](/config/repairs).",
-            "enable_failed": "Spook no s'ha volgut despertar 👻\n\nProva de tornar-lo a activar tu mateix a [Dispositius i serveis](/config/integrations/integration/spook).",
-            "kept_sleeping": "Spook continua dormint 👻\n\nEl trobes a faltar? El pots despertar quan vulguis a [Dispositius i serveis](/config/integrations/integration/spook).",
+            "already_spooked": "Spook ja ronda per aquí\n\nAmb un fantasma per casa n'hi ha prou. Trobaràs Spook a [Dispositius i serveis](/config/integrations/integration/spook).",
+            "enabled_existing": "Spook torna a estar despert\n\nDona-li un moment per mirar al voltant. El que trobi apareixerà a [Reparacions](/config/repairs).",
+            "enable_failed": "Spook no s'ha volgut despertar\n\nProva de tornar-lo a activar tu mateix a [Dispositius i serveis](/config/integrations/integration/spook).",
+            "kept_sleeping": "Spook continua dormint\n\nEl trobes a faltar? El pots despertar quan vulguis a [Dispositius i serveis](/config/integrations/integration/spook).",
             "not_needed": "Aquí ja no hi ha res a configurar: una altra cosa ja s'ocupa d'aquest dispositiu.",
             "handed_off": "A partir d'aquí se n'encarrega la configuració de {name}.",
             "not_accepted": "{name} està instal·lat, però no ha acceptat aquest dispositiu: {reason}\n\nSpook no el tornarà a suggerir per a aquest dispositiu fins que Home Assistant es reiniciï.",
@@ -599,11 +599,11 @@
         },
         "step": {
             "user": {
-                "title": "Bu! Soc Spook, el teu col·lega 👻",
+                "title": "Bu! Soc Spook, el teu col·lega",
                 "description": "Busco fantasmes pel teu Home Assistant: coses que les teves automatitzacions, scripts i panells encara fan servir, però que ja no hi són. I restes que ningú no ha netejat. El que trobo, ho trobes a Reparacions.\n\nTambé porto accions, disparadors, condicions i ajudants addicionals per a les teves automatitzacions.\n\nUna cosa, amb franquesa: no formo part de Home Assistant. Si alguna cosa fa el ximple després de deixar-me entrar, [digue-m'ho]({issue_tracker_url}).\n\nEntro surant?"
             },
             "already_configured": {
-                "title": "Spook està dormint 👻",
+                "title": "Spook està dormint",
                 "description": "Spook ja està configurat, però algú l'ha desactivat. El despertem?",
                 "menu_options": {
                     "enable_existing": "Desperta Spook",
@@ -636,7 +636,7 @@
             }
         },
         "create_entry": {
-            "welcome": "Ja soc a dins 👻\n\nDona'm uns minuts per mirar al voltant. Segurament trobaré unes quantes coses. Ja hi eren. Avui no s'ha trencat res. Les trobaràs a [Reparacions](/config/repairs).\n\nVols veure com està casa teva, amb un número? [Obre el meu panell](/spook). Més endavant, el trobaràs com a **Spook** a la barra lateral. No hi és? Ves a **Configuració** > **Dispositius i serveis** > **Spook** i selecciona **Configuració de Spook**.\n\nNo em coneixes encara? [Els teus primers deu minuts]({documentation_url}/usage) t'ho ensenya tot."
+            "welcome": "Ja soc a dins\n\nDona'm uns minuts per mirar al voltant. Segurament trobaré unes quantes coses. Ja hi eren. Avui no s'ha trencat res. Les trobaràs a [Reparacions](/config/repairs).\n\nVols veure com està casa teva, amb un número? [Obre el meu panell](/spook). Més endavant, el trobaràs com a **Spook** a la barra lateral. No hi és? Ves a **Configuració** > **Dispositius i serveis** > **Spook** i selecciona **Configuració de Spook**.\n\nNo em coneixes encara? [Els teus primers deu minuts]({documentation_url}/usage) t'ho ensenya tot."
         },
         "error": {
             "not_installed": "{name} encara no està instal·lat. Primer instal·la'l al Marketplace i després selecciona Continua."
@@ -1040,7 +1040,7 @@
             "message": "Indica un mínim, un màxim o un pas per canviar."
         },
         "spooked": {
-            "message": "Espantat! 👻"
+            "message": "Espantat!"
         },
         "timer_not_editable": {
             "message": "Aquest temporitzador no és editable: {entity_id}."
@@ -1805,42 +1805,42 @@
     "issues": {
         "alert_unknown_entity_references": {
             "title": "{alert} vigila una entitat que ja no existeix",
-            "description": "{alert} (`{entity_id}`) vigila una entitat que no he trobat.\n\n{entities}\n\nL'alerta es queda callada fins i tot quan esperaries que es disparés.\n\nA la secció `alert:` de la teva configuració, fes que l'alerta apunti a l'entitat que vols que vigili.\n\nSpook 👻 El teu col·lega."
+            "description": "{alert} (`{entity_id}`) vigila una entitat que no he trobat.\n\n{entities}\n\nL'alerta es queda callada fins i tot quan esperaries que es disparés.\n\nA la secció `alert:` de la teva configuració, fes que l'alerta apunti a l'entitat que vols que vigili.\n\nSpook El teu col·lega."
         },
         "alert_unknown_notifiers": {
             "title": "{alert} envia notificacions amb accions que ja no existeixen",
-            "description": "{alert} (`{entity_id}`) envia notificacions amb accions que no he trobat.\n\n{notifiers}\n\nL'alerta es continua disparant, però aquestes notificacions no arriben mai.\n\nA la llista `notifiers:` de l'alerta, tria les accions de notificació que les substitueixen o treu les antigues.\n\nSpook 👻 El teu col·lega."
+            "description": "{alert} (`{entity_id}`) envia notificacions amb accions que no he trobat.\n\n{notifiers}\n\nL'alerta es continua disparant, però aquestes notificacions no arriben mai.\n\nA la llista `notifiers:` de l'alerta, tria les accions de notificació que les substitueixen o treu les antigues.\n\nSpook El teu col·lega."
         },
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) fa servir àrees que no he trobat a casa teva.\n\n{areas}\n\nAquestes àrees ja no indiquen a un pas quins dispositius ha de fer servir.\n\n[Edita l'automatització]({edit}) i tria les àrees que volies, o elimina les antigues.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) fa servir àrees que no he trobat a casa teva.\n\n{areas}\n\nAquestes àrees ja no indiquen a un pas quins dispositius ha de fer servir.\n\n[Edita l'automatització]({edit}) i tria les àrees que volies, o elimina les antigues.\n\nSpook El teu col·lega.",
             "title": "{automation} fa servir àrees que ja no existeixen"
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) fa servir condicions que no he trobat.\n\n{conditions}\n\nHome Assistant no pot carregar aquesta automatització mentre falti un tipus de condició.\n\n[Edita l'automatització]({edit}) i tria una altra condició, o restaura la integració que la proporcionava.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) fa servir condicions que no he trobat.\n\n{conditions}\n\nHome Assistant no pot carregar aquesta automatització mentre falti un tipus de condició.\n\n[Edita l'automatització]({edit}) i tria una altra condició, o restaura la integració que la proporcionava.\n\nSpook El teu col·lega.",
             "title": "{automation} fa servir condicions que no he trobat"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) fa servir dispositius que no he trobat a casa teva.\n\n{devices}\n\nEls passos que fan servir aquests dispositius ja no hi poden arribar.\n\n[Edita l'automatització]({edit}) i tria els dispositius que els substitueixen, o elimina els passos que ja no calguin.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) fa servir dispositius que no he trobat a casa teva.\n\n{devices}\n\nEls passos que fan servir aquests dispositius ja no hi poden arribar.\n\n[Edita l'automatització]({edit}) i tria els dispositius que els substitueixen, o elimina els passos que ja no calguin.\n\nSpook El teu col·lega.",
             "title": "{automation} fa servir dispositius que ja no existeixen"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) encara fa servir noms d'entitat que no he trobat a casa teva.\n\n{entities}\n\nEls passos que fan servir aquests noms ja no poden arribar als seus objectius.\n\n[Edita l'automatització]({edit}) i tria el que n'ha ocupat el lloc, o elimina'ls dels passos que els fan servir.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) encara fa servir noms d'entitat que no he trobat a casa teva.\n\n{entities}\n\nEls passos que fan servir aquests noms ja no poden arribar als seus objectius.\n\n[Edita l'automatització]({edit}) i tria el que n'ha ocupat el lloc, o elimina'ls dels passos que els fan servir.\n\nSpook El teu col·lega.",
             "title": "{automation} fa servir coses que ja no existeixen"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) fa servir plantes que no he trobat a casa teva.\n\n{floors}\n\nAquestes plantes ja no indiquen a un pas quins dispositius ha de fer servir.\n\n[Edita l'automatització]({edit}) i tria les plantes que volies, o elimina les antigues.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) fa servir plantes que no he trobat a casa teva.\n\n{floors}\n\nAquestes plantes ja no indiquen a un pas quins dispositius ha de fer servir.\n\n[Edita l'automatització]({edit}) i tria les plantes que volies, o elimina les antigues.\n\nSpook El teu col·lega.",
             "title": "{automation} fa servir plantes que ja no existeixen"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) fa servir etiquetes que no he trobat a casa teva.\n\n{labels}\n\nEls passos que fan servir aquestes etiquetes ja no poden trobar res amb elles.\n\n[Edita l'automatització]({edit}) i tria les etiquetes que volies, o elimina les antigues.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) fa servir etiquetes que no he trobat a casa teva.\n\n{labels}\n\nEls passos que fan servir aquestes etiquetes ja no poden trobar res amb elles.\n\n[Edita l'automatització]({edit}) i tria les etiquetes que volies, o elimina les antigues.\n\nSpook El teu col·lega.",
             "title": "{automation} fa servir etiquetes que ja no existeixen"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) crida accions que no he trobat a Home Assistant.\n\n{services}\n\nUn pas que cridi una d'aquestes accions no la pot executar.\n\n[Edita l'automatització]({edit}) i tria les accions que les substitueixen, o restaura la integració que les proporcionava.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) crida accions que no he trobat a Home Assistant.\n\n{services}\n\nUn pas que cridi una d'aquestes accions no la pot executar.\n\n[Edita l'automatització]({edit}) i tria les accions que les substitueixen, o restaura la integració que les proporcionava.\n\nSpook El teu col·lega.",
             "title": "{automation} crida accions que ja no existeixen"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) fa servir disparadors que no he trobat.\n\n{triggers}\n\nHome Assistant no pot carregar aquesta automatització mentre falti un tipus de disparador.\n\n[Edita l'automatització]({edit}) i tria un altre disparador, o restaura la integració que el proporcionava.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) fa servir disparadors que no he trobat.\n\n{triggers}\n\nHome Assistant no pot carregar aquesta automatització mentre falti un tipus de disparador.\n\n[Edita l'automatització]({edit}) i tria un altre disparador, o restaura la integració que el proporcionava.\n\nSpook El teu col·lega.",
             "title": "{automation} fa servir disparadors que no he trobat"
         },
         "empty_areas": {
@@ -1849,7 +1849,7 @@
                 "step": {
                     "init": {
                         "title": "Àrea buida: {area}",
-                        "description": "L'àrea {area} no té dispositius ni entitats, i res no l'esmenta.\n\nElimina-la, o conserva-la i Spook deixarà d'avisar-te'n.\n\nSpook 👻 El teu col·lega.",
+                        "description": "L'àrea {area} no té dispositius ni entitats, i res no l'esmenta.\n\nElimina-la, o conserva-la i Spook deixarà d'avisar-te'n.\n\nSpook El teu col·lega.",
                         "menu_options": {
                             "remove": "Elimina aquesta àrea buida",
                             "ignore": "Conserva-la, deixa d'avisar-me",
@@ -1870,7 +1870,7 @@
                 "step": {
                     "init": {
                         "title": "Planta buida: {floor}",
-                        "description": "La planta {floor} no té àrees, i res no l'esmenta.\n\nElimina-la, o conserva-la i Spook deixarà d'avisar-te'n.\n\nSpook 👻 El teu col·lega.",
+                        "description": "La planta {floor} no té àrees, i res no l'esmenta.\n\nElimina-la, o conserva-la i Spook deixarà d'avisar-te'n.\n\nSpook El teu col·lega.",
                         "menu_options": {
                             "remove": "Elimina aquesta planta buida",
                             "ignore": "Conserva-la, deixa d'avisar-me",
@@ -1891,7 +1891,7 @@
                 "step": {
                     "init": {
                         "title": "El teu panell d'energia fa servir entitats que no he trobat",
-                        "description": "El teu panell d'energia fa servir entitats que no he trobat.\n\n{entities}\n\nEl panell no en rep cap lectura nova. Si s'ha canviat el nom d'un sensor, torna'l a triar a la [configuració d'energia](/config/energy) per conservar el seu historial al panell.\n\nJo puc treure les entrades marcades com a eliminades. Si es treu un comptador, la seva font o dispositiu desapareix del panell, amb l'historial inclòs. Si es treu un preu o un cost, només s'esborra aquell paràmetre. Les estadístiques es conserven. Comprova les altres entrades tu mateix, o digue'm que les ometi.\n\nSpook 👻 El teu col·lega.",
+                        "description": "El teu panell d'energia fa servir entitats que no he trobat.\n\n{entities}\n\nEl panell no en rep cap lectura nova. Si s'ha canviat el nom d'un sensor, torna'l a triar a la [configuració d'energia](/config/energy) per conservar el seu historial al panell.\n\nJo puc treure les entrades marcades com a eliminades. Si es treu un comptador, la seva font o dispositiu desapareix del panell, amb l'historial inclòs. Si es treu un preu o un cost, només s'esborra aquell paràmetre. Les estadístiques es conserven. Comprova les altres entrades tu mateix, o digue'm que les ometi.\n\nSpook El teu col·lega.",
                         "menu_options": {
                             "remove": "Treu les eliminades de la configuració d'energia",
                             "manage": "Ja ho faré jo",
@@ -1913,7 +1913,7 @@
                 "step": {
                     "init": {
                         "title": "A {group} hi falten membres",
-                        "description": "{group} (`{entity_id}`) té membres que no he trobat.\n\n{entities}\n\nEls membres que falten no poden aportar el seu estat al grup.\n\nEn un grup creat a la interfície, puc canviar un membre que ha canviat de nom pel seu nou ID d'entitat. Només elimino un membre quan Home Assistant l'ha marcat com a eliminat. Qualsevol altre pot ser que encara no hi sigui, com una entitat d'una integració que encara s'està iniciant, així que aquests comprova'ls tu mateix. O digue'm que els ometi.\n\nSpook 👻 El teu col·lega.",
+                        "description": "{group} (`{entity_id}`) té membres que no he trobat.\n\n{entities}\n\nEls membres que falten no poden aportar el seu estat al grup.\n\nEn un grup creat a la interfície, puc canviar un membre que ha canviat de nom pel seu nou ID d'entitat. Només elimino un membre quan Home Assistant l'ha marcat com a eliminat. Qualsevol altre pot ser que encara no hi sigui, com una entitat d'una integració que encara s'està iniciant, així que aquests comprova'ls tu mateix. O digue'm que els ometi.\n\nSpook El teu col·lega.",
                         "menu_options": {
                             "remove": "Elimina els membres eliminats",
                             "manage": "Ja ho arreglaré jo",
@@ -1932,19 +1932,19 @@
             }
         },
         "homekit_unknown_entity_references": {
-            "description": "{bridge} fa servir un filtre amb noms d'entitat que no he trobat.\n\n{entities}\n\nUna entitat inclosa amb el nom antic desapareix de l'app Casa. Una d'amagada amb el nom antic hi pot tornar a sortir. Un sensor vinculat a un accessori, com la bateria o el timbre, s'emporta aquella part de l'accessori quan desapareix.\n\nObre [HomeKit Bridge](/config/integrations/integration/homekit), selecciona **Configura** en aquest pont i torna a triar les entitats. HomeKit vincula sensors a un accessori pel seu compte, i **Configura** no mostra aquests vincles: torna a donar al sensor el seu ID d'entitat antic, o elimina aquest pont i torna'l a afegir.\n\nSpook 👻 El teu col·lega.",
+            "description": "{bridge} fa servir un filtre amb noms d'entitat que no he trobat.\n\n{entities}\n\nUna entitat inclosa amb el nom antic desapareix de l'app Casa. Una d'amagada amb el nom antic hi pot tornar a sortir. Un sensor vinculat a un accessori, com la bateria o el timbre, s'emporta aquella part de l'accessori quan desapareix.\n\nObre [HomeKit Bridge](/config/integrations/integration/homekit), selecciona **Configura** en aquest pont i torna a triar les entitats. HomeKit vincula sensors a un accessori pel seu compte, i **Configura** no mostra aquests vincles: torna a donar al sensor el seu ID d'entitat antic, o elimina aquest pont i torna'l a afegir.\n\nSpook El teu col·lega.",
             "title": "{bridge} esmenta entitats que ja no existeixen"
         },
         "homekit_unknown_entity_references_yaml": {
-            "description": "{bridge} fa servir un filtre amb noms d'entitat que no he trobat.\n\n{entities}\n\nUna entitat inclosa amb el nom antic desapareix de l'app Casa. Una d'amagada amb el nom antic hi pot tornar a sortir. Un sensor vinculat a un accessori, com la bateria o el timbre, s'emporta aquella part de l'accessori quan desapareix.\n\nEdita el `filter` d'aquest pont sota `homekit:` a la teva configuració YAML. Substitueix els noms antics o treu-los. Un sensor vinculat és a l'`entity_config` de l'accessori al qual està vinculat.\n\nSpook 👻 El teu col·lega.",
+            "description": "{bridge} fa servir un filtre amb noms d'entitat que no he trobat.\n\n{entities}\n\nUna entitat inclosa amb el nom antic desapareix de l'app Casa. Una d'amagada amb el nom antic hi pot tornar a sortir. Un sensor vinculat a un accessori, com la bateria o el timbre, s'emporta aquella part de l'accessori quan desapareix.\n\nEdita el `filter` d'aquest pont sota `homekit:` a la teva configuració YAML. Substitueix els noms antics o treu-los. Un sensor vinculat és a l'`entity_config` de l'accessori al qual està vinculat.\n\nSpook El teu col·lega.",
             "title": "{bridge} esmenta entitats que ja no existeixen"
         },
         "lovelace_missing_resources": {
-            "description": "Aquests recursos de panell apunten a fitxers que no he trobat.\n\n{resources}\n\nUna targeta que en necessiti un no es carrega. Normalment es va eliminar la targeta personalitzada, i el seu recurs s'hi va quedar.\n\nObre la [pàgina de Recursos](/config/lovelace/resources) i corregeix o elimina aquests recursos. És darrere dels tres punts, a dalt a la dreta, a la pàgina de Panells.\n\nSpook 👻 El teu col·lega.",
+            "description": "Aquests recursos de panell apunten a fitxers que no he trobat.\n\n{resources}\n\nUna targeta que en necessiti un no es carrega. Normalment es va eliminar la targeta personalitzada, i el seu recurs s'hi va quedar.\n\nObre la [pàgina de Recursos](/config/lovelace/resources) i corregeix o elimina aquests recursos. És darrere dels tres punts, a dalt a la dreta, a la pàgina de Panells.\n\nSpook El teu col·lega.",
             "title": "Recursos de panell que apunten a fitxers que ja no existeixen"
         },
         "lovelace_missing_resources_yaml": {
-            "description": "Aquests recursos de panell apunten a fitxers que no he trobat.\n\n{resources}\n\nUna targeta que en necessiti un no es carrega. Normalment es va eliminar la targeta personalitzada, i el seu recurs s'hi va quedar.\n\nAquests recursos són a la teva configuració YAML. A la secció `resources:` de la configuració dels teus panells, corregeix-los o elimina'ls.\n\nSpook 👻 El teu col·lega.",
+            "description": "Aquests recursos de panell apunten a fitxers que no he trobat.\n\n{resources}\n\nUna targeta que en necessiti un no es carrega. Normalment es va eliminar la targeta personalitzada, i el seu recurs s'hi va quedar.\n\nAquests recursos són a la teva configuració YAML. A la secció `resources:` de la configuració dels teus panells, corregeix-los o elimina'ls.\n\nSpook El teu col·lega.",
             "title": "Recursos de panell que apunten a fitxers que ja no existeixen"
         },
         "lovelace_duplicate_resources": {
@@ -1953,7 +1953,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} és un recurs de panell més d'una vegada",
-                        "description": "Aquest recurs de panell surt a la llista més d'una vegada. Vegades que hi surt: {count}\n\n{resources}\n\nEl navegador carrega totes les còpies. La targeta es registra amb la primera, i la següent falla, cosa que sembla una targeta trencada. Normalment s'ha afegit un recurs per a una versió nova al costat de l'antic.\n\nPuc esborrar les còpies que sobren i conservar l'última que es va afegir.\n\nSpook 👻 El teu col·lega.",
+                        "description": "Aquest recurs de panell surt a la llista més d'una vegada. Vegades que hi surt: {count}\n\n{resources}\n\nEl navegador carrega totes les còpies. La targeta es registra amb la primera, i la següent falla, cosa que sembla una targeta trencada. Normalment s'ha afegit un recurs per a una versió nova al costat de l'antic.\n\nPuc esborrar les còpies que sobren i conservar l'última que es va afegir.\n\nSpook El teu col·lega.",
                         "menu_options": {
                             "remove": "Esborra les còpies sobrants, conserva la més recent",
                             "ignore": "Deixa-les, deixa d'avisar-me",
@@ -1969,15 +1969,15 @@
             }
         },
         "lovelace_unknown_area_references": {
-            "description": "{dashboard} fa servir àrees que no he trobat a casa teva.\n\n{areas}\n\nLes targetes que fan servir aquestes àrees no en poden trobar els dispositius.\n\n[Edita el panell]({edit}) i tria les àrees que volies, o elimina les antigues.\n\nSpook 👻 El teu col·lega.",
+            "description": "{dashboard} fa servir àrees que no he trobat a casa teva.\n\n{areas}\n\nLes targetes que fan servir aquestes àrees no en poden trobar els dispositius.\n\n[Edita el panell]({edit}) i tria les àrees que volies, o elimina les antigues.\n\nSpook El teu col·lega.",
             "title": "{dashboard} fa servir àrees que ja no existeixen"
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) encara fa servir noms d'entitat que no he trobat a casa teva.\n\n{entities}\n\nLes targetes no poden mostrar cap valor actual ni controlar res amb aquests noms.\n\n[Edita el panell]({edit}) i tria les entitats actuals, o elimina les antigues de les targetes que les fan servir.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{dashboard}]({edit}) encara fa servir noms d'entitat que no he trobat a casa teva.\n\n{entities}\n\nLes targetes no poden mostrar cap valor actual ni controlar res amb aquests noms.\n\n[Edita el panell]({edit}) i tria les entitats actuals, o elimina les antigues de les targetes que les fan servir.\n\nSpook El teu col·lega.",
             "title": "{dashboard} fa servir coses que ja no existeixen"
         },
         "lovelace_unknown_service_references": {
-            "description": "[{dashboard}]({edit}) crida accions que no he trobat a Home Assistant.\n\n{services}\n\nUn botó que cridi una d'aquestes accions no fa res quan el selecciones.\n\n[Edita el panell]({edit}) i tria les accions que les substitueixen, o restaura la integració que les proporcionava.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{dashboard}]({edit}) crida accions que no he trobat a Home Assistant.\n\n{services}\n\nUn botó que cridi una d'aquestes accions no fa res quan el selecciones.\n\n[Edita el panell]({edit}) i tria les accions que les substitueixen, o restaura la integració que les proporcionava.\n\nSpook El teu col·lega.",
             "title": "{dashboard} crida accions que ja no existeixen"
         },
         "min_max_unknown_sources": {
@@ -1986,7 +1986,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} fa servir sensors que no he trobat",
-                        "description": "{helper} (`{entity_id}`) combina lectures de sensors que no he trobat.\n\n{sources}\n\nAquests sensors no aporten cap lectura al resultat.\n\nTria sensors que els substitueixin a la configuració de l'ajudant, deixa que elimini els marcats com a eliminats, o digue'm que els ometi.\n\nSpook 👻 El teu col·lega.",
+                        "description": "{helper} (`{entity_id}`) combina lectures de sensors que no he trobat.\n\n{sources}\n\nAquests sensors no aporten cap lectura al resultat.\n\nTria sensors que els substitueixin a la configuració de l'ajudant, deixa que elimini els marcats com a eliminats, o digue'm que els ometi.\n\nSpook El teu col·lega.",
                         "menu_options": {
                             "remove": "Elimina els membres eliminats",
                             "manage": "Ja ho arreglaré jo",
@@ -2003,7 +2003,7 @@
             }
         },
         "notify_unknown_group_members": {
-            "description": "El grup de notificació `{group}` envia missatges amb accions que no he trobat.\n\n{members}\n\nEls altres membres continuen rebent les notificacions. Aquests destinataris no reben res.\n\nA la llista `services:` del grup, fes servir les accions de notificació actuals o treu les antigues.\n\nSpook 👻 El teu col·lega.",
+            "description": "El grup de notificació `{group}` envia missatges amb accions que no he trobat.\n\n{members}\n\nEls altres membres continuen rebent les notificacions. Aquests destinataris no reben res.\n\nA la llista `services:` del grup, fes servir les accions de notificació actuals o treu les antigues.\n\nSpook El teu col·lega.",
             "title": "{group} envia notificacions amb accions que ja no existeixen"
         },
         "orphaned_statistics": {
@@ -2012,7 +2012,7 @@
                 "step": {
                     "init": {
                         "title": "Estadístiques a llarg termini sense entitat",
-                        "description": "Home Assistant en guarda estadístiques a llarg termini, i ja no hi ha cap entitat que hi correspongui.\n\n{statistics}\n\nNormalment es va eliminar un sensor i el seu historial es va quedar. Ocupen espai a la base de dades, i surten com a opcions als gràfics i al panell d'energia.\n\nLes puc esborrar. Això llença l'historial per sempre, així que abans torno a mirar, i no toco res que hagi tornat mentrestant.\n\nSpook 👻 El teu col·lega.",
+                        "description": "Home Assistant en guarda estadístiques a llarg termini, i ja no hi ha cap entitat que hi correspongui.\n\n{statistics}\n\nNormalment es va eliminar un sensor i el seu historial es va quedar. Ocupen espai a la base de dades, i surten com a opcions als gràfics i al panell d'energia.\n\nLes puc esborrar. Això llença l'historial per sempre, així que abans torno a mirar, i no toco res que hagi tornat mentrestant.\n\nSpook El teu col·lega.",
                         "menu_options": {
                             "remove": "Esborra aquestes estadístiques",
                             "manage": "Ja ho faré jo",
@@ -2035,7 +2035,7 @@
                 "step": {
                     "init": {
                         "title": "{person} fa servir seguiments que no he trobat",
-                        "description": "{person} fa servir seguiments de dispositiu que no he trobat.\n\n{device_trackers}\n\nAquests seguiments no poden actualitzar la ubicació d'aquesta persona.\n\nActualitza els seguiments tu mateix, deixa que elimini els marcats com a eliminats, o digue'm que els ometi.\n\nSpook 👻 El teu col·lega.",
+                        "description": "{person} fa servir seguiments de dispositiu que no he trobat.\n\n{device_trackers}\n\nAquests seguiments no poden actualitzar la ubicació d'aquesta persona.\n\nActualitza els seguiments tu mateix, deixa que elimini els marcats com a eliminats, o digue'm que els ometi.\n\nSpook El teu col·lega.",
                         "menu_options": {
                             "remove": "Elimina els seguiments de dispositiu eliminats",
                             "ignore": "Conserva-les, deixa d'avisar-me",
@@ -2052,68 +2052,68 @@
             }
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name} està configurat per ometre zones que no he trobat.\n\n{zones}\n\nAquests noms no tenen cap efecte. Si s'ha canviat el nom d'una zona, les persones que hi són ja no s'ometen.\n\nEdita la configuració de proximitat i selecciona les zones que vols ometre, o treu els noms antics.\n\nSpook 👻 El teu col·lega.",
+            "description": "{name} està configurat per ometre zones que no he trobat.\n\n{zones}\n\nAquests noms no tenen cap efecte. Si s'ha canviat el nom d'una zona, les persones que hi són ja no s'ometen.\n\nEdita la configuració de proximitat i selecciona les zones que vols ometre, o treu els noms antics.\n\nSpook El teu col·lega.",
             "title": "{name} omet zones que ja no existeixen"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name} segueix persones o seguiments de dispositiu que no he trobat.\n\n{entities}\n\nProximitat no en pot actualitzar les distàncies.\n\nEdita la configuració de proximitat i tria les persones o els seguiments actuals, o treu els antics.\n\nSpook 👻 El teu col·lega.",
+            "description": "{name} segueix persones o seguiments de dispositiu que no he trobat.\n\n{entities}\n\nProximitat no en pot actualitzar les distàncies.\n\nEdita la configuració de proximitat i tria les persones o els seguiments actuals, o treu els antics.\n\nSpook El teu col·lega.",
             "title": "{name} segueix persones o dispositius que ja no existeixen"
         },
         "proximity_unknown_zone": {
-            "description": "{name} mesura la distància a una zona que no he trobat, `{zone}`.\n\nSense aquesta zona, Proximitat no pot saber a quina distància és ningú.\n\nLa zona queda fixada quan configures Proximitat. Elimina aquesta configuració de Proximitat i, si encara la necessites, torna-la a crear amb la zona actual.\n\nSpook 👻 El teu col·lega.",
+            "description": "{name} mesura la distància a una zona que no he trobat, `{zone}`.\n\nSense aquesta zona, Proximitat no pot saber a quina distància és ningú.\n\nLa zona queda fixada quan configures Proximitat. Elimina aquesta configuració de Proximitat i, si encara la necessites, torna-la a crear amb la zona actual.\n\nSpook El teu col·lega.",
             "title": "{zone} ja no existeix"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) encara fa servir noms d'entitat que no he trobat a casa teva.\n\n{entities}\n\nActivar l'escena no pot canviar aquestes entitats.\n\n[Edita l'escena]({edit}) i tria les entitats que les han substituït, o treu-les de l'escena.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{scene}]({edit}) encara fa servir noms d'entitat que no he trobat a casa teva.\n\n{entities}\n\nActivar l'escena no pot canviar aquestes entitats.\n\n[Edita l'escena]({edit}) i tria les entitats que les han substituït, o treu-les de l'escena.\n\nSpook El teu col·lega.",
             "title": "{scene} fa servir coses que ja no existeixen"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) fa servir àrees que no he trobat a casa teva.\n\n{areas}\n\nAquestes àrees ja no indiquen a un pas quins dispositius ha de fer servir.\n\n[Edita l'script]({edit}) i tria les àrees que volies, o elimina les antigues.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) fa servir àrees que no he trobat a casa teva.\n\n{areas}\n\nAquestes àrees ja no indiquen a un pas quins dispositius ha de fer servir.\n\n[Edita l'script]({edit}) i tria les àrees que volies, o elimina les antigues.\n\nSpook El teu col·lega.",
             "title": "{script} fa servir àrees que ja no existeixen"
         },
         "script_unknown_condition_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) fa servir condicions que no he trobat.\n\n{conditions}\n\nHome Assistant no pot carregar aquest script mentre falti un tipus de condició.\n\n[Edita l'script]({edit}) i tria una altra condició, o restaura la integració que la proporcionava.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) fa servir condicions que no he trobat.\n\n{conditions}\n\nHome Assistant no pot carregar aquest script mentre falti un tipus de condició.\n\n[Edita l'script]({edit}) i tria una altra condició, o restaura la integració que la proporcionava.\n\nSpook El teu col·lega.",
             "title": "{script} fa servir condicions que no he trobat"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) fa servir dispositius que no he trobat a casa teva.\n\n{devices}\n\nEls passos que fan servir aquests dispositius ja no hi poden arribar.\n\n[Edita l'script]({edit}) i tria els dispositius que els substitueixen, o elimina els passos que ja no calguin.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) fa servir dispositius que no he trobat a casa teva.\n\n{devices}\n\nEls passos que fan servir aquests dispositius ja no hi poden arribar.\n\n[Edita l'script]({edit}) i tria els dispositius que els substitueixen, o elimina els passos que ja no calguin.\n\nSpook El teu col·lega.",
             "title": "{script} fa servir dispositius que ja no existeixen"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) encara fa servir noms d'entitat que no he trobat a casa teva.\n\n{entities}\n\nEls passos que fan servir aquests noms ja no poden arribar als seus objectius.\n\n[Edita l'script]({edit}) i tria el que n'ha ocupat el lloc, o elimina'ls dels passos que els fan servir.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) encara fa servir noms d'entitat que no he trobat a casa teva.\n\n{entities}\n\nEls passos que fan servir aquests noms ja no poden arribar als seus objectius.\n\n[Edita l'script]({edit}) i tria el que n'ha ocupat el lloc, o elimina'ls dels passos que els fan servir.\n\nSpook El teu col·lega.",
             "title": "{script} fa servir coses que ja no existeixen"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) fa servir plantes que no he trobat a casa teva.\n\n{floors}\n\nAquestes plantes ja no indiquen a un pas quins dispositius ha de fer servir.\n\n[Edita l'script]({edit}) i tria les plantes que volies, o elimina les antigues.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) fa servir plantes que no he trobat a casa teva.\n\n{floors}\n\nAquestes plantes ja no indiquen a un pas quins dispositius ha de fer servir.\n\n[Edita l'script]({edit}) i tria les plantes que volies, o elimina les antigues.\n\nSpook El teu col·lega.",
             "title": "{script} fa servir plantes que ja no existeixen"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) fa servir etiquetes que no he trobat a casa teva.\n\n{labels}\n\nEls passos que fan servir aquestes etiquetes ja no poden trobar res amb elles.\n\n[Edita l'script]({edit}) i tria les etiquetes que volies, o elimina les antigues.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) fa servir etiquetes que no he trobat a casa teva.\n\n{labels}\n\nEls passos que fan servir aquestes etiquetes ja no poden trobar res amb elles.\n\n[Edita l'script]({edit}) i tria les etiquetes que volies, o elimina les antigues.\n\nSpook El teu col·lega.",
             "title": "{script} fa servir etiquetes que ja no existeixen"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) crida accions que no he trobat a Home Assistant.\n\n{services}\n\nUn pas que cridi una d'aquestes accions no la pot executar.\n\n[Edita l'script]({edit}) i tria les accions que les substitueixen, o restaura la integració que les proporcionava.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) crida accions que no he trobat a Home Assistant.\n\n{services}\n\nUn pas que cridi una d'aquestes accions no la pot executar.\n\n[Edita l'script]({edit}) i tria les accions que les substitueixen, o restaura la integració que les proporcionava.\n\nSpook El teu col·lega.",
             "title": "{script} crida accions que ja no existeixen"
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) fa servir disparadors que no he trobat.\n\n{triggers}\n\nHome Assistant no pot carregar aquest script mentre falti un tipus de disparador.\n\n[Edita l'script]({edit}) i tria un altre disparador, o restaura la integració que el proporcionava.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) fa servir disparadors que no he trobat.\n\n{triggers}\n\nHome Assistant no pot carregar aquest script mentre falti un tipus de disparador.\n\n[Edita l'script]({edit}) i tria un altre disparador, o restaura la integració que el proporcionava.\n\nSpook El teu col·lega.",
             "title": "{script} fa servir disparadors que no he trobat"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) encara fa servir noms d'entitat que no he trobat a casa teva.\n\n{entities}\n\nLa plantilla no pot llegir cap valor actual d'aquestes entitats.\n\nEdita l'ajudant de plantilla i fes servir els ID d'entitat actuals, o elimina els antics.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) encara fa servir noms d'entitat que no he trobat a casa teva.\n\n{entities}\n\nLa plantilla no pot llegir cap valor actual d'aquestes entitats.\n\nEdita l'ajudant de plantilla i fes servir els ID d'entitat actuals, o elimina els antics.\n\nSpook El teu col·lega.",
             "title": "{helper} fa servir coses que ja no existeixen"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) crida accions que no he trobat a Home Assistant.\n\n{services}\n\nLa plantilla no pot executar aquestes accions.\n\nEdita l'ajudant de plantilla i tria accions que les substitueixin, o restaura la integració que les proporcionava.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) crida accions que no he trobat a Home Assistant.\n\n{services}\n\nLa plantilla no pot executar aquestes accions.\n\nEdita l'ajudant de plantilla i tria accions que les substitueixin, o restaura la integració que les proporcionava.\n\nSpook El teu col·lega.",
             "title": "{helper} crida accions que ja no existeixen"
         },
         "unknown_customized_entities": {
-            "description": "La teva secció `customize:` anomena entitats que no he pogut trobar.\n\n{entities}\n\nEls noms, les icones o altres paràmetres que hi vas triar ja no s'apliquen a res.\n\nEdita `customize:` a la teva configuració. Passa els paràmetres als ID d'entitat actuals o treu les entrades que ja no et calguin.\n\nSpook 👻 El teu col·lega.",
+            "description": "La teva secció `customize:` anomena entitats que no he pogut trobar.\n\n{entities}\n\nEls noms, les icones o altres paràmetres que hi vas triar ja no s'apliquen a res.\n\nEdita `customize:` a la teva configuració. Passa els paràmetres als ID d'entitat actuals o treu les entrades que ja no et calguin.\n\nSpook El teu col·lega.",
             "title": "Les teves personalitzacions anomenen entitats que ja no hi són"
         },
         "unknown_engines": {
             "title": "{pipeline} fa servir motors de veu que ja no hi són",
-            "description": "{pipeline} depèn de motors de veu que no he pogut trobar.\n\n{engines}\n\nUna petició de veu s'atura quan arriba a un pas que necessita un d'aquests motors.\n\nObre aquest assistent a [Assistents de veu](/config/voice-assistants/assistants) i tria un recanvi per a cada motor que falta.\n\nSpook 👻 El teu col·lega."
+            "description": "{pipeline} depèn de motors de veu que no he pogut trobar.\n\n{engines}\n\nUna petició de veu s'atura quan arriba a un pas que necessita un d'aquests motors.\n\nObre aquest assistent a [Assistents de veu](/config/voice-assistants/assistants) i tria un recanvi per a cada motor que falta.\n\nSpook El teu col·lega."
         },
         "unknown_helper_source_references": {
             "title": "{helper} fa servir fonts que no he pogut trobar",
@@ -2121,7 +2121,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} fa servir fonts que no he pogut trobar",
-                        "description": "{helper} (`{domain}`, `{entity_id}`) fa servir fonts que no he pogut trobar.\n\n{sources}\n\nL'ajudant no pot rebre actualitzacions d'aquestes fonts. {usage}\n\nComprova tu mateix la configuració de les fonts, o digues-me que ometi aquest ajudant. Si totes les fonts que falten estan marcades com a eliminades, puc eliminar l'ajudant sencer.\n\nSpook 👻 El teu col·lega.",
+                        "description": "{helper} (`{domain}`, `{entity_id}`) fa servir fonts que no he pogut trobar.\n\n{sources}\n\nL'ajudant no pot rebre actualitzacions d'aquestes fonts. {usage}\n\nComprova tu mateix la configuració de les fonts, o digues-me que ometi aquest ajudant. Si totes les fonts que falten estan marcades com a eliminades, puc eliminar l'ajudant sencer.\n\nSpook El teu col·lega.",
                         "menu_options": {
                             "remove": "Elimina aquest ajudant",
                             "manage": "Ja ho arreglaré jo",
@@ -2142,7 +2142,7 @@
                 "step": {
                     "init": {
                         "title": "Blueprint sense utilitzar: {blueprint}",
-                        "description": "El blueprint {blueprint} no el fa servir cap {domain}.\n\nElimina'l, o conserva'l i Spook deixarà d'avisar-te'n.\n\nSpook 👻 El teu col·lega.",
+                        "description": "El blueprint {blueprint} no el fa servir cap {domain}.\n\nElimina'l, o conserva'l i Spook deixarà d'avisar-te'n.\n\nSpook El teu col·lega.",
                         "menu_options": {
                             "remove": "Elimina aquest blueprint sense utilitzar",
                             "ignore": "Conserva-la, deixa d'avisar-me",
@@ -2162,7 +2162,7 @@
                 "step": {
                     "init": {
                         "title": "Etiqueta sense utilitzar: {label}",
-                        "description": "L'etiqueta {label} no està aplicada a cap entitat, dispositiu ni àrea, i res no l'esmenta.\n\nElimina-la, o conserva-la i Spook deixarà d'avisar-te'n.\n\nSpook 👻 El teu col·lega.",
+                        "description": "L'etiqueta {label} no està aplicada a cap entitat, dispositiu ni àrea, i res no l'esmenta.\n\nElimina-la, o conserva-la i Spook deixarà d'avisar-te'n.\n\nSpook El teu col·lega.",
                         "menu_options": {
                             "remove": "Elimina aquesta etiqueta sense utilitzar",
                             "ignore": "Conserva-la, deixa d'avisar-me",
@@ -2194,7 +2194,7 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Cal reiniciar",
-                        "description": "Perquè Spook 👻 acabi de configurar-se, cal reiniciar Home Assistant.\n\nSelecciona Envia per reiniciar Home Assistant ara.\n\nSpook 👻 El teu col·lega."
+                        "description": "Perquè Spook acabi de configurar-se, cal reiniciar Home Assistant.\n\nSelecciona Envia per reiniciar Home Assistant ara.\n\nSpook El teu col·lega."
                     }
                 }
             }
@@ -2205,7 +2205,7 @@
                 "step": {
                     "init": {
                         "title": "A {area} li falta un sensor de temperatura",
-                        "description": "{area} fa servir un sensor de temperatura que no he pogut trobar.\n\n{entities}\n\nAssist i les targetes d'àrea no en poden obtenir cap lectura de temperatura.\n\nTria un sensor de recanvi a la configuració de l'àrea, o digues-me que ho ometi. Puc esborrar un paràmetre si el seu sensor està marcat com a eliminat.\n\nSpook 👻 El teu col·lega.",
+                        "description": "{area} fa servir un sensor de temperatura que no he pogut trobar.\n\n{entities}\n\nAssist i les targetes d'àrea no en poden obtenir cap lectura de temperatura.\n\nTria un sensor de recanvi a la configuració de l'àrea, o digues-me que ho ometi. Puc esborrar un paràmetre si el seu sensor està marcat com a eliminat.\n\nSpook El teu col·lega.",
                         "menu_options": {
                             "remove": "Esborra el paràmetre",
                             "manage": "Ja ho arreglaré jo",
@@ -2226,7 +2226,7 @@
                 "step": {
                     "init": {
                         "title": "A {area} li falta un sensor d'humitat",
-                        "description": "{area} fa servir un sensor d'humitat que no he trobat.\n\n{entities}\n\nAssist i les targetes d'àrea no en poden obtenir cap lectura d'humitat.\n\nTria un sensor que el substitueixi a la configuració de l'àrea, o digue'm que ho ometi. Puc esborrar un paràmetre si el seu sensor està marcat com a eliminat.\n\nSpook 👻 El teu col·lega.",
+                        "description": "{area} fa servir un sensor d'humitat que no he trobat.\n\n{entities}\n\nAssist i les targetes d'àrea no en poden obtenir cap lectura d'humitat.\n\nTria un sensor que el substitueixi a la configuració de l'àrea, o digue'm que ho ometi. Puc esborrar un paràmetre si el seu sensor està marcat com a eliminat.\n\nSpook El teu col·lega.",
                         "menu_options": {
                             "remove": "Esborra el paràmetre",
                             "manage": "Ja ho arreglaré jo",
@@ -2247,7 +2247,7 @@
                 "step": {
                     "init": {
                         "title": "A {area} hi falten sensors de temperatura i d'humitat",
-                        "description": "{area} fa servir sensors de temperatura i d'humitat que no he trobat.\n\n{entities}\n\nAssist i les targetes d'àrea no en poden obtenir aquestes lectures.\n\nTria sensors que els substitueixin a la configuració de l'àrea, o digue'm que ho ometi. Puc esborrar un paràmetre si el seu sensor està marcat com a eliminat.\n\nSpook 👻 El teu col·lega.",
+                        "description": "{area} fa servir sensors de temperatura i d'humitat que no he trobat.\n\n{entities}\n\nAssist i les targetes d'àrea no en poden obtenir aquestes lectures.\n\nTria sensors que els substitueixin a la configuració de l'àrea, o digue'm que ho ometi. Puc esborrar un paràmetre si el seu sensor està marcat com a eliminat.\n\nSpook El teu col·lega.",
                         "menu_options": {
                             "remove": "Esborra els paràmetres dels sensors eliminats",
                             "manage": "Ja ho arreglaré jo",
@@ -2263,131 +2263,131 @@
             }
         },
         "automation_unknown_attribute_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) llegeix atributs que no he trobat.\n\n{attributes}\n\nUna comprovació d'un d'aquests atributs es pot perdre un canvi. Una plantilla que el llegeixi no obté cap valor.\n\n[Edita l'automatització]({edit}) i fes servir un atribut que l'entitat proporcioni.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) llegeix atributs que no he trobat.\n\n{attributes}\n\nUna comprovació d'un d'aquests atributs es pot perdre un canvi. Una plantilla que el llegeixi no obté cap valor.\n\n[Edita l'automatització]({edit}) i fes servir un atribut que l'entitat proporcioni.\n\nSpook El teu col·lega.",
             "title": "{automation} llegeix atributs que no he trobat"
         },
         "automation_unknown_state_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) comprova estats que no he vist mai.\n\n{states}\n\nUn disparador que esperi un d'aquests estats potser no es dispara mai. Una condició que el busqui potser no es compleix mai.\n\n[Edita l'automatització]({edit}) i compara com està escrit amb l'estat real de l'entitat. `On` i `on` són diferents.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) comprova estats que no he vist mai.\n\n{states}\n\nUn disparador que esperi un d'aquests estats potser no es dispara mai. Una condició que el busqui potser no es compleix mai.\n\n[Edita l'automatització]({edit}) i compara com està escrit amb l'estat real de l'entitat. `On` i `on` són diferents.\n\nSpook El teu col·lega.",
             "title": "{automation} comprova estats que no he vist mai"
         },
         "automation_unknown_trigger_id_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) comprova ID que no he trobat en cap dels seus disparadors.\n\n{trigger_ids}\n\nCap dels seus disparadors té aquests ID, així que una condició que n'esperi un no hi pot coincidir.\n\n[Edita l'automatització]({edit}) i fes servir l'ID d'un disparador que existeixi, o dona l'ID corresponent al disparador que volies.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) comprova ID que no he trobat en cap dels seus disparadors.\n\n{trigger_ids}\n\nCap dels seus disparadors té aquests ID, així que una condició que n'esperi un no hi pot coincidir.\n\n[Edita l'automatització]({edit}) i fes servir l'ID d'un disparador que existeixi, o dona l'ID corresponent al disparador que volies.\n\nSpook El teu col·lega.",
             "title": "{automation} comprova ID de disparador que no envia mai"
         },
         "lovelace_unknown_attribute_references": {
-            "description": "[{dashboard}]({edit}) llegeix atributs que no he trobat.\n\n{attributes}\n\nLes targetes no obtenen cap valor d'aquests atributs. Les comprovacions de visibilitat que necessiten aquests valors no hi poden coincidir.\n\n[Edita el panell]({edit}) i fes servir un atribut que l'entitat proporcioni.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{dashboard}]({edit}) llegeix atributs que no he trobat.\n\n{attributes}\n\nLes targetes no obtenen cap valor d'aquests atributs. Les comprovacions de visibilitat que necessiten aquests valors no hi poden coincidir.\n\n[Edita el panell]({edit}) i fes servir un atribut que l'entitat proporcioni.\n\nSpook El teu col·lega.",
             "title": "{dashboard} llegeix atributs que no he trobat"
         },
         "lovelace_unknown_state_references": {
-            "description": "[{dashboard}]({edit}) comprova estats que no he vist mai.\n\n{states}\n\nUna condició de visibilitat que busqui un d'aquests estats potser no hi coincideix mai. Una imatge triada per a aquell estat potser no surt mai.\n\n[Edita el panell]({edit}) i compara com està escrit amb l'estat real de l'entitat. `On` i `on` són diferents.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{dashboard}]({edit}) comprova estats que no he vist mai.\n\n{states}\n\nUna condició de visibilitat que busqui un d'aquests estats potser no hi coincideix mai. Una imatge triada per a aquell estat potser no surt mai.\n\n[Edita el panell]({edit}) i compara com està escrit amb l'estat real de l'entitat. `On` i `on` són diferents.\n\nSpook El teu col·lega.",
             "title": "{dashboard} comprova estats que no he vist mai"
         },
         "lovelace_unknown_view_references": {
-            "description": "[{dashboard}]({edit}) enllaça a vistes de panell que no he trobat.\n\n{paths}\n\nEn lloc d'això, aquests enllaços obren la primera vista del panell de destinació.\n\n[Edita el panell]({edit}) i fes que cada enllaç apunti a la vista que vols que obri.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{dashboard}]({edit}) enllaça a vistes de panell que no he trobat.\n\n{paths}\n\nEn lloc d'això, aquests enllaços obren la primera vista del panell de destinació.\n\n[Edita el panell]({edit}) i fes que cada enllaç apunti a la vista que vols que obri.\n\nSpook El teu col·lega.",
             "title": "{dashboard} enllaça a vistes que ja no existeixen"
         },
         "script_unknown_attribute_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) llegeix atributs que no he trobat.\n\n{attributes}\n\nUna comprovació d'un d'aquests atributs es pot perdre un canvi. Una plantilla que el llegeixi no obté cap valor.\n\n[Edita l'script]({edit}) i fes servir un atribut que l'entitat proporcioni.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) llegeix atributs que no he trobat.\n\n{attributes}\n\nUna comprovació d'un d'aquests atributs es pot perdre un canvi. Una plantilla que el llegeixi no obté cap valor.\n\n[Edita l'script]({edit}) i fes servir un atribut que l'entitat proporcioni.\n\nSpook El teu col·lega.",
             "title": "{script} llegeix atributs que no he trobat"
         },
         "script_unknown_state_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) comprova estats que no he vist mai.\n\n{states}\n\nUn disparador que esperi un d'aquests estats potser no es dispara mai. Una condició que el busqui potser no es compleix mai.\n\n[Edita l'script]({edit}) i compara com està escrit amb l'estat real de l'entitat. `On` i `on` són diferents.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) comprova estats que no he vist mai.\n\n{states}\n\nUn disparador que esperi un d'aquests estats potser no es dispara mai. Una condició que el busqui potser no es compleix mai.\n\n[Edita l'script]({edit}) i compara com està escrit amb l'estat real de l'entitat. `On` i `on` són diferents.\n\nSpook El teu col·lega.",
             "title": "{script} comprova estats que no he vist mai"
         },
         "template_unknown_attribute_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) llegeix atributs que no he trobat.\n\n{attributes}\n\nLa plantilla no obté cap valor quan llegeix un d'aquests atributs.\n\n[Edita l'ajudant de plantilla]({edit}) i fes servir atributs que les entitats proporcionin.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) llegeix atributs que no he trobat.\n\n{attributes}\n\nLa plantilla no obté cap valor quan llegeix un d'aquests atributs.\n\n[Edita l'ajudant de plantilla]({edit}) i fes servir atributs que les entitats proporcionin.\n\nSpook El teu col·lega.",
             "title": "{helper} llegeix atributs que no he trobat"
         },
         "automation_never_true_templates": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) té plantilles que no es poden complir mai, passi el que passi a casa teva.\n\n{templates}\n\nTal com estan escrites, no donen mai `true`. Una condició que en tingui una no es compleix mai, un disparador no es dispara mai, i una espera només acaba quan s'esgota el temps. En un `not_to` o `not_from`, no ometen res.\n\nNormalment són cometes al voltant de la plantilla, claus que falten, o `on` on una condició necessita `true`. Més informació en detalla totes les causes.\n\n[Edita l'automatització]({edit}) i fes que cada plantilla doni `true` quan s'hagi de complir. Un disparador d'estat o una condició d'estat no renderitza mai una plantilla a `to`, `from`, `not_to`, `not_from` o `state`: fes-hi servir un disparador o una condició de plantilla.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) té plantilles que no es poden complir mai, passi el que passi a casa teva.\n\n{templates}\n\nTal com estan escrites, no donen mai `true`. Una condició que en tingui una no es compleix mai, un disparador no es dispara mai, i una espera només acaba quan s'esgota el temps. En un `not_to` o `not_from`, no ometen res.\n\nNormalment són cometes al voltant de la plantilla, claus que falten, o `on` on una condició necessita `true`. Més informació en detalla totes les causes.\n\n[Edita l'automatització]({edit}) i fes que cada plantilla doni `true` quan s'hagi de complir. Un disparador d'estat o una condició d'estat no renderitza mai una plantilla a `to`, `from`, `not_to`, `not_from` o `state`: fes-hi servir un disparador o una condició de plantilla.\n\nSpook El teu col·lega.",
             "title": "{automation} té plantilles que no es poden complir mai"
         },
         "automation_unknown_config_entry_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) té accions que no poden fer servir les integracions que s'hi van triar.\n\n{config_entries}\n\nHe trobat una opció triada que ja no existeix o que pertany a una integració diferent. Un pas que la faci servir no es pot executar.\n\n[Edita l'automatització]({edit}) i torna a triar la integració a cada acció afectada.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) té accions que no poden fer servir les integracions que s'hi van triar.\n\n{config_entries}\n\nHe trobat una opció triada que ja no existeix o que pertany a una integració diferent. Un pas que la faci servir no es pot executar.\n\n[Edita l'automatització]({edit}) i torna a triar la integració a cada acció afectada.\n\nSpook El teu col·lega.",
             "title": "{automation} té accions on has de tornar a triar una integració"
         },
         "automation_unknown_icons": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) fa servir icones que no he trobat.\n\n{icons}\n\nAquestes icones es mostren com a espais buits.\n\n[Edita l'automatització]({edit}) i tria'n de noves al selector d'icones.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) fa servir icones que no he trobat.\n\n{icons}\n\nAquestes icones es mostren com a espais buits.\n\n[Edita l'automatització]({edit}) i tria'n de noves al selector d'icones.\n\nSpook El teu col·lega.",
             "title": "{automation} fa servir icones que no he trobat"
         },
         "automation_unknown_user_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) encara esmenta comptes d'usuari que ja no existeixen.\n\n{users}\n\nUna comprovació d'un d'aquests usuaris ja no pot coincidir amb ningú.\n\n[Edita l'automatització]({edit}) i tria els usuaris actuals, o elimina la comprovació.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) encara esmenta comptes d'usuari que ja no existeixen.\n\n{users}\n\nUna comprovació d'un d'aquests usuaris ja no pot coincidir amb ningú.\n\n[Edita l'automatització]({edit}) i tria els usuaris actuals, o elimina la comprovació.\n\nSpook El teu col·lega.",
             "title": "{automation} esmenta comptes d'usuari que ja no existeixen"
         },
         "lovelace_unknown_icons": {
-            "description": "[{dashboard}]({edit}) fa servir icones que no he trobat.\n\n{icons}\n\nAquestes icones es mostren com a espais buits. He comprovat les Material Design Icons que porta Home Assistant (versió {version}).\n\n[Edita el panell]({edit}) i tria icones que les substitueixin. Per a la icona de la barra lateral, obre la configuració del panell.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{dashboard}]({edit}) fa servir icones que no he trobat.\n\n{icons}\n\nAquestes icones es mostren com a espais buits. He comprovat les Material Design Icons que porta Home Assistant (versió {version}).\n\n[Edita el panell]({edit}) i tria icones que les substitueixin. Per a la icona de la barra lateral, obre la configuració del panell.\n\nSpook El teu col·lega.",
             "title": "{dashboard} fa servir icones que no he trobat"
         },
         "lovelace_unknown_user_references": {
-            "description": "[{dashboard}]({edit}) encara esmenta comptes d'usuari que ja no existeixen.\n\n{users}\n\nTot el que només és visible per a aquests usuaris queda amagat per a tothom. Una exempció de confirmació per a ells ja no s'aplica.\n\n[Edita el panell]({edit}) i actualitza els usuaris als paràmetres afectats, o elimina els paràmetres que ja no necessitis.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{dashboard}]({edit}) encara esmenta comptes d'usuari que ja no existeixen.\n\n{users}\n\nTot el que només és visible per a aquests usuaris queda amagat per a tothom. Una exempció de confirmació per a ells ja no s'aplica.\n\n[Edita el panell]({edit}) i actualitza els usuaris als paràmetres afectats, o elimina els paràmetres que ja no necessitis.\n\nSpook El teu col·lega.",
             "title": "{dashboard} esmenta comptes d'usuari que ja no existeixen"
         },
         "lovelace_unknown_theme_references": {
-            "description": "[{dashboard}]({edit}) demana temes que no he trobat.\n\n{themes}\n\nLes targetes, seccions i vistes que fan servir aquests temes reben l'aspecte per defecte.\n\n[Edita el panell]({edit}) i tria un tema diferent, o torna a afegir el que falta.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{dashboard}]({edit}) demana temes que no he trobat.\n\n{themes}\n\nLes targetes, seccions i vistes que fan servir aquests temes reben l'aspecte per defecte.\n\n[Edita el panell]({edit}) i tria un tema diferent, o torna a afegir el que falta.\n\nSpook El teu col·lega.",
             "title": "{dashboard} fa servir temes que ja no existeixen"
         },
         "script_never_true_templates": {
-            "description": "[{script}]({edit}) (`{entity_id}`) té plantilles que no es poden complir mai, passi el que passi a casa teva.\n\n{templates}\n\nTal com estan escrites, no donen mai `true`. Una condició que en tingui una no es compleix mai, i una espera només acaba quan s'esgota el temps. En un `not_to` o `not_from`, una espera acaba amb qualsevol canvi.\n\nNormalment són cometes al voltant de la plantilla, claus que falten, o `on` on una condició necessita `true`. Més informació en detalla totes les causes.\n\n[Edita l'script]({edit}) i fes que cada plantilla doni `true` quan s'hagi de complir. Un disparador d'estat o una condició d'estat no renderitza mai una plantilla a `to`, `from`, `not_to`, `not_from` o `state`: fes-hi servir un disparador o una condició de plantilla.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) té plantilles que no es poden complir mai, passi el que passi a casa teva.\n\n{templates}\n\nTal com estan escrites, no donen mai `true`. Una condició que en tingui una no es compleix mai, i una espera només acaba quan s'esgota el temps. En un `not_to` o `not_from`, una espera acaba amb qualsevol canvi.\n\nNormalment són cometes al voltant de la plantilla, claus que falten, o `on` on una condició necessita `true`. Més informació en detalla totes les causes.\n\n[Edita l'script]({edit}) i fes que cada plantilla doni `true` quan s'hagi de complir. Un disparador d'estat o una condició d'estat no renderitza mai una plantilla a `to`, `from`, `not_to`, `not_from` o `state`: fes-hi servir un disparador o una condició de plantilla.\n\nSpook El teu col·lega.",
             "title": "{script} té plantilles que no es poden complir mai"
         },
         "script_unknown_config_entry_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) té accions que no poden fer servir les integracions que s'hi van triar.\n\n{config_entries}\n\nHe trobat una opció triada que ja no existeix o que pertany a una integració diferent. Un pas que la faci servir no es pot executar.\n\n[Edita l'script]({edit}) i torna a triar la integració a cada acció afectada.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) té accions que no poden fer servir les integracions que s'hi van triar.\n\n{config_entries}\n\nHe trobat una opció triada que ja no existeix o que pertany a una integració diferent. Un pas que la faci servir no es pot executar.\n\n[Edita l'script]({edit}) i torna a triar la integració a cada acció afectada.\n\nSpook El teu col·lega.",
             "title": "{script} té accions on has de tornar a triar una integració"
         },
         "script_unknown_icons": {
-            "description": "[{script}]({edit}) (`{entity_id}`) fa servir icones que no he trobat.\n\n{icons}\n\nAquestes icones es mostren com a espais buits.\n\n[Edita l'script]({edit}) i tria'n de noves al selector d'icones.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) fa servir icones que no he trobat.\n\n{icons}\n\nAquestes icones es mostren com a espais buits.\n\n[Edita l'script]({edit}) i tria'n de noves al selector d'icones.\n\nSpook El teu col·lega.",
             "title": "{script} fa servir icones que no he trobat"
         },
         "script_unknown_user_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) encara esmenta comptes d'usuari que ja no existeixen.\n\n{users}\n\nUna comprovació d'un d'aquests usuaris ja no pot coincidir amb ningú.\n\n[Edita l'script]({edit}) i tria els usuaris actuals, o elimina la comprovació.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) encara esmenta comptes d'usuari que ja no existeixen.\n\n{users}\n\nUna comprovació d'un d'aquests usuaris ja no pot coincidir amb ningú.\n\n[Edita l'script]({edit}) i tria els usuaris actuals, o elimina la comprovació.\n\nSpook El teu col·lega.",
             "title": "{script} esmenta comptes d'usuari que ja no existeixen"
         },
         "template_unknown_attribute_references_yaml": {
-            "description": "{name} (`{entity_id}`) llegeix atributs que no he trobat.\n\n{attributes}\n\nLa plantilla no obté cap valor quan llegeix un d'aquests atributs.\n\nA la secció `template:` de la teva configuració YAML, fes servir atributs que les entitats proporcionin. Després, torna a carregar les teves entitats de plantilla.\n\nSpook 👻 El teu col·lega.",
+            "description": "{name} (`{entity_id}`) llegeix atributs que no he trobat.\n\n{attributes}\n\nLa plantilla no obté cap valor quan llegeix un d'aquests atributs.\n\nA la secció `template:` de la teva configuració YAML, fes servir atributs que les entitats proporcionin. Després, torna a carregar les teves entitats de plantilla.\n\nSpook El teu col·lega.",
             "title": "{name} llegeix atributs que no he trobat"
         },
         "template_unknown_service_references_yaml": {
-            "description": "{name} (`{entity_id}`) crida accions que no he trobat a Home Assistant.\n\n{services}\n\nLa plantilla no pot executar aquestes accions.\n\nA la secció `template:` de la teva configuració YAML, tria accions que les substitueixin, o restaura la integració que les proporcionava. Després, torna a carregar les teves entitats de plantilla.\n\nSpook 👻 El teu col·lega.",
+            "description": "{name} (`{entity_id}`) crida accions que no he trobat a Home Assistant.\n\n{services}\n\nLa plantilla no pot executar aquestes accions.\n\nA la secció `template:` de la teva configuració YAML, tria accions que les substitueixin, o restaura la integració que les proporcionava. Després, torna a carregar les teves entitats de plantilla.\n\nSpook El teu col·lega.",
             "title": "{name} crida accions que ja no existeixen"
         },
         "unknown_icons": {
-            "description": "La teva configuració fa servir icones que no he pogut trobar a les Material Design Icons incloses amb Home Assistant (versió {version}).\n\n{icons}\n\nAl lloc de cada icona hi apareix un espai buit.\n\nTria un recanvi allà on es va definir la icona. Per a una entitat, un ajudant, una zona, una àrea, una planta o una etiqueta, obre'n la configuració. Per a una categoria, obre la llista on la fas servir. Per a una personalització en YAML, edita `customize:`.\n\nSpook 👻 El teu col·lega.",
+            "description": "La teva configuració fa servir icones que no he pogut trobar a les Material Design Icons incloses amb Home Assistant (versió {version}).\n\n{icons}\n\nAl lloc de cada icona hi apareix un espai buit.\n\nTria un recanvi allà on es va definir la icona. Per a una entitat, un ajudant, una zona, una àrea, una planta o una etiqueta, obre'n la configuració. Per a una categoria, obre la llista on la fas servir. Per a una personalització en YAML, edita `customize:`.\n\nSpook El teu col·lega.",
             "title": "La teva configuració fa servir icones que no es veuran"
         },
         "template_unknown_entity_references_yaml": {
-            "description": "{name} (`{entity_id}`) encara fa servir noms d'entitat que no he trobat a casa teva.\n\n{entities}\n\nLa plantilla no pot llegir cap valor actual d'aquestes entitats.\n\nA la secció `template:` de la teva configuració YAML, fes servir els ID d'entitat actuals, o elimina els antics. Després, torna a carregar les teves entitats de plantilla.\n\nSpook 👻 El teu col·lega.",
+            "description": "{name} (`{entity_id}`) encara fa servir noms d'entitat que no he trobat a casa teva.\n\n{entities}\n\nLa plantilla no pot llegir cap valor actual d'aquestes entitats.\n\nA la secció `template:` de la teva configuració YAML, fes servir els ID d'entitat actuals, o elimina els antics. Després, torna a carregar les teves entitats de plantilla.\n\nSpook El teu col·lega.",
             "title": "{name} fa servir coses que ja no existeixen"
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) fa servir funcions de plantilla en un lloc on les plantilles no les poden fer servir.\n\n{limited_functions}\n\nAlgunes plantilles es calculen on no es pot consultar res de casa teva: les `trigger_variables`, parts d'un disparador com l'`at` d'un disparador horari, un `enabled` amb plantilla, i els disparadors d'un `wait_for_trigger`. Allà, aquestes fallen sempre. A `trigger_variables`, l'automatització no s'executa mai. En un disparador, aquell disparador no es dispara mai.\n\n[Edita l'automatització]({edit}). Per a les `trigger_variables` i els disparadors, fes servir un valor fix, o un disparador basat en el que canvia. Per a l'`enabled` d'una condició, posa-hi al costat una condició de plantilla. Per a un `wait_for_trigger`, calcula el valor abans en un pas `variables`.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) fa servir funcions de plantilla en un lloc on les plantilles no les poden fer servir.\n\n{limited_functions}\n\nAlgunes plantilles es calculen on no es pot consultar res de casa teva: les `trigger_variables`, parts d'un disparador com l'`at` d'un disparador horari, un `enabled` amb plantilla, i els disparadors d'un `wait_for_trigger`. Allà, aquestes fallen sempre. A `trigger_variables`, l'automatització no s'executa mai. En un disparador, aquell disparador no es dispara mai.\n\n[Edita l'automatització]({edit}). Per a les `trigger_variables` i els disparadors, fes servir un valor fix, o un disparador basat en el que canvia. Per a l'`enabled` d'una condició, posa-hi al costat una condició de plantilla. Per a un `wait_for_trigger`, calcula el valor abans en un pas `variables`.\n\nSpook El teu col·lega.",
             "title": "{automation} fa servir funcions de plantilla on no poden funcionar"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) té disparadors d'esdeveniment que esperen un dispositiu que Home Assistant ha dividit en un dispositiu per integració.\n\n{split_device_event_triggers}\n\nDes de Home Assistant 2026.8, cada part té el seu propi ID, i els esdeveniments arriben amb l'ID nou. Aquests disparadors no es disparen mai.\n\n[Edita l'automatització]({edit}) i, a les dades de l'esdeveniment de cada disparador, substitueix el `device_id` antic pel nou que surt a la llista de dalt. Fes el mateix amb qualsevol `wait_for_trigger` de les accions.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) té disparadors d'esdeveniment que esperen un dispositiu que Home Assistant ha dividit en un dispositiu per integració.\n\n{split_device_event_triggers}\n\nDes de Home Assistant 2026.8, cada part té el seu propi ID, i els esdeveniments arriben amb l'ID nou. Aquests disparadors no es disparen mai.\n\n[Edita l'automatització]({edit}) i, a les dades de l'esdeveniment de cada disparador, substitueix el `device_id` antic pel nou que surt a la llista de dalt. Fes el mateix amb qualsevol `wait_for_trigger` de les accions.\n\nSpook El teu col·lega.",
             "title": "{automation} espera esdeveniments de dispositius que s'han dividit"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) fa servir dispositius que Home Assistant ha dividit en un dispositiu per integració.\n\n{split_devices}\n\nDes de Home Assistant 2026.8, un dispositiu que pertanyia a més d'una integració és un dispositiu per integració, cadascun amb el seu propi ID. De moment l'ID antic encara arriba als dispositius nous, així que això continuarà funcionant fins a Home Assistant 2027.8.\n\n[Edita l'automatització]({edit}) i torna a triar el dispositiu: l'editor ofereix el que n'ha ocupat el lloc.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) fa servir dispositius que Home Assistant ha dividit en un dispositiu per integració.\n\n{split_devices}\n\nDes de Home Assistant 2026.8, un dispositiu que pertanyia a més d'una integració és un dispositiu per integració, cadascun amb el seu propi ID. De moment l'ID antic encara arriba als dispositius nous, així que això continuarà funcionant fins a Home Assistant 2027.8.\n\n[Edita l'automatització]({edit}) i torna a triar el dispositiu: l'editor ofereix el que n'ha ocupat el lloc.\n\nSpook El teu col·lega.",
             "title": "{automation} fa servir dispositius que s'han dividit"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) té plantilles que comparen un estat amb un número, o amb `true` o `false`.\n\n{states_compared}\n\nUn estat sempre és text, encara que sembli un número. Així que la comprovació sempre dona el mateix, i el disparador, la condició o el pas on és no fa mai el que sembla que digui.\n\n[Edita l'automatització]({edit}) i compara amb text, com `is_state('switch.kitchen', 'on')`, o converteix abans l'estat en un número: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) té plantilles que comparen un estat amb un número, o amb `true` o `false`.\n\n{states_compared}\n\nUn estat sempre és text, encara que sembli un número. Així que la comprovació sempre dona el mateix, i el disparador, la condició o el pas on és no fa mai el que sembla que digui.\n\n[Edita l'automatització]({edit}) i compara amb text, com `is_state('switch.kitchen', 'on')`, o converteix abans l'estat en un número: `states('sensor.people_home') | int(0) == 2`.\n\nSpook El teu col·lega.",
             "title": "{automation} compara estats amb números"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) té plantilles que fan càlculs amb un estat tal com és.\n\n{states_as_numbers}\n\nUn estat sempre és text, encara que sembli un número. La plantilla s'hi atura, així que el disparador, la condició o el pas on és falla sempre.\n\n[Edita l'automatització]({edit}) i converteix abans l'estat en un número, amb un valor per defecte per quan no ho sigui: `states('sensor.temperature') | float(0) > 20`, o `| int(0)` per a nombres enters.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) té plantilles que fan càlculs amb un estat tal com és.\n\n{states_as_numbers}\n\nUn estat sempre és text, encara que sembli un número. La plantilla s'hi atura, així que el disparador, la condició o el pas on és falla sempre.\n\n[Edita l'automatització]({edit}) i converteix abans l'estat en un número, amb un valor per defecte per quan no ho sigui: `states('sensor.temperature') | float(0) > 20`, o `| int(0)` per a nombres enters.\n\nSpook El teu col·lega.",
             "title": "{automation} fa servir estats com a números"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) té plantilles que criden funcions que Home Assistant no té.\n\n{functions}\n\nUna plantilla s'atura quan arriba a una d'aquestes, així que el disparador, la condició o el pas on és falla sempre.\n\nNormalment és un error d'escriptura, com `state()` on es volia dir `states()`, o una funció d'una integració que ja no està instal·lada.\n\n[Edita l'automatització]({edit}) i fes servir una funció que Home Assistant tingui, o torna a instal·lar la integració que l'afegeix.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) té plantilles que criden funcions que Home Assistant no té.\n\n{functions}\n\nUna plantilla s'atura quan arriba a una d'aquestes, així que el disparador, la condició o el pas on és falla sempre.\n\nNormalment és un error d'escriptura, com `state()` on es volia dir `states()`, o una funció d'una integració que ja no està instal·lada.\n\n[Edita l'automatització]({edit}) i fes servir una funció que Home Assistant tingui, o torna a instal·lar la integració que l'afegeix.\n\nSpook El teu col·lega.",
             "title": "{automation} crida funcions de plantilla que Home Assistant no té"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) té plantilles que llegeixen noms als quals res no dona cap valor.\n\n{variables}\n\nUn nom així surt buit, així que una comparació amb ell acaba sempre igual. Si es llegeix un nivell més endins, com `sensor.temperature`, la plantilla s'atura.\n\nNormalment és text sense cometes, com `off` on es volia dir `'off'`, o una variable que l'automatització no defineix mai.\n\n[Edita l'automatització]({edit}) i posa el text entre cometes, o dona un valor a la variable sota `variables`.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) té plantilles que llegeixen noms als quals res no dona cap valor.\n\n{variables}\n\nUn nom així surt buit, així que una comparació amb ell acaba sempre igual. Si es llegeix un nivell més endins, com `sensor.temperature`, la plantilla s'atura.\n\nNormalment és text sense cometes, com `off` on es volia dir `'off'`, o una variable que l'automatització no defineix mai.\n\n[Edita l'automatització]({edit}) i posa el text entre cometes, o dona un valor a la variable sota `variables`.\n\nSpook El teu col·lega.",
             "title": "{automation} llegeix variables de plantilla que no reben mai cap valor"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) passa entitats a accions que només funcionen amb un altre tipus d'entitat.\n\n{targets}\n\nUna acció com `input_number.set_value` només funciona amb entitats `input_number`. Si rep una entitat `number`, no fa res, i l'automatització continua com si hagués funcionat.\n\n[Edita l'automatització]({edit}) i fes servir l'acció del tipus de la mateixa entitat, com `number.set_value` per a una entitat `number`, o tria l'entitat per a la qual era l'acció.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) passa entitats a accions que només funcionen amb un altre tipus d'entitat.\n\n{targets}\n\nUna acció com `input_number.set_value` només funciona amb entitats `input_number`. Si rep una entitat `number`, no fa res, i l'automatització continua com si hagués funcionat.\n\n[Edita l'automatització]({edit}) i fes servir l'acció del tipus de la mateixa entitat, com `number.set_value` per a una entitat `number`, o tria l'entitat per a la qual era l'acció.\n\nSpook El teu col·lega.",
             "title": "{automation} passa a les accions un tipus d'entitat que no toca"
         },
         "energy_unknown_solar_forecasts": {
@@ -2396,7 +2396,7 @@
                 "step": {
                     "init": {
                         "title": "El teu panell d'energia fa servir previsions solars que ja no existeixen",
-                        "description": "Les teves plaques solars treuen la previsió d'integracions que ja no existeixen.\n\n{config_entries}\n\nEl panell d'energia no en mostra cap previsió. La configuració d'energia només llista les previsions que existeixen, així que allà no hi ha res per desmarcar.\n\nHas tornat a afegir la integració? Tria-la a la [configuració d'energia](/config/energy), a les teves plaques solars. O et trec jo les antigues. Les teves plaques solars i el seu historial es queden.\n\nSpook 👻 El teu col·lega.",
+                        "description": "Les teves plaques solars treuen la previsió d'integracions que ja no existeixen.\n\n{config_entries}\n\nEl panell d'energia no en mostra cap previsió. La configuració d'energia només llista les previsions que existeixen, així que allà no hi ha res per desmarcar.\n\nHas tornat a afegir la integració? Tria-la a la [configuració d'energia](/config/energy), a les teves plaques solars. O et trec jo les antigues. Les teves plaques solars i el seu historial es queden.\n\nSpook El teu col·lega.",
                         "menu_options": {
                             "remove": "Treu-les de la configuració d'energia",
                             "manage": "Ja ho faré jo",
@@ -2413,47 +2413,47 @@
         },
         "lovelace_public_www_files": {
             "title": "Qualsevol pot baixar els fitxers de {folder}",
-            "description": "La carpeta `{folder}` conté fitxers que no són codi de panell, i no he trobat cap enllaç que hi porti. Fitxers: {count}\n\n{files}\n\nHome Assistant serveix la carpeta `www` a `/local/` sense demanar cap inici de sessió. Qualsevol que pugui arribar al teu Home Assistant, i sàpiga o endevini el nom d'un fitxer, el pot baixar. Normalment és una integració que hi desa fitxers per a un panell, com captures de càmera.\n\nEsbrina quina integració hi escriu, i si pot desar els fitxers en un altre lloc. Es fan servir en algun lloc on no he mirat, o no passa res si són públics? Ignora aquesta reparació, i deixaré aquesta carpeta en pau. Més informació diu on he mirat.\n\nSpook 👻 El teu col·lega."
+            "description": "La carpeta `{folder}` conté fitxers que no són codi de panell, i no he trobat cap enllaç que hi porti. Fitxers: {count}\n\n{files}\n\nHome Assistant serveix la carpeta `www` a `/local/` sense demanar cap inici de sessió. Qualsevol que pugui arribar al teu Home Assistant, i sàpiga o endevini el nom d'un fitxer, el pot baixar. Normalment és una integració que hi desa fitxers per a un panell, com captures de càmera.\n\nEsbrina quina integració hi escriu, i si pot desar els fitxers en un altre lloc. Es fan servir en algun lloc on no he mirat, o no passa res si són públics? Ignora aquesta reparació, i deixaré aquesta carpeta en pau. Més informació diu on he mirat.\n\nSpook El teu col·lega."
         },
         "lovelace_unknown_device_references": {
-            "description": "El panell [{dashboard}]({edit}) fa servir dispositius que no he trobat a casa teva.\n\n{devices}\n\nUna acció sobre aquests elements no fa res, i una targeta no en mostra res.\n\n[Edita el panell]({edit}) i tria el dispositiu que n'ha ocupat el lloc, o treu-los.\n\nSpook 👻 El teu col·lega.",
+            "description": "El panell [{dashboard}]({edit}) fa servir dispositius que no he trobat a casa teva.\n\n{devices}\n\nUna acció sobre aquests elements no fa res, i una targeta no en mostra res.\n\n[Edita el panell]({edit}) i tria el dispositiu que n'ha ocupat el lloc, o treu-los.\n\nSpook El teu col·lega.",
             "title": "{dashboard} fa servir dispositius que ja no existeixen"
         },
         "lovelace_unknown_floor_references": {
-            "description": "El panell [{dashboard}]({edit}) fa servir plantes que no he trobat a casa teva.\n\n{floors}\n\nUna acció sobre aquests elements no fa res, i una targeta no en mostra res.\n\n[Edita el panell]({edit}) i tria les plantes que volies, o treu-les.\n\nSpook 👻 El teu col·lega.",
+            "description": "El panell [{dashboard}]({edit}) fa servir plantes que no he trobat a casa teva.\n\n{floors}\n\nUna acció sobre aquests elements no fa res, i una targeta no en mostra res.\n\n[Edita el panell]({edit}) i tria les plantes que volies, o treu-les.\n\nSpook El teu col·lega.",
             "title": "{dashboard} fa servir plantes que ja no existeixen"
         },
         "lovelace_unknown_label_references": {
-            "description": "El panell [{dashboard}]({edit}) fa servir etiquetes que no he trobat a casa teva.\n\n{labels}\n\nUna acció sobre aquests elements no fa res, i una targeta no en mostra res.\n\n[Edita el panell]({edit}) i tria les etiquetes que volies, o treu-les.\n\nSpook 👻 El teu col·lega.",
+            "description": "El panell [{dashboard}]({edit}) fa servir etiquetes que no he trobat a casa teva.\n\n{labels}\n\nUna acció sobre aquests elements no fa res, i una targeta no en mostra res.\n\n[Edita el panell]({edit}) i tria les etiquetes que volies, o treu-les.\n\nSpook El teu col·lega.",
             "title": "{dashboard} fa servir etiquetes que ja no existeixen"
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) fa servir funcions de plantilla en un lloc on les plantilles no les poden fer servir.\n\n{limited_functions}\n\nUn `enabled` amb plantilla d'una condició, i els disparadors d'un `wait_for_trigger`, es calculen abans que es pugui consultar res de casa teva. Allà, aquestes fallen sempre: el pas de la condició falla, o el disparador no s'arriba a configurar mai.\n\n[Edita l'script]({edit}). Per a l'`enabled` d'una condició, posa-hi al costat una condició de plantilla. Per a un `wait_for_trigger`, calcula el valor abans en un pas `variables`.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) fa servir funcions de plantilla en un lloc on les plantilles no les poden fer servir.\n\n{limited_functions}\n\nUn `enabled` amb plantilla d'una condició, i els disparadors d'un `wait_for_trigger`, es calculen abans que es pugui consultar res de casa teva. Allà, aquestes fallen sempre: el pas de la condició falla, o el disparador no s'arriba a configurar mai.\n\n[Edita l'script]({edit}). Per a l'`enabled` d'una condició, posa-hi al costat una condició de plantilla. Per a un `wait_for_trigger`, calcula el valor abans en un pas `variables`.\n\nSpook El teu col·lega.",
             "title": "{script} fa servir funcions de plantilla on no poden funcionar"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) fa servir dispositius que Home Assistant ha dividit en un dispositiu per integració.\n\n{split_devices}\n\nDes de Home Assistant 2026.8, un dispositiu que pertanyia a més d'una integració és un dispositiu per integració, cadascun amb el seu propi ID. De moment l'ID antic encara arriba als dispositius nous, així que això continuarà funcionant fins a Home Assistant 2027.8.\n\n[Edita l'script]({edit}) i torna a triar el dispositiu: l'editor ofereix el que n'ha ocupat el lloc.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) fa servir dispositius que Home Assistant ha dividit en un dispositiu per integració.\n\n{split_devices}\n\nDes de Home Assistant 2026.8, un dispositiu que pertanyia a més d'una integració és un dispositiu per integració, cadascun amb el seu propi ID. De moment l'ID antic encara arriba als dispositius nous, així que això continuarà funcionant fins a Home Assistant 2027.8.\n\n[Edita l'script]({edit}) i torna a triar el dispositiu: l'editor ofereix el que n'ha ocupat el lloc.\n\nSpook El teu col·lega.",
             "title": "{script} fa servir dispositius que s'han dividit"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) té plantilles que comparen un estat amb un número, o amb `true` o `false`.\n\n{states_compared}\n\nUn estat sempre és text, encara que sembli un número. Així que la comprovació sempre dona el mateix, i el pas on és no fa mai el que sembla que digui.\n\n[Edita l'script]({edit}) i compara amb text, com `is_state('switch.kitchen', 'on')`, o converteix abans l'estat en un número: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) té plantilles que comparen un estat amb un número, o amb `true` o `false`.\n\n{states_compared}\n\nUn estat sempre és text, encara que sembli un número. Així que la comprovació sempre dona el mateix, i el pas on és no fa mai el que sembla que digui.\n\n[Edita l'script]({edit}) i compara amb text, com `is_state('switch.kitchen', 'on')`, o converteix abans l'estat en un número: `states('sensor.people_home') | int(0) == 2`.\n\nSpook El teu col·lega.",
             "title": "{script} compara estats amb números"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) té plantilles que fan càlculs amb un estat tal com és.\n\n{states_as_numbers}\n\nUn estat sempre és text, encara que sembli un número. La plantilla s'hi atura, així que el pas on és falla sempre.\n\n[Edita l'script]({edit}) i converteix abans l'estat en un número, amb un valor per defecte per quan no ho sigui: `states('sensor.temperature') | float(0) > 20`, o `| int(0)` per a nombres enters.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) té plantilles que fan càlculs amb un estat tal com és.\n\n{states_as_numbers}\n\nUn estat sempre és text, encara que sembli un número. La plantilla s'hi atura, així que el pas on és falla sempre.\n\n[Edita l'script]({edit}) i converteix abans l'estat en un número, amb un valor per defecte per quan no ho sigui: `states('sensor.temperature') | float(0) > 20`, o `| int(0)` per a nombres enters.\n\nSpook El teu col·lega.",
             "title": "{script} fa servir estats com a números"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) té plantilles que criden funcions que Home Assistant no té.\n\n{functions}\n\nUna plantilla s'atura quan arriba a una d'aquestes, així que el pas on és falla sempre.\n\nNormalment és un error d'escriptura, com `state()` on es volia dir `states()`, o una funció d'una integració que ja no està instal·lada.\n\n[Edita l'script]({edit}) i fes servir una funció que Home Assistant tingui, o torna a instal·lar la integració que l'afegeix.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) té plantilles que criden funcions que Home Assistant no té.\n\n{functions}\n\nUna plantilla s'atura quan arriba a una d'aquestes, així que el pas on és falla sempre.\n\nNormalment és un error d'escriptura, com `state()` on es volia dir `states()`, o una funció d'una integració que ja no està instal·lada.\n\n[Edita l'script]({edit}) i fes servir una funció que Home Assistant tingui, o torna a instal·lar la integració que l'afegeix.\n\nSpook El teu col·lega.",
             "title": "{script} crida funcions de plantilla que Home Assistant no té"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) passa entitats a accions que només funcionen amb un altre tipus d'entitat.\n\n{targets}\n\nUna acció com `input_number.set_value` només funciona amb entitats `input_number`. Si rep una entitat `number`, no fa res, i l'script continua com si hagués funcionat.\n\n[Edita l'script]({edit}) i fes servir l'acció del tipus de la mateixa entitat, com `number.set_value` per a una entitat `number`, o tria l'entitat per a la qual era l'acció.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) passa entitats a accions que només funcionen amb un altre tipus d'entitat.\n\n{targets}\n\nUna acció com `input_number.set_value` només funciona amb entitats `input_number`. Si rep una entitat `number`, no fa res, i l'script continua com si hagués funcionat.\n\n[Edita l'script]({edit}) i fes servir l'acció del tipus de la mateixa entitat, com `number.set_value` per a una entitat `number`, o tria l'entitat per a la qual era l'acció.\n\nSpook El teu col·lega.",
             "title": "{script} passa a les accions un tipus d'entitat que no toca"
         },
         "spook_tools_not_selected": {
             "title": "{name} té assistents sense les eines de Spook",
-            "description": "A {name}, aquests tenen seleccionada l'API **Home Assistant**, i no l'API **Spook**.\n\n{assistants}\n\nAbans les meves eines venien amb l'API **Home Assistant**. Ara són una API pròpia, **Spook**, i un assistent només les rep quan està seleccionada.\n\n[Obre {name}]({edit}) i selecciona l'API **Spook** a la configuració de cadascun, al costat de **Home Assistant**. No t'hi interessen les meves eines? Ignora aquesta reparació.\n\nSpook 👻 El teu col·lega."
+            "description": "A {name}, aquests tenen seleccionada l'API **Home Assistant**, i no l'API **Spook**.\n\n{assistants}\n\nAbans les meves eines venien amb l'API **Home Assistant**. Ara són una API pròpia, **Spook**, i un assistent només les rep quan està seleccionada.\n\n[Obre {name}]({edit}) i selecciona l'API **Spook** a la configuració de cadascun, al costat de **Home Assistant**. No t'hi interessen les meves eines? Ignora aquesta reparació.\n\nSpook El teu col·lega."
         },
         "spook_unusable_icon_files": {
             "title": "No puc fer servir el fitxer d'icona {file}",
@@ -2461,7 +2461,7 @@
                 "step": {
                     "init": {
                         "title": "No puc fer servir el fitxer d'icona {file}",
-                        "description": "Cada fitxer SVG de la carpeta `{folder}` de la teva configuració és una icona, `{icon}` en aquest cas. Tal com està, no el puc fer servir.\n\n`{folder}/{file}`: {reason}.\n\nFins que no pugui, `{icon}` es mostra com un espai buit, allà on es faci servir.\n\nEl puc netejar al meu panell: formes i traços convertits en camins plens, transformacions aplicades, colors fora, escalat a la quadrícula. Veus el resultat abans que es desi res. O canvia el fitxer tu mateix. No havia de ser una icona? Treu-lo de la carpeta.\n\nSpook 👻 El teu col·lega.",
+                        "description": "Cada fitxer SVG de la carpeta `{folder}` de la teva configuració és una icona, `{icon}` en aquest cas. Tal com està, no el puc fer servir.\n\n`{folder}/{file}`: {reason}.\n\nFins que no pugui, `{icon}` es mostra com un espai buit, allà on es faci servir.\n\nEl puc netejar al meu panell: formes i traços convertits en camins plens, transformacions aplicades, colors fora, escalat a la quadrícula. Veus el resultat abans que es desi res. O canvia el fitxer tu mateix. No havia de ser una icona? Treu-lo de la carpeta.\n\nSpook El teu col·lega.",
                         "menu_options": {
                             "clean_up": "Neteja'l al panell de Spook",
                             "manage": "Ja canviaré jo el fitxer",
@@ -2478,64 +2478,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) té plantilles a les seves accions que no es poden complir mai, passi el que passi a casa teva.\n\n{templates}\n\nTal com estan escrites, no donen mai `true`. Una condició que en tingui una atura l'acció allà mateix, i una espera només acaba quan s'esgota el temps. En un `not_to` o `not_from`, una espera acaba amb qualsevol canvi.\n\nNormalment són cometes al voltant de la plantilla, claus que falten, o `on` on una condició necessita `true`. Més informació en detalla totes les causes.\n\n[Edita l'ajudant de plantilla]({edit}) i fes que cada plantilla doni `true` quan s'hagi de complir. Un disparador d'estat o una condició d'estat no renderitza mai una plantilla a `to`, `from`, `not_to`, `not_from` o `state`: fes-hi servir un disparador o una condició de plantilla.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) té plantilles a les seves accions que no es poden complir mai, passi el que passi a casa teva.\n\n{templates}\n\nTal com estan escrites, no donen mai `true`. Una condició que en tingui una atura l'acció allà mateix, i una espera només acaba quan s'esgota el temps. En un `not_to` o `not_from`, una espera acaba amb qualsevol canvi.\n\nNormalment són cometes al voltant de la plantilla, claus que falten, o `on` on una condició necessita `true`. Més informació en detalla totes les causes.\n\n[Edita l'ajudant de plantilla]({edit}) i fes que cada plantilla doni `true` quan s'hagi de complir. Un disparador d'estat o una condició d'estat no renderitza mai una plantilla a `to`, `from`, `not_to`, `not_from` o `state`: fes-hi servir un disparador o una condició de plantilla.\n\nSpook El teu col·lega.",
             "title": "{helper} té plantilles que no es poden complir mai"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) té plantilles als seus disparadors, condicions o accions que no es poden complir mai, passi el que passi a casa teva.\n\n{templates}\n\nTal com estan escrites, no donen mai `true`. Un disparador que en tingui una no es dispara mai, així que l'entitat no s'actualitza mai. Una condició no es compleix mai, i una espera només acaba quan s'esgota el temps. En un `not_to` o `not_from`, es disparen amb cada canvi.\n\nNormalment són cometes al voltant de la plantilla, claus que falten, o `on` on una condició necessita `true`. Més informació en detalla totes les causes.\n\nAquesta entitat de plantilla és a la teva configuració YAML. A la seva secció `template:`, fes que cada plantilla doni `true` quan s'hagi de complir, i després torna a carregar les teves entitats de plantilla. Un disparador d'estat o una condició d'estat no renderitza mai una plantilla a `to`, `from`, `not_to`, `not_from` o `state`: fes-hi servir un disparador o una condició de plantilla.\n\nSpook 👻 El teu col·lega.",
+            "description": "{name} (`{entity_id}`) té plantilles als seus disparadors, condicions o accions que no es poden complir mai, passi el que passi a casa teva.\n\n{templates}\n\nTal com estan escrites, no donen mai `true`. Un disparador que en tingui una no es dispara mai, així que l'entitat no s'actualitza mai. Una condició no es compleix mai, i una espera només acaba quan s'esgota el temps. En un `not_to` o `not_from`, es disparen amb cada canvi.\n\nNormalment són cometes al voltant de la plantilla, claus que falten, o `on` on una condició necessita `true`. Més informació en detalla totes les causes.\n\nAquesta entitat de plantilla és a la teva configuració YAML. A la seva secció `template:`, fes que cada plantilla doni `true` quan s'hagi de complir, i després torna a carregar les teves entitats de plantilla. Un disparador d'estat o una condició d'estat no renderitza mai una plantilla a `to`, `from`, `not_to`, `not_from` o `state`: fes-hi servir un disparador o una condició de plantilla.\n\nSpook El teu col·lega.",
             "title": "{name} té plantilles que no es poden complir mai"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) fa servir àrees que no he trobat a casa teva.\n\n{areas}\n\nUna plantilla que en busqui una no obté res, i una acció que en tingui una com a objectiu se la salta.\n\n[Edita l'ajudant de plantilla]({edit}) i tria les àrees que volies, o treu les antigues.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) fa servir àrees que no he trobat a casa teva.\n\n{areas}\n\nUna plantilla que en busqui una no obté res, i una acció que en tingui una com a objectiu se la salta.\n\n[Edita l'ajudant de plantilla]({edit}) i tria les àrees que volies, o treu les antigues.\n\nSpook El teu col·lega.",
             "title": "{helper} fa servir àrees que ja no existeixen"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) fa servir àrees que no he trobat a casa teva.\n\n{areas}\n\nUna plantilla que en busqui una no obté res, i una acció que en tingui una com a objectiu se la salta.\n\nAquesta entitat de plantilla és a la teva configuració YAML. A la seva secció `template:`, tria les àrees que volies o treu les antigues, i després torna a carregar les teves entitats de plantilla.\n\nSpook 👻 El teu col·lega.",
+            "description": "{name} (`{entity_id}`) fa servir àrees que no he trobat a casa teva.\n\n{areas}\n\nUna plantilla que en busqui una no obté res, i una acció que en tingui una com a objectiu se la salta.\n\nAquesta entitat de plantilla és a la teva configuració YAML. A la seva secció `template:`, tria les àrees que volies o treu les antigues, i després torna a carregar les teves entitats de plantilla.\n\nSpook El teu col·lega.",
             "title": "{name} fa servir àrees que ja no existeixen"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) fa servir dispositius que no he trobat a casa teva.\n\n{devices}\n\nUna plantilla que en busqui un no obté res, una acció que en tingui un com a objectiu se'l salta, i un ajudant vinculat a un perd aquest vincle.\n\nGairebé sempre és que s'ha substituït un dispositiu. [Edita l'ajudant de plantilla]({edit}) i tria el nou, o treu els antics.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) fa servir dispositius que no he trobat a casa teva.\n\n{devices}\n\nUna plantilla que en busqui un no obté res, una acció que en tingui un com a objectiu se'l salta, i un ajudant vinculat a un perd aquest vincle.\n\nGairebé sempre és que s'ha substituït un dispositiu. [Edita l'ajudant de plantilla]({edit}) i tria el nou, o treu els antics.\n\nSpook El teu col·lega.",
             "title": "{helper} fa servir dispositius que ja no existeixen"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) fa servir dispositius que no he trobat a casa teva.\n\n{devices}\n\nUna plantilla que en busqui un no obté res, i una acció que en tingui un com a objectiu se'l salta. Un disparador, una condició o una acció de dispositiu es comprova quan es carreguen les teves entitats de plantilla: després de la pròxima recàrrega o reinici, pot ser que aquesta entitat, o totes les teves entitats de plantilla si és un disparador o una condició, no es carregui.\n\nAquesta entitat de plantilla és a la teva configuració YAML. A la seva secció `template:`, tria el dispositiu que n'ha ocupat el lloc o treu els antics, i després torna a carregar les teves entitats de plantilla.\n\nSpook 👻 El teu col·lega.",
+            "description": "{name} (`{entity_id}`) fa servir dispositius que no he trobat a casa teva.\n\n{devices}\n\nUna plantilla que en busqui un no obté res, i una acció que en tingui un com a objectiu se'l salta. Un disparador, una condició o una acció de dispositiu es comprova quan es carreguen les teves entitats de plantilla: després de la pròxima recàrrega o reinici, pot ser que aquesta entitat, o totes les teves entitats de plantilla si és un disparador o una condició, no es carregui.\n\nAquesta entitat de plantilla és a la teva configuració YAML. A la seva secció `template:`, tria el dispositiu que n'ha ocupat el lloc o treu els antics, i després torna a carregar les teves entitats de plantilla.\n\nSpook El teu col·lega.",
             "title": "{name} fa servir dispositius que ja no existeixen"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) fa servir plantes que no he trobat a casa teva.\n\n{floors}\n\nUna plantilla que en busqui una no obté res, i una acció que en tingui una com a objectiu se la salta.\n\n[Edita l'ajudant de plantilla]({edit}) i tria les plantes que volies, o treu les antigues.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) fa servir plantes que no he trobat a casa teva.\n\n{floors}\n\nUna plantilla que en busqui una no obté res, i una acció que en tingui una com a objectiu se la salta.\n\n[Edita l'ajudant de plantilla]({edit}) i tria les plantes que volies, o treu les antigues.\n\nSpook El teu col·lega.",
             "title": "{helper} fa servir plantes que ja no existeixen"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) fa servir plantes que no he trobat a casa teva.\n\n{floors}\n\nUna plantilla que en busqui una no obté res, i una acció que en tingui una com a objectiu se la salta.\n\nAquesta entitat de plantilla és a la teva configuració YAML. A la seva secció `template:`, tria les plantes que volies o treu les antigues, i després torna a carregar les teves entitats de plantilla.\n\nSpook 👻 El teu col·lega.",
+            "description": "{name} (`{entity_id}`) fa servir plantes que no he trobat a casa teva.\n\n{floors}\n\nUna plantilla que en busqui una no obté res, i una acció que en tingui una com a objectiu se la salta.\n\nAquesta entitat de plantilla és a la teva configuració YAML. A la seva secció `template:`, tria les plantes que volies o treu les antigues, i després torna a carregar les teves entitats de plantilla.\n\nSpook El teu col·lega.",
             "title": "{name} fa servir plantes que ja no existeixen"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) fa servir etiquetes que no he trobat a casa teva.\n\n{labels}\n\nUna plantilla que en busqui una no obté res, i una acció que en tingui una com a objectiu se la salta.\n\n[Edita l'ajudant de plantilla]({edit}) i tria les etiquetes que volies, o treu les antigues.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) fa servir etiquetes que no he trobat a casa teva.\n\n{labels}\n\nUna plantilla que en busqui una no obté res, i una acció que en tingui una com a objectiu se la salta.\n\n[Edita l'ajudant de plantilla]({edit}) i tria les etiquetes que volies, o treu les antigues.\n\nSpook El teu col·lega.",
             "title": "{helper} fa servir etiquetes que ja no existeixen"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) fa servir etiquetes que no he trobat a casa teva.\n\n{labels}\n\nUna plantilla que en busqui una no obté res, i una acció que en tingui una com a objectiu se la salta.\n\nAquesta entitat de plantilla és a la teva configuració YAML. A la seva secció `template:`, tria les etiquetes que volies o treu les antigues, i després torna a carregar les teves entitats de plantilla.\n\nSpook 👻 El teu col·lega.",
+            "description": "{name} (`{entity_id}`) fa servir etiquetes que no he trobat a casa teva.\n\n{labels}\n\nUna plantilla que en busqui una no obté res, i una acció que en tingui una com a objectiu se la salta.\n\nAquesta entitat de plantilla és a la teva configuració YAML. A la seva secció `template:`, tria les etiquetes que volies o treu les antigues, i després torna a carregar les teves entitats de plantilla.\n\nSpook El teu col·lega.",
             "title": "{name} fa servir etiquetes que ja no existeixen"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) comprova estats que no he vist mai.\n\n{states}\n\nUna plantilla que compari una entitat amb un d'aquests no és mai certa, i una condició de les seves accions que en busqui un no es compleix mai.\n\n[Edita l'ajudant de plantilla]({edit}) i compara com està escrit amb l'estat real de l'entitat. `On` i `on` són diferents.\n\nSpook 👻 El teu col·lega.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) comprova estats que no he vist mai.\n\n{states}\n\nUna plantilla que compari una entitat amb un d'aquests no és mai certa, i una condició de les seves accions que en busqui un no es compleix mai.\n\n[Edita l'ajudant de plantilla]({edit}) i compara com està escrit amb l'estat real de l'entitat. `On` i `on` són diferents.\n\nSpook El teu col·lega.",
             "title": "{helper} comprova estats que no he vist mai"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) comprova estats que no he vist mai.\n\n{states}\n\nUna plantilla que compari una entitat amb un d'aquests no és mai certa, un disparador que n'esperi un no es dispara mai, i una condició que en busqui un no es compleix mai.\n\nAquesta entitat de plantilla és a la teva configuració YAML. A la seva secció `template:`, compara com està escrit amb l'estat real de l'entitat, i després torna a carregar les teves entitats de plantilla. `On` i `on` són diferents.\n\nSpook 👻 El teu col·lega.",
+            "description": "{name} (`{entity_id}`) comprova estats que no he vist mai.\n\n{states}\n\nUna plantilla que compari una entitat amb un d'aquests no és mai certa, un disparador que n'esperi un no es dispara mai, i una condició que en busqui un no es compleix mai.\n\nAquesta entitat de plantilla és a la teva configuració YAML. A la seva secció `template:`, compara com està escrit amb l'estat real de l'entitat, i després torna a carregar les teves entitats de plantilla. `On` i `on` són diferents.\n\nSpook El teu col·lega.",
             "title": "{name} comprova estats que no he vist mai"
         },
         "unknown_integration_entities": {
             "title": "Entitats abandonades per {domain}",
-            "description": "Home Assistant no troba la integració `{domain}`, i encara en té aquestes entitats.\n\n{entities}\n\nJa no les actualitza res. Normalment vol dir que la integració s'ha tret de `custom_components`, que la seva versió està bloquejada o que el seu manifest no es pot llegir. En els dos últims casos, Home Assistant registra un error a cada inici.\n\nEncara la fas servir? Torna-la a instal·lar, o instal·la'n una versió que no estigui bloquejada, i reinicia Home Assistant. Ja no la necessites? Elimina cada entitat a la [pàgina d'Entitats](/config/entities): selecciona-la, obre'n la configuració i selecciona **Elimina**.\n\nSpook 👻 El teu col·lega."
+            "description": "Home Assistant no troba la integració `{domain}`, i encara en té aquestes entitats.\n\n{entities}\n\nJa no les actualitza res. Normalment vol dir que la integració s'ha tret de `custom_components`, que la seva versió està bloquejada o que el seu manifest no es pot llegir. En els dos últims casos, Home Assistant registra un error a cada inici.\n\nEncara la fas servir? Torna-la a instal·lar, o instal·la'n una versió que no estigui bloquejada, i reinicia Home Assistant. Ja no la necessites? Elimina cada entitat a la [pàgina d'Entitats](/config/entities): selecciona-la, obre'n la configuració i selecciona **Elimina**.\n\nSpook El teu col·lega."
         },
         "unknown_integration_option_references": {
             "title": "{title} fa servir entitats que ja no hi són a les seves opcions",
-            "description": "Les opcions de {title} ({integration}) fan servir entitats que ja no hi són.\n\n{entities}\n\nUna integració no s'assabenta que una entitat de les seves opcions s'ha eliminat o ha canviat de nom. Continua treballant amb una que no existeix.\n\nObre la [integració {integration}](/config/integrations/integration/{domain}), selecciona **Configura** a {title} i tria les entitats que ha de fer servir ara. No canvio les opcions d'una altra integració.\n\nSpook 👻 El teu col·lega."
+            "description": "Les opcions de {title} ({integration}) fan servir entitats que ja no hi són.\n\n{entities}\n\nUna integració no s'assabenta que una entitat de les seves opcions s'ha eliminat o ha canviat de nom. Continua treballant amb una que no existeix.\n\nObre la [integració {integration}](/config/integrations/integration/{domain}), selecciona **Configura** a {title} i tria les entitats que ha de fer servir ara. No canvio les opcions d'una altra integració.\n\nSpook El teu col·lega."
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper} fa servir entitats d'origen que no he pogut trobar",
-            "description": "L'ajudant {helper} (`{domain}`, `{entity_id}`) fa servir entitats d'origen que no he pogut trobar.\n\n{sources}\n\nSense les seves fonts aquest ajudant no funciona. Una font d'una integració que encara s'està iniciant té el mateix aspecte: en aquest cas, aquesta reparació desapareix sola.\n\nA la teva configuració YAML, apunta l'ajudant a l'entitat que n'ha ocupat el lloc, o elimina l'ajudant. Després reinicia Home Assistant, o torna a carregar l'ajudant si es pot.\n\nSpook 👻 El teu col·lega."
+            "description": "L'ajudant {helper} (`{domain}`, `{entity_id}`) fa servir entitats d'origen que no he pogut trobar.\n\n{sources}\n\nSense les seves fonts aquest ajudant no funciona. Una font d'una integració que encara s'està iniciant té el mateix aspecte: en aquest cas, aquesta reparació desapareix sola.\n\nA la teva configuració YAML, apunta l'ajudant a l'entitat que n'ha ocupat el lloc, o elimina l'ajudant. Després reinicia Home Assistant, o torna a carregar l'ajudant si es pot.\n\nSpook El teu col·lega."
         },
         "unused_custom_integrations": {
             "title": "{integration} està instal·lada, i no la fa servir res",
@@ -2543,7 +2543,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} està instal·lada, i no la fa servir res",
-                        "description": "La integració personalitzada {integration} (`{domain}`) està instal·lada des de {since}, o des d'abans, i no la fa servir res. No està afegida a la pàgina d'Integracions, no és a la teva configuració YAML i cap altra integració la necessita.\n\nLa vas instal·lar des del Marketplace. Ja no la necessites? Selecciona **Elimina-la a través del Marketplace**. Comprovo un cop més que no la fa servir res i després faig que el Marketplace la desinstal·li, igual que a [la seva pàgina del Marketplace](/marketplace/repository/{repository_id}).\n\nEncara penses fer-la servir? Conserva-la, i no la tocaré.\n\nSpook 👻 El teu col·lega.",
+                        "description": "La integració personalitzada {integration} (`{domain}`) està instal·lada des de {since}, o des d'abans, i no la fa servir res. No està afegida a la pàgina d'Integracions, no és a la teva configuració YAML i cap altra integració la necessita.\n\nLa vas instal·lar des del Marketplace. Ja no la necessites? Selecciona **Elimina-la a través del Marketplace**. Comprovo un cop més que no la fa servir res i després faig que el Marketplace la desinstal·li, igual que a [la seva pàgina del Marketplace](/marketplace/repository/{repository_id}).\n\nEncara penses fer-la servir? Conserva-la, i no la tocaré.\n\nSpook El teu col·lega.",
                         "menu_options": {
                             "remove": "Elimina-la a través del Marketplace",
                             "ignore": "Conserva-la, deixa d'avisar-me",
@@ -2560,7 +2560,7 @@
                     "ignored_entry": "{integration} encara té una entrada ignorada a la [pàgina d'Integracions](/config/integrations/dashboard), i el Marketplace conserva una integració que tingui una entrada de qualsevol mena. Elimina primer aquesta entrada ignorada i torna-ho a provar."
                 },
                 "create_entry": {
-                    "removed": "El Marketplace ha desinstal·lat {integration}. Quan Home Assistant necessita un reinici per acabar, el Marketplace el demana a Reparacions.\n\nSpook 👻 El teu col·lega."
+                    "removed": "El Marketplace ha desinstal·lat {integration}. Quan Home Assistant necessita un reinici per acabar, el Marketplace el demana a Reparacions.\n\nSpook El teu col·lega."
                 }
             }
         },
@@ -2570,7 +2570,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} està instal·lada, i no la fa servir res",
-                        "description": "La integració personalitzada {integration} (`{domain}`) està instal·lada des de {since}, o des d'abans, i no la fa servir res. No està afegida a la pàgina d'Integracions, no és a la teva configuració YAML i cap altra integració la necessita.\n\nÉs a la carpeta `{folder}` de la teva configuració. Ja no la necessites? Selecciona **Elimina aquesta carpeta**. Comprovo un cop més que no la fa servir res i després elimino la carpeta. Un reinici de Home Assistant acaba la feina.\n\nEncara penses fer-la servir? Conserva-la, i no la tocaré.\n\nSpook 👻 El teu col·lega.",
+                        "description": "La integració personalitzada {integration} (`{domain}`) està instal·lada des de {since}, o des d'abans, i no la fa servir res. No està afegida a la pàgina d'Integracions, no és a la teva configuració YAML i cap altra integració la necessita.\n\nÉs a la carpeta `{folder}` de la teva configuració. Ja no la necessites? Selecciona **Elimina aquesta carpeta**. Comprovo un cop més que no la fa servir res i després elimino la carpeta. Un reinici de Home Assistant acaba la feina.\n\nEncara penses fer-la servir? Conserva-la, i no la tocaré.\n\nSpook El teu col·lega.",
                         "menu_options": {
                             "remove": "Elimina aquesta carpeta",
                             "ignore": "Conserva-la, deixa d'avisar-me",
@@ -2588,7 +2588,7 @@
                     "failed": "No he pogut eliminar la carpeta `{folder}`. El registre diu per què. Elimina-la tu mateix i reinicia Home Assistant."
                 },
                 "create_entry": {
-                    "removed": "He eliminat la carpeta `{folder}`. Reinicia Home Assistant per acabar: fins llavors, encara mostra {integration} com a instal·lada.\n\nSpook 👻 El teu col·lega."
+                    "removed": "He eliminat la carpeta `{folder}`. Reinicia Home Assistant per acabar: fins llavors, encara mostra {integration} com a instal·lada.\n\nSpook El teu col·lega."
                 }
             }
         },
@@ -2596,13 +2596,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Estic fent la primera ullada a casa teva. El que trobo apareix aquí, a Reparacions, just a sota d'aquesta nota.\n\nTot això ja hi era abans que arribés jo. Avui no s'ha espatllat res, i res no és urgent. Pren-t'ho amb calma.\n\nObertes ara mateix: {count}\n\nLa manera més fàcil de repassar-les és [el meu panell](/spook/repairs): una sola llista, amb què vol dir cadascuna i una manera d'ometre el que no t'importa. O tria-les d'una en una, aquí mateix.\n\nSelecciona **Entesos** per desar aquesta nota. Al cap d'una setmana, marxa sola.\n\nSpook 👻 El teu col·lega.",
+                        "description": "Estic fent la primera ullada a casa teva. El que trobo apareix aquí, a Reparacions, just a sota d'aquesta nota.\n\nTot això ja hi era abans que arribés jo. Avui no s'ha espatllat res, i res no és urgent. Pren-t'ho amb calma.\n\nObertes ara mateix: {count}\n\nLa manera més fàcil de repassar-les és [el meu panell](/spook/repairs): una sola llista, amb què vol dir cadascuna i una manera d'ometre el que no t'importa. O tria-les d'una en una, aquí mateix.\n\nSelecciona **Entesos** per desar aquesta nota. Al cap d'una setmana, marxa sola.\n\nSpook El teu col·lega.",
                         "submit": "Entesos",
-                        "title": "Spook s'ha instal·lat a casa 👻"
+                        "title": "Spook s'ha instal·lat a casa"
                     }
                 },
                 "create_entry": {
-                    "default": "Nota desada. Les teves troballes es queden aquí mateix, a Reparacions, i al [meu panell](/spook/repairs).\n\nSpook 👻 El teu col·lega."
+                    "default": "Nota desada. Les teves troballes es queden aquí mateix, a Reparacions, i al [meu panell](/spook/repairs).\n\nSpook El teu col·lega."
                 }
             },
             "title": "Spook s'ha instal·lat a casa: comença aquí"
@@ -8868,10 +8868,10 @@
                 "label": "Tria un color"
             },
             "format": {
-                "label": "👻 Formata la plantilla"
+                "label": "Formata la plantilla"
             },
             "problems": {
-                "label": "👻 Mostra {count} problemes trobats"
+                "label": "Mostra {count} problemes trobats"
             },
             "action_help": {
                 "required": "Obligatori",

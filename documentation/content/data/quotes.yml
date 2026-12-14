@@ -34,7 +34,7 @@ quotes:
     avatar: https://github.com/HolgerAusB.png
     date: "2026-08-23"
 
-  - quote: "+ve : There’s a new release of Spook for #HomeAssistsnt from @frenck 🙂 -ve : I’ve now got 15 new repairs to look at that it’s found 😒🤣"
+  - quote: "+ve : There’s a new release of Spook for #HomeAssistsnt from @frenck -ve : I’ve now got 15 new repairs to look at that it’s found"
     author: "@psfshr@mastodon.me.uk"
     platform: mastodon
     url: https://mastodon.me.uk/@psfshr/117183472900522174
@@ -69,7 +69,7 @@ quotes:
     avatar: https://community.home-assistant.io/user_avatar/community.home-assistant.io/neurove/120/792993_2.png
     date: "2026-11-08"
 
-  - quote: "He found 13 issues with my automations?! 🥶 … Spook + 13? Thank god it's not Halloween or midnight."
+  - quote: "He found 13 issues with my automations?! … Spook + 13? Thank god it's not Halloween or midnight."
     author: Brononius
     platform: forum
     url: https://community.home-assistant.io/t/check-all-automations/737387/3
@@ -95,7 +95,7 @@ quotes:
     date: "2023-02-28"
     avatar: https://community.home-assistant.io/user_avatar/community.home-assistant.io/wallyr/120/355662_2.png
 
-  - quote: "What about input_select.shuffle_options? For when you need to randomly re-order the options... like a poltergeist moving your stuff around. #Who_keeps_putting_my_keys_in_the_freezer 👻"
+  - quote: "What about input_select.shuffle_options? For when you need to randomly re-order the options... like a poltergeist moving your stuff around. #Who_keeps_putting_my_keys_in_the_freezer"
     author: Didgeridrew
     platform: forum
     url: https://community.home-assistant.io/t/spook-your-homie/539588/27
@@ -115,14 +115,14 @@ quotes:
     url: https://community.home-assistant.io/t/disabling-enabling-an-integration-automatically/437038/5
     date: "2023-05-28"
 
-  - quote: "I didn't use it, but in some scary way it helped me clean up the system. 😉"
+  - quote: "I didn't use it, but in some scary way it helped me clean up the system."
     author: Mats789
     platform: forum
     url: https://community.home-assistant.io/t/spook-your-homie/539588/67
     date: "2023-06-08"
     avatar: https://community.home-assistant.io/user_avatar/community.home-assistant.io/mats789/120/271602_2.png
 
-  - quote: "Ahh my bad, I haven’t tried spook yet. You scared me with the whole this shouldn’t be used bit 🤣"
+  - quote: "Ahh my bad, I haven’t tried spook yet. You scared me with the whole this shouldn’t be used bit"
     author: "@vcdx71@noc.social"
     platform: mastodon
     url: https://noc.social/@vcdx71/110922730821042633
@@ -150,7 +150,7 @@ quotes:
     date: "2023-11-20"
     avatar: https://github.com/fredrikwestman92.png
 
-  - quote: "Spook has been great - it's allowed me to solve the issue with the logs, and I've found other stuff it can do which I am very interested in. Thanks 👍"
+  - quote: "Spook has been great - it's allowed me to solve the issue with the logs, and I've found other stuff it can do which I am very interested in. Thanks"
     author: R-Hahe
     platform: forum
     url: https://community.home-assistant.io/t/grouping-automations-on-frontend-for-organization/102771/284
@@ -191,7 +191,7 @@ quotes:
     date: "2024-04-22"
     avatar: https://community.home-assistant.io/user_avatar/community.home-assistant.io/christbj/120/273465_2.png
 
-  - quote: "Of course I didn't install spook 🤭 The extra repairs checks are really time saving. I love them!! I sanitise my configurations continuously, but still 10 repairs where found by Spook( only two false positives 🥳 )"
+  - quote: "Of course I didn't install spook The extra repairs checks are really time saving. I love them!! I sanitise my configurations continuously, but still 10 repairs where found by Spook( only two false positives )"
     author: erkr
     platform: github
     url: https://github.com/frenck/spook/discussions/738
@@ -205,14 +205,14 @@ quotes:
     date: "2024-04-30"
     avatar: https://community.home-assistant.io/user_avatar/community.home-assistant.io/kbrown01/120/224734_2.png
 
-  - quote: "Just installed it... just before getting ready for bed. It has flagged a few items to repair. How am I supposed to sleep knowing there are a few things to repair!? 😓 🤣"
+  - quote: "Just installed it... just before getting ready for bed. It has flagged a few items to repair. How am I supposed to sleep knowing there are a few things to repair!?"
     author: "@mhamzahkhan@intahnet.co.uk"
     platform: mastodon
     url: https://intahnet.co.uk/@mhamzahkhan/112368264221378104
     date: "2024-05-01"
     avatar: https://media.intahnet.co.uk/accounts/avatars/000/000/001/original/2e923f9900aa17fa.png
 
-  - quote: 'Spook was called "Not your Homie" in the past, and it was (jokingly) advised to not use it! 🤣 … It was a joke! Use Spook, it is a great integration that has so many useful functions. 🙂'
+  - quote: 'Spook was called "Not your Homie" in the past, and it was (jokingly) advised to not use it! … It was a joke! Use Spook, it is a great integration that has so many useful functions.'
     author: paddy0174
     platform: forum
     url: https://community.home-assistant.io/t/bed-sensor-wrong-state-being-shown-in-ha/746127/7
@@ -233,7 +233,7 @@ quotes:
     date: "2024-11-19"
     avatar: https://github.com/janusn.png
 
-  - quote: "What's this? New #homeassistant release with a new/revised #onkyo integration that can be set up through the UI rather than YAML? I'm in! Thanks very much to #spook for not only telling me about this but how to address it 👍"
+  - quote: "What's this? New #homeassistant release with a new/revised #onkyo integration that can be set up through the UI rather than YAML? I'm in! Thanks very much to #spook for not only telling me about this but how to address it"
     author: "@kaybee335@fosstodon.org"
     platform: mastodon
     url: https://fosstodon.org/@kaybee335/113549550372187501
@@ -345,7 +345,7 @@ quotes:
     url: https://community.home-assistant.io/t/get-rid-of-old-entity-ids-after-shellys-are-already-deleted/998324/4
     date: "2026-03-24"
 
-  - quote: "I keep finding things that I think are redundant so I delete them and then find something doesn't work. Spook usually tells me that I've screwed up 🤣"
+  - quote: "I keep finding things that I think are redundant so I delete them and then find something doesn't work. Spook usually tells me that I've screwed up"
     author: gwatuk
     platform: forum
     url: https://community.home-assistant.io/t/spook-your-homie/539588/186
@@ -365,7 +365,7 @@ quotes:
     date: "2026-07-10"
     avatar: https://github.com/stovedoctor.png
 
-  - quote: "Due to the device splitting, for some reason all my WLED automations raised repairs (thanks to Spook 🙏) stating the device didn't exist."
+  - quote: "Due to the device splitting, for some reason all my WLED automations raised repairs (thanks to Spook) stating the device didn't exist."
     author: tmatheussen
     platform: forum
     url: https://community.home-assistant.io/t/2026-8-beta-week/1019200/35
@@ -485,7 +485,7 @@ quotes:
     date: "2026-11-16"
     avatar: https://community.home-assistant.io/user_avatar/community.home-assistant.io/karlg/120/37713_2.png
 
-  - quote: "Removing orphaned statistics - saves so much time. 😁"
+  - quote: "Removing orphaned statistics - saves so much time."
     author: RedKing
     platform: forum
     url: https://community.home-assistant.io/t/wth-why-isnt-spook-a-standard-functionality/1033231/28
@@ -499,7 +499,7 @@ quotes:
     date: "2026-11-22"
     avatar: https://community.home-assistant.io/user_avatar/community.home-assistant.io/roeland.de.windt/120/710206_2.png
 
-  - quote: "Been meaning to try it for weeks and after all this Twitter action, finally installed tonight. 45 repairs! Awesome 🤗 Love the work here Franck. Super handy tool"
+  - quote: "Been meaning to try it for weeks and after all this Twitter action, finally installed tonight. 45 repairs! Awesome Love the work here Franck. Super handy tool"
     author: "@xbmcnut"
     platform: x
     url: https://x.com/xbmcnut/status/1756973567642853620
@@ -527,14 +527,14 @@ quotes:
     date: "2024-02-11"
     avatar: https://pbs.twimg.com/profile_images/615585651845632000/c1l7EzJH_400x400.jpg
 
-  - quote: "Thx Spook and @Frenck for reminding me how weird my @home_assistant set-up is. 100+ devices 430+ entities 200+ sensors .... 0 automation 😂 (Yet everything is automated at home 😉)"
+  - quote: "Thx Spook and @Frenck for reminding me how weird my @home_assistant set-up is. 100+ devices 430+ entities 200+ sensors .... 0 automation (Yet everything is automated at home)"
     author: "@jlpouffier"
     platform: x
     url: https://x.com/jlpouffier/status/1640454236604448768
     date: "2023-03-27"
     avatar: https://pbs.twimg.com/profile_images/2043252059370070016/YOnzK3Ru_400x400.jpg
 
-  - quote: "This is great, I will let Spook invert my awnings as my wife swears it’s more logical the other way around 😜"
+  - quote: "This is great, I will let Spook invert my awnings as my wife swears it’s more logical the other way around"
     author: "@N3rd1x"
     platform: x
     url: https://x.com/N3rd1x/status/1691550931039465491
@@ -564,7 +564,7 @@ quotes:
     date: "2025-08-05"
     avatar: https://pbs.twimg.com/profile_images/1552196777561948160/6vvsuO1M_400x400.jpg
 
-  - quote: "Very much thankful this morning for the HACS integration Spook. Enjoying coffee and going through and fixing 40 unexpected legitimate repairs in home-assistant, which were unknown prior to installing Spook. 😎☕👍🙌🙏"
+  - quote: "Very much thankful this morning for the HACS integration Spook. Enjoying coffee and going through and fixing 40 unexpected legitimate repairs in home-assistant, which were unknown prior to installing Spook."
     author: u/guruleenyc
     platform: reddit
     url: https://www.reddit.com/r/homeassistant/comments/1qrzoln/spooky_morning/
@@ -658,7 +658,7 @@ quotes:
     date: "2024-02-14"
     avatar: https://forum.hacf.fr/user_avatar/forum.hacf.fr/jerome6994/120/13064_2.png
 
-  - quote: "Sinon, Spook adopté chez moi aussi ;-) 👻 il rôde et cause de temps en temps..."
+  - quote: "Sinon, Spook adopté chez moi aussi ;-) il rôde et cause de temps en temps..."
     author: "The French BBE"
     platform: blog
     language: fr
@@ -706,7 +706,7 @@ quotes:
     date: "2026-09-01"
     avatar: https://media.norden.social/accounts/avatars/111/709/852/735/406/958/original/a92cec69046b433e.png
 
-  - quote: "Ich nutze Spook selbst schon lange und finde die Integration “spooky” gut. … Für die Home Assistant Pflege top, sehr empfehlenswert. 👋"
+  - quote: "Ich nutze Spook selbst schon lange und finde die Integration “spooky” gut. … Für die Home Assistant Pflege top, sehr empfehlenswert."
     author: "Asko"
     platform: blog
     language: de
@@ -758,7 +758,7 @@ quotes:
     date: "2025-04-25"
     avatar: https://fsn1.your-objectstorage.com/soc-umrath-net/accounts/avatars/108/248/897/387/886/383/original/814dba95f99fa2dc.jpeg
 
-  - quote: "…Ich habe Spook bei diesem umfangreichen Umbau sehr zu schätzen gelernt! z.B. für Benachrichtigungen über nicht-existente Entitäten in Automationen ❤️"
+  - quote: "…Ich habe Spook bei diesem umfangreichen Umbau sehr zu schätzen gelernt! z.B. für Benachrichtigungen über nicht-existente Entitäten in Automationen"
     author: "@brokenminded@social.sp-codes.de"
     platform: mastodon
     language: de
@@ -766,7 +766,7 @@ quotes:
     date: "2025-11-04"
     avatar: https://social.sp-codes.de/system/accounts/avatars/108/267/040/627/209/717/original/b8e6756b81abc6da.png
 
-  - quote: "spook ist ein tolles Projekt von @frenck 👍🏼zum Aufspüren von verwaisten Entitäten und Programmierfehlern. Gerade bei Umwandlung von Switch in Light bleiben oft fehlerhafte Geräte unentdeckt im System die so schnell aufgedeckt werden können. 🙏🏼"
+  - quote: "spook ist ein tolles Projekt von @frenckzum Aufspüren von verwaisten Entitäten und Programmierfehlern. Gerade bei Umwandlung von Switch in Light bleiben oft fehlerhafte Geräte unentdeckt im System die so schnell aufgedeckt werden können."
     author: "@janssen@nrw.social"
     platform: mastodon
     language: de
@@ -774,7 +774,7 @@ quotes:
     date: "2024-05-03"
     avatar: https://media.nrw.social/accounts/avatars/109/292/212/518/868/778/original/46800b1ace160322.jpeg
 
-  - quote: "Ich hab's leider erst jetzt entdeckt und war bislang mit Watchman unterwegs, was ich auch empfehlen kann. Aber Spook kann einfach deutlich mehr! 🎇"
+  - quote: "Ich hab's leider erst jetzt entdeckt und war bislang mit Watchman unterwegs, was ich auch empfehlen kann. Aber Spook kann einfach deutlich mehr!"
     author: "@Olli_dev@mastodon.social"
     platform: mastodon
     language: de

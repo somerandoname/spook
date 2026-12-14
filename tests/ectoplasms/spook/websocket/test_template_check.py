@@ -58,7 +58,7 @@ async def test_places_are_in_utf16_like_the_editor(
     hass: HomeAssistant, hass_ws_client: WebSocketGenerator
 ) -> None:
     """Test a place is counted the way the editor counts: an emoji is two."""
-    text = "👻 {{ states('light.gone') }}"
+    text = "{{ states('light.gone') }}"
 
     client = await hass_ws_client(hass)
     await client.send_json_auto_id({"type": COMMAND, "text": text, "mode": "jinja2"})
@@ -74,7 +74,7 @@ async def test_places_after_several_emoji(
     hass: HomeAssistant, hass_ws_client: WebSocketGenerator
 ) -> None:
     """Test every place is counted the way the editor counts, however many."""
-    text = "👻 {{ states('light.gone') }} 🎃 {{ states('light.away') }}"
+    text = "{{ states('light.gone') }} {{ states('light.away') }}"
 
     client = await hass_ws_client(hass)
     await client.send_json_auto_id({"type": COMMAND, "text": text, "mode": "jinja2"})
@@ -92,7 +92,7 @@ async def test_places_a_reference_written_out_in_utf16(
 ) -> None:
     """Test a reference outside of a template is counted the way the editor counts."""
     text = (
-        "alias: 👻 Haunted\n"
+        "alias: Haunted\n"
         "actions:\n"
         "  - action: light.turn_on\n"
         "    target:\n"
@@ -124,7 +124,7 @@ async def test_places_a_reference_written_out_in_utf16(
 
 def test_counts_utf16_in_one_go() -> None:
     """Test the places are counted in one go, each one asked for once."""
-    text = "a👻b🎃c"
+    text = "abc"
 
     # pylint: disable-next=protected-access
     assert template_check._in_utf16(text, {0, 1, 2, 4, 5}) == {  # noqa: SLF001

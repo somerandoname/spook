@@ -8,7 +8,7 @@
                     "offset": "Eltolás mértéke",
                     "factor": "Szorzó"
                 },
-                "title": "Kalibrálás 👻"
+                "title": "Kalibrálás"
             }
         }
     },
@@ -20,9 +20,9 @@
                     "offset": "Eltolás mértéke",
                     "factor": "Szorzó"
                 },
-                "title": "Kalibrálás 👻"
+                "title": "Kalibrálás"
             }
         }
     },
-    "title": "Kalibrálás 👻"
+    "title": "Kalibrálás"
 }

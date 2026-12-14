@@ -20,7 +20,7 @@
                     "source": "Andur, mis loeb kasvavalt, näiteks soojuspumba töötundide koguarv. Loendatakse selle, mitte kalendripäevade järgi. Valikuline."
                 },
                 "description": "Üks ülesanne, mis tuleb ikka tagasi, näiteks õhufiltri vahetus iga 90 päeva järel. Saad anduri, mis ütleb, millal on aeg see ära teha, ja nupu, mida vajutada, kui see on tehtud.",
-                "title": "Korduv ülesanne 👻"
+                "title": "Korduv ülesanne"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Alusta lugemist uuesti, kui see on tehtud, või hoia kindlat rütmi.",
                     "source": "Andur, mis loeb kasvavalt, näiteks soojuspumba töötundide koguarv. Loendatakse selle, mitte kalendripäevade järgi. Valikuline."
                 },
-                "title": "Korduv ülesanne 👻"
+                "title": "Korduv ülesanne"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Korduv ülesanne 👻"
+    "title": "Korduv ülesanne"
 }

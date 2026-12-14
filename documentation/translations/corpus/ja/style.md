@@ -31,7 +31,7 @@ Chosen by an agent on 2026-11-25, for Frenck to confirm: polite form (です・�
 
 - Japanese punctuation in Japanese text: 、。（）「」？！. Half-width punctuation only inside code and inside an English name or quote.
 - No space between Japanese and Latin letters or digits: "Home Assistantを再起動します", "Spookが修復を作成します", "3個のエンティティ", "YAMLで書きます". The frontend writes it without a space about twice as often as with one (393 against 203 before a letter, 926 against 494 after one; "Home Assistant" directly followed by Japanese 197 times, with a space 144 times). Spook's own strings always put a space; they are copied only inside a bold label.
-- Bold labels are copied letter for letter, spaces and half-width colons included ("**オートメーション: スヌーズ 👻**"). No space around a bold label either: "**保存**を選択します".
+- Bold labels are copied letter for letter, spaces and half-width colons included ("**オートメーション: スヌーズ**"). No space around a bold label either: "**保存**を選択します".
 - Punctuation goes outside bold, never inside it: "**直し方**：", "**ログ**。". Markdown does not close a `**` that follows punctuation when a letter comes right after it, and Japanese has no space there, so "**直し方：**修復" shows its asterisks. The same holds for `_emphasis_` inside a sentence: write `*強調*`.
 - Brackets around Japanese are full width: "（オプション）". The frontend writes "（" after Japanese 90 times, "(" 73 times. Inside English or code they stay half width.
 - Quotes: 「かぎ括弧」 for a word or phrase quoted in running text. Never inside a component attribute like `alt`, where no quote of any kind is needed.

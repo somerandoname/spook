@@ -49,7 +49,7 @@
       "source": "9b5e8a8c2c4cead0",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input number: Create an input number 👻": "Nombre: Créer une entrée numérique 👻",
+        "Input number: Create an input number": "Nombre: Créer une entrée numérique",
         "Name": "Nom",
         "Input number entity ID": "ID de l'entité d'entrées numériques",
         "Minimum": "Minimum",
@@ -101,7 +101,7 @@
       "source": "cbbe9f01203207c2",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input number: Delete an input number 👻": "Nombre: Supprimer une entrée numérique 👻",
+        "Input number: Delete an input number": "Nombre: Supprimer une entrée numérique",
         "Entity ID": "ID d'entité",
         "Save": "Enregistrer",
         "Attribute": "Attribut",
@@ -145,7 +145,7 @@
       "source": "133094283e5a6a80",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input number: Update an input number 👻": "Nombre: Mettre à jour une entrée numérique 👻",
+        "Input number: Update an input number": "Nombre: Mettre à jour une entrée numérique",
         "Targets": "Cibles",
         "Name": "Nom",
         "Minimum": "Minimum",
@@ -199,7 +199,7 @@
         "Amount": "Montant",
         "Cycle": "Cyclique",
         "Add action": "Ajouter une action",
-        "Input number: Decrease value 👻": "Nombre: Diminuer la valeur 👻",
+        "Input number: Decrease value": "Nombre: Diminuer la valeur",
         "Targets": "Cibles",
         "Save": "Enregistrer",
         "Attribute": "Attribut",
@@ -239,7 +239,7 @@
       "glossary": {
         "Cycle": "Cyclique",
         "Add action": "Ajouter une action",
-        "Input number: Increase value 👻": "Nombre: Augmenter la valeur 👻",
+        "Input number: Increase value": "Nombre: Augmenter la valeur",
         "Targets": "Cibles",
         "Amount": "Montant",
         "Save": "Enregistrer",
@@ -278,7 +278,7 @@
       "source": "72a0388075d8021f",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input number: Set maximum value 👻": "Nombre: Définir la valeur maximale 👻",
+        "Input number: Set maximum value": "Nombre: Définir la valeur maximale",
         "Targets": "Cibles",
         "Save": "Enregistrer",
         "action": "action",
@@ -309,7 +309,7 @@
       "source": "98115b72908bc14b",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input number: Set minimum value 👻": "Nombre: Définir la valeur minimale 👻",
+        "Input number: Set minimum value": "Nombre: Définir la valeur minimale",
         "Targets": "Cibles",
         "Save": "Enregistrer",
         "action": "action",
@@ -339,7 +339,7 @@
       "source": "8f2c6fc5cef95621",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input number: Set range 👻": "Nombre: Définir la plage 👻",
+        "Input number: Set range": "Nombre: Définir la plage",
         "Targets": "Cibles",
         "Minimum": "Minimum",
         "Maximum": "Maximum",

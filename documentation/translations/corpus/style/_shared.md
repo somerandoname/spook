@@ -13,10 +13,10 @@ Spook's docs are written by one person, Frenck, and they sound like him. A trans
 
 - Translate a joke only when it works in the language. A flat, plain line beats a forced joke.
 - Never add a joke the English does not have. Never explain one.
-- Puns in subtitles ("Ready? Set? Action! 🎬"): keep the intent and the dryness. When the pun dies, write a plain line.
+- Puns in subtitles ("Ready? Set? Action!"): keep the intent and the dryness. When the pun dies, write a plain line.
 - Hashtags like `_#BobTheBuilder_` stay as written, unless the `jokes.yml` of the language has a local one.
 - Quotes from films, songs and memes ("Who you gonna call?") stay in English when people in that country know them in English.
-- The ghost emoji 👻 always stays. So does every other emoji, as often as in the English.
+- The ghost emoji always stays. So does every other emoji, as often as in the English.
 
 ## Words
 

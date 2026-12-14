@@ -7,7 +7,7 @@
                     "hide_source": "Skrýt zdrojovou entitu",
                     "name": "Název"
                 },
-                "title": "Invertovat 👻"
+                "title": "Invertovat"
             },
             "cover": {
                 "data": {
@@ -17,7 +17,7 @@
                     "inverse_tilt": "Invertovat náklon",
                     "name": "Název"
                 },
-                "title": "Invertovat 👻"
+                "title": "Invertovat"
             },
             "switch": {
                 "data": {
@@ -25,7 +25,7 @@
                     "hide_source": "Skrýt zdrojovou entitu",
                     "name": "Název"
                 },
-                "title": "Invertovat 👻"
+                "title": "Invertovat"
             },
             "valve": {
                 "data": {
@@ -33,10 +33,10 @@
                     "hide_source": "Skrýt zdrojovou entitu",
                     "name": "Název"
                 },
-                "title": "Invertovat 👻"
+                "title": "Invertovat"
             },
             "user": {
-                "title": "Invertovat 👻",
+                "title": "Invertovat",
                 "menu_options": {
                     "binary_sensor": "Invertovat binární senzor",
                     "cover": "Invertovat kryt",
@@ -55,7 +55,7 @@
                     "hide_source": "Skrýt zdrojovou entitu",
                     "name": "Název"
                 },
-                "title": "Invertovat 👻"
+                "title": "Invertovat"
             },
             "cover": {
                 "data": {
@@ -65,7 +65,7 @@
                     "inverse_tilt": "Invertovat náklon",
                     "name": "Název"
                 },
-                "title": "Invertovat 👻"
+                "title": "Invertovat"
             },
             "switch": {
                 "data": {
@@ -73,7 +73,7 @@
                     "hide_source": "Skrýt zdrojovou entitu",
                     "name": "Název"
                 },
-                "title": "Invertovat 👻"
+                "title": "Invertovat"
             },
             "valve": {
                 "data": {
@@ -81,9 +81,9 @@
                     "hide_source": "Skrýt zdrojovou entitu",
                     "name": "Název"
                 },
-                "title": "Invertovat 👻"
+                "title": "Invertovat"
             }
         }
     },
-    "title": "Invertovat 👻"
+    "title": "Invertovat"
 }

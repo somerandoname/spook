@@ -42,7 +42,7 @@
       "source": "0c1d2e452496c1fa",
       "glossary": {
         "Add action": "Añadir acción",
-        "Water heater: Increase temperature 👻": "Calentador de agua: Subir la temperatura 👻",
+        "Water heater: Increase temperature": "Calentador de agua: Subir la temperatura",
         "Targets": "Objetivos",
         "Step": "Paso",
         "Save": "Guardar",
@@ -79,7 +79,7 @@
       "source": "9fb131c3f2b57fec",
       "glossary": {
         "Add action": "Añadir acción",
-        "Water heater: Decrease temperature 👻": "Calentador de agua: Bajar la temperatura 👻",
+        "Water heater: Decrease temperature": "Calentador de agua: Bajar la temperatura",
         "Targets": "Objetivos",
         "Step": "Paso",
         "Save": "Guardar",
@@ -119,8 +119,8 @@
       "glossary": {
         "Options": "Opciones",
         "Add action": "Añadir acción",
-        "Water heater: Next operation mode 👻": "Calentador de agua: Siguiente modo de funcionamiento 👻",
-        "Water heater: Previous operation mode 👻": "Calentador de agua: Modo de funcionamiento anterior 👻",
+        "Water heater: Next operation mode": "Calentador de agua: Siguiente modo de funcionamiento",
+        "Water heater: Previous operation mode": "Calentador de agua: Modo de funcionamiento anterior",
         "Targets": "Objetivos",
         "Cycle": "Cíclico",
         "Save": "Guardar",

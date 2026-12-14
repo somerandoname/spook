@@ -7,7 +7,7 @@
                     "hide_source": "隐藏源实体",
                     "name": "名称"
                 },
-                "title": "翻转 👻"
+                "title": "翻转"
             },
             "cover": {
                 "data": {
@@ -17,7 +17,7 @@
                     "inverse_tilt": "翻转倾斜",
                     "name": "名称"
                 },
-                "title": "翻转 👻"
+                "title": "翻转"
             },
             "switch": {
                 "data": {
@@ -25,7 +25,7 @@
                     "hide_source": "隐藏源实体",
                     "name": "名称"
                 },
-                "title": "翻转 👻"
+                "title": "翻转"
             },
             "valve": {
                 "data": {
@@ -33,7 +33,7 @@
                     "hide_source": "隐藏源实体",
                     "name": "名称"
                 },
-                "title": "翻转 👻"
+                "title": "翻转"
             },
             "user": {
                 "description": "此辅助元素可以翻转实体的行为。例如，翻转二进制传感器、卷帘、开关和阀门的打开/关闭或开/关。",
@@ -43,11 +43,11 @@
                     "binary_sensor": "翻转二进制传感器",
                     "cover": "翻转卷帘"
                 },
-                "title": "翻转 👻"
+                "title": "翻转"
             }
         }
     },
-    "title": "翻转 👻",
+    "title": "翻转",
     "options": {
         "step": {
             "binary_sensor": {
@@ -56,7 +56,7 @@
                     "hide_source": "隐藏源实体",
                     "name": "名称"
                 },
-                "title": "翻转 👻"
+                "title": "翻转"
             },
             "cover": {
                 "data": {
@@ -66,7 +66,7 @@
                     "inverse_tilt": "翻转倾斜",
                     "name": "名称"
                 },
-                "title": "翻转 👻"
+                "title": "翻转"
             },
             "switch": {
                 "data": {
@@ -74,7 +74,7 @@
                     "hide_source": "隐藏源实体",
                     "name": "名称"
                 },
-                "title": "翻转 👻"
+                "title": "翻转"
             },
             "valve": {
                 "data": {
@@ -82,7 +82,7 @@
                     "hide_source": "隐藏源实体",
                     "name": "名称"
                 },
-                "title": "翻转 👻"
+                "title": "翻转"
             }
         }
     }

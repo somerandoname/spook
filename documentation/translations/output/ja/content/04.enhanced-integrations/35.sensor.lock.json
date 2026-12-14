@@ -41,7 +41,7 @@
       "glossary": {
         "Display precision": "表示精度",
         "Add action": "アクションを追加",
-        "Sensor: Set display precision 👻": "センサー: 表示精度を設定 👻",
+        "Sensor: Set display precision": "センサー: 表示精度を設定",
         "Entity": "エンティティ",
         "Save": "保存",
         "Attribute": "属性",
@@ -85,7 +85,7 @@
       "glossary": {
         "Unit of measurement": "測定単位",
         "Add action": "アクションを追加",
-        "Sensor: Set unit of measurement 👻": "センサー: 測定単位を設定 👻",
+        "Sensor: Set unit of measurement": "センサー: 測定単位を設定",
         "Entity": "エンティティ",
         "Save": "保存",
         "Attribute": "属性",

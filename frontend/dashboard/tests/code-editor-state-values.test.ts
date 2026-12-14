@@ -81,7 +81,7 @@ const context: StateValuesContext = {
     },
     localize: (key) => TRANSLATED[key] ?? "",
   },
-  source: "👻 Spook",
+  source: "Spook",
 };
 
 /** The place at `‸`, in a template or in YAML. */
@@ -408,7 +408,7 @@ describe("valueCompletions", () => {
       detail: "on",
       apply: "on'",
       boost: undefined,
-      section: "👻 Spook",
+      section: "Spook",
     });
   });
 

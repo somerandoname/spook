@@ -24,7 +24,7 @@
                     "target": "Subjektai, prietaisai, sritys, aukštai ar etiketės. Paslėpti, konfigūracijos ir diagnostikos subjektai skaičiuojami tik tada, kai pasirenkami rankiniu būdu arba yra pasirinktos grupės nariai. Skaičiuojami grupės nariai, bet niekada ne pati grupė."
                 },
                 "description": "Šis pagalbininkas skaičiuoja subjektus, kurie atitinka taisyklę: kiek šviestuvų įjungta, kiek langų atidaryta ar kiek visko nepasiekiama. Gausite jutiklį su kiekiu ir dvejetainį jutiklį, kuris įjungtas, kai suskaičiuojamas bent vienas subjektas.",
-                "title": "Kiekis 👻"
+                "title": "Kiekis"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "Parinkčiai „Yra vienoje iš šių būsenų“, pavyzdžiui, `on` arba `open`.",
                     "target": "Subjektai, prietaisai, sritys, aukštai ar etiketės. Paslėpti, konfigūracijos ir diagnostikos subjektai skaičiuojami tik tada, kai pasirenkami rankiniu būdu arba yra pasirinktos grupės nariai. Skaičiuojami grupės nariai, bet niekada ne pati grupė."
                 },
-                "title": "Kiekis 👻"
+                "title": "Kiekis"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Kiekis 👻"
+    "title": "Kiekis"
 }

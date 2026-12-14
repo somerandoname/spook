@@ -82,7 +82,7 @@
   },
   "footer": {
     "tagline": "Una caja de herramientas terroríficamente potente para Home Assistant. Pero no te asustes, Spook es tu colega.",
-    "madeWith": "Hecho con ❤️ por",
+    "madeWith": "Hecho con por",
     "notAffiliated": "Sin relación con el proyecto Home Assistant, ni respaldado ni soportado por él.",
     "columns": {
       "tour": "Recorrido",
@@ -126,9 +126,9 @@
       "condition": "{count} condición | {count} condiciones"
     },
     "none": {
-      "action": "Ninguna acción coincide. Por ahora, al menos. 👻",
-      "trigger": "Ningún disparador coincide. Por ahora, al menos. 👻",
-      "condition": "Ninguna condición coincide. Por ahora, al menos. 👻"
+      "action": "Ninguna acción coincide. Por ahora, al menos.",
+      "trigger": "Ningún disparador coincide. Por ahora, al menos.",
+      "condition": "Ninguna condición coincide. Por ahora, al menos."
     },
     "shown": "{shown} de {total}",
     "clear": "Borrar",
@@ -140,7 +140,7 @@
     "lookUp": "Buscar una palabra",
     "words": "{count} palabra | {count} palabras",
     "letters": "Letras",
-    "noWord": "No conocemos esa palabra. Todavía. 👻"
+    "noWord": "No conocemos esa palabra. Todavía."
   },
   "hub": {
     "panel": "El panel de Spook",
@@ -242,7 +242,7 @@
   "agentTools": {
     "find": "Buscar una herramienta",
     "count": "{count} herramienta | {count} herramientas",
-    "none": "Ninguna herramienta coincide. Por ahora, al menos. 👻",
+    "none": "Ninguna herramienta coincide. Por ahora, al menos.",
     "asksFirst": "Pregunta antes",
     "needs": "Necesita {integration}",
     "kinds": {
@@ -345,7 +345,7 @@
       "rainbow": "Arcoíris"
     },
     "shown": "{shown} de {total} temas",
-    "none": "Ningún tema reúne todo eso. Al menos, todavía no. 👻",
+    "none": "Ningún tema reúne todo eso. Al menos, todavía no.",
     "reset": "Mostrar todos los temas"
   },
   "themeSwatches": {
@@ -378,13 +378,13 @@
   },
   "home": {
     "meta": {
-      "title": "Spook 👻 Una caja de herramientas terroríficamente potente para Home Assistant",
-      "description": "Spook es una caja de herramientas terroríficamente potente para Home Assistant 👻 Cientos de extras: acciones, ayudantes, temas, iconos, un panel de control y una puntuación que te dice cómo va tu casa."
+      "title": "Spook Una caja de herramientas terroríficamente potente para Home Assistant",
+      "description": "Spook es una caja de herramientas terroríficamente potente para Home Assistant Cientos de extras: acciones, ayudantes, temas, iconos, un panel de control y una puntuación que te dice cómo va tu casa."
     },
     "headline": "Una caja de herramientas terroríficamente potente{br}para Home Assistant",
     "titleStart": "Tu colega",
     "titleEnd": "terroríficamente potente.",
-    "description": "¡Hola! Soy Spook 👻 Cientos de extras para tu Home Assistant: acciones, ayudantes, temas, iconos y más. Y te aviso cuando algo se rompe sin hacer ruido.",
+    "description": "¡Hola! Soy Spook Cientos de extras para tu Home Assistant: acciones, ayudantes, temas, iconos y más. Y te aviso cuando algo se rompe sin hacer ruido.",
     "free": "Gratis y con licencia MIT",
     "requires": "Home Assistant 2026.12.1 o posterior",
     "noYaml": "Sin necesidad de YAML",
@@ -400,7 +400,7 @@
     "madeBy": "Hecho por {frenck}, que también trabaja en el propio Home Assistant.",
     "estimate": "Estimado a partir de las analíticas opcionales de Home Assistant: más o menos una de cada cuatro instalaciones comparte sus datos, así que la cifra de ahí se multiplica por cuatro.",
     "problem": {
-      "headline": "¿Te suena? 🫣",
+      "headline": "¿Te suena?",
       "title": "Las casas cambian. Sin hacer ruido.",
       "lamp": "Has cambiado una lámpara. Tres automatizaciones aún apuntan a la antigua.",
       "plug": "Quitaste un enchufe inteligente la primavera pasada. Tu panel de control aún lo muestra.",
@@ -414,7 +414,7 @@
       "repairs": "problemas que encuentra"
     },
     "repairs": {
-      "headline": "Reparaciones 🔦",
+      "headline": "Reparaciones",
       "title": "Lo encuentro. A veces también lo arreglo.",
       "description": "Reviso tus automatizaciones, scripts y paneles de control en busca de cosas que ya no están, y pongo lo que encuentro donde ya miras: en las reparaciones de Home Assistant. {count} tipos de problemas. Algunos vienen con un botón que los arregla.",
       "alt": "Una reparación de Spook en Home Assistant, que avisa de que Spook ha encontrado un fantasma en tus automatizaciones: la automatización Doorbell flash aún usa un dispositivo que ya no existe.",
@@ -424,7 +424,7 @@
       "discoveryLink": "Cómo funciona el descubrimiento"
     },
     "happiness": {
-      "headline": "Felicidad 💛",
+      "headline": "Felicidad",
       "title": "¿Cómo está tu casa?",
       "description": "Un número del 0 al 100, y un fantasma con el humor a juego. ¿Está Home Assistant al día? ¿Hay una copia de seguridad que funcione? ¿Se están agotando las pilas? Cuando el número baja, te digo por qué, y qué arreglar primero.",
       "alt": "La tarjeta de felicidad de Spook en un panel de control: el fantasma, contento, al 88 por ciento, y seis enfoques, dos de ellos con algo que mirar.",
@@ -432,14 +432,14 @@
       "panel": "El panel de Spook"
     },
     "xray": {
-      "headline": "X-ray 🩻",
+      "headline": "X-ray",
       "title": "Veo a través de tus paredes.",
       "description": "X-ray dibuja tu hogar como una casa: cada planta, cada habitación y un cuadrado para cada dispositivo. Mira qué no se puede alcanzar, qué batería se está agotando y qué usa esa lámpara antes de cambiarla. X-ray solo mira, no cambia nada.",
       "alt": "X-ray en el panel de Spook: una casa con tres plantas, un cuadrado para cada dispositivo en cada habitación, y el jardín debajo de la casa. Al lado, los recuentos de la casa y lo que merece un vistazo, como cuatro dispositivos que no se pueden alcanzar y dos baterías bajas.",
       "more": "Cómo funciona X-ray"
     },
     "automations": {
-      "headline": "Disparadores, condiciones y acciones ⚡",
+      "headline": "Disparadores, condiciones y acciones",
       "title": "Enseña trucos nuevos a tus automatizaciones.",
       "description": "Las eliges en el editor de automatización que ya conoces, las rellenas y guardas. ¿Prefieres escribir YAML? También vale.",
       "snooze": "Apaga una automatización durante dos horas. Vuelve a encenderse sola.",
@@ -455,14 +455,14 @@
       "alt": "La automatización en el editor de Home Assistant, con el disparador de programación cron y la condición de tiempo de espera de Spook."
     },
     "helpers": {
-      "headline": "Ayudantes 🧩",
+      "headline": "Ayudantes",
       "title": "Pequeños ayudantes para pequeñas molestias.",
       "description": "{count} ayudantes, que configuras en la interfaz de Home Assistant. Invierte un interruptor que funciona al revés. Corrige un termómetro que marca un grado de más. Sabe desde cuándo está cerrada la puerta. Lleva la cuenta de cuándo toca cambiar el filtro.",
       "alt": "El diálogo del ayudante Calibración, rellenado para corregir la temperatura del salón en -1.5 grados.",
       "all": "Conoce a los ayudantes"
     },
     "looks": {
-      "headline": "Aspecto 🎨",
+      "headline": "Aspecto",
       "title": "Lo bonito ayuda.",
       "description": "Temas, iconos y tarjetas para tus paneles de control. Vienen conmigo: nada que copiar, nada de YAML.",
       "themesTitle": "{count} temas. Elige uno y listo.",
@@ -478,34 +478,34 @@
       "cardsAll": "Ver las tarjetas e insignias"
     },
     "agents": {
-      "headline": "Agentes de IA 🤖",
+      "headline": "Agentes de IA",
       "title": "Oye, ¿qué le pasa a mi casa?",
       "description": "¿Usas ChatGPT, Claude, Copilot u otra app de IA? Conéctala a tu casa, y le doy lo que sé. Puede preguntarme qué está roto, dónde se usa una luz y por qué no se ejecutó una automatización.",
       "admins": "Solo para administradores, y no para Assist, tu asistente de voz.",
       "wink": "Terroríficamente potente, y sigo siendo tu colega.",
       "more": "Conecta tu app de IA",
       "question": "¿Qué le pasa a mi casa?",
-      "answer": "Spook 👻 ha encontrado dos cosas. La integración Garden hub no se ha configurado y sigue reintentándolo. Y tres pilas están bajas: los sensores del porche, de la temperatura exterior y del cobertizo.",
+      "answer": "Spook ha encontrado dos cosas. La integración Garden hub no se ha configurado y sigue reintentándolo. Y tres pilas están bajas: los sensores del porche, de la temperatura exterior y del cobertizo.",
       "sketch": "Un boceto de una conversación, no una captura de pantalla."
     },
     "steps": {
-      "headline": "Cómo funciona el embrujo 🕯️",
+      "headline": "Cómo funciona el embrujo",
       "title": "Tres pasos para embrujar tu casa.",
       "install": "Instalar",
       "installText": "Busca Spook en el Marketplace de tu Home Assistant y selecciona Instalar.",
       "setUp": "Configurarlo",
       "setUpText": "Añade la integración Spook, lee con qué te saluda y selecciona Enviar.",
       "see": "Mira lo que encuentra",
-      "seeText": "Los problemas aparecen en tu página de reparaciones, y las acciones, disparadores y condiciones nuevos están listos para usar. 👻",
+      "seeText": "Los problemas aparecen en tu página de reparaciones, y las acciones, disparadores y condiciones nuevos están listos para usar.",
       "guide": "La guía de instalación completa"
     },
     "quotes": {
-      "headline": "Lo que dice la gente 💬",
+      "headline": "Lo que dice la gente",
       "title": "No me creas a mí.",
       "description": "{count} personas en el foro, GitHub, Mastodon y más. Palabra por palabra, erratas incluidas, cada una con un enlace a donde lo dijo."
     },
     "answers": {
-      "headline": "Respuestas sin rodeos 🙋",
+      "headline": "Respuestas sin rodeos",
       "title": "¿Aún no te convence? Normal.",
       "description": "El proyecto Home Assistant no da soporte a Spook, y Spook se salta algunas reglas para hacer lo que hace. Esto es lo que significa para ti.",
       "all": "Todas las respuestas sin rodeos"
@@ -527,7 +527,7 @@
     "title": "El recorrido",
     "seoTitle": "Mira lo que hace Spook en Home Assistant, en capturas de pantalla",
     "description": "Mira lo que hace Spook en tu Home Assistant antes de instalarlo: los problemas que encuentra, las automatizaciones que hace posibles y el resto de la caja de herramientas.",
-    "headline": "El recorrido 🕯️",
+    "headline": "El recorrido",
     "titleStart": "Míralo antes",
     "titleEnd": "de instalarlo.",
     "intro": "Cada captura de pantalla de aquí es un Home Assistant de verdad con Spook dentro. {repairs} tipos de problemas encontrados, {actions} acciones para usar, y así es como se ve.",
@@ -545,20 +545,20 @@
     },
     "card": "Haz esta parte del recorrido",
     "more": {
-      "headline": "El recorrido sigue 🕯️",
+      "headline": "El recorrido sigue",
       "title": "¿Ya has visto esta parte? Hay más.",
       "questions": {
         "safe": "¿Es seguro?",
         "cost": "¿Cuánto cuesta?",
         "remove": "¿Puedo quitarlo otra vez?"
       },
-      "answersHeadline": "Respuestas sin rodeos 🙋",
+      "answersHeadline": "Respuestas sin rodeos",
       "answersText": "Qué es, qué puede romperse y qué pasa cuando lo quitas. Sin marketing."
     },
     "end": "Gratis y con licencia MIT. Instálalo desde el Marketplace de tu Home Assistant."
   },
   "answers": {
-    "headline": "Respuestas sin rodeos 🙋",
+    "headline": "Respuestas sin rodeos",
     "titleStart": "Antes de instalar:",
     "titleEnd": "lo que hay que saber.",
     "description": "Qué es, cuánto cuesta, qué puede salir mal y cómo quitártelo de encima. Preguntas de gente antes de instalarlo, respondidas sin marketing.",

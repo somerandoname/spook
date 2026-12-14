@@ -46,7 +46,7 @@
       "source": "7633a8e63710e63a",
       "glossary": {
         "Add action": "添加动作",
-        "Counter: Increment counter 👻": "计数器: 增加计数器 👻",
+        "Counter: Increment counter": "计数器: 增加计数器",
         "Targets": "目标",
         "Amount": "量",
         "Save": "保存",
@@ -84,7 +84,7 @@
       "source": "21df09c14d048f09",
       "glossary": {
         "Add action": "添加动作",
-        "Counter: Decrement counter 👻": "计数器: 减少计数器 👻",
+        "Counter: Decrement counter": "计数器: 减少计数器",
         "Targets": "目标",
         "Amount": "量",
         "Save": "保存",
@@ -121,7 +121,7 @@
       "source": "80d456e2c7e0c6da",
       "glossary": {
         "Add action": "添加动作",
-        "Counter: Create a counter 👻": "计数器: 创建计数器 👻",
+        "Counter: Create a counter": "计数器: 创建计数器",
         "Name": "名称",
         "Initial value": "初始值",
         "Minimum": "最小值",
@@ -171,7 +171,7 @@
       "source": "9639423e5733db0f",
       "glossary": {
         "Add action": "添加动作",
-        "Counter: Delete a counter 👻": "计数器: 删除计数器 👻",
+        "Counter: Delete a counter": "计数器: 删除计数器",
         "Entity ID": "实体 ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -214,7 +214,7 @@
       "source": "a793b851f77f7329",
       "glossary": {
         "Add action": "添加动作",
-        "Counter: Update a counter 👻": "计数器: 更新计数器 👻",
+        "Counter: Update a counter": "计数器: 更新计数器",
         "Targets": "目标",
         "Name": "名称",
         "Initial value": "初始值",

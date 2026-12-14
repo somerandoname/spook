@@ -10,7 +10,7 @@
                     "entity_id": "Zamek, osłona, zawór, przełącznik, światło lub coś podobnego, co ma być pokazywane. Kopia podąża za oryginałem, ale nie może nim sterować."
                 },
                 "description": "Ten pomocnik pokazuje stan zamka, bramy garażowej lub przełącznika, ale nie może go zmienić. Umieść kopię na panelu albo udostępnij ją asystentowi głosowemu, a oryginał pozostanie poza zasięgiem.",
-                "title": "Kopia tylko do odczytu 👻"
+                "title": "Kopia tylko do odczytu"
             }
         }
     },
@@ -23,9 +23,9 @@
                 "data_description": {
                     "entity_id": "Zamek, osłona, zawór, przełącznik, światło lub coś podobnego, co ma być pokazywane. Kopia podąża za oryginałem, ale nie może nim sterować."
                 },
-                "title": "Kopia tylko do odczytu 👻"
+                "title": "Kopia tylko do odczytu"
             }
         }
     },
-    "title": "Kopia tylko do odczytu 👻"
+    "title": "Kopia tylko do odczytu"
 }

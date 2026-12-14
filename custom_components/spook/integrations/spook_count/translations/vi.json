@@ -24,7 +24,7 @@
                     "target": "Thực thể, thiết bị, khu vực, tầng hoặc nhãn. Thực thể ẩn, cấu hình và chẩn đoán chỉ được đếm khi bạn tự tay chọn, hoặc khi là thành viên của một nhóm đã chọn. Nhóm thì đếm các thành viên, không bao giờ đếm chính nó."
                 },
                 "description": "Biến trợ giúp này đếm các thực thể khớp với một quy tắc: bao nhiêu đèn đang bật, bao nhiêu cửa sổ đang mở, hay bao nhiêu thứ không khả dụng. Bạn có một cảm biến cho biết số lượng, và một cảm biến nhị phân bật khi có ít nhất một thực thể được đếm.",
-                "title": "Đếm số lượng 👻"
+                "title": "Đếm số lượng"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "Dùng cho \"Ở một trong các trạng thái này\", như `on` hoặc `open`.",
                     "target": "Thực thể, thiết bị, khu vực, tầng hoặc nhãn. Thực thể ẩn, cấu hình và chẩn đoán chỉ được đếm khi bạn tự tay chọn, hoặc khi là thành viên của một nhóm đã chọn. Nhóm thì đếm các thành viên, không bao giờ đếm chính nó."
                 },
-                "title": "Đếm số lượng 👻"
+                "title": "Đếm số lượng"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Đếm số lượng 👻"
+    "title": "Đếm số lượng"
 }

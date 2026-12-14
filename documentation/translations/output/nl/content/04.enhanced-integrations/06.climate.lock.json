@@ -43,7 +43,7 @@
       "source": "8c9dab759a4a116b",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Climate: Increase temperature 👻": "Klimaat: Temperatuur verhogen 👻",
+        "Climate: Increase temperature": "Klimaat: Temperatuur verhogen",
         "Targets": "Doelen",
         "Step": "Stap",
         "Save": "Opslaan",
@@ -71,7 +71,7 @@
       "source": "ff22daa4d903b465",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Climate: Decrease temperature 👻": "Klimaat: Temperatuur verlagen 👻",
+        "Climate: Decrease temperature": "Klimaat: Temperatuur verlagen",
         "Targets": "Doelen",
         "Step": "Stap",
         "Save": "Opslaan",
@@ -97,7 +97,7 @@
       "source": "a7f563c9e1fa5f6c",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Climate: Increase humidity 👻": "Klimaat: Luchtvochtigheid verhogen 👻",
+        "Climate: Increase humidity": "Klimaat: Luchtvochtigheid verhogen",
         "Targets": "Doelen",
         "Step": "Stap",
         "Save": "Opslaan",
@@ -121,7 +121,7 @@
       "source": "79c17d9ad14a42ca",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Climate: Decrease humidity 👻": "Klimaat: Luchtvochtigheid verlagen 👻",
+        "Climate: Decrease humidity": "Klimaat: Luchtvochtigheid verlagen",
         "Targets": "Doelen",
         "Step": "Stap",
         "Save": "Opslaan",
@@ -144,7 +144,7 @@
       "source": "0ad5a684076800ab",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Climate: Set HVAC mode for 👻": "Klimaat: HVAC-modus instellen voor 👻",
+        "Climate: Set HVAC mode for": "Klimaat: HVAC-modus instellen voor",
         "Targets": "Doelen",
         "HVAC mode": "HVAC-modus",
         "Duration": "Duur",
@@ -171,7 +171,7 @@
       "source": "0e648faa0240a236",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Climate: Turn on for 👻": "Klimaat: Aanzetten voor 👻",
+        "Climate: Turn on for": "Klimaat: Aanzetten voor",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Save": "Opslaan",
@@ -197,7 +197,7 @@
       "source": "0afed51143398505",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Climate: Turn off for 👻": "Klimaat: Uitzetten voor 👻",
+        "Climate: Turn off for": "Klimaat: Uitzetten voor",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Save": "Opslaan",
@@ -223,8 +223,8 @@
       "source": "4bf34660e2031292",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Climate: Next preset mode 👻": "Klimaat: Volgende voorinstelling 👻",
-        "Climate: Previous preset mode 👻": "Klimaat: Vorige voorinstelling 👻",
+        "Climate: Next preset mode": "Klimaat: Volgende voorinstelling",
+        "Climate: Previous preset mode": "Klimaat: Vorige voorinstelling",
         "Targets": "Doelen",
         "Cycle": "Cyclisch",
         "Options": "Opties",
@@ -252,8 +252,8 @@
       "glossary": {
         "Options": "Opties",
         "Add action": "Actie toevoegen",
-        "Climate: Next HVAC mode 👻": "Klimaat: Volgende HVAC-modus 👻",
-        "Climate: Previous HVAC mode 👻": "Klimaat: Vorige HVAC-modus 👻",
+        "Climate: Next HVAC mode": "Klimaat: Volgende HVAC-modus",
+        "Climate: Previous HVAC mode": "Klimaat: Vorige HVAC-modus",
         "Targets": "Doelen",
         "Cycle": "Cyclisch",
         "Save": "Opslaan",
@@ -275,8 +275,8 @@
       "source": "9b912fb625f8f635",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Climate: Next fan mode 👻": "Klimaat: Volgende ventilatormodus 👻",
-        "Climate: Previous fan mode 👻": "Klimaat: Vorige ventilatormodus 👻",
+        "Climate: Next fan mode": "Klimaat: Volgende ventilatormodus",
+        "Climate: Previous fan mode": "Klimaat: Vorige ventilatormodus",
         "Targets": "Doelen",
         "Cycle": "Cyclisch",
         "Options": "Opties",
@@ -303,8 +303,8 @@
       "source": "3a894c342a8cb2bc",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Climate: Next swing mode 👻": "Klimaat: Volgende swingmodus 👻",
-        "Climate: Previous swing mode 👻": "Klimaat: Vorige swingmodus 👻",
+        "Climate: Next swing mode": "Klimaat: Volgende swingmodus",
+        "Climate: Previous swing mode": "Klimaat: Vorige swingmodus",
         "Targets": "Doelen",
         "Cycle": "Cyclisch",
         "Options": "Opties",
@@ -332,8 +332,8 @@
       "source": "13ca4031260fcbfe",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Climate: Next horizontal swing mode 👻": "Klimaat: Volgende horizontale zwenkmodus 👻",
-        "Climate: Previous horizontal swing mode 👻": "Klimaat: Vorige horizontale zwenkmodus 👻",
+        "Climate: Next horizontal swing mode": "Klimaat: Volgende horizontale zwenkmodus",
+        "Climate: Previous horizontal swing mode": "Klimaat: Vorige horizontale zwenkmodus",
         "Targets": "Doelen",
         "Cycle": "Cyclisch",
         "Options": "Opties",

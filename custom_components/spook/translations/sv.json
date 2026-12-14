@@ -1,10 +1,10 @@
 {
     "config": {
         "abort": {
-            "already_spooked": "Spook spökar redan här 👻\n\nEtt spöke per hus räcker gott. Du hittar Spook under [Enheter och tjänster](/config/integrations/integration/spook).",
-            "enable_failed": "Spook ville inte vakna 👻\n\nFörsök att slå på Spook igen själv under [Enheter och tjänster](/config/integrations/integration/spook).",
-            "enabled_existing": "Spook är vaken igen 👻\n\nGe Spook en stund att se sig omkring. Allt Spook hittar dyker upp under [Reparationer](/config/repairs).",
-            "kept_sleeping": "Spook sover vidare 👻\n\nSaknar du Spook? Du kan väcka Spook när som helst under [Enheter och tjänster](/config/integrations/integration/spook).",
+            "already_spooked": "Spook spökar redan här\n\nEtt spöke per hus räcker gott. Du hittar Spook under [Enheter och tjänster](/config/integrations/integration/spook).",
+            "enable_failed": "Spook ville inte vakna\n\nFörsök att slå på Spook igen själv under [Enheter och tjänster](/config/integrations/integration/spook).",
+            "enabled_existing": "Spook är vaken igen\n\nGe Spook en stund att se sig omkring. Allt Spook hittar dyker upp under [Reparationer](/config/repairs).",
+            "kept_sleeping": "Spook sover vidare\n\nSaknar du Spook? Du kan väcka Spook när som helst under [Enheter och tjänster](/config/integrations/integration/spook).",
             "not_needed": "Inget att konfigurera här längre: något annat tar redan hand om den här enheten.",
             "handed_off": "Konfigurationen av {name} tar över härifrån.",
             "not_accepted": "{name} är installerad, men den accepterade inte den här enheten: {reason}\n\nSpook föreslår den inte igen för den här enheten förrän Home Assistant startar om.",
@@ -22,7 +22,7 @@
         "step": {
             "user": {
                 "description": "Jag letar igenom ditt Home Assistant efter spöken: saker som dina automatiseringar, skript och instrumentpaneler fortfarande använder, men som är borta. Och efter rester som ingen har städat bort. Det jag hittar hittar du under Reparationer.\n\nJag tar också med extra åtgärder, utlösare, villkor och hjälpare till dina automatiseringar.\n\nEn ärlig sak: jag är inte en del av själva Home Assistant. Om något beter sig konstigt efter att du släppt in mig, [säg till]({issue_tracker_url}).\n\nSka jag sväva in?",
-                "title": "Bu! Jag är Spook, din polare 👻"
+                "title": "Bu! Jag är Spook, din polare"
             },
             "already_configured": {
                 "menu_options": {
@@ -30,7 +30,7 @@
                     "keep_sleeping": "Låt det sova"
                 },
                 "description": "Spook är redan konfigurerat, men någon har stängt av det. Väcka det?",
-                "title": "Spook sover 👻"
+                "title": "Spook sover"
             },
             "choose": {
                 "title": "Välj en integration",
@@ -58,7 +58,7 @@
             }
         },
         "create_entry": {
-            "welcome": "Jag är inne 👻\n\nGe mig några minuter att se mig omkring. Jag kommer förmodligen att hitta en del saker. De fanns redan där. Inget gick sönder i dag. Du hittar dem under [Reparationer](/config/repairs).\n\nVill du se hur ditt hem mår, med en siffra? [Öppna min panel](/spook). Senare hittar du den som **Spook** i sidofältet. Finns den inte där? Gå till **Inställningar** > **Enheter och tjänster** > **Spook** och välj **Spook-inställningar**.\n\nNy här? [Dina första tio minuter]({documentation_url}/usage) visar dig runt."
+            "welcome": "Jag är inne\n\nGe mig några minuter att se mig omkring. Jag kommer förmodligen att hitta en del saker. De fanns redan där. Inget gick sönder i dag. Du hittar dem under [Reparationer](/config/repairs).\n\nVill du se hur ditt hem mår, med en siffra? [Öppna min panel](/spook). Senare hittar du den som **Spook** i sidofältet. Finns den inte där? Gå till **Inställningar** > **Enheter och tjänster** > **Spook** och välj **Spook-inställningar**.\n\nNy här? [Dina första tio minuter]({documentation_url}/usage) visar dig runt."
         },
         "error": {
             "not_installed": "{name} är inte installerad än. Installera den i Marketplace först och välj sedan Fortsätt."
@@ -462,7 +462,7 @@
             "message": "Ange ett minimum, ett maximum eller ett steg att ändra."
         },
         "spooked": {
-            "message": "Skrämd! 👻"
+            "message": "Skrämd!"
         },
         "timer_not_editable": {
             "message": "Denna timer går inte att redigera: {entity_id}."
@@ -1226,27 +1226,27 @@
     },
     "issues": {
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) använder områden som jag inte kunde hitta i ditt hem.\n\n{areas}\n\nDessa områden talar inte längre om för ett steg vilka enheter det ska använda.\n\n[Redigera automatiseringen]({edit}) och välj de områden du menade, eller ta bort de gamla.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) använder områden som jag inte kunde hitta i ditt hem.\n\n{areas}\n\nDessa områden talar inte längre om för ett steg vilka enheter det ska använda.\n\n[Redigera automatiseringen]({edit}) och välj de områden du menade, eller ta bort de gamla.\n\nSpook Din polare.",
             "title": "{automation} använder områden som är borta"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) använder enheter som jag inte kunde hitta i ditt hem.\n\n{devices}\n\nSteg som använder dessa enheter kan inte längre nå dem.\n\n[Redigera automatiseringen]({edit}) och välj de enheter som ersätter dem, eller ta bort de steg som inte längre gäller.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) använder enheter som jag inte kunde hitta i ditt hem.\n\n{devices}\n\nSteg som använder dessa enheter kan inte längre nå dem.\n\n[Redigera automatiseringen]({edit}) och välj de enheter som ersätter dem, eller ta bort de steg som inte längre gäller.\n\nSpook Din polare.",
             "title": "{automation} använder enheter som är borta"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) använder fortfarande entitetsnamn som jag inte kunde hitta i ditt hem.\n\n{entities}\n\nSteg som använder dessa namn kan inte längre nå sina mål.\n\n[Redigera automatiseringen]({edit}) och välj det som tog deras plats, eller ta bort dem från de steg som använder dem.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) använder fortfarande entitetsnamn som jag inte kunde hitta i ditt hem.\n\n{entities}\n\nSteg som använder dessa namn kan inte längre nå sina mål.\n\n[Redigera automatiseringen]({edit}) och välj det som tog deras plats, eller ta bort dem från de steg som använder dem.\n\nSpook Din polare.",
             "title": "{automation} använder saker som är borta"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) använder våningar som jag inte kunde hitta i ditt hem.\n\n{floors}\n\nDessa våningar talar inte längre om för ett steg vilka enheter det ska använda.\n\n[Redigera automatiseringen]({edit}) och välj de våningar du menade, eller ta bort de gamla.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) använder våningar som jag inte kunde hitta i ditt hem.\n\n{floors}\n\nDessa våningar talar inte längre om för ett steg vilka enheter det ska använda.\n\n[Redigera automatiseringen]({edit}) och välj de våningar du menade, eller ta bort de gamla.\n\nSpook Din polare.",
             "title": "{automation} använder våningar som är borta"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) använder etiketter som jag inte kunde hitta i ditt hem.\n\n{labels}\n\nSteg som använder dessa etiketter kan inte längre hitta saker med dem.\n\n[Redigera automatiseringen]({edit}) och välj de etiketter du menade, eller ta bort de gamla.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) använder etiketter som jag inte kunde hitta i ditt hem.\n\n{labels}\n\nSteg som använder dessa etiketter kan inte längre hitta saker med dem.\n\n[Redigera automatiseringen]({edit}) och välj de etiketter du menade, eller ta bort de gamla.\n\nSpook Din polare.",
             "title": "{automation} använder etiketter som är borta"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) anropar åtgärder som jag inte kunde hitta i Home Assistant.\n\n{services}\n\nEtt steg som anropar någon av dessa åtgärder kan inte köra den.\n\n[Redigera automatiseringen]({edit}) och välj de åtgärder som ersätter dem, eller återställ den integration som tillhandahöll dem.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) anropar åtgärder som jag inte kunde hitta i Home Assistant.\n\n{services}\n\nEtt steg som anropar någon av dessa åtgärder kan inte köra den.\n\n[Redigera automatiseringen]({edit}) och välj de åtgärder som ersätter dem, eller återställ den integration som tillhandahöll dem.\n\nSpook Din polare.",
             "title": "{automation} anropar åtgärder som är borta"
         },
         "group_unknown_members": {
@@ -1261,7 +1261,7 @@
                             "replace": "Ersätt de omdöpta medlemmarna"
                         },
                         "title": "{group} har medlemmar som saknas",
-                        "description": "{group} (`{entity_id}`) har medlemmar som jag inte kunde hitta.\n\n{entities}\n\nMedlemmar som saknas kan inte bidra med sitt tillstånd till gruppen.\n\nFör en grupp som skapats i gränssnittet kan jag byta ut en omdöpt medlem mot dess nya entitets-ID. Jag tar bara bort en medlem när Home Assistant har markerat den som borttagen. Andra kanske bara inte finns där än, som en entitet från en integration som fortfarande startar, så kontrollera dem själv. Eller be mig hoppa över dem.\n\nSpook 👻 Din polare."
+                        "description": "{group} (`{entity_id}`) har medlemmar som jag inte kunde hitta.\n\n{entities}\n\nMedlemmar som saknas kan inte bidra med sitt tillstånd till gruppen.\n\nFör en grupp som skapats i gränssnittet kan jag byta ut en omdöpt medlem mot dess nya entitets-ID. Jag tar bara bort en medlem när Home Assistant har markerat den som borttagen. Andra kanske bara inte finns där än, som en entitet från en integration som fortfarande startar, så kontrollera dem själv. Eller be mig hoppa över dem.\n\nSpook Din polare."
                     }
                 },
                 "abort": {
@@ -1274,47 +1274,47 @@
             }
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) använder fortfarande entitetsnamn som jag inte kunde hitta i ditt hem.\n\n{entities}\n\nKort kan inte visa ett aktuellt värde eller styra något med dessa namn.\n\n[Redigera kontrollpanelen]({edit}) och välj de nuvarande entiteterna, eller ta bort de gamla från korten som använder dem.\n\nSpook 👻 Din polare.",
+            "description": "[{dashboard}]({edit}) använder fortfarande entitetsnamn som jag inte kunde hitta i ditt hem.\n\n{entities}\n\nKort kan inte visa ett aktuellt värde eller styra något med dessa namn.\n\n[Redigera kontrollpanelen]({edit}) och välj de nuvarande entiteterna, eller ta bort de gamla från korten som använder dem.\n\nSpook Din polare.",
             "title": "{dashboard} använder saker som är borta"
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name} är inställd att hoppa över zoner som jag inte kunde hitta.\n\n{zones}\n\nDessa namn har ingen effekt. Om en zon har bytt namn hoppas personer i den inte längre över.\n\nRedigera inställningarna för närhet och välj de zoner du vill hoppa över, eller ta bort de gamla namnen.\n\nSpook 👻 Din polare.",
+            "description": "{name} är inställd att hoppa över zoner som jag inte kunde hitta.\n\n{zones}\n\nDessa namn har ingen effekt. Om en zon har bytt namn hoppas personer i den inte längre över.\n\nRedigera inställningarna för närhet och välj de zoner du vill hoppa över, eller ta bort de gamla namnen.\n\nSpook Din polare.",
             "title": "{name} hoppar över zoner som är borta"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name} spårar personer eller enhetsspårare som jag inte kunde hitta.\n\n{entities}\n\nNärhet kan inte uppdatera avstånden för dem.\n\nRedigera inställningarna för närhet och välj de nuvarande personerna eller spårarna, eller ta bort de gamla.\n\nSpook 👻 Din polare.",
+            "description": "{name} spårar personer eller enhetsspårare som jag inte kunde hitta.\n\n{entities}\n\nNärhet kan inte uppdatera avstånden för dem.\n\nRedigera inställningarna för närhet och välj de nuvarande personerna eller spårarna, eller ta bort de gamla.\n\nSpook Din polare.",
             "title": "{name} spårar personer eller enheter som är borta"
         },
         "proximity_unknown_zone": {
-            "description": "{name} mäter avståndet till en zon som jag inte kunde hitta, `{zone}`.\n\nUtan den zonen kan Närhet inte avgöra hur långt bort någon är.\n\nZonen bestäms när du ställer in Närhet. Ta bort denna inställning av Närhet och, om du fortfarande behöver den, ställ in den igen med den nuvarande zonen.\n\nSpook 👻 Din polare.",
+            "description": "{name} mäter avståndet till en zon som jag inte kunde hitta, `{zone}`.\n\nUtan den zonen kan Närhet inte avgöra hur långt bort någon är.\n\nZonen bestäms när du ställer in Närhet. Ta bort denna inställning av Närhet och, om du fortfarande behöver den, ställ in den igen med den nuvarande zonen.\n\nSpook Din polare.",
             "title": "{zone} är borta"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) använder fortfarande entitetsnamn som jag inte kunde hitta i ditt hem.\n\n{entities}\n\nAtt aktivera scenen kan inte ändra dessa entiteter.\n\n[Redigera scenen]({edit}) och välj de entiteter som ersatte dem, eller ta bort dem från scenen.\n\nSpook 👻 Din polare.",
+            "description": "[{scene}]({edit}) använder fortfarande entitetsnamn som jag inte kunde hitta i ditt hem.\n\n{entities}\n\nAtt aktivera scenen kan inte ändra dessa entiteter.\n\n[Redigera scenen]({edit}) och välj de entiteter som ersatte dem, eller ta bort dem från scenen.\n\nSpook Din polare.",
             "title": "{scene} använder saker som är borta"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) använder områden som jag inte kunde hitta i ditt hem.\n\n{areas}\n\nDessa områden talar inte längre om för ett steg vilka enheter det ska använda.\n\n[Redigera skriptet]({edit}) och välj de områden du menade, eller ta bort de gamla.\n\nSpook 👻 Din polare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) använder områden som jag inte kunde hitta i ditt hem.\n\n{areas}\n\nDessa områden talar inte längre om för ett steg vilka enheter det ska använda.\n\n[Redigera skriptet]({edit}) och välj de områden du menade, eller ta bort de gamla.\n\nSpook Din polare.",
             "title": "{script} använder områden som är borta"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) använder enheter som jag inte kunde hitta i ditt hem.\n\n{devices}\n\nSteg som använder dessa enheter kan inte längre nå dem.\n\n[Redigera skriptet]({edit}) och välj de enheter som ersätter dem, eller ta bort de steg som inte längre gäller.\n\nSpook 👻 Din polare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) använder enheter som jag inte kunde hitta i ditt hem.\n\n{devices}\n\nSteg som använder dessa enheter kan inte längre nå dem.\n\n[Redigera skriptet]({edit}) och välj de enheter som ersätter dem, eller ta bort de steg som inte längre gäller.\n\nSpook Din polare.",
             "title": "{script} använder enheter som är borta"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) använder fortfarande entitetsnamn som jag inte kunde hitta i ditt hem.\n\n{entities}\n\nSteg som använder dessa namn kan inte längre nå sina mål.\n\n[Redigera skriptet]({edit}) och välj det som tog deras plats, eller ta bort dem från de steg som använder dem.\n\nSpook 👻 Din polare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) använder fortfarande entitetsnamn som jag inte kunde hitta i ditt hem.\n\n{entities}\n\nSteg som använder dessa namn kan inte längre nå sina mål.\n\n[Redigera skriptet]({edit}) och välj det som tog deras plats, eller ta bort dem från de steg som använder dem.\n\nSpook Din polare.",
             "title": "{script} använder saker som är borta"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) använder våningar som jag inte kunde hitta i ditt hem.\n\n{floors}\n\nDessa våningar talar inte längre om för ett steg vilka enheter det ska använda.\n\n[Redigera skriptet]({edit}) och välj de våningar du menade, eller ta bort de gamla.\n\nSpook 👻 Din polare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) använder våningar som jag inte kunde hitta i ditt hem.\n\n{floors}\n\nDessa våningar talar inte längre om för ett steg vilka enheter det ska använda.\n\n[Redigera skriptet]({edit}) och välj de våningar du menade, eller ta bort de gamla.\n\nSpook Din polare.",
             "title": "{script} använder våningar som är borta"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) använder etiketter som jag inte kunde hitta i ditt hem.\n\n{labels}\n\nSteg som använder dessa etiketter kan inte längre hitta saker med dem.\n\n[Redigera skriptet]({edit}) och välj de etiketter du menade, eller ta bort de gamla.\n\nSpook 👻 Din polare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) använder etiketter som jag inte kunde hitta i ditt hem.\n\n{labels}\n\nSteg som använder dessa etiketter kan inte längre hitta saker med dem.\n\n[Redigera skriptet]({edit}) och välj de etiketter du menade, eller ta bort de gamla.\n\nSpook Din polare.",
             "title": "{script} använder etiketter som är borta"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) anropar åtgärder som jag inte kunde hitta i Home Assistant.\n\n{services}\n\nEtt steg som anropar någon av dessa åtgärder kan inte köra den.\n\n[Redigera skriptet]({edit}) och välj de åtgärder som ersätter dem, eller återställ den integration som tillhandahöll dem.\n\nSpook 👻 Din polare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) anropar åtgärder som jag inte kunde hitta i Home Assistant.\n\n{services}\n\nEtt steg som anropar någon av dessa åtgärder kan inte köra den.\n\n[Redigera skriptet]({edit}) och välj de åtgärder som ersätter dem, eller återställ den integration som tillhandahöll dem.\n\nSpook Din polare.",
             "title": "{script} anropar åtgärder som är borta"
         },
         "user_issue": {
@@ -1334,17 +1334,17 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Omstart krävs",
-                        "description": "För att Spook 👻 ska kunna slutföra installationen måste Home Assistant startas om.\n\nVälj bekräfta för att starta om Home Assistant nu.\n\nSpook 👻 Din polare."
+                        "description": "För att Spook ska kunna slutföra installationen måste Home Assistant startas om.\n\nVälj bekräfta för att starta om Home Assistant nu.\n\nSpook Din polare."
                     }
                 }
             }
         },
         "lovelace_missing_resources": {
             "title": "Kontrollpanelsresurser pekar på filer som är borta",
-            "description": "Dessa kontrollpanelsresurser pekar på filer som jag inte kunde hitta.\n\n{resources}\n\nEtt kort som behöver någon av dem laddas inte. Oftast har det anpassade kortet tagits bort, och dess resurs blev kvar.\n\nÖppna [sidan Resurser](/config/lovelace/resources) och rätta eller ta bort dessa resurser. Den finns bakom de tre prickarna, uppe till höger, på sidan Kontrollpaneler.\n\nSpook 👻 Din polare."
+            "description": "Dessa kontrollpanelsresurser pekar på filer som jag inte kunde hitta.\n\n{resources}\n\nEtt kort som behöver någon av dem laddas inte. Oftast har det anpassade kortet tagits bort, och dess resurs blev kvar.\n\nÖppna [sidan Resurser](/config/lovelace/resources) och rätta eller ta bort dessa resurser. Den finns bakom de tre prickarna, uppe till höger, på sidan Kontrollpaneler.\n\nSpook Din polare."
         },
         "lovelace_missing_resources_yaml": {
-            "description": "Dessa kontrollpanelsresurser pekar på filer som jag inte kunde hitta.\n\n{resources}\n\nEtt kort som behöver någon av dem laddas inte. Oftast har det anpassade kortet tagits bort, och dess resurs blev kvar.\n\nDessa resurser finns i din YAML-konfiguration. I avsnittet `resources:` i din kontrollpanelskonfiguration, rätta eller ta bort dem.\n\nSpook 👻 Din polare.",
+            "description": "Dessa kontrollpanelsresurser pekar på filer som jag inte kunde hitta.\n\n{resources}\n\nEtt kort som behöver någon av dem laddas inte. Oftast har det anpassade kortet tagits bort, och dess resurs blev kvar.\n\nDessa resurser finns i din YAML-konfiguration. I avsnittet `resources:` i din kontrollpanelskonfiguration, rätta eller ta bort dem.\n\nSpook Din polare.",
             "title": "Kontrollpanelsresurser pekar på filer som är borta"
         },
         "empty_areas": {
@@ -1358,7 +1358,7 @@
                             "manage": "Låt mig fixa det själv",
                             "remove": "Ta bort detta tomma område"
                         },
-                        "description": "Området {area} har inga enheter, inga entiteter, och ingenting nämner det.\n\nTa bort det, eller behåll det så slutar Spook att påpeka det.\n\nSpook 👻 Din polare."
+                        "description": "Området {area} har inga enheter, inga entiteter, och ingenting nämner det.\n\nTa bort det, eller behåll det så slutar Spook att påpeka det.\n\nSpook Din polare."
                     }
                 },
                 "abort": {
@@ -1379,7 +1379,7 @@
                             "manage": "Låt mig fixa det själv",
                             "remove": "Ta bort denna tomma våning"
                         },
-                        "description": "Våningen {floor} har inga områden, och ingenting nämner den.\n\nTa bort den, eller behåll den så slutar Spook att påpeka det.\n\nSpook 👻 Din polare."
+                        "description": "Våningen {floor} har inga områden, och ingenting nämner den.\n\nTa bort den, eller behåll den så slutar Spook att påpeka det.\n\nSpook Din polare."
                     }
                 },
                 "abort": {
@@ -1399,7 +1399,7 @@
                             "remove": "Ta bort denna hjälpare"
                         },
                         "title": "{helper} använder källor som jag inte hittar",
-                        "description": "{helper} (`{domain}`, `{entity_id}`) använder källor som jag inte hittar.\n\n{sources}\n\nHjälparen kan inte få uppdateringar från dessa källor. {usage}\n\nKontrollera källinställningarna själv, eller säg åt mig att hoppa över den här hjälparen. Om varje saknad källa är markerad som borttagen kan jag ta bort hela hjälparen.\n\nSpook 👻 Din polare."
+                        "description": "{helper} (`{domain}`, `{entity_id}`) använder källor som jag inte hittar.\n\n{sources}\n\nHjälparen kan inte få uppdateringar från dessa källor. {usage}\n\nKontrollera källinställningarna själv, eller säg åt mig att hoppa över den här hjälparen. Om varje saknad källa är markerad som borttagen kan jag ta bort hela hjälparen.\n\nSpook Din polare."
                     }
                 },
                 "abort": {
@@ -1420,7 +1420,7 @@
                             "remove": "Ta bort denna oanvända blueprint"
                         },
                         "title": "Oanvänd blueprint: {blueprint}",
-                        "description": "Din blueprint {blueprint} används inte av någon {domain}.\n\nTa bort din blueprint, eller behåll den och be Spook att sluta påpeka problemet.\n\nSpook 👻 Din polare."
+                        "description": "Din blueprint {blueprint} används inte av någon {domain}.\n\nTa bort din blueprint, eller behåll den och be Spook att sluta påpeka problemet.\n\nSpook Din polare."
                     }
                 },
                 "abort": {
@@ -1440,7 +1440,7 @@
                             "remove": "Ta bort denna oanvända etikett"
                         },
                         "title": "Oanvänd etikett: {label}",
-                        "description": "Etiketten {label} är inte satt på någon entitet, enhet eller något område, och ingenting nämner den.\n\nTa bort den, eller behåll den så slutar Spook att påpeka det.\n\nSpook 👻 Din polare."
+                        "description": "Etiketten {label} är inte satt på någon entitet, enhet eller något område, och ingenting nämner den.\n\nTa bort den, eller behåll den så slutar Spook att påpeka det.\n\nSpook Din polare."
                     }
                 },
                 "abort": {
@@ -1461,7 +1461,7 @@
                             "remove": "Ta bort de borttagna medlemmarna"
                         },
                         "title": "{helper} använder sensorer som jag inte kunde hitta",
-                        "description": "{helper} (`{entity_id}`) kombinerar mätvärden från sensorer som jag inte kunde hitta.\n\n{sources}\n\nDessa sensorer bidrar inte med några mätvärden till resultatet.\n\nVälj ersättningssensorer i hjälparens inställningar, låt mig ta bort de som är markerade som borttagna, eller be mig hoppa över dem.\n\nSpook 👻 Din polare."
+                        "description": "{helper} (`{entity_id}`) kombinerar mätvärden från sensorer som jag inte kunde hitta.\n\n{sources}\n\nDessa sensorer bidrar inte med några mätvärden till resultatet.\n\nVälj ersättningssensorer i hjälparens inställningar, låt mig ta bort de som är markerade som borttagna, eller be mig hoppa över dem.\n\nSpook Din polare."
                     }
                 },
                 "abort": {
@@ -1483,7 +1483,7 @@
                             "remove": "Ta bort de borttagna enhetsspårarna"
                         },
                         "title": "{person} använder spårare som jag inte kunde hitta",
-                        "description": "{person} använder enhetsspårare som jag inte kunde hitta.\n\n{device_trackers}\n\nDessa spårare kan inte uppdatera denna persons position.\n\nUppdatera spårarna själv, låt mig ta bort de som är markerade som borttagna, eller be mig hoppa över dem.\n\nSpook 👻 Din polare."
+                        "description": "{person} använder enhetsspårare som jag inte kunde hitta.\n\n{device_trackers}\n\nDessa spårare kan inte uppdatera denna persons position.\n\nUppdatera spårarna själv, låt mig ta bort de som är markerade som borttagna, eller be mig hoppa över dem.\n\nSpook Din polare."
                     }
                 },
                 "abort": {
@@ -1501,7 +1501,7 @@
                 "step": {
                     "init": {
                         "title": "Långtidsstatistik utan entitet",
-                        "description": "Home Assistant sparar långtidsstatistik för dessa, och ingen entitet hör till dem längre.\n\n{statistics}\n\nOftast har en sensor tagits bort och dess historik blev kvar. De tar plats i din databas och dyker upp som val i grafer och på energikontrollpanelen.\n\nJag kan rensa dem. Det kastar historiken för gott, så jag tittar först igen och lämnar allt som har kommit tillbaka under tiden i fred.\n\nSpook 👻 Din polare.",
+                        "description": "Home Assistant sparar långtidsstatistik för dessa, och ingen entitet hör till dem längre.\n\n{statistics}\n\nOftast har en sensor tagits bort och dess historik blev kvar. De tar plats i din databas och dyker upp som val i grafer och på energikontrollpanelen.\n\nJag kan rensa dem. Det kastar historiken för gott, så jag tittar först igen och lämnar allt som har kommit tillbaka under tiden i fred.\n\nSpook Din polare.",
                         "menu_options": {
                             "remove": "Ta bort statistiken",
                             "manage": "Låt mig göra det själv",
@@ -1520,27 +1520,27 @@
         },
         "lovelace_unknown_area_references": {
             "title": "{dashboard} använder områden som är borta",
-            "description": "{dashboard} använder områden som jag inte kunde hitta i ditt hem.\n\n{areas}\n\nKort som använder dessa områden kan inte hitta enheterna i dem.\n\n[Redigera kontrollpanelen]({edit}) och välj de områden du menade, eller ta bort de gamla.\n\nSpook 👻 Din polare."
+            "description": "{dashboard} använder områden som jag inte kunde hitta i ditt hem.\n\n{areas}\n\nKort som använder dessa områden kan inte hitta enheterna i dem.\n\n[Redigera kontrollpanelen]({edit}) och välj de områden du menade, eller ta bort de gamla.\n\nSpook Din polare."
         },
         "automation_unknown_condition_references": {
             "title": "{automation} använder villkor som jag inte kunde hitta",
-            "description": "[{automation}]({edit}) (`{entity_id}`) använder villkor som jag inte kunde hitta.\n\n{conditions}\n\nHome Assistant kan inte ladda denna automatisering så länge en villkorstyp saknas.\n\n[Redigera automatiseringen]({edit}) och välj ett annat villkor, eller återställ den integration som tillhandahöll det.\n\nSpook 👻 Din polare."
+            "description": "[{automation}]({edit}) (`{entity_id}`) använder villkor som jag inte kunde hitta.\n\n{conditions}\n\nHome Assistant kan inte ladda denna automatisering så länge en villkorstyp saknas.\n\n[Redigera automatiseringen]({edit}) och välj ett annat villkor, eller återställ den integration som tillhandahöll det.\n\nSpook Din polare."
         },
         "script_unknown_condition_references": {
             "title": "{script} använder villkor som jag inte kunde hitta",
-            "description": "[{script}]({edit}) (`{entity_id}`) använder villkor som jag inte kunde hitta.\n\n{conditions}\n\nHome Assistant kan inte ladda detta skript så länge en villkorstyp saknas.\n\n[Redigera skriptet]({edit}) och välj ett annat villkor, eller återställ den integration som tillhandahöll det.\n\nSpook 👻 Din polare."
+            "description": "[{script}]({edit}) (`{entity_id}`) använder villkor som jag inte kunde hitta.\n\n{conditions}\n\nHome Assistant kan inte ladda detta skript så länge en villkorstyp saknas.\n\n[Redigera skriptet]({edit}) och välj ett annat villkor, eller återställ den integration som tillhandahöll det.\n\nSpook Din polare."
         },
         "unknown_customized_entities": {
             "title": "Dina anpassningar nämner entiteter som är borta",
-            "description": "Dina `customize:`-inställningar nämner entiteter som jag inte hittar.\n\n{entities}\n\nNamnen, ikonerna eller andra inställningar du valde här gäller inte längre för något.\n\nRedigera `customize:` i din konfiguration. Flytta inställningarna till de nuvarande entitets-ID:na eller ta bort de poster du inte längre behöver.\n\nSpook 👻 Din polare."
+            "description": "Dina `customize:`-inställningar nämner entiteter som jag inte hittar.\n\n{entities}\n\nNamnen, ikonerna eller andra inställningar du valde här gäller inte längre för något.\n\nRedigera `customize:` i din konfiguration. Flytta inställningarna till de nuvarande entitets-ID:na eller ta bort de poster du inte längre behöver.\n\nSpook Din polare."
         },
         "unknown_engines": {
             "title": "{pipeline} använder röstmotorer som är borta",
-            "description": "{pipeline} är beroende av röstmotorer som jag inte hittar.\n\n{engines}\n\nEn röstförfrågan stannar när den når ett steg som behöver någon av dessa motorer.\n\nÖppna den här assistenten under [Röstassistenter](/config/voice-assistants/assistants) och välj en ersättare för varje saknad motor.\n\nSpook 👻 Din polare."
+            "description": "{pipeline} är beroende av röstmotorer som jag inte hittar.\n\n{engines}\n\nEn röstförfrågan stannar när den når ett steg som behöver någon av dessa motorer.\n\nÖppna den här assistenten under [Röstassistenter](/config/voice-assistants/assistants) och välj en ersättare för varje saknad motor.\n\nSpook Din polare."
         },
         "template_unknown_entity_references": {
             "title": "{helper} använder saker som är borta",
-            "description": "[{helper}]({edit}) (`{entity_id}`) använder fortfarande entitetsnamn som jag inte kunde hitta i ditt hem.\n\n{entities}\n\nMallen kan inte läsa ett aktuellt värde från dessa entiteter.\n\nRedigera mallhjälparen och använd de nuvarande entitets-ID:na, eller ta bort de gamla.\n\nSpook 👻 Din polare."
+            "description": "[{helper}]({edit}) (`{entity_id}`) använder fortfarande entitetsnamn som jag inte kunde hitta i ditt hem.\n\n{entities}\n\nMallen kan inte läsa ett aktuellt värde från dessa entiteter.\n\nRedigera mallhjälparen och använd de nuvarande entitets-ID:na, eller ta bort de gamla.\n\nSpook Din polare."
         },
         "energy_unknown_references": {
             "title": "Din energikontrollpanel använder entiteter som jag inte kunde hitta",
@@ -1548,7 +1548,7 @@
                 "step": {
                     "init": {
                         "title": "Din energikontrollpanel använder entiteter som jag inte kunde hitta",
-                        "description": "Din energikontrollpanel använder entiteter som jag inte kunde hitta.\n\n{entities}\n\nKontrollpanelen får inga nya mätvärden från dem. Om en sensor har bytt namn, välj den igen i [Energiinställningar](/config/energy) för att behålla dess historik på kontrollpanelen.\n\nJag kan ta bort poster som är markerade som borttagna. Tar du bort en mätare försvinner dess källa eller enhet från kontrollpanelen, inklusive dess historik. Tar du bort ett pris eller en kostnad rensas bara den inställningen. Statistiken förblir sparad. Kontrollera de andra posterna själv, eller be mig hoppa över dem.\n\nSpook 👻 Din polare.",
+                        "description": "Din energikontrollpanel använder entiteter som jag inte kunde hitta.\n\n{entities}\n\nKontrollpanelen får inga nya mätvärden från dem. Om en sensor har bytt namn, välj den igen i [Energiinställningar](/config/energy) för att behålla dess historik på kontrollpanelen.\n\nJag kan ta bort poster som är markerade som borttagna. Tar du bort en mätare försvinner dess källa eller enhet från kontrollpanelen, inklusive dess historik. Tar du bort ett pris eller en kostnad rensas bara den inställningen. Statistiken förblir sparad. Kontrollera de andra posterna själv, eller be mig hoppa över dem.\n\nSpook Din polare.",
                         "menu_options": {
                             "remove": "Ta bort de borttagna ur energikonfigurationen",
                             "manage": "Låt mig göra det själv",
@@ -1566,26 +1566,26 @@
         },
         "automation_unknown_trigger_references": {
             "title": "{automation} använder utlösare som jag inte kunde hitta",
-            "description": "[{automation}]({edit}) (`{entity_id}`) använder utlösare som jag inte kunde hitta.\n\n{triggers}\n\nHome Assistant kan inte ladda denna automatisering så länge en utlösartyp saknas.\n\n[Redigera automatiseringen]({edit}) och välj en annan utlösare, eller återställ den integration som tillhandahöll den.\n\nSpook 👻 Din polare."
+            "description": "[{automation}]({edit}) (`{entity_id}`) använder utlösare som jag inte kunde hitta.\n\n{triggers}\n\nHome Assistant kan inte ladda denna automatisering så länge en utlösartyp saknas.\n\n[Redigera automatiseringen]({edit}) och välj en annan utlösare, eller återställ den integration som tillhandahöll den.\n\nSpook Din polare."
         },
         "script_unknown_trigger_references": {
             "title": "{script} använder utlösare som jag inte kunde hitta",
-            "description": "[{script}]({edit}) (`{entity_id}`) använder utlösare som jag inte kunde hitta.\n\n{triggers}\n\nHome Assistant kan inte ladda detta skript så länge en utlösartyp saknas.\n\n[Redigera skriptet]({edit}) och välj en annan utlösare, eller återställ den integration som tillhandahöll den.\n\nSpook 👻 Din polare."
+            "description": "[{script}]({edit}) (`{entity_id}`) använder utlösare som jag inte kunde hitta.\n\n{triggers}\n\nHome Assistant kan inte ladda detta skript så länge en utlösartyp saknas.\n\n[Redigera skriptet]({edit}) och välj en annan utlösare, eller återställ den integration som tillhandahöll den.\n\nSpook Din polare."
         },
         "alert_unknown_entity_references": {
-            "description": "{alert} (`{entity_id}`) bevakar en entitet som jag inte kunde hitta.\n\n{entities}\n\nAlerten förblir tyst även när du skulle vänta dig att den utlöses.\n\nI avsnittet `alert:` i din konfiguration, låt alerten peka på den entitet du vill att den ska bevaka.\n\nSpook 👻 Din polare.",
+            "description": "{alert} (`{entity_id}`) bevakar en entitet som jag inte kunde hitta.\n\n{entities}\n\nAlerten förblir tyst även när du skulle vänta dig att den utlöses.\n\nI avsnittet `alert:` i din konfiguration, låt alerten peka på den entitet du vill att den ska bevaka.\n\nSpook Din polare.",
             "title": "{alert} bevakar en entitet som är borta"
         },
         "alert_unknown_notifiers": {
-            "description": "{alert} (`{entity_id}`) skickar aviseringar via åtgärder som jag inte kunde hitta.\n\n{notifiers}\n\nAlerten utlöses fortfarande, men dessa aviseringar kommer aldrig fram.\n\nI alertens lista `notifiers:`, välj de aviseringsåtgärder som ersätter dem eller ta bort de gamla.\n\nSpook 👻 Din polare.",
+            "description": "{alert} (`{entity_id}`) skickar aviseringar via åtgärder som jag inte kunde hitta.\n\n{notifiers}\n\nAlerten utlöses fortfarande, men dessa aviseringar kommer aldrig fram.\n\nI alertens lista `notifiers:`, välj de aviseringsåtgärder som ersätter dem eller ta bort de gamla.\n\nSpook Din polare.",
             "title": "{alert} skickar aviseringar via åtgärder som är borta"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) anropar åtgärder som jag inte kunde hitta i Home Assistant.\n\n{services}\n\nMallen kan inte köra dessa åtgärder.\n\nRedigera mallhjälparen och välj åtgärder som ersätter dem, eller återställ den integration som tillhandahöll dem.\n\nSpook 👻 Din polare.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) anropar åtgärder som jag inte kunde hitta i Home Assistant.\n\n{services}\n\nMallen kan inte köra dessa åtgärder.\n\nRedigera mallhjälparen och välj åtgärder som ersätter dem, eller återställ den integration som tillhandahöll dem.\n\nSpook Din polare.",
             "title": "{helper} anropar åtgärder som är borta"
         },
         "notify_unknown_group_members": {
-            "description": "Aviseringsgruppen `{group}` skickar meddelanden via åtgärder som jag inte kunde hitta.\n\n{members}\n\nAndra medlemmar får fortfarande sina aviseringar. Dessa mottagare får ingenting.\n\nI gruppens lista `services:`, använd de nuvarande aviseringsåtgärderna eller ta bort de gamla.\n\nSpook 👻 Din polare.",
+            "description": "Aviseringsgruppen `{group}` skickar meddelanden via åtgärder som jag inte kunde hitta.\n\n{members}\n\nAndra medlemmar får fortfarande sina aviseringar. Dessa mottagare får ingenting.\n\nI gruppens lista `services:`, använd de nuvarande aviseringsåtgärderna eller ta bort de gamla.\n\nSpook Din polare.",
             "title": "{group} skickar aviseringar via åtgärder som är borta"
         },
         "lovelace_duplicate_resources": {
@@ -1594,7 +1594,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} är en kontrollpanelsresurs mer än en gång",
-                        "description": "Denna kontrollpanelsresurs finns listad mer än en gång. Antal gånger listad: {count}\n\n{resources}\n\nWebbläsaren laddar varje kopia. Kortet registrerar sig på den första, och nästa misslyckas, vilket ser ut som ett trasigt kort. Oftast har en resurs för en ny version lagts till bredvid den gamla.\n\nJag kan städa bort de överflödiga kopiorna och behålla den som lades till sist.\n\nSpook 👻 Din polare.",
+                        "description": "Denna kontrollpanelsresurs finns listad mer än en gång. Antal gånger listad: {count}\n\n{resources}\n\nWebbläsaren laddar varje kopia. Kortet registrerar sig på den första, och nästa misslyckas, vilket ser ut som ett trasigt kort. Oftast har en resurs för en ny version lagts till bredvid den gamla.\n\nJag kan städa bort de överflödiga kopiorna och behålla den som lades till sist.\n\nSpook Din polare.",
                         "menu_options": {
                             "remove": "Städa bort de överflödiga kopiorna och behåll den senaste",
                             "ignore": "Låt dem vara, och säg inget mer om det",
@@ -1611,15 +1611,15 @@
         },
         "lovelace_unknown_service_references": {
             "title": "{dashboard} anropar åtgärder som är borta",
-            "description": "[{dashboard}]({edit}) anropar åtgärder som jag inte kunde hitta i Home Assistant.\n\n{services}\n\nEn knapp som anropar någon av dessa åtgärder gör ingenting när du väljer den.\n\n[Redigera kontrollpanelen]({edit}) och välj de åtgärder som ersätter dem, eller återställ den integration som tillhandahöll dem.\n\nSpook 👻 Din polare."
+            "description": "[{dashboard}]({edit}) anropar åtgärder som jag inte kunde hitta i Home Assistant.\n\n{services}\n\nEn knapp som anropar någon av dessa åtgärder gör ingenting när du väljer den.\n\n[Redigera kontrollpanelen]({edit}) och välj de åtgärder som ersätter dem, eller återställ den integration som tillhandahöll dem.\n\nSpook Din polare."
         },
         "homekit_unknown_entity_references": {
             "title": "{bridge} nämner entiteter som är borta",
-            "description": "{bridge} använder ett filter med entitetsnamn som jag inte kunde hitta.\n\n{entities}\n\nEn entitet som inkluderats under sitt gamla namn försvinner från Hem-appen. En som dolts under sitt gamla namn kan dyka upp igen. En sensor som är kopplad till ett tillbehör, som dess batteri eller ringklocka, tar med sig den delen av tillbehöret när den försvinner.\n\nÖppna [HomeKit Bridge](/config/integrations/integration/homekit), välj **Konfigurera** på denna brygga och välj entiteterna igen. HomeKit kopplar sensorer till ett tillbehör av sig själv, och **Konfigurera** visar inte de kopplingarna: ge sensorn tillbaka sitt gamla entitets-ID, eller ta bort denna brygga och lägg till den igen.\n\nSpook 👻 Din polare."
+            "description": "{bridge} använder ett filter med entitetsnamn som jag inte kunde hitta.\n\n{entities}\n\nEn entitet som inkluderats under sitt gamla namn försvinner från Hem-appen. En som dolts under sitt gamla namn kan dyka upp igen. En sensor som är kopplad till ett tillbehör, som dess batteri eller ringklocka, tar med sig den delen av tillbehöret när den försvinner.\n\nÖppna [HomeKit Bridge](/config/integrations/integration/homekit), välj **Konfigurera** på denna brygga och välj entiteterna igen. HomeKit kopplar sensorer till ett tillbehör av sig själv, och **Konfigurera** visar inte de kopplingarna: ge sensorn tillbaka sitt gamla entitets-ID, eller ta bort denna brygga och lägg till den igen.\n\nSpook Din polare."
         },
         "homekit_unknown_entity_references_yaml": {
             "title": "{bridge} nämner entiteter som är borta",
-            "description": "{bridge} använder ett filter med entitetsnamn som jag inte kunde hitta.\n\n{entities}\n\nEn entitet som inkluderats under sitt gamla namn försvinner från Hem-appen. En som dolts under sitt gamla namn kan dyka upp igen. En sensor som är kopplad till ett tillbehör, som dess batteri eller ringklocka, tar med sig den delen av tillbehöret när den försvinner.\n\nRedigera denna bryggas `filter` under `homekit:` i din YAML-konfiguration. Ersätt de gamla namnen eller ta bort dem. En kopplad sensor finns i `entity_config` för det tillbehör den är kopplad till.\n\nSpook 👻 Din polare."
+            "description": "{bridge} använder ett filter med entitetsnamn som jag inte kunde hitta.\n\n{entities}\n\nEn entitet som inkluderats under sitt gamla namn försvinner från Hem-appen. En som dolts under sitt gamla namn kan dyka upp igen. En sensor som är kopplad till ett tillbehör, som dess batteri eller ringklocka, tar med sig den delen av tillbehöret när den försvinner.\n\nRedigera denna bryggas `filter` under `homekit:` i din YAML-konfiguration. Ersätt de gamla namnen eller ta bort dem. En kopplad sensor finns i `entity_config` för det tillbehör den är kopplad till.\n\nSpook Din polare."
         },
         "unknown_area_sensors_temperature": {
             "title": "{area} saknar en temperatursensor",
@@ -1627,7 +1627,7 @@
                 "step": {
                     "init": {
                         "title": "{area} saknar en temperatursensor",
-                        "description": "{area} använder en temperatursensor som jag inte hittar.\n\n{entities}\n\nAssist och områdeskort kan inte få något temperaturvärde från den.\n\nVälj en ersättningssensor i områdets inställningar, eller säg åt mig att hoppa över det här. Jag kan rensa en inställning om dess sensor är markerad som borttagen.\n\nSpook 👻 Din polare.",
+                        "description": "{area} använder en temperatursensor som jag inte hittar.\n\n{entities}\n\nAssist och områdeskort kan inte få något temperaturvärde från den.\n\nVälj en ersättningssensor i områdets inställningar, eller säg åt mig att hoppa över det här. Jag kan rensa en inställning om dess sensor är markerad som borttagen.\n\nSpook Din polare.",
                         "menu_options": {
                             "remove": "Rensa inställningen",
                             "manage": "Låt mig fixa det själv",
@@ -1648,7 +1648,7 @@
                 "step": {
                     "init": {
                         "title": "{area} saknar en luftfuktighetssensor",
-                        "description": "{area} använder en luftfuktighetssensor som jag inte kunde hitta.\n\n{entities}\n\nAssist och områdeskort kan inte få ett luftfuktighetsvärde från den.\n\nVälj en ersättningssensor i områdets inställningar, eller be mig hoppa över detta. Jag kan rensa en inställning om dess sensor är markerad som borttagen.\n\nSpook 👻 Din polare.",
+                        "description": "{area} använder en luftfuktighetssensor som jag inte kunde hitta.\n\n{entities}\n\nAssist och områdeskort kan inte få ett luftfuktighetsvärde från den.\n\nVälj en ersättningssensor i områdets inställningar, eller be mig hoppa över detta. Jag kan rensa en inställning om dess sensor är markerad som borttagen.\n\nSpook Din polare.",
                         "menu_options": {
                             "remove": "Rensa inställningen",
                             "manage": "Låt mig fixa det själv",
@@ -1669,7 +1669,7 @@
                 "step": {
                     "init": {
                         "title": "{area} har temperatur- och luftfuktighetssensorer som saknas",
-                        "description": "{area} använder temperatur- och luftfuktighetssensorer som jag inte kunde hitta.\n\n{entities}\n\nAssist och områdeskort kan inte få dessa mätvärden från dem.\n\nVälj ersättningssensorer i områdets inställningar, eller be mig hoppa över detta. Jag kan rensa en inställning om dess sensor är markerad som borttagen.\n\nSpook 👻 Din polare.",
+                        "description": "{area} använder temperatur- och luftfuktighetssensorer som jag inte kunde hitta.\n\n{entities}\n\nAssist och områdeskort kan inte få dessa mätvärden från dem.\n\nVälj ersättningssensorer i områdets inställningar, eller be mig hoppa över detta. Jag kan rensa en inställning om dess sensor är markerad som borttagen.\n\nSpook Din polare.",
                         "menu_options": {
                             "remove": "Rensa inställningarna för borttagna sensorer",
                             "manage": "Låt mig fixa det själv",
@@ -1685,131 +1685,131 @@
             }
         },
         "automation_unknown_attribute_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) läser attribut som jag inte kunde hitta.\n\n{attributes}\n\nEn kontroll av något av dessa attribut kan missa en ändring. En mall som läser det får inget värde.\n\n[Redigera automatiseringen]({edit}) och använd ett attribut som entiteten har.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) läser attribut som jag inte kunde hitta.\n\n{attributes}\n\nEn kontroll av något av dessa attribut kan missa en ändring. En mall som läser det får inget värde.\n\n[Redigera automatiseringen]({edit}) och använd ett attribut som entiteten har.\n\nSpook Din polare.",
             "title": "{automation} läser attribut som jag inte kunde hitta"
         },
         "automation_unknown_state_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) letar efter tillstånd som jag inte har sett.\n\n{states}\n\nEn utlösare som väntar på något av dessa tillstånd kanske aldrig utlöses. Ett villkor som letar efter det kanske aldrig uppfylls.\n\n[Redigera automatiseringen]({edit}) och jämför stavningen med entitetens faktiska tillstånd. `On` och `on` är olika.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) letar efter tillstånd som jag inte har sett.\n\n{states}\n\nEn utlösare som väntar på något av dessa tillstånd kanske aldrig utlöses. Ett villkor som letar efter det kanske aldrig uppfylls.\n\n[Redigera automatiseringen]({edit}) och jämför stavningen med entitetens faktiska tillstånd. `On` och `on` är olika.\n\nSpook Din polare.",
             "title": "{automation} letar efter tillstånd som jag inte har sett"
         },
         "automation_unknown_trigger_id_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) letar efter ID:n som jag inte kunde hitta på någon av dess utlösare.\n\n{trigger_ids}\n\nIngen av dess utlösare har dessa ID:n, så ett villkor som väntar på ett av dem kan inte matcha det.\n\n[Redigera automatiseringen]({edit}) och använd ID:t för en befintlig utlösare, eller ge den avsedda utlösaren det matchande ID:t.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) letar efter ID:n som jag inte kunde hitta på någon av dess utlösare.\n\n{trigger_ids}\n\nIngen av dess utlösare har dessa ID:n, så ett villkor som väntar på ett av dem kan inte matcha det.\n\n[Redigera automatiseringen]({edit}) och använd ID:t för en befintlig utlösare, eller ge den avsedda utlösaren det matchande ID:t.\n\nSpook Din polare.",
             "title": "{automation} letar efter utlösar-ID:n som den aldrig skickar"
         },
         "lovelace_unknown_attribute_references": {
-            "description": "[{dashboard}]({edit}) läser attribut som jag inte kunde hitta.\n\n{attributes}\n\nKort får inget värde från dessa attribut. Synlighetskontroller som behöver dessa värden kan inte matcha dem.\n\n[Redigera kontrollpanelen]({edit}) och använd ett attribut som entiteten har.\n\nSpook 👻 Din polare.",
+            "description": "[{dashboard}]({edit}) läser attribut som jag inte kunde hitta.\n\n{attributes}\n\nKort får inget värde från dessa attribut. Synlighetskontroller som behöver dessa värden kan inte matcha dem.\n\n[Redigera kontrollpanelen]({edit}) och använd ett attribut som entiteten har.\n\nSpook Din polare.",
             "title": "{dashboard} läser attribut som jag inte kunde hitta"
         },
         "lovelace_unknown_state_references": {
-            "description": "[{dashboard}]({edit}) letar efter tillstånd som jag inte har sett.\n\n{states}\n\nEtt synlighetsvillkor som letar efter något av dessa tillstånd kanske aldrig matchar. En bild som valts för det tillståndet kanske aldrig visas.\n\n[Redigera kontrollpanelen]({edit}) och jämför stavningen med entitetens faktiska tillstånd. `On` och `on` är olika.\n\nSpook 👻 Din polare.",
+            "description": "[{dashboard}]({edit}) letar efter tillstånd som jag inte har sett.\n\n{states}\n\nEtt synlighetsvillkor som letar efter något av dessa tillstånd kanske aldrig matchar. En bild som valts för det tillståndet kanske aldrig visas.\n\n[Redigera kontrollpanelen]({edit}) och jämför stavningen med entitetens faktiska tillstånd. `On` och `on` är olika.\n\nSpook Din polare.",
             "title": "{dashboard} letar efter tillstånd som jag inte har sett"
         },
         "lovelace_unknown_view_references": {
-            "description": "[{dashboard}]({edit}) länkar till kontrollpanelsvyer som jag inte kunde hitta.\n\n{paths}\n\nDessa länkar öppnar i stället den första vyn på målkontrollpanelen.\n\n[Redigera kontrollpanelen]({edit}) och låt varje länk peka på den vy du vill att den ska öppna.\n\nSpook 👻 Din polare.",
+            "description": "[{dashboard}]({edit}) länkar till kontrollpanelsvyer som jag inte kunde hitta.\n\n{paths}\n\nDessa länkar öppnar i stället den första vyn på målkontrollpanelen.\n\n[Redigera kontrollpanelen]({edit}) och låt varje länk peka på den vy du vill att den ska öppna.\n\nSpook Din polare.",
             "title": "{dashboard} länkar till vyer som är borta"
         },
         "script_unknown_attribute_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) läser attribut som jag inte kunde hitta.\n\n{attributes}\n\nEn kontroll av något av dessa attribut kan missa en ändring. En mall som läser det får inget värde.\n\n[Redigera skriptet]({edit}) och använd ett attribut som entiteten har.\n\nSpook 👻 Din polare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) läser attribut som jag inte kunde hitta.\n\n{attributes}\n\nEn kontroll av något av dessa attribut kan missa en ändring. En mall som läser det får inget värde.\n\n[Redigera skriptet]({edit}) och använd ett attribut som entiteten har.\n\nSpook Din polare.",
             "title": "{script} läser attribut som jag inte kunde hitta"
         },
         "script_unknown_state_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) letar efter tillstånd som jag inte har sett.\n\n{states}\n\nEn utlösare som väntar på något av dessa tillstånd kanske aldrig utlöses. Ett villkor som letar efter det kanske aldrig uppfylls.\n\n[Redigera skriptet]({edit}) och jämför stavningen med entitetens faktiska tillstånd. `On` och `on` är olika.\n\nSpook 👻 Din polare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) letar efter tillstånd som jag inte har sett.\n\n{states}\n\nEn utlösare som väntar på något av dessa tillstånd kanske aldrig utlöses. Ett villkor som letar efter det kanske aldrig uppfylls.\n\n[Redigera skriptet]({edit}) och jämför stavningen med entitetens faktiska tillstånd. `On` och `on` är olika.\n\nSpook Din polare.",
             "title": "{script} letar efter tillstånd som jag inte har sett"
         },
         "template_unknown_attribute_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) läser attribut som jag inte kunde hitta.\n\n{attributes}\n\nMallen får inget värde när den läser något av dessa attribut.\n\n[Redigera mallhjälparen]({edit}) och använd attribut som entiteterna har.\n\nSpook 👻 Din polare.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) läser attribut som jag inte kunde hitta.\n\n{attributes}\n\nMallen får inget värde när den läser något av dessa attribut.\n\n[Redigera mallhjälparen]({edit}) och använd attribut som entiteterna har.\n\nSpook Din polare.",
             "title": "{helper} läser attribut som jag inte kunde hitta"
         },
         "automation_never_true_templates": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) har mallar som aldrig kan uppfyllas, vad som än händer i ditt hem.\n\n{templates}\n\nSom de är skrivna blir de aldrig `true`. Ett villkor med en sådan uppfylls aldrig, en utlösare utlöses aldrig, och en väntan slutar bara vid sin tidsgräns. I en `not_to` eller `not_from` hoppar de inte över något.\n\nOftast är det citattecken runt mallen, saknade klammerparenteser, eller `on` där ett villkor behöver `true`. Läs mer listar alla orsaker.\n\n[Redigera automatiseringen]({edit}) och få varje mall att ge `true` när den ska uppfyllas. En tillståndsutlösare eller ett tillståndsvillkor renderar aldrig en mall i sitt `to`, `from`, `not_to`, `not_from` eller `state`: använd en mallutlösare eller ett mallvillkor där i stället.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) har mallar som aldrig kan uppfyllas, vad som än händer i ditt hem.\n\n{templates}\n\nSom de är skrivna blir de aldrig `true`. Ett villkor med en sådan uppfylls aldrig, en utlösare utlöses aldrig, och en väntan slutar bara vid sin tidsgräns. I en `not_to` eller `not_from` hoppar de inte över något.\n\nOftast är det citattecken runt mallen, saknade klammerparenteser, eller `on` där ett villkor behöver `true`. Läs mer listar alla orsaker.\n\n[Redigera automatiseringen]({edit}) och få varje mall att ge `true` när den ska uppfyllas. En tillståndsutlösare eller ett tillståndsvillkor renderar aldrig en mall i sitt `to`, `from`, `not_to`, `not_from` eller `state`: använd en mallutlösare eller ett mallvillkor där i stället.\n\nSpook Din polare.",
             "title": "{automation} har mallar som aldrig kan uppfyllas"
         },
         "automation_unknown_config_entry_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) har åtgärder som inte kan använda de integrationer som valts för dem.\n\n{config_entries}\n\nJag hittade ett val som är borta eller tillhör en annan integration. Ett steg som använder det kan inte köras.\n\n[Redigera automatiseringen]({edit}) och välj integrationen igen i varje berörd åtgärd.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) har åtgärder som inte kan använda de integrationer som valts för dem.\n\n{config_entries}\n\nJag hittade ett val som är borta eller tillhör en annan integration. Ett steg som använder det kan inte köras.\n\n[Redigera automatiseringen]({edit}) och välj integrationen igen i varje berörd åtgärd.\n\nSpook Din polare.",
             "title": "{automation} har åtgärder där du behöver välja en integration igen"
         },
         "automation_unknown_icons": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) använder ikoner som jag inte kunde hitta.\n\n{icons}\n\nDessa ikoner visas som tomma fläckar.\n\n[Redigera automatiseringen]({edit}) och välj ersättare i ikonväljaren.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) använder ikoner som jag inte kunde hitta.\n\n{icons}\n\nDessa ikoner visas som tomma fläckar.\n\n[Redigera automatiseringen]({edit}) och välj ersättare i ikonväljaren.\n\nSpook Din polare.",
             "title": "{automation} använder ikoner som jag inte kunde hitta"
         },
         "automation_unknown_user_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) nämner fortfarande användarkonton som är borta.\n\n{users}\n\nEn kontroll av någon av dessa användare kan inte längre matcha någon.\n\n[Redigera automatiseringen]({edit}) och välj de nuvarande användarna, eller ta bort kontrollen.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) nämner fortfarande användarkonton som är borta.\n\n{users}\n\nEn kontroll av någon av dessa användare kan inte längre matcha någon.\n\n[Redigera automatiseringen]({edit}) och välj de nuvarande användarna, eller ta bort kontrollen.\n\nSpook Din polare.",
             "title": "{automation} nämner användarkonton som är borta"
         },
         "lovelace_unknown_icons": {
-            "description": "[{dashboard}]({edit}) använder ikoner som jag inte kunde hitta.\n\n{icons}\n\nDessa ikoner visas som tomma fläckar. Jag kontrollerade de Material Design Icons som ingår i Home Assistant (version {version}).\n\n[Redigera kontrollpanelen]({edit}) och välj ersättningsikoner. För ikonen i sidofältet, öppna kontrollpanelens inställningar.\n\nSpook 👻 Din polare.",
+            "description": "[{dashboard}]({edit}) använder ikoner som jag inte kunde hitta.\n\n{icons}\n\nDessa ikoner visas som tomma fläckar. Jag kontrollerade de Material Design Icons som ingår i Home Assistant (version {version}).\n\n[Redigera kontrollpanelen]({edit}) och välj ersättningsikoner. För ikonen i sidofältet, öppna kontrollpanelens inställningar.\n\nSpook Din polare.",
             "title": "{dashboard} använder ikoner som jag inte kunde hitta"
         },
         "lovelace_unknown_user_references": {
-            "description": "[{dashboard}]({edit}) nämner fortfarande användarkonton som är borta.\n\n{users}\n\nAllt som bara är synligt för dessa användare är dolt för alla. Ett undantag från bekräftelse för dem gäller inte längre.\n\n[Redigera kontrollpanelen]({edit}) och uppdatera användarna i de berörda inställningarna, eller ta bort de inställningar du inte längre behöver.\n\nSpook 👻 Din polare.",
+            "description": "[{dashboard}]({edit}) nämner fortfarande användarkonton som är borta.\n\n{users}\n\nAllt som bara är synligt för dessa användare är dolt för alla. Ett undantag från bekräftelse för dem gäller inte längre.\n\n[Redigera kontrollpanelen]({edit}) och uppdatera användarna i de berörda inställningarna, eller ta bort de inställningar du inte längre behöver.\n\nSpook Din polare.",
             "title": "{dashboard} nämner användarkonton som är borta"
         },
         "lovelace_unknown_theme_references": {
-            "description": "[{dashboard}]({edit}) ber om teman som jag inte kunde hitta.\n\n{themes}\n\nKort, sektioner och vyer som använder dessa teman får standardutseendet.\n\n[Redigera kontrollpanelen]({edit}) och välj ett annat tema, eller lägg tillbaka det saknade temat.\n\nSpook 👻 Din polare.",
+            "description": "[{dashboard}]({edit}) ber om teman som jag inte kunde hitta.\n\n{themes}\n\nKort, sektioner och vyer som använder dessa teman får standardutseendet.\n\n[Redigera kontrollpanelen]({edit}) och välj ett annat tema, eller lägg tillbaka det saknade temat.\n\nSpook Din polare.",
             "title": "{dashboard} använder teman som är borta"
         },
         "script_never_true_templates": {
-            "description": "[{script}]({edit}) (`{entity_id}`) har mallar som aldrig kan uppfyllas, vad som än händer i ditt hem.\n\n{templates}\n\nSom de är skrivna blir de aldrig `true`. Ett villkor med en sådan uppfylls aldrig, och en väntan slutar bara vid sin tidsgräns. I en `not_to` eller `not_from` slutar en väntan vid varje ändring.\n\nOftast är det citattecken runt mallen, saknade klammerparenteser, eller `on` där ett villkor behöver `true`. Läs mer listar alla orsaker.\n\n[Redigera skriptet]({edit}) och få varje mall att ge `true` när den ska uppfyllas. En tillståndsutlösare eller ett tillståndsvillkor renderar aldrig en mall i sitt `to`, `from`, `not_to`, `not_from` eller `state`: använd en mallutlösare eller ett mallvillkor där i stället.\n\nSpook 👻 Din polare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) har mallar som aldrig kan uppfyllas, vad som än händer i ditt hem.\n\n{templates}\n\nSom de är skrivna blir de aldrig `true`. Ett villkor med en sådan uppfylls aldrig, och en väntan slutar bara vid sin tidsgräns. I en `not_to` eller `not_from` slutar en väntan vid varje ändring.\n\nOftast är det citattecken runt mallen, saknade klammerparenteser, eller `on` där ett villkor behöver `true`. Läs mer listar alla orsaker.\n\n[Redigera skriptet]({edit}) och få varje mall att ge `true` när den ska uppfyllas. En tillståndsutlösare eller ett tillståndsvillkor renderar aldrig en mall i sitt `to`, `from`, `not_to`, `not_from` eller `state`: använd en mallutlösare eller ett mallvillkor där i stället.\n\nSpook Din polare.",
             "title": "{script} har mallar som aldrig kan uppfyllas"
         },
         "script_unknown_config_entry_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) har åtgärder som inte kan använda de integrationer som valts för dem.\n\n{config_entries}\n\nJag hittade ett val som är borta eller tillhör en annan integration. Ett steg som använder det kan inte köras.\n\n[Redigera skriptet]({edit}) och välj integrationen igen i varje berörd åtgärd.\n\nSpook 👻 Din polare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) har åtgärder som inte kan använda de integrationer som valts för dem.\n\n{config_entries}\n\nJag hittade ett val som är borta eller tillhör en annan integration. Ett steg som använder det kan inte köras.\n\n[Redigera skriptet]({edit}) och välj integrationen igen i varje berörd åtgärd.\n\nSpook Din polare.",
             "title": "{script} har åtgärder där du behöver välja en integration igen"
         },
         "script_unknown_icons": {
             "title": "{script} använder ikoner som jag inte kunde hitta",
-            "description": "[{script}]({edit}) (`{entity_id}`) använder ikoner som jag inte kunde hitta.\n\n{icons}\n\nDessa ikoner visas som tomma fläckar.\n\n[Redigera skriptet]({edit}) och välj ersättare i ikonväljaren.\n\nSpook 👻 Din polare."
+            "description": "[{script}]({edit}) (`{entity_id}`) använder ikoner som jag inte kunde hitta.\n\n{icons}\n\nDessa ikoner visas som tomma fläckar.\n\n[Redigera skriptet]({edit}) och välj ersättare i ikonväljaren.\n\nSpook Din polare."
         },
         "script_unknown_user_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) nämner fortfarande användarkonton som är borta.\n\n{users}\n\nEn kontroll av någon av dessa användare kan inte längre matcha någon.\n\n[Redigera skriptet]({edit}) och välj de nuvarande användarna, eller ta bort kontrollen.\n\nSpook 👻 Din polare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) nämner fortfarande användarkonton som är borta.\n\n{users}\n\nEn kontroll av någon av dessa användare kan inte längre matcha någon.\n\n[Redigera skriptet]({edit}) och välj de nuvarande användarna, eller ta bort kontrollen.\n\nSpook Din polare.",
             "title": "{script} nämner användarkonton som är borta"
         },
         "template_unknown_attribute_references_yaml": {
-            "description": "{name} (`{entity_id}`) läser attribut som jag inte kunde hitta.\n\n{attributes}\n\nMallen får inget värde när den läser något av dessa attribut.\n\nI avsnittet `template:` i din YAML-konfiguration, använd attribut som entiteterna har. Ladda sedan om dina mallentiteter.\n\nSpook 👻 Din polare.",
+            "description": "{name} (`{entity_id}`) läser attribut som jag inte kunde hitta.\n\n{attributes}\n\nMallen får inget värde när den läser något av dessa attribut.\n\nI avsnittet `template:` i din YAML-konfiguration, använd attribut som entiteterna har. Ladda sedan om dina mallentiteter.\n\nSpook Din polare.",
             "title": "{name} läser attribut som jag inte kunde hitta"
         },
         "template_unknown_entity_references_yaml": {
-            "description": "{name} (`{entity_id}`) använder fortfarande entitetsnamn som jag inte kunde hitta i ditt hem.\n\n{entities}\n\nMallen kan inte läsa ett aktuellt värde från dessa entiteter.\n\nI avsnittet `template:` i din YAML-konfiguration, använd de nuvarande entitets-ID:na, eller ta bort de gamla. Ladda sedan om dina mallentiteter.\n\nSpook 👻 Din polare.",
+            "description": "{name} (`{entity_id}`) använder fortfarande entitetsnamn som jag inte kunde hitta i ditt hem.\n\n{entities}\n\nMallen kan inte läsa ett aktuellt värde från dessa entiteter.\n\nI avsnittet `template:` i din YAML-konfiguration, använd de nuvarande entitets-ID:na, eller ta bort de gamla. Ladda sedan om dina mallentiteter.\n\nSpook Din polare.",
             "title": "{name} använder saker som är borta"
         },
         "template_unknown_service_references_yaml": {
-            "description": "{name} (`{entity_id}`) anropar åtgärder som jag inte kunde hitta i Home Assistant.\n\n{services}\n\nMallen kan inte köra dessa åtgärder.\n\nI avsnittet `template:` i din YAML-konfiguration, välj åtgärder som ersätter dem, eller återställ den integration som tillhandahöll dem. Ladda sedan om dina mallentiteter.\n\nSpook 👻 Din polare.",
+            "description": "{name} (`{entity_id}`) anropar åtgärder som jag inte kunde hitta i Home Assistant.\n\n{services}\n\nMallen kan inte köra dessa åtgärder.\n\nI avsnittet `template:` i din YAML-konfiguration, välj åtgärder som ersätter dem, eller återställ den integration som tillhandahöll dem. Ladda sedan om dina mallentiteter.\n\nSpook Din polare.",
             "title": "{name} anropar åtgärder som är borta"
         },
         "unknown_icons": {
-            "description": "Dina inställningar använder ikoner som jag inte hittar bland de Material Design Icons som följer med Home Assistant (version {version}).\n\n{icons}\n\nEn tom plats visas i stället för varje ikon.\n\nVälj en ersättare där ikonen ställdes in. För en entitet, hjälpare, zon, ett område, en våning eller en etikett öppnar du dess inställningar. För en kategori öppnar du listan där du använder den. För en YAML-anpassning redigerar du `customize:`.\n\nSpook 👻 Din polare.",
+            "description": "Dina inställningar använder ikoner som jag inte hittar bland de Material Design Icons som följer med Home Assistant (version {version}).\n\n{icons}\n\nEn tom plats visas i stället för varje ikon.\n\nVälj en ersättare där ikonen ställdes in. För en entitet, hjälpare, zon, ett område, en våning eller en etikett öppnar du dess inställningar. För en kategori öppnar du listan där du använder den. För en YAML-anpassning redigerar du `customize:`.\n\nSpook Din polare.",
             "title": "Dina inställningar använder ikoner som inte kommer att synas"
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) använder mallfunktioner på ett ställe där mallar inte kan använda dem.\n\n{limited_functions}\n\nNågra mallar räknas ut där ingenting i ditt hem kan slås upp: `trigger_variables`, delar av en utlösare som `at` i en tidsutlösare, ett mallat `enabled` och utlösarna i en `wait_for_trigger`. Där misslyckas dessa varje gång. I `trigger_variables` körs automatiseringen aldrig. I en utlösare utlöses den utlösaren aldrig.\n\n[Redigera automatiseringen]({edit}). För `trigger_variables` och utlösarna, använd ett fast värde, eller utlös på det som ändras i stället. För `enabled` på ett villkor, lägg ett mallvillkor bredvid det. För en `wait_for_trigger`, räkna ut värdet i ett `variables`-steg före den.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) använder mallfunktioner på ett ställe där mallar inte kan använda dem.\n\n{limited_functions}\n\nNågra mallar räknas ut där ingenting i ditt hem kan slås upp: `trigger_variables`, delar av en utlösare som `at` i en tidsutlösare, ett mallat `enabled` och utlösarna i en `wait_for_trigger`. Där misslyckas dessa varje gång. I `trigger_variables` körs automatiseringen aldrig. I en utlösare utlöses den utlösaren aldrig.\n\n[Redigera automatiseringen]({edit}). För `trigger_variables` och utlösarna, använd ett fast värde, eller utlös på det som ändras i stället. För `enabled` på ett villkor, lägg ett mallvillkor bredvid det. För en `wait_for_trigger`, räkna ut värdet i ett `variables`-steg före den.\n\nSpook Din polare.",
             "title": "{automation} använder mallfunktioner där de inte kan fungera"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) har händelseutlösare som väntar på en enhet som Home Assistant har delat upp i en enhet per integration.\n\n{split_device_event_triggers}\n\nSedan Home Assistant 2026.8 har varje del ett eget ID, och händelserna kommer med det nya ID:t. Dessa utlösare utlöses aldrig.\n\n[Redigera automatiseringen]({edit}) och ersätt i händelsedatan för varje utlösare det gamla `device_id` med det nya som listas ovan. Gör samma sak för varje `wait_for_trigger` i åtgärderna.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) har händelseutlösare som väntar på en enhet som Home Assistant har delat upp i en enhet per integration.\n\n{split_device_event_triggers}\n\nSedan Home Assistant 2026.8 har varje del ett eget ID, och händelserna kommer med det nya ID:t. Dessa utlösare utlöses aldrig.\n\n[Redigera automatiseringen]({edit}) och ersätt i händelsedatan för varje utlösare det gamla `device_id` med det nya som listas ovan. Gör samma sak för varje `wait_for_trigger` i åtgärderna.\n\nSpook Din polare.",
             "title": "{automation} väntar på händelser från enheter som har delats upp"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) använder enheter som Home Assistant har delat upp i en enhet per integration.\n\n{split_devices}\n\nSedan Home Assistant 2026.8 är en enhet som tillhörde mer än en integration en enhet per integration, var och en med ett eget ID. Än så länge når det gamla ID:t fortfarande de nya enheterna, så detta fortsätter att fungera fram till Home Assistant 2027.8.\n\n[Redigera automatiseringen]({edit}) och välj enheten igen: redigeraren erbjuder den som tog dess plats.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) använder enheter som Home Assistant har delat upp i en enhet per integration.\n\n{split_devices}\n\nSedan Home Assistant 2026.8 är en enhet som tillhörde mer än en integration en enhet per integration, var och en med ett eget ID. Än så länge når det gamla ID:t fortfarande de nya enheterna, så detta fortsätter att fungera fram till Home Assistant 2027.8.\n\n[Redigera automatiseringen]({edit}) och välj enheten igen: redigeraren erbjuder den som tog dess plats.\n\nSpook Din polare.",
             "title": "{automation} använder enheter som har delats upp"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) har mallar som jämför ett tillstånd med ett tal, eller med `true` eller `false`.\n\n{states_compared}\n\nEtt tillstånd är alltid text, även när det ser ut som ett tal. Så kontrollen blir alltid likadan, och utlösaren, villkoret eller steget den sitter i gör aldrig det den ser ut att göra.\n\n[Redigera automatiseringen]({edit}) och jämför med text, som `is_state('switch.kitchen', 'on')`, eller gör om tillståndet till ett tal först: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) har mallar som jämför ett tillstånd med ett tal, eller med `true` eller `false`.\n\n{states_compared}\n\nEtt tillstånd är alltid text, även när det ser ut som ett tal. Så kontrollen blir alltid likadan, och utlösaren, villkoret eller steget den sitter i gör aldrig det den ser ut att göra.\n\n[Redigera automatiseringen]({edit}) och jämför med text, som `is_state('switch.kitchen', 'on')`, eller gör om tillståndet till ett tal först: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Din polare.",
             "title": "{automation} jämför tillstånd med tal"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) har mallar som räknar med ett tillstånd som det är.\n\n{states_as_numbers}\n\nEtt tillstånd är alltid text, även när det ser ut som ett tal. Mallen stannar på det, så utlösaren, villkoret eller steget den sitter i misslyckas varje gång.\n\n[Redigera automatiseringen]({edit}) och gör om tillståndet till ett tal först, med ett standardvärde för när det inte är ett: `states('sensor.temperature') | float(0) > 20`, eller `| int(0)` för heltal.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) har mallar som räknar med ett tillstånd som det är.\n\n{states_as_numbers}\n\nEtt tillstånd är alltid text, även när det ser ut som ett tal. Mallen stannar på det, så utlösaren, villkoret eller steget den sitter i misslyckas varje gång.\n\n[Redigera automatiseringen]({edit}) och gör om tillståndet till ett tal först, med ett standardvärde för när det inte är ett: `states('sensor.temperature') | float(0) > 20`, eller `| int(0)` för heltal.\n\nSpook Din polare.",
             "title": "{automation} använder tillstånd som tal"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) har mallar som anropar funktioner som Home Assistant inte har.\n\n{functions}\n\nEn mall stannar när den kommer till någon av dessa, så utlösaren, villkoret eller steget den sitter i misslyckas varje gång.\n\nOftast är det ett stavfel, som `state()` där `states()` var menat, eller en funktion från en integration som inte längre är installerad.\n\n[Redigera automatiseringen]({edit}) och använd en funktion som Home Assistant har, eller installera integrationen som lägger till den igen.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) har mallar som anropar funktioner som Home Assistant inte har.\n\n{functions}\n\nEn mall stannar när den kommer till någon av dessa, så utlösaren, villkoret eller steget den sitter i misslyckas varje gång.\n\nOftast är det ett stavfel, som `state()` där `states()` var menat, eller en funktion från en integration som inte längre är installerad.\n\n[Redigera automatiseringen]({edit}) och använd en funktion som Home Assistant har, eller installera integrationen som lägger till den igen.\n\nSpook Din polare.",
             "title": "{automation} anropar mallfunktioner som Home Assistant inte har"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) har mallar som läser namn som ingenting ger ett värde.\n\n{variables}\n\nEtt sådant namn blir tomt, så en jämförelse med det slutar likadant varje gång. Läser du en nivå djupare, som `sensor.temperature`, stannar mallen.\n\nOftast är det text utan citattecken, som `off` där `'off'` var menat, eller en variabel som automatiseringen aldrig sätter.\n\n[Redigera automatiseringen]({edit}) och sätt citattecken runt texten, eller ge variabeln ett värde under `variables`.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) har mallar som läser namn som ingenting ger ett värde.\n\n{variables}\n\nEtt sådant namn blir tomt, så en jämförelse med det slutar likadant varje gång. Läser du en nivå djupare, som `sensor.temperature`, stannar mallen.\n\nOftast är det text utan citattecken, som `off` där `'off'` var menat, eller en variabel som automatiseringen aldrig sätter.\n\n[Redigera automatiseringen]({edit}) och sätt citattecken runt texten, eller ge variabeln ett värde under `variables`.\n\nSpook Din polare.",
             "title": "{automation} läser mallvariabler som aldrig får ett värde"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ger entiteter till åtgärder som bara fungerar på en annan sorts entitet.\n\n{targets}\n\nEn åtgärd som `input_number.set_value` fungerar bara på `input_number`-entiteter. Får den en `number`-entitet gör den ingenting, och automatiseringen fortsätter som om det fungerade.\n\n[Redigera automatiseringen]({edit}) och använd åtgärden för entitetens egen sort, som `number.set_value` för en `number`-entitet, eller välj den entitet som åtgärden var menad för.\n\nSpook 👻 Din polare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ger entiteter till åtgärder som bara fungerar på en annan sorts entitet.\n\n{targets}\n\nEn åtgärd som `input_number.set_value` fungerar bara på `input_number`-entiteter. Får den en `number`-entitet gör den ingenting, och automatiseringen fortsätter som om det fungerade.\n\n[Redigera automatiseringen]({edit}) och använd åtgärden för entitetens egen sort, som `number.set_value` för en `number`-entitet, eller välj den entitet som åtgärden var menad för.\n\nSpook Din polare.",
             "title": "{automation} ger åtgärder fel sorts entitet"
         },
         "energy_unknown_solar_forecasts": {
@@ -1818,7 +1818,7 @@
                 "step": {
                     "init": {
                         "title": "Din energikontrollpanel använder solprognoser som är borta",
-                        "description": "Dina solpaneler hämtar sin prognos från integrationer som är borta.\n\n{config_entries}\n\nEnergikontrollpanelen visar ingen prognos för dem. Energiinställningarna listar bara prognoser som finns, så det finns inget att bocka ur där.\n\nHar du lagt till integrationen igen? Välj den i [Energiinställningar](/config/energy) under dina solpaneler. Eller så tar jag bort de gamla åt dig. Dina solpaneler och deras historik finns kvar.\n\nSpook 👻 Din polare.",
+                        "description": "Dina solpaneler hämtar sin prognos från integrationer som är borta.\n\n{config_entries}\n\nEnergikontrollpanelen visar ingen prognos för dem. Energiinställningarna listar bara prognoser som finns, så det finns inget att bocka ur där.\n\nHar du lagt till integrationen igen? Välj den i [Energiinställningar](/config/energy) under dina solpaneler. Eller så tar jag bort de gamla åt dig. Dina solpaneler och deras historik finns kvar.\n\nSpook Din polare.",
                         "menu_options": {
                             "remove": "Ta bort dem ur energikonfigurationen",
                             "manage": "Låt mig göra det själv",
@@ -1835,47 +1835,47 @@
         },
         "lovelace_public_www_files": {
             "title": "Vem som helst kan ladda ner filerna i {folder}",
-            "description": "Mappen `{folder}` innehåller filer som inte är kontrollpanelskod, och jag hittade ingen länk till dem. Filer: {count}\n\n{files}\n\nHome Assistant serverar mappen `www` på `/local/` utan inloggning. Vem som helst som kan nå din Home Assistant, och känner till eller gissar ett filnamn, kan ladda ner den. Oftast sparar en integration filer här för en kontrollpanel, som ögonblicksbilder från kameror.\n\nTa reda på vilken integration som skriver hit, och om den kan spara sina filer någon annanstans. Används de någonstans där jag inte tittade, eller är det okej att de är publika? Ignorera denna reparation, så lämnar jag denna mapp i fred. Läs mer berättar var jag tittade.\n\nSpook 👻 Din polare."
+            "description": "Mappen `{folder}` innehåller filer som inte är kontrollpanelskod, och jag hittade ingen länk till dem. Filer: {count}\n\n{files}\n\nHome Assistant serverar mappen `www` på `/local/` utan inloggning. Vem som helst som kan nå din Home Assistant, och känner till eller gissar ett filnamn, kan ladda ner den. Oftast sparar en integration filer här för en kontrollpanel, som ögonblicksbilder från kameror.\n\nTa reda på vilken integration som skriver hit, och om den kan spara sina filer någon annanstans. Används de någonstans där jag inte tittade, eller är det okej att de är publika? Ignorera denna reparation, så lämnar jag denna mapp i fred. Läs mer berättar var jag tittade.\n\nSpook Din polare."
         },
         "lovelace_unknown_device_references": {
-            "description": "Kontrollpanelen [{dashboard}]({edit}) använder enheter som jag inte kunde hitta i ditt hem.\n\n{devices}\n\nEn åtgärd på dessa gör ingenting, och ett kort visar ingenting av dem.\n\n[Redigera kontrollpanelen]({edit}) och välj den enhet som tog deras plats, eller ta bort dem.\n\nSpook 👻 Din polare.",
+            "description": "Kontrollpanelen [{dashboard}]({edit}) använder enheter som jag inte kunde hitta i ditt hem.\n\n{devices}\n\nEn åtgärd på dessa gör ingenting, och ett kort visar ingenting av dem.\n\n[Redigera kontrollpanelen]({edit}) och välj den enhet som tog deras plats, eller ta bort dem.\n\nSpook Din polare.",
             "title": "{dashboard} använder enheter som är borta"
         },
         "lovelace_unknown_floor_references": {
-            "description": "Kontrollpanelen [{dashboard}]({edit}) använder våningar som jag inte kunde hitta i ditt hem.\n\n{floors}\n\nEn åtgärd på dessa gör ingenting, och ett kort visar ingenting av dem.\n\n[Redigera kontrollpanelen]({edit}) och välj de våningar du menade, eller ta bort dem.\n\nSpook 👻 Din polare.",
+            "description": "Kontrollpanelen [{dashboard}]({edit}) använder våningar som jag inte kunde hitta i ditt hem.\n\n{floors}\n\nEn åtgärd på dessa gör ingenting, och ett kort visar ingenting av dem.\n\n[Redigera kontrollpanelen]({edit}) och välj de våningar du menade, eller ta bort dem.\n\nSpook Din polare.",
             "title": "{dashboard} använder våningar som är borta"
         },
         "lovelace_unknown_label_references": {
-            "description": "Kontrollpanelen [{dashboard}]({edit}) använder etiketter som jag inte kunde hitta i ditt hem.\n\n{labels}\n\nEn åtgärd på dessa gör ingenting, och ett kort visar ingenting av dem.\n\n[Redigera kontrollpanelen]({edit}) och välj de etiketter du menade, eller ta bort dem.\n\nSpook 👻 Din polare.",
+            "description": "Kontrollpanelen [{dashboard}]({edit}) använder etiketter som jag inte kunde hitta i ditt hem.\n\n{labels}\n\nEn åtgärd på dessa gör ingenting, och ett kort visar ingenting av dem.\n\n[Redigera kontrollpanelen]({edit}) och välj de etiketter du menade, eller ta bort dem.\n\nSpook Din polare.",
             "title": "{dashboard} använder etiketter som är borta"
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) använder mallfunktioner på ett ställe där mallar inte kan använda dem.\n\n{limited_functions}\n\nEtt mallat `enabled` på ett villkor och utlösarna i en `wait_for_trigger` räknas ut innan något i ditt hem kan slås upp. Där misslyckas dessa varje gång: villkorets steg misslyckas, eller så sätts utlösaren aldrig upp.\n\n[Redigera skriptet]({edit}). För `enabled` på ett villkor, lägg ett mallvillkor bredvid det i stället. För en `wait_for_trigger`, räkna ut värdet i ett `variables`-steg före den.\n\nSpook 👻 Din polare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) använder mallfunktioner på ett ställe där mallar inte kan använda dem.\n\n{limited_functions}\n\nEtt mallat `enabled` på ett villkor och utlösarna i en `wait_for_trigger` räknas ut innan något i ditt hem kan slås upp. Där misslyckas dessa varje gång: villkorets steg misslyckas, eller så sätts utlösaren aldrig upp.\n\n[Redigera skriptet]({edit}). För `enabled` på ett villkor, lägg ett mallvillkor bredvid det i stället. För en `wait_for_trigger`, räkna ut värdet i ett `variables`-steg före den.\n\nSpook Din polare.",
             "title": "{script} använder mallfunktioner där de inte kan fungera"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) använder enheter som Home Assistant har delat upp i en enhet per integration.\n\n{split_devices}\n\nSedan Home Assistant 2026.8 är en enhet som tillhörde mer än en integration en enhet per integration, var och en med ett eget ID. Än så länge når det gamla ID:t fortfarande de nya enheterna, så detta fortsätter att fungera fram till Home Assistant 2027.8.\n\n[Redigera skriptet]({edit}) och välj enheten igen: redigeraren erbjuder den som tog dess plats.\n\nSpook 👻 Din polare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) använder enheter som Home Assistant har delat upp i en enhet per integration.\n\n{split_devices}\n\nSedan Home Assistant 2026.8 är en enhet som tillhörde mer än en integration en enhet per integration, var och en med ett eget ID. Än så länge når det gamla ID:t fortfarande de nya enheterna, så detta fortsätter att fungera fram till Home Assistant 2027.8.\n\n[Redigera skriptet]({edit}) och välj enheten igen: redigeraren erbjuder den som tog dess plats.\n\nSpook Din polare.",
             "title": "{script} använder enheter som har delats upp"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) har mallar som jämför ett tillstånd med ett tal, eller med `true` eller `false`.\n\n{states_compared}\n\nEtt tillstånd är alltid text, även när det ser ut som ett tal. Så kontrollen blir alltid likadan, och steget den sitter i gör aldrig det den ser ut att göra.\n\n[Redigera skriptet]({edit}) och jämför med text, som `is_state('switch.kitchen', 'on')`, eller gör om tillståndet till ett tal först: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Din polare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) har mallar som jämför ett tillstånd med ett tal, eller med `true` eller `false`.\n\n{states_compared}\n\nEtt tillstånd är alltid text, även när det ser ut som ett tal. Så kontrollen blir alltid likadan, och steget den sitter i gör aldrig det den ser ut att göra.\n\n[Redigera skriptet]({edit}) och jämför med text, som `is_state('switch.kitchen', 'on')`, eller gör om tillståndet till ett tal först: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Din polare.",
             "title": "{script} jämför tillstånd med tal"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) har mallar som räknar med ett tillstånd som det är.\n\n{states_as_numbers}\n\nEtt tillstånd är alltid text, även när det ser ut som ett tal. Mallen stannar på det, så steget den sitter i misslyckas varje gång.\n\n[Redigera skriptet]({edit}) och gör om tillståndet till ett tal först, med ett standardvärde för när det inte är ett: `states('sensor.temperature') | float(0) > 20`, eller `| int(0)` för heltal.\n\nSpook 👻 Din polare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) har mallar som räknar med ett tillstånd som det är.\n\n{states_as_numbers}\n\nEtt tillstånd är alltid text, även när det ser ut som ett tal. Mallen stannar på det, så steget den sitter i misslyckas varje gång.\n\n[Redigera skriptet]({edit}) och gör om tillståndet till ett tal först, med ett standardvärde för när det inte är ett: `states('sensor.temperature') | float(0) > 20`, eller `| int(0)` för heltal.\n\nSpook Din polare.",
             "title": "{script} använder tillstånd som tal"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) har mallar som anropar funktioner som Home Assistant inte har.\n\n{functions}\n\nEn mall stannar när den kommer till någon av dessa, så steget den sitter i misslyckas varje gång.\n\nOftast är det ett stavfel, som `state()` där `states()` var menat, eller en funktion från en integration som inte längre är installerad.\n\n[Redigera skriptet]({edit}) och använd en funktion som Home Assistant har, eller installera integrationen som lägger till den igen.\n\nSpook 👻 Din polare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) har mallar som anropar funktioner som Home Assistant inte har.\n\n{functions}\n\nEn mall stannar när den kommer till någon av dessa, så steget den sitter i misslyckas varje gång.\n\nOftast är det ett stavfel, som `state()` där `states()` var menat, eller en funktion från en integration som inte längre är installerad.\n\n[Redigera skriptet]({edit}) och använd en funktion som Home Assistant har, eller installera integrationen som lägger till den igen.\n\nSpook Din polare.",
             "title": "{script} anropar mallfunktioner som Home Assistant inte har"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ger entiteter till åtgärder som bara fungerar på en annan sorts entitet.\n\n{targets}\n\nEn åtgärd som `input_number.set_value` fungerar bara på `input_number`-entiteter. Får den en `number`-entitet gör den ingenting, och skriptet fortsätter som om det fungerade.\n\n[Redigera skriptet]({edit}) och använd åtgärden för entitetens egen sort, som `number.set_value` för en `number`-entitet, eller välj den entitet som åtgärden var menad för.\n\nSpook 👻 Din polare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ger entiteter till åtgärder som bara fungerar på en annan sorts entitet.\n\n{targets}\n\nEn åtgärd som `input_number.set_value` fungerar bara på `input_number`-entiteter. Får den en `number`-entitet gör den ingenting, och skriptet fortsätter som om det fungerade.\n\n[Redigera skriptet]({edit}) och använd åtgärden för entitetens egen sort, som `number.set_value` för en `number`-entitet, eller välj den entitet som åtgärden var menad för.\n\nSpook Din polare.",
             "title": "{script} ger åtgärder fel sorts entitet"
         },
         "spook_tools_not_selected": {
             "title": "{name} har assistenter utan Spooks verktyg",
-            "description": "I {name} har dessa API:t **Home Assistant** valt, och inte API:t **Spook**.\n\n{assistants}\n\nMina verktyg brukade följa med API:t **Home Assistant**. Nu är de ett eget API, **Spook**, och en assistent får dem bara när det är valt.\n\n[Öppna {name}]({edit}) och välj API:t **Spook** i inställningarna för var och en, bredvid **Home Assistant**. Inte intresserad av mina verktyg där? Ignorera denna reparation.\n\nSpook 👻 Din polare."
+            "description": "I {name} har dessa API:t **Home Assistant** valt, och inte API:t **Spook**.\n\n{assistants}\n\nMina verktyg brukade följa med API:t **Home Assistant**. Nu är de ett eget API, **Spook**, och en assistent får dem bara när det är valt.\n\n[Öppna {name}]({edit}) och välj API:t **Spook** i inställningarna för var och en, bredvid **Home Assistant**. Inte intresserad av mina verktyg där? Ignorera denna reparation.\n\nSpook Din polare."
         },
         "spook_unusable_icon_files": {
             "title": "Jag kan inte använda ikonfilen {file}",
@@ -1883,7 +1883,7 @@
                 "step": {
                     "init": {
                         "title": "Jag kan inte använda ikonfilen {file}",
-                        "description": "Varje SVG-fil i mappen `{folder}` i din konfiguration är en ikon, `{icon}` för den här. Jag kan inte använda den som den är.\n\n`{folder}/{file}`: {reason}.\n\nTills jag kan det visas `{icon}` som en tom fläck, var den än används.\n\nJag kan städa upp den i min panel: former och linjer blir fyllda banor, transformeringar tillämpas, färger tas bort, skalad till rutnätet. Du ser resultatet innan något sparas. Eller ändra filen själv. Inte tänkt att vara en ikon? Flytta den ut ur mappen.\n\nSpook 👻 Din polare.",
+                        "description": "Varje SVG-fil i mappen `{folder}` i din konfiguration är en ikon, `{icon}` för den här. Jag kan inte använda den som den är.\n\n`{folder}/{file}`: {reason}.\n\nTills jag kan det visas `{icon}` som en tom fläck, var den än används.\n\nJag kan städa upp den i min panel: former och linjer blir fyllda banor, transformeringar tillämpas, färger tas bort, skalad till rutnätet. Du ser resultatet innan något sparas. Eller ändra filen själv. Inte tänkt att vara en ikon? Flytta den ut ur mappen.\n\nSpook Din polare.",
                         "menu_options": {
                             "clean_up": "Städa upp den i Spooks panel",
                             "manage": "Låt mig ändra filen själv",
@@ -1900,64 +1900,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) har mallar i sina åtgärder som aldrig kan uppfyllas, vad som än händer i ditt hem.\n\n{templates}\n\nSom de är skrivna blir de aldrig `true`. Ett villkor med en sådan stoppar åtgärden direkt där, och en väntan slutar bara vid sin tidsgräns. I en `not_to` eller `not_from` slutar en väntan vid varje ändring.\n\nOftast är det citattecken runt mallen, saknade klammerparenteser, eller `on` där ett villkor behöver `true`. Läs mer listar alla orsaker.\n\n[Redigera mallhjälparen]({edit}) och få varje mall att ge `true` när den ska uppfyllas. En tillståndsutlösare eller ett tillståndsvillkor renderar aldrig en mall i sitt `to`, `from`, `not_to`, `not_from` eller `state`: använd en mallutlösare eller ett mallvillkor där i stället.\n\nSpook 👻 Din polare.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) har mallar i sina åtgärder som aldrig kan uppfyllas, vad som än händer i ditt hem.\n\n{templates}\n\nSom de är skrivna blir de aldrig `true`. Ett villkor med en sådan stoppar åtgärden direkt där, och en väntan slutar bara vid sin tidsgräns. I en `not_to` eller `not_from` slutar en väntan vid varje ändring.\n\nOftast är det citattecken runt mallen, saknade klammerparenteser, eller `on` där ett villkor behöver `true`. Läs mer listar alla orsaker.\n\n[Redigera mallhjälparen]({edit}) och få varje mall att ge `true` när den ska uppfyllas. En tillståndsutlösare eller ett tillståndsvillkor renderar aldrig en mall i sitt `to`, `from`, `not_to`, `not_from` eller `state`: använd en mallutlösare eller ett mallvillkor där i stället.\n\nSpook Din polare.",
             "title": "{helper} har mallar som aldrig kan uppfyllas"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) har mallar i sina utlösare, villkor eller åtgärder som aldrig kan uppfyllas, vad som än händer i ditt hem.\n\n{templates}\n\nSom de är skrivna blir de aldrig `true`. En utlösare med en sådan utlöses aldrig, så entiteten uppdateras aldrig. Ett villkor uppfylls aldrig, och en väntan slutar bara vid sin tidsgräns. I en `not_to` eller `not_from` utlöses de vid varje ändring.\n\nOftast är det citattecken runt mallen, saknade klammerparenteser, eller `on` där ett villkor behöver `true`. Läs mer listar alla orsaker.\n\nDenna mallentitet finns i din YAML-konfiguration. I dess avsnitt `template:`, få varje mall att ge `true` när den ska uppfyllas, och ladda sedan om dina mallentiteter. En tillståndsutlösare eller ett tillståndsvillkor renderar aldrig en mall i sitt `to`, `from`, `not_to`, `not_from` eller `state`: använd en mallutlösare eller ett mallvillkor där i stället.\n\nSpook 👻 Din polare.",
+            "description": "{name} (`{entity_id}`) har mallar i sina utlösare, villkor eller åtgärder som aldrig kan uppfyllas, vad som än händer i ditt hem.\n\n{templates}\n\nSom de är skrivna blir de aldrig `true`. En utlösare med en sådan utlöses aldrig, så entiteten uppdateras aldrig. Ett villkor uppfylls aldrig, och en väntan slutar bara vid sin tidsgräns. I en `not_to` eller `not_from` utlöses de vid varje ändring.\n\nOftast är det citattecken runt mallen, saknade klammerparenteser, eller `on` där ett villkor behöver `true`. Läs mer listar alla orsaker.\n\nDenna mallentitet finns i din YAML-konfiguration. I dess avsnitt `template:`, få varje mall att ge `true` när den ska uppfyllas, och ladda sedan om dina mallentiteter. En tillståndsutlösare eller ett tillståndsvillkor renderar aldrig en mall i sitt `to`, `from`, `not_to`, `not_from` eller `state`: använd en mallutlösare eller ett mallvillkor där i stället.\n\nSpook Din polare.",
             "title": "{name} har mallar som aldrig kan uppfyllas"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) använder områden som jag inte kunde hitta i ditt hem.\n\n{areas}\n\nEn mall som slår upp ett får ingenting, och en åtgärd som riktar sig mot ett hoppar över det.\n\n[Redigera mallhjälparen]({edit}) och välj de områden du menade, eller ta bort de gamla.\n\nSpook 👻 Din polare.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) använder områden som jag inte kunde hitta i ditt hem.\n\n{areas}\n\nEn mall som slår upp ett får ingenting, och en åtgärd som riktar sig mot ett hoppar över det.\n\n[Redigera mallhjälparen]({edit}) och välj de områden du menade, eller ta bort de gamla.\n\nSpook Din polare.",
             "title": "{helper} använder områden som är borta"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) använder områden som jag inte kunde hitta i ditt hem.\n\n{areas}\n\nEn mall som slår upp ett får ingenting, och en åtgärd som riktar sig mot ett hoppar över det.\n\nDenna mallentitet finns i din YAML-konfiguration. I dess avsnitt `template:`, välj de områden du menade eller ta bort de gamla, och ladda sedan om dina mallentiteter.\n\nSpook 👻 Din polare.",
+            "description": "{name} (`{entity_id}`) använder områden som jag inte kunde hitta i ditt hem.\n\n{areas}\n\nEn mall som slår upp ett får ingenting, och en åtgärd som riktar sig mot ett hoppar över det.\n\nDenna mallentitet finns i din YAML-konfiguration. I dess avsnitt `template:`, välj de områden du menade eller ta bort de gamla, och ladda sedan om dina mallentiteter.\n\nSpook Din polare.",
             "title": "{name} använder områden som är borta"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) använder enheter som jag inte kunde hitta i ditt hem.\n\n{devices}\n\nEn mall som slår upp en får ingenting, en åtgärd som riktar sig mot en hoppar över den, och en hjälpare som är kopplad till en förlorar den kopplingen.\n\nOftast har en enhet bytts ut. [Redigera mallhjälparen]({edit}) och välj den nya, eller ta bort de gamla.\n\nSpook 👻 Din polare.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) använder enheter som jag inte kunde hitta i ditt hem.\n\n{devices}\n\nEn mall som slår upp en får ingenting, en åtgärd som riktar sig mot en hoppar över den, och en hjälpare som är kopplad till en förlorar den kopplingen.\n\nOftast har en enhet bytts ut. [Redigera mallhjälparen]({edit}) och välj den nya, eller ta bort de gamla.\n\nSpook Din polare.",
             "title": "{helper} använder enheter som är borta"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) använder enheter som jag inte kunde hitta i ditt hem.\n\n{devices}\n\nEn mall som slår upp en får ingenting, och en åtgärd som riktar sig mot en hoppar över den. En enhetsutlösare, ett enhetsvillkor eller en enhetsåtgärd kontrolleras när dina mallentiteter laddas: efter nästa omladdning eller omstart kanske denna entitet, eller för en utlösare eller ett villkor alla dina mallentiteter, inte laddas.\n\nDenna mallentitet finns i din YAML-konfiguration. I dess avsnitt `template:`, välj den enhet som tog dess plats eller ta bort de gamla, och ladda sedan om dina mallentiteter.\n\nSpook 👻 Din polare.",
+            "description": "{name} (`{entity_id}`) använder enheter som jag inte kunde hitta i ditt hem.\n\n{devices}\n\nEn mall som slår upp en får ingenting, och en åtgärd som riktar sig mot en hoppar över den. En enhetsutlösare, ett enhetsvillkor eller en enhetsåtgärd kontrolleras när dina mallentiteter laddas: efter nästa omladdning eller omstart kanske denna entitet, eller för en utlösare eller ett villkor alla dina mallentiteter, inte laddas.\n\nDenna mallentitet finns i din YAML-konfiguration. I dess avsnitt `template:`, välj den enhet som tog dess plats eller ta bort de gamla, och ladda sedan om dina mallentiteter.\n\nSpook Din polare.",
             "title": "{name} använder enheter som är borta"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) använder våningar som jag inte kunde hitta i ditt hem.\n\n{floors}\n\nEn mall som slår upp en får ingenting, och en åtgärd som riktar sig mot en hoppar över den.\n\n[Redigera mallhjälparen]({edit}) och välj de våningar du menade, eller ta bort de gamla.\n\nSpook 👻 Din polare.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) använder våningar som jag inte kunde hitta i ditt hem.\n\n{floors}\n\nEn mall som slår upp en får ingenting, och en åtgärd som riktar sig mot en hoppar över den.\n\n[Redigera mallhjälparen]({edit}) och välj de våningar du menade, eller ta bort de gamla.\n\nSpook Din polare.",
             "title": "{helper} använder våningar som är borta"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) använder våningar som jag inte kunde hitta i ditt hem.\n\n{floors}\n\nEn mall som slår upp en får ingenting, och en åtgärd som riktar sig mot en hoppar över den.\n\nDenna mallentitet finns i din YAML-konfiguration. I dess avsnitt `template:`, välj de våningar du menade eller ta bort de gamla, och ladda sedan om dina mallentiteter.\n\nSpook 👻 Din polare.",
+            "description": "{name} (`{entity_id}`) använder våningar som jag inte kunde hitta i ditt hem.\n\n{floors}\n\nEn mall som slår upp en får ingenting, och en åtgärd som riktar sig mot en hoppar över den.\n\nDenna mallentitet finns i din YAML-konfiguration. I dess avsnitt `template:`, välj de våningar du menade eller ta bort de gamla, och ladda sedan om dina mallentiteter.\n\nSpook Din polare.",
             "title": "{name} använder våningar som är borta"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) använder etiketter som jag inte kunde hitta i ditt hem.\n\n{labels}\n\nEn mall som slår upp en får ingenting, och en åtgärd som riktar sig mot en hoppar över den.\n\n[Redigera mallhjälparen]({edit}) och välj de etiketter du menade, eller ta bort de gamla.\n\nSpook 👻 Din polare.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) använder etiketter som jag inte kunde hitta i ditt hem.\n\n{labels}\n\nEn mall som slår upp en får ingenting, och en åtgärd som riktar sig mot en hoppar över den.\n\n[Redigera mallhjälparen]({edit}) och välj de etiketter du menade, eller ta bort de gamla.\n\nSpook Din polare.",
             "title": "{helper} använder etiketter som är borta"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) använder etiketter som jag inte kunde hitta i ditt hem.\n\n{labels}\n\nEn mall som slår upp en får ingenting, och en åtgärd som riktar sig mot en hoppar över den.\n\nDenna mallentitet finns i din YAML-konfiguration. I dess avsnitt `template:`, välj de etiketter du menade eller ta bort de gamla, och ladda sedan om dina mallentiteter.\n\nSpook 👻 Din polare.",
+            "description": "{name} (`{entity_id}`) använder etiketter som jag inte kunde hitta i ditt hem.\n\n{labels}\n\nEn mall som slår upp en får ingenting, och en åtgärd som riktar sig mot en hoppar över den.\n\nDenna mallentitet finns i din YAML-konfiguration. I dess avsnitt `template:`, välj de etiketter du menade eller ta bort de gamla, och ladda sedan om dina mallentiteter.\n\nSpook Din polare.",
             "title": "{name} använder etiketter som är borta"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) letar efter tillstånd som jag inte har sett.\n\n{states}\n\nEn mall som jämför en entitet med något av dessa är aldrig sann, och ett villkor i dess åtgärder som letar efter ett uppfylls aldrig.\n\n[Redigera mallhjälparen]({edit}) och jämför stavningen med entitetens faktiska tillstånd. `On` och `on` är olika.\n\nSpook 👻 Din polare.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) letar efter tillstånd som jag inte har sett.\n\n{states}\n\nEn mall som jämför en entitet med något av dessa är aldrig sann, och ett villkor i dess åtgärder som letar efter ett uppfylls aldrig.\n\n[Redigera mallhjälparen]({edit}) och jämför stavningen med entitetens faktiska tillstånd. `On` och `on` är olika.\n\nSpook Din polare.",
             "title": "{helper} letar efter tillstånd som jag inte har sett"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) letar efter tillstånd som jag inte har sett.\n\n{states}\n\nEn mall som jämför en entitet med något av dessa är aldrig sann, en utlösare som väntar på ett utlöses aldrig, och ett villkor som letar efter ett uppfylls aldrig.\n\nDenna mallentitet finns i din YAML-konfiguration. I dess avsnitt `template:`, jämför stavningen med entitetens faktiska tillstånd, och ladda sedan om dina mallentiteter. `On` och `on` är olika.\n\nSpook 👻 Din polare.",
+            "description": "{name} (`{entity_id}`) letar efter tillstånd som jag inte har sett.\n\n{states}\n\nEn mall som jämför en entitet med något av dessa är aldrig sann, en utlösare som väntar på ett utlöses aldrig, och ett villkor som letar efter ett uppfylls aldrig.\n\nDenna mallentitet finns i din YAML-konfiguration. I dess avsnitt `template:`, jämför stavningen med entitetens faktiska tillstånd, och ladda sedan om dina mallentiteter. `On` och `on` är olika.\n\nSpook Din polare.",
             "title": "{name} letar efter tillstånd som jag inte har sett"
         },
         "unknown_integration_entities": {
             "title": "Entiteter som {domain} lämnat kvar",
-            "description": "Home Assistant hittar inte integrationen `{domain}`, men har fortfarande dessa entiteter från den.\n\n{entities}\n\nIngenting uppdaterar dem längre. Oftast har integrationen tagits bort från `custom_components`, dess version är blockerad, eller dess manifest går inte att läsa. För de två sista loggar Home Assistant ett fel vid varje start.\n\nAnvänder du den fortfarande? Installera den igen, eller en version som inte är blockerad, och starta om Home Assistant. Klar med den? Ta bort varje entitet på [sidan Entiteter](/config/entities): markera den, öppna dess inställningar och välj **Ta bort**.\n\nSpook 👻 Din polare."
+            "description": "Home Assistant hittar inte integrationen `{domain}`, men har fortfarande dessa entiteter från den.\n\n{entities}\n\nIngenting uppdaterar dem längre. Oftast har integrationen tagits bort från `custom_components`, dess version är blockerad, eller dess manifest går inte att läsa. För de två sista loggar Home Assistant ett fel vid varje start.\n\nAnvänder du den fortfarande? Installera den igen, eller en version som inte är blockerad, och starta om Home Assistant. Klar med den? Ta bort varje entitet på [sidan Entiteter](/config/entities): markera den, öppna dess inställningar och välj **Ta bort**.\n\nSpook Din polare."
         },
         "unknown_integration_option_references": {
             "title": "{title} använder entiteter som är borta i sina alternativ",
-            "description": "Alternativen för {title} ({integration}) använder entiteter som är borta.\n\n{entities}\n\nEn integration får inte veta när en entitet i dess alternativ tas bort eller byter namn. Den fortsätter att arbeta med en som inte finns.\n\nÖppna [integrationen {integration}](/config/integrations/integration/{domain}), välj **Konfigurera** på {title} och välj de entiteter den ska använda nu. Jag ändrar inte en annan integrations alternativ.\n\nSpook 👻 Din polare."
+            "description": "Alternativen för {title} ({integration}) använder entiteter som är borta.\n\n{entities}\n\nEn integration får inte veta när en entitet i dess alternativ tas bort eller byter namn. Den fortsätter att arbeta med en som inte finns.\n\nÖppna [integrationen {integration}](/config/integrations/integration/{domain}), välj **Konfigurera** på {title} och välj de entiteter den ska använda nu. Jag ändrar inte en annan integrations alternativ.\n\nSpook Din polare."
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper} använder källentiteter som jag inte hittar",
-            "description": "Hjälparen {helper} (`{domain}`, `{entity_id}`) använder källentiteter som jag inte hittar.\n\n{sources}\n\nUtan sina källor fungerar inte den här hjälparen. En källa från en integration som fortfarande startar ser likadan ut: då försvinner den här reparationen av sig själv.\n\nPeka i din YAML-konfiguration hjälparen mot den entitet som tog dess plats, eller ta bort hjälparen. Starta sedan om Home Assistant, eller läs om hjälparen om den går att läsa om.\n\nSpook 👻 Din polare."
+            "description": "Hjälparen {helper} (`{domain}`, `{entity_id}`) använder källentiteter som jag inte hittar.\n\n{sources}\n\nUtan sina källor fungerar inte den här hjälparen. En källa från en integration som fortfarande startar ser likadan ut: då försvinner den här reparationen av sig själv.\n\nPeka i din YAML-konfiguration hjälparen mot den entitet som tog dess plats, eller ta bort hjälparen. Starta sedan om Home Assistant, eller läs om hjälparen om den går att läsa om.\n\nSpook Din polare."
         },
         "unused_custom_integrations": {
             "title": "{integration} är installerad, och ingenting använder den",
@@ -1965,7 +1965,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} är installerad, och ingenting använder den",
-                        "description": "Den anpassade integrationen {integration} (`{domain}`) har varit installerad sedan {since}, eller längre, och ingenting använder den. Den är inte tillagd på sidan Integrationer, finns inte i din YAML-konfiguration, och ingen annan integration behöver den.\n\nDu installerade den från Marketplace. Behöver du den inte längre? Välj **Ta bort den via Marketplace**. Jag kontrollerar en gång till att ingenting använder den och låter sedan Marketplace avinstallera den, precis som på [dess sida i Marketplace](/marketplace/repository/{repository_id}).\n\nTänker du fortfarande använda den? Behåll den, så lämnar jag den i fred.\n\nSpook 👻 Din polare.",
+                        "description": "Den anpassade integrationen {integration} (`{domain}`) har varit installerad sedan {since}, eller längre, och ingenting använder den. Den är inte tillagd på sidan Integrationer, finns inte i din YAML-konfiguration, och ingen annan integration behöver den.\n\nDu installerade den från Marketplace. Behöver du den inte längre? Välj **Ta bort den via Marketplace**. Jag kontrollerar en gång till att ingenting använder den och låter sedan Marketplace avinstallera den, precis som på [dess sida i Marketplace](/marketplace/repository/{repository_id}).\n\nTänker du fortfarande använda den? Behåll den, så lämnar jag den i fred.\n\nSpook Din polare.",
                         "menu_options": {
                             "remove": "Ta bort den via Marketplace",
                             "ignore": "Behåll och sluta att meddela mig",
@@ -1982,7 +1982,7 @@
                     "ignored_entry": "{integration} har fortfarande en ignorerad post på [sidan Integrationer](/config/integrations/dashboard), och Marketplace behåller en integration som har en post av något slag. Ta bort den ignorerade posten först och försök sedan igen."
                 },
                 "create_entry": {
-                    "removed": "Marketplace avinstallerade {integration}. När Home Assistant behöver en omstart för att bli klar ber Marketplace om en under Reparationer.\n\nSpook 👻 Din polare."
+                    "removed": "Marketplace avinstallerade {integration}. När Home Assistant behöver en omstart för att bli klar ber Marketplace om en under Reparationer.\n\nSpook Din polare."
                 }
             }
         },
@@ -1992,7 +1992,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} är installerad, och ingenting använder den",
-                        "description": "Den anpassade integrationen {integration} (`{domain}`) har varit installerad sedan {since}, eller längre, och ingenting använder den. Den är inte tillagd på sidan Integrationer, finns inte i din YAML-konfiguration, och ingen annan integration behöver den.\n\nDen ligger i mappen `{folder}` i din konfiguration. Behöver du den inte längre? Välj **Ta bort den här mappen**. Jag kontrollerar en gång till att ingenting använder den och tar sedan bort mappen. En omstart av Home Assistant gör jobbet klart.\n\nTänker du fortfarande använda den? Behåll den, så lämnar jag den i fred.\n\nSpook 👻 Din polare.",
+                        "description": "Den anpassade integrationen {integration} (`{domain}`) har varit installerad sedan {since}, eller längre, och ingenting använder den. Den är inte tillagd på sidan Integrationer, finns inte i din YAML-konfiguration, och ingen annan integration behöver den.\n\nDen ligger i mappen `{folder}` i din konfiguration. Behöver du den inte längre? Välj **Ta bort den här mappen**. Jag kontrollerar en gång till att ingenting använder den och tar sedan bort mappen. En omstart av Home Assistant gör jobbet klart.\n\nTänker du fortfarande använda den? Behåll den, så lämnar jag den i fred.\n\nSpook Din polare.",
                         "menu_options": {
                             "remove": "Ta bort den här mappen",
                             "ignore": "Behåll och sluta att meddela mig",
@@ -2010,7 +2010,7 @@
                     "failed": "Jag kunde inte ta bort mappen `{folder}`. Loggen säger varför. Ta bort den själv och starta om Home Assistant."
                 },
                 "create_entry": {
-                    "removed": "Jag tog bort mappen `{folder}`. Starta om Home Assistant för att slutföra: fram till dess listar den fortfarande {integration} som installerad.\n\nSpook 👻 Din polare."
+                    "removed": "Jag tog bort mappen `{folder}`. Starta om Home Assistant för att slutföra: fram till dess listar den fortfarande {integration} som installerad.\n\nSpook Din polare."
                 }
             }
         },
@@ -2018,13 +2018,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Jag tar min första titt runt i ditt hem. Det jag hittar dyker upp här i Reparationer, precis under den här lappen.\n\nAllt fanns där innan jag kom. Ingenting gick sönder i dag, och inget av det är brådskande. Ta den tid du behöver.\n\nÖppna just nu: {count}\n\nDet enklaste sättet att gå igenom dem är [min panel](/spook/repairs): en lista, med vad varje sak betyder, och ett sätt att hoppa över det du inte bryr dig om. Eller ta dem en i taget, här.\n\nVälj **Uppfattat** för att lägga undan den här lappen. Efter en vecka försvinner den av sig själv.\n\nSpook 👻 Din polare.",
+                        "description": "Jag tar min första titt runt i ditt hem. Det jag hittar dyker upp här i Reparationer, precis under den här lappen.\n\nAllt fanns där innan jag kom. Ingenting gick sönder i dag, och inget av det är brådskande. Ta den tid du behöver.\n\nÖppna just nu: {count}\n\nDet enklaste sättet att gå igenom dem är [min panel](/spook/repairs): en lista, med vad varje sak betyder, och ett sätt att hoppa över det du inte bryr dig om. Eller ta dem en i taget, här.\n\nVälj **Uppfattat** för att lägga undan den här lappen. Efter en vecka försvinner den av sig själv.\n\nSpook Din polare.",
                         "submit": "Uppfattat",
-                        "title": "Spook har flyttat in 👻"
+                        "title": "Spook har flyttat in"
                     }
                 },
                 "create_entry": {
-                    "default": "Lappen är undanlagd. Det jag hittat finns kvar här i Reparationer, och i [min panel](/spook/repairs).\n\nSpook 👻 Din polare."
+                    "default": "Lappen är undanlagd. Det jag hittat finns kvar här i Reparationer, och i [min panel](/spook/repairs).\n\nSpook Din polare."
                 }
             },
             "title": "Spook har flyttat in: börja här"
@@ -8868,10 +8868,10 @@
                 "label": "Välj en färg"
             },
             "format": {
-                "label": "👻 Formatera mallen"
+                "label": "Formatera mallen"
             },
             "problems": {
-                "label": "👻 Visa hittade problem: {count}"
+                "label": "Visa hittade problem: {count}"
             },
             "action_help": {
                 "required": "Obligatoriskt",

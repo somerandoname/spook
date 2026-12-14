@@ -45,7 +45,7 @@
       "source": "0f957052f3ffd48b",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Timer: Create a timer 👻": "Timer: Een timer aanmaken 👻",
+        "Timer: Create a timer": "Timer: Een timer aanmaken",
         "Name": "Naam",
         "Duration": "Duur",
         "Timer entity ID": "Entiteits-ID van timer",
@@ -75,7 +75,7 @@
       "source": "d7e9e085425b10f6",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Timer: Delete a timer 👻": "Timer: Een timer verwijderen 👻",
+        "Timer: Delete a timer": "Timer: Een timer verwijderen",
         "Entity ID": "Entiteit-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -99,7 +99,7 @@
       "source": "503771ffd39f065c",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Timer: Update a timer 👻": "Timer: Een timer bijwerken 👻",
+        "Timer: Update a timer": "Timer: Een timer bijwerken",
         "Targets": "Doelen",
         "Name": "Naam",
         "Duration": "Duur",
@@ -130,7 +130,7 @@
       "source": "4ee0679030720850",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Timer: Set duration 👻": "Timer: Duur instellen 👻",
+        "Timer: Set duration": "Timer: Duur instellen",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Save": "Opslaan",
@@ -153,7 +153,7 @@
       "source": "11d64153608d6c30",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Timer: Set remaining time 👻": "Timer: Resterende tijd instellen 👻",
+        "Timer: Set remaining time": "Timer: Resterende tijd instellen",
         "Targets": "Doelen",
         "Remaining time": "Resterende tijd",
         "Mode": "Modus",

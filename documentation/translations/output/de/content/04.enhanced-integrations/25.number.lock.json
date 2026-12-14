@@ -43,7 +43,7 @@
       "source": "0ee74d4b1ec3afc1",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Number: Decrease value 👻": "Zahl: Wert verringern 👻",
+        "Number: Decrease value": "Zahl: Wert verringern",
         "Targets": "Ziele",
         "Amount": "Wert",
         "Save": "Speichern",
@@ -67,7 +67,7 @@
       "source": "6fe51e37f178c6bc",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Number: Increase value 👻": "Zahl: Wert erhöhen 👻",
+        "Number: Increase value": "Zahl: Wert erhöhen",
         "Targets": "Ziele",
         "Amount": "Wert",
         "Save": "Speichern",
@@ -90,7 +90,7 @@
       "source": "ae8c85f9bb68f620",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Number: Set maximum value 👻": "Zahl: Maximalwert setzen 👻",
+        "Number: Set maximum value": "Zahl: Maximalwert setzen",
         "Targets": "Ziele",
         "Save": "Speichern",
         "action": "Aktion",
@@ -108,7 +108,7 @@
       "source": "f701dde5d850c64d",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Number: Set minimum value 👻": "Zahl: Minimalwert setzen 👻",
+        "Number: Set minimum value": "Zahl: Minimalwert setzen",
         "Targets": "Ziele",
         "Save": "Speichern",
         "action": "Aktion",
@@ -127,7 +127,7 @@
       "glossary": {
         "Unit of measurement": "Maßeinheit",
         "Add action": "Aktion hinzufügen",
-        "Number: Set unit of measurement 👻": "Zahl: Maßeinheit festlegen 👻",
+        "Number: Set unit of measurement": "Zahl: Maßeinheit festlegen",
         "Entity": "Entität",
         "Save": "Speichern",
         "Attribute": "Attribut",

@@ -7,7 +7,7 @@
                     "hide_source": "Ascunde entitatea sursă",
                     "name": "Nume"
                 },
-                "title": "Invers 👻"
+                "title": "Invers"
             },
             "cover": {
                 "data": {
@@ -17,7 +17,7 @@
                     "inverse_tilt": "Inversează înclinarea",
                     "name": "Nume"
                 },
-                "title": "Invers 👻"
+                "title": "Invers"
             },
             "switch": {
                 "data": {
@@ -25,7 +25,7 @@
                     "hide_source": "Ascunde entitatea sursă",
                     "name": "Nume"
                 },
-                "title": "Invers 👻"
+                "title": "Invers"
             },
             "valve": {
                 "data": {
@@ -33,7 +33,7 @@
                     "hide_source": "Ascunde entitatea sursă",
                     "name": "Nume"
                 },
-                "title": "Invers 👻"
+                "title": "Invers"
             },
             "user": {
                 "description": "Acest ajutor îți permite să inversezi comportamentul unei entități. De exemplu, inversează deschis/închis sau pornit/oprit pentru senzori binari, acoperiri, întrerupătoare și vane.",
@@ -43,7 +43,7 @@
                     "switch": "Inversează un întrerupător",
                     "valve": "Inversează o vană"
                 },
-                "title": "Invers 👻"
+                "title": "Invers"
             }
         }
     },
@@ -55,7 +55,7 @@
                     "hide_source": "Ascunde entitatea sursă",
                     "name": "Nume"
                 },
-                "title": "Invers 👻"
+                "title": "Invers"
             },
             "cover": {
                 "data": {
@@ -65,7 +65,7 @@
                     "inverse_tilt": "Inversează înclinarea",
                     "name": "Nume"
                 },
-                "title": "Invers 👻"
+                "title": "Invers"
             },
             "switch": {
                 "data": {
@@ -73,7 +73,7 @@
                     "hide_source": "Ascunde entitatea sursă",
                     "name": "Nume"
                 },
-                "title": "Invers 👻"
+                "title": "Invers"
             },
             "valve": {
                 "data": {
@@ -81,9 +81,9 @@
                     "hide_source": "Ascunde entitatea sursă",
                     "name": "Nume"
                 },
-                "title": "Invers 👻"
+                "title": "Invers"
             }
         }
     },
-    "title": "Invers 👻"
+    "title": "Invers"
 }

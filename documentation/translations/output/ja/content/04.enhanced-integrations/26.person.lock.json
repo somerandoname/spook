@@ -48,7 +48,7 @@
       "source": "6c33546ccc158b56",
       "glossary": {
         "Add action": "アクションを追加",
-        "Person: Add a device tracker 👻": "人: デバイストラッカーを追加 👻",
+        "Person: Add a device tracker": "人: デバイストラッカーを追加",
         "Person": "人",
         "Device tracker": "デバイストラッカー",
         "Save": "保存",
@@ -90,7 +90,7 @@
       "source": "342086d54666d322",
       "glossary": {
         "Add action": "アクションを追加",
-        "Person: Remove a device tracker 👻": "人: デバイストラッカーを削除 👻",
+        "Person: Remove a device tracker": "人: デバイストラッカーを削除",
         "Person": "人",
         "Device tracker": "デバイストラッカー",
         "Save": "保存",
@@ -132,7 +132,7 @@
       "source": "9ec13e02f9ce21eb",
       "glossary": {
         "Add action": "アクションを追加",
-        "Person: Create a person 👻": "人: 人を作成 👻",
+        "Person: Create a person": "人: 人を作成",
         "Name": "名前",
         "User ID": "ユーザー ID",
         "Device trackers": "デバイストラッカー",
@@ -183,7 +183,7 @@
       "glossary": {
         "Users": "ユーザー",
         "Add action": "アクションを追加",
-        "Person: Delete a person 👻": "人: 人を削除 👻",
+        "Person: Delete a person": "人: 人を削除",
         "Entity ID": "エンティティ ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -227,7 +227,7 @@
       "source": "985adbc05286b1f6",
       "glossary": {
         "Add action": "アクションを追加",
-        "Person: Update a person 👻": "人: 人を更新 👻",
+        "Person: Update a person": "人: 人を更新",
         "Targets": "対象",
         "Name": "名前",
         "User ID": "ユーザー ID",

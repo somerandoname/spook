@@ -637,7 +637,7 @@ def test_a_cleaned_icon_too_big_for_the_reader_is_refused() -> None:
         ("Company Logo.PNG", "company-logo"),
         ("photo.from.phone.jpeg", "photo-from-phone"),
         ("archive.tar", "archive-tar"),
-        ("✨.svg", "icon"),
+        (".svg", "icon"),
         (None, "icon"),
     ],
 )

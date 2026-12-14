@@ -44,7 +44,7 @@
       "source": "cd16107f5204fbd0",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "To-do list: Add items 👻": "Elenco delle attività: Aggiungi elementi 👻",
+        "To-do list: Add items": "Elenco delle attività: Aggiungi elementi",
         "Targets": "Destinatari",
         "Items": "Elementi",
         "Due date": "Data di scadenza",
@@ -89,7 +89,7 @@
       "source": "d982ce02d15fe53c",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "To-do list: Set items status 👻": "Elenco delle attività: Imposta lo stato degli elementi 👻",
+        "To-do list: Set items status": "Elenco delle attività: Imposta lo stato degli elementi",
         "Targets": "Destinatari",
         "Status": "Stato",
         "Completed": "Completato",
@@ -131,7 +131,7 @@
       "source": "f549b83b430657e0",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "To-do list: Move item 👻": "Elenco delle attività: Sposta elemento 👻",
+        "To-do list: Move item": "Elenco delle attività: Sposta elemento",
         "Targets": "Destinatari",
         "Item": "Elemento",
         "Position": "Posizione",
@@ -174,7 +174,7 @@
       "source": "ba6f8165eb61de15",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "To-do list: Copy items 👻": "Elenco delle attività: Copia elementi 👻",
+        "To-do list: Copy items": "Elenco delle attività: Copia elementi",
         "Targets": "Destinatari",
         "Destination list": "Lista di destinazione",
         "Items": "Elementi",
@@ -220,7 +220,7 @@
       "source": "644382de55692a7d",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "To-do list: Move items 👻": "Elenco delle attività: Sposta elementi 👻",
+        "To-do list: Move items": "Elenco delle attività: Sposta elementi",
         "Targets": "Destinatari",
         "Destination list": "Lista di destinazione",
         "Items": "Elementi",
@@ -263,7 +263,7 @@
       "source": "4c9fc5ca6b79541a",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "To-do list: Shift due 👻": "Elenco delle attività: Sposta la scadenza 👻",
+        "To-do list: Shift due": "Elenco delle attività: Sposta la scadenza",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Items": "Elementi",
