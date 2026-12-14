@@ -168,6 +168,12 @@ jobs:
             MIN=$(jq -r '.homeassistant // empty' hacs.json)
             jq --indent 2 'del(.homeassistant)' hacs.json > hacs.tmp && mv hacs.tmp hacs.json
 
+            # The release workflow's website job starts the documentation
+            # workflow, which is off in this fork, so it would always fail.
+            if [ -f .github/workflows/release.yaml ]; then
+              yq -i 'del(.jobs.website)' .github/workflows/release.yaml
+            fi
+
             git add -A
             git commit -q -m "Sync upstream $TAG, remove emoji and the minimum Home Assistant version from hacs.json"
             git tag "$TAG"
