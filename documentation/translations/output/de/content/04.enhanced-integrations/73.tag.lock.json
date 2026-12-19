@@ -48,7 +48,7 @@
       "source": "862eeb311a812d86",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Tag: Create a tag 👻": "Tag: Tag anlegen 👻",
+        "Tag: Create a tag": "Tag: Tag anlegen",
         "Name": "Name",
         "Tag ID": "Tag-ID",
         "Description": "Beschreibung",
@@ -74,7 +74,7 @@
       "source": "c6e5cd56c9738a5d",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Tag: Delete a tag 👻": "Tag: Tag löschen 👻",
+        "Tag: Delete a tag": "Tag: Tag löschen",
         "Entity ID": "Entitäts-ID",
         "Save": "Speichern",
         "Attribute": "Attribut",
@@ -98,7 +98,7 @@
       "source": "7b15dbd84edfdcaa",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Tag: Update a tag 👻": "Tag: Tag aktualisieren 👻",
+        "Tag: Update a tag": "Tag: Tag aktualisieren",
         "Targets": "Ziele",
         "Name": "Name",
         "Description": "Beschreibung",

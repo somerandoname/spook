@@ -579,10 +579,10 @@
     },
     "config": {
         "abort": {
-            "already_spooked": "Spook už tady straší 👻\n\nJeden duch na dům bohatě stačí. Spook najdete v [Zařízeních a službách](/config/integrations/integration/spook).",
-            "enabled_existing": "Spook je zase vzhůru 👻\n\nDejte mu chvilku, ať se rozhlédne. Cokoli najde, objeví se v [Opravách](/config/repairs).",
-            "enable_failed": "Spook se nechtěl probudit 👻\n\nZkuste ho znovu zapnout sami v [Zařízeních a službách](/config/integrations/integration/spook).",
-            "kept_sleeping": "Spook spí dál 👻\n\nChybí vám? Probudit ho můžete kdykoli v [Zařízeních a službách](/config/integrations/integration/spook).",
+            "already_spooked": "Spook už tady straší\n\nJeden duch na dům bohatě stačí. Spook najdete v [Zařízeních a službách](/config/integrations/integration/spook).",
+            "enabled_existing": "Spook je zase vzhůru\n\nDejte mu chvilku, ať se rozhlédne. Cokoli najde, objeví se v [Opravách](/config/repairs).",
+            "enable_failed": "Spook se nechtěl probudit\n\nZkuste ho znovu zapnout sami v [Zařízeních a službách](/config/integrations/integration/spook).",
+            "kept_sleeping": "Spook spí dál\n\nChybí vám? Probudit ho můžete kdykoli v [Zařízeních a službách](/config/integrations/integration/spook).",
             "not_needed": "Tady už není co nastavovat: o toto zařízení se stará něco jiného.",
             "handed_off": "Odtud to přebírá nastavení {name}.",
             "not_accepted": "{name} je nainstalováno, ale toto zařízení nepřijalo: {reason}\n\nSpook ho pro toto zařízení znovu nenavrhne, dokud se Home Assistant nerestartuje.",
@@ -599,11 +599,11 @@
         },
         "step": {
             "user": {
-                "title": "Bú! Jsem Spook, váš kámoš 👻",
+                "title": "Bú! Jsem Spook, váš kámoš",
                 "description": "Prohledávám váš Home Assistant a hledám duchy: věci, které vaše automatizace, skripty a ovládací panely stále používají, ale které už neexistují. A pozůstatky, které nikdo neuklidil. Co najdu, najdete v Opravách.\n\nPřináším také další akce, spouštěče, podmínky a pomocníky pro vaše automatizace.\n\nJedna upřímná věc: nejsem součástí samotného Home Assistanta. Pokud se po mém vpuštění bude něco chovat divně, [řekněte mi to]({issue_tracker_url}).\n\nMám se vznést dovnitř?"
             },
             "already_configured": {
-                "title": "Spook spí 👻",
+                "title": "Spook spí",
                 "description": "Spook už je nastavený, ale někdo ho vypnul. Probudit ho?",
                 "menu_options": {
                     "enable_existing": "Probudit Spooka",
@@ -636,7 +636,7 @@
             }
         },
         "create_entry": {
-            "welcome": "Jsem tu 👻\n\nDejte mi pár minut, ať se rozhlédnu. Nejspíš pár věcí najdu. Byly tu už předtím. Dnes se nic nerozbilo. Najdete je v [Opravách](/config/repairs).\n\nChcete vidět, jak se vaší domácnosti daří, i s číslem? [Otevřete můj panel](/spook). Později ho najdete jako **Spook** v postranním panelu. Není tam? Přejděte do **Nastavení** > **Zařízení a služby** > **Spook** a vyberte **Nastavení Spooku**.\n\nJste tu se mnou noví? [Vašich prvních deset minut]({documentation_url}/usage) vás provede."
+            "welcome": "Jsem tu\n\nDejte mi pár minut, ať se rozhlédnu. Nejspíš pár věcí najdu. Byly tu už předtím. Dnes se nic nerozbilo. Najdete je v [Opravách](/config/repairs).\n\nChcete vidět, jak se vaší domácnosti daří, i s číslem? [Otevřete můj panel](/spook). Později ho najdete jako **Spook** v postranním panelu. Není tam? Přejděte do **Nastavení** > **Zařízení a služby** > **Spook** a vyberte **Nastavení Spooku**.\n\nJste tu se mnou noví? [Vašich prvních deset minut]({documentation_url}/usage) vás provede."
         },
         "error": {
             "not_installed": "{name} ještě není nainstalováno. Nejdřív ho nainstalujte v Marketplace, pak vyberte Pokračovat."
@@ -1040,7 +1040,7 @@
             "message": "Zadejte minimum, maximum nebo krok, který se má změnit."
         },
         "spooked": {
-            "message": "Vyděšeno! 👻"
+            "message": "Vyděšeno!"
         },
         "timer_not_editable": {
             "message": "Tento časovač nelze upravit: {entity_id}."
@@ -1805,42 +1805,42 @@
     "issues": {
         "alert_unknown_entity_references": {
             "title": "{alert} hlídá entitu, která už neexistuje",
-            "description": "{alert} (`{entity_id}`) hlídá entitu, kterou jsem nenašel.\n\n{entities}\n\nVýstraha zůstává zticha, i když byste čekali, že se spustí.\n\nV sekci `alert:` své konfigurace nasměrujte výstrahu na entitu, kterou má hlídat.\n\nSpook 👻 Váš kámoš."
+            "description": "{alert} (`{entity_id}`) hlídá entitu, kterou jsem nenašel.\n\n{entities}\n\nVýstraha zůstává zticha, i když byste čekali, že se spustí.\n\nV sekci `alert:` své konfigurace nasměrujte výstrahu na entitu, kterou má hlídat.\n\nSpook Váš kámoš."
         },
         "alert_unknown_notifiers": {
             "title": "{alert} posílá oznámení přes akce, které už neexistují",
-            "description": "{alert} (`{entity_id}`) posílá oznámení přes akce, které jsem nenašel.\n\n{notifiers}\n\nVýstraha se pořád spouští, ale tato oznámení nikdy nedorazí.\n\nV seznamu `notifiers:` výstrahy vyberte náhradní akce pro oznámení, nebo ty staré odeberte.\n\nSpook 👻 Váš kámoš."
+            "description": "{alert} (`{entity_id}`) posílá oznámení přes akce, které jsem nenašel.\n\n{notifiers}\n\nVýstraha se pořád spouští, ale tato oznámení nikdy nedorazí.\n\nV seznamu `notifiers:` výstrahy vyberte náhradní akce pro oznámení, nebo ty staré odeberte.\n\nSpook Váš kámoš."
         },
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) používá oblasti, které jsem ve vašem domě nenašel.\n\n{areas}\n\nTyto oblasti už kroku neřeknou, která zařízení má použít.\n\n[Upravte automatizaci]({edit}) a vyberte oblasti, které jste mysleli, nebo ty staré odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) používá oblasti, které jsem ve vašem domě nenašel.\n\n{areas}\n\nTyto oblasti už kroku neřeknou, která zařízení má použít.\n\n[Upravte automatizaci]({edit}) a vyberte oblasti, které jste mysleli, nebo ty staré odeberte.\n\nSpook Váš kámoš.",
             "title": "{automation} používá oblasti, které už neexistují"
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) používá podmínky, které jsem nenašel.\n\n{conditions}\n\nDokud typ podmínky chybí, Home Assistant tuto automatizaci nemůže načíst.\n\n[Upravte automatizaci]({edit}) a zvolte jinou podmínku, nebo obnovte integraci, která ji poskytovala.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) používá podmínky, které jsem nenašel.\n\n{conditions}\n\nDokud typ podmínky chybí, Home Assistant tuto automatizaci nemůže načíst.\n\n[Upravte automatizaci]({edit}) a zvolte jinou podmínku, nebo obnovte integraci, která ji poskytovala.\n\nSpook Váš kámoš.",
             "title": "{automation} používá podmínky, které jsem nenašel"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) používá zařízení, která jsem ve vašem domě nenašel.\n\n{devices}\n\nKroky, které tato zařízení používají, na ně už nedosáhnou.\n\n[Upravte automatizaci]({edit}) a vyberte náhradní zařízení, nebo odeberte kroky, které už neplatí.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) používá zařízení, která jsem ve vašem domě nenašel.\n\n{devices}\n\nKroky, které tato zařízení používají, na ně už nedosáhnou.\n\n[Upravte automatizaci]({edit}) a vyberte náhradní zařízení, nebo odeberte kroky, které už neplatí.\n\nSpook Váš kámoš.",
             "title": "{automation} používá zařízení, která už neexistují"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) stále používá názvy entit, které jsem ve vašem domě nenašel.\n\n{entities}\n\nKroky, které tyto názvy používají, už na své cíle nedosáhnou.\n\n[Upravte automatizaci]({edit}) a vyberte to, co zaujalo jejich místo, nebo je z kroků, které je používají, odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) stále používá názvy entit, které jsem ve vašem domě nenašel.\n\n{entities}\n\nKroky, které tyto názvy používají, už na své cíle nedosáhnou.\n\n[Upravte automatizaci]({edit}) a vyberte to, co zaujalo jejich místo, nebo je z kroků, které je používají, odeberte.\n\nSpook Váš kámoš.",
             "title": "{automation} používá věci, které už neexistují"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) používá patra, která jsem ve vašem domě nenašel.\n\n{floors}\n\nTato patra už kroku neřeknou, která zařízení má použít.\n\n[Upravte automatizaci]({edit}) a vyberte patra, která jste mysleli, nebo ta stará odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) používá patra, která jsem ve vašem domě nenašel.\n\n{floors}\n\nTato patra už kroku neřeknou, která zařízení má použít.\n\n[Upravte automatizaci]({edit}) a vyberte patra, která jste mysleli, nebo ta stará odeberte.\n\nSpook Váš kámoš.",
             "title": "{automation} používá patra, která už neexistují"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) používá štítky, které jsem ve vašem domě nenašel.\n\n{labels}\n\nKroky, které tyto štítky používají, už podle nich nic nenajdou.\n\n[Upravte automatizaci]({edit}) a vyberte štítky, které jste mysleli, nebo ty staré odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) používá štítky, které jsem ve vašem domě nenašel.\n\n{labels}\n\nKroky, které tyto štítky používají, už podle nich nic nenajdou.\n\n[Upravte automatizaci]({edit}) a vyberte štítky, které jste mysleli, nebo ty staré odeberte.\n\nSpook Váš kámoš.",
             "title": "{automation} používá štítky, které už neexistují"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) volá akce, které jsem v Home Assistantu nenašel.\n\n{services}\n\nKrok, který volá jednu z těchto akcí, ji nemůže provést.\n\n[Upravte automatizaci]({edit}) a vyberte náhradní akce, nebo obnovte integraci, která je poskytovala.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) volá akce, které jsem v Home Assistantu nenašel.\n\n{services}\n\nKrok, který volá jednu z těchto akcí, ji nemůže provést.\n\n[Upravte automatizaci]({edit}) a vyberte náhradní akce, nebo obnovte integraci, která je poskytovala.\n\nSpook Váš kámoš.",
             "title": "{automation} volá akce, které už neexistují"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) používá spouštěče, které jsem nenašel.\n\n{triggers}\n\nDokud typ spouštěče chybí, Home Assistant tuto automatizaci nemůže načíst.\n\n[Upravte automatizaci]({edit}) a zvolte jiný spouštěč, nebo obnovte integraci, která ho poskytovala.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) používá spouštěče, které jsem nenašel.\n\n{triggers}\n\nDokud typ spouštěče chybí, Home Assistant tuto automatizaci nemůže načíst.\n\n[Upravte automatizaci]({edit}) a zvolte jiný spouštěč, nebo obnovte integraci, která ho poskytovala.\n\nSpook Váš kámoš.",
             "title": "{automation} používá spouštěče, které jsem nenašel"
         },
         "empty_areas": {
@@ -1849,7 +1849,7 @@
                 "step": {
                     "init": {
                         "title": "Prázdná oblast: {area}",
-                        "description": "Oblast {area} nemá žádná zařízení, žádné entity a nic se o ní nezmiňuje.\n\nOdstraňte ji, nebo si ji nechte a Spook na ni přestane upozorňovat.\n\nSpook 👻 Váš kámoš.",
+                        "description": "Oblast {area} nemá žádná zařízení, žádné entity a nic se o ní nezmiňuje.\n\nOdstraňte ji, nebo si ji nechte a Spook na ni přestane upozorňovat.\n\nSpook Váš kámoš.",
                         "menu_options": {
                             "remove": "Odstranit tuto prázdnou oblast",
                             "ignore": "Nechat ji, už mi to neříkej",
@@ -1870,7 +1870,7 @@
                 "step": {
                     "init": {
                         "title": "Prázdné patro: {floor}",
-                        "description": "Patro {floor} nemá žádné oblasti a nic se o něm nezmiňuje.\n\nOdstraňte ho, nebo si ho nechte a Spook na něj přestane upozorňovat.\n\nSpook 👻 Váš kámoš.",
+                        "description": "Patro {floor} nemá žádné oblasti a nic se o něm nezmiňuje.\n\nOdstraňte ho, nebo si ho nechte a Spook na něj přestane upozorňovat.\n\nSpook Váš kámoš.",
                         "menu_options": {
                             "remove": "Odstranit toto prázdné patro",
                             "ignore": "Nechat ho, už mi to neříkej",
@@ -1891,7 +1891,7 @@
                 "step": {
                     "init": {
                         "title": "Váš ovládací panel energie používá entity, které jsem nenašel",
-                        "description": "Váš ovládací panel energie používá entity, které jsem nenašel.\n\n{entities}\n\nOvládací panel z nich nedostává žádné nové hodnoty. Pokud byl senzor přejmenován, vyberte ho znovu v [nastavení energie](/config/energy), aby jeho historie na ovládacím panelu zůstala.\n\nMůžu odebrat položky označené jako odstraněné. Odebrání měřiče vezme z ovládacího panelu jeho zdroj nebo zařízení, včetně historie. Odebrání ceny nebo nákladu jen vymaže to nastavení. Statistiky zůstanou uložené. Ostatní položky zkontrolujte sami, nebo mi řekněte, ať je přeskočím.\n\nSpook 👻 Váš kámoš.",
+                        "description": "Váš ovládací panel energie používá entity, které jsem nenašel.\n\n{entities}\n\nOvládací panel z nich nedostává žádné nové hodnoty. Pokud byl senzor přejmenován, vyberte ho znovu v [nastavení energie](/config/energy), aby jeho historie na ovládacím panelu zůstala.\n\nMůžu odebrat položky označené jako odstraněné. Odebrání měřiče vezme z ovládacího panelu jeho zdroj nebo zařízení, včetně historie. Odebrání ceny nebo nákladu jen vymaže to nastavení. Statistiky zůstanou uložené. Ostatní položky zkontrolujte sami, nebo mi řekněte, ať je přeskočím.\n\nSpook Váš kámoš.",
                         "menu_options": {
                             "remove": "Odebrat odstraněné z nastavení energie",
                             "manage": "Udělám to sám",
@@ -1913,7 +1913,7 @@
                 "step": {
                     "init": {
                         "title": "{group} má chybějící členy",
-                        "description": "{group} (`{entity_id}`) má členy, které jsem nenašel.\n\n{entities}\n\nChybějící členové nemohou skupině předat svůj stav.\n\nU skupiny vytvořené v uživatelském rozhraní můžu přejmenovaného člena vyměnit za jeho nové ID entity. Člena odeberu jen tehdy, když ho Home Assistant označil jako odstraněného. Ostatní tu možná jen ještě nejsou, například entita integrace, která se teprve spouští, takže ty zkontrolujte sami. Nebo mi řekněte, ať je přeskočím.\n\nSpook 👻 Váš kámoš.",
+                        "description": "{group} (`{entity_id}`) má členy, které jsem nenašel.\n\n{entities}\n\nChybějící členové nemohou skupině předat svůj stav.\n\nU skupiny vytvořené v uživatelském rozhraní můžu přejmenovaného člena vyměnit za jeho nové ID entity. Člena odeberu jen tehdy, když ho Home Assistant označil jako odstraněného. Ostatní tu možná jen ještě nejsou, například entita integrace, která se teprve spouští, takže ty zkontrolujte sami. Nebo mi řekněte, ať je přeskočím.\n\nSpook Váš kámoš.",
                         "menu_options": {
                             "remove": "Odebrat odstraněné členy",
                             "manage": "Opravím si to sám",
@@ -1932,19 +1932,19 @@
             }
         },
         "homekit_unknown_entity_references": {
-            "description": "{bridge} používá filtr s názvy entit, které jsem nenašel.\n\n{entities}\n\nEntita zahrnutá pod svým starým názvem zmizí z aplikace Domácnost. Entita skrytá pod svým starým názvem se tam může znovu objevit. Senzor propojený s doplňkem, například jeho baterie nebo zvonek, vezme tu část doplňku s sebou, když zmizí.\n\nOtevřete [HomeKit Bridge](/config/integrations/integration/homekit), u tohoto můstku vyberte **Nastavit** a entity vyberte znovu. HomeKit propojuje senzory s doplňkem sám a **Nastavit** tato propojení neukazuje: vraťte senzoru jeho staré ID entity, nebo tento můstek odeberte a přidejte znovu.\n\nSpook 👻 Váš kámoš.",
+            "description": "{bridge} používá filtr s názvy entit, které jsem nenašel.\n\n{entities}\n\nEntita zahrnutá pod svým starým názvem zmizí z aplikace Domácnost. Entita skrytá pod svým starým názvem se tam může znovu objevit. Senzor propojený s doplňkem, například jeho baterie nebo zvonek, vezme tu část doplňku s sebou, když zmizí.\n\nOtevřete [HomeKit Bridge](/config/integrations/integration/homekit), u tohoto můstku vyberte **Nastavit** a entity vyberte znovu. HomeKit propojuje senzory s doplňkem sám a **Nastavit** tato propojení neukazuje: vraťte senzoru jeho staré ID entity, nebo tento můstek odeberte a přidejte znovu.\n\nSpook Váš kámoš.",
             "title": "{bridge} uvádí entity, které už neexistují"
         },
         "homekit_unknown_entity_references_yaml": {
-            "description": "{bridge} používá filtr s názvy entit, které jsem nenašel.\n\n{entities}\n\nEntita zahrnutá pod svým starým názvem zmizí z aplikace Domácnost. Entita skrytá pod svým starým názvem se tam může znovu objevit. Senzor propojený s doplňkem, například jeho baterie nebo zvonek, vezme tu část doplňku s sebou, když zmizí.\n\nUpravte `filter` tohoto můstku pod `homekit:` ve své konfiguraci YAML. Staré názvy nahraďte nebo odeberte. Propojený senzor je v `entity_config` doplňku, se kterým je propojený.\n\nSpook 👻 Váš kámoš.",
+            "description": "{bridge} používá filtr s názvy entit, které jsem nenašel.\n\n{entities}\n\nEntita zahrnutá pod svým starým názvem zmizí z aplikace Domácnost. Entita skrytá pod svým starým názvem se tam může znovu objevit. Senzor propojený s doplňkem, například jeho baterie nebo zvonek, vezme tu část doplňku s sebou, když zmizí.\n\nUpravte `filter` tohoto můstku pod `homekit:` ve své konfiguraci YAML. Staré názvy nahraďte nebo odeberte. Propojený senzor je v `entity_config` doplňku, se kterým je propojený.\n\nSpook Váš kámoš.",
             "title": "{bridge} uvádí entity, které už neexistují"
         },
         "lovelace_missing_resources": {
-            "description": "Tyto zdroje ovládacích panelů odkazují na soubory, které jsem nenašel.\n\n{resources}\n\nKarta, která některý z nich potřebuje, se nenačte. Obvykle byla vlastní karta odstraněna a její zdroj zůstal.\n\nOtevřete [stránku Zdroje](/config/lovelace/resources) a tyto zdroje opravte nebo odeberte. Najdete ji pod třemi tečkami vpravo nahoře na stránce Ovládací panely.\n\nSpook 👻 Váš kámoš.",
+            "description": "Tyto zdroje ovládacích panelů odkazují na soubory, které jsem nenašel.\n\n{resources}\n\nKarta, která některý z nich potřebuje, se nenačte. Obvykle byla vlastní karta odstraněna a její zdroj zůstal.\n\nOtevřete [stránku Zdroje](/config/lovelace/resources) a tyto zdroje opravte nebo odeberte. Najdete ji pod třemi tečkami vpravo nahoře na stránce Ovládací panely.\n\nSpook Váš kámoš.",
             "title": "Zdroje ovládacích panelů odkazují na soubory, které už neexistují"
         },
         "lovelace_missing_resources_yaml": {
-            "description": "Tyto zdroje ovládacích panelů odkazují na soubory, které jsem nenašel.\n\n{resources}\n\nKarta, která některý z nich potřebuje, se nenačte. Obvykle byla vlastní karta odstraněna a její zdroj zůstal.\n\nTyto zdroje jsou ve vaší konfiguraci YAML. V sekci `resources:` konfigurace svého ovládacího panelu je opravte nebo odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "Tyto zdroje ovládacích panelů odkazují na soubory, které jsem nenašel.\n\n{resources}\n\nKarta, která některý z nich potřebuje, se nenačte. Obvykle byla vlastní karta odstraněna a její zdroj zůstal.\n\nTyto zdroje jsou ve vaší konfiguraci YAML. V sekci `resources:` konfigurace svého ovládacího panelu je opravte nebo odeberte.\n\nSpook Váš kámoš.",
             "title": "Zdroje ovládacích panelů odkazují na soubory, které už neexistují"
         },
         "lovelace_duplicate_resources": {
@@ -1953,7 +1953,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} je zdrojem ovládacího panelu víckrát",
-                        "description": "Tento zdroj ovládacího panelu je uvedený víckrát. Počet výskytů: {count}\n\n{resources}\n\nProhlížeč načte každou kopii. Karta se zaregistruje u první a další selže, což vypadá jako rozbitá karta. Obvykle byl zdroj pro novou verzi přidán vedle toho starého.\n\nMůžu nadbytečné kopie odstranit a ponechat naposledy přidanou.\n\nSpook 👻 Váš kámoš.",
+                        "description": "Tento zdroj ovládacího panelu je uvedený víckrát. Počet výskytů: {count}\n\n{resources}\n\nProhlížeč načte každou kopii. Karta se zaregistruje u první a další selže, což vypadá jako rozbitá karta. Obvykle byl zdroj pro novou verzi přidán vedle toho starého.\n\nMůžu nadbytečné kopie odstranit a ponechat naposledy přidanou.\n\nSpook Váš kámoš.",
                         "menu_options": {
                             "remove": "Odstranit nadbytečné kopie, ponechat nejnovější",
                             "ignore": "Nechat je, už mi to neříkej",
@@ -1969,15 +1969,15 @@
             }
         },
         "lovelace_unknown_area_references": {
-            "description": "{dashboard} používá oblasti, které jsem ve vašem domě nenašel.\n\n{areas}\n\nKarty, které tyto oblasti používají, v nich nenajdou zařízení.\n\n[Upravte ovládací panel]({edit}) a vyberte oblasti, které jste mysleli, nebo ty staré odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "{dashboard} používá oblasti, které jsem ve vašem domě nenašel.\n\n{areas}\n\nKarty, které tyto oblasti používají, v nich nenajdou zařízení.\n\n[Upravte ovládací panel]({edit}) a vyberte oblasti, které jste mysleli, nebo ty staré odeberte.\n\nSpook Váš kámoš.",
             "title": "{dashboard} používá oblasti, které už neexistují"
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) stále používá názvy entit, které jsem ve vašem domě nenašel.\n\n{entities}\n\nKarty s těmito názvy nemohou ukázat aktuální hodnotu ani nic ovládat.\n\n[Upravte ovládací panel]({edit}) a vyberte současné entity, nebo ty staré odeberte z karet, které je používají.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{dashboard}]({edit}) stále používá názvy entit, které jsem ve vašem domě nenašel.\n\n{entities}\n\nKarty s těmito názvy nemohou ukázat aktuální hodnotu ani nic ovládat.\n\n[Upravte ovládací panel]({edit}) a vyberte současné entity, nebo ty staré odeberte z karet, které je používají.\n\nSpook Váš kámoš.",
             "title": "{dashboard} používá věci, které už neexistují"
         },
         "lovelace_unknown_service_references": {
-            "description": "[{dashboard}]({edit}) volá akce, které jsem v Home Assistantu nenašel.\n\n{services}\n\nTlačítko, které volá jednu z těchto akcí, po výběru nic neudělá.\n\n[Upravte ovládací panel]({edit}) a vyberte náhradní akce, nebo obnovte integraci, která je poskytovala.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{dashboard}]({edit}) volá akce, které jsem v Home Assistantu nenašel.\n\n{services}\n\nTlačítko, které volá jednu z těchto akcí, po výběru nic neudělá.\n\n[Upravte ovládací panel]({edit}) a vyberte náhradní akce, nebo obnovte integraci, která je poskytovala.\n\nSpook Váš kámoš.",
             "title": "{dashboard} volá akce, které už neexistují"
         },
         "min_max_unknown_sources": {
@@ -1986,7 +1986,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} používá senzory, které jsem nenašel",
-                        "description": "{helper} (`{entity_id}`) kombinuje hodnoty ze senzorů, které jsem nenašel.\n\n{sources}\n\nTyto senzory k výsledku nepřispívají žádnými hodnotami.\n\nVyberte náhradní senzory v nastavení pomocníka, nechte mě odebrat ty označené jako odstraněné, nebo mi řekněte, ať je přeskočím.\n\nSpook 👻 Váš kámoš.",
+                        "description": "{helper} (`{entity_id}`) kombinuje hodnoty ze senzorů, které jsem nenašel.\n\n{sources}\n\nTyto senzory k výsledku nepřispívají žádnými hodnotami.\n\nVyberte náhradní senzory v nastavení pomocníka, nechte mě odebrat ty označené jako odstraněné, nebo mi řekněte, ať je přeskočím.\n\nSpook Váš kámoš.",
                         "menu_options": {
                             "remove": "Odebrat odstraněné členy",
                             "manage": "Opravím si to sám",
@@ -2003,7 +2003,7 @@
             }
         },
         "notify_unknown_group_members": {
-            "description": "Skupina oznámení `{group}` posílá zprávy přes akce, které jsem nenašel.\n\n{members}\n\nOstatní členové svá oznámení dál dostávají. Tito příjemci nedostanou nic.\n\nV seznamu `services:` skupiny použijte současné akce pro oznámení, nebo ty staré odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "Skupina oznámení `{group}` posílá zprávy přes akce, které jsem nenašel.\n\n{members}\n\nOstatní členové svá oznámení dál dostávají. Tito příjemci nedostanou nic.\n\nV seznamu `services:` skupiny použijte současné akce pro oznámení, nebo ty staré odeberte.\n\nSpook Váš kámoš.",
             "title": "{group} posílá oznámení přes akce, které už neexistují"
         },
         "orphaned_statistics": {
@@ -2012,7 +2012,7 @@
                 "step": {
                     "init": {
                         "title": "Dlouhodobé statistiky bez entity",
-                        "description": "Home Assistant pro tyto uchovává dlouhodobé statistiky a už k nim nepatří žádná entita.\n\n{statistics}\n\nObvykle byl senzor odstraněn a jeho historie zůstala. Zabírají místo ve vaší databázi a objevují se jako volby v grafech a v ovládacím panelu energie.\n\nMůžu je vymazat. Tím se historie nadobro zahodí, takže se nejdřív podívám znovu a nechám být všechno, co se mezitím vrátilo.\n\nSpook 👻 Váš kámoš.",
+                        "description": "Home Assistant pro tyto uchovává dlouhodobé statistiky a už k nim nepatří žádná entita.\n\n{statistics}\n\nObvykle byl senzor odstraněn a jeho historie zůstala. Zabírají místo ve vaší databázi a objevují se jako volby v grafech a v ovládacím panelu energie.\n\nMůžu je vymazat. Tím se historie nadobro zahodí, takže se nejdřív podívám znovu a nechám být všechno, co se mezitím vrátilo.\n\nSpook Váš kámoš.",
                         "menu_options": {
                             "remove": "Vymazat tyto statistiky",
                             "manage": "Udělám to sám",
@@ -2035,7 +2035,7 @@
                 "step": {
                     "init": {
                         "title": "{person} používá sledovače, které jsem nenašel",
-                        "description": "{person} používá sledovače zařízení, které jsem nenašel.\n\n{device_trackers}\n\nTyto sledovače nemohou aktualizovat polohu této osoby.\n\nAktualizujte sledovače sami, nechte mě odebrat ty označené jako odstraněné, nebo mi řekněte, ať je přeskočím.\n\nSpook 👻 Váš kámoš.",
+                        "description": "{person} používá sledovače zařízení, které jsem nenašel.\n\n{device_trackers}\n\nTyto sledovače nemohou aktualizovat polohu této osoby.\n\nAktualizujte sledovače sami, nechte mě odebrat ty označené jako odstraněné, nebo mi řekněte, ať je přeskočím.\n\nSpook Váš kámoš.",
                         "menu_options": {
                             "remove": "Odebrat odstraněné sledovače zařízení",
                             "ignore": "Nechat je, už mi to neříkej",
@@ -2052,68 +2052,68 @@
             }
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name} má přeskakovat zóny, které jsem nenašel.\n\n{zones}\n\nTyto názvy nemají žádný účinek. Pokud byla zóna přejmenována, lidé v ní se už nepřeskakují.\n\nUpravte nastavení blízkosti a vyberte zóny, které chcete přeskočit, nebo staré názvy odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "{name} má přeskakovat zóny, které jsem nenašel.\n\n{zones}\n\nTyto názvy nemají žádný účinek. Pokud byla zóna přejmenována, lidé v ní se už nepřeskakují.\n\nUpravte nastavení blízkosti a vyberte zóny, které chcete přeskočit, nebo staré názvy odeberte.\n\nSpook Váš kámoš.",
             "title": "{name} přeskakuje zóny, které už neexistují"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name} sleduje osoby nebo sledovače zařízení, které jsem nenašel.\n\n{entities}\n\nBlízkost pro ně nemůže aktualizovat vzdálenosti.\n\nUpravte nastavení blízkosti a vyberte současné osoby nebo sledovače, nebo ty staré odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "{name} sleduje osoby nebo sledovače zařízení, které jsem nenašel.\n\n{entities}\n\nBlízkost pro ně nemůže aktualizovat vzdálenosti.\n\nUpravte nastavení blízkosti a vyberte současné osoby nebo sledovače, nebo ty staré odeberte.\n\nSpook Váš kámoš.",
             "title": "{name} sleduje osoby nebo zařízení, které už neexistují"
         },
         "proximity_unknown_zone": {
-            "description": "{name} měří vzdálenost k zóně, kterou jsem nenašel, `{zone}`.\n\nBez této zóny Blízkost nedokáže říct, jak daleko kdo je.\n\nZóna se pevně určí při nastavení Blízkosti. Odeberte toto nastavení Blízkosti a pokud ho stále potřebujete, nastavte ho znovu se současnou zónou.\n\nSpook 👻 Váš kámoš.",
+            "description": "{name} měří vzdálenost k zóně, kterou jsem nenašel, `{zone}`.\n\nBez této zóny Blízkost nedokáže říct, jak daleko kdo je.\n\nZóna se pevně určí při nastavení Blízkosti. Odeberte toto nastavení Blízkosti a pokud ho stále potřebujete, nastavte ho znovu se současnou zónou.\n\nSpook Váš kámoš.",
             "title": "{zone} už neexistuje"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) stále používá názvy entit, které jsem ve vašem domě nenašel.\n\n{entities}\n\nAktivace scény tyto entity nemůže změnit.\n\n[Upravte scénu]({edit}) a vyberte entity, které je nahradily, nebo je ze scény odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{scene}]({edit}) stále používá názvy entit, které jsem ve vašem domě nenašel.\n\n{entities}\n\nAktivace scény tyto entity nemůže změnit.\n\n[Upravte scénu]({edit}) a vyberte entity, které je nahradily, nebo je ze scény odeberte.\n\nSpook Váš kámoš.",
             "title": "{scene} používá věci, které už neexistují"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) používá oblasti, které jsem ve vašem domě nenašel.\n\n{areas}\n\nTyto oblasti už kroku neřeknou, která zařízení má použít.\n\n[Upravte skript]({edit}) a vyberte oblasti, které jste mysleli, nebo ty staré odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{script}]({edit}) (`{entity_id}`) používá oblasti, které jsem ve vašem domě nenašel.\n\n{areas}\n\nTyto oblasti už kroku neřeknou, která zařízení má použít.\n\n[Upravte skript]({edit}) a vyberte oblasti, které jste mysleli, nebo ty staré odeberte.\n\nSpook Váš kámoš.",
             "title": "{script} používá oblasti, které už neexistují"
         },
         "script_unknown_condition_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) používá podmínky, které jsem nenašel.\n\n{conditions}\n\nDokud typ podmínky chybí, Home Assistant tento skript nemůže načíst.\n\n[Upravte skript]({edit}) a zvolte jinou podmínku, nebo obnovte integraci, která ji poskytovala.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{script}]({edit}) (`{entity_id}`) používá podmínky, které jsem nenašel.\n\n{conditions}\n\nDokud typ podmínky chybí, Home Assistant tento skript nemůže načíst.\n\n[Upravte skript]({edit}) a zvolte jinou podmínku, nebo obnovte integraci, která ji poskytovala.\n\nSpook Váš kámoš.",
             "title": "{script} používá podmínky, které jsem nenašel"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) používá zařízení, která jsem ve vašem domě nenašel.\n\n{devices}\n\nKroky, které tato zařízení používají, na ně už nedosáhnou.\n\n[Upravte skript]({edit}) a vyberte náhradní zařízení, nebo odeberte kroky, které už neplatí.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{script}]({edit}) (`{entity_id}`) používá zařízení, která jsem ve vašem domě nenašel.\n\n{devices}\n\nKroky, které tato zařízení používají, na ně už nedosáhnou.\n\n[Upravte skript]({edit}) a vyberte náhradní zařízení, nebo odeberte kroky, které už neplatí.\n\nSpook Váš kámoš.",
             "title": "{script} používá zařízení, která už neexistují"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) stále používá názvy entit, které jsem ve vašem domě nenašel.\n\n{entities}\n\nKroky, které tyto názvy používají, už na své cíle nedosáhnou.\n\n[Upravte skript]({edit}) a vyberte to, co zaujalo jejich místo, nebo je z kroků, které je používají, odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{script}]({edit}) (`{entity_id}`) stále používá názvy entit, které jsem ve vašem domě nenašel.\n\n{entities}\n\nKroky, které tyto názvy používají, už na své cíle nedosáhnou.\n\n[Upravte skript]({edit}) a vyberte to, co zaujalo jejich místo, nebo je z kroků, které je používají, odeberte.\n\nSpook Váš kámoš.",
             "title": "{script} používá věci, které už neexistují"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) používá patra, která jsem ve vašem domě nenašel.\n\n{floors}\n\nTato patra už kroku neřeknou, která zařízení má použít.\n\n[Upravte skript]({edit}) a vyberte patra, která jste mysleli, nebo ta stará odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{script}]({edit}) (`{entity_id}`) používá patra, která jsem ve vašem domě nenašel.\n\n{floors}\n\nTato patra už kroku neřeknou, která zařízení má použít.\n\n[Upravte skript]({edit}) a vyberte patra, která jste mysleli, nebo ta stará odeberte.\n\nSpook Váš kámoš.",
             "title": "{script} používá patra, která už neexistují"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) používá štítky, které jsem ve vašem domě nenašel.\n\n{labels}\n\nKroky, které tyto štítky používají, už podle nich nic nenajdou.\n\n[Upravte skript]({edit}) a vyberte štítky, které jste mysleli, nebo ty staré odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{script}]({edit}) (`{entity_id}`) používá štítky, které jsem ve vašem domě nenašel.\n\n{labels}\n\nKroky, které tyto štítky používají, už podle nich nic nenajdou.\n\n[Upravte skript]({edit}) a vyberte štítky, které jste mysleli, nebo ty staré odeberte.\n\nSpook Váš kámoš.",
             "title": "{script} používá štítky, které už neexistují"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) volá akce, které jsem v Home Assistantu nenašel.\n\n{services}\n\nKrok, který volá jednu z těchto akcí, ji nemůže provést.\n\n[Upravte skript]({edit}) a vyberte náhradní akce, nebo obnovte integraci, která je poskytovala.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{script}]({edit}) (`{entity_id}`) volá akce, které jsem v Home Assistantu nenašel.\n\n{services}\n\nKrok, který volá jednu z těchto akcí, ji nemůže provést.\n\n[Upravte skript]({edit}) a vyberte náhradní akce, nebo obnovte integraci, která je poskytovala.\n\nSpook Váš kámoš.",
             "title": "{script} volá akce, které už neexistují"
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) používá spouštěče, které jsem nenašel.\n\n{triggers}\n\nDokud typ spouštěče chybí, Home Assistant tento skript nemůže načíst.\n\n[Upravte skript]({edit}) a zvolte jiný spouštěč, nebo obnovte integraci, která ho poskytovala.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{script}]({edit}) (`{entity_id}`) používá spouštěče, které jsem nenašel.\n\n{triggers}\n\nDokud typ spouštěče chybí, Home Assistant tento skript nemůže načíst.\n\n[Upravte skript]({edit}) a zvolte jiný spouštěč, nebo obnovte integraci, která ho poskytovala.\n\nSpook Váš kámoš.",
             "title": "{script} používá spouštěče, které jsem nenašel"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) stále používá názvy entit, které jsem ve vašem domě nenašel.\n\n{entities}\n\nŠablona z těchto entit nemůže přečíst aktuální hodnotu.\n\nUpravte pomocníka šablony a použijte současná ID entit, nebo ta stará odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) stále používá názvy entit, které jsem ve vašem domě nenašel.\n\n{entities}\n\nŠablona z těchto entit nemůže přečíst aktuální hodnotu.\n\nUpravte pomocníka šablony a použijte současná ID entit, nebo ta stará odeberte.\n\nSpook Váš kámoš.",
             "title": "{helper} používá věci, které už neexistují"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) volá akce, které jsem v Home Assistantu nenašel.\n\n{services}\n\nŠablona tyto akce nemůže provést.\n\nUpravte pomocníka šablony a zvolte náhradní akce, nebo obnovte integraci, která je poskytovala.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) volá akce, které jsem v Home Assistantu nenašel.\n\n{services}\n\nŠablona tyto akce nemůže provést.\n\nUpravte pomocníka šablony a zvolte náhradní akce, nebo obnovte integraci, která je poskytovala.\n\nSpook Váš kámoš.",
             "title": "{helper} volá akce, které už neexistují"
         },
         "unknown_customized_entities": {
-            "description": "Vaše nastavení `customize:` jmenuje entity, které jsem nenašel.\n\n{entities}\n\nNázvy, ikony nebo jiná nastavení, která jste tu zvolili, už na nic neplatí.\n\nUpravte `customize:` ve své konfiguraci. Přesuňte nastavení na aktuální ID entit, nebo odstraňte položky, které už nepotřebujete.\n\nSpook 👻 Váš kámoš.",
+            "description": "Vaše nastavení `customize:` jmenuje entity, které jsem nenašel.\n\n{entities}\n\nNázvy, ikony nebo jiná nastavení, která jste tu zvolili, už na nic neplatí.\n\nUpravte `customize:` ve své konfiguraci. Přesuňte nastavení na aktuální ID entit, nebo odstraňte položky, které už nepotřebujete.\n\nSpook Váš kámoš.",
             "title": "Vaše přizpůsobení jmenují entity, které už neexistují"
         },
         "unknown_engines": {
             "title": "{pipeline} používá hlasové moduly, které už neexistují",
-            "description": "{pipeline} spoléhá na hlasové moduly, které jsem nenašel.\n\n{engines}\n\nHlasový požadavek se zastaví, jakmile dojde ke kroku, který některý z těchto modulů potřebuje.\n\nOtevřete tohoto asistenta v [Hlasových asistentech](/config/voice-assistants/assistants) a pro každý chybějící modul vyberte náhradu.\n\nSpook 👻 Váš kámoš."
+            "description": "{pipeline} spoléhá na hlasové moduly, které jsem nenašel.\n\n{engines}\n\nHlasový požadavek se zastaví, jakmile dojde ke kroku, který některý z těchto modulů potřebuje.\n\nOtevřete tohoto asistenta v [Hlasových asistentech](/config/voice-assistants/assistants) a pro každý chybějící modul vyberte náhradu.\n\nSpook Váš kámoš."
         },
         "unknown_helper_source_references": {
             "title": "{helper} používá zdroje, které jsem nenašel",
@@ -2121,7 +2121,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} používá zdroje, které jsem nenašel",
-                        "description": "{helper} (`{domain}`, `{entity_id}`) používá zdroje, které jsem nenašel.\n\n{sources}\n\nPomocník z těchto zdrojů nemůže dostávat aktualizace. {usage}\n\nZkontrolujte nastavení zdrojů sami, nebo mi řekněte, ať tohoto pomocníka přeskočím. Pokud je každý chybějící zdroj označen jako smazaný, můžu odstranit celého pomocníka.\n\nSpook 👻 Váš kámoš.",
+                        "description": "{helper} (`{domain}`, `{entity_id}`) používá zdroje, které jsem nenašel.\n\n{sources}\n\nPomocník z těchto zdrojů nemůže dostávat aktualizace. {usage}\n\nZkontrolujte nastavení zdrojů sami, nebo mi řekněte, ať tohoto pomocníka přeskočím. Pokud je každý chybějící zdroj označen jako smazaný, můžu odstranit celého pomocníka.\n\nSpook Váš kámoš.",
                         "menu_options": {
                             "remove": "Odstranit tohoto pomocníka",
                             "manage": "Opravím si to sám",
@@ -2142,7 +2142,7 @@
                 "step": {
                     "init": {
                         "title": "Nepoužitá šablona: {blueprint}",
-                        "description": "Šablonu {blueprint} nepoužívá žádná entita typu {domain}.\n\nOdstraňte ji, nebo si ji nechte a Spook na ni přestane upozorňovat.\n\nSpook 👻 Váš kámoš.",
+                        "description": "Šablonu {blueprint} nepoužívá žádná entita typu {domain}.\n\nOdstraňte ji, nebo si ji nechte a Spook na ni přestane upozorňovat.\n\nSpook Váš kámoš.",
                         "menu_options": {
                             "remove": "Odstranit tuto nepoužitou šablonu",
                             "ignore": "Nechat ji, už mi to neříkej",
@@ -2162,7 +2162,7 @@
                 "step": {
                     "init": {
                         "title": "Nepoužitý štítek: {label}",
-                        "description": "Štítek {label} není přiřazen žádné entitě, zařízení ani oblasti a nic se o něm nezmiňuje.\n\nOdstraňte ho, nebo si ho nechte a Spook na něj přestane upozorňovat.\n\nSpook 👻 Váš kámoš.",
+                        "description": "Štítek {label} není přiřazen žádné entitě, zařízení ani oblasti a nic se o něm nezmiňuje.\n\nOdstraňte ho, nebo si ho nechte a Spook na něj přestane upozorňovat.\n\nSpook Váš kámoš.",
                         "menu_options": {
                             "remove": "Odstranit tento nepoužitý štítek",
                             "ignore": "Nechat ho, už mi to neříkej",
@@ -2194,7 +2194,7 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Vyžadován restart",
-                        "description": "Aby mohl Spook 👻 dokončit nastavení, je třeba restartovat Home Assistant.\n\nVyberte Odeslat pro okamžité restartování Home Assistanta.\n\nSpook 👻 Váš kámoš."
+                        "description": "Aby mohl Spook dokončit nastavení, je třeba restartovat Home Assistant.\n\nVyberte Odeslat pro okamžité restartování Home Assistanta.\n\nSpook Váš kámoš."
                     }
                 }
             }
@@ -2205,7 +2205,7 @@
                 "step": {
                     "init": {
                         "title": "{area} má chybějící senzor teploty",
-                        "description": "{area} používá senzor teploty, který jsem nenašel.\n\n{entities}\n\nAssist a karty oblastí z něj nemohou získat teplotu.\n\nVyberte náhradní senzor v nastavení oblasti, nebo mi řekněte, ať to přeskočím. Nastavení můžu vymazat, pokud je jeho senzor označen jako smazaný.\n\nSpook 👻 Váš kámoš.",
+                        "description": "{area} používá senzor teploty, který jsem nenašel.\n\n{entities}\n\nAssist a karty oblastí z něj nemohou získat teplotu.\n\nVyberte náhradní senzor v nastavení oblasti, nebo mi řekněte, ať to přeskočím. Nastavení můžu vymazat, pokud je jeho senzor označen jako smazaný.\n\nSpook Váš kámoš.",
                         "menu_options": {
                             "remove": "Vymazat nastavení",
                             "manage": "Opravím si to sám",
@@ -2226,7 +2226,7 @@
                 "step": {
                     "init": {
                         "title": "{area} má chybějící senzor vlhkosti",
-                        "description": "{area} používá senzor vlhkosti, který jsem nenašel.\n\n{entities}\n\nAssist ani karty oblastí z něj nedostanou hodnotu vlhkosti.\n\nVyberte náhradní senzor v nastavení oblasti, nebo mi řekněte, ať to přeskočím. Nastavení můžu vymazat, pokud je jeho senzor označený jako odstraněný.\n\nSpook 👻 Váš kámoš.",
+                        "description": "{area} používá senzor vlhkosti, který jsem nenašel.\n\n{entities}\n\nAssist ani karty oblastí z něj nedostanou hodnotu vlhkosti.\n\nVyberte náhradní senzor v nastavení oblasti, nebo mi řekněte, ať to přeskočím. Nastavení můžu vymazat, pokud je jeho senzor označený jako odstraněný.\n\nSpook Váš kámoš.",
                         "menu_options": {
                             "remove": "Vymazat nastavení",
                             "manage": "Opravím si to sám",
@@ -2247,7 +2247,7 @@
                 "step": {
                     "init": {
                         "title": "{area} má chybějící senzory teploty a vlhkosti",
-                        "description": "{area} používá senzory teploty a vlhkosti, které jsem nenašel.\n\n{entities}\n\nAssist ani karty oblastí z nich tyto hodnoty nedostanou.\n\nVyberte náhradní senzory v nastavení oblasti, nebo mi řekněte, ať to přeskočím. Nastavení můžu vymazat, pokud je jeho senzor označený jako odstraněný.\n\nSpook 👻 Váš kámoš.",
+                        "description": "{area} používá senzory teploty a vlhkosti, které jsem nenašel.\n\n{entities}\n\nAssist ani karty oblastí z nich tyto hodnoty nedostanou.\n\nVyberte náhradní senzory v nastavení oblasti, nebo mi řekněte, ať to přeskočím. Nastavení můžu vymazat, pokud je jeho senzor označený jako odstraněný.\n\nSpook Váš kámoš.",
                         "menu_options": {
                             "remove": "Vymazat nastavení odstraněných senzorů",
                             "manage": "Opravím si to sám",
@@ -2264,130 +2264,130 @@
         },
         "automation_unknown_attribute_references": {
             "title": "{automation} čte atributy, které jsem nenašel",
-            "description": "[{automation}]({edit}) (`{entity_id}`) čte atributy, které jsem nenašel.\n\n{attributes}\n\nKontrola jednoho z těchto atributů může přehlédnout změnu. Šablona, která ho čte, nedostane žádnou hodnotu.\n\n[Upravte automatizaci]({edit}) a použijte atribut, který entita poskytuje.\n\nSpook 👻 Váš kámoš."
+            "description": "[{automation}]({edit}) (`{entity_id}`) čte atributy, které jsem nenašel.\n\n{attributes}\n\nKontrola jednoho z těchto atributů může přehlédnout změnu. Šablona, která ho čte, nedostane žádnou hodnotu.\n\n[Upravte automatizaci]({edit}) a použijte atribut, který entita poskytuje.\n\nSpook Váš kámoš."
         },
         "automation_unknown_state_references": {
             "title": "{automation} kontroluje stavy, které jsem nikdy neviděl",
-            "description": "[{automation}]({edit}) (`{entity_id}`) kontroluje stavy, které jsem nikdy neviděl.\n\n{states}\n\nSpouštěč, který čeká na jeden z těchto stavů, se možná nikdy nespustí. Podmínka, která ho hledá, možná nikdy nebude splněna.\n\n[Upravte automatizaci]({edit}) a porovnejte pravopis se skutečným stavem entity. `On` a `on` nejsou totéž.\n\nSpook 👻 Váš kámoš."
+            "description": "[{automation}]({edit}) (`{entity_id}`) kontroluje stavy, které jsem nikdy neviděl.\n\n{states}\n\nSpouštěč, který čeká na jeden z těchto stavů, se možná nikdy nespustí. Podmínka, která ho hledá, možná nikdy nebude splněna.\n\n[Upravte automatizaci]({edit}) a porovnejte pravopis se skutečným stavem entity. `On` a `on` nejsou totéž.\n\nSpook Váš kámoš."
         },
         "automation_unknown_trigger_id_references": {
             "title": "{automation} kontroluje ID spouštěčů, která nikdy nepošle",
-            "description": "[{automation}]({edit}) (`{entity_id}`) kontroluje ID, která jsem nenašel u žádného z jejích spouštěčů.\n\n{trigger_ids}\n\nŽádný z jejích spouštěčů tato ID nemá, takže podmínka, která na jedno z nich čeká, se s ním nemůže shodovat.\n\n[Upravte automatizaci]({edit}) a použijte ID existujícího spouštěče, nebo zamýšlenému spouštěči dejte odpovídající ID.\n\nSpook 👻 Váš kámoš."
+            "description": "[{automation}]({edit}) (`{entity_id}`) kontroluje ID, která jsem nenašel u žádného z jejích spouštěčů.\n\n{trigger_ids}\n\nŽádný z jejích spouštěčů tato ID nemá, takže podmínka, která na jedno z nich čeká, se s ním nemůže shodovat.\n\n[Upravte automatizaci]({edit}) a použijte ID existujícího spouštěče, nebo zamýšlenému spouštěči dejte odpovídající ID.\n\nSpook Váš kámoš."
         },
         "lovelace_unknown_attribute_references": {
             "title": "{dashboard} čte atributy, které jsem nenašel",
-            "description": "[{dashboard}]({edit}) čte atributy, které jsem nenašel.\n\n{attributes}\n\nKarty z těchto atributů nedostanou žádnou hodnotu. Kontroly viditelnosti, které tyto hodnoty potřebují, se s nimi nemohou shodovat.\n\n[Upravte ovládací panel]({edit}) a použijte atribut, který entita poskytuje.\n\nSpook 👻 Váš kámoš."
+            "description": "[{dashboard}]({edit}) čte atributy, které jsem nenašel.\n\n{attributes}\n\nKarty z těchto atributů nedostanou žádnou hodnotu. Kontroly viditelnosti, které tyto hodnoty potřebují, se s nimi nemohou shodovat.\n\n[Upravte ovládací panel]({edit}) a použijte atribut, který entita poskytuje.\n\nSpook Váš kámoš."
         },
         "lovelace_unknown_state_references": {
             "title": "{dashboard} kontroluje stavy, které jsem nikdy neviděl",
-            "description": "[{dashboard}]({edit}) kontroluje stavy, které jsem nikdy neviděl.\n\n{states}\n\nPodmínka viditelnosti, která hledá jeden z těchto stavů, se možná nikdy neshoduje. Obrázek vybraný pro takový stav se možná nikdy neobjeví.\n\n[Upravte ovládací panel]({edit}) a porovnejte pravopis se skutečným stavem entity. `On` a `on` nejsou totéž.\n\nSpook 👻 Váš kámoš."
+            "description": "[{dashboard}]({edit}) kontroluje stavy, které jsem nikdy neviděl.\n\n{states}\n\nPodmínka viditelnosti, která hledá jeden z těchto stavů, se možná nikdy neshoduje. Obrázek vybraný pro takový stav se možná nikdy neobjeví.\n\n[Upravte ovládací panel]({edit}) a porovnejte pravopis se skutečným stavem entity. `On` a `on` nejsou totéž.\n\nSpook Váš kámoš."
         },
         "lovelace_unknown_view_references": {
             "title": "{dashboard} odkazuje na zobrazení, která už neexistují",
-            "description": "[{dashboard}]({edit}) odkazuje na zobrazení ovládacích panelů, která jsem nenašel.\n\n{paths}\n\nTyto odkazy místo toho otevřou první zobrazení cílového ovládacího panelu.\n\n[Upravte ovládací panel]({edit}) a nasměrujte každý odkaz na zobrazení, které má otevřít.\n\nSpook 👻 Váš kámoš."
+            "description": "[{dashboard}]({edit}) odkazuje na zobrazení ovládacích panelů, která jsem nenašel.\n\n{paths}\n\nTyto odkazy místo toho otevřou první zobrazení cílového ovládacího panelu.\n\n[Upravte ovládací panel]({edit}) a nasměrujte každý odkaz na zobrazení, které má otevřít.\n\nSpook Váš kámoš."
         },
         "script_unknown_attribute_references": {
             "title": "{script} čte atributy, které jsem nenašel",
-            "description": "[{script}]({edit}) (`{entity_id}`) čte atributy, které jsem nenašel.\n\n{attributes}\n\nKontrola jednoho z těchto atributů může přehlédnout změnu. Šablona, která ho čte, nedostane žádnou hodnotu.\n\n[Upravte skript]({edit}) a použijte atribut, který entita poskytuje.\n\nSpook 👻 Váš kámoš."
+            "description": "[{script}]({edit}) (`{entity_id}`) čte atributy, které jsem nenašel.\n\n{attributes}\n\nKontrola jednoho z těchto atributů může přehlédnout změnu. Šablona, která ho čte, nedostane žádnou hodnotu.\n\n[Upravte skript]({edit}) a použijte atribut, který entita poskytuje.\n\nSpook Váš kámoš."
         },
         "script_unknown_state_references": {
             "title": "{script} kontroluje stavy, které jsem nikdy neviděl",
-            "description": "[{script}]({edit}) (`{entity_id}`) kontroluje stavy, které jsem nikdy neviděl.\n\n{states}\n\nSpouštěč, který čeká na jeden z těchto stavů, se možná nikdy nespustí. Podmínka, která ho hledá, možná nikdy nebude splněna.\n\n[Upravte skript]({edit}) a porovnejte pravopis se skutečným stavem entity. `On` a `on` nejsou totéž.\n\nSpook 👻 Váš kámoš."
+            "description": "[{script}]({edit}) (`{entity_id}`) kontroluje stavy, které jsem nikdy neviděl.\n\n{states}\n\nSpouštěč, který čeká na jeden z těchto stavů, se možná nikdy nespustí. Podmínka, která ho hledá, možná nikdy nebude splněna.\n\n[Upravte skript]({edit}) a porovnejte pravopis se skutečným stavem entity. `On` a `on` nejsou totéž.\n\nSpook Váš kámoš."
         },
         "template_unknown_attribute_references": {
             "title": "{helper} čte atributy, které jsem nenašel",
-            "description": "[{helper}]({edit}) (`{entity_id}`) čte atributy, které jsem nenašel.\n\n{attributes}\n\nKdyž šablona čte jeden z těchto atributů, nedostane žádnou hodnotu.\n\n[Upravte pomocníka šablony]({edit}) a použijte atributy, které entity poskytují.\n\nSpook 👻 Váš kámoš."
+            "description": "[{helper}]({edit}) (`{entity_id}`) čte atributy, které jsem nenašel.\n\n{attributes}\n\nKdyž šablona čte jeden z těchto atributů, nedostane žádnou hodnotu.\n\n[Upravte pomocníka šablony]({edit}) a použijte atributy, které entity poskytují.\n\nSpook Váš kámoš."
         },
         "automation_never_true_templates": {
             "title": "{automation} má šablony, které nikdy nemohou být splněny",
-            "description": "[{automation}]({edit}) (`{entity_id}`) má šablony, které nikdy nemohou být splněny, ať se ve vašem domě stane cokoli.\n\n{templates}\n\nTak, jak jsou napsané, nikdy nevyjdou jako `true`. Podmínka s takovou šablonou není nikdy splněna, spouštěč se nikdy nespustí a čekání skončí jen vypršením časového limitu. V `not_to` nebo `not_from` nic nepřeskočí.\n\nObvykle jde o uvozovky kolem šablony, chybějící složené závorky, nebo `on` tam, kde podmínka potřebuje `true`. Další informace uvádějí všechny příčiny.\n\n[Upravte automatizaci]({edit}) a zařiďte, aby každá šablona dala `true`, když má být splněna. Stavový spouštěč ani stavová podmínka nikdy nevykreslí šablonu ve svém `to`, `from`, `not_to`, `not_from` ani `state`: použijte tam raději spouštěč nebo podmínku šablony.\n\nSpook 👻 Váš kámoš."
+            "description": "[{automation}]({edit}) (`{entity_id}`) má šablony, které nikdy nemohou být splněny, ať se ve vašem domě stane cokoli.\n\n{templates}\n\nTak, jak jsou napsané, nikdy nevyjdou jako `true`. Podmínka s takovou šablonou není nikdy splněna, spouštěč se nikdy nespustí a čekání skončí jen vypršením časového limitu. V `not_to` nebo `not_from` nic nepřeskočí.\n\nObvykle jde o uvozovky kolem šablony, chybějící složené závorky, nebo `on` tam, kde podmínka potřebuje `true`. Další informace uvádějí všechny příčiny.\n\n[Upravte automatizaci]({edit}) a zařiďte, aby každá šablona dala `true`, když má být splněna. Stavový spouštěč ani stavová podmínka nikdy nevykreslí šablonu ve svém `to`, `from`, `not_to`, `not_from` ani `state`: použijte tam raději spouštěč nebo podmínku šablony.\n\nSpook Váš kámoš."
         },
         "script_never_true_templates": {
             "title": "{script} má šablony, které nikdy nemohou být splněny",
-            "description": "[{script}]({edit}) (`{entity_id}`) má šablony, které nikdy nemohou být splněny, ať se ve vašem domě stane cokoli.\n\n{templates}\n\nTak, jak jsou napsané, nikdy nevyjdou jako `true`. Podmínka s takovou šablonou není nikdy splněna a čekání skončí jen vypršením časového limitu. V `not_to` nebo `not_from` čekání skončí při jakékoli změně.\n\nObvykle jde o uvozovky kolem šablony, chybějící složené závorky, nebo `on` tam, kde podmínka potřebuje `true`. Další informace uvádějí všechny příčiny.\n\n[Upravte skript]({edit}) a zařiďte, aby každá šablona dala `true`, když má být splněna. Stavový spouštěč ani stavová podmínka nikdy nevykreslí šablonu ve svém `to`, `from`, `not_to`, `not_from` ani `state`: použijte tam raději spouštěč nebo podmínku šablony.\n\nSpook 👻 Váš kámoš."
+            "description": "[{script}]({edit}) (`{entity_id}`) má šablony, které nikdy nemohou být splněny, ať se ve vašem domě stane cokoli.\n\n{templates}\n\nTak, jak jsou napsané, nikdy nevyjdou jako `true`. Podmínka s takovou šablonou není nikdy splněna a čekání skončí jen vypršením časového limitu. V `not_to` nebo `not_from` čekání skončí při jakékoli změně.\n\nObvykle jde o uvozovky kolem šablony, chybějící složené závorky, nebo `on` tam, kde podmínka potřebuje `true`. Další informace uvádějí všechny příčiny.\n\n[Upravte skript]({edit}) a zařiďte, aby každá šablona dala `true`, když má být splněna. Stavový spouštěč ani stavová podmínka nikdy nevykreslí šablonu ve svém `to`, `from`, `not_to`, `not_from` ani `state`: použijte tam raději spouštěč nebo podmínku šablony.\n\nSpook Váš kámoš."
         },
         "automation_unknown_config_entry_references": {
             "title": "{automation} má akce, u kterých musíte znovu vybrat integraci",
-            "description": "[{automation}]({edit}) (`{entity_id}`) má akce, které nemohou použít integrace pro ně vybrané.\n\n{config_entries}\n\nNašel jsem volbu, která už neexistuje nebo patří jiné integraci. Krok, který ji používá, nemůže proběhnout.\n\n[Upravte automatizaci]({edit}) a v každé dotčené akci vyberte integraci znovu.\n\nSpook 👻 Váš kámoš."
+            "description": "[{automation}]({edit}) (`{entity_id}`) má akce, které nemohou použít integrace pro ně vybrané.\n\n{config_entries}\n\nNašel jsem volbu, která už neexistuje nebo patří jiné integraci. Krok, který ji používá, nemůže proběhnout.\n\n[Upravte automatizaci]({edit}) a v každé dotčené akci vyberte integraci znovu.\n\nSpook Váš kámoš."
         },
         "script_unknown_config_entry_references": {
             "title": "{script} má akce, u kterých musíte znovu vybrat integraci",
-            "description": "[{script}]({edit}) (`{entity_id}`) má akce, které nemohou použít integrace pro ně vybrané.\n\n{config_entries}\n\nNašel jsem volbu, která už neexistuje nebo patří jiné integraci. Krok, který ji používá, nemůže proběhnout.\n\n[Upravte skript]({edit}) a v každé dotčené akci vyberte integraci znovu.\n\nSpook 👻 Váš kámoš."
+            "description": "[{script}]({edit}) (`{entity_id}`) má akce, které nemohou použít integrace pro ně vybrané.\n\n{config_entries}\n\nNašel jsem volbu, která už neexistuje nebo patří jiné integraci. Krok, který ji používá, nemůže proběhnout.\n\n[Upravte skript]({edit}) a v každé dotčené akci vyberte integraci znovu.\n\nSpook Váš kámoš."
         },
         "automation_unknown_icons": {
             "title": "{automation} používá ikony, které jsem nenašel",
-            "description": "[{automation}]({edit}) (`{entity_id}`) používá ikony, které jsem nenašel.\n\n{icons}\n\nTyto ikony se zobrazí jako prázdná místa.\n\n[Upravte automatizaci]({edit}) a vyberte náhradu ve výběru ikon.\n\nSpook 👻 Váš kámoš."
+            "description": "[{automation}]({edit}) (`{entity_id}`) používá ikony, které jsem nenašel.\n\n{icons}\n\nTyto ikony se zobrazí jako prázdná místa.\n\n[Upravte automatizaci]({edit}) a vyberte náhradu ve výběru ikon.\n\nSpook Váš kámoš."
         },
         "script_unknown_icons": {
             "title": "{script} používá ikony, které jsem nenašel",
-            "description": "[{script}]({edit}) (`{entity_id}`) používá ikony, které jsem nenašel.\n\n{icons}\n\nTyto ikony se zobrazí jako prázdná místa.\n\n[Upravte skript]({edit}) a vyberte náhradu ve výběru ikon.\n\nSpook 👻 Váš kámoš."
+            "description": "[{script}]({edit}) (`{entity_id}`) používá ikony, které jsem nenašel.\n\n{icons}\n\nTyto ikony se zobrazí jako prázdná místa.\n\n[Upravte skript]({edit}) a vyberte náhradu ve výběru ikon.\n\nSpook Váš kámoš."
         },
         "lovelace_unknown_icons": {
             "title": "{dashboard} používá ikony, které jsem nenašel",
-            "description": "[{dashboard}]({edit}) používá ikony, které jsem nenašel.\n\n{icons}\n\nTyto ikony se zobrazí jako prázdná místa. Kontroloval jsem Material Design Icons dodávané s Home Assistantem (verze {version}).\n\n[Upravte ovládací panel]({edit}) a vyberte náhradní ikony. Ikonu v postranním panelu změníte v nastavení ovládacího panelu.\n\nSpook 👻 Váš kámoš."
+            "description": "[{dashboard}]({edit}) používá ikony, které jsem nenašel.\n\n{icons}\n\nTyto ikony se zobrazí jako prázdná místa. Kontroloval jsem Material Design Icons dodávané s Home Assistantem (verze {version}).\n\n[Upravte ovládací panel]({edit}) a vyberte náhradní ikony. Ikonu v postranním panelu změníte v nastavení ovládacího panelu.\n\nSpook Váš kámoš."
         },
         "automation_unknown_user_references": {
             "title": "{automation} uvádí uživatelské účty, které už neexistují",
-            "description": "[{automation}]({edit}) (`{entity_id}`) stále uvádí uživatelské účty, které už neexistují.\n\n{users}\n\nKontrola jednoho z těchto uživatelů se už s nikým nemůže shodovat.\n\n[Upravte automatizaci]({edit}) a zvolte současné uživatele, nebo kontrolu odeberte.\n\nSpook 👻 Váš kámoš."
+            "description": "[{automation}]({edit}) (`{entity_id}`) stále uvádí uživatelské účty, které už neexistují.\n\n{users}\n\nKontrola jednoho z těchto uživatelů se už s nikým nemůže shodovat.\n\n[Upravte automatizaci]({edit}) a zvolte současné uživatele, nebo kontrolu odeberte.\n\nSpook Váš kámoš."
         },
         "script_unknown_user_references": {
             "title": "{script} uvádí uživatelské účty, které už neexistují",
-            "description": "[{script}]({edit}) (`{entity_id}`) stále uvádí uživatelské účty, které už neexistují.\n\n{users}\n\nKontrola jednoho z těchto uživatelů se už s nikým nemůže shodovat.\n\n[Upravte skript]({edit}) a zvolte současné uživatele, nebo kontrolu odeberte.\n\nSpook 👻 Váš kámoš."
+            "description": "[{script}]({edit}) (`{entity_id}`) stále uvádí uživatelské účty, které už neexistují.\n\n{users}\n\nKontrola jednoho z těchto uživatelů se už s nikým nemůže shodovat.\n\n[Upravte skript]({edit}) a zvolte současné uživatele, nebo kontrolu odeberte.\n\nSpook Váš kámoš."
         },
         "lovelace_unknown_user_references": {
             "title": "{dashboard} uvádí uživatelské účty, které už neexistují",
-            "description": "[{dashboard}]({edit}) stále uvádí uživatelské účty, které už neexistují.\n\n{users}\n\nVše, co je viditelné jen pro tyto uživatele, je skryté před všemi. Výjimka z potvrzení pro ně už neplatí.\n\n[Upravte ovládací panel]({edit}) a aktualizujte uživatele v dotčených nastaveních, nebo odeberte nastavení, která už nepotřebujete.\n\nSpook 👻 Váš kámoš."
+            "description": "[{dashboard}]({edit}) stále uvádí uživatelské účty, které už neexistují.\n\n{users}\n\nVše, co je viditelné jen pro tyto uživatele, je skryté před všemi. Výjimka z potvrzení pro ně už neplatí.\n\n[Upravte ovládací panel]({edit}) a aktualizujte uživatele v dotčených nastaveních, nebo odeberte nastavení, která už nepotřebujete.\n\nSpook Váš kámoš."
         },
         "lovelace_unknown_theme_references": {
             "title": "{dashboard} používá motivy, které už neexistují",
-            "description": "[{dashboard}]({edit}) žádá o motivy, které jsem nenašel.\n\n{themes}\n\nKarty, sekce a zobrazení, které tyto motivy používají, dostanou výchozí vzhled.\n\n[Upravte ovládací panel]({edit}) a vyberte jiný motiv, nebo chybějící motiv přidejte zpět.\n\nSpook 👻 Váš kámoš."
+            "description": "[{dashboard}]({edit}) žádá o motivy, které jsem nenašel.\n\n{themes}\n\nKarty, sekce a zobrazení, které tyto motivy používají, dostanou výchozí vzhled.\n\n[Upravte ovládací panel]({edit}) a vyberte jiný motiv, nebo chybějící motiv přidejte zpět.\n\nSpook Váš kámoš."
         },
         "template_unknown_attribute_references_yaml": {
             "title": "{name} čte atributy, které jsem nenašel",
-            "description": "{name} (`{entity_id}`) čte atributy, které jsem nenašel.\n\n{attributes}\n\nKdyž šablona čte jeden z těchto atributů, nedostane žádnou hodnotu.\n\nV sekci `template:` své konfigurace YAML použijte atributy, které entity poskytují. Pak znovu načtěte své entity šablon.\n\nSpook 👻 Váš kámoš."
+            "description": "{name} (`{entity_id}`) čte atributy, které jsem nenašel.\n\n{attributes}\n\nKdyž šablona čte jeden z těchto atributů, nedostane žádnou hodnotu.\n\nV sekci `template:` své konfigurace YAML použijte atributy, které entity poskytují. Pak znovu načtěte své entity šablon.\n\nSpook Váš kámoš."
         },
         "template_unknown_entity_references_yaml": {
             "title": "{name} používá věci, které už neexistují",
-            "description": "{name} (`{entity_id}`) stále používá názvy entit, které jsem ve vašem domě nenašel.\n\n{entities}\n\nŠablona z těchto entit nemůže přečíst aktuální hodnotu.\n\nV sekci `template:` své konfigurace YAML použijte současná ID entit, nebo ta stará odeberte. Pak znovu načtěte své entity šablon.\n\nSpook 👻 Váš kámoš."
+            "description": "{name} (`{entity_id}`) stále používá názvy entit, které jsem ve vašem domě nenašel.\n\n{entities}\n\nŠablona z těchto entit nemůže přečíst aktuální hodnotu.\n\nV sekci `template:` své konfigurace YAML použijte současná ID entit, nebo ta stará odeberte. Pak znovu načtěte své entity šablon.\n\nSpook Váš kámoš."
         },
         "template_unknown_service_references_yaml": {
             "title": "{name} volá akce, které už neexistují",
-            "description": "{name} (`{entity_id}`) volá akce, které jsem v Home Assistantu nenašel.\n\n{services}\n\nŠablona tyto akce nemůže provést.\n\nV sekci `template:` své konfigurace YAML zvolte náhradní akce, nebo obnovte integraci, která je poskytovala. Pak znovu načtěte své entity šablon.\n\nSpook 👻 Váš kámoš."
+            "description": "{name} (`{entity_id}`) volá akce, které jsem v Home Assistantu nenašel.\n\n{services}\n\nŠablona tyto akce nemůže provést.\n\nV sekci `template:` své konfigurace YAML zvolte náhradní akce, nebo obnovte integraci, která je poskytovala. Pak znovu načtěte své entity šablon.\n\nSpook Váš kámoš."
         },
         "unknown_icons": {
             "title": "Vaše nastavení používá ikony, které se nezobrazí",
-            "description": "Vaše nastavení používá ikony, které jsem nenašel v Material Design Icons dodávaných s Home Assistantem (verze {version}).\n\n{icons}\n\nMísto každé ikony se objeví prázdné místo.\n\nVyberte náhradu tam, kde byla ikona nastavena. U entity, pomocníka, zóny, oblasti, patra nebo štítku otevřete jejich nastavení. U kategorie otevřete seznam, kde ji používáte. U přizpůsobení v YAML upravte `customize:`.\n\nSpook 👻 Váš kámoš."
+            "description": "Vaše nastavení používá ikony, které jsem nenašel v Material Design Icons dodávaných s Home Assistantem (verze {version}).\n\n{icons}\n\nMísto každé ikony se objeví prázdné místo.\n\nVyberte náhradu tam, kde byla ikona nastavena. U entity, pomocníka, zóny, oblasti, patra nebo štítku otevřete jejich nastavení. U kategorie otevřete seznam, kde ji používáte. U přizpůsobení v YAML upravte `customize:`.\n\nSpook Váš kámoš."
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) používá funkce šablon na místě, kde je šablony použít nemohou.\n\n{limited_functions}\n\nNěkolik šablon se vyhodnocuje tam, kde se v domě nedá nic vyhledat: `trigger_variables`, části spouštěče jako `at` časového spouštěče, šablonované `enabled` a spouštěče v `wait_for_trigger`. Tam tyto funkce pokaždé selžou. V `trigger_variables` se automatizace nikdy nespustí. Ve spouštěči se ten spouštěč nikdy nespustí.\n\n[Upravte automatizaci]({edit}). Pro `trigger_variables` a spouštěče použijte pevnou hodnotu, nebo spouštějte raději na to, co se mění. Pro `enabled` podmínky dejte vedle ní podmínku šablony. Pro `wait_for_trigger` hodnotu spočítejte v kroku `variables` před ním.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) používá funkce šablon na místě, kde je šablony použít nemohou.\n\n{limited_functions}\n\nNěkolik šablon se vyhodnocuje tam, kde se v domě nedá nic vyhledat: `trigger_variables`, části spouštěče jako `at` časového spouštěče, šablonované `enabled` a spouštěče v `wait_for_trigger`. Tam tyto funkce pokaždé selžou. V `trigger_variables` se automatizace nikdy nespustí. Ve spouštěči se ten spouštěč nikdy nespustí.\n\n[Upravte automatizaci]({edit}). Pro `trigger_variables` a spouštěče použijte pevnou hodnotu, nebo spouštějte raději na to, co se mění. Pro `enabled` podmínky dejte vedle ní podmínku šablony. Pro `wait_for_trigger` hodnotu spočítejte v kroku `variables` před ním.\n\nSpook Váš kámoš.",
             "title": "{automation} používá funkce šablon tam, kde nemohou fungovat"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) má spouštěče událostí, které čekají na zařízení, jež Home Assistant rozdělil na jedno zařízení pro každou integraci.\n\n{split_device_event_triggers}\n\nOd Home Assistantu 2026.8 má každá část vlastní ID a události přicházejí s novým ID. Tyto spouštěče se nikdy nespustí.\n\n[Upravte automatizaci]({edit}) a v datech události každého spouštěče nahraďte staré `device_id` novým, uvedeným výše. Totéž udělejte pro každé `wait_for_trigger` v akcích.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) má spouštěče událostí, které čekají na zařízení, jež Home Assistant rozdělil na jedno zařízení pro každou integraci.\n\n{split_device_event_triggers}\n\nOd Home Assistantu 2026.8 má každá část vlastní ID a události přicházejí s novým ID. Tyto spouštěče se nikdy nespustí.\n\n[Upravte automatizaci]({edit}) a v datech události každého spouštěče nahraďte staré `device_id` novým, uvedeným výše. Totéž udělejte pro každé `wait_for_trigger` v akcích.\n\nSpook Váš kámoš.",
             "title": "{automation} čeká na události ze zařízení, která byla rozdělena"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) používá zařízení, která Home Assistant rozdělil na jedno zařízení pro každou integraci.\n\n{split_devices}\n\nOd Home Assistantu 2026.8 je zařízení, které patřilo více integracím, jedním zařízením pro každou integraci, každé s vlastním ID. Staré ID zatím stále dosáhne na nová zařízení, takže to bude fungovat až do Home Assistantu 2027.8.\n\n[Upravte automatizaci]({edit}) a vyberte zařízení znovu: editor nabídne to, které zaujalo jeho místo.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) používá zařízení, která Home Assistant rozdělil na jedno zařízení pro každou integraci.\n\n{split_devices}\n\nOd Home Assistantu 2026.8 je zařízení, které patřilo více integracím, jedním zařízením pro každou integraci, každé s vlastním ID. Staré ID zatím stále dosáhne na nová zařízení, takže to bude fungovat až do Home Assistantu 2027.8.\n\n[Upravte automatizaci]({edit}) a vyberte zařízení znovu: editor nabídne to, které zaujalo jeho místo.\n\nSpook Váš kámoš.",
             "title": "{automation} používá zařízení, která byla rozdělena"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) má šablony, které porovnávají stav s číslem, nebo s `true` či `false`.\n\n{states_compared}\n\nStav je vždy text, i když vypadá jako číslo. Kontrola proto vždy dopadne stejně a spouštěč, podmínka nebo krok, ve kterém je, nikdy neudělá to, co se z něj čte.\n\n[Upravte automatizaci]({edit}) a porovnávejte s textem, například `is_state('switch.kitchen', 'on')`, nebo stav nejdřív převeďte na číslo: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) má šablony, které porovnávají stav s číslem, nebo s `true` či `false`.\n\n{states_compared}\n\nStav je vždy text, i když vypadá jako číslo. Kontrola proto vždy dopadne stejně a spouštěč, podmínka nebo krok, ve kterém je, nikdy neudělá to, co se z něj čte.\n\n[Upravte automatizaci]({edit}) a porovnávejte s textem, například `is_state('switch.kitchen', 'on')`, nebo stav nejdřív převeďte na číslo: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Váš kámoš.",
             "title": "{automation} porovnává stavy s čísly"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) má šablony, které počítají se stavem tak, jak je.\n\n{states_as_numbers}\n\nStav je vždy text, i když vypadá jako číslo. Šablona se na něm zastaví, takže spouštěč, podmínka nebo krok, ve kterém je, pokaždé selže.\n\n[Upravte automatizaci]({edit}) a stav nejdřív převeďte na číslo, s výchozí hodnotou pro případ, že číslem není: `states('sensor.temperature') | float(0) > 20`, nebo `| int(0)` pro celá čísla.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) má šablony, které počítají se stavem tak, jak je.\n\n{states_as_numbers}\n\nStav je vždy text, i když vypadá jako číslo. Šablona se na něm zastaví, takže spouštěč, podmínka nebo krok, ve kterém je, pokaždé selže.\n\n[Upravte automatizaci]({edit}) a stav nejdřív převeďte na číslo, s výchozí hodnotou pro případ, že číslem není: `states('sensor.temperature') | float(0) > 20`, nebo `| int(0)` pro celá čísla.\n\nSpook Váš kámoš.",
             "title": "{automation} používá stavy jako čísla"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) má šablony, které volají funkce, jež Home Assistant nemá.\n\n{functions}\n\nŠablona se zastaví, jakmile k jedné z nich dojde, takže spouštěč, podmínka nebo krok, ve kterém je, pokaždé selže.\n\nObvykle jde o překlep, například `state()` tam, kde mělo být `states()`, nebo o funkci integrace, která už není nainstalovaná.\n\n[Upravte automatizaci]({edit}) a použijte funkci, kterou Home Assistant má, nebo znovu nainstalujte integraci, která ji přidává.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) má šablony, které volají funkce, jež Home Assistant nemá.\n\n{functions}\n\nŠablona se zastaví, jakmile k jedné z nich dojde, takže spouštěč, podmínka nebo krok, ve kterém je, pokaždé selže.\n\nObvykle jde o překlep, například `state()` tam, kde mělo být `states()`, nebo o funkci integrace, která už není nainstalovaná.\n\n[Upravte automatizaci]({edit}) a použijte funkci, kterou Home Assistant má, nebo znovu nainstalujte integraci, která ji přidává.\n\nSpook Váš kámoš.",
             "title": "{automation} volá funkce šablon, které Home Assistant nemá"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) má šablony, které čtou názvy, jimž nic nedává hodnotu.\n\n{variables}\n\nTakový název vyjde prázdný, takže porovnání s ním dopadne pokaždé stejně. Čtěte o úroveň hlouběji, například `sensor.temperature`, a šablona se zastaví.\n\nObvykle jde o text bez uvozovek, například `off` tam, kde mělo být `'off'`, nebo o proměnnou, kterou automatizace nikdy nenastaví.\n\n[Upravte automatizaci]({edit}) a dejte text do uvozovek, nebo proměnné dejte hodnotu pod `variables`.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) má šablony, které čtou názvy, jimž nic nedává hodnotu.\n\n{variables}\n\nTakový název vyjde prázdný, takže porovnání s ním dopadne pokaždé stejně. Čtěte o úroveň hlouběji, například `sensor.temperature`, a šablona se zastaví.\n\nObvykle jde o text bez uvozovek, například `off` tam, kde mělo být `'off'`, nebo o proměnnou, kterou automatizace nikdy nenastaví.\n\n[Upravte automatizaci]({edit}) a dejte text do uvozovek, nebo proměnné dejte hodnotu pod `variables`.\n\nSpook Váš kámoš.",
             "title": "{automation} čte proměnné šablon, které nikdy nedostanou hodnotu"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) předává entity akcím, které fungují jen s jiným druhem entity.\n\n{targets}\n\nAkce jako `input_number.set_value` funguje jen s entitami `input_number`. Když dostane entitu `number`, nic neudělá a automatizace pokračuje, jako by to fungovalo.\n\n[Upravte automatizaci]({edit}) a použijte akci pro vlastní druh entity, například `number.set_value` pro entitu `number`, nebo vyberte entitu, pro kterou byla akce zamýšlena.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) předává entity akcím, které fungují jen s jiným druhem entity.\n\n{targets}\n\nAkce jako `input_number.set_value` funguje jen s entitami `input_number`. Když dostane entitu `number`, nic neudělá a automatizace pokračuje, jako by to fungovalo.\n\n[Upravte automatizaci]({edit}) a použijte akci pro vlastní druh entity, například `number.set_value` pro entitu `number`, nebo vyberte entitu, pro kterou byla akce zamýšlena.\n\nSpook Váš kámoš.",
             "title": "{automation} předává akcím nesprávný druh entity"
         },
         "energy_unknown_solar_forecasts": {
@@ -2396,7 +2396,7 @@
                 "step": {
                     "init": {
                         "title": "Váš ovládací panel energie používá solární předpovědi, které už neexistují",
-                        "description": "Vaše solární panely berou předpověď z integrací, které už neexistují.\n\n{config_entries}\n\nOvládací panel energie pro ně neukazuje žádnou předpověď. Nastavení energie uvádí jen předpovědi, které existují, takže tam není co odškrtnout.\n\nPřidali jste integraci znovu? Vyberte ji v [nastavení energie](/config/energy) u svých solárních panelů. Nebo ty staré odeberu za vás. Vaše solární panely i jejich historie zůstanou.\n\nSpook 👻 Váš kámoš.",
+                        "description": "Vaše solární panely berou předpověď z integrací, které už neexistují.\n\n{config_entries}\n\nOvládací panel energie pro ně neukazuje žádnou předpověď. Nastavení energie uvádí jen předpovědi, které existují, takže tam není co odškrtnout.\n\nPřidali jste integraci znovu? Vyberte ji v [nastavení energie](/config/energy) u svých solárních panelů. Nebo ty staré odeberu za vás. Vaše solární panely i jejich historie zůstanou.\n\nSpook Váš kámoš.",
                         "menu_options": {
                             "remove": "Odebrat je z nastavení energie",
                             "manage": "Udělám to sám",
@@ -2413,47 +2413,47 @@
         },
         "lovelace_public_www_files": {
             "title": "Soubory ve složce {folder} si může stáhnout kdokoli",
-            "description": "Složka `{folder}` obsahuje soubory, které nejsou kódem ovládacího panelu, a nenašel jsem na ně žádný odkaz. Počet souborů: {count}\n\n{files}\n\nHome Assistant poskytuje složku `www` na `/local/` bez přihlášení. Kdokoli, kdo se k vašemu Home Assistantu dostane a zná nebo uhodne název souboru, si ho může stáhnout. Obvykle sem ukládá soubory nějaká integrace pro ovládací panel, například snímky z kamery.\n\nZjistěte, která integrace sem zapisuje a zda může své soubory ukládat jinam. Používají se někde, kde jsem se nedíval, nebo nevadí, že jsou veřejné? Ignorujte tuto opravu a tuto složku nechám být. Další informace uvádějí, kde jsem se díval.\n\nSpook 👻 Váš kámoš."
+            "description": "Složka `{folder}` obsahuje soubory, které nejsou kódem ovládacího panelu, a nenašel jsem na ně žádný odkaz. Počet souborů: {count}\n\n{files}\n\nHome Assistant poskytuje složku `www` na `/local/` bez přihlášení. Kdokoli, kdo se k vašemu Home Assistantu dostane a zná nebo uhodne název souboru, si ho může stáhnout. Obvykle sem ukládá soubory nějaká integrace pro ovládací panel, například snímky z kamery.\n\nZjistěte, která integrace sem zapisuje a zda může své soubory ukládat jinam. Používají se někde, kde jsem se nedíval, nebo nevadí, že jsou veřejné? Ignorujte tuto opravu a tuto složku nechám být. Další informace uvádějí, kde jsem se díval.\n\nSpook Váš kámoš."
         },
         "lovelace_unknown_device_references": {
-            "description": "Ovládací panel [{dashboard}]({edit}) používá zařízení, která jsem ve vašem domě nenašel.\n\n{devices}\n\nAkce na nich nic neudělá a karta z nich nic neukáže.\n\n[Upravte ovládací panel]({edit}) a vyberte zařízení, které zaujalo jejich místo, nebo je odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "Ovládací panel [{dashboard}]({edit}) používá zařízení, která jsem ve vašem domě nenašel.\n\n{devices}\n\nAkce na nich nic neudělá a karta z nich nic neukáže.\n\n[Upravte ovládací panel]({edit}) a vyberte zařízení, které zaujalo jejich místo, nebo je odeberte.\n\nSpook Váš kámoš.",
             "title": "{dashboard} používá zařízení, která už neexistují"
         },
         "lovelace_unknown_floor_references": {
-            "description": "Ovládací panel [{dashboard}]({edit}) používá patra, která jsem ve vašem domě nenašel.\n\n{floors}\n\nAkce na nich nic neudělá a karta z nich nic neukáže.\n\n[Upravte ovládací panel]({edit}) a vyberte patra, která jste mysleli, nebo je odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "Ovládací panel [{dashboard}]({edit}) používá patra, která jsem ve vašem domě nenašel.\n\n{floors}\n\nAkce na nich nic neudělá a karta z nich nic neukáže.\n\n[Upravte ovládací panel]({edit}) a vyberte patra, která jste mysleli, nebo je odeberte.\n\nSpook Váš kámoš.",
             "title": "{dashboard} používá patra, která už neexistují"
         },
         "lovelace_unknown_label_references": {
-            "description": "Ovládací panel [{dashboard}]({edit}) používá štítky, které jsem ve vašem domě nenašel.\n\n{labels}\n\nAkce na nich nic neudělá a karta z nich nic neukáže.\n\n[Upravte ovládací panel]({edit}) a vyberte štítky, které jste mysleli, nebo je odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "Ovládací panel [{dashboard}]({edit}) používá štítky, které jsem ve vašem domě nenašel.\n\n{labels}\n\nAkce na nich nic neudělá a karta z nich nic neukáže.\n\n[Upravte ovládací panel]({edit}) a vyberte štítky, které jste mysleli, nebo je odeberte.\n\nSpook Váš kámoš.",
             "title": "{dashboard} používá štítky, které už neexistují"
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) používá funkce šablon na místě, kde je šablony použít nemohou.\n\n{limited_functions}\n\nŠablonované `enabled` podmínky a spouštěče v `wait_for_trigger` se vyhodnocují dřív, než se v domě dá cokoli vyhledat. Tam tyto funkce pokaždé selžou: krok podmínky selže, nebo se spouštěč nikdy nenastaví.\n\n[Upravte skript]({edit}). Pro `enabled` podmínky dejte raději vedle ní podmínku šablony. Pro `wait_for_trigger` hodnotu spočítejte v kroku `variables` před ním.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{script}]({edit}) (`{entity_id}`) používá funkce šablon na místě, kde je šablony použít nemohou.\n\n{limited_functions}\n\nŠablonované `enabled` podmínky a spouštěče v `wait_for_trigger` se vyhodnocují dřív, než se v domě dá cokoli vyhledat. Tam tyto funkce pokaždé selžou: krok podmínky selže, nebo se spouštěč nikdy nenastaví.\n\n[Upravte skript]({edit}). Pro `enabled` podmínky dejte raději vedle ní podmínku šablony. Pro `wait_for_trigger` hodnotu spočítejte v kroku `variables` před ním.\n\nSpook Váš kámoš.",
             "title": "{script} používá funkce šablon tam, kde nemohou fungovat"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) používá zařízení, která Home Assistant rozdělil na jedno zařízení pro každou integraci.\n\n{split_devices}\n\nOd Home Assistantu 2026.8 je zařízení, které patřilo více integracím, jedním zařízením pro každou integraci, každé s vlastním ID. Staré ID zatím stále dosáhne na nová zařízení, takže to bude fungovat až do Home Assistantu 2027.8.\n\n[Upravte skript]({edit}) a vyberte zařízení znovu: editor nabídne to, které zaujalo jeho místo.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{script}]({edit}) (`{entity_id}`) používá zařízení, která Home Assistant rozdělil na jedno zařízení pro každou integraci.\n\n{split_devices}\n\nOd Home Assistantu 2026.8 je zařízení, které patřilo více integracím, jedním zařízením pro každou integraci, každé s vlastním ID. Staré ID zatím stále dosáhne na nová zařízení, takže to bude fungovat až do Home Assistantu 2027.8.\n\n[Upravte skript]({edit}) a vyberte zařízení znovu: editor nabídne to, které zaujalo jeho místo.\n\nSpook Váš kámoš.",
             "title": "{script} používá zařízení, která byla rozdělena"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) má šablony, které porovnávají stav s číslem, nebo s `true` či `false`.\n\n{states_compared}\n\nStav je vždy text, i když vypadá jako číslo. Kontrola proto vždy dopadne stejně a krok, ve kterém je, nikdy neudělá to, co se z něj čte.\n\n[Upravte skript]({edit}) a porovnávejte s textem, například `is_state('switch.kitchen', 'on')`, nebo stav nejdřív převeďte na číslo: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{script}]({edit}) (`{entity_id}`) má šablony, které porovnávají stav s číslem, nebo s `true` či `false`.\n\n{states_compared}\n\nStav je vždy text, i když vypadá jako číslo. Kontrola proto vždy dopadne stejně a krok, ve kterém je, nikdy neudělá to, co se z něj čte.\n\n[Upravte skript]({edit}) a porovnávejte s textem, například `is_state('switch.kitchen', 'on')`, nebo stav nejdřív převeďte na číslo: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Váš kámoš.",
             "title": "{script} porovnává stavy s čísly"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) má šablony, které počítají se stavem tak, jak je.\n\n{states_as_numbers}\n\nStav je vždy text, i když vypadá jako číslo. Šablona se na něm zastaví, takže krok, ve kterém je, pokaždé selže.\n\n[Upravte skript]({edit}) a stav nejdřív převeďte na číslo, s výchozí hodnotou pro případ, že číslem není: `states('sensor.temperature') | float(0) > 20`, nebo `| int(0)` pro celá čísla.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{script}]({edit}) (`{entity_id}`) má šablony, které počítají se stavem tak, jak je.\n\n{states_as_numbers}\n\nStav je vždy text, i když vypadá jako číslo. Šablona se na něm zastaví, takže krok, ve kterém je, pokaždé selže.\n\n[Upravte skript]({edit}) a stav nejdřív převeďte na číslo, s výchozí hodnotou pro případ, že číslem není: `states('sensor.temperature') | float(0) > 20`, nebo `| int(0)` pro celá čísla.\n\nSpook Váš kámoš.",
             "title": "{script} používá stavy jako čísla"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) má šablony, které volají funkce, jež Home Assistant nemá.\n\n{functions}\n\nŠablona se zastaví, jakmile k jedné z nich dojde, takže krok, ve kterém je, pokaždé selže.\n\nObvykle jde o překlep, například `state()` tam, kde mělo být `states()`, nebo o funkci integrace, která už není nainstalovaná.\n\n[Upravte skript]({edit}) a použijte funkci, kterou Home Assistant má, nebo znovu nainstalujte integraci, která ji přidává.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{script}]({edit}) (`{entity_id}`) má šablony, které volají funkce, jež Home Assistant nemá.\n\n{functions}\n\nŠablona se zastaví, jakmile k jedné z nich dojde, takže krok, ve kterém je, pokaždé selže.\n\nObvykle jde o překlep, například `state()` tam, kde mělo být `states()`, nebo o funkci integrace, která už není nainstalovaná.\n\n[Upravte skript]({edit}) a použijte funkci, kterou Home Assistant má, nebo znovu nainstalujte integraci, která ji přidává.\n\nSpook Váš kámoš.",
             "title": "{script} volá funkce šablon, které Home Assistant nemá"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) předává entity akcím, které fungují jen s jiným druhem entity.\n\n{targets}\n\nAkce jako `input_number.set_value` funguje jen s entitami `input_number`. Když dostane entitu `number`, nic neudělá a skript pokračuje, jako by to fungovalo.\n\n[Upravte skript]({edit}) a použijte akci pro vlastní druh entity, například `number.set_value` pro entitu `number`, nebo vyberte entitu, pro kterou byla akce zamýšlena.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{script}]({edit}) (`{entity_id}`) předává entity akcím, které fungují jen s jiným druhem entity.\n\n{targets}\n\nAkce jako `input_number.set_value` funguje jen s entitami `input_number`. Když dostane entitu `number`, nic neudělá a skript pokračuje, jako by to fungovalo.\n\n[Upravte skript]({edit}) a použijte akci pro vlastní druh entity, například `number.set_value` pro entitu `number`, nebo vyberte entitu, pro kterou byla akce zamýšlena.\n\nSpook Váš kámoš.",
             "title": "{script} předává akcím nesprávný druh entity"
         },
         "spook_tools_not_selected": {
             "title": "{name} má asistenty bez nástrojů Spooka",
-            "description": "V {name} mají tito asistenti vybrané API **Home Assistant**, a ne API **Spook**.\n\n{assistants}\n\nMoje nástroje dřív přicházely spolu s API **Home Assistant**. Teď jsou samostatným API, **Spook**, a asistent je dostane, až když je vybrané.\n\n[Otevřete {name}]({edit}) a v nastavení každého z nich vyberte API **Spook**, vedle **Home Assistant**. Nezajímají vás tam moje nástroje? Ignorujte tuto opravu.\n\nSpook 👻 Váš kámoš."
+            "description": "V {name} mají tito asistenti vybrané API **Home Assistant**, a ne API **Spook**.\n\n{assistants}\n\nMoje nástroje dřív přicházely spolu s API **Home Assistant**. Teď jsou samostatným API, **Spook**, a asistent je dostane, až když je vybrané.\n\n[Otevřete {name}]({edit}) a v nastavení každého z nich vyberte API **Spook**, vedle **Home Assistant**. Nezajímají vás tam moje nástroje? Ignorujte tuto opravu.\n\nSpook Váš kámoš."
         },
         "spook_unusable_icon_files": {
             "title": "Soubor ikony {file} nemůžu použít",
@@ -2461,7 +2461,7 @@
                 "step": {
                     "init": {
                         "title": "Soubor ikony {file} nemůžu použít",
-                        "description": "Každý soubor SVG ve složce `{folder}` vaší konfigurace je ikona, u tohoto `{icon}`. Tak, jak je, ho použít nemůžu.\n\n`{folder}/{file}`: {reason}.\n\nDokud to nepůjde, `{icon}` se všude, kde se používá, zobrazí jako prázdné místo.\n\nMůžu ho vyčistit ve svém panelu: tvary a tahy převedu na vyplněné cesty, použiju transformace, odstraním barvy a přizpůsobím mřížce. Výsledek uvidíte dřív, než se cokoli uloží. Nebo soubor změňte sami. Nemá to být ikona? Přesuňte ho ze složky ven.\n\nSpook 👻 Váš kámoš.",
+                        "description": "Každý soubor SVG ve složce `{folder}` vaší konfigurace je ikona, u tohoto `{icon}`. Tak, jak je, ho použít nemůžu.\n\n`{folder}/{file}`: {reason}.\n\nDokud to nepůjde, `{icon}` se všude, kde se používá, zobrazí jako prázdné místo.\n\nMůžu ho vyčistit ve svém panelu: tvary a tahy převedu na vyplněné cesty, použiju transformace, odstraním barvy a přizpůsobím mřížce. Výsledek uvidíte dřív, než se cokoli uloží. Nebo soubor změňte sami. Nemá to být ikona? Přesuňte ho ze složky ven.\n\nSpook Váš kámoš.",
                         "menu_options": {
                             "clean_up": "Vyčistit ho v panelu Spooka",
                             "manage": "Soubor změním sám",
@@ -2478,64 +2478,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) má ve svých akcích šablony, které nikdy nemohou být splněny, ať se ve vašem domě stane cokoli.\n\n{templates}\n\nTak, jak jsou napsané, nikdy nevyjdou jako `true`. Podmínka s takovou šablonou zastaví akci přímo tam a čekání skončí jen vypršením časového limitu. V `not_to` nebo `not_from` čekání skončí při jakékoli změně.\n\nObvykle jde o uvozovky kolem šablony, chybějící složené závorky, nebo `on` tam, kde podmínka potřebuje `true`. Další informace uvádějí všechny příčiny.\n\n[Upravte pomocníka šablony]({edit}) a zařiďte, aby každá šablona dala `true`, když má být splněna. Stavový spouštěč ani stavová podmínka nikdy nevykreslí šablonu ve svém `to`, `from`, `not_to`, `not_from` ani `state`: použijte tam raději spouštěč nebo podmínku šablony.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) má ve svých akcích šablony, které nikdy nemohou být splněny, ať se ve vašem domě stane cokoli.\n\n{templates}\n\nTak, jak jsou napsané, nikdy nevyjdou jako `true`. Podmínka s takovou šablonou zastaví akci přímo tam a čekání skončí jen vypršením časového limitu. V `not_to` nebo `not_from` čekání skončí při jakékoli změně.\n\nObvykle jde o uvozovky kolem šablony, chybějící složené závorky, nebo `on` tam, kde podmínka potřebuje `true`. Další informace uvádějí všechny příčiny.\n\n[Upravte pomocníka šablony]({edit}) a zařiďte, aby každá šablona dala `true`, když má být splněna. Stavový spouštěč ani stavová podmínka nikdy nevykreslí šablonu ve svém `to`, `from`, `not_to`, `not_from` ani `state`: použijte tam raději spouštěč nebo podmínku šablony.\n\nSpook Váš kámoš.",
             "title": "{helper} má šablony, které nikdy nemohou být splněny"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) má ve svých spouštěčích, podmínkách nebo akcích šablony, které nikdy nemohou být splněny, ať se ve vašem domě stane cokoli.\n\n{templates}\n\nTak, jak jsou napsané, nikdy nevyjdou jako `true`. Spouštěč s takovou šablonou se nikdy nespustí, takže se entita nikdy neaktualizuje. Podmínka není nikdy splněna a čekání skončí jen vypršením časového limitu. V `not_to` nebo `not_from` se spustí při každé změně.\n\nObvykle jde o uvozovky kolem šablony, chybějící složené závorky, nebo `on` tam, kde podmínka potřebuje `true`. Další informace uvádějí všechny příčiny.\n\nTato entita šablony je ve vaší konfiguraci YAML. V její sekci `template:` zařiďte, aby každá šablona dala `true`, když má být splněna, a pak znovu načtěte své entity šablon. Stavový spouštěč ani stavová podmínka nikdy nevykreslí šablonu ve svém `to`, `from`, `not_to`, `not_from` ani `state`: použijte tam raději spouštěč nebo podmínku šablony.\n\nSpook 👻 Váš kámoš.",
+            "description": "{name} (`{entity_id}`) má ve svých spouštěčích, podmínkách nebo akcích šablony, které nikdy nemohou být splněny, ať se ve vašem domě stane cokoli.\n\n{templates}\n\nTak, jak jsou napsané, nikdy nevyjdou jako `true`. Spouštěč s takovou šablonou se nikdy nespustí, takže se entita nikdy neaktualizuje. Podmínka není nikdy splněna a čekání skončí jen vypršením časového limitu. V `not_to` nebo `not_from` se spustí při každé změně.\n\nObvykle jde o uvozovky kolem šablony, chybějící složené závorky, nebo `on` tam, kde podmínka potřebuje `true`. Další informace uvádějí všechny příčiny.\n\nTato entita šablony je ve vaší konfiguraci YAML. V její sekci `template:` zařiďte, aby každá šablona dala `true`, když má být splněna, a pak znovu načtěte své entity šablon. Stavový spouštěč ani stavová podmínka nikdy nevykreslí šablonu ve svém `to`, `from`, `not_to`, `not_from` ani `state`: použijte tam raději spouštěč nebo podmínku šablony.\n\nSpook Váš kámoš.",
             "title": "{name} má šablony, které nikdy nemohou být splněny"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) používá oblasti, které jsem ve vašem domě nenašel.\n\n{areas}\n\nŠablona, která jednu z nich vyhledává, nedostane nic, a akce, která na jednu z nich cílí, ji přeskočí.\n\n[Upravte pomocníka šablony]({edit}) a vyberte oblasti, které jste mysleli, nebo ty staré odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) používá oblasti, které jsem ve vašem domě nenašel.\n\n{areas}\n\nŠablona, která jednu z nich vyhledává, nedostane nic, a akce, která na jednu z nich cílí, ji přeskočí.\n\n[Upravte pomocníka šablony]({edit}) a vyberte oblasti, které jste mysleli, nebo ty staré odeberte.\n\nSpook Váš kámoš.",
             "title": "{helper} používá oblasti, které už neexistují"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) používá oblasti, které jsem ve vašem domě nenašel.\n\n{areas}\n\nŠablona, která jednu z nich vyhledává, nedostane nic, a akce, která na jednu z nich cílí, ji přeskočí.\n\nTato entita šablony je ve vaší konfiguraci YAML. V její sekci `template:` vyberte oblasti, které jste mysleli, nebo ty staré odeberte, a pak znovu načtěte své entity šablon.\n\nSpook 👻 Váš kámoš.",
+            "description": "{name} (`{entity_id}`) používá oblasti, které jsem ve vašem domě nenašel.\n\n{areas}\n\nŠablona, která jednu z nich vyhledává, nedostane nic, a akce, která na jednu z nich cílí, ji přeskočí.\n\nTato entita šablony je ve vaší konfiguraci YAML. V její sekci `template:` vyberte oblasti, které jste mysleli, nebo ty staré odeberte, a pak znovu načtěte své entity šablon.\n\nSpook Váš kámoš.",
             "title": "{name} používá oblasti, které už neexistují"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) používá zařízení, která jsem ve vašem domě nenašel.\n\n{devices}\n\nŠablona, která jedno z nich vyhledává, nedostane nic, akce, která na jedno z nich cílí, ho přeskočí, a pomocník s ním propojený o to propojení přijde.\n\nVětšinou bylo zařízení vyměněno. [Upravte pomocníka šablony]({edit}) a vyberte to nové, nebo ta stará odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) používá zařízení, která jsem ve vašem domě nenašel.\n\n{devices}\n\nŠablona, která jedno z nich vyhledává, nedostane nic, akce, která na jedno z nich cílí, ho přeskočí, a pomocník s ním propojený o to propojení přijde.\n\nVětšinou bylo zařízení vyměněno. [Upravte pomocníka šablony]({edit}) a vyberte to nové, nebo ta stará odeberte.\n\nSpook Váš kámoš.",
             "title": "{helper} používá zařízení, která už neexistují"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) používá zařízení, která jsem ve vašem domě nenašel.\n\n{devices}\n\nŠablona, která jedno z nich vyhledává, nedostane nic, a akce, která na jedno z nich cílí, ho přeskočí. Spouštěč, podmínka nebo akce zařízení se kontroluje při načítání vašich entit šablon: po příštím opětovném načtení nebo restartu se tato entita, nebo u spouštěče či podmínky všechny vaše entity šablon, nemusí načíst.\n\nTato entita šablony je ve vaší konfiguraci YAML. V její sekci `template:` vyberte zařízení, které zaujalo jeho místo, nebo ta stará odeberte, a pak znovu načtěte své entity šablon.\n\nSpook 👻 Váš kámoš.",
+            "description": "{name} (`{entity_id}`) používá zařízení, která jsem ve vašem domě nenašel.\n\n{devices}\n\nŠablona, která jedno z nich vyhledává, nedostane nic, a akce, která na jedno z nich cílí, ho přeskočí. Spouštěč, podmínka nebo akce zařízení se kontroluje při načítání vašich entit šablon: po příštím opětovném načtení nebo restartu se tato entita, nebo u spouštěče či podmínky všechny vaše entity šablon, nemusí načíst.\n\nTato entita šablony je ve vaší konfiguraci YAML. V její sekci `template:` vyberte zařízení, které zaujalo jeho místo, nebo ta stará odeberte, a pak znovu načtěte své entity šablon.\n\nSpook Váš kámoš.",
             "title": "{name} používá zařízení, která už neexistují"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) používá patra, která jsem ve vašem domě nenašel.\n\n{floors}\n\nŠablona, která jedno z nich vyhledává, nedostane nic, a akce, která na jedno z nich cílí, ho přeskočí.\n\n[Upravte pomocníka šablony]({edit}) a vyberte patra, která jste mysleli, nebo ta stará odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) používá patra, která jsem ve vašem domě nenašel.\n\n{floors}\n\nŠablona, která jedno z nich vyhledává, nedostane nic, a akce, která na jedno z nich cílí, ho přeskočí.\n\n[Upravte pomocníka šablony]({edit}) a vyberte patra, která jste mysleli, nebo ta stará odeberte.\n\nSpook Váš kámoš.",
             "title": "{helper} používá patra, která už neexistují"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) používá patra, která jsem ve vašem domě nenašel.\n\n{floors}\n\nŠablona, která jedno z nich vyhledává, nedostane nic, a akce, která na jedno z nich cílí, ho přeskočí.\n\nTato entita šablony je ve vaší konfiguraci YAML. V její sekci `template:` vyberte patra, která jste mysleli, nebo ta stará odeberte, a pak znovu načtěte své entity šablon.\n\nSpook 👻 Váš kámoš.",
+            "description": "{name} (`{entity_id}`) používá patra, která jsem ve vašem domě nenašel.\n\n{floors}\n\nŠablona, která jedno z nich vyhledává, nedostane nic, a akce, která na jedno z nich cílí, ho přeskočí.\n\nTato entita šablony je ve vaší konfiguraci YAML. V její sekci `template:` vyberte patra, která jste mysleli, nebo ta stará odeberte, a pak znovu načtěte své entity šablon.\n\nSpook Váš kámoš.",
             "title": "{name} používá patra, která už neexistují"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) používá štítky, které jsem ve vašem domě nenašel.\n\n{labels}\n\nŠablona, která jeden z nich vyhledává, nedostane nic, a akce, která na jeden z nich cílí, ho přeskočí.\n\n[Upravte pomocníka šablony]({edit}) a vyberte štítky, které jste mysleli, nebo ty staré odeberte.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) používá štítky, které jsem ve vašem domě nenašel.\n\n{labels}\n\nŠablona, která jeden z nich vyhledává, nedostane nic, a akce, která na jeden z nich cílí, ho přeskočí.\n\n[Upravte pomocníka šablony]({edit}) a vyberte štítky, které jste mysleli, nebo ty staré odeberte.\n\nSpook Váš kámoš.",
             "title": "{helper} používá štítky, které už neexistují"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) používá štítky, které jsem ve vašem domě nenašel.\n\n{labels}\n\nŠablona, která jeden z nich vyhledává, nedostane nic, a akce, která na jeden z nich cílí, ho přeskočí.\n\nTato entita šablony je ve vaší konfiguraci YAML. V její sekci `template:` vyberte štítky, které jste mysleli, nebo ty staré odeberte, a pak znovu načtěte své entity šablon.\n\nSpook 👻 Váš kámoš.",
+            "description": "{name} (`{entity_id}`) používá štítky, které jsem ve vašem domě nenašel.\n\n{labels}\n\nŠablona, která jeden z nich vyhledává, nedostane nic, a akce, která na jeden z nich cílí, ho přeskočí.\n\nTato entita šablony je ve vaší konfiguraci YAML. V její sekci `template:` vyberte štítky, které jste mysleli, nebo ty staré odeberte, a pak znovu načtěte své entity šablon.\n\nSpook Váš kámoš.",
             "title": "{name} používá štítky, které už neexistují"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) kontroluje stavy, které jsem nikdy neviděl.\n\n{states}\n\nŠablona, která porovnává entitu s jedním z nich, není nikdy pravdivá, a podmínka v jeho akcích, která jeden z nich hledá, není nikdy splněna.\n\n[Upravte pomocníka šablony]({edit}) a porovnejte pravopis se skutečným stavem entity. `On` a `on` nejsou totéž.\n\nSpook 👻 Váš kámoš.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) kontroluje stavy, které jsem nikdy neviděl.\n\n{states}\n\nŠablona, která porovnává entitu s jedním z nich, není nikdy pravdivá, a podmínka v jeho akcích, která jeden z nich hledá, není nikdy splněna.\n\n[Upravte pomocníka šablony]({edit}) a porovnejte pravopis se skutečným stavem entity. `On` a `on` nejsou totéž.\n\nSpook Váš kámoš.",
             "title": "{helper} kontroluje stavy, které jsem nikdy neviděl"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) kontroluje stavy, které jsem nikdy neviděl.\n\n{states}\n\nŠablona, která porovnává entitu s jedním z nich, není nikdy pravdivá, spouštěč, který na jeden z nich čeká, se nikdy nespustí, a podmínka, která jeden z nich hledá, není nikdy splněna.\n\nTato entita šablony je ve vaší konfiguraci YAML. V její sekci `template:` porovnejte pravopis se skutečným stavem entity, a pak znovu načtěte své entity šablon. `On` a `on` nejsou totéž.\n\nSpook 👻 Váš kámoš.",
+            "description": "{name} (`{entity_id}`) kontroluje stavy, které jsem nikdy neviděl.\n\n{states}\n\nŠablona, která porovnává entitu s jedním z nich, není nikdy pravdivá, spouštěč, který na jeden z nich čeká, se nikdy nespustí, a podmínka, která jeden z nich hledá, není nikdy splněna.\n\nTato entita šablony je ve vaší konfiguraci YAML. V její sekci `template:` porovnejte pravopis se skutečným stavem entity, a pak znovu načtěte své entity šablon. `On` a `on` nejsou totéž.\n\nSpook Váš kámoš.",
             "title": "{name} kontroluje stavy, které jsem nikdy neviděl"
         },
         "unknown_integration_entities": {
             "title": "Entity, které po sobě nechala {domain}",
-            "description": "Home Assistant nemůže najít integraci `{domain}` a pořád má tyto její entity.\n\n{entities}\n\nUž je nic neaktualizuje. Obvykle byla integrace odstraněna z `custom_components`, její verze je zablokovaná, nebo nejde přečíst její manifest. V posledních dvou případech Home Assistant při každém startu zapíše do logu chybu.\n\nPořád ji používáte? Nainstalujte ji znovu, nebo verzi, která není zablokovaná, a restartujte Home Assistant. Už ji nepotřebujete? Smažte každou entitu na [stránce Entity](/config/entities): vyberte ji, otevřete její nastavení a vyberte **Smazat**.\n\nSpook 👻 Váš kámoš."
+            "description": "Home Assistant nemůže najít integraci `{domain}` a pořád má tyto její entity.\n\n{entities}\n\nUž je nic neaktualizuje. Obvykle byla integrace odstraněna z `custom_components`, její verze je zablokovaná, nebo nejde přečíst její manifest. V posledních dvou případech Home Assistant při každém startu zapíše do logu chybu.\n\nPořád ji používáte? Nainstalujte ji znovu, nebo verzi, která není zablokovaná, a restartujte Home Assistant. Už ji nepotřebujete? Smažte každou entitu na [stránce Entity](/config/entities): vyberte ji, otevřete její nastavení a vyberte **Smazat**.\n\nSpook Váš kámoš."
         },
         "unknown_integration_option_references": {
             "title": "{title} používá ve svých možnostech entity, které už neexistují",
-            "description": "Možnosti {title} ({integration}) používají entity, které už neexistují.\n\n{entities}\n\nIntegrace se nedozví o smazané nebo přejmenované entitě ve svých možnostech. Dál pracuje s entitou, která tam není.\n\nOtevřete [integraci {integration}](/config/integrations/integration/{domain}), u {title} vyberte **Nastavit** a vyberte entity, které má teď používat. Možnosti jiné integrace neměním.\n\nSpook 👻 Váš kámoš."
+            "description": "Možnosti {title} ({integration}) používají entity, které už neexistují.\n\n{entities}\n\nIntegrace se nedozví o smazané nebo přejmenované entitě ve svých možnostech. Dál pracuje s entitou, která tam není.\n\nOtevřete [integraci {integration}](/config/integrations/integration/{domain}), u {title} vyberte **Nastavit** a vyberte entity, které má teď používat. Možnosti jiné integrace neměním.\n\nSpook Váš kámoš."
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper} používá zdrojové entity, které jsem nenašel",
-            "description": "Pomocník {helper} (`{domain}`, `{entity_id}`) používá zdrojové entity, které jsem nenašel.\n\n{sources}\n\nBez svých zdrojů tento pomocník nefunguje. Zdroj integrace, která se teprve spouští, vypadá stejně: pak tato oprava zmizí sama.\n\nVe své konfiguraci YAML nasměrujte pomocníka na entitu, která zaujala její místo, nebo pomocníka odstraňte. Pak restartujte Home Assistant, nebo pomocníka znovu načtěte, pokud to jde.\n\nSpook 👻 Váš kámoš."
+            "description": "Pomocník {helper} (`{domain}`, `{entity_id}`) používá zdrojové entity, které jsem nenašel.\n\n{sources}\n\nBez svých zdrojů tento pomocník nefunguje. Zdroj integrace, která se teprve spouští, vypadá stejně: pak tato oprava zmizí sama.\n\nVe své konfiguraci YAML nasměrujte pomocníka na entitu, která zaujala její místo, nebo pomocníka odstraňte. Pak restartujte Home Assistant, nebo pomocníka znovu načtěte, pokud to jde.\n\nSpook Váš kámoš."
         },
         "unused_custom_integrations": {
             "title": "{integration} je nainstalovaná a nic ji nepoužívá",
@@ -2543,7 +2543,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} je nainstalovaná a nic ji nepoužívá",
-                        "description": "Uživatelská integrace {integration} (`{domain}`) je nainstalovaná od {since} nebo déle a nic ji nepoužívá. Není přidaná na stránce Integrace, není ve vaší konfiguraci YAML a žádná jiná integrace ji nepotřebuje.\n\nNainstalovali jste ji z Marketplace. Už ji nepotřebujete? Vyberte **Odstranit přes Marketplace**. Ještě jednou zkontroluji, že ji nic nepoužívá, a pak ji nechám Marketplace odinstalovat, stejně jako na [její stránce v Marketplace](/marketplace/repository/{repository_id}).\n\nPořád ji plánujete používat? Nechte si ji a já ji nechám být.\n\nSpook 👻 Váš kámoš.",
+                        "description": "Uživatelská integrace {integration} (`{domain}`) je nainstalovaná od {since} nebo déle a nic ji nepoužívá. Není přidaná na stránce Integrace, není ve vaší konfiguraci YAML a žádná jiná integrace ji nepotřebuje.\n\nNainstalovali jste ji z Marketplace. Už ji nepotřebujete? Vyberte **Odstranit přes Marketplace**. Ještě jednou zkontroluji, že ji nic nepoužívá, a pak ji nechám Marketplace odinstalovat, stejně jako na [její stránce v Marketplace](/marketplace/repository/{repository_id}).\n\nPořád ji plánujete používat? Nechte si ji a já ji nechám být.\n\nSpook Váš kámoš.",
                         "menu_options": {
                             "remove": "Odstranit přes Marketplace",
                             "ignore": "Nechat ji, už mi to neříkej",
@@ -2560,7 +2560,7 @@
                     "ignored_entry": "{integration} má pořád ignorovanou položku na [stránce Integrace](/config/integrations/dashboard) a Marketplace si ponechá integraci, která má jakoukoli položku. Nejdřív tu ignorovanou položku smažte, pak to zkuste znovu."
                 },
                 "create_entry": {
-                    "removed": "Marketplace odinstaloval {integration}. Pokud Home Assistant potřebuje k dokončení restart, Marketplace o něj požádá v Opravách.\n\nSpook 👻 Váš kámoš."
+                    "removed": "Marketplace odinstaloval {integration}. Pokud Home Assistant potřebuje k dokončení restart, Marketplace o něj požádá v Opravách.\n\nSpook Váš kámoš."
                 }
             }
         },
@@ -2570,7 +2570,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} je nainstalovaná a nic ji nepoužívá",
-                        "description": "Uživatelská integrace {integration} (`{domain}`) je nainstalovaná od {since} nebo déle a nic ji nepoužívá. Není přidaná na stránce Integrace, není ve vaší konfiguraci YAML a žádná jiná integrace ji nepotřebuje.\n\nNachází se ve složce `{folder}` vaší konfigurace. Už ji nepotřebujete? Vyberte **Odstranit tuto složku**. Ještě jednou zkontroluji, že ji nic nepoužívá, a pak složku odstraním. Restart Home Assistanta práci dokončí.\n\nPořád ji plánujete používat? Nechte si ji a já ji nechám být.\n\nSpook 👻 Váš kámoš.",
+                        "description": "Uživatelská integrace {integration} (`{domain}`) je nainstalovaná od {since} nebo déle a nic ji nepoužívá. Není přidaná na stránce Integrace, není ve vaší konfiguraci YAML a žádná jiná integrace ji nepotřebuje.\n\nNachází se ve složce `{folder}` vaší konfigurace. Už ji nepotřebujete? Vyberte **Odstranit tuto složku**. Ještě jednou zkontroluji, že ji nic nepoužívá, a pak složku odstraním. Restart Home Assistanta práci dokončí.\n\nPořád ji plánujete používat? Nechte si ji a já ji nechám být.\n\nSpook Váš kámoš.",
                         "menu_options": {
                             "remove": "Odstranit tuto složku",
                             "ignore": "Nechat ji, už mi to neříkej",
@@ -2588,7 +2588,7 @@
                     "failed": "Nepodařilo se mi odstranit složku `{folder}`. Proč, to najdete v logu. Odstraňte ji sami a restartujte Home Assistant."
                 },
                 "create_entry": {
-                    "removed": "Odstranil jsem složku `{folder}`. K dokončení restartujte Home Assistant: do té doby pořád uvádí {integration} jako nainstalovanou.\n\nSpook 👻 Váš kámoš."
+                    "removed": "Odstranil jsem složku `{folder}`. K dokončení restartujte Home Assistant: do té doby pořád uvádí {integration} jako nainstalovanou.\n\nSpook Váš kámoš."
                 }
             }
         },
@@ -2596,13 +2596,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Poprvé se rozhlížím po vaší domácnosti. Co najdu, objeví se tady v Opravách, hned pod touto poznámkou.\n\nVšechno to tu bylo, než jsem přišel. Dnes se nic nerozbilo a nic z toho nespěchá. Nechte si načas.\n\nOtevřeno právě teď: {count}\n\nNejsnazší cesta je [můj panel](/spook/repairs): jeden seznam s vysvětlením, co která položka znamená, a možností přeskočit, co vás nezajímá. Nebo je procházejte jednu po druhé přímo tady.\n\nVyberte **Rozumím** a tuto poznámku uklidíte. Po týdnu zmizí sama.\n\nSpook 👻 Váš kámoš.",
+                        "description": "Poprvé se rozhlížím po vaší domácnosti. Co najdu, objeví se tady v Opravách, hned pod touto poznámkou.\n\nVšechno to tu bylo, než jsem přišel. Dnes se nic nerozbilo a nic z toho nespěchá. Nechte si načas.\n\nOtevřeno právě teď: {count}\n\nNejsnazší cesta je [můj panel](/spook/repairs): jeden seznam s vysvětlením, co která položka znamená, a možností přeskočit, co vás nezajímá. Nebo je procházejte jednu po druhé přímo tady.\n\nVyberte **Rozumím** a tuto poznámku uklidíte. Po týdnu zmizí sama.\n\nSpook Váš kámoš.",
                         "submit": "Rozumím",
-                        "title": "Spook se nastěhoval 👻"
+                        "title": "Spook se nastěhoval"
                     }
                 },
                 "create_entry": {
-                    "default": "Poznámka uklizena. Vaše nálezy zůstávají přímo tady v Opravách a v [mém panelu](/spook/repairs).\n\nSpook 👻 Váš kámoš."
+                    "default": "Poznámka uklizena. Vaše nálezy zůstávají přímo tady v Opravách a v [mém panelu](/spook/repairs).\n\nSpook Váš kámoš."
                 }
             },
             "title": "Spook se nastěhoval: začněte tady"
@@ -8867,10 +8867,10 @@
                 "label": "Vybrat barvu"
             },
             "format": {
-                "label": "👻 Naformátovat šablonu"
+                "label": "Naformátovat šablonu"
             },
             "problems": {
-                "label": "👻 Zobrazit nalezené problémy: {count}"
+                "label": "Zobrazit nalezené problémy: {count}"
             },
             "action_help": {
                 "required": "Povinné",

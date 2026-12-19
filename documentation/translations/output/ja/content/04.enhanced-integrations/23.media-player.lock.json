@@ -40,7 +40,7 @@
       "source": "f2941e63ad6b4927",
       "glossary": {
         "Add action": "アクションを追加",
-        "Media player: Increase volume 👻": "メディアプレーヤー: 音量を上げる 👻",
+        "Media player: Increase volume": "メディアプレーヤー: 音量を上げる",
         "Targets": "対象",
         "Step": "ステップ",
         "Save": "保存",
@@ -78,7 +78,7 @@
       "source": "eaeaf912f532d49a",
       "glossary": {
         "Add action": "アクションを追加",
-        "Media player: Decrease volume 👻": "メディアプレーヤー: 音量を下げる 👻",
+        "Media player: Decrease volume": "メディアプレーヤー: 音量を下げる",
         "Targets": "対象",
         "Step": "ステップ",
         "Save": "保存",
@@ -116,7 +116,7 @@
       "source": "980a47269cedf2e7",
       "glossary": {
         "Add action": "アクションを追加",
-        "Media player: Fade volume 👻": "メディアプレーヤー: 音量をフェード 👻",
+        "Media player: Fade volume": "メディアプレーヤー: 音量をフェード",
         "Targets": "対象",
         "Volume": "音量",
         "Duration": "期間",
@@ -163,7 +163,7 @@
       "source": "624708d72291c8a9",
       "glossary": {
         "Add action": "アクションを追加",
-        "Media player: Stop fade volume 👻": "メディアプレーヤー: 音量のフェードを停止 👻",
+        "Media player: Stop fade volume": "メディアプレーヤー: 音量のフェードを停止",
         "Targets": "対象",
         "Save": "保存",
         "action": "アクション",
@@ -195,7 +195,7 @@
       "source": "655912901d08a498",
       "glossary": {
         "Add action": "アクションを追加",
-        "Media player: Announce 👻": "メディアプレーヤー: アナウンス 👻",
+        "Media player: Announce": "メディアプレーヤー: アナウンス",
         "Targets": "対象",
         "Media": "メディア",
         "Volume": "音量",
@@ -242,7 +242,7 @@
       "source": "a3e0caa6700f0361",
       "glossary": {
         "Add action": "アクションを追加",
-        "Media player: Turn on for 👻": "メディアプレーヤー: 一定時間オンにする 👻",
+        "Media player: Turn on for": "メディアプレーヤー: 一定時間オンにする",
         "Targets": "対象",
         "Duration": "期間",
         "Save": "保存",
@@ -284,7 +284,7 @@
       "source": "edc11bdfc68fd08f",
       "glossary": {
         "Add action": "アクションを追加",
-        "Media player: Turn off for 👻": "メディアプレーヤー: 一定時間オフにする 👻",
+        "Media player: Turn off for": "メディアプレーヤー: 一定時間オフにする",
         "Targets": "対象",
         "Duration": "期間",
         "Save": "保存",
@@ -326,8 +326,8 @@
       "source": "6b2642711c625d86",
       "glossary": {
         "Add action": "アクションを追加",
-        "Media player: Next source 👻": "メディアプレーヤー: 次のソース 👻",
-        "Media player: Previous source 👻": "メディアプレーヤー: 前のソース 👻",
+        "Media player: Next source": "メディアプレーヤー: 次のソース",
+        "Media player: Previous source": "メディアプレーヤー: 前のソース",
         "Targets": "対象",
         "Cycle": "循環",
         "Options": "オプション",
@@ -371,8 +371,8 @@
       "source": "d3ffb253652b7371",
       "glossary": {
         "Add action": "アクションを追加",
-        "Media player: Next sound mode 👻": "メディアプレーヤー: 次のサウンドモード 👻",
-        "Media player: Previous sound mode 👻": "メディアプレーヤー: 前のサウンドモード 👻",
+        "Media player: Next sound mode": "メディアプレーヤー: 次のサウンドモード",
+        "Media player: Previous sound mode": "メディアプレーヤー: 前のサウンドモード",
         "Targets": "対象",
         "Cycle": "循環",
         "Options": "オプション",
@@ -416,8 +416,8 @@
       "source": "be578a5897b99b6b",
       "glossary": {
         "Add action": "アクションを追加",
-        "Media player: Seek forward 👻": "メディアプレーヤー: 早送り 👻",
-        "Media player: Seek backward 👻": "メディアプレーヤー: 巻き戻し 👻",
+        "Media player: Seek forward": "メディアプレーヤー: 早送り",
+        "Media player: Seek backward": "メディアプレーヤー: 巻き戻し",
         "Targets": "対象",
         "Seconds": "秒",
         "Save": "保存",

@@ -2336,228 +2336,228 @@ const shots: Shot[] = [
     // The Spook theme, on a dashboard and in the automation editor.
     name: "theme-spook-dashboard",
     path: "/lovelace/0",
-    theme: "Spook 👻",
+    theme: "Spook",
   },
   {
     name: "theme-spook-automations",
     path: "/config/automation/dashboard",
-    theme: "Spook 👻",
+    theme: "Spook",
   },
   {
     // The high contrast themes, in both looks.
     name: "theme-spook-high-contrast-dashboard",
     path: "/lovelace/0",
-    theme: "Spook High Contrast 👻",
+    theme: "Spook High Contrast",
   },
   {
     name: "theme-home-assistant-high-contrast-dashboard",
     path: "/lovelace/0",
-    theme: "Home Assistant High Contrast 👻",
+    theme: "Home Assistant High Contrast",
   },
   {
     // The colour blind themes, in both looks.
     name: "theme-spook-colour-blind-red-green-dashboard",
     path: "/lovelace/0",
-    theme: "Spook Colour Blind Red-Green 👻",
+    theme: "Spook Colour Blind Red-Green",
   },
   {
     name: "theme-home-assistant-colour-blind-red-green-dashboard",
     path: "/lovelace/0",
-    theme: "Home Assistant Colour Blind Red-Green 👻",
+    theme: "Home Assistant Colour Blind Red-Green",
   },
   {
     name: "theme-spook-colour-blind-blue-yellow-dashboard",
     path: "/lovelace/0",
-    theme: "Spook Colour Blind Blue-Yellow 👻",
+    theme: "Spook Colour Blind Blue-Yellow",
   },
   {
     name: "theme-home-assistant-colour-blind-blue-yellow-dashboard",
     path: "/lovelace/0",
-    theme: "Home Assistant Colour Blind Blue-Yellow 👻",
+    theme: "Home Assistant Colour Blind Blue-Yellow",
   },
   {
     // The dimmed themes: dark mode only differs, so the dark shot is the
     // one that shows them.
     name: "theme-spook-dimmed-dashboard",
     path: "/lovelace/0",
-    theme: "Spook Dimmed 👻",
+    theme: "Spook Dimmed",
   },
   {
     name: "theme-home-assistant-dimmed-dashboard",
     path: "/lovelace/0",
-    theme: "Home Assistant Dimmed 👻",
+    theme: "Home Assistant Dimmed",
   },
   {
     // The midnight themes: dark mode only differs, so the dark shot is the
     // one that shows them.
     name: "theme-spook-midnight-dashboard",
     path: "/lovelace/0",
-    theme: "Spook Midnight 👻",
+    theme: "Spook Midnight",
   },
   {
     name: "theme-home-assistant-midnight-dashboard",
     path: "/lovelace/0",
-    theme: "Home Assistant Midnight 👻",
+    theme: "Home Assistant Midnight",
   },
   {
     // The classics.
     name: "theme-solarized-dashboard",
     path: "/lovelace/0",
-    theme: "Solarized 👻",
+    theme: "Solarized",
   },
   {
     name: "theme-gruvbox-dashboard",
     path: "/lovelace/0",
-    theme: "Gruvbox 👻",
+    theme: "Gruvbox",
   },
   {
     name: "theme-nord-dashboard",
     path: "/lovelace/0",
-    theme: "Nord 👻",
+    theme: "Nord",
   },
   {
     name: "theme-tokyo-night-dashboard",
     path: "/lovelace/0",
-    theme: "Tokyo Night 👻",
+    theme: "Tokyo Night",
   },
   {
     name: "theme-shades-of-purple-dashboard",
     path: "/lovelace/0",
-    theme: "Shades of Purple 👻",
+    theme: "Shades of Purple",
   },
   {
     name: "theme-kanagawa-dashboard",
     path: "/lovelace/0",
-    theme: "Kanagawa 👻",
+    theme: "Kanagawa",
   },
   {
     name: "theme-everforest-dashboard",
     path: "/lovelace/0",
-    theme: "Everforest 👻",
+    theme: "Everforest",
   },
   {
     name: "theme-ayu-dashboard",
     path: "/lovelace/0",
-    theme: "Ayu 👻",
+    theme: "Ayu",
   },
   {
     name: "theme-night-owl-dashboard",
     path: "/lovelace/0",
-    theme: "Night Owl 👻",
+    theme: "Night Owl",
   },
   {
     name: "theme-dracula-dashboard",
     path: "/lovelace/0",
-    theme: "Dracula 👻",
+    theme: "Dracula",
   },
   {
     name: "theme-rose-pine-dashboard",
     path: "/lovelace/0",
-    theme: "Rosé Pine 👻",
+    theme: "Rosé Pine",
   },
   {
     name: "theme-one-dark-dashboard",
     path: "/lovelace/0",
-    theme: "One Dark 👻",
+    theme: "One Dark",
   },
   {
     // The neon themes.
     name: "theme-synthwave-dashboard",
     path: "/lovelace/0",
-    theme: "Synthwave 👻",
+    theme: "Synthwave",
   },
   {
     name: "theme-cyberpunk-dashboard",
     path: "/lovelace/0",
-    theme: "Cyberpunk 👻",
+    theme: "Cyberpunk",
   },
   {
     // The retro themes.
     name: "theme-phosphor-dashboard",
     path: "/lovelace/0",
-    theme: "Phosphor 👻",
+    theme: "Phosphor",
   },
   {
     name: "theme-blueprint-dashboard",
     path: "/lovelace/0",
-    theme: "Blueprint 👻",
+    theme: "Blueprint",
   },
   {
     // The calm themes.
     name: "theme-paper-dashboard",
     path: "/lovelace/0",
-    theme: "Paper 👻",
+    theme: "Paper",
   },
   {
     name: "theme-soft-dashboard",
     path: "/lovelace/0",
-    theme: "Soft 👻",
+    theme: "Soft",
   },
   {
     // The seasonal themes.
     name: "theme-halloween-dashboard",
     path: "/lovelace/0",
-    theme: "Halloween 👻",
+    theme: "Halloween",
   },
   {
     name: "theme-christmas-dashboard",
     path: "/lovelace/0",
-    theme: "Christmas 👻",
+    theme: "Christmas",
   },
   {
     name: "theme-new-years-eve-dashboard",
     path: "/lovelace/0",
-    theme: "New Year's Eve 👻",
+    theme: "New Year's Eve",
   },
   {
     name: "theme-easter-dashboard",
     path: "/lovelace/0",
-    theme: "Easter 👻",
+    theme: "Easter",
   },
   {
     name: "theme-kings-day-dashboard",
     path: "/lovelace/0",
-    theme: "King's Day 👻",
+    theme: "King's Day",
   },
   {
     name: "theme-diwali-dashboard",
     path: "/lovelace/0",
-    theme: "Diwali 👻",
+    theme: "Diwali",
   },
   {
     name: "theme-lunar-new-year-dashboard",
     path: "/lovelace/0",
-    theme: "Lunar New Year 👻",
+    theme: "Lunar New Year",
   },
   {
     name: "theme-ramadan-and-eid-dashboard",
     path: "/lovelace/0",
-    theme: "Ramadan and Eid 👻",
+    theme: "Ramadan and Eid",
   },
   {
     name: "theme-hanukkah-dashboard",
     path: "/lovelace/0",
-    theme: "Hanukkah 👻",
+    theme: "Hanukkah",
   },
   {
     name: "theme-valentines-day-dashboard",
     path: "/lovelace/0",
-    theme: "Valentine's Day 👻",
+    theme: "Valentine's Day",
   },
   {
     name: "theme-wedding-dashboard",
     path: "/lovelace/0",
-    theme: "Wedding 👻",
+    theme: "Wedding",
   },
   {
     name: "theme-pride-dashboard",
     path: "/lovelace/0",
-    theme: "Pride 👻",
+    theme: "Pride",
   },
   {
     name: "theme-birthday-dashboard",
     path: "/lovelace/0",
-    theme: "Birthday 👻",
+    theme: "Birthday",
   },
 ];
 

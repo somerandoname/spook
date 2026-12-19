@@ -42,7 +42,7 @@
       "glossary": {
         "Force restart": "Redémarrage forcé",
         "Add action": "Ajouter une action",
-        "Home Assistant Core Integration: Restart 👻": "Home Assistant Core Integration: Redémarrer 👻",
+        "Home Assistant Core Integration: Restart": "Home Assistant Core Integration: Redémarrer",
         "Safe mode": "Mode sans échec",
         "Save": "Enregistrer",
         "Attribute": "Attribut",
@@ -169,7 +169,7 @@
       "source": "79e8adea5b68c115",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Home Assistant Core Integration: Set time zone 👻": "Home Assistant Core Integration: Définir le fuseau horaire 👻",
+        "Home Assistant Core Integration: Set time zone": "Home Assistant Core Integration: Définir le fuseau horaire",
         "Time zone": "Fuseau horaire",
         "Save": "Enregistrer",
         "Attribute": "Attribut",
@@ -214,7 +214,7 @@
       "source": "54f11df925ba249d",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Home Assistant Core Integration: List devices and entities 👻": "Home Assistant Core Integration: Lister les appareils et entités 👻",
+        "Home Assistant Core Integration: List devices and entities": "Home Assistant Core Integration: Lister les appareils et entités",
         "Response variable": "Variable de réponse",
         "Save": "Enregistrer",
         "Attribute": "Attribut",

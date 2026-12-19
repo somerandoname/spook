@@ -13,7 +13,7 @@ menu:
   description: Triggers, voorwaarden en acties voor de automatiseringseditor.
 
 hero:
-  headline: Triggers, voorwaarden en acties 🧰
+  headline: Triggers, voorwaarden en acties
   title: Automatiseringen, zonder omwegen.
   description: Spook voegt {triggers} triggers, {conditions} voorwaarden en {actions} acties toe voor de dingen waar je steeds helpers voor bouwde. Ze staan in de automatiseringseditor, direct naast die van Home Assistant zelf.
   screenshot: automation-editor
@@ -43,7 +43,7 @@ sections:
     alt: Het dialoogvenster Actie toevoegen in de automatiseringseditor, gezocht op snooze, met de actie Snoozen van Spook omlijnd.
     features:
       - title: Zoeken, selecteren, klaar
-        description: De acties van Spook verschijnen als je een actie toevoegt, elk gemarkeerd met een 👻.
+        description: De acties van Spook verschijnen als je een actie toevoegt, elk gemarkeerd met een.
         icon: i-mdi-magnify
       - title: Overleeft een herstart
         description: Gesnoozed is gesnoozed. Een herstart van Home Assistant tussendoor maakt hem niet eerder wakker.

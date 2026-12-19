@@ -1,10 +1,10 @@
 {
     "config": {
         "abort": {
-            "already_spooked": "Spook infesta già questo posto 👻\n\nUn fantasma per casa basta e avanza. Trovi Spook in [Dispositivi e servizi](/config/integrations/integration/spook).",
-            "enable_failed": "Spook non ha voluto svegliarsi 👻\n\nProva a riattivarlo tu stesso in [Dispositivi e servizi](/config/integrations/integration/spook).",
-            "enabled_existing": "Spook è di nuovo sveglio 👻\n\nDagli un momento per guardarsi intorno. Tutto ciò che trova compare in [Riparazioni](/config/repairs).",
-            "kept_sleeping": "Spook continua a dormire 👻\n\nTi manca? Puoi svegliarlo quando vuoi in [Dispositivi e servizi](/config/integrations/integration/spook).",
+            "already_spooked": "Spook infesta già questo posto\n\nUn fantasma per casa basta e avanza. Trovi Spook in [Dispositivi e servizi](/config/integrations/integration/spook).",
+            "enable_failed": "Spook non ha voluto svegliarsi\n\nProva a riattivarlo tu stesso in [Dispositivi e servizi](/config/integrations/integration/spook).",
+            "enabled_existing": "Spook è di nuovo sveglio\n\nDagli un momento per guardarsi intorno. Tutto ciò che trova compare in [Riparazioni](/config/repairs).",
+            "kept_sleeping": "Spook continua a dormire\n\nTi manca? Puoi svegliarlo quando vuoi in [Dispositivi e servizi](/config/integrations/integration/spook).",
             "not_needed": "Qui non c'è più niente da configurare: questo dispositivo lo gestisce già qualcos'altro.",
             "handed_off": "Da qui in poi se ne occupa la configurazione di {name}.",
             "not_accepted": "{name} è installato, ma non ha accettato questo dispositivo: {reason}\n\nSpook non lo suggerisce più per questo dispositivo finché Home Assistant non si riavvia.",
@@ -22,7 +22,7 @@
         "step": {
             "user": {
                 "description": "Cerco fantasmi nel tuo Home Assistant: cose che le tue automazioni, i tuoi script e le tue plance usano ancora, ma che non ci sono più. E avanzi che nessuno ha ripulito. Quello che trovo, lo trovi in Riparazioni.\n\nPorto anche azioni, attivazioni, condizioni e aiutanti extra per le tue automazioni.\n\nUna cosa onesta: non faccio parte di Home Assistant. Se qualcosa si comporta in modo strano dopo che mi hai fatto entrare, [dimmelo]({issue_tracker_url}).\n\nPosso entrare?",
-                "title": "Bu! Sono Spook, il tuo compare 👻"
+                "title": "Bu! Sono Spook, il tuo compare"
             },
             "already_configured": {
                 "description": "Spook è già configurato, ma qualcuno l'ha disattivato. Svegliarlo?",
@@ -30,7 +30,7 @@
                     "enable_existing": "Sveglia Spook",
                     "keep_sleeping": "Lascialo dormire"
                 },
-                "title": "Spook sta dormendo 👻"
+                "title": "Spook sta dormendo"
             },
             "choose": {
                 "title": "Scegli un'integrazione",
@@ -66,7 +66,7 @@
             "start": "Avvio della configurazione di {name}."
         },
         "create_entry": {
-            "welcome": "Sono dentro 👻\n\nDammi qualche minuto per guardarmi intorno. Probabilmente troverò qualcosa. Era già lì. Oggi non si è rotto niente. Lo trovi in [Riparazioni](/config/repairs).\n\nVuoi vedere come sta la tua casa, con un numero? [Apri il mio pannello](/spook). Più avanti lo trovi come **Spook** nella barra laterale. Non c'è? Vai in **Impostazioni** > **Dispositivi e servizi** > **Spook** e seleziona **Impostazioni di Spook**.\n\nSei nuovo? [I tuoi primi dieci minuti]({documentation_url}/usage) ti fa fare un giro."
+            "welcome": "Sono dentro\n\nDammi qualche minuto per guardarmi intorno. Probabilmente troverò qualcosa. Era già lì. Oggi non si è rotto niente. Lo trovi in [Riparazioni](/config/repairs).\n\nVuoi vedere come sta la tua casa, con un numero? [Apri il mio pannello](/spook). Più avanti lo trovi come **Spook** nella barra laterale. Non c'è? Vai in **Impostazioni** > **Dispositivi e servizi** > **Spook** e seleziona **Impostazioni di Spook**.\n\nSei nuovo? [I tuoi primi dieci minuti]({documentation_url}/usage) ti fa fare un giro."
         }
     },
     "entity": {
@@ -462,7 +462,7 @@
             "message": "Indica un minimo, un massimo o un passo da cambiare."
         },
         "spooked": {
-            "message": "Spaventato! 👻"
+            "message": "Spaventato!"
         },
         "timer_not_editable": {
             "message": "Questo timer non è modificabile: {entity_id}."
@@ -1226,27 +1226,27 @@
     },
     "issues": {
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa aree che non ho trovato in casa tua.\n\n{areas}\n\nQueste aree non dicono più a un passo quali dispositivi usare.\n\n[Modifica l'automazione]({edit}) e scegli le aree che intendevi, oppure rimuovi quelle vecchie.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa aree che non ho trovato in casa tua.\n\n{areas}\n\nQueste aree non dicono più a un passo quali dispositivi usare.\n\n[Modifica l'automazione]({edit}) e scegli le aree che intendevi, oppure rimuovi quelle vecchie.\n\nSpook Il tuo compare.",
             "title": "{automation} usa aree che non esistono più"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa dispositivi che non ho trovato in casa tua.\n\n{devices}\n\nI passi che usano questi dispositivi non riescono più a raggiungerli.\n\n[Modifica l'automazione]({edit}) e scegli i dispositivi che li sostituiscono, oppure rimuovi i passi che non servono più.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa dispositivi che non ho trovato in casa tua.\n\n{devices}\n\nI passi che usano questi dispositivi non riescono più a raggiungerli.\n\n[Modifica l'automazione]({edit}) e scegli i dispositivi che li sostituiscono, oppure rimuovi i passi che non servono più.\n\nSpook Il tuo compare.",
             "title": "{automation} usa dispositivi che non esistono più"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa ancora nomi di entità che non ho trovato in casa tua.\n\n{entities}\n\nI passi che usano questi nomi non riescono più a raggiungere i loro destinatari.\n\n[Modifica l'automazione]({edit}) e scegli ciò che ha preso il loro posto, oppure toglili dai passi che li usano.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa ancora nomi di entità che non ho trovato in casa tua.\n\n{entities}\n\nI passi che usano questi nomi non riescono più a raggiungere i loro destinatari.\n\n[Modifica l'automazione]({edit}) e scegli ciò che ha preso il loro posto, oppure toglili dai passi che li usano.\n\nSpook Il tuo compare.",
             "title": "{automation} usa cose che non esistono più"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa piani che non ho trovato in casa tua.\n\n{floors}\n\nQuesti piani non dicono più a un passo quali dispositivi usare.\n\n[Modifica l'automazione]({edit}) e scegli i piani che intendevi, oppure rimuovi quelli vecchi.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa piani che non ho trovato in casa tua.\n\n{floors}\n\nQuesti piani non dicono più a un passo quali dispositivi usare.\n\n[Modifica l'automazione]({edit}) e scegli i piani che intendevi, oppure rimuovi quelli vecchi.\n\nSpook Il tuo compare.",
             "title": "{automation} usa piani che non esistono più"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa etichette che non ho trovato in casa tua.\n\n{labels}\n\nI passi che usano queste etichette non riescono più a trovare cose con quelle etichette.\n\n[Modifica l'automazione]({edit}) e scegli le etichette che intendevi, oppure rimuovi quelle vecchie.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa etichette che non ho trovato in casa tua.\n\n{labels}\n\nI passi che usano queste etichette non riescono più a trovare cose con quelle etichette.\n\n[Modifica l'automazione]({edit}) e scegli le etichette che intendevi, oppure rimuovi quelle vecchie.\n\nSpook Il tuo compare.",
             "title": "{automation} usa etichette che non esistono più"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) chiama azioni che non ho trovato in Home Assistant.\n\n{services}\n\nUn passo che chiama una di queste azioni non può eseguirla.\n\n[Modifica l'automazione]({edit}) e scegli le azioni che le sostituiscono, oppure ripristina l'integrazione che le forniva.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) chiama azioni che non ho trovato in Home Assistant.\n\n{services}\n\nUn passo che chiama una di queste azioni non può eseguirla.\n\n[Modifica l'automazione]({edit}) e scegli le azioni che le sostituiscono, oppure ripristina l'integrazione che le forniva.\n\nSpook Il tuo compare.",
             "title": "{automation} chiama azioni che non esistono più"
         },
         "group_unknown_members": {
@@ -1261,7 +1261,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "{group} (`{entity_id}`) ha membri che non ho trovato.\n\n{entities}\n\nI membri mancanti non possono contribuire con il loro stato al gruppo.\n\nPer un gruppo creato dall'interfaccia, posso sostituire un membro rinominato con il suo nuovo ID entità. Rimuovo un membro solo quando Home Assistant lo ha segnato come eliminato. Gli altri potrebbero semplicemente non esserci ancora, come un'entità di un'integrazione che si sta ancora avviando, quindi controllali tu. Oppure dimmi di saltarli.\n\nSpook 👻 Il tuo compare.",
+                        "description": "{group} (`{entity_id}`) ha membri che non ho trovato.\n\n{entities}\n\nI membri mancanti non possono contribuire con il loro stato al gruppo.\n\nPer un gruppo creato dall'interfaccia, posso sostituire un membro rinominato con il suo nuovo ID entità. Rimuovo un membro solo quando Home Assistant lo ha segnato come eliminato. Gli altri potrebbero semplicemente non esserci ancora, come un'entità di un'integrazione che si sta ancora avviando, quindi controllali tu. Oppure dimmi di saltarli.\n\nSpook Il tuo compare.",
                         "menu_options": {
                             "ignore": "Tienili e non dirmelo più",
                             "manage": "Lo sistemo da solo",
@@ -1274,47 +1274,47 @@
             }
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) usa ancora nomi di entità che non ho trovato in casa tua.\n\n{entities}\n\nLe schede non possono mostrare un valore attuale né controllare niente con questi nomi.\n\n[Modifica la plancia]({edit}) e scegli le entità attuali, oppure rimuovi quelle vecchie dalle schede che le usano.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{dashboard}]({edit}) usa ancora nomi di entità che non ho trovato in casa tua.\n\n{entities}\n\nLe schede non possono mostrare un valore attuale né controllare niente con questi nomi.\n\n[Modifica la plancia]({edit}) e scegli le entità attuali, oppure rimuovi quelle vecchie dalle schede che le usano.\n\nSpook Il tuo compare.",
             "title": "{dashboard} usa cose che non esistono più"
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name} è impostato per saltare zone che non ho trovato.\n\n{zones}\n\nQuesti nomi non hanno nessun effetto. Se una zona è stata rinominata, le persone al suo interno non vengono più saltate.\n\nModifica le impostazioni di prossimità e seleziona le zone che vuoi saltare, oppure togli i vecchi nomi.\n\nSpook 👻 Il tuo compare.",
+            "description": "{name} è impostato per saltare zone che non ho trovato.\n\n{zones}\n\nQuesti nomi non hanno nessun effetto. Se una zona è stata rinominata, le persone al suo interno non vengono più saltate.\n\nModifica le impostazioni di prossimità e seleziona le zone che vuoi saltare, oppure togli i vecchi nomi.\n\nSpook Il tuo compare.",
             "title": "{name} salta zone che non esistono più"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name} monitora persone o tracker dispositivo che non ho trovato.\n\n{entities}\n\nProssimità non può aggiornare le distanze per loro.\n\nModifica le impostazioni di prossimità e scegli le persone o i tracker attuali, oppure togli quelli vecchi.\n\nSpook 👻 Il tuo compare.",
+            "description": "{name} monitora persone o tracker dispositivo che non ho trovato.\n\n{entities}\n\nProssimità non può aggiornare le distanze per loro.\n\nModifica le impostazioni di prossimità e scegli le persone o i tracker attuali, oppure togli quelli vecchi.\n\nSpook Il tuo compare.",
             "title": "{name} monitora persone o dispositivi che non esistono più"
         },
         "proximity_unknown_zone": {
-            "description": "{name} misura la distanza da una zona che non ho trovato, `{zone}`.\n\nSenza quella zona, Prossimità non può sapere quanto è lontano qualcuno.\n\nLa zona viene fissata quando configuri Prossimità. Rimuovi questa configurazione di Prossimità e, se ti serve ancora, configurala di nuovo con la zona attuale.\n\nSpook 👻 Il tuo compare.",
+            "description": "{name} misura la distanza da una zona che non ho trovato, `{zone}`.\n\nSenza quella zona, Prossimità non può sapere quanto è lontano qualcuno.\n\nLa zona viene fissata quando configuri Prossimità. Rimuovi questa configurazione di Prossimità e, se ti serve ancora, configurala di nuovo con la zona attuale.\n\nSpook Il tuo compare.",
             "title": "{zone} non esiste più"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) usa ancora nomi di entità che non ho trovato in casa tua.\n\n{entities}\n\nAttivare la scena non può cambiare queste entità.\n\n[Modifica la scena]({edit}) e scegli le entità che le hanno sostituite, oppure toglile dalla scena.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{scene}]({edit}) usa ancora nomi di entità che non ho trovato in casa tua.\n\n{entities}\n\nAttivare la scena non può cambiare queste entità.\n\n[Modifica la scena]({edit}) e scegli le entità che le hanno sostituite, oppure toglile dalla scena.\n\nSpook Il tuo compare.",
             "title": "{scene} usa cose che non esistono più"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa aree che non ho trovato in casa tua.\n\n{areas}\n\nQueste aree non dicono più a un passo quali dispositivi usare.\n\n[Modifica lo script]({edit}) e scegli le aree che intendevi, oppure rimuovi quelle vecchie.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa aree che non ho trovato in casa tua.\n\n{areas}\n\nQueste aree non dicono più a un passo quali dispositivi usare.\n\n[Modifica lo script]({edit}) e scegli le aree che intendevi, oppure rimuovi quelle vecchie.\n\nSpook Il tuo compare.",
             "title": "{script} usa aree che non esistono più"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa dispositivi che non ho trovato in casa tua.\n\n{devices}\n\nI passi che usano questi dispositivi non riescono più a raggiungerli.\n\n[Modifica lo script]({edit}) e scegli i dispositivi che li sostituiscono, oppure rimuovi i passi che non servono più.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa dispositivi che non ho trovato in casa tua.\n\n{devices}\n\nI passi che usano questi dispositivi non riescono più a raggiungerli.\n\n[Modifica lo script]({edit}) e scegli i dispositivi che li sostituiscono, oppure rimuovi i passi che non servono più.\n\nSpook Il tuo compare.",
             "title": "{script} usa dispositivi che non esistono più"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa ancora nomi di entità che non ho trovato in casa tua.\n\n{entities}\n\nI passi che usano questi nomi non riescono più a raggiungere i loro destinatari.\n\n[Modifica lo script]({edit}) e scegli ciò che ha preso il loro posto, oppure toglili dai passi che li usano.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa ancora nomi di entità che non ho trovato in casa tua.\n\n{entities}\n\nI passi che usano questi nomi non riescono più a raggiungere i loro destinatari.\n\n[Modifica lo script]({edit}) e scegli ciò che ha preso il loro posto, oppure toglili dai passi che li usano.\n\nSpook Il tuo compare.",
             "title": "{script} usa cose che non esistono più"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa piani che non ho trovato in casa tua.\n\n{floors}\n\nQuesti piani non dicono più a un passo quali dispositivi usare.\n\n[Modifica lo script]({edit}) e scegli i piani che intendevi, oppure rimuovi quelli vecchi.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa piani che non ho trovato in casa tua.\n\n{floors}\n\nQuesti piani non dicono più a un passo quali dispositivi usare.\n\n[Modifica lo script]({edit}) e scegli i piani che intendevi, oppure rimuovi quelli vecchi.\n\nSpook Il tuo compare.",
             "title": "{script} usa piani che non esistono più"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa etichette che non ho trovato in casa tua.\n\n{labels}\n\nI passi che usano queste etichette non riescono più a trovare cose con quelle etichette.\n\n[Modifica lo script]({edit}) e scegli le etichette che intendevi, oppure rimuovi quelle vecchie.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa etichette che non ho trovato in casa tua.\n\n{labels}\n\nI passi che usano queste etichette non riescono più a trovare cose con quelle etichette.\n\n[Modifica lo script]({edit}) e scegli le etichette che intendevi, oppure rimuovi quelle vecchie.\n\nSpook Il tuo compare.",
             "title": "{script} usa etichette che non esistono più"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) chiama azioni che non ho trovato in Home Assistant.\n\n{services}\n\nUn passo che chiama una di queste azioni non può eseguirla.\n\n[Modifica lo script]({edit}) e scegli le azioni che le sostituiscono, oppure ripristina l'integrazione che le forniva.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) chiama azioni che non ho trovato in Home Assistant.\n\n{services}\n\nUn passo che chiama una di queste azioni non può eseguirla.\n\n[Modifica lo script]({edit}) e scegli le azioni che le sostituiscono, oppure ripristina l'integrazione che le forniva.\n\nSpook Il tuo compare.",
             "title": "{script} chiama azioni che non esistono più"
         },
         "user_issue": {
@@ -1334,25 +1334,25 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Riavvio richiesto",
-                        "description": "Per permettere a Spook 👻 di finire il setup, Home Assistant deve essere riavviato.\n\nSeleziona Invia per riavviare Home Assistant adesso.\n\nSpook 👻 Il tuo compare."
+                        "description": "Per permettere a Spook di finire il setup, Home Assistant deve essere riavviato.\n\nSeleziona Invia per riavviare Home Assistant adesso.\n\nSpook Il tuo compare."
                     }
                 }
             }
         },
         "alert_unknown_entity_references": {
-            "description": "{alert} (`{entity_id}`) controlla un'entità che non ho trovato.\n\n{entities}\n\nL'allarme resta in silenzio anche quando ti aspetteresti che scatti.\n\nNella sezione `alert:` della tua configurazione, fai puntare l'allarme all'entità che vuoi controllare.\n\nSpook 👻 Il tuo compare.",
+            "description": "{alert} (`{entity_id}`) controlla un'entità che non ho trovato.\n\n{entities}\n\nL'allarme resta in silenzio anche quando ti aspetteresti che scatti.\n\nNella sezione `alert:` della tua configurazione, fai puntare l'allarme all'entità che vuoi controllare.\n\nSpook Il tuo compare.",
             "title": "{alert} controlla un'entità che non esiste più"
         },
         "alert_unknown_notifiers": {
-            "description": "{alert} (`{entity_id}`) invia notifiche tramite azioni che non ho trovato.\n\n{notifiers}\n\nL'allarme scatta ancora, ma queste notifiche non arrivano mai.\n\nNell'elenco `notifiers:` dell'allarme, scegli le azioni di notifica che le sostituiscono o togli quelle vecchie.\n\nSpook 👻 Il tuo compare.",
+            "description": "{alert} (`{entity_id}`) invia notifiche tramite azioni che non ho trovato.\n\n{notifiers}\n\nL'allarme scatta ancora, ma queste notifiche non arrivano mai.\n\nNell'elenco `notifiers:` dell'allarme, scegli le azioni di notifica che le sostituiscono o togli quelle vecchie.\n\nSpook Il tuo compare.",
             "title": "{alert} invia notifiche tramite azioni che non esistono più"
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa condizioni che non ho trovato.\n\n{conditions}\n\nHome Assistant non può caricare questa automazione finché manca un tipo di condizione.\n\n[Modifica l'automazione]({edit}) e scegli un'altra condizione, oppure ripristina l'integrazione che la forniva.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa condizioni che non ho trovato.\n\n{conditions}\n\nHome Assistant non può caricare questa automazione finché manca un tipo di condizione.\n\n[Modifica l'automazione]({edit}) e scegli un'altra condizione, oppure ripristina l'integrazione che la forniva.\n\nSpook Il tuo compare.",
             "title": "{automation} usa condizioni che non ho trovato"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa attivazioni che non ho trovato.\n\n{triggers}\n\nHome Assistant non può caricare questa automazione finché manca un tipo di attivazione.\n\n[Modifica l'automazione]({edit}) e scegli un'altra attivazione, oppure ripristina l'integrazione che la forniva.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa attivazioni che non ho trovato.\n\n{triggers}\n\nHome Assistant non può caricare questa automazione finché manca un tipo di attivazione.\n\n[Modifica l'automazione]({edit}) e scegli un'altra attivazione, oppure ripristina l'integrazione che la forniva.\n\nSpook Il tuo compare.",
             "title": "{automation} usa attivazioni che non ho trovato"
         },
         "empty_areas": {
@@ -1364,7 +1364,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "L'area {area} non ha dispositivi, né entità, e niente la menziona.\n\nRimuovila, oppure tienila e Spook non la menzionerà più.\n\nSpook 👻 Il tuo compare.",
+                        "description": "L'area {area} non ha dispositivi, né entità, e niente la menziona.\n\nRimuovila, oppure tienila e Spook non la menzionerà più.\n\nSpook Il tuo compare.",
                         "menu_options": {
                             "ignore": "Tienilo e non dirmelo più",
                             "manage": "Lo sistemo da solo",
@@ -1385,7 +1385,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "Il piano {floor} non ha aree, e niente lo menziona.\n\nRimuovilo, oppure tienilo e Spook non lo menzionerà più.\n\nSpook 👻 Il tuo compare.",
+                        "description": "Il piano {floor} non ha aree, e niente lo menziona.\n\nRimuovilo, oppure tienilo e Spook non lo menzionerà più.\n\nSpook Il tuo compare.",
                         "menu_options": {
                             "ignore": "Tienilo e non dirmelo più",
                             "manage": "Lo sistemo da solo",
@@ -1403,7 +1403,7 @@
                 "step": {
                     "init": {
                         "title": "La tua plancia energia usa entità che non ho trovato",
-                        "description": "La tua plancia energia usa entità che non ho trovato.\n\n{entities}\n\nLa plancia non riceve nuove letture da queste. Se un sensore è stato rinominato, sceglilo di nuovo nelle [Impostazioni energia](/config/energy) per tenere la sua cronologia sulla plancia.\n\nPosso togliere le voci segnate come eliminate. Rimuovere un contatore toglie la sua fonte o il suo dispositivo dalla plancia, compresa la sua cronologia. Rimuovere un prezzo o un costo cancella solo quell'impostazione. Le statistiche restano salvate. Controlla tu le altre voci, oppure dimmi di saltarle.\n\nSpook 👻 Il tuo compare.",
+                        "description": "La tua plancia energia usa entità che non ho trovato.\n\n{entities}\n\nLa plancia non riceve nuove letture da queste. Se un sensore è stato rinominato, sceglilo di nuovo nelle [Impostazioni energia](/config/energy) per tenere la sua cronologia sulla plancia.\n\nPosso togliere le voci segnate come eliminate. Rimuovere un contatore toglie la sua fonte o il suo dispositivo dalla plancia, compresa la sua cronologia. Rimuovere un prezzo o un costo cancella solo quell'impostazione. Le statistiche restano salvate. Controlla tu le altre voci, oppure dimmi di saltarle.\n\nSpook Il tuo compare.",
                         "menu_options": {
                             "remove": "Togli quelle eliminate dalla configurazione energia",
                             "manage": "Lo faccio da solo",
@@ -1420,15 +1420,15 @@
             }
         },
         "lovelace_missing_resources": {
-            "description": "Queste risorse delle plance puntano a file che non ho trovato.\n\n{resources}\n\nUna scheda che ne ha bisogno non si carica. Di solito la scheda personalizzata è stata rimossa, e la sua risorsa è rimasta.\n\nApri la [pagina Risorse](/config/lovelace/resources) e correggi o rimuovi queste risorse. Si trova dietro i tre puntini, in alto a destra, nella pagina Plance.\n\nSpook 👻 Il tuo compare.",
+            "description": "Queste risorse delle plance puntano a file che non ho trovato.\n\n{resources}\n\nUna scheda che ne ha bisogno non si carica. Di solito la scheda personalizzata è stata rimossa, e la sua risorsa è rimasta.\n\nApri la [pagina Risorse](/config/lovelace/resources) e correggi o rimuovi queste risorse. Si trova dietro i tre puntini, in alto a destra, nella pagina Plance.\n\nSpook Il tuo compare.",
             "title": "Risorse delle plance che puntano a file che non esistono più"
         },
         "lovelace_missing_resources_yaml": {
-            "description": "Queste risorse delle plance puntano a file che non ho trovato.\n\n{resources}\n\nUna scheda che ne ha bisogno non si carica. Di solito la scheda personalizzata è stata rimossa, e la sua risorsa è rimasta.\n\nQueste risorse si trovano nella tua configurazione YAML. Nella sezione `resources:` della configurazione delle tue plance, correggile o rimuovile.\n\nSpook 👻 Il tuo compare.",
+            "description": "Queste risorse delle plance puntano a file che non ho trovato.\n\n{resources}\n\nUna scheda che ne ha bisogno non si carica. Di solito la scheda personalizzata è stata rimossa, e la sua risorsa è rimasta.\n\nQueste risorse si trovano nella tua configurazione YAML. Nella sezione `resources:` della configurazione delle tue plance, correggile o rimuovile.\n\nSpook Il tuo compare.",
             "title": "Risorse delle plance che puntano a file che non esistono più"
         },
         "lovelace_unknown_area_references": {
-            "description": "{dashboard} usa aree che non ho trovato in casa tua.\n\n{areas}\n\nLe schede che usano queste aree non riescono a trovare i dispositivi al loro interno.\n\n[Modifica la plancia]({edit}) e scegli le aree che intendevi, oppure rimuovi quelle vecchie.\n\nSpook 👻 Il tuo compare.",
+            "description": "{dashboard} usa aree che non ho trovato in casa tua.\n\n{areas}\n\nLe schede che usano queste aree non riescono a trovare i dispositivi al loro interno.\n\n[Modifica la plancia]({edit}) e scegli le aree che intendevi, oppure rimuovi quelle vecchie.\n\nSpook Il tuo compare.",
             "title": "{dashboard} usa aree che non esistono più"
         },
         "min_max_unknown_sources": {
@@ -1441,7 +1441,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "{helper} (`{entity_id}`) combina letture di sensori che non ho trovato.\n\n{sources}\n\nQuesti sensori non contribuiscono con nessuna lettura al risultato.\n\nScegli dei sensori sostitutivi nelle impostazioni dell'aiutante, lasciami rimuovere quelli segnati come eliminati, oppure dimmi di saltarli.\n\nSpook 👻 Il tuo compare.",
+                        "description": "{helper} (`{entity_id}`) combina letture di sensori che non ho trovato.\n\n{sources}\n\nQuesti sensori non contribuiscono con nessuna lettura al risultato.\n\nScegli dei sensori sostitutivi nelle impostazioni dell'aiutante, lasciami rimuovere quelli segnati come eliminati, oppure dimmi di saltarli.\n\nSpook Il tuo compare.",
                         "menu_options": {
                             "ignore": "Tienili e non dirmelo più",
                             "manage": "Lo sistemo da solo",
@@ -1459,7 +1459,7 @@
                 "step": {
                     "init": {
                         "title": "Statistiche a lungo termine senza un'entità",
-                        "description": "Home Assistant conserva statistiche a lungo termine per questi, e nessuna entità va più con loro.\n\n{statistics}\n\nDi solito un sensore è stato rimosso e la sua cronologia è rimasta. Occupano spazio nel tuo database, e compaiono come scelte nei grafici e nella plancia energia.\n\nPosso cancellarle. Questo butta via la cronologia per sempre, quindi prima ricontrollo, e lascio stare tutto ciò che nel frattempo è tornato.\n\nSpook 👻 Il tuo compare.",
+                        "description": "Home Assistant conserva statistiche a lungo termine per questi, e nessuna entità va più con loro.\n\n{statistics}\n\nDi solito un sensore è stato rimosso e la sua cronologia è rimasta. Occupano spazio nel tuo database, e compaiono come scelte nei grafici e nella plancia energia.\n\nPosso cancellarle. Questo butta via la cronologia per sempre, quindi prima ricontrollo, e lascio stare tutto ciò che nel frattempo è tornato.\n\nSpook Il tuo compare.",
                         "menu_options": {
                             "remove": "Cancella queste statistiche",
                             "manage": "Lo faccio da solo",
@@ -1486,7 +1486,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "{person} usa tracker dispositivo che non ho trovato.\n\n{device_trackers}\n\nQuesti tracker non possono aggiornare la posizione di questa persona.\n\nAggiorna tu i tracker, lasciami rimuovere quelli segnati come eliminati, oppure dimmi di saltarli.\n\nSpook 👻 Il tuo compare.",
+                        "description": "{person} usa tracker dispositivo che non ho trovato.\n\n{device_trackers}\n\nQuesti tracker non possono aggiornare la posizione di questa persona.\n\nAggiorna tu i tracker, lasciami rimuovere quelli segnati come eliminati, oppure dimmi di saltarli.\n\nSpook Il tuo compare.",
                         "menu_options": {
                             "ignore": "Tienili e non dirmelo più",
                             "manage": "Lo sistemo da solo",
@@ -1499,28 +1499,28 @@
             "title": "{person} usa tracker che non ho trovato"
         },
         "script_unknown_condition_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa condizioni che non ho trovato.\n\n{conditions}\n\nHome Assistant non può caricare questo script finché manca un tipo di condizione.\n\n[Modifica lo script]({edit}) e scegli un'altra condizione, oppure ripristina l'integrazione che la forniva.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa condizioni che non ho trovato.\n\n{conditions}\n\nHome Assistant non può caricare questo script finché manca un tipo di condizione.\n\n[Modifica lo script]({edit}) e scegli un'altra condizione, oppure ripristina l'integrazione che la forniva.\n\nSpook Il tuo compare.",
             "title": "{script} usa condizioni che non ho trovato"
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa attivazioni che non ho trovato.\n\n{triggers}\n\nHome Assistant non può caricare questo script finché manca un tipo di attivazione.\n\n[Modifica lo script]({edit}) e scegli un'altra attivazione, oppure ripristina l'integrazione che la forniva.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa attivazioni che non ho trovato.\n\n{triggers}\n\nHome Assistant non può caricare questo script finché manca un tipo di attivazione.\n\n[Modifica lo script]({edit}) e scegli un'altra attivazione, oppure ripristina l'integrazione che la forniva.\n\nSpook Il tuo compare.",
             "title": "{script} usa attivazioni che non ho trovato"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) usa ancora nomi di entità che non ho trovato in casa tua.\n\n{entities}\n\nIl modello non può leggere un valore attuale da queste entità.\n\nModifica l'aiutante modello e usa gli ID entità attuali, oppure rimuovi quelli vecchi.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) usa ancora nomi di entità che non ho trovato in casa tua.\n\n{entities}\n\nIl modello non può leggere un valore attuale da queste entità.\n\nModifica l'aiutante modello e usa gli ID entità attuali, oppure rimuovi quelli vecchi.\n\nSpook Il tuo compare.",
             "title": "{helper} usa cose che non esistono più"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) chiama azioni che non ho trovato in Home Assistant.\n\n{services}\n\nIl modello non può eseguire queste azioni.\n\nModifica l'aiutante modello e scegli azioni sostitutive, oppure ripristina l'integrazione che le forniva.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) chiama azioni che non ho trovato in Home Assistant.\n\n{services}\n\nIl modello non può eseguire queste azioni.\n\nModifica l'aiutante modello e scegli azioni sostitutive, oppure ripristina l'integrazione che le forniva.\n\nSpook Il tuo compare.",
             "title": "{helper} chiama azioni che non esistono più"
         },
         "unknown_customized_entities": {
-            "description": "Le tue impostazioni `customize:` nominano entità che non ho trovato.\n\n{entities}\n\nI nomi, le icone o le altre impostazioni che hai scelto qui non valgono più per niente.\n\nModifica `customize:` nella tua configurazione. Sposta le impostazioni sugli ID entità attuali o rimuovi le voci che non ti servono più.\n\nSpook 👻 Il tuo compare.",
+            "description": "Le tue impostazioni `customize:` nominano entità che non ho trovato.\n\n{entities}\n\nI nomi, le icone o le altre impostazioni che hai scelto qui non valgono più per niente.\n\nModifica `customize:` nella tua configurazione. Sposta le impostazioni sugli ID entità attuali o rimuovi le voci che non ti servono più.\n\nSpook Il tuo compare.",
             "title": "Le tue personalizzazioni nominano entità che non ci sono più"
         },
         "unknown_engines": {
             "title": "{pipeline} usa motori vocali che non ci sono più",
-            "description": "{pipeline} si basa su motori vocali che non ho trovato.\n\n{engines}\n\nUna richiesta vocale si ferma quando arriva a un passaggio che ha bisogno di uno di questi motori.\n\nApri questo assistente in [Assistenti vocali](/config/voice-assistants/assistants) e scegli un sostituto per ogni motore mancante.\n\nSpook 👻 Il tuo compare."
+            "description": "{pipeline} si basa su motori vocali che non ho trovato.\n\n{engines}\n\nUna richiesta vocale si ferma quando arriva a un passaggio che ha bisogno di uno di questi motori.\n\nApri questo assistente in [Assistenti vocali](/config/voice-assistants/assistants) e scegli un sostituto per ogni motore mancante.\n\nSpook Il tuo compare."
         },
         "unknown_helper_source_references": {
             "fix_flow": {
@@ -1531,7 +1531,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "{helper} (`{domain}`, `{entity_id}`) usa origini che non ho trovato.\n\n{sources}\n\nL'aiutante non può ricevere aggiornamenti da queste origini. {usage}\n\nControlla tu le impostazioni delle origini, oppure dimmi di saltare questo aiutante. Se ogni origine mancante risulta eliminata, posso rimuovere l'intero aiutante.\n\nSpook 👻 Il tuo compare.",
+                        "description": "{helper} (`{domain}`, `{entity_id}`) usa origini che non ho trovato.\n\n{sources}\n\nL'aiutante non può ricevere aggiornamenti da queste origini. {usage}\n\nControlla tu le impostazioni delle origini, oppure dimmi di saltare questo aiutante. Se ogni origine mancante risulta eliminata, posso rimuovere l'intero aiutante.\n\nSpook Il tuo compare.",
                         "menu_options": {
                             "ignore": "Tienilo e non dirmelo più",
                             "manage": "Lo sistemo da solo",
@@ -1551,7 +1551,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "Il progetto {blueprint} non è usato da nessun {domain}.\n\nRimuovilo, oppure tienilo e Spook non lo menzionerà più.\n\nSpook 👻 Il tuo compare.",
+                        "description": "Il progetto {blueprint} non è usato da nessun {domain}.\n\nRimuovilo, oppure tienilo e Spook non lo menzionerà più.\n\nSpook Il tuo compare.",
                         "menu_options": {
                             "ignore": "Tienilo e non dirmelo più",
                             "manage": "Lo sistemo da solo",
@@ -1572,7 +1572,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "L'etichetta {label} non è applicata a nessuna entità, dispositivo o area, e niente la menziona.\n\nRimuovila, oppure tienila e Spook non la menzionerà più.\n\nSpook 👻 Il tuo compare.",
+                        "description": "L'etichetta {label} non è applicata a nessuna entità, dispositivo o area, e niente la menziona.\n\nRimuovila, oppure tienila e Spook non la menzionerà più.\n\nSpook Il tuo compare.",
                         "menu_options": {
                             "ignore": "Tienilo e non dirmelo più",
                             "manage": "Lo sistemo da solo",
@@ -1585,7 +1585,7 @@
             "title": "Etichetta non usata: {label}"
         },
         "notify_unknown_group_members": {
-            "description": "Il gruppo di notifica `{group}` invia messaggi tramite azioni che non ho trovato.\n\n{members}\n\nGli altri membri ricevono ancora le loro notifiche. Questi destinatari non ricevono niente.\n\nNell'elenco `services:` del gruppo, usa le azioni di notifica attuali o togli quelle vecchie.\n\nSpook 👻 Il tuo compare.",
+            "description": "Il gruppo di notifica `{group}` invia messaggi tramite azioni che non ho trovato.\n\n{members}\n\nGli altri membri ricevono ancora le loro notifiche. Questi destinatari non ricevono niente.\n\nNell'elenco `services:` del gruppo, usa le azioni di notifica attuali o togli quelle vecchie.\n\nSpook Il tuo compare.",
             "title": "{group} invia notifiche tramite azioni che non esistono più"
         },
         "lovelace_duplicate_resources": {
@@ -1594,7 +1594,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} è una risorsa delle plance più di una volta",
-                        "description": "Questa risorsa delle plance è elencata più di una volta. Volte elencata: {count}\n\n{resources}\n\nIl browser carica ogni copia. La scheda si registra con la prima, e la successiva fallisce, il che sembra una scheda rotta. Di solito una risorsa per una nuova versione è stata aggiunta accanto a quella vecchia.\n\nPosso togliere le copie in più e tenere quella aggiunta per ultima.\n\nSpook 👻 Il tuo compare.",
+                        "description": "Questa risorsa delle plance è elencata più di una volta. Volte elencata: {count}\n\n{resources}\n\nIl browser carica ogni copia. La scheda si registra con la prima, e la successiva fallisce, il che sembra una scheda rotta. Di solito una risorsa per una nuova versione è stata aggiunta accanto a quella vecchia.\n\nPosso togliere le copie in più e tenere quella aggiunta per ultima.\n\nSpook Il tuo compare.",
                         "menu_options": {
                             "remove": "Ripulisci le copie di troppo e tieni la più recente",
                             "ignore": "Lasciale stare, e non dirmelo più",
@@ -1611,15 +1611,15 @@
         },
         "lovelace_unknown_service_references": {
             "title": "{dashboard} chiama azioni che non esistono più",
-            "description": "[{dashboard}]({edit}) chiama azioni che non ho trovato in Home Assistant.\n\n{services}\n\nUn pulsante che chiama una di queste azioni non fa niente quando lo selezioni.\n\n[Modifica la plancia]({edit}) e scegli le azioni che le sostituiscono, oppure ripristina l'integrazione che le forniva.\n\nSpook 👻 Il tuo compare."
+            "description": "[{dashboard}]({edit}) chiama azioni che non ho trovato in Home Assistant.\n\n{services}\n\nUn pulsante che chiama una di queste azioni non fa niente quando lo selezioni.\n\n[Modifica la plancia]({edit}) e scegli le azioni che le sostituiscono, oppure ripristina l'integrazione che le forniva.\n\nSpook Il tuo compare."
         },
         "homekit_unknown_entity_references": {
             "title": "{bridge} nomina entità che non esistono più",
-            "description": "{bridge} usa un filtro con nomi di entità che non ho trovato.\n\n{entities}\n\nUn'entità inclusa con il suo vecchio nome sparisce dall'app Casa. Una nascosta con il suo vecchio nome può ricomparire. Un sensore collegato a un accessorio, come la sua batteria o il campanello, si porta via quella parte dell'accessorio quando sparisce.\n\nApri [HomeKit Bridge](/config/integrations/integration/homekit), seleziona **Configura** su questo bridge e scegli di nuovo le entità. HomeKit collega da solo i sensori a un accessorio, e **Configura** non mostra quei collegamenti: ridai al sensore il suo vecchio ID entità, oppure rimuovi questo bridge e aggiungilo di nuovo.\n\nSpook 👻 Il tuo compare."
+            "description": "{bridge} usa un filtro con nomi di entità che non ho trovato.\n\n{entities}\n\nUn'entità inclusa con il suo vecchio nome sparisce dall'app Casa. Una nascosta con il suo vecchio nome può ricomparire. Un sensore collegato a un accessorio, come la sua batteria o il campanello, si porta via quella parte dell'accessorio quando sparisce.\n\nApri [HomeKit Bridge](/config/integrations/integration/homekit), seleziona **Configura** su questo bridge e scegli di nuovo le entità. HomeKit collega da solo i sensori a un accessorio, e **Configura** non mostra quei collegamenti: ridai al sensore il suo vecchio ID entità, oppure rimuovi questo bridge e aggiungilo di nuovo.\n\nSpook Il tuo compare."
         },
         "homekit_unknown_entity_references_yaml": {
             "title": "{bridge} nomina entità che non esistono più",
-            "description": "{bridge} usa un filtro con nomi di entità che non ho trovato.\n\n{entities}\n\nUn'entità inclusa con il suo vecchio nome sparisce dall'app Casa. Una nascosta con il suo vecchio nome può ricomparire. Un sensore collegato a un accessorio, come la sua batteria o il campanello, si porta via quella parte dell'accessorio quando sparisce.\n\nModifica il `filter` di questo bridge sotto `homekit:` nella tua configurazione YAML. Sostituisci i vecchi nomi o toglili. Un sensore collegato si trova nell'`entity_config` dell'accessorio a cui è collegato.\n\nSpook 👻 Il tuo compare."
+            "description": "{bridge} usa un filtro con nomi di entità che non ho trovato.\n\n{entities}\n\nUn'entità inclusa con il suo vecchio nome sparisce dall'app Casa. Una nascosta con il suo vecchio nome può ricomparire. Un sensore collegato a un accessorio, come la sua batteria o il campanello, si porta via quella parte dell'accessorio quando sparisce.\n\nModifica il `filter` di questo bridge sotto `homekit:` nella tua configurazione YAML. Sostituisci i vecchi nomi o toglili. Un sensore collegato si trova nell'`entity_config` dell'accessorio a cui è collegato.\n\nSpook Il tuo compare."
         },
         "unknown_area_sensors_temperature": {
             "title": "In {area} manca un sensore di temperatura",
@@ -1627,7 +1627,7 @@
                 "step": {
                     "init": {
                         "title": "In {area} manca un sensore di temperatura",
-                        "description": "{area} usa un sensore di temperatura che non ho trovato.\n\n{entities}\n\nAssist e le schede area non possono ricevere una lettura di temperatura da esso.\n\nScegli un sensore sostitutivo nelle impostazioni dell'area, oppure dimmi di saltare questo. Posso cancellare un'impostazione se il suo sensore è segnato come eliminato.\n\nSpook 👻 Il tuo compare.",
+                        "description": "{area} usa un sensore di temperatura che non ho trovato.\n\n{entities}\n\nAssist e le schede area non possono ricevere una lettura di temperatura da esso.\n\nScegli un sensore sostitutivo nelle impostazioni dell'area, oppure dimmi di saltare questo. Posso cancellare un'impostazione se il suo sensore è segnato come eliminato.\n\nSpook Il tuo compare.",
                         "menu_options": {
                             "remove": "Svuota l'impostazione",
                             "manage": "Lo sistemo da solo",
@@ -1648,7 +1648,7 @@
                 "step": {
                     "init": {
                         "title": "{area} ha un sensore di umidità mancante",
-                        "description": "{area} usa un sensore di umidità che non ho trovato.\n\n{entities}\n\nAssist e le schede area non possono ricevere una lettura di umidità da esso.\n\nScegli un sensore sostitutivo nelle impostazioni dell'area, oppure dimmi di saltare questo. Posso cancellare un'impostazione se il suo sensore è segnato come eliminato.\n\nSpook 👻 Il tuo compare.",
+                        "description": "{area} usa un sensore di umidità che non ho trovato.\n\n{entities}\n\nAssist e le schede area non possono ricevere una lettura di umidità da esso.\n\nScegli un sensore sostitutivo nelle impostazioni dell'area, oppure dimmi di saltare questo. Posso cancellare un'impostazione se il suo sensore è segnato come eliminato.\n\nSpook Il tuo compare.",
                         "menu_options": {
                             "remove": "Svuota l'impostazione",
                             "manage": "Lo sistemo da solo",
@@ -1669,7 +1669,7 @@
                 "step": {
                     "init": {
                         "title": "{area} ha sensori di temperatura e umidità mancanti",
-                        "description": "{area} usa sensori di temperatura e umidità che non ho trovato.\n\n{entities}\n\nAssist e le schede area non possono ricevere queste letture da loro.\n\nScegli dei sensori sostitutivi nelle impostazioni dell'area, oppure dimmi di saltare questo. Posso cancellare un'impostazione se il suo sensore è segnato come eliminato.\n\nSpook 👻 Il tuo compare.",
+                        "description": "{area} usa sensori di temperatura e umidità che non ho trovato.\n\n{entities}\n\nAssist e le schede area non possono ricevere queste letture da loro.\n\nScegli dei sensori sostitutivi nelle impostazioni dell'area, oppure dimmi di saltare questo. Posso cancellare un'impostazione se il suo sensore è segnato come eliminato.\n\nSpook Il tuo compare.",
                         "menu_options": {
                             "remove": "Svuota le impostazioni dei sensori eliminati",
                             "manage": "Lo sistemo da solo",
@@ -1686,134 +1686,134 @@
         },
         "automation_unknown_attribute_references": {
             "title": "{automation} legge attributi che non ho trovato",
-            "description": "[{automation}]({edit}) (`{entity_id}`) legge attributi che non ho trovato.\n\n{attributes}\n\nUn controllo su uno di questi attributi può perdersi un cambiamento. Un modello che lo legge non riceve nessun valore.\n\n[Modifica l'automazione]({edit}) e usa un attributo che l'entità fornisce.\n\nSpook 👻 Il tuo compare."
+            "description": "[{automation}]({edit}) (`{entity_id}`) legge attributi che non ho trovato.\n\n{attributes}\n\nUn controllo su uno di questi attributi può perdersi un cambiamento. Un modello che lo legge non riceve nessun valore.\n\n[Modifica l'automazione]({edit}) e usa un attributo che l'entità fornisce.\n\nSpook Il tuo compare."
         },
         "automation_unknown_state_references": {
             "title": "{automation} controlla stati che non ho mai visto",
-            "description": "[{automation}]({edit}) (`{entity_id}`) controlla stati che non ho mai visto.\n\n{states}\n\nUn'attivazione che aspetta uno di questi stati potrebbe non scattare mai. Una condizione che lo cerca potrebbe non verificarsi mai.\n\n[Modifica l'automazione]({edit}) e controlla che sia scritto come lo stato reale dell'entità. `On` e `on` sono diversi.\n\nSpook 👻 Il tuo compare."
+            "description": "[{automation}]({edit}) (`{entity_id}`) controlla stati che non ho mai visto.\n\n{states}\n\nUn'attivazione che aspetta uno di questi stati potrebbe non scattare mai. Una condizione che lo cerca potrebbe non verificarsi mai.\n\n[Modifica l'automazione]({edit}) e controlla che sia scritto come lo stato reale dell'entità. `On` e `on` sono diversi.\n\nSpook Il tuo compare."
         },
         "automation_unknown_trigger_id_references": {
             "title": "{automation} controlla ID attivatore che non invia mai",
-            "description": "[{automation}]({edit}) (`{entity_id}`) controlla ID che non ho trovato in nessuna delle sue attivazioni.\n\n{trigger_ids}\n\nNessuna delle sue attivazioni ha questi ID, quindi una condizione che ne aspetta uno non può mai corrispondere.\n\n[Modifica l'automazione]({edit}) e usa l'ID di un'attivazione esistente, oppure dai l'ID corrispondente all'attivazione che intendevi.\n\nSpook 👻 Il tuo compare."
+            "description": "[{automation}]({edit}) (`{entity_id}`) controlla ID che non ho trovato in nessuna delle sue attivazioni.\n\n{trigger_ids}\n\nNessuna delle sue attivazioni ha questi ID, quindi una condizione che ne aspetta uno non può mai corrispondere.\n\n[Modifica l'automazione]({edit}) e usa l'ID di un'attivazione esistente, oppure dai l'ID corrispondente all'attivazione che intendevi.\n\nSpook Il tuo compare."
         },
         "lovelace_unknown_attribute_references": {
             "title": "{dashboard} legge attributi che non ho trovato",
-            "description": "[{dashboard}]({edit}) legge attributi che non ho trovato.\n\n{attributes}\n\nLe schede non ricevono nessun valore da questi attributi. I controlli di visibilità che hanno bisogno di quei valori non possono corrispondere.\n\n[Modifica la plancia]({edit}) e usa un attributo che l'entità fornisce.\n\nSpook 👻 Il tuo compare."
+            "description": "[{dashboard}]({edit}) legge attributi che non ho trovato.\n\n{attributes}\n\nLe schede non ricevono nessun valore da questi attributi. I controlli di visibilità che hanno bisogno di quei valori non possono corrispondere.\n\n[Modifica la plancia]({edit}) e usa un attributo che l'entità fornisce.\n\nSpook Il tuo compare."
         },
         "lovelace_unknown_state_references": {
             "title": "{dashboard} controlla stati che non ho mai visto",
-            "description": "[{dashboard}]({edit}) controlla stati che non ho mai visto.\n\n{states}\n\nUna condizione di visibilità che cerca uno di questi stati potrebbe non corrispondere mai. Un'immagine scelta per quello stato potrebbe non apparire mai.\n\n[Modifica la plancia]({edit}) e controlla che sia scritto come lo stato reale dell'entità. `On` e `on` sono diversi.\n\nSpook 👻 Il tuo compare."
+            "description": "[{dashboard}]({edit}) controlla stati che non ho mai visto.\n\n{states}\n\nUna condizione di visibilità che cerca uno di questi stati potrebbe non corrispondere mai. Un'immagine scelta per quello stato potrebbe non apparire mai.\n\n[Modifica la plancia]({edit}) e controlla che sia scritto come lo stato reale dell'entità. `On` e `on` sono diversi.\n\nSpook Il tuo compare."
         },
         "lovelace_unknown_view_references": {
             "title": "{dashboard} rimanda a viste che non esistono più",
-            "description": "[{dashboard}]({edit}) rimanda a viste delle plance che non ho trovato.\n\n{paths}\n\nQuesti collegamenti aprono invece la prima vista della plancia di destinazione.\n\n[Modifica la plancia]({edit}) e fai puntare ogni collegamento alla vista che vuoi che apra.\n\nSpook 👻 Il tuo compare."
+            "description": "[{dashboard}]({edit}) rimanda a viste delle plance che non ho trovato.\n\n{paths}\n\nQuesti collegamenti aprono invece la prima vista della plancia di destinazione.\n\n[Modifica la plancia]({edit}) e fai puntare ogni collegamento alla vista che vuoi che apra.\n\nSpook Il tuo compare."
         },
         "script_unknown_attribute_references": {
             "title": "{script} legge attributi che non ho trovato",
-            "description": "[{script}]({edit}) (`{entity_id}`) legge attributi che non ho trovato.\n\n{attributes}\n\nUn controllo su uno di questi attributi può perdersi un cambiamento. Un modello che lo legge non riceve nessun valore.\n\n[Modifica lo script]({edit}) e usa un attributo che l'entità fornisce.\n\nSpook 👻 Il tuo compare."
+            "description": "[{script}]({edit}) (`{entity_id}`) legge attributi che non ho trovato.\n\n{attributes}\n\nUn controllo su uno di questi attributi può perdersi un cambiamento. Un modello che lo legge non riceve nessun valore.\n\n[Modifica lo script]({edit}) e usa un attributo che l'entità fornisce.\n\nSpook Il tuo compare."
         },
         "template_unknown_attribute_references": {
             "title": "{helper} legge attributi che non ho trovato",
-            "description": "[{helper}]({edit}) (`{entity_id}`) legge attributi che non ho trovato.\n\n{attributes}\n\nIl modello non riceve nessun valore quando legge uno di questi attributi.\n\n[Modifica l'aiutante modello]({edit}) e usa attributi che le entità forniscono.\n\nSpook 👻 Il tuo compare."
+            "description": "[{helper}]({edit}) (`{entity_id}`) legge attributi che non ho trovato.\n\n{attributes}\n\nIl modello non riceve nessun valore quando legge uno di questi attributi.\n\n[Modifica l'aiutante modello]({edit}) e usa attributi che le entità forniscono.\n\nSpook Il tuo compare."
         },
         "automation_never_true_templates": {
             "title": "{automation} ha modelli che non possono mai verificarsi",
-            "description": "[{automation}]({edit}) (`{entity_id}`) ha modelli che non possono mai verificarsi, qualunque cosa succeda in casa tua.\n\n{templates}\n\nPer come sono scritti, non restituiscono mai `true`. Una condizione con uno di questi non si verifica mai, un'attivazione non scatta mai, e un'attesa finisce solo allo scadere del timeout. In un `not_to` o `not_from`, non escludono niente.\n\nDi solito sono le virgolette attorno al modello, le parentesi graffe mancanti, oppure `on` dove una condizione vuole `true`. Scopri di più elenca tutte le cause.\n\n[Modifica l'automazione]({edit}) e fai in modo che ogni modello restituisca `true` quando deve verificarsi. Un'attivazione di stato o una condizione di stato non elabora mai un modello nel suo `to`, `from`, `not_to`, `not_from` o `state`: lì usa invece un'attivazione o una condizione modello.\n\nSpook 👻 Il tuo compare."
+            "description": "[{automation}]({edit}) (`{entity_id}`) ha modelli che non possono mai verificarsi, qualunque cosa succeda in casa tua.\n\n{templates}\n\nPer come sono scritti, non restituiscono mai `true`. Una condizione con uno di questi non si verifica mai, un'attivazione non scatta mai, e un'attesa finisce solo allo scadere del timeout. In un `not_to` o `not_from`, non escludono niente.\n\nDi solito sono le virgolette attorno al modello, le parentesi graffe mancanti, oppure `on` dove una condizione vuole `true`. Scopri di più elenca tutte le cause.\n\n[Modifica l'automazione]({edit}) e fai in modo che ogni modello restituisca `true` quando deve verificarsi. Un'attivazione di stato o una condizione di stato non elabora mai un modello nel suo `to`, `from`, `not_to`, `not_from` o `state`: lì usa invece un'attivazione o una condizione modello.\n\nSpook Il tuo compare."
         },
         "script_never_true_templates": {
             "title": "{script} ha modelli che non possono mai verificarsi",
-            "description": "[{script}]({edit}) (`{entity_id}`) ha modelli che non possono mai verificarsi, qualunque cosa succeda in casa tua.\n\n{templates}\n\nPer come sono scritti, non restituiscono mai `true`. Una condizione con uno di questi non si verifica mai, e un'attesa finisce solo allo scadere del timeout. In un `not_to` o `not_from`, un'attesa finisce a ogni cambiamento.\n\nDi solito sono le virgolette attorno al modello, le parentesi graffe mancanti, oppure `on` dove una condizione vuole `true`. Scopri di più elenca tutte le cause.\n\n[Modifica lo script]({edit}) e fai in modo che ogni modello restituisca `true` quando deve verificarsi. Un'attivazione di stato o una condizione di stato non elabora mai un modello nel suo `to`, `from`, `not_to`, `not_from` o `state`: lì usa invece un'attivazione o una condizione modello.\n\nSpook 👻 Il tuo compare."
+            "description": "[{script}]({edit}) (`{entity_id}`) ha modelli che non possono mai verificarsi, qualunque cosa succeda in casa tua.\n\n{templates}\n\nPer come sono scritti, non restituiscono mai `true`. Una condizione con uno di questi non si verifica mai, e un'attesa finisce solo allo scadere del timeout. In un `not_to` o `not_from`, un'attesa finisce a ogni cambiamento.\n\nDi solito sono le virgolette attorno al modello, le parentesi graffe mancanti, oppure `on` dove una condizione vuole `true`. Scopri di più elenca tutte le cause.\n\n[Modifica lo script]({edit}) e fai in modo che ogni modello restituisca `true` quando deve verificarsi. Un'attivazione di stato o una condizione di stato non elabora mai un modello nel suo `to`, `from`, `not_to`, `not_from` o `state`: lì usa invece un'attivazione o una condizione modello.\n\nSpook Il tuo compare."
         },
         "automation_unknown_config_entry_references": {
             "title": "{automation} ha azioni in cui devi scegliere di nuovo un'integrazione",
-            "description": "[{automation}]({edit}) (`{entity_id}`) ha azioni che non possono usare le integrazioni scelte per loro.\n\n{config_entries}\n\nHo trovato una scelta che non esiste più o che appartiene a un'altra integrazione. Un passo che la usa non può essere eseguito.\n\n[Modifica l'automazione]({edit}) e scegli di nuovo l'integrazione in ogni azione interessata.\n\nSpook 👻 Il tuo compare."
+            "description": "[{automation}]({edit}) (`{entity_id}`) ha azioni che non possono usare le integrazioni scelte per loro.\n\n{config_entries}\n\nHo trovato una scelta che non esiste più o che appartiene a un'altra integrazione. Un passo che la usa non può essere eseguito.\n\n[Modifica l'automazione]({edit}) e scegli di nuovo l'integrazione in ogni azione interessata.\n\nSpook Il tuo compare."
         },
         "script_unknown_config_entry_references": {
             "title": "{script} ha azioni in cui devi scegliere di nuovo un'integrazione",
-            "description": "[{script}]({edit}) (`{entity_id}`) ha azioni che non possono usare le integrazioni scelte per loro.\n\n{config_entries}\n\nHo trovato una scelta che non esiste più o che appartiene a un'altra integrazione. Un passo che la usa non può essere eseguito.\n\n[Modifica lo script]({edit}) e scegli di nuovo l'integrazione in ogni azione interessata.\n\nSpook 👻 Il tuo compare."
+            "description": "[{script}]({edit}) (`{entity_id}`) ha azioni che non possono usare le integrazioni scelte per loro.\n\n{config_entries}\n\nHo trovato una scelta che non esiste più o che appartiene a un'altra integrazione. Un passo che la usa non può essere eseguito.\n\n[Modifica lo script]({edit}) e scegli di nuovo l'integrazione in ogni azione interessata.\n\nSpook Il tuo compare."
         },
         "automation_unknown_icons": {
             "title": "{automation} usa icone che non ho trovato",
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa icone che non ho trovato.\n\n{icons}\n\nQueste icone appaiono come spazi vuoti.\n\n[Modifica l'automazione]({edit}) e scegli delle sostitute dal selettore di icone.\n\nSpook 👻 Il tuo compare."
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa icone che non ho trovato.\n\n{icons}\n\nQueste icone appaiono come spazi vuoti.\n\n[Modifica l'automazione]({edit}) e scegli delle sostitute dal selettore di icone.\n\nSpook Il tuo compare."
         },
         "script_unknown_icons": {
             "title": "{script} usa icone che non ho trovato",
-            "description": "[{script}]({edit}) (`{entity_id}`) usa icone che non ho trovato.\n\n{icons}\n\nQueste icone appaiono come spazi vuoti.\n\n[Modifica lo script]({edit}) e scegli delle sostitute dal selettore di icone.\n\nSpook 👻 Il tuo compare."
+            "description": "[{script}]({edit}) (`{entity_id}`) usa icone che non ho trovato.\n\n{icons}\n\nQueste icone appaiono come spazi vuoti.\n\n[Modifica lo script]({edit}) e scegli delle sostitute dal selettore di icone.\n\nSpook Il tuo compare."
         },
         "lovelace_unknown_icons": {
-            "description": "[{dashboard}]({edit}) usa icone che non ho trovato.\n\n{icons}\n\nQueste icone appaiono come spazi vuoti. Ho controllato le Material Design Icons incluse in Home Assistant (versione {version}).\n\n[Modifica la plancia]({edit}) e scegli delle icone sostitute. Per l'icona nella barra laterale, apri le impostazioni della plancia.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{dashboard}]({edit}) usa icone che non ho trovato.\n\n{icons}\n\nQueste icone appaiono come spazi vuoti. Ho controllato le Material Design Icons incluse in Home Assistant (versione {version}).\n\n[Modifica la plancia]({edit}) e scegli delle icone sostitute. Per l'icona nella barra laterale, apri le impostazioni della plancia.\n\nSpook Il tuo compare.",
             "title": "{dashboard} usa icone che non ho trovato"
         },
         "unknown_icons": {
             "title": "Le tue impostazioni usano icone che non compariranno",
-            "description": "Le tue impostazioni usano icone che non ho trovato nelle Material Design Icons incluse in Home Assistant (versione {version}).\n\n{icons}\n\nAl posto di ogni icona compare uno spazio vuoto.\n\nScegli un sostituto dove l'icona è stata impostata. Per un'entità, un aiutante, una zona, un'area, un piano o un'etichetta, apri le sue impostazioni. Per una categoria, apri la lista dove la usi. Per una personalizzazione YAML, modifica `customize:`.\n\nSpook 👻 Il tuo compare."
+            "description": "Le tue impostazioni usano icone che non ho trovato nelle Material Design Icons incluse in Home Assistant (versione {version}).\n\n{icons}\n\nAl posto di ogni icona compare uno spazio vuoto.\n\nScegli un sostituto dove l'icona è stata impostata. Per un'entità, un aiutante, una zona, un'area, un piano o un'etichetta, apri le sue impostazioni. Per una categoria, apri la lista dove la usi. Per una personalizzazione YAML, modifica `customize:`.\n\nSpook Il tuo compare."
         },
         "automation_unknown_user_references": {
             "title": "{automation} nomina account utente che non esistono più",
-            "description": "[{automation}]({edit}) (`{entity_id}`) nomina ancora account utente che non esistono più.\n\n{users}\n\nUn controllo su uno di questi utenti non può più corrispondere a nessuno.\n\n[Modifica l'automazione]({edit}) e scegli gli utenti attuali, oppure rimuovi il controllo.\n\nSpook 👻 Il tuo compare."
+            "description": "[{automation}]({edit}) (`{entity_id}`) nomina ancora account utente che non esistono più.\n\n{users}\n\nUn controllo su uno di questi utenti non può più corrispondere a nessuno.\n\n[Modifica l'automazione]({edit}) e scegli gli utenti attuali, oppure rimuovi il controllo.\n\nSpook Il tuo compare."
         },
         "script_unknown_user_references": {
             "title": "{script} nomina account utente che non esistono più",
-            "description": "[{script}]({edit}) (`{entity_id}`) nomina ancora account utente che non esistono più.\n\n{users}\n\nUn controllo su uno di questi utenti non può più corrispondere a nessuno.\n\n[Modifica lo script]({edit}) e scegli gli utenti attuali, oppure rimuovi il controllo.\n\nSpook 👻 Il tuo compare."
+            "description": "[{script}]({edit}) (`{entity_id}`) nomina ancora account utente che non esistono più.\n\n{users}\n\nUn controllo su uno di questi utenti non può più corrispondere a nessuno.\n\n[Modifica lo script]({edit}) e scegli gli utenti attuali, oppure rimuovi il controllo.\n\nSpook Il tuo compare."
         },
         "lovelace_unknown_user_references": {
             "title": "{dashboard} nomina account utente che non esistono più",
-            "description": "[{dashboard}]({edit}) nomina ancora account utente che non esistono più.\n\n{users}\n\nTutto ciò che è visibile solo a questi utenti è nascosto a tutti. Un'esenzione dalla conferma per loro non vale più.\n\n[Modifica la plancia]({edit}) e aggiorna gli utenti nelle impostazioni interessate, oppure rimuovi le impostazioni che non ti servono più.\n\nSpook 👻 Il tuo compare."
+            "description": "[{dashboard}]({edit}) nomina ancora account utente che non esistono più.\n\n{users}\n\nTutto ciò che è visibile solo a questi utenti è nascosto a tutti. Un'esenzione dalla conferma per loro non vale più.\n\n[Modifica la plancia]({edit}) e aggiorna gli utenti nelle impostazioni interessate, oppure rimuovi le impostazioni che non ti servono più.\n\nSpook Il tuo compare."
         },
         "lovelace_unknown_theme_references": {
             "title": "{dashboard} usa temi che non esistono più",
-            "description": "[{dashboard}]({edit}) chiede temi che non ho trovato.\n\n{themes}\n\nLe schede, le sezioni e le viste che usano questi temi hanno l'aspetto predefinito.\n\n[Modifica la plancia]({edit}) e scegli un altro tema, oppure aggiungi di nuovo il tema mancante.\n\nSpook 👻 Il tuo compare."
+            "description": "[{dashboard}]({edit}) chiede temi che non ho trovato.\n\n{themes}\n\nLe schede, le sezioni e le viste che usano questi temi hanno l'aspetto predefinito.\n\n[Modifica la plancia]({edit}) e scegli un altro tema, oppure aggiungi di nuovo il tema mancante.\n\nSpook Il tuo compare."
         },
         "template_unknown_entity_references_yaml": {
             "title": "{name} usa cose che non esistono più",
-            "description": "{name} (`{entity_id}`) usa ancora nomi di entità che non ho trovato in casa tua.\n\n{entities}\n\nIl modello non può leggere un valore attuale da queste entità.\n\nNella sezione `template:` della tua configurazione YAML, usa gli ID entità attuali, oppure rimuovi quelli vecchi. Poi ricarica le tue entità modello.\n\nSpook 👻 Il tuo compare."
+            "description": "{name} (`{entity_id}`) usa ancora nomi di entità che non ho trovato in casa tua.\n\n{entities}\n\nIl modello non può leggere un valore attuale da queste entità.\n\nNella sezione `template:` della tua configurazione YAML, usa gli ID entità attuali, oppure rimuovi quelli vecchi. Poi ricarica le tue entità modello.\n\nSpook Il tuo compare."
         },
         "template_unknown_service_references_yaml": {
             "title": "{name} chiama azioni che non esistono più",
-            "description": "{name} (`{entity_id}`) chiama azioni che non ho trovato in Home Assistant.\n\n{services}\n\nIl modello non può eseguire queste azioni.\n\nNella sezione `template:` della tua configurazione YAML, scegli azioni sostitutive, oppure ripristina l'integrazione che le forniva. Poi ricarica le tue entità modello.\n\nSpook 👻 Il tuo compare."
+            "description": "{name} (`{entity_id}`) chiama azioni che non ho trovato in Home Assistant.\n\n{services}\n\nIl modello non può eseguire queste azioni.\n\nNella sezione `template:` della tua configurazione YAML, scegli azioni sostitutive, oppure ripristina l'integrazione che le forniva. Poi ricarica le tue entità modello.\n\nSpook Il tuo compare."
         },
         "script_unknown_state_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) controlla stati che non ho mai visto.\n\n{states}\n\nUn'attivazione che aspetta uno di questi stati potrebbe non scattare mai. Una condizione che lo cerca potrebbe non verificarsi mai.\n\n[Modifica lo script]({edit}) e controlla che sia scritto come lo stato reale dell'entità. `On` e `on` sono diversi.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) controlla stati che non ho mai visto.\n\n{states}\n\nUn'attivazione che aspetta uno di questi stati potrebbe non scattare mai. Una condizione che lo cerca potrebbe non verificarsi mai.\n\n[Modifica lo script]({edit}) e controlla che sia scritto come lo stato reale dell'entità. `On` e `on` sono diversi.\n\nSpook Il tuo compare.",
             "title": "{script} controlla stati che non ho mai visto"
         },
         "template_unknown_attribute_references_yaml": {
-            "description": "{name} (`{entity_id}`) legge attributi che non ho trovato.\n\n{attributes}\n\nIl modello non riceve nessun valore quando legge uno di questi attributi.\n\nNella sezione `template:` della tua configurazione YAML, usa attributi che le entità forniscono. Poi ricarica le tue entità modello.\n\nSpook 👻 Il tuo compare.",
+            "description": "{name} (`{entity_id}`) legge attributi che non ho trovato.\n\n{attributes}\n\nIl modello non riceve nessun valore quando legge uno di questi attributi.\n\nNella sezione `template:` della tua configurazione YAML, usa attributi che le entità forniscono. Poi ricarica le tue entità modello.\n\nSpook Il tuo compare.",
             "title": "{name} legge attributi che non ho trovato"
         },
         "lovelace_public_www_files": {
             "title": "Chiunque può scaricare i file in {folder}",
-            "description": "La cartella `{folder}` contiene file che non sono codice per le plance, e non ho trovato nessun collegamento a essi. File: {count}\n\n{files}\n\nHome Assistant serve la cartella `www` su `/local/` senza accesso. Chiunque possa raggiungere il tuo Home Assistant, e conosca o indovini il nome di un file, può scaricarlo. Di solito è un'integrazione che salva qui dei file per una plancia, come le istantanee delle telecamere.\n\nScopri quale integrazione scrive qui, e se può salvare i suoi file altrove. Sono usati da qualche parte dove non ho guardato, o va bene che siano pubblici? Ignora questa riparazione, e lascerò stare questa cartella. Scopri di più dice dove ho guardato.\n\nSpook 👻 Il tuo compare."
+            "description": "La cartella `{folder}` contiene file che non sono codice per le plance, e non ho trovato nessun collegamento a essi. File: {count}\n\n{files}\n\nHome Assistant serve la cartella `www` su `/local/` senza accesso. Chiunque possa raggiungere il tuo Home Assistant, e conosca o indovini il nome di un file, può scaricarlo. Di solito è un'integrazione che salva qui dei file per una plancia, come le istantanee delle telecamere.\n\nScopri quale integrazione scrive qui, e se può salvare i suoi file altrove. Sono usati da qualche parte dove non ho guardato, o va bene che siano pubblici? Ignora questa riparazione, e lascerò stare questa cartella. Scopri di più dice dove ho guardato.\n\nSpook Il tuo compare."
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa funzioni di modello in un punto dove i modelli non possono usarle.\n\n{limited_functions}\n\nAlcuni modelli vengono elaborati dove non si può consultare niente della tua casa: i `trigger_variables`, parti di un'attivazione come l'`at` di un'attivazione orario, un `enabled` con un modello, e le attivazioni di un `wait_for_trigger`. Lì queste falliscono ogni volta. Nei `trigger_variables`, l'automazione non viene mai eseguita. In un'attivazione, quell'attivazione non scatta mai.\n\n[Modifica l'automazione]({edit}). Per i `trigger_variables` e le attivazioni, usa un valore fisso, oppure fai scattare l'attivazione su ciò che cambia. Per l'`enabled` di una condizione, mettici accanto una condizione modello. Per un `wait_for_trigger`, calcola il valore in un passo `variables` prima di esso.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa funzioni di modello in un punto dove i modelli non possono usarle.\n\n{limited_functions}\n\nAlcuni modelli vengono elaborati dove non si può consultare niente della tua casa: i `trigger_variables`, parti di un'attivazione come l'`at` di un'attivazione orario, un `enabled` con un modello, e le attivazioni di un `wait_for_trigger`. Lì queste falliscono ogni volta. Nei `trigger_variables`, l'automazione non viene mai eseguita. In un'attivazione, quell'attivazione non scatta mai.\n\n[Modifica l'automazione]({edit}). Per i `trigger_variables` e le attivazioni, usa un valore fisso, oppure fai scattare l'attivazione su ciò che cambia. Per l'`enabled` di una condizione, mettici accanto una condizione modello. Per un `wait_for_trigger`, calcola il valore in un passo `variables` prima di esso.\n\nSpook Il tuo compare.",
             "title": "{automation} usa funzioni di modello dove non possono funzionare"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ha attivazioni evento che aspettano un dispositivo che Home Assistant ha diviso in un dispositivo per integrazione.\n\n{split_device_event_triggers}\n\nDa Home Assistant 2026.8, ogni parte ha un ID suo, e gli eventi arrivano con il nuovo ID. Queste attivazioni non scattano mai.\n\n[Modifica l'automazione]({edit}) e, nei dati evento di ogni attivazione, sostituisci il vecchio `device_id` con quello nuovo elencato sopra. Fai lo stesso per ogni `wait_for_trigger` nelle azioni.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ha attivazioni evento che aspettano un dispositivo che Home Assistant ha diviso in un dispositivo per integrazione.\n\n{split_device_event_triggers}\n\nDa Home Assistant 2026.8, ogni parte ha un ID suo, e gli eventi arrivano con il nuovo ID. Queste attivazioni non scattano mai.\n\n[Modifica l'automazione]({edit}) e, nei dati evento di ogni attivazione, sostituisci il vecchio `device_id` con quello nuovo elencato sopra. Fai lo stesso per ogni `wait_for_trigger` nelle azioni.\n\nSpook Il tuo compare.",
             "title": "{automation} aspetta eventi da dispositivi che sono stati divisi"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa dispositivi che Home Assistant ha diviso in un dispositivo per integrazione.\n\n{split_devices}\n\nDa Home Assistant 2026.8, un dispositivo che apparteneva a più integrazioni è un dispositivo per integrazione, ognuno con un ID suo. Per ora il vecchio ID raggiunge ancora i nuovi dispositivi, quindi funziona ancora fino a Home Assistant 2027.8.\n\n[Modifica l'automazione]({edit}) e scegli di nuovo il dispositivo: l'editor propone quello che ha preso il suo posto.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa dispositivi che Home Assistant ha diviso in un dispositivo per integrazione.\n\n{split_devices}\n\nDa Home Assistant 2026.8, un dispositivo che apparteneva a più integrazioni è un dispositivo per integrazione, ognuno con un ID suo. Per ora il vecchio ID raggiunge ancora i nuovi dispositivi, quindi funziona ancora fino a Home Assistant 2027.8.\n\n[Modifica l'automazione]({edit}) e scegli di nuovo il dispositivo: l'editor propone quello che ha preso il suo posto.\n\nSpook Il tuo compare.",
             "title": "{automation} usa dispositivi che sono stati divisi"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ha modelli che confrontano uno stato con un numero, oppure con `true` o `false`.\n\n{states_compared}\n\nUno stato è sempre testo, anche quando sembra un numero. Quindi il controllo dà sempre lo stesso risultato, e l'attivazione, la condizione o il passo in cui si trova non fa mai quello che sembra.\n\n[Modifica l'automazione]({edit}) e confronta con del testo, come `is_state('switch.kitchen', 'on')`, oppure trasforma prima lo stato in un numero: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ha modelli che confrontano uno stato con un numero, oppure con `true` o `false`.\n\n{states_compared}\n\nUno stato è sempre testo, anche quando sembra un numero. Quindi il controllo dà sempre lo stesso risultato, e l'attivazione, la condizione o il passo in cui si trova non fa mai quello che sembra.\n\n[Modifica l'automazione]({edit}) e confronta con del testo, come `is_state('switch.kitchen', 'on')`, oppure trasforma prima lo stato in un numero: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Il tuo compare.",
             "title": "{automation} confronta stati con numeri"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ha modelli che fanno calcoli con uno stato così com'è.\n\n{states_as_numbers}\n\nUno stato è sempre testo, anche quando sembra un numero. Il modello si ferma lì, quindi l'attivazione, la condizione o il passo in cui si trova fallisce ogni volta.\n\n[Modifica l'automazione]({edit}) e trasforma prima lo stato in un numero, con un valore predefinito per quando non lo è: `states('sensor.temperature') | float(0) > 20`, oppure `| int(0)` per i numeri interi.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ha modelli che fanno calcoli con uno stato così com'è.\n\n{states_as_numbers}\n\nUno stato è sempre testo, anche quando sembra un numero. Il modello si ferma lì, quindi l'attivazione, la condizione o il passo in cui si trova fallisce ogni volta.\n\n[Modifica l'automazione]({edit}) e trasforma prima lo stato in un numero, con un valore predefinito per quando non lo è: `states('sensor.temperature') | float(0) > 20`, oppure `| int(0)` per i numeri interi.\n\nSpook Il tuo compare.",
             "title": "{automation} usa stati come numeri"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ha modelli che chiamano funzioni che Home Assistant non ha.\n\n{functions}\n\nUn modello si ferma quando arriva a una di queste, quindi l'attivazione, la condizione o il passo in cui si trova fallisce ogni volta.\n\nDi solito è un errore di battitura, come `state()` al posto di `states()`, oppure una funzione di un'integrazione che non è più installata.\n\n[Modifica l'automazione]({edit}) e usa una funzione che Home Assistant ha, oppure installa di nuovo l'integrazione che la aggiunge.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ha modelli che chiamano funzioni che Home Assistant non ha.\n\n{functions}\n\nUn modello si ferma quando arriva a una di queste, quindi l'attivazione, la condizione o il passo in cui si trova fallisce ogni volta.\n\nDi solito è un errore di battitura, come `state()` al posto di `states()`, oppure una funzione di un'integrazione che non è più installata.\n\n[Modifica l'automazione]({edit}) e usa una funzione che Home Assistant ha, oppure installa di nuovo l'integrazione che la aggiunge.\n\nSpook Il tuo compare.",
             "title": "{automation} chiama funzioni di modello che Home Assistant non ha"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ha modelli che leggono nomi a cui niente dà un valore.\n\n{variables}\n\nUn nome così risulta vuoto, quindi un confronto con esso finisce ogni volta allo stesso modo. Leggi un livello più in profondità, come `sensor.temperature`, e il modello si ferma.\n\nDi solito è testo senza virgolette, come `off` al posto di `'off'`, oppure una variabile che l'automazione non imposta mai.\n\n[Modifica l'automazione]({edit}) e metti le virgolette attorno al testo, oppure dai un valore alla variabile sotto `variables`.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ha modelli che leggono nomi a cui niente dà un valore.\n\n{variables}\n\nUn nome così risulta vuoto, quindi un confronto con esso finisce ogni volta allo stesso modo. Leggi un livello più in profondità, come `sensor.temperature`, e il modello si ferma.\n\nDi solito è testo senza virgolette, come `off` al posto di `'off'`, oppure una variabile che l'automazione non imposta mai.\n\n[Modifica l'automazione]({edit}) e metti le virgolette attorno al testo, oppure dai un valore alla variabile sotto `variables`.\n\nSpook Il tuo compare.",
             "title": "{automation} legge variabili di modello che non ricevono mai un valore"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) passa entità ad azioni che funzionano solo su un altro tipo di entità.\n\n{targets}\n\nUn'azione come `input_number.set_value` funziona solo sulle entità `input_number`. Se le passi un'entità `number`, non fa niente, e l'automazione va avanti come se avesse funzionato.\n\n[Modifica l'automazione]({edit}) e usa l'azione del tipo dell'entità, come `number.set_value` per un'entità `number`, oppure scegli l'entità a cui l'azione era destinata.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) passa entità ad azioni che funzionano solo su un altro tipo di entità.\n\n{targets}\n\nUn'azione come `input_number.set_value` funziona solo sulle entità `input_number`. Se le passi un'entità `number`, non fa niente, e l'automazione va avanti come se avesse funzionato.\n\n[Modifica l'automazione]({edit}) e usa l'azione del tipo dell'entità, come `number.set_value` per un'entità `number`, oppure scegli l'entità a cui l'azione era destinata.\n\nSpook Il tuo compare.",
             "title": "{automation} passa alle azioni il tipo sbagliato di entità"
         },
         "energy_unknown_solar_forecasts": {
@@ -1822,7 +1822,7 @@
                 "step": {
                     "init": {
                         "title": "La tua plancia energia usa previsioni solari che non esistono più",
-                        "description": "I tuoi pannelli solari prendono la previsione da integrazioni che non esistono più.\n\n{config_entries}\n\nLa plancia energia non mostra nessuna previsione per loro. Le impostazioni energia elencano solo le previsioni che esistono, quindi lì non c'è niente da deselezionare.\n\nHai aggiunto di nuovo l'integrazione? Sceglila nelle [Impostazioni energia](/config/energy) sotto i tuoi pannelli solari. Oppure tolgo io quelle vecchie per te. I tuoi pannelli solari e la loro cronologia restano.\n\nSpook 👻 Il tuo compare.",
+                        "description": "I tuoi pannelli solari prendono la previsione da integrazioni che non esistono più.\n\n{config_entries}\n\nLa plancia energia non mostra nessuna previsione per loro. Le impostazioni energia elencano solo le previsioni che esistono, quindi lì non c'è niente da deselezionare.\n\nHai aggiunto di nuovo l'integrazione? Sceglila nelle [Impostazioni energia](/config/energy) sotto i tuoi pannelli solari. Oppure tolgo io quelle vecchie per te. I tuoi pannelli solari e la loro cronologia restano.\n\nSpook Il tuo compare.",
                         "menu_options": {
                             "remove": "Toglile dalla configurazione energia",
                             "manage": "Lo faccio da solo",
@@ -1838,44 +1838,44 @@
             }
         },
         "lovelace_unknown_device_references": {
-            "description": "La plancia [{dashboard}]({edit}) usa dispositivi che non ho trovato in casa tua.\n\n{devices}\n\nUn'azione su questi non fa niente, e una scheda non ne mostra niente.\n\n[Modifica la plancia]({edit}) e scegli il dispositivo che ha preso il loro posto, oppure toglili.\n\nSpook 👻 Il tuo compare.",
+            "description": "La plancia [{dashboard}]({edit}) usa dispositivi che non ho trovato in casa tua.\n\n{devices}\n\nUn'azione su questi non fa niente, e una scheda non ne mostra niente.\n\n[Modifica la plancia]({edit}) e scegli il dispositivo che ha preso il loro posto, oppure toglili.\n\nSpook Il tuo compare.",
             "title": "{dashboard} usa dispositivi che non esistono più"
         },
         "lovelace_unknown_floor_references": {
-            "description": "La plancia [{dashboard}]({edit}) usa piani che non ho trovato in casa tua.\n\n{floors}\n\nUn'azione su questi non fa niente, e una scheda non ne mostra niente.\n\n[Modifica la plancia]({edit}) e scegli i piani che intendevi, oppure toglili.\n\nSpook 👻 Il tuo compare.",
+            "description": "La plancia [{dashboard}]({edit}) usa piani che non ho trovato in casa tua.\n\n{floors}\n\nUn'azione su questi non fa niente, e una scheda non ne mostra niente.\n\n[Modifica la plancia]({edit}) e scegli i piani che intendevi, oppure toglili.\n\nSpook Il tuo compare.",
             "title": "{dashboard} usa piani che non esistono più"
         },
         "lovelace_unknown_label_references": {
-            "description": "La plancia [{dashboard}]({edit}) usa etichette che non ho trovato in casa tua.\n\n{labels}\n\nUn'azione su queste non fa niente, e una scheda non ne mostra niente.\n\n[Modifica la plancia]({edit}) e scegli le etichette che intendevi, oppure toglile.\n\nSpook 👻 Il tuo compare.",
+            "description": "La plancia [{dashboard}]({edit}) usa etichette che non ho trovato in casa tua.\n\n{labels}\n\nUn'azione su queste non fa niente, e una scheda non ne mostra niente.\n\n[Modifica la plancia]({edit}) e scegli le etichette che intendevi, oppure toglile.\n\nSpook Il tuo compare.",
             "title": "{dashboard} usa etichette che non esistono più"
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa funzioni di modello in un punto dove i modelli non possono usarle.\n\n{limited_functions}\n\nUn `enabled` con un modello di una condizione, e le attivazioni di un `wait_for_trigger`, vengono elaborati prima che si possa consultare qualsiasi cosa della tua casa. Lì queste falliscono ogni volta: il passo della condizione fallisce, oppure l'attivazione non viene mai configurata.\n\n[Modifica lo script]({edit}). Per l'`enabled` di una condizione, mettici invece accanto una condizione modello. Per un `wait_for_trigger`, calcola il valore in un passo `variables` prima di esso.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa funzioni di modello in un punto dove i modelli non possono usarle.\n\n{limited_functions}\n\nUn `enabled` con un modello di una condizione, e le attivazioni di un `wait_for_trigger`, vengono elaborati prima che si possa consultare qualsiasi cosa della tua casa. Lì queste falliscono ogni volta: il passo della condizione fallisce, oppure l'attivazione non viene mai configurata.\n\n[Modifica lo script]({edit}). Per l'`enabled` di una condizione, mettici invece accanto una condizione modello. Per un `wait_for_trigger`, calcola il valore in un passo `variables` prima di esso.\n\nSpook Il tuo compare.",
             "title": "{script} usa funzioni di modello dove non possono funzionare"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa dispositivi che Home Assistant ha diviso in un dispositivo per integrazione.\n\n{split_devices}\n\nDa Home Assistant 2026.8, un dispositivo che apparteneva a più integrazioni è un dispositivo per integrazione, ognuno con un ID suo. Per ora il vecchio ID raggiunge ancora i nuovi dispositivi, quindi funziona ancora fino a Home Assistant 2027.8.\n\n[Modifica lo script]({edit}) e scegli di nuovo il dispositivo: l'editor propone quello che ha preso il suo posto.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa dispositivi che Home Assistant ha diviso in un dispositivo per integrazione.\n\n{split_devices}\n\nDa Home Assistant 2026.8, un dispositivo che apparteneva a più integrazioni è un dispositivo per integrazione, ognuno con un ID suo. Per ora il vecchio ID raggiunge ancora i nuovi dispositivi, quindi funziona ancora fino a Home Assistant 2027.8.\n\n[Modifica lo script]({edit}) e scegli di nuovo il dispositivo: l'editor propone quello che ha preso il suo posto.\n\nSpook Il tuo compare.",
             "title": "{script} usa dispositivi che sono stati divisi"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ha modelli che confrontano uno stato con un numero, oppure con `true` o `false`.\n\n{states_compared}\n\nUno stato è sempre testo, anche quando sembra un numero. Quindi il controllo dà sempre lo stesso risultato, e il passo in cui si trova non fa mai quello che sembra.\n\n[Modifica lo script]({edit}) e confronta con del testo, come `is_state('switch.kitchen', 'on')`, oppure trasforma prima lo stato in un numero: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ha modelli che confrontano uno stato con un numero, oppure con `true` o `false`.\n\n{states_compared}\n\nUno stato è sempre testo, anche quando sembra un numero. Quindi il controllo dà sempre lo stesso risultato, e il passo in cui si trova non fa mai quello che sembra.\n\n[Modifica lo script]({edit}) e confronta con del testo, come `is_state('switch.kitchen', 'on')`, oppure trasforma prima lo stato in un numero: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Il tuo compare.",
             "title": "{script} confronta stati con numeri"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ha modelli che fanno calcoli con uno stato così com'è.\n\n{states_as_numbers}\n\nUno stato è sempre testo, anche quando sembra un numero. Il modello si ferma lì, quindi il passo in cui si trova fallisce ogni volta.\n\n[Modifica lo script]({edit}) e trasforma prima lo stato in un numero, con un valore predefinito per quando non lo è: `states('sensor.temperature') | float(0) > 20`, oppure `| int(0)` per i numeri interi.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ha modelli che fanno calcoli con uno stato così com'è.\n\n{states_as_numbers}\n\nUno stato è sempre testo, anche quando sembra un numero. Il modello si ferma lì, quindi il passo in cui si trova fallisce ogni volta.\n\n[Modifica lo script]({edit}) e trasforma prima lo stato in un numero, con un valore predefinito per quando non lo è: `states('sensor.temperature') | float(0) > 20`, oppure `| int(0)` per i numeri interi.\n\nSpook Il tuo compare.",
             "title": "{script} usa stati come numeri"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ha modelli che chiamano funzioni che Home Assistant non ha.\n\n{functions}\n\nUn modello si ferma quando arriva a una di queste, quindi il passo in cui si trova fallisce ogni volta.\n\nDi solito è un errore di battitura, come `state()` al posto di `states()`, oppure una funzione di un'integrazione che non è più installata.\n\n[Modifica lo script]({edit}) e usa una funzione che Home Assistant ha, oppure installa di nuovo l'integrazione che la aggiunge.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ha modelli che chiamano funzioni che Home Assistant non ha.\n\n{functions}\n\nUn modello si ferma quando arriva a una di queste, quindi il passo in cui si trova fallisce ogni volta.\n\nDi solito è un errore di battitura, come `state()` al posto di `states()`, oppure una funzione di un'integrazione che non è più installata.\n\n[Modifica lo script]({edit}) e usa una funzione che Home Assistant ha, oppure installa di nuovo l'integrazione che la aggiunge.\n\nSpook Il tuo compare.",
             "title": "{script} chiama funzioni di modello che Home Assistant non ha"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) passa entità ad azioni che funzionano solo su un altro tipo di entità.\n\n{targets}\n\nUn'azione come `input_number.set_value` funziona solo sulle entità `input_number`. Se le passi un'entità `number`, non fa niente, e lo script va avanti come se avesse funzionato.\n\n[Modifica lo script]({edit}) e usa l'azione del tipo dell'entità, come `number.set_value` per un'entità `number`, oppure scegli l'entità a cui l'azione era destinata.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{script}]({edit}) (`{entity_id}`) passa entità ad azioni che funzionano solo su un altro tipo di entità.\n\n{targets}\n\nUn'azione come `input_number.set_value` funziona solo sulle entità `input_number`. Se le passi un'entità `number`, non fa niente, e lo script va avanti come se avesse funzionato.\n\n[Modifica lo script]({edit}) e usa l'azione del tipo dell'entità, come `number.set_value` per un'entità `number`, oppure scegli l'entità a cui l'azione era destinata.\n\nSpook Il tuo compare.",
             "title": "{script} passa alle azioni il tipo sbagliato di entità"
         },
         "spook_tools_not_selected": {
             "title": "{name} ha assistenti senza gli strumenti di Spook",
-            "description": "In {name}, questi hanno selezionata l'API **Home Assistant**, e non l'API **Spook**.\n\n{assistants}\n\nI miei strumenti arrivavano insieme all'API **Home Assistant**. Ora sono un'API a sé, **Spook**, e un assistente li riceve solo quando è selezionata.\n\n[Apri {name}]({edit}) e seleziona l'API **Spook** nelle impostazioni di ognuno, accanto a **Home Assistant**. Non ti interessano i miei strumenti lì? Ignora questa riparazione.\n\nSpook 👻 Il tuo compare."
+            "description": "In {name}, questi hanno selezionata l'API **Home Assistant**, e non l'API **Spook**.\n\n{assistants}\n\nI miei strumenti arrivavano insieme all'API **Home Assistant**. Ora sono un'API a sé, **Spook**, e un assistente li riceve solo quando è selezionata.\n\n[Apri {name}]({edit}) e seleziona l'API **Spook** nelle impostazioni di ognuno, accanto a **Home Assistant**. Non ti interessano i miei strumenti lì? Ignora questa riparazione.\n\nSpook Il tuo compare."
         },
         "spook_unusable_icon_files": {
             "title": "Non posso usare il file icona {file}",
@@ -1883,7 +1883,7 @@
                 "step": {
                     "init": {
                         "title": "Non posso usare il file icona {file}",
-                        "description": "Ogni file SVG nella cartella `{folder}` della tua configurazione è un'icona, `{icon}` per questo. Non posso usarlo così com'è.\n\n`{folder}/{file}`: {reason}.\n\nFinché non potrò, `{icon}` appare come uno spazio vuoto, ovunque venga usata.\n\nPosso pulirlo nel mio pannello: forme e tratti trasformati in percorsi pieni, trasformazioni applicate, colori tolti, scalato sulla griglia. Vedi il risultato prima che venga salvato qualsiasi cosa. Oppure cambia tu il file. Non doveva essere un'icona? Spostalo fuori dalla cartella.\n\nSpook 👻 Il tuo compare.",
+                        "description": "Ogni file SVG nella cartella `{folder}` della tua configurazione è un'icona, `{icon}` per questo. Non posso usarlo così com'è.\n\n`{folder}/{file}`: {reason}.\n\nFinché non potrò, `{icon}` appare come uno spazio vuoto, ovunque venga usata.\n\nPosso pulirlo nel mio pannello: forme e tratti trasformati in percorsi pieni, trasformazioni applicate, colori tolti, scalato sulla griglia. Vedi il risultato prima che venga salvato qualsiasi cosa. Oppure cambia tu il file. Non doveva essere un'icona? Spostalo fuori dalla cartella.\n\nSpook Il tuo compare.",
                         "menu_options": {
                             "clean_up": "Puliscilo nel pannello di Spook",
                             "manage": "Cambio io il file",
@@ -1900,64 +1900,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) ha modelli nelle sue azioni che non possono mai verificarsi, qualunque cosa succeda in casa tua.\n\n{templates}\n\nPer come sono scritti, non restituiscono mai `true`. Una condizione con uno di questi ferma l'azione lì, e un'attesa finisce solo allo scadere del timeout. In un `not_to` o `not_from`, un'attesa finisce a ogni cambiamento.\n\nDi solito sono le virgolette attorno al modello, le parentesi graffe mancanti, oppure `on` dove una condizione vuole `true`. Scopri di più elenca tutte le cause.\n\n[Modifica l'aiutante modello]({edit}) e fai in modo che ogni modello restituisca `true` quando deve verificarsi. Un'attivazione di stato o una condizione di stato non elabora mai un modello nel suo `to`, `from`, `not_to`, `not_from` o `state`: lì usa invece un'attivazione o una condizione modello.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) ha modelli nelle sue azioni che non possono mai verificarsi, qualunque cosa succeda in casa tua.\n\n{templates}\n\nPer come sono scritti, non restituiscono mai `true`. Una condizione con uno di questi ferma l'azione lì, e un'attesa finisce solo allo scadere del timeout. In un `not_to` o `not_from`, un'attesa finisce a ogni cambiamento.\n\nDi solito sono le virgolette attorno al modello, le parentesi graffe mancanti, oppure `on` dove una condizione vuole `true`. Scopri di più elenca tutte le cause.\n\n[Modifica l'aiutante modello]({edit}) e fai in modo che ogni modello restituisca `true` quando deve verificarsi. Un'attivazione di stato o una condizione di stato non elabora mai un modello nel suo `to`, `from`, `not_to`, `not_from` o `state`: lì usa invece un'attivazione o una condizione modello.\n\nSpook Il tuo compare.",
             "title": "{helper} ha modelli che non possono mai verificarsi"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) ha modelli nelle sue attivazioni, condizioni o azioni che non possono mai verificarsi, qualunque cosa succeda in casa tua.\n\n{templates}\n\nPer come sono scritti, non restituiscono mai `true`. Un'attivazione con uno di questi non scatta mai, quindi l'entità non si aggiorna mai. Una condizione non si verifica mai, e un'attesa finisce solo allo scadere del timeout. In un `not_to` o `not_from`, scattano a ogni cambiamento.\n\nDi solito sono le virgolette attorno al modello, le parentesi graffe mancanti, oppure `on` dove una condizione vuole `true`. Scopri di più elenca tutte le cause.\n\nQuesta entità modello si trova nella tua configurazione YAML. Nella sua sezione `template:`, fai in modo che ogni modello restituisca `true` quando deve verificarsi, poi ricarica le tue entità modello. Un'attivazione di stato o una condizione di stato non elabora mai un modello nel suo `to`, `from`, `not_to`, `not_from` o `state`: lì usa invece un'attivazione o una condizione modello.\n\nSpook 👻 Il tuo compare.",
+            "description": "{name} (`{entity_id}`) ha modelli nelle sue attivazioni, condizioni o azioni che non possono mai verificarsi, qualunque cosa succeda in casa tua.\n\n{templates}\n\nPer come sono scritti, non restituiscono mai `true`. Un'attivazione con uno di questi non scatta mai, quindi l'entità non si aggiorna mai. Una condizione non si verifica mai, e un'attesa finisce solo allo scadere del timeout. In un `not_to` o `not_from`, scattano a ogni cambiamento.\n\nDi solito sono le virgolette attorno al modello, le parentesi graffe mancanti, oppure `on` dove una condizione vuole `true`. Scopri di più elenca tutte le cause.\n\nQuesta entità modello si trova nella tua configurazione YAML. Nella sua sezione `template:`, fai in modo che ogni modello restituisca `true` quando deve verificarsi, poi ricarica le tue entità modello. Un'attivazione di stato o una condizione di stato non elabora mai un modello nel suo `to`, `from`, `not_to`, `not_from` o `state`: lì usa invece un'attivazione o una condizione modello.\n\nSpook Il tuo compare.",
             "title": "{name} ha modelli che non possono mai verificarsi"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) usa aree che non ho trovato in casa tua.\n\n{areas}\n\nUn modello che ne cerca uno non ottiene niente, e un'azione che lo ha come destinatario lo salta.\n\n[Modifica l'aiutante modello]({edit}) e scegli le aree che intendevi, oppure togli quelle vecchie.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) usa aree che non ho trovato in casa tua.\n\n{areas}\n\nUn modello che ne cerca uno non ottiene niente, e un'azione che lo ha come destinatario lo salta.\n\n[Modifica l'aiutante modello]({edit}) e scegli le aree che intendevi, oppure togli quelle vecchie.\n\nSpook Il tuo compare.",
             "title": "{helper} usa aree che non esistono più"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) usa aree che non ho trovato in casa tua.\n\n{areas}\n\nUn modello che ne cerca uno non ottiene niente, e un'azione che lo ha come destinatario lo salta.\n\nQuesta entità modello si trova nella tua configurazione YAML. Nella sua sezione `template:`, scegli le aree che intendevi o togli quelle vecchie, poi ricarica le tue entità modello.\n\nSpook 👻 Il tuo compare.",
+            "description": "{name} (`{entity_id}`) usa aree che non ho trovato in casa tua.\n\n{areas}\n\nUn modello che ne cerca uno non ottiene niente, e un'azione che lo ha come destinatario lo salta.\n\nQuesta entità modello si trova nella tua configurazione YAML. Nella sua sezione `template:`, scegli le aree che intendevi o togli quelle vecchie, poi ricarica le tue entità modello.\n\nSpook Il tuo compare.",
             "title": "{name} usa aree che non esistono più"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) usa dispositivi che non ho trovato in casa tua.\n\n{devices}\n\nUn modello che ne cerca uno non ottiene niente, un'azione che lo ha come destinatario lo salta, e un aiutante collegato a uno perde quel collegamento.\n\nIl più delle volte un dispositivo è stato sostituito. [Modifica l'aiutante modello]({edit}) e scegli quello nuovo, oppure togli quelli vecchi.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) usa dispositivi che non ho trovato in casa tua.\n\n{devices}\n\nUn modello che ne cerca uno non ottiene niente, un'azione che lo ha come destinatario lo salta, e un aiutante collegato a uno perde quel collegamento.\n\nIl più delle volte un dispositivo è stato sostituito. [Modifica l'aiutante modello]({edit}) e scegli quello nuovo, oppure togli quelli vecchi.\n\nSpook Il tuo compare.",
             "title": "{helper} usa dispositivi che non esistono più"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) usa dispositivi che non ho trovato in casa tua.\n\n{devices}\n\nUn modello che ne cerca uno non ottiene niente, e un'azione che lo ha come destinatario lo salta. Un'attivazione, una condizione o un'azione dispositivo viene controllata quando le tue entità modello si caricano: dopo il prossimo ricaricamento o riavvio, questa entità, oppure per un'attivazione o una condizione tutte le tue entità modello, potrebbero non caricarsi.\n\nQuesta entità modello si trova nella tua configurazione YAML. Nella sua sezione `template:`, scegli il dispositivo che ha preso il suo posto o togli quelli vecchi, poi ricarica le tue entità modello.\n\nSpook 👻 Il tuo compare.",
+            "description": "{name} (`{entity_id}`) usa dispositivi che non ho trovato in casa tua.\n\n{devices}\n\nUn modello che ne cerca uno non ottiene niente, e un'azione che lo ha come destinatario lo salta. Un'attivazione, una condizione o un'azione dispositivo viene controllata quando le tue entità modello si caricano: dopo il prossimo ricaricamento o riavvio, questa entità, oppure per un'attivazione o una condizione tutte le tue entità modello, potrebbero non caricarsi.\n\nQuesta entità modello si trova nella tua configurazione YAML. Nella sua sezione `template:`, scegli il dispositivo che ha preso il suo posto o togli quelli vecchi, poi ricarica le tue entità modello.\n\nSpook Il tuo compare.",
             "title": "{name} usa dispositivi che non esistono più"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) usa piani che non ho trovato in casa tua.\n\n{floors}\n\nUn modello che ne cerca uno non ottiene niente, e un'azione che lo ha come destinatario lo salta.\n\n[Modifica l'aiutante modello]({edit}) e scegli i piani che intendevi, oppure togli quelli vecchi.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) usa piani che non ho trovato in casa tua.\n\n{floors}\n\nUn modello che ne cerca uno non ottiene niente, e un'azione che lo ha come destinatario lo salta.\n\n[Modifica l'aiutante modello]({edit}) e scegli i piani che intendevi, oppure togli quelli vecchi.\n\nSpook Il tuo compare.",
             "title": "{helper} usa piani che non esistono più"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) usa piani che non ho trovato in casa tua.\n\n{floors}\n\nUn modello che ne cerca uno non ottiene niente, e un'azione che lo ha come destinatario lo salta.\n\nQuesta entità modello si trova nella tua configurazione YAML. Nella sua sezione `template:`, scegli i piani che intendevi o togli quelli vecchi, poi ricarica le tue entità modello.\n\nSpook 👻 Il tuo compare.",
+            "description": "{name} (`{entity_id}`) usa piani che non ho trovato in casa tua.\n\n{floors}\n\nUn modello che ne cerca uno non ottiene niente, e un'azione che lo ha come destinatario lo salta.\n\nQuesta entità modello si trova nella tua configurazione YAML. Nella sua sezione `template:`, scegli i piani che intendevi o togli quelli vecchi, poi ricarica le tue entità modello.\n\nSpook Il tuo compare.",
             "title": "{name} usa piani che non esistono più"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) usa etichette che non ho trovato in casa tua.\n\n{labels}\n\nUn modello che ne cerca una non ottiene niente, e un'azione che la ha come destinatario la salta.\n\n[Modifica l'aiutante modello]({edit}) e scegli le etichette che intendevi, oppure togli quelle vecchie.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) usa etichette che non ho trovato in casa tua.\n\n{labels}\n\nUn modello che ne cerca una non ottiene niente, e un'azione che la ha come destinatario la salta.\n\n[Modifica l'aiutante modello]({edit}) e scegli le etichette che intendevi, oppure togli quelle vecchie.\n\nSpook Il tuo compare.",
             "title": "{helper} usa etichette che non esistono più"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) usa etichette che non ho trovato in casa tua.\n\n{labels}\n\nUn modello che ne cerca una non ottiene niente, e un'azione che la ha come destinatario la salta.\n\nQuesta entità modello si trova nella tua configurazione YAML. Nella sua sezione `template:`, scegli le etichette che intendevi o togli quelle vecchie, poi ricarica le tue entità modello.\n\nSpook 👻 Il tuo compare.",
+            "description": "{name} (`{entity_id}`) usa etichette che non ho trovato in casa tua.\n\n{labels}\n\nUn modello che ne cerca una non ottiene niente, e un'azione che la ha come destinatario la salta.\n\nQuesta entità modello si trova nella tua configurazione YAML. Nella sua sezione `template:`, scegli le etichette che intendevi o togli quelle vecchie, poi ricarica le tue entità modello.\n\nSpook Il tuo compare.",
             "title": "{name} usa etichette che non esistono più"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) controlla stati che non ho mai visto.\n\n{states}\n\nUn modello che confronta un'entità con uno di questi non è mai vero, e una condizione nelle sue azioni che ne cerca uno non si verifica mai.\n\n[Modifica l'aiutante modello]({edit}) e controlla che sia scritto come lo stato reale dell'entità. `On` e `on` sono diversi.\n\nSpook 👻 Il tuo compare.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) controlla stati che non ho mai visto.\n\n{states}\n\nUn modello che confronta un'entità con uno di questi non è mai vero, e una condizione nelle sue azioni che ne cerca uno non si verifica mai.\n\n[Modifica l'aiutante modello]({edit}) e controlla che sia scritto come lo stato reale dell'entità. `On` e `on` sono diversi.\n\nSpook Il tuo compare.",
             "title": "{helper} controlla stati che non ho mai visto"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) controlla stati che non ho mai visto.\n\n{states}\n\nUn modello che confronta un'entità con uno di questi non è mai vero, un'attivazione che ne aspetta uno non scatta mai, e una condizione che ne cerca uno non si verifica mai.\n\nQuesta entità modello si trova nella tua configurazione YAML. Nella sua sezione `template:`, controlla che sia scritto come lo stato reale dell'entità, poi ricarica le tue entità modello. `On` e `on` sono diversi.\n\nSpook 👻 Il tuo compare.",
+            "description": "{name} (`{entity_id}`) controlla stati che non ho mai visto.\n\n{states}\n\nUn modello che confronta un'entità con uno di questi non è mai vero, un'attivazione che ne aspetta uno non scatta mai, e una condizione che ne cerca uno non si verifica mai.\n\nQuesta entità modello si trova nella tua configurazione YAML. Nella sua sezione `template:`, controlla che sia scritto come lo stato reale dell'entità, poi ricarica le tue entità modello. `On` e `on` sono diversi.\n\nSpook Il tuo compare.",
             "title": "{name} controlla stati che non ho mai visto"
         },
         "unknown_integration_entities": {
             "title": "Entità lasciate indietro da {domain}",
-            "description": "Home Assistant non trova l'integrazione `{domain}`, e ha ancora queste sue entità.\n\n{entities}\n\nNiente le aggiorna più. Di solito l'integrazione è stata rimossa da `custom_components`, la sua versione è bloccata, o il suo manifest non si può leggere. Per gli ultimi due casi, Home Assistant registra un errore a ogni avvio.\n\nLa usi ancora? Installala di nuovo, o una versione non bloccata, e riavvia Home Assistant. Non ti serve più? Elimina ogni entità nella [pagina Entità](/config/entities): selezionala, apri le sue impostazioni e seleziona **Elimina**.\n\nSpook 👻 Il tuo compare."
+            "description": "Home Assistant non trova l'integrazione `{domain}`, e ha ancora queste sue entità.\n\n{entities}\n\nNiente le aggiorna più. Di solito l'integrazione è stata rimossa da `custom_components`, la sua versione è bloccata, o il suo manifest non si può leggere. Per gli ultimi due casi, Home Assistant registra un errore a ogni avvio.\n\nLa usi ancora? Installala di nuovo, o una versione non bloccata, e riavvia Home Assistant. Non ti serve più? Elimina ogni entità nella [pagina Entità](/config/entities): selezionala, apri le sue impostazioni e seleziona **Elimina**.\n\nSpook Il tuo compare."
         },
         "unknown_integration_option_references": {
             "title": "{title} usa nelle sue opzioni entità che non ci sono più",
-            "description": "Le opzioni di {title} ({integration}) usano entità che non ci sono più.\n\n{entities}\n\nUn'integrazione non viene a sapere di un'entità eliminata o rinominata nelle sue opzioni. Continua a lavorare con una che non c'è.\n\nApri l'[integrazione {integration}](/config/integrations/integration/{domain}), seleziona **Configura** su {title} e scegli le entità che deve usare adesso. Non cambio le opzioni di un'altra integrazione.\n\nSpook 👻 Il tuo compare."
+            "description": "Le opzioni di {title} ({integration}) usano entità che non ci sono più.\n\n{entities}\n\nUn'integrazione non viene a sapere di un'entità eliminata o rinominata nelle sue opzioni. Continua a lavorare con una che non c'è.\n\nApri l'[integrazione {integration}](/config/integrations/integration/{domain}), seleziona **Configura** su {title} e scegli le entità che deve usare adesso. Non cambio le opzioni di un'altra integrazione.\n\nSpook Il tuo compare."
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper} usa entità di origine che non ho trovato",
-            "description": "L'aiutante {helper} (`{domain}`, `{entity_id}`) usa entità di origine che non ho trovato.\n\n{sources}\n\nSenza le sue origini questo aiutante non funziona. Un'origine di un'integrazione che si sta ancora avviando sembra identica: in quel caso questa riparazione sparisce da sola.\n\nNella tua configurazione YAML, fai puntare l'aiutante all'entità che ha preso il suo posto, oppure rimuovi l'aiutante. Poi riavvia Home Assistant, o ricarica l'aiutante se si può ricaricare.\n\nSpook 👻 Il tuo compare."
+            "description": "L'aiutante {helper} (`{domain}`, `{entity_id}`) usa entità di origine che non ho trovato.\n\n{sources}\n\nSenza le sue origini questo aiutante non funziona. Un'origine di un'integrazione che si sta ancora avviando sembra identica: in quel caso questa riparazione sparisce da sola.\n\nNella tua configurazione YAML, fai puntare l'aiutante all'entità che ha preso il suo posto, oppure rimuovi l'aiutante. Poi riavvia Home Assistant, o ricarica l'aiutante se si può ricaricare.\n\nSpook Il tuo compare."
         },
         "unused_custom_integrations": {
             "title": "{integration} è installata, e niente la usa",
@@ -1965,7 +1965,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} è installata, e niente la usa",
-                        "description": "L'integrazione personalizzata {integration} (`{domain}`) è installata dal {since}, o da più tempo, e niente la usa. Non è aggiunta nella pagina Integrazioni, non è nella tua configurazione YAML, e nessun'altra integrazione ne ha bisogno.\n\nL'hai installata dal Marketplace. Non ti serve più? Seleziona **Rimuovila tramite il Marketplace**. Controllo ancora una volta che niente la usi, poi faccio disinstallare al Marketplace, come nella [sua pagina nel Marketplace](/marketplace/repository/{repository_id}).\n\nPensi ancora di usarla? Tienila, e la lascio stare.\n\nSpook 👻 Il tuo compare.",
+                        "description": "L'integrazione personalizzata {integration} (`{domain}`) è installata dal {since}, o da più tempo, e niente la usa. Non è aggiunta nella pagina Integrazioni, non è nella tua configurazione YAML, e nessun'altra integrazione ne ha bisogno.\n\nL'hai installata dal Marketplace. Non ti serve più? Seleziona **Rimuovila tramite il Marketplace**. Controllo ancora una volta che niente la usi, poi faccio disinstallare al Marketplace, come nella [sua pagina nel Marketplace](/marketplace/repository/{repository_id}).\n\nPensi ancora di usarla? Tienila, e la lascio stare.\n\nSpook Il tuo compare.",
                         "menu_options": {
                             "remove": "Rimuovila tramite il Marketplace",
                             "ignore": "Tienilo e non dirmelo più",
@@ -1982,7 +1982,7 @@
                     "ignored_entry": "{integration} ha ancora una voce ignorata nella [pagina Integrazioni](/config/integrations/dashboard), e il Marketplace tiene un'integrazione che ha una voce di qualsiasi tipo. Elimina prima quella voce ignorata, poi riprova."
                 },
                 "create_entry": {
-                    "removed": "Il Marketplace ha disinstallato {integration}. Quando Home Assistant ha bisogno di un riavvio per finire, il Marketplace lo chiede in Riparazioni.\n\nSpook 👻 Il tuo compare."
+                    "removed": "Il Marketplace ha disinstallato {integration}. Quando Home Assistant ha bisogno di un riavvio per finire, il Marketplace lo chiede in Riparazioni.\n\nSpook Il tuo compare."
                 }
             }
         },
@@ -1992,7 +1992,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} è installata, e niente la usa",
-                        "description": "L'integrazione personalizzata {integration} (`{domain}`) è installata dal {since}, o da più tempo, e niente la usa. Non è aggiunta nella pagina Integrazioni, non è nella tua configurazione YAML, e nessun'altra integrazione ne ha bisogno.\n\nSi trova nella cartella `{folder}` della tua configurazione. Non ti serve più? Seleziona **Rimuovi questa cartella**. Controllo ancora una volta che niente la usi, poi rimuovo la cartella. Un riavvio di Home Assistant completa il lavoro.\n\nPensi ancora di usarla? Tienila, e la lascio stare.\n\nSpook 👻 Il tuo compare.",
+                        "description": "L'integrazione personalizzata {integration} (`{domain}`) è installata dal {since}, o da più tempo, e niente la usa. Non è aggiunta nella pagina Integrazioni, non è nella tua configurazione YAML, e nessun'altra integrazione ne ha bisogno.\n\nSi trova nella cartella `{folder}` della tua configurazione. Non ti serve più? Seleziona **Rimuovi questa cartella**. Controllo ancora una volta che niente la usi, poi rimuovo la cartella. Un riavvio di Home Assistant completa il lavoro.\n\nPensi ancora di usarla? Tienila, e la lascio stare.\n\nSpook Il tuo compare.",
                         "menu_options": {
                             "remove": "Rimuovi questa cartella",
                             "ignore": "Tienilo e non dirmelo più",
@@ -2010,7 +2010,7 @@
                     "failed": "Non sono riuscito a rimuovere la cartella `{folder}`. Il registro dice perché. Rimuovila tu, e riavvia Home Assistant."
                 },
                 "create_entry": {
-                    "removed": "Ho rimosso la cartella `{folder}`. Riavvia Home Assistant per finire: fino ad allora, elenca ancora {integration} come installata.\n\nSpook 👻 Il tuo compare."
+                    "removed": "Ho rimosso la cartella `{folder}`. Riavvia Home Assistant per finire: fino ad allora, elenca ancora {integration} come installata.\n\nSpook Il tuo compare."
                 }
             }
         },
@@ -2018,13 +2018,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Sto dando la mia prima occhiata alla tua casa. Quello che trovo compare qui in Riparazioni, proprio sotto questa nota.\n\nC'era già tutto prima che arrivassi. Oggi non si è rotto niente, e niente è urgente. Prenditi il tuo tempo.\n\nAperti adesso: {count}\n\nIl modo più semplice per passarli in rassegna è il [mio pannello](/spook/repairs): una sola lista, con cosa significa ognuno, e un modo per saltare quello che non ti interessa. Oppure prendili uno per uno, proprio qui.\n\nSeleziona **Capito** per mettere via questa nota. Dopo una settimana, se ne va da sola.\n\nSpook 👻 Il tuo compare.",
+                        "description": "Sto dando la mia prima occhiata alla tua casa. Quello che trovo compare qui in Riparazioni, proprio sotto questa nota.\n\nC'era già tutto prima che arrivassi. Oggi non si è rotto niente, e niente è urgente. Prenditi il tuo tempo.\n\nAperti adesso: {count}\n\nIl modo più semplice per passarli in rassegna è il [mio pannello](/spook/repairs): una sola lista, con cosa significa ognuno, e un modo per saltare quello che non ti interessa. Oppure prendili uno per uno, proprio qui.\n\nSeleziona **Capito** per mettere via questa nota. Dopo una settimana, se ne va da sola.\n\nSpook Il tuo compare.",
                         "submit": "Capito",
-                        "title": "Spook si è trasferito 👻"
+                        "title": "Spook si è trasferito"
                     }
                 },
                 "create_entry": {
-                    "default": "Nota messa via. Quello che ho trovato resta qui in Riparazioni, e nel [mio pannello](/spook/repairs).\n\nSpook 👻 Il tuo compare."
+                    "default": "Nota messa via. Quello che ho trovato resta qui in Riparazioni, e nel [mio pannello](/spook/repairs).\n\nSpook Il tuo compare."
                 }
             },
             "title": "Spook si è trasferito: inizia da qui"
@@ -8948,10 +8948,10 @@
                 "label": "Scegli un colore"
             },
             "format": {
-                "label": "👻 Formatta il modello"
+                "label": "Formatta il modello"
             },
             "problems": {
-                "label": "👻 Mostra i {count} problemi trovati"
+                "label": "Mostra i {count} problemi trovati"
             },
             "action_help": {
                 "required": "Obbligatorio",

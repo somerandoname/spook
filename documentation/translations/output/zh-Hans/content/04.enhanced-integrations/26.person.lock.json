@@ -45,7 +45,7 @@
       "source": "6c33546ccc158b56",
       "glossary": {
         "Add action": "添加动作",
-        "Person: Add a device tracker 👻": "人员: 添加设备追踪器 👻",
+        "Person: Add a device tracker": "人员: 添加设备追踪器",
         "Person": "人员",
         "Device tracker": "设备追踪器",
         "Save": "保存",
@@ -86,7 +86,7 @@
       "source": "342086d54666d322",
       "glossary": {
         "Add action": "添加动作",
-        "Person: Remove a device tracker 👻": "人员: 移除设备追踪器 👻",
+        "Person: Remove a device tracker": "人员: 移除设备追踪器",
         "Person": "人员",
         "Device tracker": "设备追踪器",
         "Save": "保存",
@@ -127,7 +127,7 @@
       "source": "9ec13e02f9ce21eb",
       "glossary": {
         "Add action": "添加动作",
-        "Person: Create a person 👻": "人员: 创建人员 👻",
+        "Person: Create a person": "人员: 创建人员",
         "Name": "名称",
         "User ID": "用户 ID",
         "Device trackers": "设备追踪器",
@@ -177,7 +177,7 @@
       "glossary": {
         "Users": "用户",
         "Add action": "添加动作",
-        "Person: Delete a person 👻": "人员: 删除人员 👻",
+        "Person: Delete a person": "人员: 删除人员",
         "Entity ID": "实体 ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -220,7 +220,7 @@
       "source": "985adbc05286b1f6",
       "glossary": {
         "Add action": "添加动作",
-        "Person: Update a person 👻": "人员: 更新人员 👻",
+        "Person: Update a person": "人员: 更新人员",
         "Targets": "目标",
         "Name": "名称",
         "User ID": "用户 ID",

@@ -45,8 +45,8 @@
       "source": "63cd3b99c097b573",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Vacuum: Next fan speed 👻": "Staubsauger: Nächste Saugkraft 👻",
-        "Vacuum: Previous fan speed 👻": "Staubsauger: Vorherige Saugkraft 👻",
+        "Vacuum: Next fan speed": "Staubsauger: Nächste Saugkraft",
+        "Vacuum: Previous fan speed": "Staubsauger: Vorherige Saugkraft",
         "Targets": "Ziele",
         "Cycle": "Umlaufend",
         "Options": "Optionen",
@@ -74,7 +74,7 @@
       "source": "121956c27a722513",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Vacuum: Get segments 👻": "Staubsauger: Segmente abrufen 👻",
+        "Vacuum: Get segments": "Staubsauger: Segmente abrufen",
         "Targets": "Ziele",
         "Response variable": "Antwortvariable",
         "Save": "Speichern",

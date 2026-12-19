@@ -42,7 +42,7 @@
       "source": "76d2a23d92e009af",
       "glossary": {
         "Add action": "添加动作",
-        "Siren: Turn on for 👻": "警报器: 开启一段时间 👻",
+        "Siren: Turn on for": "警报器: 开启一段时间",
         "Targets": "目标",
         "Duration": "持续时间",
         "Save": "保存",
@@ -84,7 +84,7 @@
       "source": "d25326d6efa9bdde",
       "glossary": {
         "Add action": "添加动作",
-        "Siren: Turn off for 👻": "警报器: 关闭一段时间 👻",
+        "Siren: Turn off for": "警报器: 关闭一段时间",
         "Targets": "目标",
         "Duration": "持续时间",
         "Save": "保存",

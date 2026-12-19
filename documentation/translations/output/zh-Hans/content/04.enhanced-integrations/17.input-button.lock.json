@@ -50,7 +50,7 @@
       "source": "a3257f851520ece2",
       "glossary": {
         "Add action": "添加动作",
-        "Input button: Create an input button 👻": "输入按钮: 创建按钮辅助元素 👻",
+        "Input button: Create an input button": "输入按钮: 创建按钮辅助元素",
         "Name": "名称",
         "Input button entity ID": "按钮辅助元素实体 ID",
         "Icon": "图标",
@@ -93,7 +93,7 @@
       "source": "500ee89b17deec78",
       "glossary": {
         "Add action": "添加动作",
-        "Input button: Delete an input button 👻": "输入按钮: 删除按钮辅助元素 👻",
+        "Input button: Delete an input button": "输入按钮: 删除按钮辅助元素",
         "Entity ID": "实体 ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -136,7 +136,7 @@
       "source": "8cccd3d124016bfe",
       "glossary": {
         "Add action": "添加动作",
-        "Input button: Update an input button 👻": "输入按钮: 更新输入按钮 👻",
+        "Input button: Update an input button": "输入按钮: 更新输入按钮",
         "Targets": "目标",
         "Name": "名称",
         "Icon": "图标",

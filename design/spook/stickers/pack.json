@@ -5,229 +5,229 @@
     {
       "file": "spook_over_the_moon",
       "label": "Over the moon",
-      "emoji": "🤩",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_happy",
       "label": "Happy",
-      "emoji": "😊",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_content",
       "label": "Content",
-      "emoji": "🙂",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_uneasy",
       "label": "Uneasy",
-      "emoji": "😬",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_spooked",
       "label": "Spooked",
-      "emoji": "😱",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_looking",
       "label": "Looking around",
-      "emoji": "👀",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_asleep",
       "label": "Asleep",
-      "emoji": "😴",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_celebrating",
       "label": "Celebrating",
-      "emoji": "🎉",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_puzzled",
       "label": "Puzzled",
-      "emoji": "🤔",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_waving",
       "label": "Waving",
-      "emoji": "👋",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_this",
       "label": "This",
-      "emoji": "⬆️",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_yes",
       "label": "Yes",
-      "emoji": "✅",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_no",
       "label": "No",
-      "emoji": "❌",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_ty",
       "label": "TY",
-      "emoji": "🙏",
+      "emoji": "",
       "discord": true
     },
     {
       "file": "spook_confused",
       "label": "Confused",
-      "emoji": "😕",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_this_is_fine",
       "label": "This is fine",
-      "emoji": "🔥",
+      "emoji": "",
       "discord": true
     },
     {
       "file": "spook_done",
       "label": "Done",
-      "emoji": "✔️",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_plus_one",
       "label": "+1",
-      "emoji": "➕",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_facepalm",
       "label": "Facepalm",
-      "emoji": "🤦",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_panic",
       "label": "Panic",
-      "emoji": "😰",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_nice",
       "label": "Nice",
-      "emoji": "👏",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_on_it",
       "label": "On it",
-      "emoji": "🔍",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_ack",
       "label": "Ack",
-      "emoji": "👍",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_galaxy_brain",
       "label": "Galaxy brain",
-      "emoji": "🧠",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_ghosted",
       "label": "Ghosted",
-      "emoji": "👻",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_boo",
       "label": "Boo",
-      "emoji": "😮",
+      "emoji": "",
       "discord": true
     },
     {
       "file": "spook_love",
       "label": "Love",
-      "emoji": "😍",
+      "emoji": "",
       "discord": true
     },
     {
       "file": "spook_lol",
       "label": "LOL",
-      "emoji": "😂",
+      "emoji": "",
       "discord": true
     },
     {
       "file": "spook_wink",
       "label": "Wink",
-      "emoji": "😉",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_blush",
       "label": "Blush",
-      "emoji": "☺️",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_cool",
       "label": "Cool",
-      "emoji": "😎",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_blep",
       "label": "Blep",
-      "emoji": "😛",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_sweat_smile",
       "label": "Sweat smile",
-      "emoji": "😅",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_side_eye",
       "label": "Side eye",
-      "emoji": "😒",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_shrug",
       "label": "Shrug",
-      "emoji": "🤷",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_grumpy",
       "label": "Grumpy",
-      "emoji": "😠",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_cry",
       "label": "Cry",
-      "emoji": "😢",
+      "emoji": "",
       "discord": false
     },
     {
       "file": "spook_peek",
       "label": "Peek",
-      "emoji": "🫣",
+      "emoji": "",
       "discord": false
     }
   ]

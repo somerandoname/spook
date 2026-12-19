@@ -45,7 +45,7 @@
       "source": "0f957052f3ffd48b",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Timer: Create a timer 👻": "Minuteur: Créer un minuteur 👻",
+        "Timer: Create a timer": "Minuteur: Créer un minuteur",
         "Name": "Nom",
         "Duration": "Durée",
         "Timer entity ID": "ID d'entité du minuteur",
@@ -92,7 +92,7 @@
       "source": "d7e9e085425b10f6",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Timer: Delete a timer 👻": "Minuteur: Supprimer un minuteur 👻",
+        "Timer: Delete a timer": "Minuteur: Supprimer un minuteur",
         "Entity ID": "ID d'entité",
         "Save": "Enregistrer",
         "Attribute": "Attribut",
@@ -135,7 +135,7 @@
       "source": "503771ffd39f065c",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Timer: Update a timer 👻": "Minuteur: Mettre à jour un minuteur 👻",
+        "Timer: Update a timer": "Minuteur: Mettre à jour un minuteur",
         "Targets": "Cibles",
         "Name": "Nom",
         "Duration": "Durée",
@@ -183,7 +183,7 @@
       "source": "4ee0679030720850",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Timer: Set duration 👻": "Minuteur: Définir la durée 👻",
+        "Timer: Set duration": "Minuteur: Définir la durée",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Save": "Enregistrer",
@@ -222,7 +222,7 @@
       "source": "11d64153608d6c30",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Timer: Set remaining time 👻": "Minuteur: Définir le temps restant 👻",
+        "Timer: Set remaining time": "Minuteur: Définir le temps restant",
         "Targets": "Cibles",
         "Remaining time": "Temps restant",
         "Mode": "Mode",

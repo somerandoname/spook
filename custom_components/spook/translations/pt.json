@@ -1,10 +1,10 @@
 {
     "config": {
         "abort": {
-            "already_spooked": "O Spook já anda a assombrar este sítio 👻\n\nUm fantasma por casa chega bem. Encontras o Spook em [Dispositivos e serviços](/config/integrations/integration/spook).",
-            "enable_failed": "O Spook não quis acordar 👻\n\nTenta voltar a ligá-lo tu próprio em [Dispositivos e serviços](/config/integrations/integration/spook).",
-            "enabled_existing": "O Spook está acordado outra vez 👻\n\nDá-lhe um momento para dar uma volta. Tudo o que encontrar aparece em [Reparações](/config/repairs).",
-            "kept_sleeping": "O Spook continua a dormir 👻\n\nTens saudades? Podes acordá-lo a qualquer momento em [Dispositivos e serviços](/config/integrations/integration/spook).",
+            "already_spooked": "O Spook já anda a assombrar este sítio\n\nUm fantasma por casa chega bem. Encontras o Spook em [Dispositivos e serviços](/config/integrations/integration/spook).",
+            "enable_failed": "O Spook não quis acordar\n\nTenta voltar a ligá-lo tu próprio em [Dispositivos e serviços](/config/integrations/integration/spook).",
+            "enabled_existing": "O Spook está acordado outra vez\n\nDá-lhe um momento para dar uma volta. Tudo o que encontrar aparece em [Reparações](/config/repairs).",
+            "kept_sleeping": "O Spook continua a dormir\n\nTens saudades? Podes acordá-lo a qualquer momento em [Dispositivos e serviços](/config/integrations/integration/spook).",
             "not_needed": "Já não há nada para configurar aqui: outra coisa já trata deste dispositivo.",
             "handed_off": "A configuração de {name} trata do resto a partir daqui.",
             "not_accepted": "O {name} está instalado, mas não aceitou este dispositivo: {reason}\n\nO Spook não o volta a sugerir para este dispositivo até o Home Assistant reiniciar.",
@@ -22,7 +22,7 @@
         "step": {
             "user": {
                 "description": "Percorro o teu Home Assistant à procura de fantasmas: coisas que as tuas automações, scripts e painéis ainda usam, mas que já não existem. E de restos que ninguém limpou. O que eu encontro, encontras tu em Reparações.\n\nTambém trago ações, acionadores, condições e auxiliares extra para as tuas automações.\n\nUma coisa honesta: não faço parte do Home Assistant em si. Se alguma coisa se portar de forma estranha depois de me deixares entrar, [diz-me]({issue_tracker_url}).\n\nPosso entrar a flutuar?",
-                "title": "Bu! Sou o Spook, o teu parceiro 👻"
+                "title": "Bu! Sou o Spook, o teu parceiro"
             },
             "already_configured": {
                 "description": "O Spook já está configurado, mas alguém o desligou. Acordá-lo?",
@@ -30,7 +30,7 @@
                     "enable_existing": "Acordar o Spook",
                     "keep_sleeping": "Deixá-lo dormir"
                 },
-                "title": "O Spook está a dormir 👻"
+                "title": "O Spook está a dormir"
             },
             "choose": {
                 "title": "Escolhe uma integração",
@@ -58,7 +58,7 @@
             }
         },
         "create_entry": {
-            "welcome": "Entrei 👻\n\nDá-me uns minutos para dar uma volta. Provavelmente vou encontrar algumas coisas. Já lá estavam. Nada se estragou hoje. Encontras tudo em [Reparações](/config/repairs).\n\nQueres ver como está a tua casa, com um número? [Abre o meu painel](/spook). Mais tarde, encontra-lo como **Spook** na barra lateral. Não está lá? Vai a **Definições** > **Dispositivos e serviços** > **Spook** e seleciona **Definições do Spook**.\n\nÉs novo por aqui? [Os teus primeiros dez minutos]({documentation_url}/usage) mostram-te tudo."
+            "welcome": "Entrei\n\nDá-me uns minutos para dar uma volta. Provavelmente vou encontrar algumas coisas. Já lá estavam. Nada se estragou hoje. Encontras tudo em [Reparações](/config/repairs).\n\nQueres ver como está a tua casa, com um número? [Abre o meu painel](/spook). Mais tarde, encontra-lo como **Spook** na barra lateral. Não está lá? Vai a **Definições** > **Dispositivos e serviços** > **Spook** e seleciona **Definições do Spook**.\n\nÉs novo por aqui? [Os teus primeiros dez minutos]({documentation_url}/usage) mostram-te tudo."
         },
         "error": {
             "not_installed": "O {name} ainda não está instalado. Instala-o primeiro no Marketplace e depois seleciona Continuar."
@@ -462,7 +462,7 @@
             "message": "Indica um mínimo, um máximo ou um passo a alterar."
         },
         "spooked": {
-            "message": "Assustado! 👻"
+            "message": "Assustado!"
         },
         "timer_not_editable": {
             "message": "Este temporizador não é editável: {entity_id}."
@@ -1226,27 +1226,27 @@
     },
     "issues": {
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa áreas que não encontrei na tua casa.\n\n{areas}\n\nEstas áreas já não dizem a um passo que dispositivos usar.\n\n[Edita a automação]({edit}) e escolhe as áreas que querias, ou remove as antigas.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa áreas que não encontrei na tua casa.\n\n{areas}\n\nEstas áreas já não dizem a um passo que dispositivos usar.\n\n[Edita a automação]({edit}) e escolhe as áreas que querias, ou remove as antigas.\n\nSpook O teu amigo.",
             "title": "{automation} usa áreas que já não existem"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa dispositivos que não encontrei na tua casa.\n\n{devices}\n\nOs passos que usam estes dispositivos já não os conseguem alcançar.\n\n[Edita a automação]({edit}) e escolhe os dispositivos que os substituem, ou remove os passos que já não se aplicam.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa dispositivos que não encontrei na tua casa.\n\n{devices}\n\nOs passos que usam estes dispositivos já não os conseguem alcançar.\n\n[Edita a automação]({edit}) e escolhe os dispositivos que os substituem, ou remove os passos que já não se aplicam.\n\nSpook O teu amigo.",
             "title": "{automation} usa dispositivos que já não existem"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ainda usa nomes de entidades que não encontrei na tua casa.\n\n{entities}\n\nOs passos que usam estes nomes já não conseguem alcançar os seus alvos.\n\n[Edita a automação]({edit}) e escolhe o que ficou no lugar deles, ou remove-os dos passos que os usam.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ainda usa nomes de entidades que não encontrei na tua casa.\n\n{entities}\n\nOs passos que usam estes nomes já não conseguem alcançar os seus alvos.\n\n[Edita a automação]({edit}) e escolhe o que ficou no lugar deles, ou remove-os dos passos que os usam.\n\nSpook O teu amigo.",
             "title": "{automation} usa coisas que já não existem"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa pisos que não encontrei na tua casa.\n\n{floors}\n\nEstes pisos já não dizem a um passo que dispositivos usar.\n\n[Edita a automação]({edit}) e escolhe os pisos que querias, ou remove os antigos.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa pisos que não encontrei na tua casa.\n\n{floors}\n\nEstes pisos já não dizem a um passo que dispositivos usar.\n\n[Edita a automação]({edit}) e escolhe os pisos que querias, ou remove os antigos.\n\nSpook O teu amigo.",
             "title": "{automation} usa pisos que já não existem"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa etiquetas que não encontrei na tua casa.\n\n{labels}\n\nOs passos que usam estas etiquetas já não conseguem encontrar coisas por elas.\n\n[Edita a automação]({edit}) e escolhe as etiquetas que querias, ou remove as antigas.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa etiquetas que não encontrei na tua casa.\n\n{labels}\n\nOs passos que usam estas etiquetas já não conseguem encontrar coisas por elas.\n\n[Edita a automação]({edit}) e escolhe as etiquetas que querias, ou remove as antigas.\n\nSpook O teu amigo.",
             "title": "{automation} usa etiquetas que já não existem"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) chama ações que não encontrei no Home Assistant.\n\n{services}\n\nUm passo que chama uma destas ações não a consegue executar.\n\n[Edita a automação]({edit}) e escolhe as ações que as substituem, ou repõe a integração que as fornecia.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) chama ações que não encontrei no Home Assistant.\n\n{services}\n\nUm passo que chama uma destas ações não a consegue executar.\n\n[Edita a automação]({edit}) e escolhe as ações que as substituem, ou repõe a integração que as fornecia.\n\nSpook O teu amigo.",
             "title": "{automation} chama ações que já não existem"
         },
         "group_unknown_members": {
@@ -1261,7 +1261,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "{group} (`{entity_id}`) tem membros que não encontrei.\n\n{entities}\n\nOs membros em falta não podem contribuir com o seu estado para o grupo.\n\nNum grupo criado na interface, posso trocar um membro renomeado pelo seu novo ID de entidade. Só removo um membro quando o Home Assistant o marcou como apagado. Qualquer outro pode simplesmente ainda não estar lá, como uma entidade de uma integração que ainda está a arrancar, por isso verifica esses tu. Ou diz-me para os ignorar.\n\nSpook 👻 O teu amigo.",
+                        "description": "{group} (`{entity_id}`) tem membros que não encontrei.\n\n{entities}\n\nOs membros em falta não podem contribuir com o seu estado para o grupo.\n\nNum grupo criado na interface, posso trocar um membro renomeado pelo seu novo ID de entidade. Só removo um membro quando o Home Assistant o marcou como apagado. Qualquer outro pode simplesmente ainda não estar lá, como uma entidade de uma integração que ainda está a arrancar, por isso verifica esses tu. Ou diz-me para os ignorar.\n\nSpook O teu amigo.",
                         "menu_options": {
                             "ignore": "Fica com ele e não me digas mais nada",
                             "manage": "Eu próprio resolvo",
@@ -1274,47 +1274,47 @@
             }
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) ainda usa nomes de entidades que não encontrei na tua casa.\n\n{entities}\n\nOs cartões não conseguem mostrar um valor atual nem controlar nada com estes nomes.\n\n[Edita o painel]({edit}) e escolhe as entidades atuais, ou remove as antigas dos cartões que as usam.\n\nSpook 👻 O teu amigo.",
+            "description": "[{dashboard}]({edit}) ainda usa nomes de entidades que não encontrei na tua casa.\n\n{entities}\n\nOs cartões não conseguem mostrar um valor atual nem controlar nada com estes nomes.\n\n[Edita o painel]({edit}) e escolhe as entidades atuais, ou remove as antigas dos cartões que as usam.\n\nSpook O teu amigo.",
             "title": "{dashboard} usa coisas que já não existem"
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name} está configurado para ignorar zonas que não encontrei.\n\n{zones}\n\nEstes nomes não têm efeito. Se uma zona foi renomeada, as pessoas nela deixam de ser ignoradas.\n\nEdita as definições de proximidade e seleciona as zonas que queres ignorar, ou tira os nomes antigos.\n\nSpook 👻 O teu amigo.",
+            "description": "{name} está configurado para ignorar zonas que não encontrei.\n\n{zones}\n\nEstes nomes não têm efeito. Se uma zona foi renomeada, as pessoas nela deixam de ser ignoradas.\n\nEdita as definições de proximidade e seleciona as zonas que queres ignorar, ou tira os nomes antigos.\n\nSpook O teu amigo.",
             "title": "{name} ignora zonas que já não existem"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name} segue pessoas ou rastreadores de dispositivo que não encontrei.\n\n{entities}\n\nA proximidade não consegue atualizar as distâncias para eles.\n\nEdita as definições de proximidade e escolhe as pessoas ou rastreadores atuais, ou tira os antigos.\n\nSpook 👻 O teu amigo.",
+            "description": "{name} segue pessoas ou rastreadores de dispositivo que não encontrei.\n\n{entities}\n\nA proximidade não consegue atualizar as distâncias para eles.\n\nEdita as definições de proximidade e escolhe as pessoas ou rastreadores atuais, ou tira os antigos.\n\nSpook O teu amigo.",
             "title": "{name} segue pessoas ou dispositivos que já não existem"
         },
         "proximity_unknown_zone": {
-            "description": "{name} mede a distância até uma zona que não encontrei, `{zone}`.\n\nSem essa zona, a proximidade não consegue saber a que distância está alguém.\n\nA zona fica fixa quando configuras a proximidade. Remove esta configuração de proximidade e, se ainda precisares dela, configura-a outra vez com a zona atual.\n\nSpook 👻 O teu amigo.",
+            "description": "{name} mede a distância até uma zona que não encontrei, `{zone}`.\n\nSem essa zona, a proximidade não consegue saber a que distância está alguém.\n\nA zona fica fixa quando configuras a proximidade. Remove esta configuração de proximidade e, se ainda precisares dela, configura-a outra vez com a zona atual.\n\nSpook O teu amigo.",
             "title": "{zone} já não existe"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) ainda usa nomes de entidades que não encontrei na tua casa.\n\n{entities}\n\nAtivar a cena não consegue mudar estas entidades.\n\n[Edita a cena]({edit}) e escolhe as entidades que as substituíram, ou tira-as da cena.\n\nSpook 👻 O teu amigo.",
+            "description": "[{scene}]({edit}) ainda usa nomes de entidades que não encontrei na tua casa.\n\n{entities}\n\nAtivar a cena não consegue mudar estas entidades.\n\n[Edita a cena]({edit}) e escolhe as entidades que as substituíram, ou tira-as da cena.\n\nSpook O teu amigo.",
             "title": "{scene} usa coisas que já não existem"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa áreas que não encontrei na tua casa.\n\n{areas}\n\nEstas áreas já não dizem a um passo que dispositivos usar.\n\n[Edita o script]({edit}) e escolhe as áreas que querias, ou remove as antigas.\n\nSpook 👻 O teu amigo.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa áreas que não encontrei na tua casa.\n\n{areas}\n\nEstas áreas já não dizem a um passo que dispositivos usar.\n\n[Edita o script]({edit}) e escolhe as áreas que querias, ou remove as antigas.\n\nSpook O teu amigo.",
             "title": "{script} usa áreas que já não existem"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa dispositivos que não encontrei na tua casa.\n\n{devices}\n\nOs passos que usam estes dispositivos já não os conseguem alcançar.\n\n[Edita o script]({edit}) e escolhe os dispositivos que os substituem, ou remove os passos que já não se aplicam.\n\nSpook 👻 O teu amigo.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa dispositivos que não encontrei na tua casa.\n\n{devices}\n\nOs passos que usam estes dispositivos já não os conseguem alcançar.\n\n[Edita o script]({edit}) e escolhe os dispositivos que os substituem, ou remove os passos que já não se aplicam.\n\nSpook O teu amigo.",
             "title": "{script} usa dispositivos que já não existem"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ainda usa nomes de entidades que não encontrei na tua casa.\n\n{entities}\n\nOs passos que usam estes nomes já não conseguem alcançar os seus alvos.\n\n[Edita o script]({edit}) e escolhe o que ficou no lugar deles, ou remove-os dos passos que os usam.\n\nSpook 👻 O teu amigo.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ainda usa nomes de entidades que não encontrei na tua casa.\n\n{entities}\n\nOs passos que usam estes nomes já não conseguem alcançar os seus alvos.\n\n[Edita o script]({edit}) e escolhe o que ficou no lugar deles, ou remove-os dos passos que os usam.\n\nSpook O teu amigo.",
             "title": "{script} usa coisas que já não existem"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa pisos que não encontrei na tua casa.\n\n{floors}\n\nEstes pisos já não dizem a um passo que dispositivos usar.\n\n[Edita o script]({edit}) e escolhe os pisos que querias, ou remove os antigos.\n\nSpook 👻 O teu amigo.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa pisos que não encontrei na tua casa.\n\n{floors}\n\nEstes pisos já não dizem a um passo que dispositivos usar.\n\n[Edita o script]({edit}) e escolhe os pisos que querias, ou remove os antigos.\n\nSpook O teu amigo.",
             "title": "{script} usa pisos que já não existem"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa etiquetas que não encontrei na tua casa.\n\n{labels}\n\nOs passos que usam estas etiquetas já não conseguem encontrar coisas por elas.\n\n[Edita o script]({edit}) e escolhe as etiquetas que querias, ou remove as antigas.\n\nSpook 👻 O teu amigo.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa etiquetas que não encontrei na tua casa.\n\n{labels}\n\nOs passos que usam estas etiquetas já não conseguem encontrar coisas por elas.\n\n[Edita o script]({edit}) e escolhe as etiquetas que querias, ou remove as antigas.\n\nSpook O teu amigo.",
             "title": "{script} usa etiquetas que já não existem"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) chama ações que não encontrei no Home Assistant.\n\n{services}\n\nUm passo que chama uma destas ações não a consegue executar.\n\n[Edita o script]({edit}) e escolhe as ações que as substituem, ou repõe a integração que as fornecia.\n\nSpook 👻 O teu amigo.",
+            "description": "[{script}]({edit}) (`{entity_id}`) chama ações que não encontrei no Home Assistant.\n\n{services}\n\nUm passo que chama uma destas ações não a consegue executar.\n\n[Edita o script]({edit}) e escolhe as ações que as substituem, ou repõe a integração que as fornecia.\n\nSpook O teu amigo.",
             "title": "{script} chama ações que já não existem"
         },
         "user_issue": {
@@ -1334,7 +1334,7 @@
                 "step": {
                     "confirm_restart": {
                         "title": "É necessário reiniciar",
-                        "description": "Para que o Spook 👻 consiga terminar a configuração, o Home Assistant tem que ser reiniciado.\n\nEscolhe reiniciar o Home Assistant agora.\n\nSpook 👻 O teu amigo."
+                        "description": "Para que o Spook consiga terminar a configuração, o Home Assistant tem que ser reiniciado.\n\nEscolhe reiniciar o Home Assistant agora.\n\nSpook O teu amigo."
                     }
                 }
             }
@@ -1348,7 +1348,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "A área {area} não tem dispositivos nem entidades, e nada a menciona.\n\nRemove-a, ou mantém-na e o Spook deixa de a apontar.\n\nSpook 👻 O teu amigo.",
+                        "description": "A área {area} não tem dispositivos nem entidades, e nada a menciona.\n\nRemove-a, ou mantém-na e o Spook deixa de a apontar.\n\nSpook O teu amigo.",
                         "title": "Área vazia: {area}",
                         "menu_options": {
                             "ignore": "Fica com ele e não me digas mais nada",
@@ -1368,7 +1368,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "O blueprint {blueprint} não está a ser usado por nenhum {domain}.\n\nRemove-o, ou mantém-no e o Spook vai deixar de o apontar.\n\nSpook 👻 O teu amigo.",
+                        "description": "O blueprint {blueprint} não está a ser usado por nenhum {domain}.\n\nRemove-o, ou mantém-no e o Spook vai deixar de o apontar.\n\nSpook O teu amigo.",
                         "menu_options": {
                             "ignore": "Fica com ele e não me digas mais nada",
                             "manage": "Eu próprio resolvo",
@@ -1389,7 +1389,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "O piso {floor} não tem áreas, e nada o menciona.\n\nRemove-o, ou mantém-no e o Spook deixa de o apontar.\n\nSpook 👻 O teu amigo.",
+                        "description": "O piso {floor} não tem áreas, e nada o menciona.\n\nRemove-o, ou mantém-no e o Spook deixa de o apontar.\n\nSpook O teu amigo.",
                         "title": "Piso vazio: {floor}",
                         "menu_options": {
                             "ignore": "Fica com ele e não me digas mais nada",
@@ -1411,7 +1411,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "{helper} (`{entity_id}`) combina leituras de sensores que não encontrei.\n\n{sources}\n\nEstes sensores não contribuem com nenhuma leitura para o resultado.\n\nEscolhe sensores que os substituam nas definições do auxiliar, deixa-me remover os marcados como apagados, ou diz-me para os ignorar.\n\nSpook 👻 O teu amigo.",
+                        "description": "{helper} (`{entity_id}`) combina leituras de sensores que não encontrei.\n\n{sources}\n\nEstes sensores não contribuem com nenhuma leitura para o resultado.\n\nEscolhe sensores que os substituam nas definições do auxiliar, deixa-me remover os marcados como apagados, ou diz-me para os ignorar.\n\nSpook O teu amigo.",
                         "menu_options": {
                             "ignore": "Fica com ele e não me digas mais nada",
                             "manage": "Eu próprio resolvo",
@@ -1432,7 +1432,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "{helper} (`{domain}`, `{entity_id}`) usa fontes que não consegui encontrar.\n\n{sources}\n\nO auxiliar não consegue receber atualizações destas fontes. {usage}\n\nVerifica tu as definições das fontes, ou diz-me para ignorar este auxiliar. Se todas as fontes em falta estiverem marcadas como apagadas, consigo remover o auxiliar inteiro.\n\nSpook 👻 O teu amigo.",
+                        "description": "{helper} (`{domain}`, `{entity_id}`) usa fontes que não consegui encontrar.\n\n{sources}\n\nO auxiliar não consegue receber atualizações destas fontes. {usage}\n\nVerifica tu as definições das fontes, ou diz-me para ignorar este auxiliar. Se todas as fontes em falta estiverem marcadas como apagadas, consigo remover o auxiliar inteiro.\n\nSpook O teu amigo.",
                         "menu_options": {
                             "ignore": "Fica com ele e não me digas mais nada",
                             "manage": "Eu próprio resolvo",
@@ -1453,7 +1453,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "A etiqueta {label} não está aplicada a nenhuma entidade, dispositivo ou área, e nada a menciona.\n\nRemove-a, ou fica com ela e o Spook deixa de a apontar.\n\nSpook 👻 O teu amigo.",
+                        "description": "A etiqueta {label} não está aplicada a nenhuma entidade, dispositivo ou área, e nada a menciona.\n\nRemove-a, ou fica com ela e o Spook deixa de a apontar.\n\nSpook O teu amigo.",
                         "menu_options": {
                             "ignore": "Fica com ele e não me digas mais nada",
                             "manage": "Eu próprio resolvo",
@@ -1475,7 +1475,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "{person} usa rastreadores de dispositivo que não encontrei.\n\n{device_trackers}\n\nEstes rastreadores não conseguem atualizar a localização desta pessoa.\n\nAtualiza tu os rastreadores, deixa-me remover os marcados como apagados, ou diz-me para os ignorar.\n\nSpook 👻 O teu amigo.",
+                        "description": "{person} usa rastreadores de dispositivo que não encontrei.\n\n{device_trackers}\n\nEstes rastreadores não conseguem atualizar a localização desta pessoa.\n\nAtualiza tu os rastreadores, deixa-me remover os marcados como apagados, ou diz-me para os ignorar.\n\nSpook O teu amigo.",
                         "menu_options": {
                             "ignore": "Fica com ele e não me digas mais nada",
                             "manage": "Eu próprio resolvo",
@@ -1488,27 +1488,27 @@
             "title": "{person} usa rastreadores que não encontrei"
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa condições que não encontrei.\n\n{conditions}\n\nO Home Assistant não consegue carregar esta automação enquanto faltar um tipo de condição.\n\n[Edita a automação]({edit}) e escolhe outra condição, ou repõe a integração que a fornecia.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa condições que não encontrei.\n\n{conditions}\n\nO Home Assistant não consegue carregar esta automação enquanto faltar um tipo de condição.\n\n[Edita a automação]({edit}) e escolhe outra condição, ou repõe a integração que a fornecia.\n\nSpook O teu amigo.",
             "title": "{automation} usa condições que não encontrei"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa acionadores que não encontrei.\n\n{triggers}\n\nO Home Assistant não consegue carregar esta automação enquanto faltar um tipo de acionador.\n\n[Edita a automação]({edit}) e escolhe outro acionador, ou repõe a integração que o fornecia.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa acionadores que não encontrei.\n\n{triggers}\n\nO Home Assistant não consegue carregar esta automação enquanto faltar um tipo de acionador.\n\n[Edita a automação]({edit}) e escolhe outro acionador, ou repõe a integração que o fornecia.\n\nSpook O teu amigo.",
             "title": "{automation} usa acionadores que não encontrei"
         },
         "unknown_customized_entities": {
-            "description": "As tuas definições `customize:` indicam entidades que não consegui encontrar.\n\n{entities}\n\nOs nomes, ícones ou outras definições que escolheste aqui já não se aplicam a nada.\n\nEdita `customize:` na tua configuração. Passa as definições para os IDs de entidade atuais ou remove as entradas de que já não precisas.\n\nSpook 👻 O teu amigo.",
+            "description": "As tuas definições `customize:` indicam entidades que não consegui encontrar.\n\n{entities}\n\nOs nomes, ícones ou outras definições que escolheste aqui já não se aplicam a nada.\n\nEdita `customize:` na tua configuração. Passa as definições para os IDs de entidade atuais ou remove as entradas de que já não precisas.\n\nSpook O teu amigo.",
             "title": "As tuas personalizações indicam entidades que já não existem"
         },
         "unknown_engines": {
             "title": "{pipeline} usa motores de voz que já não existem",
-            "description": "{pipeline} depende de motores de voz que não consegui encontrar.\n\n{engines}\n\nUm pedido de voz para quando chega a um passo que precisa de um destes motores.\n\nAbre este assistente em [Assistentes de voz](/config/voice-assistants/assistants) e escolhe um substituto para cada motor em falta.\n\nSpook 👻 O teu amigo."
+            "description": "{pipeline} depende de motores de voz que não consegui encontrar.\n\n{engines}\n\nUm pedido de voz para quando chega a um passo que precisa de um destes motores.\n\nAbre este assistente em [Assistentes de voz](/config/voice-assistants/assistants) e escolhe um substituto para cada motor em falta.\n\nSpook O teu amigo."
         },
         "lovelace_missing_resources": {
-            "description": "Estes recursos de painel apontam para ficheiros que não encontrei.\n\n{resources}\n\nUm cartão que precisa de um deles não carrega. Normalmente o cartão personalizado foi removido, e o seu recurso ficou para trás.\n\nAbre a [página de Recursos](/config/lovelace/resources) e corrige ou remove estes recursos. Está atrás dos três pontos, no canto superior direito, na página de Painéis.\n\nSpook 👻 O teu amigo.",
+            "description": "Estes recursos de painel apontam para ficheiros que não encontrei.\n\n{resources}\n\nUm cartão que precisa de um deles não carrega. Normalmente o cartão personalizado foi removido, e o seu recurso ficou para trás.\n\nAbre a [página de Recursos](/config/lovelace/resources) e corrige ou remove estes recursos. Está atrás dos três pontos, no canto superior direito, na página de Painéis.\n\nSpook O teu amigo.",
             "title": "Recursos de painel apontam para ficheiros que já não existem"
         },
         "lovelace_unknown_area_references": {
-            "description": "{dashboard} usa áreas que não encontrei na tua casa.\n\n{areas}\n\nOs cartões que usam estas áreas não conseguem encontrar os dispositivos nelas.\n\n[Edita o painel]({edit}) e escolhe as áreas que querias, ou remove as antigas.\n\nSpook 👻 O teu amigo.",
+            "description": "{dashboard} usa áreas que não encontrei na tua casa.\n\n{areas}\n\nOs cartões que usam estas áreas não conseguem encontrar os dispositivos nelas.\n\n[Edita o painel]({edit}) e escolhe as áreas que querias, ou remove as antigas.\n\nSpook O teu amigo.",
             "title": "{dashboard} usa áreas que já não existem"
         },
         "energy_unknown_references": {
@@ -1517,7 +1517,7 @@
                 "step": {
                     "init": {
                         "title": "O teu painel de energia usa entidades que não encontrei",
-                        "description": "O teu painel de energia usa entidades que não encontrei.\n\n{entities}\n\nO painel não recebe novas leituras delas. Se um sensor foi renomeado, volta a escolhê-lo nas [Definições de energia](/config/energy) para manter o seu histórico no painel.\n\nPosso tirar as entradas marcadas como apagadas. Remover um contador tira a sua fonte ou dispositivo do painel, incluindo o histórico. Remover um preço ou custo só limpa essa definição. As estatísticas continuam guardadas. Verifica tu as outras entradas, ou diz-me para as ignorar.\n\nSpook 👻 O teu amigo.",
+                        "description": "O teu painel de energia usa entidades que não encontrei.\n\n{entities}\n\nO painel não recebe novas leituras delas. Se um sensor foi renomeado, volta a escolhê-lo nas [Definições de energia](/config/energy) para manter o seu histórico no painel.\n\nPosso tirar as entradas marcadas como apagadas. Remover um contador tira a sua fonte ou dispositivo do painel, incluindo o histórico. Remover um preço ou custo só limpa essa definição. As estatísticas continuam guardadas. Verifica tu as outras entradas, ou diz-me para as ignorar.\n\nSpook O teu amigo.",
                         "menu_options": {
                             "remove": "Tirar as apagadas da configuração de energia",
                             "manage": "Eu próprio trato disso",
@@ -1535,14 +1535,14 @@
         },
         "script_unknown_condition_references": {
             "title": "{script} usa condições que não encontrei",
-            "description": "[{script}]({edit}) (`{entity_id}`) usa condições que não encontrei.\n\n{conditions}\n\nO Home Assistant não consegue carregar este script enquanto faltar um tipo de condição.\n\n[Edita o script]({edit}) e escolhe outra condição, ou repõe a integração que a fornecia.\n\nSpook 👻 O teu amigo."
+            "description": "[{script}]({edit}) (`{entity_id}`) usa condições que não encontrei.\n\n{conditions}\n\nO Home Assistant não consegue carregar este script enquanto faltar um tipo de condição.\n\n[Edita o script]({edit}) e escolhe outra condição, ou repõe a integração que a fornecia.\n\nSpook O teu amigo."
         },
         "alert_unknown_entity_references": {
-            "description": "{alert} (`{entity_id}`) vigia uma entidade que não encontrei.\n\n{entities}\n\nO alerta fica calado mesmo quando esperarias que disparasse.\n\nNa secção `alert:` da tua configuração, aponta o alerta para a entidade que queres que ele vigie.\n\nSpook 👻 O teu amigo.",
+            "description": "{alert} (`{entity_id}`) vigia uma entidade que não encontrei.\n\n{entities}\n\nO alerta fica calado mesmo quando esperarias que disparasse.\n\nNa secção `alert:` da tua configuração, aponta o alerta para a entidade que queres que ele vigie.\n\nSpook O teu amigo.",
             "title": "{alert} vigia uma entidade que já não existe"
         },
         "alert_unknown_notifiers": {
-            "description": "{alert} (`{entity_id}`) envia notificações através de ações que não encontrei.\n\n{notifiers}\n\nO alerta continua a disparar, mas estas notificações nunca chegam.\n\nNa lista `notifiers:` do alerta, escolhe as ações de notificação que as substituem ou tira as antigas.\n\nSpook 👻 O teu amigo.",
+            "description": "{alert} (`{entity_id}`) envia notificações através de ações que não encontrei.\n\n{notifiers}\n\nO alerta continua a disparar, mas estas notificações nunca chegam.\n\nNa lista `notifiers:` do alerta, escolhe as ações de notificação que as substituem ou tira as antigas.\n\nSpook O teu amigo.",
             "title": "{alert} envia notificações através de ações que já não existem"
         },
         "orphaned_statistics": {
@@ -1551,7 +1551,7 @@
                 "step": {
                     "init": {
                         "title": "Estatísticas de longo prazo sem entidade",
-                        "description": "O Home Assistant guarda estatísticas de longo prazo para estas, e já nenhuma entidade lhes corresponde.\n\n{statistics}\n\nNormalmente um sensor foi removido e o seu histórico ficou. Ocupam espaço na tua base de dados, e aparecem como opções nos gráficos e no painel de energia.\n\nPosso limpá-las. Isso deita o histórico fora de vez, por isso volto a olhar primeiro, e deixo em paz tudo o que tenha voltado entretanto.\n\nSpook 👻 O teu amigo.",
+                        "description": "O Home Assistant guarda estatísticas de longo prazo para estas, e já nenhuma entidade lhes corresponde.\n\n{statistics}\n\nNormalmente um sensor foi removido e o seu histórico ficou. Ocupam espaço na tua base de dados, e aparecem como opções nos gráficos e no painel de energia.\n\nPosso limpá-las. Isso deita o histórico fora de vez, por isso volto a olhar primeiro, e deixo em paz tudo o que tenha voltado entretanto.\n\nSpook O teu amigo.",
                         "menu_options": {
                             "remove": "Limpar estas estatísticas",
                             "manage": "Eu próprio trato disso",
@@ -1569,19 +1569,19 @@
             }
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa acionadores que não encontrei.\n\n{triggers}\n\nO Home Assistant não consegue carregar este script enquanto faltar um tipo de acionador.\n\n[Edita o script]({edit}) e escolhe outro acionador, ou repõe a integração que o fornecia.\n\nSpook 👻 O teu amigo.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa acionadores que não encontrei.\n\n{triggers}\n\nO Home Assistant não consegue carregar este script enquanto faltar um tipo de acionador.\n\n[Edita o script]({edit}) e escolhe outro acionador, ou repõe a integração que o fornecia.\n\nSpook O teu amigo.",
             "title": "{script} usa acionadores que não encontrei"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) ainda usa nomes de entidades que não encontrei na tua casa.\n\n{entities}\n\nO template não consegue ler um valor atual destas entidades.\n\nEdita o auxiliar de template e usa os IDs de entidade atuais, ou remove os antigos.\n\nSpook 👻 O teu amigo.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) ainda usa nomes de entidades que não encontrei na tua casa.\n\n{entities}\n\nO template não consegue ler um valor atual destas entidades.\n\nEdita o auxiliar de template e usa os IDs de entidade atuais, ou remove os antigos.\n\nSpook O teu amigo.",
             "title": "{helper} usa coisas que já não existem"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) chama ações que não encontrei no Home Assistant.\n\n{services}\n\nO template não consegue executar estas ações.\n\nEdita o auxiliar de template e escolhe ações que as substituam, ou repõe a integração que as fornecia.\n\nSpook 👻 O teu amigo.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) chama ações que não encontrei no Home Assistant.\n\n{services}\n\nO template não consegue executar estas ações.\n\nEdita o auxiliar de template e escolhe ações que as substituam, ou repõe a integração que as fornecia.\n\nSpook O teu amigo.",
             "title": "{helper} chama ações que já não existem"
         },
         "notify_unknown_group_members": {
-            "description": "O grupo de notificação `{group}` envia mensagens através de ações que não encontrei.\n\n{members}\n\nOs outros membros continuam a receber as suas notificações. Estes destinatários não recebem nada.\n\nNa lista `services:` do grupo, usa as ações de notificação atuais ou tira as antigas.\n\nSpook 👻 O teu amigo.",
+            "description": "O grupo de notificação `{group}` envia mensagens através de ações que não encontrei.\n\n{members}\n\nOs outros membros continuam a receber as suas notificações. Estes destinatários não recebem nada.\n\nNa lista `services:` do grupo, usa as ações de notificação atuais ou tira as antigas.\n\nSpook O teu amigo.",
             "title": "{group} envia notificações através de ações que já não existem"
         },
         "lovelace_duplicate_resources": {
@@ -1590,7 +1590,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} é um recurso de painel mais do que uma vez",
-                        "description": "Este recurso de painel aparece mais do que uma vez. Vezes listado: {count}\n\n{resources}\n\nO navegador carrega todas as cópias. O cartão regista-se na primeira, e a seguinte falha, o que parece um cartão avariado. Normalmente foi adicionado um recurso para uma versão nova ao lado do antigo.\n\nPosso limpar as cópias a mais e ficar com a que foi adicionada por último.\n\nSpook 👻 O teu amigo.",
+                        "description": "Este recurso de painel aparece mais do que uma vez. Vezes listado: {count}\n\n{resources}\n\nO navegador carrega todas as cópias. O cartão regista-se na primeira, e a seguinte falha, o que parece um cartão avariado. Normalmente foi adicionado um recurso para uma versão nova ao lado do antigo.\n\nPosso limpar as cópias a mais e ficar com a que foi adicionada por último.\n\nSpook O teu amigo.",
                         "menu_options": {
                             "remove": "Limpar as cópias a mais e ficar com a mais recente",
                             "ignore": "Deixá-las estar, e não me dizer mais nada",
@@ -1607,19 +1607,19 @@
         },
         "lovelace_missing_resources_yaml": {
             "title": "Recursos de painel apontam para ficheiros que já não existem",
-            "description": "Estes recursos de painel apontam para ficheiros que não encontrei.\n\n{resources}\n\nUm cartão que precisa de um deles não carrega. Normalmente o cartão personalizado foi removido, e o seu recurso ficou para trás.\n\nEstes recursos estão na tua configuração YAML. Na secção `resources:` da configuração do teu painel, corrige-os ou remove-os.\n\nSpook 👻 O teu amigo."
+            "description": "Estes recursos de painel apontam para ficheiros que não encontrei.\n\n{resources}\n\nUm cartão que precisa de um deles não carrega. Normalmente o cartão personalizado foi removido, e o seu recurso ficou para trás.\n\nEstes recursos estão na tua configuração YAML. Na secção `resources:` da configuração do teu painel, corrige-os ou remove-os.\n\nSpook O teu amigo."
         },
         "lovelace_unknown_service_references": {
             "title": "{dashboard} chama ações que já não existem",
-            "description": "[{dashboard}]({edit}) chama ações que não encontrei no Home Assistant.\n\n{services}\n\nUm botão que chama uma destas ações não faz nada quando o selecionas.\n\n[Edita o painel]({edit}) e escolhe as ações que as substituem, ou repõe a integração que as fornecia.\n\nSpook 👻 O teu amigo."
+            "description": "[{dashboard}]({edit}) chama ações que não encontrei no Home Assistant.\n\n{services}\n\nUm botão que chama uma destas ações não faz nada quando o selecionas.\n\n[Edita o painel]({edit}) e escolhe as ações que as substituem, ou repõe a integração que as fornecia.\n\nSpook O teu amigo."
         },
         "homekit_unknown_entity_references": {
             "title": "{bridge} menciona entidades que já não existem",
-            "description": "{bridge} usa um filtro com nomes de entidades que não encontrei.\n\n{entities}\n\nUma entidade incluída com o seu nome antigo desaparece da app Casa. Uma escondida com o seu nome antigo pode voltar a aparecer. Um sensor ligado a um acessório, como a sua bateria ou campainha, leva essa parte do acessório consigo quando desaparece.\n\nAbre a [HomeKit Bridge](/config/integrations/integration/homekit), seleciona **Configurar** nesta ponte e volta a escolher as entidades. O HomeKit liga sensores a um acessório por si próprio, e **Configurar** não mostra essas ligações: devolve ao sensor o seu ID de entidade antigo, ou remove esta ponte e adiciona-a outra vez.\n\nSpook 👻 O teu amigo."
+            "description": "{bridge} usa um filtro com nomes de entidades que não encontrei.\n\n{entities}\n\nUma entidade incluída com o seu nome antigo desaparece da app Casa. Uma escondida com o seu nome antigo pode voltar a aparecer. Um sensor ligado a um acessório, como a sua bateria ou campainha, leva essa parte do acessório consigo quando desaparece.\n\nAbre a [HomeKit Bridge](/config/integrations/integration/homekit), seleciona **Configurar** nesta ponte e volta a escolher as entidades. O HomeKit liga sensores a um acessório por si próprio, e **Configurar** não mostra essas ligações: devolve ao sensor o seu ID de entidade antigo, ou remove esta ponte e adiciona-a outra vez.\n\nSpook O teu amigo."
         },
         "homekit_unknown_entity_references_yaml": {
             "title": "{bridge} menciona entidades que já não existem",
-            "description": "{bridge} usa um filtro com nomes de entidades que não encontrei.\n\n{entities}\n\nUma entidade incluída com o seu nome antigo desaparece da app Casa. Uma escondida com o seu nome antigo pode voltar a aparecer. Um sensor ligado a um acessório, como a sua bateria ou campainha, leva essa parte do acessório consigo quando desaparece.\n\nEdita o `filter` desta ponte em `homekit:` na tua configuração YAML. Substitui os nomes antigos ou tira-os. Um sensor ligado está no `entity_config` do acessório a que está ligado.\n\nSpook 👻 O teu amigo."
+            "description": "{bridge} usa um filtro com nomes de entidades que não encontrei.\n\n{entities}\n\nUma entidade incluída com o seu nome antigo desaparece da app Casa. Uma escondida com o seu nome antigo pode voltar a aparecer. Um sensor ligado a um acessório, como a sua bateria ou campainha, leva essa parte do acessório consigo quando desaparece.\n\nEdita o `filter` desta ponte em `homekit:` na tua configuração YAML. Substitui os nomes antigos ou tira-os. Um sensor ligado está no `entity_config` do acessório a que está ligado.\n\nSpook O teu amigo."
         },
         "unknown_area_sensors_temperature": {
             "title": "{area} tem um sensor de temperatura em falta",
@@ -1627,7 +1627,7 @@
                 "step": {
                     "init": {
                         "title": "{area} tem um sensor de temperatura em falta",
-                        "description": "{area} usa um sensor de temperatura que não consegui encontrar.\n\n{entities}\n\nO Assist e os cartões de área não conseguem obter dele uma leitura de temperatura.\n\nEscolhe um sensor de substituição nas definições da área, ou diz-me para ignorar isto. Consigo limpar uma definição se o sensor dela estiver marcado como apagado.\n\nSpook 👻 O teu amigo.",
+                        "description": "{area} usa um sensor de temperatura que não consegui encontrar.\n\n{entities}\n\nO Assist e os cartões de área não conseguem obter dele uma leitura de temperatura.\n\nEscolhe um sensor de substituição nas definições da área, ou diz-me para ignorar isto. Consigo limpar uma definição se o sensor dela estiver marcado como apagado.\n\nSpook O teu amigo.",
                         "menu_options": {
                             "remove": "Limpar a definição",
                             "manage": "Eu próprio resolvo",
@@ -1648,7 +1648,7 @@
                 "step": {
                     "init": {
                         "title": "{area} tem um sensor de humidade em falta",
-                        "description": "{area} usa um sensor de humidade que não encontrei.\n\n{entities}\n\nO Assist e os cartões de área não conseguem obter dele uma leitura de humidade.\n\nEscolhe um sensor que o substitua nas definições da área, ou diz-me para ignorar isto. Posso limpar uma definição se o seu sensor estiver marcado como apagado.\n\nSpook 👻 O teu amigo.",
+                        "description": "{area} usa um sensor de humidade que não encontrei.\n\n{entities}\n\nO Assist e os cartões de área não conseguem obter dele uma leitura de humidade.\n\nEscolhe um sensor que o substitua nas definições da área, ou diz-me para ignorar isto. Posso limpar uma definição se o seu sensor estiver marcado como apagado.\n\nSpook O teu amigo.",
                         "menu_options": {
                             "remove": "Limpar a definição",
                             "manage": "Eu próprio resolvo",
@@ -1669,7 +1669,7 @@
                 "step": {
                     "init": {
                         "title": "{area} tem sensores de temperatura e de humidade em falta",
-                        "description": "{area} usa sensores de temperatura e de humidade que não encontrei.\n\n{entities}\n\nO Assist e os cartões de área não conseguem obter estas leituras deles.\n\nEscolhe sensores que os substituam nas definições da área, ou diz-me para ignorar isto. Posso limpar uma definição se o seu sensor estiver marcado como apagado.\n\nSpook 👻 O teu amigo.",
+                        "description": "{area} usa sensores de temperatura e de humidade que não encontrei.\n\n{entities}\n\nO Assist e os cartões de área não conseguem obter estas leituras deles.\n\nEscolhe sensores que os substituam nas definições da área, ou diz-me para ignorar isto. Posso limpar uma definição se o seu sensor estiver marcado como apagado.\n\nSpook O teu amigo.",
                         "menu_options": {
                             "remove": "Limpar as definições dos sensores apagados",
                             "manage": "Eu próprio resolvo",
@@ -1685,131 +1685,131 @@
             }
         },
         "automation_unknown_attribute_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) lê atributos que não encontrei.\n\n{attributes}\n\nUma verificação de um destes atributos pode falhar uma mudança. Um template que o lê não recebe nenhum valor.\n\n[Edita a automação]({edit}) e usa um atributo que a entidade fornece.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) lê atributos que não encontrei.\n\n{attributes}\n\nUma verificação de um destes atributos pode falhar uma mudança. Um template que o lê não recebe nenhum valor.\n\n[Edita a automação]({edit}) e usa um atributo que a entidade fornece.\n\nSpook O teu amigo.",
             "title": "{automation} lê atributos que não encontrei"
         },
         "automation_unknown_state_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) verifica estados que nunca vi.\n\n{states}\n\nUm acionador à espera de um destes estados pode nunca disparar. Uma condição à procura dele pode nunca se cumprir.\n\n[Edita a automação]({edit}) e compara a ortografia com o estado real da entidade. `On` e `on` são diferentes.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) verifica estados que nunca vi.\n\n{states}\n\nUm acionador à espera de um destes estados pode nunca disparar. Uma condição à procura dele pode nunca se cumprir.\n\n[Edita a automação]({edit}) e compara a ortografia com o estado real da entidade. `On` e `on` são diferentes.\n\nSpook O teu amigo.",
             "title": "{automation} verifica estados que nunca vi"
         },
         "automation_unknown_trigger_id_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) verifica IDs que não encontrei em nenhum dos seus acionadores.\n\n{trigger_ids}\n\nNenhum dos seus acionadores tem estes IDs, por isso uma condição à espera de um deles não pode corresponder.\n\n[Edita a automação]({edit}) e usa o ID de um acionador existente, ou dá ao acionador pretendido o ID correspondente.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) verifica IDs que não encontrei em nenhum dos seus acionadores.\n\n{trigger_ids}\n\nNenhum dos seus acionadores tem estes IDs, por isso uma condição à espera de um deles não pode corresponder.\n\n[Edita a automação]({edit}) e usa o ID de um acionador existente, ou dá ao acionador pretendido o ID correspondente.\n\nSpook O teu amigo.",
             "title": "{automation} verifica IDs de acionador que nunca envia"
         },
         "lovelace_unknown_attribute_references": {
-            "description": "[{dashboard}]({edit}) lê atributos que não encontrei.\n\n{attributes}\n\nOs cartões não recebem nenhum valor destes atributos. As verificações de visibilidade que precisam desses valores não conseguem corresponder.\n\n[Edita o painel]({edit}) e usa um atributo que a entidade fornece.\n\nSpook 👻 O teu amigo.",
+            "description": "[{dashboard}]({edit}) lê atributos que não encontrei.\n\n{attributes}\n\nOs cartões não recebem nenhum valor destes atributos. As verificações de visibilidade que precisam desses valores não conseguem corresponder.\n\n[Edita o painel]({edit}) e usa um atributo que a entidade fornece.\n\nSpook O teu amigo.",
             "title": "{dashboard} lê atributos que não encontrei"
         },
         "lovelace_unknown_state_references": {
-            "description": "[{dashboard}]({edit}) verifica estados que nunca vi.\n\n{states}\n\nUma condição de visibilidade à procura de um destes estados pode nunca corresponder. Uma imagem escolhida para esse estado pode nunca aparecer.\n\n[Edita o painel]({edit}) e compara a ortografia com o estado real da entidade. `On` e `on` são diferentes.\n\nSpook 👻 O teu amigo.",
+            "description": "[{dashboard}]({edit}) verifica estados que nunca vi.\n\n{states}\n\nUma condição de visibilidade à procura de um destes estados pode nunca corresponder. Uma imagem escolhida para esse estado pode nunca aparecer.\n\n[Edita o painel]({edit}) e compara a ortografia com o estado real da entidade. `On` e `on` são diferentes.\n\nSpook O teu amigo.",
             "title": "{dashboard} verifica estados que nunca vi"
         },
         "lovelace_unknown_view_references": {
-            "description": "[{dashboard}]({edit}) tem ligações para vistas de painel que não encontrei.\n\n{paths}\n\nEstas ligações abrem antes a primeira vista do painel de destino.\n\n[Edita o painel]({edit}) e aponta cada ligação para a vista que queres que abra.\n\nSpook 👻 O teu amigo.",
+            "description": "[{dashboard}]({edit}) tem ligações para vistas de painel que não encontrei.\n\n{paths}\n\nEstas ligações abrem antes a primeira vista do painel de destino.\n\n[Edita o painel]({edit}) e aponta cada ligação para a vista que queres que abra.\n\nSpook O teu amigo.",
             "title": "{dashboard} tem ligações para vistas que já não existem"
         },
         "script_unknown_attribute_references": {
             "title": "{script} lê atributos que não encontrei",
-            "description": "[{script}]({edit}) (`{entity_id}`) lê atributos que não encontrei.\n\n{attributes}\n\nUma verificação de um destes atributos pode falhar uma mudança. Um template que o lê não recebe nenhum valor.\n\n[Edita o script]({edit}) e usa um atributo que a entidade fornece.\n\nSpook 👻 O teu amigo."
+            "description": "[{script}]({edit}) (`{entity_id}`) lê atributos que não encontrei.\n\n{attributes}\n\nUma verificação de um destes atributos pode falhar uma mudança. Um template que o lê não recebe nenhum valor.\n\n[Edita o script]({edit}) e usa um atributo que a entidade fornece.\n\nSpook O teu amigo."
         },
         "script_unknown_state_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) verifica estados que nunca vi.\n\n{states}\n\nUm acionador à espera de um destes estados pode nunca disparar. Uma condição à procura dele pode nunca se cumprir.\n\n[Edita o script]({edit}) e compara a ortografia com o estado real da entidade. `On` e `on` são diferentes.\n\nSpook 👻 O teu amigo.",
+            "description": "[{script}]({edit}) (`{entity_id}`) verifica estados que nunca vi.\n\n{states}\n\nUm acionador à espera de um destes estados pode nunca disparar. Uma condição à procura dele pode nunca se cumprir.\n\n[Edita o script]({edit}) e compara a ortografia com o estado real da entidade. `On` e `on` são diferentes.\n\nSpook O teu amigo.",
             "title": "{script} verifica estados que nunca vi"
         },
         "template_unknown_attribute_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) lê atributos que não encontrei.\n\n{attributes}\n\nO template não recebe nenhum valor quando lê um destes atributos.\n\n[Edita o auxiliar de template]({edit}) e usa atributos que as entidades fornecem.\n\nSpook 👻 O teu amigo.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) lê atributos que não encontrei.\n\n{attributes}\n\nO template não recebe nenhum valor quando lê um destes atributos.\n\n[Edita o auxiliar de template]({edit}) e usa atributos que as entidades fornecem.\n\nSpook O teu amigo.",
             "title": "{helper} lê atributos que não encontrei"
         },
         "automation_never_true_templates": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) tem templates que nunca se podem cumprir, aconteça o que acontecer na tua casa.\n\n{templates}\n\nDa forma como estão escritos, nunca dão `true`. Uma condição com um deles nunca se cumpre, um acionador nunca dispara e uma espera só acaba pelo tempo limite. Num `not_to` ou `not_from`, não excluem nada.\n\nNormalmente são aspas à volta do template, chavetas em falta, ou `on` onde uma condição precisa de `true`. Saber mais lista todas as causas.\n\n[Edita a automação]({edit}) e faz cada template dar `true` quando se deve cumprir. Um acionador de estado ou uma condição de estado nunca processa um template no seu `to`, `from`, `not_to`, `not_from` ou `state`: usa aí um acionador ou uma condição de template.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) tem templates que nunca se podem cumprir, aconteça o que acontecer na tua casa.\n\n{templates}\n\nDa forma como estão escritos, nunca dão `true`. Uma condição com um deles nunca se cumpre, um acionador nunca dispara e uma espera só acaba pelo tempo limite. Num `not_to` ou `not_from`, não excluem nada.\n\nNormalmente são aspas à volta do template, chavetas em falta, ou `on` onde uma condição precisa de `true`. Saber mais lista todas as causas.\n\n[Edita a automação]({edit}) e faz cada template dar `true` quando se deve cumprir. Um acionador de estado ou uma condição de estado nunca processa um template no seu `to`, `from`, `not_to`, `not_from` ou `state`: usa aí um acionador ou uma condição de template.\n\nSpook O teu amigo.",
             "title": "{automation} tem templates que nunca se podem cumprir"
         },
         "automation_unknown_config_entry_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) tem ações que não conseguem usar as integrações escolhidas para elas.\n\n{config_entries}\n\nEncontrei uma escolha que já não existe ou que pertence a outra integração. Um passo que a usa não consegue correr.\n\n[Edita a automação]({edit}) e volta a escolher a integração em cada ação afetada.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) tem ações que não conseguem usar as integrações escolhidas para elas.\n\n{config_entries}\n\nEncontrei uma escolha que já não existe ou que pertence a outra integração. Um passo que a usa não consegue correr.\n\n[Edita a automação]({edit}) e volta a escolher a integração em cada ação afetada.\n\nSpook O teu amigo.",
             "title": "{automation} tem ações em que tens de voltar a escolher uma integração"
         },
         "automation_unknown_icons": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa ícones que não encontrei.\n\n{icons}\n\nEstes ícones aparecem como espaços vazios.\n\n[Edita a automação]({edit}) e escolhe substitutos no seletor de ícones.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa ícones que não encontrei.\n\n{icons}\n\nEstes ícones aparecem como espaços vazios.\n\n[Edita a automação]({edit}) e escolhe substitutos no seletor de ícones.\n\nSpook O teu amigo.",
             "title": "{automation} usa ícones que não encontrei"
         },
         "automation_unknown_user_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ainda menciona contas de utilizador que já não existem.\n\n{users}\n\nUma verificação de um destes utilizadores já não consegue corresponder a ninguém.\n\n[Edita a automação]({edit}) e escolhe os utilizadores atuais, ou remove a verificação.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ainda menciona contas de utilizador que já não existem.\n\n{users}\n\nUma verificação de um destes utilizadores já não consegue corresponder a ninguém.\n\n[Edita a automação]({edit}) e escolhe os utilizadores atuais, ou remove a verificação.\n\nSpook O teu amigo.",
             "title": "{automation} menciona contas de utilizador que já não existem"
         },
         "lovelace_unknown_icons": {
-            "description": "[{dashboard}]({edit}) usa ícones que não encontrei.\n\n{icons}\n\nEstes ícones aparecem como espaços vazios. Verifiquei os Material Design Icons incluídos no Home Assistant (versão {version}).\n\n[Edita o painel]({edit}) e escolhe ícones que os substituam. Para o ícone da barra lateral, abre as definições do painel.\n\nSpook 👻 O teu amigo.",
+            "description": "[{dashboard}]({edit}) usa ícones que não encontrei.\n\n{icons}\n\nEstes ícones aparecem como espaços vazios. Verifiquei os Material Design Icons incluídos no Home Assistant (versão {version}).\n\n[Edita o painel]({edit}) e escolhe ícones que os substituam. Para o ícone da barra lateral, abre as definições do painel.\n\nSpook O teu amigo.",
             "title": "{dashboard} usa ícones que não encontrei"
         },
         "lovelace_unknown_user_references": {
-            "description": "[{dashboard}]({edit}) ainda menciona contas de utilizador que já não existem.\n\n{users}\n\nTudo o que só é visível para estes utilizadores fica escondido de toda a gente. Uma isenção de confirmação para eles deixa de se aplicar.\n\n[Edita o painel]({edit}) e atualiza os utilizadores nas definições afetadas, ou remove as definições de que já não precisas.\n\nSpook 👻 O teu amigo.",
+            "description": "[{dashboard}]({edit}) ainda menciona contas de utilizador que já não existem.\n\n{users}\n\nTudo o que só é visível para estes utilizadores fica escondido de toda a gente. Uma isenção de confirmação para eles deixa de se aplicar.\n\n[Edita o painel]({edit}) e atualiza os utilizadores nas definições afetadas, ou remove as definições de que já não precisas.\n\nSpook O teu amigo.",
             "title": "{dashboard} menciona contas de utilizador que já não existem"
         },
         "lovelace_unknown_theme_references": {
-            "description": "[{dashboard}]({edit}) pede temas que não encontrei.\n\n{themes}\n\nOs cartões, secções e vistas que usam estes temas ficam com o aspeto predefinido.\n\n[Edita o painel]({edit}) e escolhe outro tema, ou volta a adicionar o tema em falta.\n\nSpook 👻 O teu amigo.",
+            "description": "[{dashboard}]({edit}) pede temas que não encontrei.\n\n{themes}\n\nOs cartões, secções e vistas que usam estes temas ficam com o aspeto predefinido.\n\n[Edita o painel]({edit}) e escolhe outro tema, ou volta a adicionar o tema em falta.\n\nSpook O teu amigo.",
             "title": "{dashboard} usa temas que já não existem"
         },
         "script_never_true_templates": {
-            "description": "[{script}]({edit}) (`{entity_id}`) tem templates que nunca se podem cumprir, aconteça o que acontecer na tua casa.\n\n{templates}\n\nDa forma como estão escritos, nunca dão `true`. Uma condição com um deles nunca se cumpre, e uma espera só acaba pelo tempo limite. Num `not_to` ou `not_from`, uma espera acaba com qualquer mudança.\n\nNormalmente são aspas à volta do template, chavetas em falta, ou `on` onde uma condição precisa de `true`. Saber mais lista todas as causas.\n\n[Edita o script]({edit}) e faz cada template dar `true` quando se deve cumprir. Um acionador de estado ou uma condição de estado nunca processa um template no seu `to`, `from`, `not_to`, `not_from` ou `state`: usa aí um acionador ou uma condição de template.\n\nSpook 👻 O teu amigo.",
+            "description": "[{script}]({edit}) (`{entity_id}`) tem templates que nunca se podem cumprir, aconteça o que acontecer na tua casa.\n\n{templates}\n\nDa forma como estão escritos, nunca dão `true`. Uma condição com um deles nunca se cumpre, e uma espera só acaba pelo tempo limite. Num `not_to` ou `not_from`, uma espera acaba com qualquer mudança.\n\nNormalmente são aspas à volta do template, chavetas em falta, ou `on` onde uma condição precisa de `true`. Saber mais lista todas as causas.\n\n[Edita o script]({edit}) e faz cada template dar `true` quando se deve cumprir. Um acionador de estado ou uma condição de estado nunca processa um template no seu `to`, `from`, `not_to`, `not_from` ou `state`: usa aí um acionador ou uma condição de template.\n\nSpook O teu amigo.",
             "title": "{script} tem templates que nunca se podem cumprir"
         },
         "script_unknown_config_entry_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) tem ações que não conseguem usar as integrações escolhidas para elas.\n\n{config_entries}\n\nEncontrei uma escolha que já não existe ou que pertence a outra integração. Um passo que a usa não consegue correr.\n\n[Edita o script]({edit}) e volta a escolher a integração em cada ação afetada.\n\nSpook 👻 O teu amigo.",
+            "description": "[{script}]({edit}) (`{entity_id}`) tem ações que não conseguem usar as integrações escolhidas para elas.\n\n{config_entries}\n\nEncontrei uma escolha que já não existe ou que pertence a outra integração. Um passo que a usa não consegue correr.\n\n[Edita o script]({edit}) e volta a escolher a integração em cada ação afetada.\n\nSpook O teu amigo.",
             "title": "{script} tem ações em que tens de voltar a escolher uma integração"
         },
         "script_unknown_icons": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa ícones que não encontrei.\n\n{icons}\n\nEstes ícones aparecem como espaços vazios.\n\n[Edita o script]({edit}) e escolhe substitutos no seletor de ícones.\n\nSpook 👻 O teu amigo.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa ícones que não encontrei.\n\n{icons}\n\nEstes ícones aparecem como espaços vazios.\n\n[Edita o script]({edit}) e escolhe substitutos no seletor de ícones.\n\nSpook O teu amigo.",
             "title": "{script} usa ícones que não encontrei"
         },
         "script_unknown_user_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ainda menciona contas de utilizador que já não existem.\n\n{users}\n\nUma verificação de um destes utilizadores já não consegue corresponder a ninguém.\n\n[Edita o script]({edit}) e escolhe os utilizadores atuais, ou remove a verificação.\n\nSpook 👻 O teu amigo.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ainda menciona contas de utilizador que já não existem.\n\n{users}\n\nUma verificação de um destes utilizadores já não consegue corresponder a ninguém.\n\n[Edita o script]({edit}) e escolhe os utilizadores atuais, ou remove a verificação.\n\nSpook O teu amigo.",
             "title": "{script} menciona contas de utilizador que já não existem"
         },
         "template_unknown_attribute_references_yaml": {
-            "description": "{name} (`{entity_id}`) lê atributos que não encontrei.\n\n{attributes}\n\nO template não recebe nenhum valor quando lê um destes atributos.\n\nNa secção `template:` da tua configuração YAML, usa atributos que as entidades fornecem. Depois recarrega as tuas entidades de template.\n\nSpook 👻 O teu amigo.",
+            "description": "{name} (`{entity_id}`) lê atributos que não encontrei.\n\n{attributes}\n\nO template não recebe nenhum valor quando lê um destes atributos.\n\nNa secção `template:` da tua configuração YAML, usa atributos que as entidades fornecem. Depois recarrega as tuas entidades de template.\n\nSpook O teu amigo.",
             "title": "{name} lê atributos que não encontrei"
         },
         "template_unknown_entity_references_yaml": {
-            "description": "{name} (`{entity_id}`) ainda usa nomes de entidades que não encontrei na tua casa.\n\n{entities}\n\nO template não consegue ler um valor atual destas entidades.\n\nNa secção `template:` da tua configuração YAML, usa os IDs de entidade atuais, ou remove os antigos. Depois recarrega as tuas entidades de template.\n\nSpook 👻 O teu amigo.",
+            "description": "{name} (`{entity_id}`) ainda usa nomes de entidades que não encontrei na tua casa.\n\n{entities}\n\nO template não consegue ler um valor atual destas entidades.\n\nNa secção `template:` da tua configuração YAML, usa os IDs de entidade atuais, ou remove os antigos. Depois recarrega as tuas entidades de template.\n\nSpook O teu amigo.",
             "title": "{name} usa coisas que já não existem"
         },
         "template_unknown_service_references_yaml": {
-            "description": "{name} (`{entity_id}`) chama ações que não encontrei no Home Assistant.\n\n{services}\n\nO template não consegue executar estas ações.\n\nNa secção `template:` da tua configuração YAML, escolhe ações que as substituam, ou repõe a integração que as fornecia. Depois recarrega as tuas entidades de template.\n\nSpook 👻 O teu amigo.",
+            "description": "{name} (`{entity_id}`) chama ações que não encontrei no Home Assistant.\n\n{services}\n\nO template não consegue executar estas ações.\n\nNa secção `template:` da tua configuração YAML, escolhe ações que as substituam, ou repõe a integração que as fornecia. Depois recarrega as tuas entidades de template.\n\nSpook O teu amigo.",
             "title": "{name} chama ações que já não existem"
         },
         "unknown_icons": {
-            "description": "As tuas definições usam ícones que não consegui encontrar nos Material Design Icons incluídos no Home Assistant (versão {version}).\n\n{icons}\n\nNo lugar de cada ícone aparece um espaço vazio.\n\nEscolhe um substituto onde o ícone foi definido. Para uma entidade, auxiliar, zona, área, piso ou etiqueta, abre as definições dela. Para uma categoria, abre a lista onde a usas. Para uma personalização em YAML, edita `customize:`.\n\nSpook 👻 O teu amigo.",
+            "description": "As tuas definições usam ícones que não consegui encontrar nos Material Design Icons incluídos no Home Assistant (versão {version}).\n\n{icons}\n\nNo lugar de cada ícone aparece um espaço vazio.\n\nEscolhe um substituto onde o ícone foi definido. Para uma entidade, auxiliar, zona, área, piso ou etiqueta, abre as definições dela. Para uma categoria, abre a lista onde a usas. Para uma personalização em YAML, edita `customize:`.\n\nSpook O teu amigo.",
             "title": "As tuas definições usam ícones que não vão aparecer"
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa funções de template num sítio onde os templates não as podem usar.\n\n{limited_functions}\n\nAlguns templates são calculados onde nada da tua casa pode ser consultado: as `trigger_variables`, partes de um acionador como o `at` de um acionador de hora, um `enabled` com template e os acionadores de um `wait_for_trigger`. Aí, estas falham sempre. Nas `trigger_variables`, a automação nunca corre. Num acionador, esse acionador nunca dispara.\n\n[Edita a automação]({edit}). Para as `trigger_variables` e os acionadores, usa um valor fixo, ou aciona antes com aquilo que muda. Para o `enabled` de uma condição, põe uma condição de template ao lado dela. Para um `wait_for_trigger`, calcula o valor num passo `variables` antes dele.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa funções de template num sítio onde os templates não as podem usar.\n\n{limited_functions}\n\nAlguns templates são calculados onde nada da tua casa pode ser consultado: as `trigger_variables`, partes de um acionador como o `at` de um acionador de hora, um `enabled` com template e os acionadores de um `wait_for_trigger`. Aí, estas falham sempre. Nas `trigger_variables`, a automação nunca corre. Num acionador, esse acionador nunca dispara.\n\n[Edita a automação]({edit}). Para as `trigger_variables` e os acionadores, usa um valor fixo, ou aciona antes com aquilo que muda. Para o `enabled` de uma condição, põe uma condição de template ao lado dela. Para um `wait_for_trigger`, calcula o valor num passo `variables` antes dele.\n\nSpook O teu amigo.",
             "title": "{automation} usa funções de template onde não podem funcionar"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) tem acionadores de evento à espera de um dispositivo que o Home Assistant dividiu num dispositivo por integração.\n\n{split_device_event_triggers}\n\nDesde o Home Assistant 2026.8, cada parte tem o seu próprio ID, e os eventos chegam com o novo ID. Estes acionadores nunca disparam.\n\n[Edita a automação]({edit}) e, nos dados de evento de cada acionador, substitui o `device_id` antigo pelo novo indicado acima. Faz o mesmo para qualquer `wait_for_trigger` nas ações.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) tem acionadores de evento à espera de um dispositivo que o Home Assistant dividiu num dispositivo por integração.\n\n{split_device_event_triggers}\n\nDesde o Home Assistant 2026.8, cada parte tem o seu próprio ID, e os eventos chegam com o novo ID. Estes acionadores nunca disparam.\n\n[Edita a automação]({edit}) e, nos dados de evento de cada acionador, substitui o `device_id` antigo pelo novo indicado acima. Faz o mesmo para qualquer `wait_for_trigger` nas ações.\n\nSpook O teu amigo.",
             "title": "{automation} espera por eventos de dispositivos que foram divididos"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa dispositivos que o Home Assistant dividiu num dispositivo por integração.\n\n{split_devices}\n\nDesde o Home Assistant 2026.8, um dispositivo que pertencia a mais do que uma integração passa a ser um dispositivo por integração, cada um com o seu próprio ID. Por agora, o ID antigo ainda chega aos novos dispositivos, por isso isto continua a funcionar até ao Home Assistant 2027.8.\n\n[Edita a automação]({edit}) e volta a escolher o dispositivo: o editor oferece o que ficou no lugar dele.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa dispositivos que o Home Assistant dividiu num dispositivo por integração.\n\n{split_devices}\n\nDesde o Home Assistant 2026.8, um dispositivo que pertencia a mais do que uma integração passa a ser um dispositivo por integração, cada um com o seu próprio ID. Por agora, o ID antigo ainda chega aos novos dispositivos, por isso isto continua a funcionar até ao Home Assistant 2027.8.\n\n[Edita a automação]({edit}) e volta a escolher o dispositivo: o editor oferece o que ficou no lugar dele.\n\nSpook O teu amigo.",
             "title": "{automation} usa dispositivos que foram divididos"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) tem templates que comparam um estado com um número, ou com `true` ou `false`.\n\n{states_compared}\n\nUm estado é sempre texto, mesmo quando parece um número. Por isso a verificação dá sempre o mesmo resultado, e o acionador, a condição ou o passo onde está nunca faz o que parece fazer.\n\n[Edita a automação]({edit}) e compara com texto, como `is_state('switch.kitchen', 'on')`, ou converte primeiro o estado num número: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) tem templates que comparam um estado com um número, ou com `true` ou `false`.\n\n{states_compared}\n\nUm estado é sempre texto, mesmo quando parece um número. Por isso a verificação dá sempre o mesmo resultado, e o acionador, a condição ou o passo onde está nunca faz o que parece fazer.\n\n[Edita a automação]({edit}) e compara com texto, como `is_state('switch.kitchen', 'on')`, ou converte primeiro o estado num número: `states('sensor.people_home') | int(0) == 2`.\n\nSpook O teu amigo.",
             "title": "{automation} compara estados com números"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) tem templates que fazem contas com um estado tal como está.\n\n{states_as_numbers}\n\nUm estado é sempre texto, mesmo quando parece um número. O template para aí, por isso o acionador, a condição ou o passo onde está falha sempre.\n\n[Edita a automação]({edit}) e converte primeiro o estado num número, com um valor predefinido para quando não for um: `states('sensor.temperature') | float(0) > 20`, ou `| int(0)` para números inteiros.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) tem templates que fazem contas com um estado tal como está.\n\n{states_as_numbers}\n\nUm estado é sempre texto, mesmo quando parece um número. O template para aí, por isso o acionador, a condição ou o passo onde está falha sempre.\n\n[Edita a automação]({edit}) e converte primeiro o estado num número, com um valor predefinido para quando não for um: `states('sensor.temperature') | float(0) > 20`, ou `| int(0)` para números inteiros.\n\nSpook O teu amigo.",
             "title": "{automation} usa estados como números"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) tem templates que chamam funções que o Home Assistant não tem.\n\n{functions}\n\nUm template para quando chega a uma destas, por isso o acionador, a condição ou o passo onde está falha sempre.\n\nNormalmente é um erro de escrita, como `state()` onde se queria `states()`, ou uma função de uma integração que já não está instalada.\n\n[Edita a automação]({edit}) e usa uma função que o Home Assistant tem, ou volta a instalar a integração que a adiciona.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) tem templates que chamam funções que o Home Assistant não tem.\n\n{functions}\n\nUm template para quando chega a uma destas, por isso o acionador, a condição ou o passo onde está falha sempre.\n\nNormalmente é um erro de escrita, como `state()` onde se queria `states()`, ou uma função de uma integração que já não está instalada.\n\n[Edita a automação]({edit}) e usa uma função que o Home Assistant tem, ou volta a instalar a integração que a adiciona.\n\nSpook O teu amigo.",
             "title": "{automation} chama funções de template que o Home Assistant não tem"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) tem templates que leem nomes a que nada dá um valor.\n\n{variables}\n\nUm nome assim fica vazio, por isso uma comparação com ele acaba sempre da mesma forma. Se ler um nível mais abaixo, como `sensor.temperature`, o template para.\n\nNormalmente é texto sem aspas, como `off` onde se queria `'off'`, ou uma variável que a automação nunca define.\n\n[Edita a automação]({edit}) e põe aspas à volta do texto, ou dá um valor à variável em `variables`.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) tem templates que leem nomes a que nada dá um valor.\n\n{variables}\n\nUm nome assim fica vazio, por isso uma comparação com ele acaba sempre da mesma forma. Se ler um nível mais abaixo, como `sensor.temperature`, o template para.\n\nNormalmente é texto sem aspas, como `off` onde se queria `'off'`, ou uma variável que a automação nunca define.\n\n[Edita a automação]({edit}) e põe aspas à volta do texto, ou dá um valor à variável em `variables`.\n\nSpook O teu amigo.",
             "title": "{automation} lê variáveis de template que nunca recebem um valor"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) entrega entidades a ações que só funcionam com outro tipo de entidade.\n\n{targets}\n\nUma ação como `input_number.set_value` só funciona com entidades `input_number`. Se lhe entregares uma entidade `number`, não faz nada, e a automação continua como se tivesse funcionado.\n\n[Edita a automação]({edit}) e usa a ação do próprio tipo da entidade, como `number.set_value` para uma entidade `number`, ou escolhe a entidade a que a ação se destinava.\n\nSpook 👻 O teu amigo.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) entrega entidades a ações que só funcionam com outro tipo de entidade.\n\n{targets}\n\nUma ação como `input_number.set_value` só funciona com entidades `input_number`. Se lhe entregares uma entidade `number`, não faz nada, e a automação continua como se tivesse funcionado.\n\n[Edita a automação]({edit}) e usa a ação do próprio tipo da entidade, como `number.set_value` para uma entidade `number`, ou escolhe a entidade a que a ação se destinava.\n\nSpook O teu amigo.",
             "title": "{automation} entrega às ações o tipo errado de entidade"
         },
         "energy_unknown_solar_forecasts": {
@@ -1818,7 +1818,7 @@
                 "step": {
                     "init": {
                         "title": "O teu painel de energia usa previsões solares que já não existem",
-                        "description": "Os teus painéis solares recebem a previsão de integrações que já não existem.\n\n{config_entries}\n\nO painel de energia não mostra nenhuma previsão para eles. As definições de energia só listam previsões que existem, por isso não há lá nada para desmarcar.\n\nVoltaste a adicionar a integração? Escolhe-a nas [Definições de energia](/config/energy), nos teus painéis solares. Ou tiro eu as antigas por ti. Os teus painéis solares e o seu histórico ficam.\n\nSpook 👻 O teu amigo.",
+                        "description": "Os teus painéis solares recebem a previsão de integrações que já não existem.\n\n{config_entries}\n\nO painel de energia não mostra nenhuma previsão para eles. As definições de energia só listam previsões que existem, por isso não há lá nada para desmarcar.\n\nVoltaste a adicionar a integração? Escolhe-a nas [Definições de energia](/config/energy), nos teus painéis solares. Ou tiro eu as antigas por ti. Os teus painéis solares e o seu histórico ficam.\n\nSpook O teu amigo.",
                         "menu_options": {
                             "remove": "Tirá-las da configuração de energia",
                             "manage": "Eu próprio trato disso",
@@ -1835,47 +1835,47 @@
         },
         "lovelace_public_www_files": {
             "title": "Qualquer pessoa pode descarregar os ficheiros em {folder}",
-            "description": "A pasta `{folder}` contém ficheiros que não são código de painel, e não encontrei nenhuma ligação para eles. Ficheiros: {count}\n\n{files}\n\nO Home Assistant serve a pasta `www` em `/local/` sem início de sessão. Qualquer pessoa que consiga chegar ao teu Home Assistant, e saiba ou adivinhe o nome de um ficheiro, pode descarregá-lo. Normalmente é uma integração que guarda aqui ficheiros para um painel, como instantâneos de câmaras.\n\nDescobre que integração escreve aqui, e se pode guardar os seus ficheiros noutro sítio. Em uso num sítio onde não olhei, ou não há problema em ser público? Ignora esta reparação, e deixo esta pasta em paz. Saber mais diz onde olhei.\n\nSpook 👻 O teu amigo."
+            "description": "A pasta `{folder}` contém ficheiros que não são código de painel, e não encontrei nenhuma ligação para eles. Ficheiros: {count}\n\n{files}\n\nO Home Assistant serve a pasta `www` em `/local/` sem início de sessão. Qualquer pessoa que consiga chegar ao teu Home Assistant, e saiba ou adivinhe o nome de um ficheiro, pode descarregá-lo. Normalmente é uma integração que guarda aqui ficheiros para um painel, como instantâneos de câmaras.\n\nDescobre que integração escreve aqui, e se pode guardar os seus ficheiros noutro sítio. Em uso num sítio onde não olhei, ou não há problema em ser público? Ignora esta reparação, e deixo esta pasta em paz. Saber mais diz onde olhei.\n\nSpook O teu amigo."
         },
         "lovelace_unknown_device_references": {
-            "description": "O painel [{dashboard}]({edit}) usa dispositivos que não encontrei na tua casa.\n\n{devices}\n\nUma ação sobre eles não faz nada, e um cartão não mostra nada deles.\n\n[Edita o painel]({edit}) e escolhe o dispositivo que ficou no lugar deles, ou tira-os.\n\nSpook 👻 O teu amigo.",
+            "description": "O painel [{dashboard}]({edit}) usa dispositivos que não encontrei na tua casa.\n\n{devices}\n\nUma ação sobre eles não faz nada, e um cartão não mostra nada deles.\n\n[Edita o painel]({edit}) e escolhe o dispositivo que ficou no lugar deles, ou tira-os.\n\nSpook O teu amigo.",
             "title": "{dashboard} usa dispositivos que já não existem"
         },
         "lovelace_unknown_floor_references": {
-            "description": "O painel [{dashboard}]({edit}) usa pisos que não encontrei na tua casa.\n\n{floors}\n\nUma ação sobre eles não faz nada, e um cartão não mostra nada deles.\n\n[Edita o painel]({edit}) e escolhe os pisos que querias, ou tira-os.\n\nSpook 👻 O teu amigo.",
+            "description": "O painel [{dashboard}]({edit}) usa pisos que não encontrei na tua casa.\n\n{floors}\n\nUma ação sobre eles não faz nada, e um cartão não mostra nada deles.\n\n[Edita o painel]({edit}) e escolhe os pisos que querias, ou tira-os.\n\nSpook O teu amigo.",
             "title": "{dashboard} usa pisos que já não existem"
         },
         "lovelace_unknown_label_references": {
-            "description": "O painel [{dashboard}]({edit}) usa etiquetas que não encontrei na tua casa.\n\n{labels}\n\nUma ação sobre elas não faz nada, e um cartão não mostra nada delas.\n\n[Edita o painel]({edit}) e escolhe as etiquetas que querias, ou tira-as.\n\nSpook 👻 O teu amigo.",
+            "description": "O painel [{dashboard}]({edit}) usa etiquetas que não encontrei na tua casa.\n\n{labels}\n\nUma ação sobre elas não faz nada, e um cartão não mostra nada delas.\n\n[Edita o painel]({edit}) e escolhe as etiquetas que querias, ou tira-as.\n\nSpook O teu amigo.",
             "title": "{dashboard} usa etiquetas que já não existem"
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa funções de template num sítio onde os templates não as podem usar.\n\n{limited_functions}\n\nUm `enabled` com template de uma condição e os acionadores de um `wait_for_trigger` são calculados antes de qualquer coisa da tua casa poder ser consultada. Aí, estas falham sempre: o passo da condição falha, ou o acionador nunca é configurado.\n\n[Edita o script]({edit}). Para o `enabled` de uma condição, põe antes uma condição de template ao lado dela. Para um `wait_for_trigger`, calcula o valor num passo `variables` antes dele.\n\nSpook 👻 O teu amigo.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa funções de template num sítio onde os templates não as podem usar.\n\n{limited_functions}\n\nUm `enabled` com template de uma condição e os acionadores de um `wait_for_trigger` são calculados antes de qualquer coisa da tua casa poder ser consultada. Aí, estas falham sempre: o passo da condição falha, ou o acionador nunca é configurado.\n\n[Edita o script]({edit}). Para o `enabled` de uma condição, põe antes uma condição de template ao lado dela. Para um `wait_for_trigger`, calcula o valor num passo `variables` antes dele.\n\nSpook O teu amigo.",
             "title": "{script} usa funções de template onde não podem funcionar"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa dispositivos que o Home Assistant dividiu num dispositivo por integração.\n\n{split_devices}\n\nDesde o Home Assistant 2026.8, um dispositivo que pertencia a mais do que uma integração passa a ser um dispositivo por integração, cada um com o seu próprio ID. Por agora, o ID antigo ainda chega aos novos dispositivos, por isso isto continua a funcionar até ao Home Assistant 2027.8.\n\n[Edita o script]({edit}) e volta a escolher o dispositivo: o editor oferece o que ficou no lugar dele.\n\nSpook 👻 O teu amigo.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa dispositivos que o Home Assistant dividiu num dispositivo por integração.\n\n{split_devices}\n\nDesde o Home Assistant 2026.8, um dispositivo que pertencia a mais do que uma integração passa a ser um dispositivo por integração, cada um com o seu próprio ID. Por agora, o ID antigo ainda chega aos novos dispositivos, por isso isto continua a funcionar até ao Home Assistant 2027.8.\n\n[Edita o script]({edit}) e volta a escolher o dispositivo: o editor oferece o que ficou no lugar dele.\n\nSpook O teu amigo.",
             "title": "{script} usa dispositivos que foram divididos"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) tem templates que comparam um estado com um número, ou com `true` ou `false`.\n\n{states_compared}\n\nUm estado é sempre texto, mesmo quando parece um número. Por isso a verificação dá sempre o mesmo resultado, e o passo onde está nunca faz o que parece fazer.\n\n[Edita o script]({edit}) e compara com texto, como `is_state('switch.kitchen', 'on')`, ou converte primeiro o estado num número: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 O teu amigo.",
+            "description": "[{script}]({edit}) (`{entity_id}`) tem templates que comparam um estado com um número, ou com `true` ou `false`.\n\n{states_compared}\n\nUm estado é sempre texto, mesmo quando parece um número. Por isso a verificação dá sempre o mesmo resultado, e o passo onde está nunca faz o que parece fazer.\n\n[Edita o script]({edit}) e compara com texto, como `is_state('switch.kitchen', 'on')`, ou converte primeiro o estado num número: `states('sensor.people_home') | int(0) == 2`.\n\nSpook O teu amigo.",
             "title": "{script} compara estados com números"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) tem templates que fazem contas com um estado tal como está.\n\n{states_as_numbers}\n\nUm estado é sempre texto, mesmo quando parece um número. O template para aí, por isso o passo onde está falha sempre.\n\n[Edita o script]({edit}) e converte primeiro o estado num número, com um valor predefinido para quando não for um: `states('sensor.temperature') | float(0) > 20`, ou `| int(0)` para números inteiros.\n\nSpook 👻 O teu amigo.",
+            "description": "[{script}]({edit}) (`{entity_id}`) tem templates que fazem contas com um estado tal como está.\n\n{states_as_numbers}\n\nUm estado é sempre texto, mesmo quando parece um número. O template para aí, por isso o passo onde está falha sempre.\n\n[Edita o script]({edit}) e converte primeiro o estado num número, com um valor predefinido para quando não for um: `states('sensor.temperature') | float(0) > 20`, ou `| int(0)` para números inteiros.\n\nSpook O teu amigo.",
             "title": "{script} usa estados como números"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) tem templates que chamam funções que o Home Assistant não tem.\n\n{functions}\n\nUm template para quando chega a uma destas, por isso o passo onde está falha sempre.\n\nNormalmente é um erro de escrita, como `state()` onde se queria `states()`, ou uma função de uma integração que já não está instalada.\n\n[Edita o script]({edit}) e usa uma função que o Home Assistant tem, ou volta a instalar a integração que a adiciona.\n\nSpook 👻 O teu amigo.",
+            "description": "[{script}]({edit}) (`{entity_id}`) tem templates que chamam funções que o Home Assistant não tem.\n\n{functions}\n\nUm template para quando chega a uma destas, por isso o passo onde está falha sempre.\n\nNormalmente é um erro de escrita, como `state()` onde se queria `states()`, ou uma função de uma integração que já não está instalada.\n\n[Edita o script]({edit}) e usa uma função que o Home Assistant tem, ou volta a instalar a integração que a adiciona.\n\nSpook O teu amigo.",
             "title": "{script} chama funções de template que o Home Assistant não tem"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) entrega entidades a ações que só funcionam com outro tipo de entidade.\n\n{targets}\n\nUma ação como `input_number.set_value` só funciona com entidades `input_number`. Se lhe entregares uma entidade `number`, não faz nada, e o script continua como se tivesse funcionado.\n\n[Edita o script]({edit}) e usa a ação do próprio tipo da entidade, como `number.set_value` para uma entidade `number`, ou escolhe a entidade a que a ação se destinava.\n\nSpook 👻 O teu amigo.",
+            "description": "[{script}]({edit}) (`{entity_id}`) entrega entidades a ações que só funcionam com outro tipo de entidade.\n\n{targets}\n\nUma ação como `input_number.set_value` só funciona com entidades `input_number`. Se lhe entregares uma entidade `number`, não faz nada, e o script continua como se tivesse funcionado.\n\n[Edita o script]({edit}) e usa a ação do próprio tipo da entidade, como `number.set_value` para uma entidade `number`, ou escolhe a entidade a que a ação se destinava.\n\nSpook O teu amigo.",
             "title": "{script} entrega às ações o tipo errado de entidade"
         },
         "spook_tools_not_selected": {
             "title": "{name} tem assistentes sem as ferramentas do Spook",
-            "description": "Em {name}, estes têm a API **Home Assistant** selecionada, e não a API **Spook**.\n\n{assistants}\n\nAs minhas ferramentas vinham com a API **Home Assistant**. Agora são uma API própria, **Spook**, e um assistente só as recebe quando ela está selecionada.\n\n[Abre {name}]({edit}) e seleciona a API **Spook** nas definições de cada um, ao lado de **Home Assistant**. Não te interessam as minhas ferramentas aí? Ignora esta reparação.\n\nSpook 👻 O teu amigo."
+            "description": "Em {name}, estes têm a API **Home Assistant** selecionada, e não a API **Spook**.\n\n{assistants}\n\nAs minhas ferramentas vinham com a API **Home Assistant**. Agora são uma API própria, **Spook**, e um assistente só as recebe quando ela está selecionada.\n\n[Abre {name}]({edit}) e seleciona a API **Spook** nas definições de cada um, ao lado de **Home Assistant**. Não te interessam as minhas ferramentas aí? Ignora esta reparação.\n\nSpook O teu amigo."
         },
         "spook_unusable_icon_files": {
             "title": "Não consigo usar o ficheiro de ícone {file}",
@@ -1883,7 +1883,7 @@
                 "step": {
                     "init": {
                         "title": "Não consigo usar o ficheiro de ícone {file}",
-                        "description": "Cada ficheiro SVG na pasta `{folder}` da tua configuração é um ícone, `{icon}` para este. Não o consigo usar tal como está.\n\n`{folder}/{file}`: {reason}.\n\nAté conseguir, `{icon}` aparece como um espaço vazio, onde quer que seja usado.\n\nPosso limpá-lo no meu painel: formas e contornos passam a caminhos preenchidos, transformações aplicadas, cores retiradas, escalado para a grelha. Vês o resultado antes de alguma coisa ser guardada. Ou muda tu o ficheiro. Não era para ser um ícone? Tira-o da pasta.\n\nSpook 👻 O teu amigo.",
+                        "description": "Cada ficheiro SVG na pasta `{folder}` da tua configuração é um ícone, `{icon}` para este. Não o consigo usar tal como está.\n\n`{folder}/{file}`: {reason}.\n\nAté conseguir, `{icon}` aparece como um espaço vazio, onde quer que seja usado.\n\nPosso limpá-lo no meu painel: formas e contornos passam a caminhos preenchidos, transformações aplicadas, cores retiradas, escalado para a grelha. Vês o resultado antes de alguma coisa ser guardada. Ou muda tu o ficheiro. Não era para ser um ícone? Tira-o da pasta.\n\nSpook O teu amigo.",
                         "menu_options": {
                             "clean_up": "Limpá-lo no painel do Spook",
                             "manage": "Eu próprio mudo o ficheiro",
@@ -1900,64 +1900,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) tem templates nas suas ações que nunca se podem cumprir, aconteça o que acontecer na tua casa.\n\n{templates}\n\nDa forma como estão escritos, nunca dão `true`. Uma condição com um deles para a ação logo ali, e uma espera só acaba pelo tempo limite. Num `not_to` ou `not_from`, uma espera acaba com qualquer mudança.\n\nNormalmente são aspas à volta do template, chavetas em falta, ou `on` onde uma condição precisa de `true`. Saber mais lista todas as causas.\n\n[Edita o auxiliar de template]({edit}) e faz cada template dar `true` quando se deve cumprir. Um acionador de estado ou uma condição de estado nunca processa um template no seu `to`, `from`, `not_to`, `not_from` ou `state`: usa aí um acionador ou uma condição de template.\n\nSpook 👻 O teu amigo.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) tem templates nas suas ações que nunca se podem cumprir, aconteça o que acontecer na tua casa.\n\n{templates}\n\nDa forma como estão escritos, nunca dão `true`. Uma condição com um deles para a ação logo ali, e uma espera só acaba pelo tempo limite. Num `not_to` ou `not_from`, uma espera acaba com qualquer mudança.\n\nNormalmente são aspas à volta do template, chavetas em falta, ou `on` onde uma condição precisa de `true`. Saber mais lista todas as causas.\n\n[Edita o auxiliar de template]({edit}) e faz cada template dar `true` quando se deve cumprir. Um acionador de estado ou uma condição de estado nunca processa um template no seu `to`, `from`, `not_to`, `not_from` ou `state`: usa aí um acionador ou uma condição de template.\n\nSpook O teu amigo.",
             "title": "{helper} tem templates que nunca se podem cumprir"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) tem templates nos seus acionadores, condições ou ações que nunca se podem cumprir, aconteça o que acontecer na tua casa.\n\n{templates}\n\nDa forma como estão escritos, nunca dão `true`. Um acionador com um deles nunca dispara, por isso a entidade nunca é atualizada. Uma condição nunca se cumpre, e uma espera só acaba pelo tempo limite. Num `not_to` ou `not_from`, disparam a cada mudança.\n\nNormalmente são aspas à volta do template, chavetas em falta, ou `on` onde uma condição precisa de `true`. Saber mais lista todas as causas.\n\nEsta entidade de template está na tua configuração YAML. Na sua secção `template:`, faz cada template dar `true` quando se deve cumprir, e depois recarrega as tuas entidades de template. Um acionador de estado ou uma condição de estado nunca processa um template no seu `to`, `from`, `not_to`, `not_from` ou `state`: usa aí um acionador ou uma condição de template.\n\nSpook 👻 O teu amigo.",
+            "description": "{name} (`{entity_id}`) tem templates nos seus acionadores, condições ou ações que nunca se podem cumprir, aconteça o que acontecer na tua casa.\n\n{templates}\n\nDa forma como estão escritos, nunca dão `true`. Um acionador com um deles nunca dispara, por isso a entidade nunca é atualizada. Uma condição nunca se cumpre, e uma espera só acaba pelo tempo limite. Num `not_to` ou `not_from`, disparam a cada mudança.\n\nNormalmente são aspas à volta do template, chavetas em falta, ou `on` onde uma condição precisa de `true`. Saber mais lista todas as causas.\n\nEsta entidade de template está na tua configuração YAML. Na sua secção `template:`, faz cada template dar `true` quando se deve cumprir, e depois recarrega as tuas entidades de template. Um acionador de estado ou uma condição de estado nunca processa um template no seu `to`, `from`, `not_to`, `not_from` ou `state`: usa aí um acionador ou uma condição de template.\n\nSpook O teu amigo.",
             "title": "{name} tem templates que nunca se podem cumprir"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) usa áreas que não encontrei na tua casa.\n\n{areas}\n\nUm template que consulte uma delas não recebe nada, e uma ação que tenha uma como alvo ignora-a.\n\n[Edita o auxiliar de template]({edit}) e escolhe as áreas que querias, ou tira as antigas.\n\nSpook 👻 O teu amigo.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) usa áreas que não encontrei na tua casa.\n\n{areas}\n\nUm template que consulte uma delas não recebe nada, e uma ação que tenha uma como alvo ignora-a.\n\n[Edita o auxiliar de template]({edit}) e escolhe as áreas que querias, ou tira as antigas.\n\nSpook O teu amigo.",
             "title": "{helper} usa áreas que já não existem"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) usa áreas que não encontrei na tua casa.\n\n{areas}\n\nUm template que consulte uma delas não recebe nada, e uma ação que tenha uma como alvo ignora-a.\n\nEsta entidade de template está na tua configuração YAML. Na sua secção `template:`, escolhe as áreas que querias ou tira as antigas, e depois recarrega as tuas entidades de template.\n\nSpook 👻 O teu amigo.",
+            "description": "{name} (`{entity_id}`) usa áreas que não encontrei na tua casa.\n\n{areas}\n\nUm template que consulte uma delas não recebe nada, e uma ação que tenha uma como alvo ignora-a.\n\nEsta entidade de template está na tua configuração YAML. Na sua secção `template:`, escolhe as áreas que querias ou tira as antigas, e depois recarrega as tuas entidades de template.\n\nSpook O teu amigo.",
             "title": "{name} usa áreas que já não existem"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) usa dispositivos que não encontrei na tua casa.\n\n{devices}\n\nUm template que consulte um deles não recebe nada, uma ação que tenha um como alvo ignora-o, e um auxiliar ligado a um perde essa ligação.\n\nNa maioria das vezes, um dispositivo foi substituído. [Edita o auxiliar de template]({edit}) e escolhe o novo, ou tira os antigos.\n\nSpook 👻 O teu amigo.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) usa dispositivos que não encontrei na tua casa.\n\n{devices}\n\nUm template que consulte um deles não recebe nada, uma ação que tenha um como alvo ignora-o, e um auxiliar ligado a um perde essa ligação.\n\nNa maioria das vezes, um dispositivo foi substituído. [Edita o auxiliar de template]({edit}) e escolhe o novo, ou tira os antigos.\n\nSpook O teu amigo.",
             "title": "{helper} usa dispositivos que já não existem"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) usa dispositivos que não encontrei na tua casa.\n\n{devices}\n\nUm template que consulte um deles não recebe nada, e uma ação que tenha um como alvo ignora-o. Um acionador, condição ou ação de dispositivo é verificado quando as tuas entidades de template carregam: depois do próximo recarregamento ou reinício, esta entidade, ou no caso de um acionador ou condição todas as tuas entidades de template, pode não carregar.\n\nEsta entidade de template está na tua configuração YAML. Na sua secção `template:`, escolhe o dispositivo que ficou no lugar dele ou tira os antigos, e depois recarrega as tuas entidades de template.\n\nSpook 👻 O teu amigo.",
+            "description": "{name} (`{entity_id}`) usa dispositivos que não encontrei na tua casa.\n\n{devices}\n\nUm template que consulte um deles não recebe nada, e uma ação que tenha um como alvo ignora-o. Um acionador, condição ou ação de dispositivo é verificado quando as tuas entidades de template carregam: depois do próximo recarregamento ou reinício, esta entidade, ou no caso de um acionador ou condição todas as tuas entidades de template, pode não carregar.\n\nEsta entidade de template está na tua configuração YAML. Na sua secção `template:`, escolhe o dispositivo que ficou no lugar dele ou tira os antigos, e depois recarrega as tuas entidades de template.\n\nSpook O teu amigo.",
             "title": "{name} usa dispositivos que já não existem"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) usa pisos que não encontrei na tua casa.\n\n{floors}\n\nUm template que consulte um deles não recebe nada, e uma ação que tenha um como alvo ignora-o.\n\n[Edita o auxiliar de template]({edit}) e escolhe os pisos que querias, ou tira os antigos.\n\nSpook 👻 O teu amigo.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) usa pisos que não encontrei na tua casa.\n\n{floors}\n\nUm template que consulte um deles não recebe nada, e uma ação que tenha um como alvo ignora-o.\n\n[Edita o auxiliar de template]({edit}) e escolhe os pisos que querias, ou tira os antigos.\n\nSpook O teu amigo.",
             "title": "{helper} usa pisos que já não existem"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) usa pisos que não encontrei na tua casa.\n\n{floors}\n\nUm template que consulte um deles não recebe nada, e uma ação que tenha um como alvo ignora-o.\n\nEsta entidade de template está na tua configuração YAML. Na sua secção `template:`, escolhe os pisos que querias ou tira os antigos, e depois recarrega as tuas entidades de template.\n\nSpook 👻 O teu amigo.",
+            "description": "{name} (`{entity_id}`) usa pisos que não encontrei na tua casa.\n\n{floors}\n\nUm template que consulte um deles não recebe nada, e uma ação que tenha um como alvo ignora-o.\n\nEsta entidade de template está na tua configuração YAML. Na sua secção `template:`, escolhe os pisos que querias ou tira os antigos, e depois recarrega as tuas entidades de template.\n\nSpook O teu amigo.",
             "title": "{name} usa pisos que já não existem"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) usa etiquetas que não encontrei na tua casa.\n\n{labels}\n\nUm template que consulte uma delas não recebe nada, e uma ação que tenha uma como alvo ignora-a.\n\n[Edita o auxiliar de template]({edit}) e escolhe as etiquetas que querias, ou tira as antigas.\n\nSpook 👻 O teu amigo.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) usa etiquetas que não encontrei na tua casa.\n\n{labels}\n\nUm template que consulte uma delas não recebe nada, e uma ação que tenha uma como alvo ignora-a.\n\n[Edita o auxiliar de template]({edit}) e escolhe as etiquetas que querias, ou tira as antigas.\n\nSpook O teu amigo.",
             "title": "{helper} usa etiquetas que já não existem"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) usa etiquetas que não encontrei na tua casa.\n\n{labels}\n\nUm template que consulte uma delas não recebe nada, e uma ação que tenha uma como alvo ignora-a.\n\nEsta entidade de template está na tua configuração YAML. Na sua secção `template:`, escolhe as etiquetas que querias ou tira as antigas, e depois recarrega as tuas entidades de template.\n\nSpook 👻 O teu amigo.",
+            "description": "{name} (`{entity_id}`) usa etiquetas que não encontrei na tua casa.\n\n{labels}\n\nUm template que consulte uma delas não recebe nada, e uma ação que tenha uma como alvo ignora-a.\n\nEsta entidade de template está na tua configuração YAML. Na sua secção `template:`, escolhe as etiquetas que querias ou tira as antigas, e depois recarrega as tuas entidades de template.\n\nSpook O teu amigo.",
             "title": "{name} usa etiquetas que já não existem"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) verifica estados que nunca vi.\n\n{states}\n\nUm template que compara uma entidade com um destes nunca é verdadeiro, e uma condição nas suas ações à procura de um deles nunca se cumpre.\n\n[Edita o auxiliar de template]({edit}) e compara a ortografia com o estado real da entidade. `On` e `on` são diferentes.\n\nSpook 👻 O teu amigo.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) verifica estados que nunca vi.\n\n{states}\n\nUm template que compara uma entidade com um destes nunca é verdadeiro, e uma condição nas suas ações à procura de um deles nunca se cumpre.\n\n[Edita o auxiliar de template]({edit}) e compara a ortografia com o estado real da entidade. `On` e `on` são diferentes.\n\nSpook O teu amigo.",
             "title": "{helper} verifica estados que nunca vi"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) verifica estados que nunca vi.\n\n{states}\n\nUm template que compara uma entidade com um destes nunca é verdadeiro, um acionador à espera de um deles nunca dispara, e uma condição à procura de um deles nunca se cumpre.\n\nEsta entidade de template está na tua configuração YAML. Na sua secção `template:`, compara a ortografia com o estado real da entidade, e depois recarrega as tuas entidades de template. `On` e `on` são diferentes.\n\nSpook 👻 O teu amigo.",
+            "description": "{name} (`{entity_id}`) verifica estados que nunca vi.\n\n{states}\n\nUm template que compara uma entidade com um destes nunca é verdadeiro, um acionador à espera de um deles nunca dispara, e uma condição à procura de um deles nunca se cumpre.\n\nEsta entidade de template está na tua configuração YAML. Na sua secção `template:`, compara a ortografia com o estado real da entidade, e depois recarrega as tuas entidades de template. `On` e `on` são diferentes.\n\nSpook O teu amigo.",
             "title": "{name} verifica estados que nunca vi"
         },
         "unknown_integration_entities": {
             "title": "Entidades deixadas para trás por {domain}",
-            "description": "O Home Assistant não encontra a integração `{domain}`, e ainda tem estas entidades dela.\n\n{entities}\n\nJá nada as atualiza. Normalmente a integração foi removida de `custom_components`, a versão dela está bloqueada, ou o manifesto dela não pode ser lido. Nos dois últimos casos, o Home Assistant regista um erro em cada arranque.\n\nAinda a usas? Instala-a outra vez, ou uma versão que não esteja bloqueada, e reinicia o Home Assistant. Já não precisas dela? Apaga cada entidade na [página Entidades](/config/entities): seleciona-a, abre as definições dela e seleciona **Apagar**.\n\nSpook 👻 O teu amigo."
+            "description": "O Home Assistant não encontra a integração `{domain}`, e ainda tem estas entidades dela.\n\n{entities}\n\nJá nada as atualiza. Normalmente a integração foi removida de `custom_components`, a versão dela está bloqueada, ou o manifesto dela não pode ser lido. Nos dois últimos casos, o Home Assistant regista um erro em cada arranque.\n\nAinda a usas? Instala-a outra vez, ou uma versão que não esteja bloqueada, e reinicia o Home Assistant. Já não precisas dela? Apaga cada entidade na [página Entidades](/config/entities): seleciona-a, abre as definições dela e seleciona **Apagar**.\n\nSpook O teu amigo."
         },
         "unknown_integration_option_references": {
             "title": "{title} usa nas suas opções entidades que já não existem",
-            "description": "As opções de {title} ({integration}) usam entidades que já não existem.\n\n{entities}\n\nUma integração não fica a saber quando uma entidade nas suas opções é apagada ou renomeada. Continua a trabalhar com uma que já lá não está.\n\nAbre a [integração {integration}](/config/integrations/integration/{domain}), seleciona **Configurar** em {title} e escolhe as entidades que deve usar agora. Eu não mexo nas opções de outra integração.\n\nSpook 👻 O teu amigo."
+            "description": "As opções de {title} ({integration}) usam entidades que já não existem.\n\n{entities}\n\nUma integração não fica a saber quando uma entidade nas suas opções é apagada ou renomeada. Continua a trabalhar com uma que já lá não está.\n\nAbre a [integração {integration}](/config/integrations/integration/{domain}), seleciona **Configurar** em {title} e escolhe as entidades que deve usar agora. Eu não mexo nas opções de outra integração.\n\nSpook O teu amigo."
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper} usa entidades de origem que não consegui encontrar",
-            "description": "O auxiliar {helper} (`{domain}`, `{entity_id}`) usa entidades de origem que não consegui encontrar.\n\n{sources}\n\nSem as fontes, este auxiliar não funciona. Uma fonte de uma integração que ainda está a arrancar parece igual: nesse caso, esta reparação desaparece sozinha.\n\nNa tua configuração YAML, aponta o auxiliar para a entidade que ficou no lugar dela, ou remove o auxiliar. Depois reinicia o Home Assistant, ou recarrega o auxiliar se puder ser recarregado.\n\nSpook 👻 O teu amigo."
+            "description": "O auxiliar {helper} (`{domain}`, `{entity_id}`) usa entidades de origem que não consegui encontrar.\n\n{sources}\n\nSem as fontes, este auxiliar não funciona. Uma fonte de uma integração que ainda está a arrancar parece igual: nesse caso, esta reparação desaparece sozinha.\n\nNa tua configuração YAML, aponta o auxiliar para a entidade que ficou no lugar dela, ou remove o auxiliar. Depois reinicia o Home Assistant, ou recarrega o auxiliar se puder ser recarregado.\n\nSpook O teu amigo."
         },
         "unused_custom_integrations": {
             "title": "{integration} está instalada e nada a usa",
@@ -1965,7 +1965,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} está instalada e nada a usa",
-                        "description": "A integração personalizada {integration} (`{domain}`) está instalada desde {since}, ou há mais tempo, e nada a usa. Não está adicionada na página Integrações, nem na tua configuração YAML, e nenhuma outra integração precisa dela.\n\nInstalaste-a a partir do Marketplace. Já não precisas dela? Seleciona **Remover através do Marketplace**. Verifico mais uma vez que nada a usa e depois peço ao Marketplace que a desinstale, tal como na [página dela no Marketplace](/marketplace/repository/{repository_id}).\n\nAinda a pensas usar? Fica com ela, e eu deixo-a em paz.\n\nSpook 👻 O teu amigo.",
+                        "description": "A integração personalizada {integration} (`{domain}`) está instalada desde {since}, ou há mais tempo, e nada a usa. Não está adicionada na página Integrações, nem na tua configuração YAML, e nenhuma outra integração precisa dela.\n\nInstalaste-a a partir do Marketplace. Já não precisas dela? Seleciona **Remover através do Marketplace**. Verifico mais uma vez que nada a usa e depois peço ao Marketplace que a desinstale, tal como na [página dela no Marketplace](/marketplace/repository/{repository_id}).\n\nAinda a pensas usar? Fica com ela, e eu deixo-a em paz.\n\nSpook O teu amigo.",
                         "menu_options": {
                             "remove": "Remover através do Marketplace",
                             "ignore": "Fica com ela e não me digas mais nada",
@@ -1982,7 +1982,7 @@
                     "ignored_entry": "{integration} ainda tem uma entrada ignorada na [página Integrações](/config/integrations/dashboard), e o Marketplace mantém uma integração que tenha uma entrada de qualquer tipo. Apaga primeiro essa entrada ignorada e depois tenta outra vez."
                 },
                 "create_entry": {
-                    "removed": "O Marketplace desinstalou {integration}. Quando o Home Assistant precisa de reiniciar para terminar, o Marketplace pede isso em Reparações.\n\nSpook 👻 O teu amigo."
+                    "removed": "O Marketplace desinstalou {integration}. Quando o Home Assistant precisa de reiniciar para terminar, o Marketplace pede isso em Reparações.\n\nSpook O teu amigo."
                 }
             }
         },
@@ -1992,7 +1992,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} está instalada e nada a usa",
-                        "description": "A integração personalizada {integration} (`{domain}`) está instalada desde {since}, ou há mais tempo, e nada a usa. Não está adicionada na página Integrações, nem na tua configuração YAML, e nenhuma outra integração precisa dela.\n\nEstá na pasta `{folder}` da tua configuração. Já não precisas dela? Seleciona **Remover esta pasta**. Verifico mais uma vez que nada a usa e depois removo a pasta. Um reinício do Home Assistant termina o trabalho.\n\nAinda a pensas usar? Fica com ela, e eu deixo-a em paz.\n\nSpook 👻 O teu amigo.",
+                        "description": "A integração personalizada {integration} (`{domain}`) está instalada desde {since}, ou há mais tempo, e nada a usa. Não está adicionada na página Integrações, nem na tua configuração YAML, e nenhuma outra integração precisa dela.\n\nEstá na pasta `{folder}` da tua configuração. Já não precisas dela? Seleciona **Remover esta pasta**. Verifico mais uma vez que nada a usa e depois removo a pasta. Um reinício do Home Assistant termina o trabalho.\n\nAinda a pensas usar? Fica com ela, e eu deixo-a em paz.\n\nSpook O teu amigo.",
                         "menu_options": {
                             "remove": "Remover esta pasta",
                             "ignore": "Fica com ela e não me digas mais nada",
@@ -2010,7 +2010,7 @@
                     "failed": "Não consegui remover a pasta `{folder}`. O registo diz porquê. Remove-a tu e reinicia o Home Assistant."
                 },
                 "create_entry": {
-                    "removed": "Removi a pasta `{folder}`. Reinicia o Home Assistant para terminar: até lá, continua a indicar {integration} como instalada.\n\nSpook 👻 O teu amigo."
+                    "removed": "Removi a pasta `{folder}`. Reinicia o Home Assistant para terminar: até lá, continua a indicar {integration} como instalada.\n\nSpook O teu amigo."
                 }
             }
         },
@@ -2018,13 +2018,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Estou a dar a minha primeira volta pela tua casa. O que encontrar aparece aqui em Reparações, mesmo por baixo desta nota.\n\nTudo isto já lá estava antes de eu chegar. Nada se estragou hoje, e nada disto é urgente. Vai com calma.\n\nAbertas agora: {count}\n\nA forma mais fácil de as percorrer é o [meu painel](/spook/repairs): uma lista, com o que cada uma significa, e uma forma de ignorar o que não te interessa. Ou escolhe-as uma a uma, aqui mesmo.\n\nSeleciona **Percebi** para arrumar esta nota. Passada uma semana, desaparece sozinha.\n\nSpook 👻 O teu amigo.",
+                        "description": "Estou a dar a minha primeira volta pela tua casa. O que encontrar aparece aqui em Reparações, mesmo por baixo desta nota.\n\nTudo isto já lá estava antes de eu chegar. Nada se estragou hoje, e nada disto é urgente. Vai com calma.\n\nAbertas agora: {count}\n\nA forma mais fácil de as percorrer é o [meu painel](/spook/repairs): uma lista, com o que cada uma significa, e uma forma de ignorar o que não te interessa. Ou escolhe-as uma a uma, aqui mesmo.\n\nSeleciona **Percebi** para arrumar esta nota. Passada uma semana, desaparece sozinha.\n\nSpook O teu amigo.",
                         "submit": "Percebi",
-                        "title": "O Spook mudou-se para cá 👻"
+                        "title": "O Spook mudou-se para cá"
                     }
                 },
                 "create_entry": {
-                    "default": "Nota arrumada. O que encontro fica aqui mesmo em Reparações, e no [meu painel](/spook/repairs).\n\nSpook 👻 O teu amigo."
+                    "default": "Nota arrumada. O que encontro fica aqui mesmo em Reparações, e no [meu painel](/spook/repairs).\n\nSpook O teu amigo."
                 }
             },
             "title": "O Spook mudou-se para cá: começa aqui"
@@ -8867,10 +8867,10 @@
                 "label": "Escolher uma cor"
             },
             "format": {
-                "label": "👻 Formatar o template"
+                "label": "Formatar o template"
             },
             "problems": {
-                "label": "👻 Mostrar {count} problemas encontrados"
+                "label": "Mostrar {count} problemas encontrados"
             },
             "action_help": {
                 "required": "Obrigatório",

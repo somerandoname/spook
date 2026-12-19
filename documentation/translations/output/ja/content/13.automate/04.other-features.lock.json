@@ -51,7 +51,7 @@
       "source": "8006b3f2b5471a52",
       "glossary": {
         "Add action": "アクションを追加",
-        "Spook: Boo! 👻": "Spook: ばあ！ 👻",
+        "Spook: Boo!": "Spook: ばあ！",
         "Save": "保存",
         "action": "アクション",
         "automation": "オートメーション",
@@ -79,7 +79,7 @@
       "source": "60656fbadbc9fc0b",
       "glossary": {
         "Add action": "アクションを追加",
-        "Spook: Random fail 👻": "Spook: ランダムに失敗 👻",
+        "Spook: Random fail": "Spook: ランダムに失敗",
         "Save": "保存",
         "action": "アクション",
         "automation": "オートメーション",
@@ -109,7 +109,7 @@
       "glossary": {
         "If-then": "条件分岐",
         "Add action": "アクションを追加",
-        "Spook: Wait for a condition 👻": "Spook: 条件を待つ 👻",
+        "Spook: Wait for a condition": "Spook: 条件を待つ",
         "Condition": "条件",
         "Timeout": "タイムアウト",
         "Save": "保存",

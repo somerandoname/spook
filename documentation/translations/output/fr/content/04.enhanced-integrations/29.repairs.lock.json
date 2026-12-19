@@ -120,7 +120,7 @@
       "source": "2426c96a2ace79fd",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Repairs: Create issue 👻": "Repairs: Créer une correction 👻",
+        "Repairs: Create issue": "Repairs: Créer une correction",
         "Title": "Titre",
         "Description": "Description",
         "Issue ID": "ID de correction",
@@ -172,7 +172,7 @@
       "source": "740384acc606b8ae",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Repairs: Ignore all issues 👻": "Repairs: Ignorer tous les problèmes 👻",
+        "Repairs: Ignore all issues": "Repairs: Ignorer tous les problèmes",
         "Domain": "Domaine",
         "Save": "Enregistrer",
         "Attribute": "Attribut",
@@ -219,7 +219,7 @@
       "source": "0a974569349f0ba3",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Repairs: List issues 👻": "Repairs: Lister les problèmes 👻",
+        "Repairs: List issues": "Repairs: Lister les problèmes",
         "Domain": "Domaine",
         "Severity": "Gravité",
         "Include ignored": "Inclure les ignorés",
@@ -265,7 +265,7 @@
       "source": "72fbb029d146fc56",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Repairs: Remove issue 👻": "Repairs: Supprimer une correction 👻",
+        "Repairs: Remove issue": "Repairs: Supprimer une correction",
         "Issue ID": "ID de correction",
         "Save": "Enregistrer",
         "Attribute": "Attribut",
@@ -307,9 +307,9 @@
       "hash": "a43555b2ea3d908f",
       "source": "95794cf33780a0b7",
       "glossary": {
-        "Repairs: List issues 👻": "Repairs: Lister les problèmes 👻",
+        "Repairs: List issues": "Repairs: Lister les problèmes",
         "Add action": "Ajouter une action",
-        "Repairs: Snooze issue 👻": "Repairs: Mettre le problème en veille 👻",
+        "Repairs: Snooze issue": "Repairs: Mettre le problème en veille",
         "Domain": "Domaine",
         "Issue ID": "ID de correction",
         "Duration": "Durée",
@@ -361,7 +361,7 @@
       "source": "b7c2c0316c026170",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Repairs: Unignore all issues 👻": "Repairs: Ne plus ignorer les problèmes 👻",
+        "Repairs: Unignore all issues": "Repairs: Ne plus ignorer les problèmes",
         "Domain": "Domaine",
         "Save": "Enregistrer",
         "Attribute": "Attribut",

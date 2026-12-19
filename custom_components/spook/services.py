@@ -51,7 +51,7 @@ if TYPE_CHECKING:
 _SCRIPT_DOMAIN = "script"
 
 _EntityT = TypeVar("_EntityT", bound=Entity, default=Entity)
-GHOST = "👻"
+GHOST = ""
 SERVICE_TRANSLATION_CATEGORY = "services"
 SELECTOR_TRANSLATION_CATEGORY = "selector"
 

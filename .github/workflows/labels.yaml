@@ -16,15 +16,15 @@ permissions:
 
 jobs:
   labels:
-    name: ♻️ Sync labels
+    name: Sync labels
     runs-on: ubuntu-latest
     steps:
-      - name: ⤵️ Check out code from GitHub
+      - name: Check out code from GitHub
         uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
 
-      - name: 🚀 Run Label Syncer
+      - name: Run Label Syncer
         uses: micnncim/action-label-syncer@v1.3.0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

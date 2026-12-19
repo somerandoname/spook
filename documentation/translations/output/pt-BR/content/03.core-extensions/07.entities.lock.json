@@ -52,7 +52,7 @@
       "glossary": {
         "Enabled": "Habilitado",
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Disable an entity 👻": "Home Assistant Core Integration: Desativar uma entidade 👻",
+        "Home Assistant Core Integration: Disable an entity": "Home Assistant Core Integration: Desativar uma entidade",
         "Entity": "Entidade",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -81,7 +81,7 @@
       "source": "7833255fbf6321ae",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Enable an entity 👻": "Home Assistant Core Integration: Ativar uma entidade 👻",
+        "Home Assistant Core Integration: Enable an entity": "Home Assistant Core Integration: Ativar uma entidade",
         "Entity": "Entidade",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -108,7 +108,7 @@
       "glossary": {
         "Visible": "Visível",
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Hide an entity 👻": "Home Assistant Core Integration: Ocultar uma entidade 👻",
+        "Home Assistant Core Integration: Hide an entity": "Home Assistant Core Integration: Ocultar uma entidade",
         "Entity": "Entidade",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -136,7 +136,7 @@
       "source": "c88856447bd25288",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Unhide an entity 👻": "Home Assistant Core Integration: Mostrar uma entidade de novo 👻",
+        "Home Assistant Core Integration: Unhide an entity": "Home Assistant Core Integration: Mostrar uma entidade de novo",
         "Entity": "Entidade",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -165,7 +165,7 @@
         "Voice assistants": "Assistentes de voz",
         "Expose": "Expor",
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Expose an entity to assistants 👻": "Home Assistant Core Integration: Expor uma entidade aos assistentes 👻",
+        "Home Assistant Core Integration: Expose an entity to assistants": "Home Assistant Core Integration: Expor uma entidade aos assistentes",
         "Entity": "Entidade",
         "Assistants": "Assistentes",
         "Alexa": "Alexa",
@@ -195,7 +195,7 @@
       "source": "3f31553f6ff64f73",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Stop exposing an entity to assistants 👻": "Home Assistant Core Integration: Parar de expor uma entidade aos assistentes 👻",
+        "Home Assistant Core Integration: Stop exposing an entity to assistants": "Home Assistant Core Integration: Parar de expor uma entidade aos assistentes",
         "Entity": "Entidade",
         "Assistants": "Assistentes",
         "Alexa": "Alexa",
@@ -226,7 +226,7 @@
       "glossary": {
         "Entity ID": "ID da entidade",
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Update an entity's ID 👻": "Home Assistant Core Integration: Alterar o ID de uma entidade 👻",
+        "Home Assistant Core Integration: Update an entity's ID": "Home Assistant Core Integration: Alterar o ID de uma entidade",
         "Entity": "Entidade",
         "New Entity ID": "Novo ID da entidade",
         "Save": "Salvar",
@@ -257,7 +257,7 @@
         "Settings": "Configurações",
         "Devices & services": "Dispositivos e serviços",
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Delete all orphaned entities 👻": "Home Assistant Core Integration: Excluir todas as entidades órfãs 👻",
+        "Home Assistant Core Integration: Delete all orphaned entities": "Home Assistant Core Integration: Excluir todas as entidades órfãs",
         "Save": "Salvar",
         "action": "ação",
         "area": "área",
@@ -279,7 +279,7 @@
       "source": "dff6b9720e1e54cd",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: List all orphaned database entities 👻": "Home Assistant Core Integration: Listar todas as entidades órfãs do banco de dados 👻",
+        "Home Assistant Core Integration: List all orphaned database entities": "Home Assistant Core Integration: Listar todas as entidades órfãs do banco de dados",
         "Response variable": "Variável de resposta",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -306,7 +306,7 @@
       "glossary": {
         "Name": "Nome",
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Rename an entity 👻": "Home Assistant Core Integration: Renomear uma entidade 👻",
+        "Home Assistant Core Integration: Rename an entity": "Home Assistant Core Integration: Renomear uma entidade",
         "Entity": "Entidade",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -335,7 +335,7 @@
       "glossary": {
         "Icon": "Ícone",
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Set the icon of an entity 👻": "Home Assistant Core Integration: Definir o ícone de uma entidade 👻",
+        "Home Assistant Core Integration: Set the icon of an entity": "Home Assistant Core Integration: Definir o ícone de uma entidade",
         "Entity": "Entidade",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -363,7 +363,7 @@
       "glossary": {
         "Show as": "Mostrar como",
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Set what an entity is shown as 👻": "Home Assistant Core Integration: Definir como uma entidade é mostrada 👻",
+        "Home Assistant Core Integration: Set what an entity is shown as": "Home Assistant Core Integration: Definir como uma entidade é mostrada",
         "Entity": "Entidade",
         "Outlet": "Tomada",
         "Save": "Salvar",
@@ -394,7 +394,7 @@
       "source": "ea4f9e08986d569e",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Add an alias to an entity 👻": "Home Assistant Core Integration: Adicionar um alias a uma entidade 👻",
+        "Home Assistant Core Integration: Add an alias to an entity": "Home Assistant Core Integration: Adicionar um alias a uma entidade",
         "Entity": "Entidade",
         "Alias": "Alias",
         "Save": "Salvar",
@@ -421,7 +421,7 @@
       "source": "1a9d60924098ef35",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Remove an alias from an entity 👻": "Home Assistant Core Integration: Remover um alias de uma entidade 👻",
+        "Home Assistant Core Integration: Remove an alias from an entity": "Home Assistant Core Integration: Remover um alias de uma entidade",
         "Entity": "Entidade",
         "Alias": "Alias",
         "Save": "Salvar",
@@ -450,7 +450,7 @@
       "source": "a6d90f8e7c778c65",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Set aliases for an entity 👻": "Home Assistant Core Integration: Definir os aliases de uma entidade 👻",
+        "Home Assistant Core Integration: Set aliases for an entity": "Home Assistant Core Integration: Definir os aliases de uma entidade",
         "Entity": "Entidade",
         "Aliases": "Aliases",
         "Save": "Salvar",
@@ -478,7 +478,7 @@
       "glossary": {
         "Add action": "Adicionar ação",
         "search entities": "pesquisar entidades",
-        "Home Assistant Core Integration: Search entities 👻": "Home Assistant Core Integration: Pesquisar entidades 👻",
+        "Home Assistant Core Integration: Search entities": "Home Assistant Core Integration: Pesquisar entidades",
         "Area": "Área",
         "Device class": "Classe do dispositivo",
         "Response variable": "Variável de resposta",
@@ -520,7 +520,7 @@
       "source": "1df13ac5e291206d",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Get an entity's settings 👻": "Home Assistant Core Integration: Obter as configurações de uma entidade 👻",
+        "Home Assistant Core Integration: Get an entity's settings": "Home Assistant Core Integration: Obter as configurações de uma entidade",
         "Entity": "Entidade",
         "Response variable": "Variável de resposta",
         "Save": "Salvar",

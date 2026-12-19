@@ -42,7 +42,7 @@
       "source": "944e6a0d0b661cc7",
       "glossary": {
         "Add action": "アクションを追加",
-        "Cover: Increase position 👻": "カバー: 位置を上げる 👻",
+        "Cover: Increase position": "カバー: 位置を上げる",
         "Targets": "対象",
         "Step": "ステップ",
         "Save": "保存",
@@ -82,7 +82,7 @@
       "source": "3ba67e97f52b4154",
       "glossary": {
         "Add action": "アクションを追加",
-        "Cover: Decrease position 👻": "カバー: 位置を下げる 👻",
+        "Cover: Decrease position": "カバー: 位置を下げる",
         "Targets": "対象",
         "Step": "ステップ",
         "Save": "保存",
@@ -121,7 +121,7 @@
       "source": "f4afa446fddda0ef",
       "glossary": {
         "Add action": "アクションを追加",
-        "Cover: Increase tilt position 👻": "カバー: チルト位置を上げる 👻",
+        "Cover: Increase tilt position": "カバー: チルト位置を上げる",
         "Targets": "対象",
         "Step": "ステップ",
         "Save": "保存",
@@ -160,7 +160,7 @@
       "source": "b5b2f641e745386c",
       "glossary": {
         "Add action": "アクションを追加",
-        "Cover: Decrease tilt position 👻": "カバー: チルト位置を下げる 👻",
+        "Cover: Decrease tilt position": "カバー: チルト位置を下げる",
         "Targets": "対象",
         "Step": "ステップ",
         "Save": "保存",

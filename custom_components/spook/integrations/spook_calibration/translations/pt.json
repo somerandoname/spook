@@ -13,7 +13,7 @@
                     "factor": "O valor da origem é multiplicado por este primeiro. Deixa em 1 para somar apenas o desvio."
                 },
                 "description": "Este auxiliar corrige um sensor que apresenta leituras imprecisas: uma temperatura acima, uma humidade uns pontos abaixo. Mostra o valor da origem, multiplicado pelo fator, mais o desvio.",
-                "title": "Calibração 👻"
+                "title": "Calibração"
             }
         }
     },
@@ -29,9 +29,9 @@
                     "offset": "Somado ao valor da origem. Um sensor que lê 1,5 graus a mais recebe -1,5. Na unidade em que a origem reporta.",
                     "factor": "O valor da origem é primeiro multiplicado por este. Deixa em 1 para apenas somar o desvio."
                 },
-                "title": "Calibração 👻"
+                "title": "Calibração"
             }
         }
     },
-    "title": "Calibração 👻"
+    "title": "Calibração"
 }

@@ -42,7 +42,7 @@
       "source": "0c1d2e452496c1fa",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Water heater: Increase temperature 👻": "Warmwasserbereiter: Temperatur erhöhen 👻",
+        "Water heater: Increase temperature": "Warmwasserbereiter: Temperatur erhöhen",
         "Targets": "Ziele",
         "Step": "Schritt",
         "Save": "Speichern",
@@ -64,7 +64,7 @@
       "source": "9fb131c3f2b57fec",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Water heater: Decrease temperature 👻": "Warmwasserbereiter: Temperatur verringern 👻",
+        "Water heater: Decrease temperature": "Warmwasserbereiter: Temperatur verringern",
         "Targets": "Ziele",
         "Step": "Schritt",
         "Save": "Speichern",
@@ -88,8 +88,8 @@
       "glossary": {
         "Options": "Optionen",
         "Add action": "Aktion hinzufügen",
-        "Water heater: Next operation mode 👻": "Warmwasserbereiter: Nächste Betriebsart 👻",
-        "Water heater: Previous operation mode 👻": "Warmwasserbereiter: Vorherige Betriebsart 👻",
+        "Water heater: Next operation mode": "Warmwasserbereiter: Nächste Betriebsart",
+        "Water heater: Previous operation mode": "Warmwasserbereiter: Vorherige Betriebsart",
         "Targets": "Ziele",
         "Cycle": "Umlaufend",
         "Save": "Speichern",

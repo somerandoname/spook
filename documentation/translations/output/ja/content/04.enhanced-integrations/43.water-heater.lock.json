@@ -42,7 +42,7 @@
       "source": "0c1d2e452496c1fa",
       "glossary": {
         "Add action": "アクションを追加",
-        "Water heater: Increase temperature 👻": "給湯器: 温度を上げる 👻",
+        "Water heater: Increase temperature": "給湯器: 温度を上げる",
         "Targets": "対象",
         "Step": "ステップ",
         "Save": "保存",
@@ -80,7 +80,7 @@
       "source": "9fb131c3f2b57fec",
       "glossary": {
         "Add action": "アクションを追加",
-        "Water heater: Decrease temperature 👻": "給湯器: 温度を下げる 👻",
+        "Water heater: Decrease temperature": "給湯器: 温度を下げる",
         "Targets": "対象",
         "Step": "ステップ",
         "Save": "保存",
@@ -121,8 +121,8 @@
       "glossary": {
         "Options": "オプション",
         "Add action": "アクションを追加",
-        "Water heater: Next operation mode 👻": "給湯器: 次の運転モード 👻",
-        "Water heater: Previous operation mode 👻": "給湯器: 前の運転モード 👻",
+        "Water heater: Next operation mode": "給湯器: 次の運転モード",
+        "Water heater: Previous operation mode": "給湯器: 前の運転モード",
         "Targets": "対象",
         "Cycle": "循環",
         "Save": "保存",

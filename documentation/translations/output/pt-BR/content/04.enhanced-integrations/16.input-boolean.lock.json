@@ -49,7 +49,7 @@
       "source": "648e055e0b28a9b9",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Input boolean: Create an input boolean 👻": "Entrada booleana: Criar uma entrada booleana 👻",
+        "Input boolean: Create an input boolean": "Entrada booleana: Criar uma entrada booleana",
         "Name": "Nome",
         "Input boolean entity ID": "ID de entidade da entrada booleana",
         "Initial value": "Valor inicial",
@@ -80,7 +80,7 @@
       "source": "2da9edc5f18393c5",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Input boolean: Delete an input boolean 👻": "Entrada booleana: Excluir uma entrada booleana 👻",
+        "Input boolean: Delete an input boolean": "Entrada booleana: Excluir uma entrada booleana",
         "Entity ID": "ID da entidade",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -108,7 +108,7 @@
       "source": "a634e3de880b83e5",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Input boolean: Update an input boolean 👻": "Entrada booleana: Atualizar uma entrada booleana 👻",
+        "Input boolean: Update an input boolean": "Entrada booleana: Atualizar uma entrada booleana",
         "Targets": "Alvos",
         "Name": "Nome",
         "Initial value": "Valor inicial",
@@ -140,7 +140,7 @@
       "source": "fe7bce3b726f79f9",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Input boolean: Turn on for 👻": "Entrada booleana: Ligar por 👻",
+        "Input boolean: Turn on for": "Entrada booleana: Ligar por",
         "Targets": "Alvos",
         "Duration": "Duração",
         "Save": "Salvar",
@@ -168,7 +168,7 @@
       "source": "948a23896d9891ba",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Input boolean: Turn off for 👻": "Entrada booleana: Desligar por 👻",
+        "Input boolean: Turn off for": "Entrada booleana: Desligar por",
         "Targets": "Alvos",
         "Duration": "Duração",
         "Save": "Salvar",

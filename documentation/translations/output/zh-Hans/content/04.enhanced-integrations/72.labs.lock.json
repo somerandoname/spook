@@ -50,7 +50,7 @@
       "source": "a1b7bcd58f1a6fad",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Labs: Enable preview feature 👻": "Home Assistant Labs: 启用预览功能 👻",
+        "Home Assistant Labs: Enable preview feature": "Home Assistant Labs: 启用预览功能",
         "Preview feature": "预览功能",
         "Create backup": "创建备份",
         "Save": "保存",
@@ -95,7 +95,7 @@
       "source": "cae0a485fdd13f65",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Labs: Disable preview feature 👻": "Home Assistant Labs: 停用预览功能 👻",
+        "Home Assistant Labs: Disable preview feature": "Home Assistant Labs: 停用预览功能",
         "Preview feature": "预览功能",
         "Save": "保存",
         "Attribute": "属性",

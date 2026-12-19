@@ -46,7 +46,7 @@
       "source": "0f957052f3ffd48b",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Timer: Create a timer 👻": "Temporizador: Criar um temporizador 👻",
+        "Timer: Create a timer": "Temporizador: Criar um temporizador",
         "Name": "Nome",
         "Duration": "Duração",
         "Timer entity ID": "ID de entidade do temporizador",
@@ -79,7 +79,7 @@
       "source": "d7e9e085425b10f6",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Timer: Delete a timer 👻": "Temporizador: Excluir um temporizador 👻",
+        "Timer: Delete a timer": "Temporizador: Excluir um temporizador",
         "Entity ID": "ID da entidade",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -107,7 +107,7 @@
       "source": "503771ffd39f065c",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Timer: Update a timer 👻": "Temporizador: Atualizar um temporizador 👻",
+        "Timer: Update a timer": "Temporizador: Atualizar um temporizador",
         "Targets": "Alvos",
         "Name": "Nome",
         "Duration": "Duração",
@@ -140,7 +140,7 @@
       "source": "4ee0679030720850",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Timer: Set duration 👻": "Temporizador: Definir a duração 👻",
+        "Timer: Set duration": "Temporizador: Definir a duração",
         "Targets": "Alvos",
         "Duration": "Duração",
         "Save": "Salvar",
@@ -165,7 +165,7 @@
       "source": "11d64153608d6c30",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Timer: Set remaining time 👻": "Temporizador: Definir tempo restante 👻",
+        "Timer: Set remaining time": "Temporizador: Definir tempo restante",
         "Targets": "Alvos",
         "Remaining time": "Tempo restante",
         "Mode": "Modo",

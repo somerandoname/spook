@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        **Thanks for helping Spook speak your language! 👻**
+        **Thanks for helping Spook speak your language!**
 
         The translated pages of spook.boo are machine-translated. Your report improves the instructions the translator works from, so the fix sticks and similar sentences get better too. Pull requests against translated pages are not accepted: those pages are regenerated, and an edit would be overwritten.
 
@@ -70,6 +70,6 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks! 🙌
+        Thanks!
 
         ../Frenck

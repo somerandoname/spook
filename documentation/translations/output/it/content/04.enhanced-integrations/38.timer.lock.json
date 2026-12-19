@@ -45,7 +45,7 @@
       "source": "0f957052f3ffd48b",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Timer: Create a timer 👻": "Timer: Crea un timer 👻",
+        "Timer: Create a timer": "Timer: Crea un timer",
         "Name": "Nome",
         "Duration": "Durata",
         "Timer entity ID": "ID entità del timer",
@@ -93,7 +93,7 @@
       "source": "d7e9e085425b10f6",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Timer: Delete a timer 👻": "Timer: Elimina un timer 👻",
+        "Timer: Delete a timer": "Timer: Elimina un timer",
         "Entity ID": "ID entità",
         "Save": "Salva",
         "Attribute": "Attributo",
@@ -137,7 +137,7 @@
       "source": "503771ffd39f065c",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Timer: Update a timer 👻": "Timer: Aggiorna un timer 👻",
+        "Timer: Update a timer": "Timer: Aggiorna un timer",
         "Targets": "Destinatari",
         "Name": "Nome",
         "Duration": "Durata",
@@ -186,7 +186,7 @@
       "source": "4ee0679030720850",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Timer: Set duration 👻": "Timer: Imposta la durata 👻",
+        "Timer: Set duration": "Timer: Imposta la durata",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Save": "Salva",
@@ -226,7 +226,7 @@
       "source": "11d64153608d6c30",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Timer: Set remaining time 👻": "Timer: Imposta il tempo rimanente 👻",
+        "Timer: Set remaining time": "Timer: Imposta il tempo rimanente",
         "Targets": "Destinatari",
         "Remaining time": "Tempo rimanente",
         "Mode": "Modalità",

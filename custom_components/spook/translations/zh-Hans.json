@@ -1,10 +1,10 @@
 {
     "config": {
         "abort": {
-            "already_spooked": "Spook 已经在这里闹鬼啦 👻\n\n一栋房子有一个幽灵就够了。你可以在[设备与服务](/config/integrations/integration/spook)中找到 Spook。",
-            "enabled_existing": "Spook 又醒过来了 👻\n\n给它一点时间四处看看。它发现的任何问题都会显示在[修复](/config/repairs)中。",
-            "enable_failed": "Spook 没能醒过来 👻\n\n请尝试在[设备与服务](/config/integrations/integration/spook)中手动重新启用它。",
-            "kept_sleeping": "Spook 继续睡觉 👻\n\n想它了？你随时可以在[设备与服务](/config/integrations/integration/spook)中唤醒它。",
+            "already_spooked": "Spook 已经在这里闹鬼啦\n\n一栋房子有一个幽灵就够了。你可以在[设备与服务](/config/integrations/integration/spook)中找到 Spook。",
+            "enabled_existing": "Spook 又醒过来了\n\n给它一点时间四处看看。它发现的任何问题都会显示在[修复](/config/repairs)中。",
+            "enable_failed": "Spook 没能醒过来\n\n请尝试在[设备与服务](/config/integrations/integration/spook)中手动重新启用它。",
+            "kept_sleeping": "Spook 继续睡觉\n\n想它了？你随时可以在[设备与服务](/config/integrations/integration/spook)中唤醒它。",
             "not_needed": "这里已经没什么可设置的了：已经有别的东西负责这台设备了。",
             "handed_off": "接下来由 {name} 的设置接手。",
             "not_accepted": "{name} 已安装，但它没有接受这台设备：{reason}\n\n在 Home Assistant 重启之前，Spook 不会再为这台设备推荐它。",
@@ -22,7 +22,7 @@
         "step": {
             "user": {
                 "description": "我会在你的 Home Assistant 里翻找幽灵：你的自动化、脚本和仪表盘仍在使用、却已不存在的东西，还有没人清理的残留。我发现的内容，你都能在“修复”中找到。\n\n我还会为你的自动化带来额外的动作、触发条件、条件和辅助元素。\n\n有一点需要坦白：我并不属于 Home Assistant 本身。如果让我进来之后出现了什么异常，请[告诉我]({issue_tracker_url})。\n\n要我飘进来吗？",
-                "title": "Boo! 我是 Spook，你的好哥们 👻"
+                "title": "Boo! 我是 Spook，你的好哥们"
             },
             "already_configured": {
                 "description": "Spook 已经设置好了，但有人把它关掉了。要叫醒它吗？",
@@ -30,7 +30,7 @@
                     "enable_existing": "叫醒 Spook",
                     "keep_sleeping": "让它继续睡"
                 },
-                "title": "Spook 正在睡觉 👻"
+                "title": "Spook 正在睡觉"
             },
             "choose": {
                 "title": "选择一个集成",
@@ -66,7 +66,7 @@
             "start": "正在启动 {name} 的设置。"
         },
         "create_entry": {
-            "welcome": "我来了 👻\n\n给我几分钟四处看看。我很可能会发现一些东西。它们本来就存在。今天没有什么坏掉。你可以在[修复](/config/repairs)中找到它们。\n\n想用一个数字看看你家的情况吗？[打开我的面板](/spook)。之后，你可以在侧边栏找到 **Spook**。找不到？前往 **设置** > **设备与服务** > **Spook**，然后选择 **Spook 设置**。\n\n第一次见我？[你的最初十分钟]({documentation_url}/usage)会带你熟悉一下。"
+            "welcome": "我来了\n\n给我几分钟四处看看。我很可能会发现一些东西。它们本来就存在。今天没有什么坏掉。你可以在[修复](/config/repairs)中找到它们。\n\n想用一个数字看看你家的情况吗？[打开我的面板](/spook)。之后，你可以在侧边栏找到 **Spook**。找不到？前往 **设置** > **设备与服务** > **Spook**，然后选择 **Spook 设置**。\n\n第一次见我？[你的最初十分钟]({documentation_url}/usage)会带你熟悉一下。"
         }
     },
     "entity": {
@@ -462,7 +462,7 @@
             "message": "请提供要修改的最小值、最大值或步长。"
         },
         "spooked": {
-            "message": "吓到了吧！👻"
+            "message": "吓到了吧！"
         },
         "timer_not_editable": {
             "message": "此计时器不可编辑：{entity_id}。"
@@ -1226,27 +1226,27 @@
     },
     "issues": {
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的区域。\n\n{areas}\n\n这些区域无法再为步骤指定要使用的设备。\n\n[编辑该自动化]({edit})，重新选择你想要的区域，或者移除旧区域。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的区域。\n\n{areas}\n\n这些区域无法再为步骤指定要使用的设备。\n\n[编辑该自动化]({edit})，重新选择你想要的区域，或者移除旧区域。\n\nSpook 你的好哥们。",
             "title": "在以下自动化中使用了未知区域：{automation}"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的设备。\n\n{devices}\n\n使用这些设备的步骤无法再访问它们。\n\n[编辑该自动化]({edit})，重新选择替代设备，或者移除不再适用的步骤。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的设备。\n\n{devices}\n\n使用这些设备的步骤无法再访问它们。\n\n[编辑该自动化]({edit})，重新选择替代设备，或者移除不再适用的步骤。\n\nSpook 你的好哥们。",
             "title": "在以下自动化中使用了未知设备：{automation}"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 仍使用着我在你家中找不到的实体名称。\n\n{entities}\n\n使用这些名称的步骤无法再访问其目标。\n\n[编辑该自动化]({edit})，重新选择替代实体，或者从使用这些名称的步骤中移除它们。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 仍使用着我在你家中找不到的实体名称。\n\n{entities}\n\n使用这些名称的步骤无法再访问其目标。\n\n[编辑该自动化]({edit})，重新选择替代实体，或者从使用这些名称的步骤中移除它们。\n\nSpook 你的好哥们。",
             "title": "在以下自动化中使用了未知实体：{automation}"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的楼层。\n\n{floors}\n\n使用这些楼层的步骤无法再确定要使用的设备。\n\n[编辑该自动化]({edit})，重新选择你想要的楼层，或者移除旧楼层。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的楼层。\n\n{floors}\n\n使用这些楼层的步骤无法再确定要使用的设备。\n\n[编辑该自动化]({edit})，重新选择你想要的楼层，或者移除旧楼层。\n\nSpook 你的好哥们。",
             "title": "在以下自动化中使用了未知楼层：{automation}"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的标签。\n\n{labels}\n\n使用这些标签的步骤无法再按标签找到目标。\n\n[编辑该自动化]({edit})，重新选择你想要的标签，或者移除旧标签。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的标签。\n\n{labels}\n\n使用这些标签的步骤无法再按标签找到目标。\n\n[编辑该自动化]({edit})，重新选择你想要的标签，或者移除旧标签。\n\nSpook 你的好哥们。",
             "title": "在以下自动化中使用了未知标签：{automation}"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 调用了我在 Home Assistant 中找不到的动作。\n\n{services}\n\n调用其中某个动作的步骤无法运行该动作。\n\n[编辑该自动化]({edit})，选择替代动作，或者恢复提供这些动作的集成。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 调用了我在 Home Assistant 中找不到的动作。\n\n{services}\n\n调用其中某个动作的步骤无法运行该动作。\n\n[编辑该自动化]({edit})，选择替代动作，或者恢复提供这些动作的集成。\n\nSpook 你的好哥们。",
             "title": "在以下自动化中使用了未知动作：{automation}"
         },
         "group_unknown_members": {
@@ -1255,7 +1255,7 @@
                 "step": {
                     "init": {
                         "title": "组 {group} 中存在未知成员",
-                        "description": "{group} (`{entity_id}`) 有我找不到的成员。\n\n{entities}\n\n缺失成员无法向组提供其状态。\n\n对于在界面中创建的组，我可以把已重命名的成员替换为其新实体 ID。只有 Home Assistant 将成员标记为已删除时，我才会移除它。其他成员可能只是尚未出现，例如仍在启动的集成所提供的实体，因此请自行检查，或者让我跳过它们。\n\nSpook 👻 你的好哥们。",
+                        "description": "{group} (`{entity_id}`) 有我找不到的成员。\n\n{entities}\n\n缺失成员无法向组提供其状态。\n\n对于在界面中创建的组，我可以把已重命名的成员替换为其新实体 ID。只有 Home Assistant 将成员标记为已删除时，我才会移除它。其他成员可能只是尚未出现，例如仍在启动的集成所提供的实体，因此请自行检查，或者让我跳过它们。\n\nSpook 你的好哥们。",
                         "menu_options": {
                             "remove": "移除已删除的成员",
                             "manage": "让我自己处理",
@@ -1274,47 +1274,47 @@
             }
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) 仍使用着我在你家中找不到的实体名称。\n\n{entities}\n\n卡片无法通过这些名称显示当前值或控制任何目标。\n\n[编辑该仪表盘]({edit})，选择当前实体，或者从使用旧名称的卡片中移除它们。\n\nSpook 👻 你的好哥们。",
+            "description": "[{dashboard}]({edit}) 仍使用着我在你家中找不到的实体名称。\n\n{entities}\n\n卡片无法通过这些名称显示当前值或控制任何目标。\n\n[编辑该仪表盘]({edit})，选择当前实体，或者从使用旧名称的卡片中移除它们。\n\nSpook 你的好哥们。",
             "title": "在以下仪表盘中使用了未知实体：{dashboard}"
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name} 设置为忽略一些我找不到的地点。\n\n{zones}\n\n这些名称不会生效。如果某个地点被重命名，其中的人员将不再被忽略。\n\n请编辑邻近感应设置，选择要忽略的地点，或者移除旧名称。\n\nSpook 👻 你的好哥们。",
+            "description": "{name} 设置为忽略一些我找不到的地点。\n\n{zones}\n\n这些名称不会生效。如果某个地点被重命名，其中的人员将不再被忽略。\n\n请编辑邻近感应设置，选择要忽略的地点，或者移除旧名称。\n\nSpook 你的好哥们。",
             "title": "{name} 忽略了已不存在的地点"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name} 追踪了我找不到的人员或设备追踪器。\n\n{entities}\n\n邻近感应无法更新与它们之间的距离。\n\n请编辑邻近感应设置，选择当前的人员或追踪器，或者移除旧条目。\n\nSpook 👻 你的好哥们。",
+            "description": "{name} 追踪了我找不到的人员或设备追踪器。\n\n{entities}\n\n邻近感应无法更新与它们之间的距离。\n\n请编辑邻近感应设置，选择当前的人员或追踪器，或者移除旧条目。\n\nSpook 你的好哥们。",
             "title": "{name} 追踪了已不存在的人员或设备"
         },
         "proximity_unknown_zone": {
-            "description": "{name} 正在测量到一个我找不到的地点 `{zone}` 的距离。\n\n没有该地点，邻近感应就无法得知任何人的距离。\n\n地点在设置邻近感应时即已固定。请移除此邻近感应配置；如果仍然需要，再使用当前地点重新设置。\n\nSpook 👻 你的好哥们。",
+            "description": "{name} 正在测量到一个我找不到的地点 `{zone}` 的距离。\n\n没有该地点，邻近感应就无法得知任何人的距离。\n\n地点在设置邻近感应时即已固定。请移除此邻近感应配置；如果仍然需要，再使用当前地点重新设置。\n\nSpook 你的好哥们。",
             "title": "未知地点：{zone}"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) 仍使用着我在你家中找不到的实体名称。\n\n{entities}\n\n激活场景时无法改变这些实体。\n\n[编辑该场景]({edit})，选择替代实体，或者将它们从场景中移除。\n\nSpook 👻 你的好哥们。",
+            "description": "[{scene}]({edit}) 仍使用着我在你家中找不到的实体名称。\n\n{entities}\n\n激活场景时无法改变这些实体。\n\n[编辑该场景]({edit})，选择替代实体，或者将它们从场景中移除。\n\nSpook 你的好哥们。",
             "title": "在以下场景中使用了未知实体：{scene}"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的区域。\n\n{areas}\n\n这些区域无法再为步骤指定要使用的设备。\n\n[编辑该脚本]({edit})，重新选择你想要的区域，或者移除旧区域。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的区域。\n\n{areas}\n\n这些区域无法再为步骤指定要使用的设备。\n\n[编辑该脚本]({edit})，重新选择你想要的区域，或者移除旧区域。\n\nSpook 你的好哥们。",
             "title": "在以下脚本中使用了未知区域：{script}"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的设备。\n\n{devices}\n\n使用这些设备的步骤无法再访问它们。\n\n[编辑该脚本]({edit})，重新选择替代设备，或者移除不再适用的步骤。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的设备。\n\n{devices}\n\n使用这些设备的步骤无法再访问它们。\n\n[编辑该脚本]({edit})，重新选择替代设备，或者移除不再适用的步骤。\n\nSpook 你的好哥们。",
             "title": "在以下脚本中使用了未知设备：{script}"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 仍使用着我在你家中找不到的实体名称。\n\n{entities}\n\n使用这些名称的步骤无法再访问其目标。\n\n[编辑该脚本]({edit})，重新选择替代实体，或者从使用这些名称的步骤中移除它们。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 仍使用着我在你家中找不到的实体名称。\n\n{entities}\n\n使用这些名称的步骤无法再访问其目标。\n\n[编辑该脚本]({edit})，重新选择替代实体，或者从使用这些名称的步骤中移除它们。\n\nSpook 你的好哥们。",
             "title": "在以下脚本中使用了未知实体：{script}"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的楼层。\n\n{floors}\n\n使用这些楼层的步骤无法再确定要使用的设备。\n\n[编辑该脚本]({edit})，重新选择你想要的楼层，或者移除旧楼层。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的楼层。\n\n{floors}\n\n使用这些楼层的步骤无法再确定要使用的设备。\n\n[编辑该脚本]({edit})，重新选择你想要的楼层，或者移除旧楼层。\n\nSpook 你的好哥们。",
             "title": "在以下脚本中使用了未知楼层：{script}"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的标签。\n\n{labels}\n\n使用这些标签的步骤无法再按标签找到目标。\n\n[编辑该脚本]({edit})，重新选择你想要的标签，或者移除旧标签。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的标签。\n\n{labels}\n\n使用这些标签的步骤无法再按标签找到目标。\n\n[编辑该脚本]({edit})，重新选择你想要的标签，或者移除旧标签。\n\nSpook 你的好哥们。",
             "title": "在以下脚本中使用了未知标签：{script}"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 调用了我在 Home Assistant 中找不到的动作。\n\n{services}\n\n调用其中某个动作的步骤无法运行该动作。\n\n[编辑该脚本]({edit})，选择替代动作，或者恢复提供这些动作的集成。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 调用了我在 Home Assistant 中找不到的动作。\n\n{services}\n\n调用其中某个动作的步骤无法运行该动作。\n\n[编辑该脚本]({edit})，选择替代动作，或者恢复提供这些动作的集成。\n\nSpook 你的好哥们。",
             "title": "在以下脚本中使用了未知动作：{script}"
         },
         "user_issue": {
@@ -1334,17 +1334,17 @@
                 "step": {
                     "confirm_restart": {
                         "title": "需要重启",
-                        "description": "为了让 Spook 👻 完成设置，需要重启 Home Assistant。\n\n选择提交以立即重启 Home Assistant。\n\nSpook 👻 你的好哥们。"
+                        "description": "为了让 Spook 完成设置，需要重启 Home Assistant。\n\n选择提交以立即重启 Home Assistant。\n\nSpook 你的好哥们。"
                     }
                 }
             }
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 使用了我找不到的条件。\n\n{conditions}\n\n缺少条件类型时，Home Assistant 无法加载此自动化。\n\n[编辑该自动化]({edit})，选择其他条件，或者恢复提供该条件的集成。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 使用了我找不到的条件。\n\n{conditions}\n\n缺少条件类型时，Home Assistant 无法加载此自动化。\n\n[编辑该自动化]({edit})，选择其他条件，或者恢复提供该条件的集成。\n\nSpook 你的好哥们。",
             "title": "在以下自动化中使用了未知条件：{automation}"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 使用了我找不到的触发器。\n\n{triggers}\n\n缺少触发器类型时，Home Assistant 无法加载此自动化。\n\n[编辑该自动化]({edit})，选择其他触发器，或者恢复提供该触发器的集成。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 使用了我找不到的触发器。\n\n{triggers}\n\n缺少触发器类型时，Home Assistant 无法加载此自动化。\n\n[编辑该自动化]({edit})，选择其他触发器，或者恢复提供该触发器的集成。\n\nSpook 你的好哥们。",
             "title": "在以下自动化中使用了未知触发条件：{automation}"
         },
         "empty_areas": {
@@ -1353,7 +1353,7 @@
                 "step": {
                     "init": {
                         "title": "空区域：{area}",
-                        "description": "区域 {area} 没有关联的设备、实体，也没有针对它的自动化或脚本。\n\n移除它，或者保留它（Spook 将不再提示）。\n\nSpook 👻 你的好哥们。",
+                        "description": "区域 {area} 没有关联的设备、实体，也没有针对它的自动化或脚本。\n\n移除它，或者保留它（Spook 将不再提示）。\n\nSpook 你的好哥们。",
                         "menu_options": {
                             "remove": "移除此空区域",
                             "ignore": "保留，不要再提示我",
@@ -1374,7 +1374,7 @@
                 "step": {
                     "init": {
                         "title": "空楼层：{floor}",
-                        "description": "楼层 {floor} 没有任何关联区域，也没有针对它的自动化或脚本。\n\n移除它，或者保留它（Spook 将不再提示）。\n\nSpook 👻 你的好哥们。",
+                        "description": "楼层 {floor} 没有任何关联区域，也没有针对它的自动化或脚本。\n\n移除它，或者保留它（Spook 将不再提示）。\n\nSpook 你的好哥们。",
                         "menu_options": {
                             "remove": "移除此空楼层",
                             "ignore": "保留，不要再提示我",
@@ -1395,7 +1395,7 @@
                 "step": {
                     "init": {
                         "title": "能源仪表盘中使用了未知实体",
-                        "description": "能源仪表盘使用了我找不到的实体。\n\n{entities}\n\n这些实体无法再向仪表盘提供新读数。如果传感器被重命名，请在[能源设置](/config/energy)中重新选择它，以在仪表盘上保留其历史记录。\n\n我可以移除标记为已删除的条目。移除电表会同时从仪表盘移除其能源来源或设备，包括其历史记录。移除价格或费用只会清除相应设置，统计数据仍会保留。其他条目请自行检查，或者让我跳过它们。\n\nSpook 👻 你的好哥们。",
+                        "description": "能源仪表盘使用了我找不到的实体。\n\n{entities}\n\n这些实体无法再向仪表盘提供新读数。如果传感器被重命名，请在[能源设置](/config/energy)中重新选择它，以在仪表盘上保留其历史记录。\n\n我可以移除标记为已删除的条目。移除电表会同时从仪表盘移除其能源来源或设备，包括其历史记录。移除价格或费用只会清除相应设置，统计数据仍会保留。其他条目请自行检查，或者让我跳过它们。\n\nSpook 你的好哥们。",
                         "menu_options": {
                             "remove": "从能源配置中移除已删除的条目",
                             "manage": "让我自己来",
@@ -1412,11 +1412,11 @@
             }
         },
         "lovelace_missing_resources": {
-            "description": "下面的仪表盘资源指向了我找不到的文件。\n\n{resources}\n\n需要其中某个资源的卡片无法加载。通常是自定义卡片被移除了，而它的资源残留了下来。\n\n打开[资源页面](/config/lovelace/resources)，修正或移除这些资源。它在仪表盘页面右上角的三个点后面。\n\nSpook 👻 你的好哥们。",
+            "description": "下面的仪表盘资源指向了我找不到的文件。\n\n{resources}\n\n需要其中某个资源的卡片无法加载。通常是自定义卡片被移除了，而它的资源残留了下来。\n\n打开[资源页面](/config/lovelace/resources)，修正或移除这些资源。它在仪表盘页面右上角的三个点后面。\n\nSpook 你的好哥们。",
             "title": "仪表盘资源指向了已不存在的文件"
         },
         "lovelace_unknown_area_references": {
-            "description": "{dashboard} 使用了我在你家中找不到的区域。\n\n{areas}\n\n使用这些区域的卡片无法找到其中的设备。\n\n[编辑该仪表盘]({edit})，重新选择你想要的区域，或者移除旧区域。\n\nSpook 👻 你的好哥们。",
+            "description": "{dashboard} 使用了我在你家中找不到的区域。\n\n{areas}\n\n使用这些区域的卡片无法找到其中的设备。\n\n[编辑该仪表盘]({edit})，重新选择你想要的区域，或者移除旧区域。\n\nSpook 你的好哥们。",
             "title": "仪表盘 {dashboard} 中使用了未知区域"
         },
         "min_max_unknown_sources": {
@@ -1425,7 +1425,7 @@
                 "step": {
                     "init": {
                         "title": "最大值/最小值辅助元素 {helper} 中使用了未知成员",
-                        "description": "{helper} (`{entity_id}`) 组合了我找不到的传感器读数。\n\n{sources}\n\n这些传感器不会为结果提供读数。\n\n请在辅助元素设置中选择替代传感器，让我移除标记为已删除的传感器，或者让我跳过它们。\n\nSpook 👻 你的好哥们。",
+                        "description": "{helper} (`{entity_id}`) 组合了我找不到的传感器读数。\n\n{sources}\n\n这些传感器不会为结果提供读数。\n\n请在辅助元素设置中选择替代传感器，让我移除标记为已删除的传感器，或者让我跳过它们。\n\nSpook 你的好哥们。",
                         "menu_options": {
                             "remove": "移除已删除的成员",
                             "manage": "让我自己处理",
@@ -1447,7 +1447,7 @@
                 "step": {
                     "init": {
                         "title": "没有实体的长期统计数据",
-                        "description": "Home Assistant 为以下项目保留着长期统计数据，但已经没有与之对应的实体了。\n\n{statistics}\n\n通常是某个传感器被移除，而它的历史记录保留了下来。它们占用你的数据库空间，还会作为选项出现在图表和能源仪表盘中。\n\n我可以清除它们。这会永久丢弃历史记录，因此我会先再检查一遍，并放过在此期间已经回来的任何项目。\n\nSpook 👻 你的好哥们。",
+                        "description": "Home Assistant 为以下项目保留着长期统计数据，但已经没有与之对应的实体了。\n\n{statistics}\n\n通常是某个传感器被移除，而它的历史记录保留了下来。它们占用你的数据库空间，还会作为选项出现在图表和能源仪表盘中。\n\n我可以清除它们。这会永久丢弃历史记录，因此我会先再检查一遍，并放过在此期间已经回来的任何项目。\n\nSpook 你的好哥们。",
                         "menu_options": {
                             "remove": "清除这些统计数据",
                             "manage": "让我自己来",
@@ -1470,7 +1470,7 @@
                 "step": {
                     "init": {
                         "title": "{person} 追踪了未知的设备追踪器",
-                        "description": "{person} 使用了我找不到的设备追踪器。\n\n{device_trackers}\n\n这些追踪器无法更新此人员的位置。\n\n请自行更新追踪器，让我移除标记为已删除的追踪器，或者让我跳过它们。\n\nSpook 👻 你的好哥们。",
+                        "description": "{person} 使用了我找不到的设备追踪器。\n\n{device_trackers}\n\n这些追踪器无法更新此人员的位置。\n\n请自行更新追踪器，让我移除标记为已删除的追踪器，或者让我跳过它们。\n\nSpook 你的好哥们。",
                         "menu_options": {
                             "remove": "移除已删除的设备追踪器",
                             "ignore": "保留，不要再提示我",
@@ -1487,24 +1487,24 @@
             }
         },
         "script_unknown_condition_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 使用了我找不到的条件。\n\n{conditions}\n\n缺少条件类型时，Home Assistant 无法加载此脚本。\n\n[编辑该脚本]({edit})，选择其他条件，或者恢复提供该条件的集成。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 使用了我找不到的条件。\n\n{conditions}\n\n缺少条件类型时，Home Assistant 无法加载此脚本。\n\n[编辑该脚本]({edit})，选择其他条件，或者恢复提供该条件的集成。\n\nSpook 你的好哥们。",
             "title": "在以下脚本中使用了未知条件：{script}"
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 使用了我找不到的触发器。\n\n{triggers}\n\n缺少触发器类型时，Home Assistant 无法加载此脚本。\n\n[编辑该脚本]({edit})，选择其他触发器，或者恢复提供该触发器的集成。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 使用了我找不到的触发器。\n\n{triggers}\n\n缺少触发器类型时，Home Assistant 无法加载此脚本。\n\n[编辑该脚本]({edit})，选择其他触发器，或者恢复提供该触发器的集成。\n\nSpook 你的好哥们。",
             "title": "在以下脚本中使用了未知触发条件：{script}"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) 仍使用着我在你家中找不到的实体名称。\n\n{entities}\n\n模板无法从这些实体读取当前值。\n\n请编辑该模板辅助元素，使用当前实体 ID，或者移除旧实体 ID。\n\nSpook 👻 你的好哥们。",
+            "description": "[{helper}]({edit}) (`{entity_id}`) 仍使用着我在你家中找不到的实体名称。\n\n{entities}\n\n模板无法从这些实体读取当前值。\n\n请编辑该模板辅助元素，使用当前实体 ID，或者移除旧实体 ID。\n\nSpook 你的好哥们。",
             "title": "模板辅助元素 {helper} 中使用了未知实体"
         },
         "unknown_customized_entities": {
-            "description": "你的 `customize:` 设置列出了我找不到的实体。\n\n{entities}\n\n你在这里选择的名称、图标或其他设置不会再应用于任何对象。\n\n请编辑配置中的 `customize:`，将这些设置移到当前实体 ID，或者移除不再需要的条目。\n\nSpook 👻 你的好哥们。",
+            "description": "你的 `customize:` 设置列出了我找不到的实体。\n\n{entities}\n\n你在这里选择的名称、图标或其他设置不会再应用于任何对象。\n\n请编辑配置中的 `customize:`，将这些设置移到当前实体 ID，或者移除不再需要的条目。\n\nSpook 你的好哥们。",
             "title": "自定义设置中存在未知实体"
         },
         "unknown_engines": {
             "title": "Assist 管道使用了已不存在的引擎：{pipeline}",
-            "description": "{pipeline} 依赖我找不到的语音引擎。\n\n{engines}\n\n语音请求进行到需要这些引擎之一的步骤时就会停止。\n\n请在[语音助手](/config/voice-assistants/assistants)中打开此助手，并为每个缺失的引擎选择替代项。\n\nSpook 👻 你的好哥们。"
+            "description": "{pipeline} 依赖我找不到的语音引擎。\n\n{engines}\n\n语音请求进行到需要这些引擎之一的步骤时就会停止。\n\n请在[语音助手](/config/voice-assistants/assistants)中打开此助手，并为每个缺失的引擎选择替代项。\n\nSpook 你的好哥们。"
         },
         "unknown_helper_source_references": {
             "title": "辅助元素 {helper} 中使用了未知源实体",
@@ -1512,7 +1512,7 @@
                 "step": {
                     "init": {
                         "title": "辅助元素 {helper} 中使用了未知源实体",
-                        "description": "{helper} (`{domain}`, `{entity_id}`) 使用了我找不到的来源。\n\n{sources}\n\n辅助元素无法从这些来源获取更新。{usage}\n\n请自行检查来源设置，或者让我跳过此辅助元素。只有在所有缺失来源都已标记为删除时，我才能移除整个辅助元素。\n\nSpook 👻 你的好哥们。",
+                        "description": "{helper} (`{domain}`, `{entity_id}`) 使用了我找不到的来源。\n\n{sources}\n\n辅助元素无法从这些来源获取更新。{usage}\n\n请自行检查来源设置，或者让我跳过此辅助元素。只有在所有缺失来源都已标记为删除时，我才能移除整个辅助元素。\n\nSpook 你的好哥们。",
                         "menu_options": {
                             "remove": "移除此辅助元素",
                             "manage": "让我自己处理",
@@ -1533,7 +1533,7 @@
                 "step": {
                     "init": {
                         "title": "未使用的蓝图：{blueprint}",
-                        "description": "蓝图 {blueprint} 未被任何 {domain} 使用。\n\n移除它，或者保留它（Spook 将不再提示）。\n\nSpook 👻 你的好哥们。",
+                        "description": "蓝图 {blueprint} 未被任何 {domain} 使用。\n\n移除它，或者保留它（Spook 将不再提示）。\n\nSpook 你的好哥们。",
                         "menu_options": {
                             "remove": "移除此未使用的蓝图",
                             "ignore": "保留，不要再提示我",
@@ -1553,7 +1553,7 @@
                 "step": {
                     "init": {
                         "title": "未使用的标签：{label}",
-                        "description": "标签 {label} 未应用于任何实体、设备或区域，也没有任何自动化或脚本针对它。\n\n移除它，或者保留它（Spook 将不再提示）。\n\nSpook 👻 你的好哥们。",
+                        "description": "标签 {label} 未应用于任何实体、设备或区域，也没有任何自动化或脚本针对它。\n\n移除它，或者保留它（Spook 将不再提示）。\n\nSpook 你的好哥们。",
                         "menu_options": {
                             "remove": "移除此未使用的标签",
                             "ignore": "保留，不要再提示我",
@@ -1569,19 +1569,19 @@
             }
         },
         "alert_unknown_entity_references": {
-            "description": "{alert} (`{entity_id}`) 监视着一个我找不到的实体。\n\n{entities}\n\n即使在你预期警报会触发时，它也保持安静。\n\n请在配置的 `alert:` 部分，将警报指向要监视的实体。\n\nSpook 👻 你的好哥们。",
+            "description": "{alert} (`{entity_id}`) 监视着一个我找不到的实体。\n\n{entities}\n\n即使在你预期警报会触发时，它也保持安静。\n\n请在配置的 `alert:` 部分，将警报指向要监视的实体。\n\nSpook 你的好哥们。",
             "title": "警报监视的实体未知：{alert}"
         },
         "alert_unknown_notifiers": {
-            "description": "{alert}（`{entity_id}`）通过我找不到的动作发送通知。\n\n{notifiers}\n\n警报仍会触发，但这些通知永远不会送达。\n\n请在警报的 `notifiers:` 列表中选择替代的通知动作，或移除旧的动作。\n\nSpook 👻 你的好哥们。",
+            "description": "{alert}（`{entity_id}`）通过我找不到的动作发送通知。\n\n{notifiers}\n\n警报仍会触发，但这些通知永远不会送达。\n\n请在警报的 `notifiers:` 列表中选择替代的通知动作，或移除旧的动作。\n\nSpook 你的好哥们。",
             "title": "警报使用了未知的通知器：{alert}"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) 调用了我在 Home Assistant 中找不到的动作。\n\n{services}\n\n模板无法运行这些动作。\n\n请编辑该模板辅助元素，选择替代动作，或者恢复提供这些动作的集成。\n\nSpook 👻 你的好哥们。",
+            "description": "[{helper}]({edit}) (`{entity_id}`) 调用了我在 Home Assistant 中找不到的动作。\n\n{services}\n\n模板无法运行这些动作。\n\n请编辑该模板辅助元素，选择替代动作，或者恢复提供这些动作的集成。\n\nSpook 你的好哥们。",
             "title": "模板辅助元素中使用了未知动作：{helper}"
         },
         "notify_unknown_group_members": {
-            "description": "通知组 `{group}` 通过我找不到的动作发送消息。\n\n{members}\n\n其他成员仍能收到通知，而这些收件人什么都收不到。\n\n请在组的 `services:` 列表中使用当前的通知动作，或移除旧的动作。\n\nSpook 👻 你的好哥们。",
+            "description": "通知组 `{group}` 通过我找不到的动作发送消息。\n\n{members}\n\n其他成员仍能收到通知，而这些收件人什么都收不到。\n\n请在组的 `services:` 列表中使用当前的通知动作，或移除旧的动作。\n\nSpook 你的好哥们。",
             "title": "以下通知组中存在未知成员：{group}"
         },
         "lovelace_duplicate_resources": {
@@ -1590,7 +1590,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} 作为仪表盘资源出现了不止一次",
-                        "description": "这个仪表盘资源被列出了不止一次。列出次数：{count}\n\n{resources}\n\n浏览器会加载每一个副本。卡片在第一个副本上注册，后续的都会失败，看起来就像卡片损坏了。通常是为新版本添加的资源和旧版本放在了一起。\n\n我可以清除多余的副本。我会保留由市场保持更新的那一个，否则保留最后添加的那一个。\n\nSpook 👻 你的好哥们。",
+                        "description": "这个仪表盘资源被列出了不止一次。列出次数：{count}\n\n{resources}\n\n浏览器会加载每一个副本。卡片在第一个副本上注册，后续的都会失败，看起来就像卡片损坏了。通常是为新版本添加的资源和旧版本放在了一起。\n\n我可以清除多余的副本。我会保留由市场保持更新的那一个，否则保留最后添加的那一个。\n\nSpook 你的好哥们。",
                         "menu_options": {
                             "remove": "清除多余副本，保留一个",
                             "ignore": "保留，不要再提示我",
@@ -1606,20 +1606,20 @@
             }
         },
         "lovelace_missing_resources_yaml": {
-            "description": "下面的仪表盘资源指向了我找不到的文件。\n\n{resources}\n\n需要其中某个资源的卡片无法加载。通常是自定义卡片被移除了，而它的资源残留了下来。\n\n这些资源位于你的 YAML 配置中。请在仪表盘配置的 `resources:` 部分修正或移除它们。\n\nSpook 👻 你的好哥们。",
+            "description": "下面的仪表盘资源指向了我找不到的文件。\n\n{resources}\n\n需要其中某个资源的卡片无法加载。通常是自定义卡片被移除了，而它的资源残留了下来。\n\n这些资源位于你的 YAML 配置中。请在仪表盘配置的 `resources:` 部分修正或移除它们。\n\nSpook 你的好哥们。",
             "title": "仪表盘资源指向了已不存在的文件"
         },
         "lovelace_unknown_service_references": {
             "title": "仪表盘 {dashboard} 中使用了未知动作",
-            "description": "[{dashboard}]({edit}) 调用了我在 Home Assistant 中找不到的动作。\n\n{services}\n\n调用其中某个动作的按钮在被选择时不会有任何反应。\n\n[编辑该仪表盘]({edit})，选择替代动作，或者恢复提供这些动作的集成。\n\nSpook 👻 你的好哥们。"
+            "description": "[{dashboard}]({edit}) 调用了我在 Home Assistant 中找不到的动作。\n\n{services}\n\n调用其中某个动作的按钮在被选择时不会有任何反应。\n\n[编辑该仪表盘]({edit})，选择替代动作，或者恢复提供这些动作的集成。\n\nSpook 你的好哥们。"
         },
         "homekit_unknown_entity_references": {
             "title": "HomeKit 桥接器 {bridge} 中使用了未知实体",
-            "description": "{bridge} 的过滤器中包含我找不到的实体名称。\n\n{entities}\n\n以旧名称被包含的实体会从“家庭”App 中消失，以旧名称被排除的实体则可能重新出现。与配件关联的传感器（例如电池或门铃传感器）消失时，配件的相应部分也会随之消失。\n\n打开 [HomeKit Bridge](/config/integrations/integration/homekit)，在此桥接器上选择**配置**，然后重新选择实体。HomeKit 会自行将传感器关联到配件，而**配置**不会显示这些关联：请恢复传感器的旧实体 ID，或者移除此桥接器后重新添加。\n\nSpook 👻 你的好哥们。"
+            "description": "{bridge} 的过滤器中包含我找不到的实体名称。\n\n{entities}\n\n以旧名称被包含的实体会从“家庭”App 中消失，以旧名称被排除的实体则可能重新出现。与配件关联的传感器（例如电池或门铃传感器）消失时，配件的相应部分也会随之消失。\n\n打开 [HomeKit Bridge](/config/integrations/integration/homekit)，在此桥接器上选择**配置**，然后重新选择实体。HomeKit 会自行将传感器关联到配件，而**配置**不会显示这些关联：请恢复传感器的旧实体 ID，或者移除此桥接器后重新添加。\n\nSpook 你的好哥们。"
         },
         "homekit_unknown_entity_references_yaml": {
             "title": "HomeKit 桥接器 {bridge} 中使用了未知实体",
-            "description": "{bridge} 的过滤器中包含我找不到的实体名称。\n\n{entities}\n\n以旧名称被包含的实体会从“家庭”App 中消失。以旧名称被排除的实体则可能重新出现。与配件关联的传感器（例如电池或门铃）消失时，配件的相应部分也会随之消失。\n\n请在 YAML 配置的 `homekit:` 下编辑此桥接器的 `filter`：替换旧名称，或将其移除。关联的传感器位于其所属配件的 `entity_config` 中。\n\nSpook 👻 你的好哥们。"
+            "description": "{bridge} 的过滤器中包含我找不到的实体名称。\n\n{entities}\n\n以旧名称被包含的实体会从“家庭”App 中消失。以旧名称被排除的实体则可能重新出现。与配件关联的传感器（例如电池或门铃）消失时，配件的相应部分也会随之消失。\n\n请在 YAML 配置的 `homekit:` 下编辑此桥接器的 `filter`：替换旧名称，或将其移除。关联的传感器位于其所属配件的 `entity_config` 中。\n\nSpook 你的好哥们。"
         },
         "unknown_area_sensors_temperature": {
             "title": "区域 {area} 的温度传感器未知",
@@ -1627,7 +1627,7 @@
                 "step": {
                     "init": {
                         "title": "区域 {area} 的温度传感器未知",
-                        "description": "{area} 使用了我找不到的温度传感器。\n\n{entities}\n\nAssist 和区域卡片无法从该传感器获取温度读数。\n\n请在区域设置中选择替代传感器，或者让我跳过此项。我只能清除其传感器已被标记为删除的设置。\n\nSpook 👻 你的好哥们。",
+                        "description": "{area} 使用了我找不到的温度传感器。\n\n{entities}\n\nAssist 和区域卡片无法从该传感器获取温度读数。\n\n请在区域设置中选择替代传感器，或者让我跳过此项。我只能清除其传感器已被标记为删除的设置。\n\nSpook 你的好哥们。",
                         "menu_options": {
                             "remove": "清除此设置",
                             "manage": "让我自己处理",
@@ -1648,7 +1648,7 @@
                 "step": {
                     "init": {
                         "title": "区域 {area} 的湿度传感器未知",
-                        "description": "{area} 使用了我找不到的湿度传感器。\n\n{entities}\n\nAssist 和区域卡片无法从该传感器获取湿度读数。\n\n请在区域设置中选择替代传感器，或者让我跳过此项。我只能清除其传感器已被标记为删除的设置。\n\nSpook 👻 你的好哥们。",
+                        "description": "{area} 使用了我找不到的湿度传感器。\n\n{entities}\n\nAssist 和区域卡片无法从该传感器获取湿度读数。\n\n请在区域设置中选择替代传感器，或者让我跳过此项。我只能清除其传感器已被标记为删除的设置。\n\nSpook 你的好哥们。",
                         "menu_options": {
                             "remove": "清除此设置",
                             "manage": "让我自己处理",
@@ -1669,7 +1669,7 @@
                 "step": {
                     "init": {
                         "title": "区域 {area} 的温度和湿度传感器未知",
-                        "description": "{area} 使用了我找不到的温度和湿度传感器。\n\n{entities}\n\nAssist 和区域卡片无法从这些传感器获取相应读数。\n\n请在区域设置中选择替代传感器，或者让我跳过此项。我只能清除其传感器已被标记为删除的设置。\n\nSpook 👻 你的好哥们。",
+                        "description": "{area} 使用了我找不到的温度和湿度传感器。\n\n{entities}\n\nAssist 和区域卡片无法从这些传感器获取相应读数。\n\n请在区域设置中选择替代传感器，或者让我跳过此项。我只能清除其传感器已被标记为删除的设置。\n\nSpook 你的好哥们。",
                         "menu_options": {
                             "remove": "清除已删除传感器的设置",
                             "manage": "让我自己处理",
@@ -1685,135 +1685,135 @@
             }
         },
         "automation_unknown_attribute_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 读取了我找不到的属性。\n\n{attributes}\n\n检查其中某个属性时可能会漏掉变化。读取该属性的模板得不到值。\n\n[编辑该自动化]({edit})，改用实体提供的属性。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 读取了我找不到的属性。\n\n{attributes}\n\n检查其中某个属性时可能会漏掉变化。读取该属性的模板得不到值。\n\n[编辑该自动化]({edit})，改用实体提供的属性。\n\nSpook 你的好哥们。",
             "title": "在以下自动化中使用了未知属性：{automation}"
         },
         "automation_unknown_state_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 检查了我尚未见过的状态。\n\n{states}\n\n等待其中某种状态的触发器可能永远不会触发，检查该状态的条件也可能永远不会通过。\n\n[编辑该自动化]({edit})，对照实体的实际状态检查拼写。`On` 和 `on` 是不同的。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 检查了我尚未见过的状态。\n\n{states}\n\n等待其中某种状态的触发器可能永远不会触发，检查该状态的条件也可能永远不会通过。\n\n[编辑该自动化]({edit})，对照实体的实际状态检查拼写。`On` 和 `on` 是不同的。\n\nSpook 你的好哥们。",
             "title": "在以下自动化中使用了未知状态：{automation}"
         },
         "automation_unknown_trigger_id_references": {
-            "description": "[{automation}]({edit})（`{entity_id}`）检查了一些 ID，但它自己的触发器都没有这些 ID。\n\n{trigger_ids}\n\n它的任何触发器都没有这些 ID，因此等待其中之一的条件永远无法匹配。\n\n请[编辑该自动化]({edit})，使用现有触发器的 ID，或者给预期的触发器设置匹配的 ID。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit})（`{entity_id}`）检查了一些 ID，但它自己的触发器都没有这些 ID。\n\n{trigger_ids}\n\n它的任何触发器都没有这些 ID，因此等待其中之一的条件永远无法匹配。\n\n请[编辑该自动化]({edit})，使用现有触发器的 ID，或者给预期的触发器设置匹配的 ID。\n\nSpook 你的好哥们。",
             "title": "在以下自动化中使用了未知触发条件 ID：{automation}"
         },
         "lovelace_unknown_attribute_references": {
-            "description": "[{dashboard}]({edit}) 读取了我找不到的属性。\n\n{attributes}\n\n卡片无法从这些属性获得值。需要这些值的可见性检查也无法匹配它们。\n\n请[编辑该仪表盘]({edit})，改用实体提供的属性。\n\nSpook 👻 你的好哥们。",
+            "description": "[{dashboard}]({edit}) 读取了我找不到的属性。\n\n{attributes}\n\n卡片无法从这些属性获得值。需要这些值的可见性检查也无法匹配它们。\n\n请[编辑该仪表盘]({edit})，改用实体提供的属性。\n\nSpook 你的好哥们。",
             "title": "在以下仪表盘中使用了未知属性：{dashboard}"
         },
         "lovelace_unknown_state_references": {
-            "description": "[{dashboard}]({edit}) 检查了我尚未见过的状态。\n\n{states}\n\n查找其中某种状态的可见性条件可能永远无法匹配，为该状态选择的图片也可能永远不会显示。\n\n[编辑该仪表盘]({edit})，对照实体的实际状态检查拼写。`On` 和 `on` 是不同的。\n\nSpook 👻 你的好哥们。",
+            "description": "[{dashboard}]({edit}) 检查了我尚未见过的状态。\n\n{states}\n\n查找其中某种状态的可见性条件可能永远无法匹配，为该状态选择的图片也可能永远不会显示。\n\n[编辑该仪表盘]({edit})，对照实体的实际状态检查拼写。`On` 和 `on` 是不同的。\n\nSpook 你的好哥们。",
             "title": "在以下仪表盘中使用了未知状态：{dashboard}"
         },
         "lovelace_unknown_view_references": {
-            "description": "[{dashboard}]({edit}) 链接到我找不到的仪表盘视图。\n\n{paths}\n\n这些链接会改为打开目标仪表盘的第一个视图。\n\n请[编辑该仪表盘]({edit})，让每个链接指向你想要它打开的视图。\n\nSpook 👻 你的好哥们。",
+            "description": "[{dashboard}]({edit}) 链接到我找不到的仪表盘视图。\n\n{paths}\n\n这些链接会改为打开目标仪表盘的第一个视图。\n\n请[编辑该仪表盘]({edit})，让每个链接指向你想要它打开的视图。\n\nSpook 你的好哥们。",
             "title": "在以下仪表盘中导航到未知视图：{dashboard}"
         },
         "script_unknown_attribute_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 读取了我找不到的属性。\n\n{attributes}\n\n检查其中某个属性时可能会漏掉变化。读取该属性的模板得不到值。\n\n[编辑该脚本]({edit})，改用实体提供的属性。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 读取了我找不到的属性。\n\n{attributes}\n\n检查其中某个属性时可能会漏掉变化。读取该属性的模板得不到值。\n\n[编辑该脚本]({edit})，改用实体提供的属性。\n\nSpook 你的好哥们。",
             "title": "在以下脚本中使用了未知属性：{script}"
         },
         "script_unknown_state_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 检查了我尚未见过的状态。\n\n{states}\n\n等待其中某种状态的触发器可能永远不会触发，检查该状态的条件也可能永远不会通过。\n\n[编辑该脚本]({edit})，对照实体的实际状态检查拼写。`On` 和 `on` 是不同的。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 检查了我尚未见过的状态。\n\n{states}\n\n等待其中某种状态的触发器可能永远不会触发，检查该状态的条件也可能永远不会通过。\n\n[编辑该脚本]({edit})，对照实体的实际状态检查拼写。`On` 和 `on` 是不同的。\n\nSpook 你的好哥们。",
             "title": "在以下脚本中使用了未知状态：{script}"
         },
         "template_unknown_attribute_references": {
-            "description": "[{helper}]({edit})（`{entity_id}`）读取了我找不到的属性。\n\n{attributes}\n\n模板读取其中某个属性时得不到值。\n\n请[编辑该模板辅助元素]({edit})，改用实体提供的属性。\n\nSpook 👻 你的好哥们。",
+            "description": "[{helper}]({edit})（`{entity_id}`）读取了我找不到的属性。\n\n{attributes}\n\n模板读取其中某个属性时得不到值。\n\n请[编辑该模板辅助元素]({edit})，改用实体提供的属性。\n\nSpook 你的好哥们。",
             "title": "模板辅助元素 {helper} 中使用了未知属性"
         },
         "automation_never_true_templates": {
             "title": "{automation} 有永远无法通过的模板",
-            "description": "[{automation}]({edit}) (`{entity_id}`) 中有一些模板，无论你家里发生什么，它们都永远无法通过。\n\n{templates}\n\n由于写法的原因，它们永远不会渲染出 `true`。带其中一个的条件永远不会通过，触发器永远不会触发，等待只会在超时后结束。在 `not_to` 或 `not_from` 中，它们什么也不会跳过。\n\n通常是模板外面加了引号、缺少花括号，或者在条件需要 `true` 的地方写成了 `on`。“了解更多”列出了所有原因。\n\n[编辑该自动化]({edit})，并让每个模板在应该通过时给出 `true`。状态触发器或状态条件从不会在其 `to`、`from`、`not_to`、`not_from` 或 `state` 中渲染模板：请在那里改用模板触发器或模板条件。\n\nSpook 👻 你的好哥们。"
+            "description": "[{automation}]({edit}) (`{entity_id}`) 中有一些模板，无论你家里发生什么，它们都永远无法通过。\n\n{templates}\n\n由于写法的原因，它们永远不会渲染出 `true`。带其中一个的条件永远不会通过，触发器永远不会触发，等待只会在超时后结束。在 `not_to` 或 `not_from` 中，它们什么也不会跳过。\n\n通常是模板外面加了引号、缺少花括号，或者在条件需要 `true` 的地方写成了 `on`。“了解更多”列出了所有原因。\n\n[编辑该自动化]({edit})，并让每个模板在应该通过时给出 `true`。状态触发器或状态条件从不会在其 `to`、`from`、`not_to`、`not_from` 或 `state` 中渲染模板：请在那里改用模板触发器或模板条件。\n\nSpook 你的好哥们。"
         },
         "automation_unknown_config_entry_references": {
-            "description": "[{automation}]({edit})（`{entity_id}`）的动作无法使用为它们选择的集成。\n\n{config_entries}\n\n我发现了一个已不存在或属于其他集成的选项。使用它的步骤无法运行。\n\n请[编辑该自动化]({edit})，并在每个受影响的动作中重新选择集成。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit})（`{entity_id}`）的动作无法使用为它们选择的集成。\n\n{config_entries}\n\n我发现了一个已不存在或属于其他集成的选项。使用它的步骤无法运行。\n\n请[编辑该自动化]({edit})，并在每个受影响的动作中重新选择集成。\n\nSpook 你的好哥们。",
             "title": "在以下自动化中使用了未知集成条目：{automation}"
         },
         "automation_unknown_icons": {
-            "description": "[{automation}]({edit})（`{entity_id}`）使用了我找不到的图标。\n\n{icons}\n\n这些图标会显示为空白。\n\n请[编辑该自动化]({edit})，并从图标选择器中选出替代图标。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit})（`{entity_id}`）使用了我找不到的图标。\n\n{icons}\n\n这些图标会显示为空白。\n\n请[编辑该自动化]({edit})，并从图标选择器中选出替代图标。\n\nSpook 你的好哥们。",
             "title": "在以下自动化中使用了未知图标：{automation}"
         },
         "automation_unknown_user_references": {
-            "description": "[{automation}]({edit})（`{entity_id}`）仍引用已不存在的用户账户。\n\n{users}\n\n针对这些用户之一的检查再也无法匹配任何人。\n\n请[编辑该自动化]({edit})，改选当前的用户，或移除该检查。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit})（`{entity_id}`）仍引用已不存在的用户账户。\n\n{users}\n\n针对这些用户之一的检查再也无法匹配任何人。\n\n请[编辑该自动化]({edit})，改选当前的用户，或移除该检查。\n\nSpook 你的好哥们。",
             "title": "以下自动化中提到了已移除的用户：{automation}"
         },
         "lovelace_unknown_icons": {
-            "description": "[{dashboard}]({edit}) 使用了我找不到的图标。\n\n{icons}\n\n这些图标会显示为空白。我检查的是 Home Assistant 自带的 Material Design Icons（版本 {version}）。\n\n请[编辑该仪表盘]({edit})，选择替代图标。侧边栏的图标请打开仪表盘设置进行修改。\n\nSpook 👻 你的好哥们。",
+            "description": "[{dashboard}]({edit}) 使用了我找不到的图标。\n\n{icons}\n\n这些图标会显示为空白。我检查的是 Home Assistant 自带的 Material Design Icons（版本 {version}）。\n\n请[编辑该仪表盘]({edit})，选择替代图标。侧边栏的图标请打开仪表盘设置进行修改。\n\nSpook 你的好哥们。",
             "title": "在以下仪表盘中使用了未知图标：{dashboard}"
         },
         "lovelace_unknown_user_references": {
-            "description": "[{dashboard}]({edit}) 仍列有已不存在的用户账户。\n\n{users}\n\n仅对这些用户可见的内容现在会对所有人隐藏，为他们设置的确认豁免也不再适用。\n\n[编辑该仪表盘]({edit})，更新受影响设置中的用户，或者移除不再需要的设置。\n\nSpook 👻 你的好哥们。",
+            "description": "[{dashboard}]({edit}) 仍列有已不存在的用户账户。\n\n{users}\n\n仅对这些用户可见的内容现在会对所有人隐藏，为他们设置的确认豁免也不再适用。\n\n[编辑该仪表盘]({edit})，更新受影响设置中的用户，或者移除不再需要的设置。\n\nSpook 你的好哥们。",
             "title": "以下仪表盘中提到了已移除的用户：{dashboard}"
         },
         "lovelace_unknown_theme_references": {
-            "description": "[{dashboard}]({edit}) 使用了我找不到的主题。\n\n{themes}\n\n使用这些主题的卡片、区块和视图会显示为默认外观。\n\n请[编辑该仪表盘]({edit})，选择其他主题，或把缺失的主题加回来。\n\nSpook 👻 你的好哥们。",
+            "description": "[{dashboard}]({edit}) 使用了我找不到的主题。\n\n{themes}\n\n使用这些主题的卡片、区块和视图会显示为默认外观。\n\n请[编辑该仪表盘]({edit})，选择其他主题，或把缺失的主题加回来。\n\nSpook 你的好哥们。",
             "title": "在以下仪表盘中使用了未知主题：{dashboard}"
         },
         "script_never_true_templates": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 中有一些模板，无论你家里发生什么，它们都永远无法通过。\n\n{templates}\n\n由于写法的原因，它们永远不会渲染出 `true`。带其中一个的条件永远不会通过，等待只会在超时后结束。在 `not_to` 或 `not_from` 中，任何变化都会结束等待。\n\n通常是模板外面加了引号、缺少花括号，或者在条件需要 `true` 的地方写成了 `on`。“了解更多”列出了所有原因。\n\n[编辑该脚本]({edit})，并让每个模板在应该通过时给出 `true`。状态触发器或状态条件从不会在其 `to`、`from`、`not_to`、`not_from` 或 `state` 中渲染模板：请在那里改用模板触发器或模板条件。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 中有一些模板，无论你家里发生什么，它们都永远无法通过。\n\n{templates}\n\n由于写法的原因，它们永远不会渲染出 `true`。带其中一个的条件永远不会通过，等待只会在超时后结束。在 `not_to` 或 `not_from` 中，任何变化都会结束等待。\n\n通常是模板外面加了引号、缺少花括号，或者在条件需要 `true` 的地方写成了 `on`。“了解更多”列出了所有原因。\n\n[编辑该脚本]({edit})，并让每个模板在应该通过时给出 `true`。状态触发器或状态条件从不会在其 `to`、`from`、`not_to`、`not_from` 或 `state` 中渲染模板：请在那里改用模板触发器或模板条件。\n\nSpook 你的好哥们。",
             "title": "{script} 有永远无法通过的模板"
         },
         "script_unknown_config_entry_references": {
-            "description": "[{script}]({edit})（`{entity_id}`）的动作无法使用为它们选择的集成。\n\n{config_entries}\n\n我发现了一个已不存在或属于其他集成的选项。使用它的步骤无法运行。\n\n请[编辑该脚本]({edit})，并在每个受影响的动作中重新选择集成。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit})（`{entity_id}`）的动作无法使用为它们选择的集成。\n\n{config_entries}\n\n我发现了一个已不存在或属于其他集成的选项。使用它的步骤无法运行。\n\n请[编辑该脚本]({edit})，并在每个受影响的动作中重新选择集成。\n\nSpook 你的好哥们。",
             "title": "在以下脚本中使用了未知集成条目：{script}"
         },
         "script_unknown_icons": {
-            "description": "[{script}]({edit})（`{entity_id}`）使用了我找不到的图标。\n\n{icons}\n\n这些图标会显示为空白。\n\n请[编辑该脚本]({edit})，并从图标选择器中选出替代图标。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit})（`{entity_id}`）使用了我找不到的图标。\n\n{icons}\n\n这些图标会显示为空白。\n\n请[编辑该脚本]({edit})，并从图标选择器中选出替代图标。\n\nSpook 你的好哥们。",
             "title": "在以下脚本中使用了未知图标：{script}"
         },
         "script_unknown_user_references": {
-            "description": "[{script}]({edit})（`{entity_id}`）仍引用已不存在的用户账户。\n\n{users}\n\n针对这些用户之一的检查再也无法匹配任何人。\n\n请[编辑该脚本]({edit})，改选当前的用户，或移除该检查。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit})（`{entity_id}`）仍引用已不存在的用户账户。\n\n{users}\n\n针对这些用户之一的检查再也无法匹配任何人。\n\n请[编辑该脚本]({edit})，改选当前的用户，或移除该检查。\n\nSpook 你的好哥们。",
             "title": "以下脚本中提到了已移除的用户：{script}"
         },
         "template_unknown_attribute_references_yaml": {
-            "description": "{name}（`{entity_id}`）读取了我找不到的属性。\n\n{attributes}\n\n模板读取其中某个属性时得不到值。\n\n请在 YAML 配置的 `template:` 部分改用实体提供的属性，然后重新加载模板实体。\n\nSpook 👻 你的好哥们。",
+            "description": "{name}（`{entity_id}`）读取了我找不到的属性。\n\n{attributes}\n\n模板读取其中某个属性时得不到值。\n\n请在 YAML 配置的 `template:` 部分改用实体提供的属性，然后重新加载模板实体。\n\nSpook 你的好哥们。",
             "title": "模板实体 {name} 中使用了未知属性"
         },
         "template_unknown_entity_references_yaml": {
-            "description": "{name} (`{entity_id}`) 仍使用着我在你家中找不到的实体名称。\n\n{entities}\n\n模板无法从这些实体读取当前值。\n\n请在 YAML 配置的 `template:` 部分使用当前实体 ID，或者移除旧实体 ID，然后重新加载模板实体。\n\nSpook 👻 你的好哥们。",
+            "description": "{name} (`{entity_id}`) 仍使用着我在你家中找不到的实体名称。\n\n{entities}\n\n模板无法从这些实体读取当前值。\n\n请在 YAML 配置的 `template:` 部分使用当前实体 ID，或者移除旧实体 ID，然后重新加载模板实体。\n\nSpook 你的好哥们。",
             "title": "模板实体 {name} 中使用了未知实体"
         },
         "template_unknown_service_references_yaml": {
-            "description": "{name} (`{entity_id}`) 调用了我在 Home Assistant 中找不到的动作。\n\n{services}\n\n模板无法运行这些动作。\n\n请在 YAML 配置的 `template:` 部分选择替代动作，或者恢复提供这些动作的集成，然后重新加载模板实体。\n\nSpook 👻 你的好哥们。",
+            "description": "{name} (`{entity_id}`) 调用了我在 Home Assistant 中找不到的动作。\n\n{services}\n\n模板无法运行这些动作。\n\n请在 YAML 配置的 `template:` 部分选择替代动作，或者恢复提供这些动作的集成，然后重新加载模板实体。\n\nSpook 你的好哥们。",
             "title": "模板实体 {name} 中使用了未知动作"
         },
         "unknown_icons": {
-            "description": "你的设置使用了我找不到的图标：它们不在 Home Assistant 自带的 Material Design Icons（版本 {version}）中。\n\n{icons}\n\n每个图标的位置都会显示为空白。\n\n请在设置该图标的地方选择替代图标。实体、辅助元素、地点、区域、楼层或标签请打开各自的设置；类别请打开使用它的列表；YAML 自定义请编辑 `customize:`。\n\nSpook 👻 你的好哥们。",
+            "description": "你的设置使用了我找不到的图标：它们不在 Home Assistant 自带的 Material Design Icons（版本 {version}）中。\n\n{icons}\n\n每个图标的位置都会显示为空白。\n\n请在设置该图标的地方选择替代图标。实体、辅助元素、地点、区域、楼层或标签请打开各自的设置；类别请打开使用它的列表；YAML 自定义请编辑 `customize:`。\n\nSpook 你的好哥们。",
             "title": "你的设置中有未知图标"
         },
         "lovelace_public_www_files": {
             "title": "任何人都可以下载 {folder} 中的文件",
-            "description": "`{folder}` 文件夹中存放的不是仪表盘代码的文件，而且我没有找到指向它们的链接。文件数：{count}\n\n{files}\n\nHome Assistant 无需登录就在 `/local/` 下提供 `www` 文件夹。任何能访问你的 Home Assistant、并且知道或猜到文件名的人，都可以下载它。通常是某个集成为仪表盘把文件存在这里，比如摄像头快照。\n\n请查明是哪个集成写到这里，以及它能否把文件存到别处。这些文件在我没查看的地方被使用，或者本就适合公开？忽略此修复，我就不会再碰这个文件夹。“了解更多”说明了我查看了哪些地方。\n\nSpook 👻 你的好哥们。"
+            "description": "`{folder}` 文件夹中存放的不是仪表盘代码的文件，而且我没有找到指向它们的链接。文件数：{count}\n\n{files}\n\nHome Assistant 无需登录就在 `/local/` 下提供 `www` 文件夹。任何能访问你的 Home Assistant、并且知道或猜到文件名的人，都可以下载它。通常是某个集成为仪表盘把文件存在这里，比如摄像头快照。\n\n请查明是哪个集成写到这里，以及它能否把文件存到别处。这些文件在我没查看的地方被使用，或者本就适合公开？忽略此修复，我就不会再碰这个文件夹。“了解更多”说明了我查看了哪些地方。\n\nSpook 你的好哥们。"
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 在模板无法使用模板函数的位置使用了模板函数。\n\n{limited_functions}\n\n有些模板是在无法查询你家中任何东西的环境中被计算的：`trigger_variables`、触发器的某些部分（例如时间触发器的 `at`）、模板化的 `enabled`，以及 `wait_for_trigger` 的触发器。在那里，它们每次都会失败。在 `trigger_variables` 中，自动化永远不会运行。在触发器中，该触发器永远不会触发。\n\n[编辑该自动化]({edit})。对于 `trigger_variables` 和触发器，请使用固定值，或者改为对发生变化的内容触发。对于条件的 `enabled`，请在它旁边放一个模板条件。对于 `wait_for_trigger`，请先在它之前的 `variables` 步骤中算出该值。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 在模板无法使用模板函数的位置使用了模板函数。\n\n{limited_functions}\n\n有些模板是在无法查询你家中任何东西的环境中被计算的：`trigger_variables`、触发器的某些部分（例如时间触发器的 `at`）、模板化的 `enabled`，以及 `wait_for_trigger` 的触发器。在那里，它们每次都会失败。在 `trigger_variables` 中，自动化永远不会运行。在触发器中，该触发器永远不会触发。\n\n[编辑该自动化]({edit})。对于 `trigger_variables` 和触发器，请使用固定值，或者改为对发生变化的内容触发。对于条件的 `enabled`，请在它旁边放一个模板条件。对于 `wait_for_trigger`，请先在它之前的 `variables` 步骤中算出该值。\n\nSpook 你的好哥们。",
             "title": "{automation} 在模板无法工作的位置使用了模板函数"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 的事件触发器在等待一台被 Home Assistant 按集成拆分成每集成一台的设备。\n\n{split_device_event_triggers}\n\n从 Home Assistant 2026.8 起，每个部分都有自己的 ID，事件也带有新 ID。这些触发器永远不会触发。\n\n[编辑该自动化]({edit})，并在每个触发器的事件数据中，把旧的 `device_id` 替换为上面列出的新 ID。对动作中的任何 `wait_for_trigger` 也做同样处理。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 的事件触发器在等待一台被 Home Assistant 按集成拆分成每集成一台的设备。\n\n{split_device_event_triggers}\n\n从 Home Assistant 2026.8 起，每个部分都有自己的 ID，事件也带有新 ID。这些触发器永远不会触发。\n\n[编辑该自动化]({edit})，并在每个触发器的事件数据中，把旧的 `device_id` 替换为上面列出的新 ID。对动作中的任何 `wait_for_trigger` 也做同样处理。\n\nSpook 你的好哥们。",
             "title": "{automation} 在等待来自被拆分设备的事件"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 使用了被 Home Assistant 按集成拆分成每集成一台的设备。\n\n{split_devices}\n\n从 Home Assistant 2026.8 起，原本属于多个集成的设备会变成每个集成一台，各有自己的 ID。目前旧 ID 仍能到达新设备，因此在 Home Assistant 2027.8 之前这都还能继续工作。\n\n[编辑该自动化]({edit})并重新选择设备：编辑器会提供取代它的那一台。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 使用了被 Home Assistant 按集成拆分成每集成一台的设备。\n\n{split_devices}\n\n从 Home Assistant 2026.8 起，原本属于多个集成的设备会变成每个集成一台，各有自己的 ID。目前旧 ID 仍能到达新设备，因此在 Home Assistant 2027.8 之前这都还能继续工作。\n\n[编辑该自动化]({edit})并重新选择设备：编辑器会提供取代它的那一台。\n\nSpook 你的好哥们。",
             "title": "{automation} 使用了被拆分的设备"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 中有模板把状态与数字，或与 `true` 或 `false` 进行比较。\n\n{states_compared}\n\n状态始终是文本，即使它看起来像数字。因此检查结果永远一样，它所在的触发器、条件或步骤永远不会按字面意思工作。\n\n[编辑该自动化]({edit})，改为与文本比较，例如 `is_state('switch.kitchen', 'on')`，或者先把状态转换成数字：`states('sensor.people_home') | int(0) == 2`。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 中有模板把状态与数字，或与 `true` 或 `false` 进行比较。\n\n{states_compared}\n\n状态始终是文本，即使它看起来像数字。因此检查结果永远一样，它所在的触发器、条件或步骤永远不会按字面意思工作。\n\n[编辑该自动化]({edit})，改为与文本比较，例如 `is_state('switch.kitchen', 'on')`，或者先把状态转换成数字：`states('sensor.people_home') | int(0) == 2`。\n\nSpook 你的好哥们。",
             "title": "{automation} 把状态与数字比较"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 中有模板把状态按原样当作数字做运算。\n\n{states_as_numbers}\n\n状态始终是文本，即使它看起来像数字。模板会在这里停止，因此它所在的触发器、条件或步骤每次都会失败。\n\n[编辑该自动化]({edit})，先把状态转换成数字，并为它不是数字时提供默认值：`states('sensor.temperature') | float(0) > 20`，整数则用 `| int(0)`。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 中有模板把状态按原样当作数字做运算。\n\n{states_as_numbers}\n\n状态始终是文本，即使它看起来像数字。模板会在这里停止，因此它所在的触发器、条件或步骤每次都会失败。\n\n[编辑该自动化]({edit})，先把状态转换成数字，并为它不是数字时提供默认值：`states('sensor.temperature') | float(0) > 20`，整数则用 `| int(0)`。\n\nSpook 你的好哥们。",
             "title": "{automation} 把状态当作数字使用"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 中有模板调用了 Home Assistant 没有的函数。\n\n{functions}\n\n模板遇到其中一个就会停止，因此它所在的触发器、条件或步骤每次都会失败。\n\n通常是笔误，例如本意是 `states()` 却写成了 `state()`，或者是某个已不再安装的集成提供的函数。\n\n[编辑该自动化]({edit})，使用 Home Assistant 具有的函数，或者重新安装提供该函数的集成。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 中有模板调用了 Home Assistant 没有的函数。\n\n{functions}\n\n模板遇到其中一个就会停止，因此它所在的触发器、条件或步骤每次都会失败。\n\n通常是笔误，例如本意是 `states()` 却写成了 `state()`，或者是某个已不再安装的集成提供的函数。\n\n[编辑该自动化]({edit})，使用 Home Assistant 具有的函数，或者重新安装提供该函数的集成。\n\nSpook 你的好哥们。",
             "title": "{automation} 调用了 Home Assistant 没有的模板函数"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 中有模板读取了没有任何东西赋值的名称。\n\n{variables}\n\n这样的名称会渲染为空，因此与它比较的结果每次都一样。再往里读取一层，例如 `sensor.temperature`，模板就会停止。\n\n通常是没加引号的文本，例如本意是 `'off'` 却写成了 `off`，或者是自动化从未设置的变量。\n\n[编辑该自动化]({edit})，给文本加上引号，或者在 `variables` 下给该变量赋值。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 中有模板读取了没有任何东西赋值的名称。\n\n{variables}\n\n这样的名称会渲染为空，因此与它比较的结果每次都一样。再往里读取一层，例如 `sensor.temperature`，模板就会停止。\n\n通常是没加引号的文本，例如本意是 `'off'` 却写成了 `off`，或者是自动化从未设置的变量。\n\n[编辑该自动化]({edit})，给文本加上引号，或者在 `variables` 下给该变量赋值。\n\nSpook 你的好哥们。",
             "title": "{automation} 读取了从未赋值的模板变量"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) 把实体交给了只对另一种实体生效的动作。\n\n{targets}\n\n像 `input_number.set_value` 这样的动作只作用于 `input_number` 实体。交给它一个 `number` 实体，它什么也不做，而自动化会像成功了一样继续。\n\n[编辑该自动化]({edit})，使用该实体自身类型的动作，例如对 `number` 实体使用 `number.set_value`，或者选择该动作原本针对的实体。\n\nSpook 👻 你的好哥们。",
+            "description": "[{automation}]({edit}) (`{entity_id}`) 把实体交给了只对另一种实体生效的动作。\n\n{targets}\n\n像 `input_number.set_value` 这样的动作只作用于 `input_number` 实体。交给它一个 `number` 实体，它什么也不做，而自动化会像成功了一样继续。\n\n[编辑该自动化]({edit})，使用该实体自身类型的动作，例如对 `number` 实体使用 `number.set_value`，或者选择该动作原本针对的实体。\n\nSpook 你的好哥们。",
             "title": "{automation} 把错误类型的实体交给动作"
         },
         "energy_unknown_solar_forecasts": {
@@ -1822,7 +1822,7 @@
                 "step": {
                     "init": {
                         "title": "你的能源仪表盘使用了已不存在的太阳能预报",
-                        "description": "你的太阳能板从一些已不存在的集成获取预报。\n\n{config_entries}\n\n能源仪表盘不会为它们显示预报。能源设置中只列出现存的预报，因此那里没有需要取消勾选的内容。\n\n重新添加了该集成？在[能源设置](/config/energy)中你的太阳能板下选择它。或者我来帮你移除旧的。你的太阳能板及其历史记录都会保留。\n\nSpook 👻 你的好哥们。",
+                        "description": "你的太阳能板从一些已不存在的集成获取预报。\n\n{config_entries}\n\n能源仪表盘不会为它们显示预报。能源设置中只列出现存的预报，因此那里没有需要取消勾选的内容。\n\n重新添加了该集成？在[能源设置](/config/energy)中你的太阳能板下选择它。或者我来帮你移除旧的。你的太阳能板及其历史记录都会保留。\n\nSpook 你的好哥们。",
                         "menu_options": {
                             "remove": "从能源配置中移除它们",
                             "manage": "让我自己来",
@@ -1838,44 +1838,44 @@
             }
         },
         "lovelace_unknown_device_references": {
-            "description": "仪表盘 [{dashboard}]({edit}) 使用了我在你家中找不到的设备。\n\n{devices}\n\n针对它们的动作不会生效，卡片也不会显示它们的任何内容。\n\n[编辑仪表盘]({edit})，选择取代它们的设备，或者将它们移除。\n\nSpook 👻 你的好哥们。",
+            "description": "仪表盘 [{dashboard}]({edit}) 使用了我在你家中找不到的设备。\n\n{devices}\n\n针对它们的动作不会生效，卡片也不会显示它们的任何内容。\n\n[编辑仪表盘]({edit})，选择取代它们的设备，或者将它们移除。\n\nSpook 你的好哥们。",
             "title": "{dashboard} 使用了已不存在的设备"
         },
         "lovelace_unknown_floor_references": {
-            "description": "仪表盘 [{dashboard}]({edit}) 使用了我在你家中找不到的楼层。\n\n{floors}\n\n针对它们的动作不会生效，卡片也不会显示它们的任何内容。\n\n[编辑仪表盘]({edit})，选择你想要的楼层，或者将它们移除。\n\nSpook 👻 你的好哥们。",
+            "description": "仪表盘 [{dashboard}]({edit}) 使用了我在你家中找不到的楼层。\n\n{floors}\n\n针对它们的动作不会生效，卡片也不会显示它们的任何内容。\n\n[编辑仪表盘]({edit})，选择你想要的楼层，或者将它们移除。\n\nSpook 你的好哥们。",
             "title": "{dashboard} 使用了已不存在的楼层"
         },
         "lovelace_unknown_label_references": {
-            "description": "仪表盘 [{dashboard}]({edit}) 使用了我在你家中找不到的标签。\n\n{labels}\n\n针对它们的动作不会生效，卡片也不会显示它们的任何内容。\n\n[编辑仪表盘]({edit})，选择你想要的标签，或者将它们移除。\n\nSpook 👻 你的好哥们。",
+            "description": "仪表盘 [{dashboard}]({edit}) 使用了我在你家中找不到的标签。\n\n{labels}\n\n针对它们的动作不会生效，卡片也不会显示它们的任何内容。\n\n[编辑仪表盘]({edit})，选择你想要的标签，或者将它们移除。\n\nSpook 你的好哥们。",
             "title": "{dashboard} 使用了已不存在的标签"
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 在模板无法使用这些函数的位置使用了模板函数。\n\n{limited_functions}\n\n条件中模板化的 `enabled`，以及 `wait_for_trigger` 的触发器，会在还无法查询你家中任何信息时被计算。在那里，这些函数每次都会失败：条件所在步骤会失败，或者触发器永远无法建立。\n\n[编辑该脚本]({edit})。对于条件的 `enabled`，请改在旁边放置一个模板条件。对于 `wait_for_trigger`，请先在它之前的 `variables` 步骤中算出该值。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 在模板无法使用这些函数的位置使用了模板函数。\n\n{limited_functions}\n\n条件中模板化的 `enabled`，以及 `wait_for_trigger` 的触发器，会在还无法查询你家中任何信息时被计算。在那里，这些函数每次都会失败：条件所在步骤会失败，或者触发器永远无法建立。\n\n[编辑该脚本]({edit})。对于条件的 `enabled`，请改在旁边放置一个模板条件。对于 `wait_for_trigger`，请先在它之前的 `variables` 步骤中算出该值。\n\nSpook 你的好哥们。",
             "title": "{script} 在模板无法工作的位置使用了模板函数"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 使用了被 Home Assistant 按集成拆分成每集成一台的设备。\n\n{split_devices}\n\n从 Home Assistant 2026.8 起，原本属于多个集成的设备会变成每个集成一台，各有自己的 ID。目前旧 ID 仍能到达新设备，因此在 Home Assistant 2027.8 之前这都还能继续工作。\n\n[编辑该脚本]({edit})并重新选择设备：编辑器会提供取代它的那一台。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 使用了被 Home Assistant 按集成拆分成每集成一台的设备。\n\n{split_devices}\n\n从 Home Assistant 2026.8 起，原本属于多个集成的设备会变成每个集成一台，各有自己的 ID。目前旧 ID 仍能到达新设备，因此在 Home Assistant 2027.8 之前这都还能继续工作。\n\n[编辑该脚本]({edit})并重新选择设备：编辑器会提供取代它的那一台。\n\nSpook 你的好哥们。",
             "title": "{script} 使用了被拆分的设备"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 中有模板把状态与数字，或与 `true` 或 `false` 进行比较。\n\n{states_compared}\n\n状态始终是文本，即使它看起来像数字。因此检查结果永远一样，它所在的步骤永远不会按字面意思工作。\n\n[编辑该脚本]({edit})，改为与文本比较，例如 `is_state('switch.kitchen', 'on')`，或者先把状态转换成数字：`states('sensor.people_home') | int(0) == 2`。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 中有模板把状态与数字，或与 `true` 或 `false` 进行比较。\n\n{states_compared}\n\n状态始终是文本，即使它看起来像数字。因此检查结果永远一样，它所在的步骤永远不会按字面意思工作。\n\n[编辑该脚本]({edit})，改为与文本比较，例如 `is_state('switch.kitchen', 'on')`，或者先把状态转换成数字：`states('sensor.people_home') | int(0) == 2`。\n\nSpook 你的好哥们。",
             "title": "{script} 把状态与数字比较"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 中有模板把状态按原样当作数字做运算。\n\n{states_as_numbers}\n\n状态始终是文本，即使它看起来像数字。模板会在这里停止，因此它所在的步骤每次都会失败。\n\n[编辑该脚本]({edit})，先把状态转换成数字，并为它不是数字时提供默认值：`states('sensor.temperature') | float(0) > 20`，整数则用 `| int(0)`。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 中有模板把状态按原样当作数字做运算。\n\n{states_as_numbers}\n\n状态始终是文本，即使它看起来像数字。模板会在这里停止，因此它所在的步骤每次都会失败。\n\n[编辑该脚本]({edit})，先把状态转换成数字，并为它不是数字时提供默认值：`states('sensor.temperature') | float(0) > 20`，整数则用 `| int(0)`。\n\nSpook 你的好哥们。",
             "title": "{script} 把状态当作数字使用"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 中有模板调用了 Home Assistant 没有的函数。\n\n{functions}\n\n模板遇到其中一个就会停止，因此它所在的步骤每次都会失败。\n\n通常是笔误，例如本意是 `states()` 却写成了 `state()`，或者是某个已不再安装的集成提供的函数。\n\n[编辑该脚本]({edit})，使用 Home Assistant 具有的函数，或者重新安装提供该函数的集成。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 中有模板调用了 Home Assistant 没有的函数。\n\n{functions}\n\n模板遇到其中一个就会停止，因此它所在的步骤每次都会失败。\n\n通常是笔误，例如本意是 `states()` 却写成了 `state()`，或者是某个已不再安装的集成提供的函数。\n\n[编辑该脚本]({edit})，使用 Home Assistant 具有的函数，或者重新安装提供该函数的集成。\n\nSpook 你的好哥们。",
             "title": "{script} 调用了 Home Assistant 没有的模板函数"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) 把实体交给了只对另一种实体生效的动作。\n\n{targets}\n\n像 `input_number.set_value` 这样的动作只作用于 `input_number` 实体。交给它一个 `number` 实体，它什么也不做，而脚本会像成功了一样继续。\n\n[编辑该脚本]({edit})，使用该实体自身类型的动作，例如对 `number` 实体使用 `number.set_value`，或者选择该动作原本针对的实体。\n\nSpook 👻 你的好哥们。",
+            "description": "[{script}]({edit}) (`{entity_id}`) 把实体交给了只对另一种实体生效的动作。\n\n{targets}\n\n像 `input_number.set_value` 这样的动作只作用于 `input_number` 实体。交给它一个 `number` 实体，它什么也不做，而脚本会像成功了一样继续。\n\n[编辑该脚本]({edit})，使用该实体自身类型的动作，例如对 `number` 实体使用 `number.set_value`，或者选择该动作原本针对的实体。\n\nSpook 你的好哥们。",
             "title": "{script} 把错误类型的实体交给动作"
         },
         "spook_tools_not_selected": {
             "title": "{name} 中有未获得 Spook 工具的助手",
-            "description": "在 {name} 中，以下助手选择了 **Home Assistant** API，却没有选择 **Spook** API。\n\n{assistants}\n\n我的工具过去随 **Home Assistant** API 一起提供。现在它们属于独立的 **Spook** API，助手只有选中该 API 才能使用这些工具。\n\n[打开 {name}]({edit})，在每个助手的设置中，在 **Home Assistant** 旁选中 **Spook** API。如果不需要在那里使用我的工具，可以忽略此修复。\n\nSpook 👻 你的好哥们。"
+            "description": "在 {name} 中，以下助手选择了 **Home Assistant** API，却没有选择 **Spook** API。\n\n{assistants}\n\n我的工具过去随 **Home Assistant** API 一起提供。现在它们属于独立的 **Spook** API，助手只有选中该 API 才能使用这些工具。\n\n[打开 {name}]({edit})，在每个助手的设置中，在 **Home Assistant** 旁选中 **Spook** API。如果不需要在那里使用我的工具，可以忽略此修复。\n\nSpook 你的好哥们。"
         },
         "spook_unusable_icon_files": {
             "title": "我无法使用图标文件 {file}",
@@ -1883,7 +1883,7 @@
                 "step": {
                     "init": {
                         "title": "我无法使用图标文件 {file}",
-                        "description": "你配置的 `{folder}` 文件夹中的每个 SVG 文件都是一个图标，这个是 `{icon}`。我无法按原样使用它。\n\n`{folder}/{file}`：{reason}。\n\n在我能使用它之前，无论在哪里使用，`{icon}` 都会显示为一个空缺。\n\n我可以在我的面板中清理它：把形状和描边转为填充路径、应用变换、去掉颜色、缩放到网格。在保存任何内容之前，你可以先看到结果。或者你自己修改文件。它本来就不该是图标？把它移出该文件夹。\n\nSpook 👻 你的好哥们。",
+                        "description": "你配置的 `{folder}` 文件夹中的每个 SVG 文件都是一个图标，这个是 `{icon}`。我无法按原样使用它。\n\n`{folder}/{file}`：{reason}。\n\n在我能使用它之前，无论在哪里使用，`{icon}` 都会显示为一个空缺。\n\n我可以在我的面板中清理它：把形状和描边转为填充路径、应用变换、去掉颜色、缩放到网格。在保存任何内容之前，你可以先看到结果。或者你自己修改文件。它本来就不该是图标？把它移出该文件夹。\n\nSpook 你的好哥们。",
                         "menu_options": {
                             "clean_up": "在 Spook 面板中清理它",
                             "manage": "让我自己修改文件",
@@ -1900,64 +1900,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) 的动作中有一些模板，无论你家里发生什么，它们都永远无法通过。\n\n{templates}\n\n由于写法的原因，它们永远不会渲染出 `true`。带其中一个的条件会就此停止动作，等待只会在超时后结束。在 `not_to` 或 `not_from` 中，任何变化都会结束等待。\n\n通常是模板外面加了引号、缺少花括号，或者在条件需要 `true` 的地方写成了 `on`。“了解更多”列出了所有原因。\n\n[编辑该模板辅助元素]({edit})，并让每个模板在应该通过时给出 `true`。状态触发器或状态条件从不会在其 `to`、`from`、`not_to`、`not_from` 或 `state` 中渲染模板：请在那里改用模板触发器或模板条件。\n\nSpook 👻 你的好哥们。",
+            "description": "[{helper}]({edit}) (`{entity_id}`) 的动作中有一些模板，无论你家里发生什么，它们都永远无法通过。\n\n{templates}\n\n由于写法的原因，它们永远不会渲染出 `true`。带其中一个的条件会就此停止动作，等待只会在超时后结束。在 `not_to` 或 `not_from` 中，任何变化都会结束等待。\n\n通常是模板外面加了引号、缺少花括号，或者在条件需要 `true` 的地方写成了 `on`。“了解更多”列出了所有原因。\n\n[编辑该模板辅助元素]({edit})，并让每个模板在应该通过时给出 `true`。状态触发器或状态条件从不会在其 `to`、`from`、`not_to`、`not_from` 或 `state` 中渲染模板：请在那里改用模板触发器或模板条件。\n\nSpook 你的好哥们。",
             "title": "{helper} 有永远无法通过的模板"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) 的触发器、条件或动作中有一些模板，无论你家里发生什么，它们都永远无法通过。\n\n{templates}\n\n由于写法的原因，它们永远不会渲染出 `true`。带其中一个的触发器永远不会触发，因此实体永远不会更新。条件永远不会通过，等待只会在超时后结束。在 `not_to` 或 `not_from` 中，它们会在每次变化时触发。\n\n通常是模板外面加了引号、缺少花括号，或者在条件需要 `true` 的地方写成了 `on`。“了解更多”列出了所有原因。\n\n这个模板实体位于你的 YAML 配置中。请在其 `template:` 部分让每个模板在应该通过时给出 `true`，然后重新加载你的模板实体。状态触发器或状态条件从不会在其 `to`、`from`、`not_to`、`not_from` 或 `state` 中渲染模板：请在那里改用模板触发器或模板条件。\n\nSpook 👻 你的好哥们。",
+            "description": "{name} (`{entity_id}`) 的触发器、条件或动作中有一些模板，无论你家里发生什么，它们都永远无法通过。\n\n{templates}\n\n由于写法的原因，它们永远不会渲染出 `true`。带其中一个的触发器永远不会触发，因此实体永远不会更新。条件永远不会通过，等待只会在超时后结束。在 `not_to` 或 `not_from` 中，它们会在每次变化时触发。\n\n通常是模板外面加了引号、缺少花括号，或者在条件需要 `true` 的地方写成了 `on`。“了解更多”列出了所有原因。\n\n这个模板实体位于你的 YAML 配置中。请在其 `template:` 部分让每个模板在应该通过时给出 `true`，然后重新加载你的模板实体。状态触发器或状态条件从不会在其 `to`、`from`、`not_to`、`not_from` 或 `state` 中渲染模板：请在那里改用模板触发器或模板条件。\n\nSpook 你的好哥们。",
             "title": "{name} 有永远无法通过的模板"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的区域。\n\n{areas}\n\n查询某个区域的模板什么也得不到，以某个区域为目标的动作会跳过它。\n\n[编辑该模板辅助元素]({edit})，选择你想要的区域，或者移除旧的区域。\n\nSpook 👻 你的好哥们。",
+            "description": "[{helper}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的区域。\n\n{areas}\n\n查询某个区域的模板什么也得不到，以某个区域为目标的动作会跳过它。\n\n[编辑该模板辅助元素]({edit})，选择你想要的区域，或者移除旧的区域。\n\nSpook 你的好哥们。",
             "title": "{helper} 使用了已不存在的区域"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) 使用了我在你家中找不到的区域。\n\n{areas}\n\n查询某个区域的模板什么也得不到，以某个区域为目标的动作会跳过它。\n\n这个模板实体位于你的 YAML 配置中。请在其 `template:` 部分选择你想要的区域，或者移除旧的区域，然后重新加载你的模板实体。\n\nSpook 👻 你的好哥们。",
+            "description": "{name} (`{entity_id}`) 使用了我在你家中找不到的区域。\n\n{areas}\n\n查询某个区域的模板什么也得不到，以某个区域为目标的动作会跳过它。\n\n这个模板实体位于你的 YAML 配置中。请在其 `template:` 部分选择你想要的区域，或者移除旧的区域，然后重新加载你的模板实体。\n\nSpook 你的好哥们。",
             "title": "{name} 使用了已不存在的区域"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的设备。\n\n{devices}\n\n查询某台设备的模板什么也得不到，以某台设备为目标的动作会跳过它，链接到某台设备的辅助元素会失去该链接。\n\n大多数情况是设备被替换了。[编辑该模板辅助元素]({edit})，选择新的设备，或者移除旧的设备。\n\nSpook 👻 你的好哥们。",
+            "description": "[{helper}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的设备。\n\n{devices}\n\n查询某台设备的模板什么也得不到，以某台设备为目标的动作会跳过它，链接到某台设备的辅助元素会失去该链接。\n\n大多数情况是设备被替换了。[编辑该模板辅助元素]({edit})，选择新的设备，或者移除旧的设备。\n\nSpook 你的好哥们。",
             "title": "{helper} 使用了已不存在的设备"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) 使用了我在你家中找不到的设备。\n\n{devices}\n\n查询某台设备的模板什么也得不到，以某台设备为目标的动作会跳过它。设备触发器、条件或动作会在你的模板实体加载时被检查：在下一次重新加载或重启后，该实体（对于触发器或条件，则是你所有的模板实体）可能无法加载。\n\n这个模板实体位于你的 YAML 配置中。请在其 `template:` 部分选择取代它的设备，或者移除旧的设备，然后重新加载你的模板实体。\n\nSpook 👻 你的好哥们。",
+            "description": "{name} (`{entity_id}`) 使用了我在你家中找不到的设备。\n\n{devices}\n\n查询某台设备的模板什么也得不到，以某台设备为目标的动作会跳过它。设备触发器、条件或动作会在你的模板实体加载时被检查：在下一次重新加载或重启后，该实体（对于触发器或条件，则是你所有的模板实体）可能无法加载。\n\n这个模板实体位于你的 YAML 配置中。请在其 `template:` 部分选择取代它的设备，或者移除旧的设备，然后重新加载你的模板实体。\n\nSpook 你的好哥们。",
             "title": "{name} 使用了已不存在的设备"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的楼层。\n\n{floors}\n\n查询某个楼层的模板什么也得不到，以某个楼层为目标的动作会跳过它。\n\n[编辑该模板辅助元素]({edit})，选择你想要的楼层，或者移除旧的楼层。\n\nSpook 👻 你的好哥们。",
+            "description": "[{helper}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的楼层。\n\n{floors}\n\n查询某个楼层的模板什么也得不到，以某个楼层为目标的动作会跳过它。\n\n[编辑该模板辅助元素]({edit})，选择你想要的楼层，或者移除旧的楼层。\n\nSpook 你的好哥们。",
             "title": "{helper} 使用了已不存在的楼层"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) 使用了我在你家中找不到的楼层。\n\n{floors}\n\n查询某个楼层的模板什么也得不到，以某个楼层为目标的动作会跳过它。\n\n这个模板实体位于你的 YAML 配置中。请在其 `template:` 部分选择你想要的楼层，或者移除旧的楼层，然后重新加载你的模板实体。\n\nSpook 👻 你的好哥们。",
+            "description": "{name} (`{entity_id}`) 使用了我在你家中找不到的楼层。\n\n{floors}\n\n查询某个楼层的模板什么也得不到，以某个楼层为目标的动作会跳过它。\n\n这个模板实体位于你的 YAML 配置中。请在其 `template:` 部分选择你想要的楼层，或者移除旧的楼层，然后重新加载你的模板实体。\n\nSpook 你的好哥们。",
             "title": "{name} 使用了已不存在的楼层"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的标签。\n\n{labels}\n\n查询某个标签的模板什么也得不到，以某个标签为目标的动作会跳过它。\n\n[编辑该模板辅助元素]({edit})，选择你想要的标签，或者移除旧的标签。\n\nSpook 👻 你的好哥们。",
+            "description": "[{helper}]({edit}) (`{entity_id}`) 使用了我在你家中找不到的标签。\n\n{labels}\n\n查询某个标签的模板什么也得不到，以某个标签为目标的动作会跳过它。\n\n[编辑该模板辅助元素]({edit})，选择你想要的标签，或者移除旧的标签。\n\nSpook 你的好哥们。",
             "title": "{helper} 使用了已不存在的标签"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) 使用了我在你家中找不到的标签。\n\n{labels}\n\n查询某个标签的模板什么也得不到，以某个标签为目标的动作会跳过它。\n\n这个模板实体位于你的 YAML 配置中。请在其 `template:` 部分选择你想要的标签，或者移除旧的标签，然后重新加载你的模板实体。\n\nSpook 👻 你的好哥们。",
+            "description": "{name} (`{entity_id}`) 使用了我在你家中找不到的标签。\n\n{labels}\n\n查询某个标签的模板什么也得不到，以某个标签为目标的动作会跳过它。\n\n这个模板实体位于你的 YAML 配置中。请在其 `template:` 部分选择你想要的标签，或者移除旧的标签，然后重新加载你的模板实体。\n\nSpook 你的好哥们。",
             "title": "{name} 使用了已不存在的标签"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) 检查了我尚未见过的状态。\n\n{states}\n\n检查实体是否处于这些状态之一的模板永远不会为真，其动作中查找这些状态的条件也永远不会通过。\n\n[编辑该模板辅助元素]({edit})，对照实体的实际状态检查拼写。`On` 和 `on` 是不同的。\n\nSpook 👻 你的好哥们。",
+            "description": "[{helper}]({edit}) (`{entity_id}`) 检查了我尚未见过的状态。\n\n{states}\n\n检查实体是否处于这些状态之一的模板永远不会为真，其动作中查找这些状态的条件也永远不会通过。\n\n[编辑该模板辅助元素]({edit})，对照实体的实际状态检查拼写。`On` 和 `on` 是不同的。\n\nSpook 你的好哥们。",
             "title": "{helper} 在检查我从未见过的状态"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) 检查了我尚未见过的状态。\n\n{states}\n\n检查实体是否处于这些状态之一的模板永远不会为真，等待这些状态的触发器永远不会触发，查找这些状态的条件也永远不会通过。\n\n这个模板实体位于你的 YAML 配置中。请在其 `template:` 部分对照实体的实际状态检查拼写，然后重新加载模板实体。`On` 和 `on` 是不同的。\n\nSpook 👻 你的好哥们。",
+            "description": "{name} (`{entity_id}`) 检查了我尚未见过的状态。\n\n{states}\n\n检查实体是否处于这些状态之一的模板永远不会为真，等待这些状态的触发器永远不会触发，查找这些状态的条件也永远不会通过。\n\n这个模板实体位于你的 YAML 配置中。请在其 `template:` 部分对照实体的实际状态检查拼写，然后重新加载模板实体。`On` 和 `on` 是不同的。\n\nSpook 你的好哥们。",
             "title": "{name} 在检查我从未见过的状态"
         },
         "unknown_integration_entities": {
             "title": "{domain} 遗留的实体",
-            "description": "Home Assistant 找不到集成 `{domain}`，但仍保留着它的以下实体。\n\n{entities}\n\n已经没有任何东西更新它们了。通常是该集成已从 `custom_components` 中移除、其版本被屏蔽，或者它的清单无法读取。对于后两种情况，Home Assistant 每次启动都会记录一个错误。\n\n还在使用它？请重新安装它，或安装一个未被屏蔽的版本，然后重启 Home Assistant。已经不用了？请在[实体页面](/config/entities)上删除每个实体：选中它，打开它的设置，然后选择 **删除**。\n\nSpook 👻 你的好哥们。"
+            "description": "Home Assistant 找不到集成 `{domain}`，但仍保留着它的以下实体。\n\n{entities}\n\n已经没有任何东西更新它们了。通常是该集成已从 `custom_components` 中移除、其版本被屏蔽，或者它的清单无法读取。对于后两种情况，Home Assistant 每次启动都会记录一个错误。\n\n还在使用它？请重新安装它，或安装一个未被屏蔽的版本，然后重启 Home Assistant。已经不用了？请在[实体页面](/config/entities)上删除每个实体：选中它，打开它的设置，然后选择 **删除**。\n\nSpook 你的好哥们。"
         },
         "unknown_integration_option_references": {
             "title": "{title} 的选项中使用了已不存在的实体",
-            "description": "{title}（{integration}）的选项中使用了已不存在的实体。\n\n{entities}\n\n集成不会获知其选项中某个实体被删除或重命名。它会继续使用一个已不存在的实体。\n\n打开[{integration} 集成](/config/integrations/integration/{domain})，在 {title} 上选择 **配置**，然后选择它现在应该使用的实体。我不会更改其他集成的选项。\n\nSpook 👻 你的好哥们。"
+            "description": "{title}（{integration}）的选项中使用了已不存在的实体。\n\n{entities}\n\n集成不会获知其选项中某个实体被删除或重命名。它会继续使用一个已不存在的实体。\n\n打开[{integration} 集成](/config/integrations/integration/{domain})，在 {title} 上选择 **配置**，然后选择它现在应该使用的实体。我不会更改其他集成的选项。\n\nSpook 你的好哥们。"
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper} 使用了我找不到的源实体",
-            "description": "辅助元素 {helper}（`{domain}`，`{entity_id}`）使用了我找不到的源实体。\n\n{sources}\n\n没有源实体，这个辅助元素就无法工作。仍在启动中的集成的源实体看起来也一样：如果是这种情况，这个修复会自动消失。\n\n请在你的 YAML 配置中，让该辅助元素指向取代它的实体，或者移除该辅助元素。然后重启 Home Assistant，或者在该辅助元素可以重新加载时重新加载它。\n\nSpook 👻 你的好哥们。"
+            "description": "辅助元素 {helper}（`{domain}`，`{entity_id}`）使用了我找不到的源实体。\n\n{sources}\n\n没有源实体，这个辅助元素就无法工作。仍在启动中的集成的源实体看起来也一样：如果是这种情况，这个修复会自动消失。\n\n请在你的 YAML 配置中，让该辅助元素指向取代它的实体，或者移除该辅助元素。然后重启 Home Assistant，或者在该辅助元素可以重新加载时重新加载它。\n\nSpook 你的好哥们。"
         },
         "unused_custom_integrations": {
             "title": "{integration} 已安装，却没有任何东西使用它",
@@ -1965,7 +1965,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} 已安装，却没有任何东西使用它",
-                        "description": "自定义集成 {integration}（`{domain}`）自 {since} 起就已安装，甚至更久，却没有任何东西使用它。它没有被添加到集成页面，没有出现在你的 YAML 配置中，也没有其他集成需要它。\n\n你是从市场安装它的。不再需要它了？选择 **通过市场移除它**。我会再检查一次没有东西使用它，然后让市场卸载它，与[它在市场中的页面](/marketplace/repository/{repository_id})上的操作相同。\n\n仍打算使用它？保留它，我就不会再碰它。\n\nSpook 👻 你的好哥们。",
+                        "description": "自定义集成 {integration}（`{domain}`）自 {since} 起就已安装，甚至更久，却没有任何东西使用它。它没有被添加到集成页面，没有出现在你的 YAML 配置中，也没有其他集成需要它。\n\n你是从市场安装它的。不再需要它了？选择 **通过市场移除它**。我会再检查一次没有东西使用它，然后让市场卸载它，与[它在市场中的页面](/marketplace/repository/{repository_id})上的操作相同。\n\n仍打算使用它？保留它，我就不会再碰它。\n\nSpook 你的好哥们。",
                         "menu_options": {
                             "remove": "通过市场移除它",
                             "ignore": "保留它，不要再提示我",
@@ -1982,7 +1982,7 @@
                     "ignored_entry": "{integration} 在[集成页面](/config/integrations/dashboard)上仍有一个被忽略的条目，而市场会保留任何有此类条目的集成。请先删除那个被忽略的条目，然后重试。"
                 },
                 "create_entry": {
-                    "removed": "市场已卸载 {integration}。当 Home Assistant 需要重启才能完成时，市场会在修复中请求重启。\n\nSpook 👻 你的好哥们。"
+                    "removed": "市场已卸载 {integration}。当 Home Assistant 需要重启才能完成时，市场会在修复中请求重启。\n\nSpook 你的好哥们。"
                 }
             }
         },
@@ -1992,7 +1992,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} 已安装，却没有任何东西使用它",
-                        "description": "自定义集成 {integration}（`{domain}`）自 {since} 起就已安装，甚至更久，却没有任何东西使用它。它没有被添加到集成页面，没有出现在你的 YAML 配置中，也没有其他集成需要它。\n\n它位于你配置的 `{folder}` 文件夹中。不再需要它了？选择 **移除此文件夹**。我会再检查一次没有东西使用它，然后移除该文件夹。重启 Home Assistant 即可完成。\n\n仍打算使用它？保留它，我就不会再碰它。\n\nSpook 👻 你的好哥们。",
+                        "description": "自定义集成 {integration}（`{domain}`）自 {since} 起就已安装，甚至更久，却没有任何东西使用它。它没有被添加到集成页面，没有出现在你的 YAML 配置中，也没有其他集成需要它。\n\n它位于你配置的 `{folder}` 文件夹中。不再需要它了？选择 **移除此文件夹**。我会再检查一次没有东西使用它，然后移除该文件夹。重启 Home Assistant 即可完成。\n\n仍打算使用它？保留它，我就不会再碰它。\n\nSpook 你的好哥们。",
                         "menu_options": {
                             "remove": "移除此文件夹",
                             "ignore": "保留它，不要再提示我",
@@ -2010,7 +2010,7 @@
                     "failed": "我无法移除 `{folder}` 文件夹。日志会说明原因。请自行移除，然后重启 Home Assistant。"
                 },
                 "create_entry": {
-                    "removed": "我已移除 `{folder}` 文件夹。重启 Home Assistant 以完成：在那之前，Home Assistant 仍会将 {integration} 列为已安装。\n\nSpook 👻 你的好哥们。"
+                    "removed": "我已移除 `{folder}` 文件夹。重启 Home Assistant 以完成：在那之前，Home Assistant 仍会将 {integration} 列为已安装。\n\nSpook 你的好哥们。"
                 }
             }
         },
@@ -2018,13 +2018,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "我正在你家里第一次四处看看。发现的问题会显示在这里的修复中，就在这条提示的正下方。\n\n这些都是我来之前就有的。今天没有东西损坏，也没有一件是紧急的。慢慢来。\n\n当前待处理：{count}\n\n最省事的办法是打开[我的面板](/spook/repairs)：一份清单，说明每条是什么意思，还能跳过你不关心的内容。或者就在这里一条一条处理。\n\n选择**知道了**收起这条提示，一周后它会自动消失。\n\nSpook 👻 你的好伙伴。",
+                        "description": "我正在你家里第一次四处看看。发现的问题会显示在这里的修复中，就在这条提示的正下方。\n\n这些都是我来之前就有的。今天没有东西损坏，也没有一件是紧急的。慢慢来。\n\n当前待处理：{count}\n\n最省事的办法是打开[我的面板](/spook/repairs)：一份清单，说明每条是什么意思，还能跳过你不关心的内容。或者就在这里一条一条处理。\n\n选择**知道了**收起这条提示，一周后它会自动消失。\n\nSpook 你的好伙伴。",
                         "submit": "知道了",
-                        "title": "Spook 搬来了 👻"
+                        "title": "Spook 搬来了"
                     }
                 },
                 "create_entry": {
-                    "default": "提示已收起。你发现的问题仍在这里的修复中，以及[我的面板](/spook/repairs)里。\n\nSpook 👻 你的好伙伴。"
+                    "default": "提示已收起。你发现的问题仍在这里的修复中，以及[我的面板](/spook/repairs)里。\n\nSpook 你的好伙伴。"
                 }
             },
             "title": "Spook 搬来了：从这里开始"
@@ -10578,10 +10578,10 @@
                 "replace": "替换"
             },
             "format": {
-                "label": "👻 格式化模板"
+                "label": "格式化模板"
             },
             "problems": {
-                "label": "👻 显示发现的 {count} 个问题"
+                "label": "显示发现的 {count} 个问题"
             },
             "check": {
                 "unknown_entity": "{entity_id} 不存在。",

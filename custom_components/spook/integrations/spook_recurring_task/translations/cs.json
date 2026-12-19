@@ -20,7 +20,7 @@
                     "source": "Senzor, který počítá nahoru, například celkový počet hodin provozu tepelného čerpadla. Počítá se podle něj místo dnů v kalendáři. Nepovinné."
                 },
                 "description": "Jeden úkol, který se vrací, například výměna vzduchového filtru každých 90 dní. Dostanete senzor, který řekne, kdy je na něj čas, a tlačítko, které stisknete, když je hotovo.",
-                "title": "Opakovaný úkol 👻"
+                "title": "Opakovaný úkol"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Začít počítat znovu od provedení, nebo držet pravidelný rytmus.",
                     "source": "Senzor, který počítá nahoru, například celkový počet hodin provozu tepelného čerpadla. Počítá se podle něj místo dnů v kalendáři. Nepovinné."
                 },
-                "title": "Opakovaný úkol 👻"
+                "title": "Opakovaný úkol"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Opakovaný úkol 👻"
+    "title": "Opakovaný úkol"
 }

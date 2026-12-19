@@ -757,7 +757,7 @@ def _rewrite_imports(path: Path, source: str, problems: list[str]) -> str:
         old_package, new_package = old_package[:-1], new_package[:-1]
 
     # The AST counts columns in bytes of UTF-8, so the edits are made on
-    # those: a `"👻"` before an import on its line shifts characters only.
+    # those: a `""` before an import on its line shifts characters only.
     encoded = source.encode()
     offsets = _line_starts(encoded)
 

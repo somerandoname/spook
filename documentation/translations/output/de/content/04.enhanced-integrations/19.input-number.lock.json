@@ -46,7 +46,7 @@
       "source": "9b5e8a8c2c4cead0",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input number: Create an input number 👻": "Zahlenwert-Eingabe: Zahleneingabe anlegen 👻",
+        "Input number: Create an input number": "Zahlenwert-Eingabe: Zahleneingabe anlegen",
         "Name": "Name",
         "Input number entity ID": "Zahleneingabe Entitäts-ID",
         "Minimum": "Minimum",
@@ -81,7 +81,7 @@
       "source": "cbbe9f01203207c2",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input number: Delete an input number 👻": "Zahlenwert-Eingabe: Zahleneingabe löschen 👻",
+        "Input number: Delete an input number": "Zahlenwert-Eingabe: Zahleneingabe löschen",
         "Entity ID": "Entitäts-ID",
         "Save": "Speichern",
         "Attribute": "Attribut",
@@ -105,7 +105,7 @@
       "source": "133094283e5a6a80",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input number: Update an input number 👻": "Zahlenwert-Eingabe: Zahleneingabe aktualisieren 👻",
+        "Input number: Update an input number": "Zahlenwert-Eingabe: Zahleneingabe aktualisieren",
         "Targets": "Ziele",
         "Name": "Name",
         "Minimum": "Minimum",
@@ -141,7 +141,7 @@
         "Amount": "Wert",
         "Cycle": "Umlaufend",
         "Add action": "Aktion hinzufügen",
-        "Input number: Decrease value 👻": "Zahlenwert-Eingabe: Wert verringern 👻",
+        "Input number: Decrease value": "Zahlenwert-Eingabe: Wert verringern",
         "Targets": "Ziele",
         "Save": "Speichern",
         "Attribute": "Attribut",
@@ -164,7 +164,7 @@
       "glossary": {
         "Cycle": "Umlaufend",
         "Add action": "Aktion hinzufügen",
-        "Input number: Increase value 👻": "Zahlenwert-Eingabe: Wert erhöhen 👻",
+        "Input number: Increase value": "Zahlenwert-Eingabe: Wert erhöhen",
         "Targets": "Ziele",
         "Amount": "Wert",
         "Save": "Speichern",
@@ -186,7 +186,7 @@
       "source": "72a0388075d8021f",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input number: Set maximum value 👻": "Zahlenwert-Eingabe: Maximalwert setzen 👻",
+        "Input number: Set maximum value": "Zahlenwert-Eingabe: Maximalwert setzen",
         "Targets": "Ziele",
         "Save": "Speichern",
         "action": "Aktion",
@@ -204,7 +204,7 @@
       "source": "98115b72908bc14b",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input number: Set minimum value 👻": "Zahlenwert-Eingabe: Minimalwert setzen 👻",
+        "Input number: Set minimum value": "Zahlenwert-Eingabe: Minimalwert setzen",
         "Targets": "Ziele",
         "Save": "Speichern",
         "action": "Aktion",
@@ -221,7 +221,7 @@
       "source": "8f2c6fc5cef95621",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input number: Set range 👻": "Zahlenwert-Eingabe: Bereich festlegen 👻",
+        "Input number: Set range": "Zahlenwert-Eingabe: Bereich festlegen",
         "Targets": "Ziele",
         "Minimum": "Minimum",
         "Maximum": "Maximum",

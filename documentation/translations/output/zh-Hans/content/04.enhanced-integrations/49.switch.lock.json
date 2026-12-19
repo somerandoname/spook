@@ -41,7 +41,7 @@
       "source": "1f89384a625fd76b",
       "glossary": {
         "Add action": "添加动作",
-        "Switch: Turn on for 👻": "开关: 开启一段时间 👻",
+        "Switch: Turn on for": "开关: 开启一段时间",
         "Targets": "目标",
         "Duration": "持续时间",
         "Save": "保存",
@@ -83,7 +83,7 @@
       "source": "f11ac086a20d87f5",
       "glossary": {
         "Add action": "添加动作",
-        "Switch: Turn off for 👻": "开关: 关闭一段时间 👻",
+        "Switch: Turn off for": "开关: 关闭一段时间",
         "Targets": "目标",
         "Duration": "持续时间",
         "Save": "保存",

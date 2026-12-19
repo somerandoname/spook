@@ -47,7 +47,7 @@
       "glossary": {
         "Rebuild routes": "Routen neu aufbauen",
         "Add action": "Aktion hinzufügen",
-        "Z-Wave: Rebuild device routes 👻": "Z-Wave: Geräterouten neu aufbauen 👻",
+        "Z-Wave: Rebuild device routes": "Z-Wave: Geräterouten neu aufbauen",
         "Save": "Speichern",
         "Attribute": "Attribut",
         "Type": "Typ",
@@ -75,7 +75,7 @@
         "Rebuild": "Neu aufbauen",
         "Network": "Netzwerk",
         "Add action": "Aktion hinzufügen",
-        "Z-Wave: Rebuild network routes 👻": "Z-Wave: Netzwerkrouten neu aufbauen 👻",
+        "Z-Wave: Rebuild network routes": "Z-Wave: Netzwerkrouten neu aufbauen",
         "Save": "Speichern",
         "Attribute": "Attribut",
         "Type": "Typ",
@@ -99,7 +99,7 @@
       "glossary": {
         "Re-interview": "Erneut abfragen",
         "Add action": "Aktion hinzufügen",
-        "Z-Wave: Re-interview devices 👻": "Z-Wave: Geräte erneut abfragen 👻",
+        "Z-Wave: Re-interview devices": "Z-Wave: Geräte erneut abfragen",
         "Save": "Speichern",
         "Attribute": "Attribut",
         "Type": "Typ",

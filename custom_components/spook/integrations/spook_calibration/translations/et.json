@@ -13,7 +13,7 @@
                     "factor": "Allika väärtus korrutatakse kõigepealt sellega. Jäta 1, et lisada ainult nihe."
                 },
                 "description": "See abiline parandab andurit, mis näitab valesti: temperatuur kraadi võrra liiga kõrge, niiskus mõne protsendi võrra liiga madal. See näitab allika väärtust korrutatuna teguriga, millele on liidetud nihe.",
-                "title": "Kalibreerimine 👻"
+                "title": "Kalibreerimine"
             }
         }
     },
@@ -29,9 +29,9 @@
                     "offset": "Liidetakse allika väärtusele. Andur, mis näitab 1,5 kraadi liiga palju, saab -1,5. Allika enda mõõtühikus.",
                     "factor": "Allika väärtus korrutatakse kõigepealt sellega. Jäta 1, et lisada ainult nihe."
                 },
-                "title": "Kalibreerimine 👻"
+                "title": "Kalibreerimine"
             }
         }
     },
-    "title": "Kalibreerimine 👻"
+    "title": "Kalibreerimine"
 }

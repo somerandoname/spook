@@ -49,7 +49,7 @@
       "source": "2e4faea01618d551",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input text: Create an input text 👻": "Saisie de texte: Créer une entrée de texte 👻",
+        "Input text: Create an input text": "Saisie de texte: Créer une entrée de texte",
         "Name": "Nom",
         "Input text entity ID": "ID d'entité de l'entrée de texte",
         "Initial value": "Valeur initiale",
@@ -99,7 +99,7 @@
       "source": "69b372866504c916",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input text: Delete an input text 👻": "Saisie de texte: Supprimer une entrée de texte 👻",
+        "Input text: Delete an input text": "Saisie de texte: Supprimer une entrée de texte",
         "Entity ID": "ID d'entité",
         "Save": "Enregistrer",
         "Attribute": "Attribut",
@@ -142,7 +142,7 @@
       "source": "f8047386e78bc004",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input text: Update an input text 👻": "Saisie de texte: Mettre à jour une entrée de texte 👻",
+        "Input text: Update an input text": "Saisie de texte: Mettre à jour une entrée de texte",
         "Targets": "Cibles",
         "Name": "Nom",
         "Initial value": "Valeur initiale",

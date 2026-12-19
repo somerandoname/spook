@@ -24,7 +24,7 @@
                     "target": "Entiteter, enheder, områder, etager eller labels. Skjulte entiteter og dem til konfiguration og diagnostik tæller kun med, når du selv vælger dem, eller når de er medlem af en gruppe i udvalget. En gruppe tæller sine medlemmer, aldrig sig selv."
                 },
                 "description": "Denne hjælper tæller de entiteter, der opfylder en regel: hvor mange lamper der er tændt, hvor mange vinduer der er åbne, eller hvor meget der er utilgængeligt. Du får en sensor med antallet og en binær sensor, der er tændt, når mindst én entitet tæller med.",
-                "title": "Optælling 👻"
+                "title": "Optælling"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "Til \"Er i en af disse tilstande\", for eksempel `on` eller `open`.",
                     "target": "Entiteter, enheder, områder, etager eller labels. Skjulte entiteter og dem til konfiguration og diagnostik tæller kun med, når du selv vælger dem, eller når de er medlem af en gruppe i udvalget. En gruppe tæller sine medlemmer, aldrig sig selv."
                 },
-                "title": "Optælling 👻"
+                "title": "Optælling"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Optælling 👻"
+    "title": "Optælling"
 }

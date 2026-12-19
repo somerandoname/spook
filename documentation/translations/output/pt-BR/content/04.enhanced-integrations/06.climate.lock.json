@@ -43,7 +43,7 @@
       "source": "8c9dab759a4a116b",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Climate: Increase temperature 👻": "Climatização: Aumentar a temperatura 👻",
+        "Climate: Increase temperature": "Climatização: Aumentar a temperatura",
         "Targets": "Alvos",
         "Step": "Passo",
         "Save": "Salvar",
@@ -72,7 +72,7 @@
       "source": "ff22daa4d903b465",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Climate: Decrease temperature 👻": "Climatização: Diminuir a temperatura 👻",
+        "Climate: Decrease temperature": "Climatização: Diminuir a temperatura",
         "Targets": "Alvos",
         "Step": "Passo",
         "Save": "Salvar",
@@ -99,7 +99,7 @@
       "source": "a7f563c9e1fa5f6c",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Climate: Increase humidity 👻": "Climatização: Aumentar umidade 👻",
+        "Climate: Increase humidity": "Climatização: Aumentar umidade",
         "Targets": "Alvos",
         "Step": "Passo",
         "Save": "Salvar",
@@ -124,7 +124,7 @@
       "source": "79c17d9ad14a42ca",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Climate: Decrease humidity 👻": "Climatização: Diminuir umidade 👻",
+        "Climate: Decrease humidity": "Climatização: Diminuir umidade",
         "Targets": "Alvos",
         "Step": "Passo",
         "Save": "Salvar",
@@ -148,7 +148,7 @@
       "source": "0ad5a684076800ab",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Climate: Set HVAC mode for 👻": "Climatização: Definir modo HVAC por 👻",
+        "Climate: Set HVAC mode for": "Climatização: Definir modo HVAC por",
         "Targets": "Alvos",
         "HVAC mode": "Modo HVAC",
         "Duration": "Duração",
@@ -177,7 +177,7 @@
       "source": "0e648faa0240a236",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Climate: Turn on for 👻": "Climatização: Ligar por 👻",
+        "Climate: Turn on for": "Climatização: Ligar por",
         "Targets": "Alvos",
         "Duration": "Duração",
         "Save": "Salvar",
@@ -205,7 +205,7 @@
       "source": "0afed51143398505",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Climate: Turn off for 👻": "Climatização: Desligar por 👻",
+        "Climate: Turn off for": "Climatização: Desligar por",
         "Targets": "Alvos",
         "Duration": "Duração",
         "Save": "Salvar",
@@ -233,8 +233,8 @@
       "source": "4bf34660e2031292",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Climate: Next preset mode 👻": "Climatização: Próximo modo predefinido 👻",
-        "Climate: Previous preset mode 👻": "Climatização: Modo predefinido anterior 👻",
+        "Climate: Next preset mode": "Climatização: Próximo modo predefinido",
+        "Climate: Previous preset mode": "Climatização: Modo predefinido anterior",
         "Targets": "Alvos",
         "Cycle": "Cíclico",
         "Options": "Opções",
@@ -263,8 +263,8 @@
       "glossary": {
         "Options": "Opções",
         "Add action": "Adicionar ação",
-        "Climate: Next HVAC mode 👻": "Climatização: Próximo modo HVAC 👻",
-        "Climate: Previous HVAC mode 👻": "Climatização: Modo HVAC anterior 👻",
+        "Climate: Next HVAC mode": "Climatização: Próximo modo HVAC",
+        "Climate: Previous HVAC mode": "Climatização: Modo HVAC anterior",
         "Targets": "Alvos",
         "Cycle": "Cíclico",
         "Save": "Salvar",
@@ -287,8 +287,8 @@
       "source": "9b912fb625f8f635",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Climate: Next fan mode 👻": "Climatização: Próximo modo do ventilador 👻",
-        "Climate: Previous fan mode 👻": "Climatização: Modo do ventilador anterior 👻",
+        "Climate: Next fan mode": "Climatização: Próximo modo do ventilador",
+        "Climate: Previous fan mode": "Climatização: Modo do ventilador anterior",
         "Targets": "Alvos",
         "Cycle": "Cíclico",
         "Options": "Opções",
@@ -316,8 +316,8 @@
       "source": "3a894c342a8cb2bc",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Climate: Next swing mode 👻": "Climatização: Próximo modo de oscilação 👻",
-        "Climate: Previous swing mode 👻": "Climatização: Modo de oscilação anterior 👻",
+        "Climate: Next swing mode": "Climatização: Próximo modo de oscilação",
+        "Climate: Previous swing mode": "Climatização: Modo de oscilação anterior",
         "Targets": "Alvos",
         "Cycle": "Cíclico",
         "Options": "Opções",
@@ -346,8 +346,8 @@
       "source": "13ca4031260fcbfe",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Climate: Next horizontal swing mode 👻": "Climatização: Próximo modo de oscilação horizontal 👻",
-        "Climate: Previous horizontal swing mode 👻": "Climatização: Modo de oscilação horizontal anterior 👻",
+        "Climate: Next horizontal swing mode": "Climatização: Próximo modo de oscilação horizontal",
+        "Climate: Previous horizontal swing mode": "Climatização: Modo de oscilação horizontal anterior",
         "Targets": "Alvos",
         "Cycle": "Cíclico",
         "Options": "Opções",

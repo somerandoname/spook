@@ -87,4 +87,4 @@ def test_trigger_translation_names_do_not_include_ghost() -> None:
     Spook's actions get one appended while they are injected into another
     integration's domain. These live under `spook.` and are named plainly.
     """
-    assert all("👻" not in trigger["name"] for trigger in _translations().values())
+    assert all("" not in trigger["name"] for trigger in _translations().values())

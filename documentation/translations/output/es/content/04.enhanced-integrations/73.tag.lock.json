@@ -49,7 +49,7 @@
       "source": "862eeb311a812d86",
       "glossary": {
         "Add action": "Añadir acción",
-        "Tag: Create a tag 👻": "Etiqueta: Crear una etiqueta NFC 👻",
+        "Tag: Create a tag": "Etiqueta: Crear una etiqueta NFC",
         "Name": "Nombre",
         "Tag ID": "ID de etiqueta",
         "Description": "Descripción",
@@ -92,7 +92,7 @@
       "source": "c6e5cd56c9738a5d",
       "glossary": {
         "Add action": "Añadir acción",
-        "Tag: Delete a tag 👻": "Etiqueta: Eliminar una etiqueta NFC 👻",
+        "Tag: Delete a tag": "Etiqueta: Eliminar una etiqueta NFC",
         "Entity ID": "ID de entidad",
         "Save": "Guardar",
         "Attribute": "Atributo",
@@ -134,7 +134,7 @@
       "source": "7b15dbd84edfdcaa",
       "glossary": {
         "Add action": "Añadir acción",
-        "Tag: Update a tag 👻": "Etiqueta: Actualizar una etiqueta NFC 👻",
+        "Tag: Update a tag": "Etiqueta: Actualizar una etiqueta NFC",
         "Targets": "Objetivos",
         "Name": "Nombre",
         "Description": "Descripción",

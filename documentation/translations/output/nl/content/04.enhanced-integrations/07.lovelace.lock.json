@@ -54,7 +54,7 @@
       "source": "0f6b5d48af152675",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Dashboards: Get configuration 👻": "Dashboards: Configuratie ophalen 👻",
+        "Dashboards: Get configuration": "Dashboards: Configuratie ophalen",
         "Dashboard": "Dashboard",
         "Response variable": "Antwoordvariabele",
         "Save": "Opslaan",
@@ -78,7 +78,7 @@
       "source": "5dc3a6f65db9866c",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Dashboards: Save configuration 👻": "Dashboards: Configuratie opslaan 👻",
+        "Dashboards: Save configuration": "Dashboards: Configuratie opslaan",
         "Dashboard": "Dashboard",
         "Configuration": "Configuratie",
         "Save": "Opslaan",
@@ -107,7 +107,7 @@
       "source": "0178302186971892",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Dashboards: Create a dashboard 👻": "Dashboards: Een dashboard maken 👻",
+        "Dashboards: Create a dashboard": "Dashboards: Een dashboard maken",
         "URL path": "URL-pad",
         "Title": "Titel",
         "Icon": "Icoon",
@@ -138,7 +138,7 @@
       "source": "7b3b434b4f3bf8b3",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Dashboards: Delete a dashboard 👻": "Dashboards: Een dashboard verwijderen 👻",
+        "Dashboards: Delete a dashboard": "Dashboards: Een dashboard verwijderen",
         "Dashboard": "Dashboard",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -165,7 +165,7 @@
         "Settings": "Instellingen",
         "Dashboards": "Dashboards",
         "Add action": "Actie toevoegen",
-        "Dashboards: Add a resource 👻": "Dashboards: Een bron toevoegen 👻",
+        "Dashboards: Add a resource": "Dashboards: Een bron toevoegen",
         "URL": "URL",
         "Type": "Type",
         "Save": "Opslaan",
@@ -191,7 +191,7 @@
         "Settings": "Instellingen",
         "Dashboards": "Dashboards",
         "Add action": "Actie toevoegen",
-        "Dashboards: Remove a resource 👻": "Dashboards: Een bron verwijderen 👻",
+        "Dashboards: Remove a resource": "Dashboards: Een bron verwijderen",
         "URL": "URL",
         "Save": "Opslaan",
         "Attribute": "Attribuut",

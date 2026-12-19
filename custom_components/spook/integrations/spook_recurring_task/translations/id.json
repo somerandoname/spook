@@ -20,7 +20,7 @@
                     "source": "Sensor yang terus bertambah, seperti total jam kerja pompa kalor. Yang dihitung adalah sensor itu, bukan hari di kalender. Opsional."
                 },
                 "description": "Satu tugas yang terus kembali, seperti mengganti filter udara setiap 90 hari. Anda mendapat sensor yang memberi tahu kapan tugas jatuh tempo, dan tombol untuk ditekan saat sudah selesai.",
-                "title": "Tugas berulang 👻"
+                "title": "Tugas berulang"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Mulai menghitung lagi setelah selesai, atau jaga ritme yang tetap.",
                     "source": "Sensor yang terus bertambah, seperti total jam kerja pompa kalor. Yang dihitung adalah sensor itu, bukan hari di kalender. Opsional."
                 },
-                "title": "Tugas berulang 👻"
+                "title": "Tugas berulang"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Tugas berulang 👻"
+    "title": "Tugas berulang"
 }

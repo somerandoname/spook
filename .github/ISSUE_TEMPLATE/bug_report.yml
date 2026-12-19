@@ -4,7 +4,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        **Thanks for taking the time to report this! 👻**
+        **Thanks for taking the time to report this!**
 
         This tracker is for things that are broken. Got an idea, a question, or need a hand? The [discussions](https://github.com/frenck/spook/discussions) are the place for that.
 
@@ -14,7 +14,7 @@ body:
       label: Before you start
       options:
         - label: >-
-            I searched the [existing issues](https://github.com/frenck/spook/issues?q=is%3Aissue), open and closed, and this one is new. If it is not, a 👍 on the existing one helps more than a duplicate.
+            I searched the [existing issues](https://github.com/frenck/spook/issues?q=is%3Aissue), open and closed, and this one is new. If it is not, a on the existing one helps more than a duplicate.
           required: true
 
   - type: textarea
@@ -24,7 +24,7 @@ body:
     attributes:
       label: What happened?
       description: >-
-        Tell us what you were doing, step by step, and what happened that you did not expect. Screenshots help, you can paste them right here. 📸
+        Tell us what you were doing, step by step, and what happened that you did not expect. Screenshots help, you can paste them right here.
 
   - type: dropdown
     id: area
@@ -111,6 +111,6 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks! 🙌
+        Thanks!
 
         ../Frenck

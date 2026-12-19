@@ -92,26 +92,26 @@ jobs:
     permissions:
       contents: read
     steps:
-      - name: ⤵️ Check out the pull request
+      - name: Check out the pull request
         uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
 
-      - name: ⤵️ Check out the base, next to it
+      - name: Check out the base, next to it
         uses: actions/checkout@v7.0.1
         with:
           ref: ${{ github.event.pull_request.base.sha }}
           path: base
           persist-credentials: false
 
-      - name: 🏗 Set up uv
+      - name: Set up uv
         uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
           python-version: ${{ env.DEFAULT_PYTHON }}
 
-      - name: 🏗 Install dependencies
+      - name: Install dependencies
         run: uv sync --frozen --dev
 
-      - name: 🚀 Compare the readers
+      - name: Compare the readers
         run: uv run python script/reader_differential.py base .

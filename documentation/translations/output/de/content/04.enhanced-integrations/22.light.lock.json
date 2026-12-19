@@ -40,7 +40,7 @@
       "source": "879caff6232509b9",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Light: Set brightness 👻": "Leuchte: Helligkeit einstellen 👻",
+        "Light: Set brightness": "Leuchte: Helligkeit einstellen",
         "Targets": "Ziele",
         "Brightness": "Helligkeit",
         "Transition": "Übergang",
@@ -64,7 +64,7 @@
       "source": "0af1c8e49955b221",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Light: Increase brightness 👻": "Leuchte: Helligkeit erhöhen 👻",
+        "Light: Increase brightness": "Leuchte: Helligkeit erhöhen",
         "Targets": "Ziele",
         "Step": "Schritt",
         "Transition": "Übergang",
@@ -88,7 +88,7 @@
       "source": "ab49e59fae48ee7a",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Light: Decrease brightness 👻": "Leuchte: Helligkeit verringern 👻",
+        "Light: Decrease brightness": "Leuchte: Helligkeit verringern",
         "Targets": "Ziele",
         "Step": "Schritt",
         "Transition": "Übergang",
@@ -112,7 +112,7 @@
       "source": "c7a5a7e0482a133a",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Light: Set color 👻": "Leuchte: Farbe einstellen 👻",
+        "Light: Set color": "Leuchte: Farbe einstellen",
         "Targets": "Ziele",
         "Color": "Farbe",
         "Transition": "Übergang",
@@ -136,7 +136,7 @@
       "source": "ab3e80fd1fd9e2d0",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Light: Set color temperature 👻": "Leuchte: Farbtemperatur einstellen 👻",
+        "Light: Set color temperature": "Leuchte: Farbtemperatur einstellen",
         "Targets": "Ziele",
         "Color temperature": "Farbtemperatur",
         "Transition": "Übergang",
@@ -160,7 +160,7 @@
       "source": "bd8042e4f5374c08",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Light: Increase color temperature 👻": "Leuchte: Farbtemperatur erhöhen 👻",
+        "Light: Increase color temperature": "Leuchte: Farbtemperatur erhöhen",
         "Targets": "Ziele",
         "Step": "Schritt",
         "Transition": "Übergang",
@@ -184,7 +184,7 @@
       "source": "309056dcf21a62ee",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Light: Decrease color temperature 👻": "Leuchte: Farbtemperatur verringern 👻",
+        "Light: Decrease color temperature": "Leuchte: Farbtemperatur verringern",
         "Targets": "Ziele",
         "Step": "Schritt",
         "Transition": "Übergang",
@@ -208,7 +208,7 @@
       "source": "b78e0693e297e3f3",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Light: Set effect 👻": "Leuchte: Effekt einstellen 👻",
+        "Light: Set effect": "Leuchte: Effekt einstellen",
         "Targets": "Ziele",
         "Effect": "Effekt",
         "Save": "Speichern",
@@ -232,8 +232,8 @@
       "glossary": {
         "Options": "Optionen",
         "Add action": "Aktion hinzufügen",
-        "Light: Next effect 👻": "Leuchte: Nächster Effekt 👻",
-        "Light: Previous effect 👻": "Leuchte: Vorheriger Effekt 👻",
+        "Light: Next effect": "Leuchte: Nächster Effekt",
+        "Light: Previous effect": "Leuchte: Vorheriger Effekt",
         "Targets": "Ziele",
         "Cycle": "Umlaufend",
         "Save": "Speichern",
@@ -257,7 +257,7 @@
       "source": "cb16387567d64cc0",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Light: Turn on for 👻": "Leuchte: Einschalten für 👻",
+        "Light: Turn on for": "Leuchte: Einschalten für",
         "Targets": "Ziele",
         "Duration": "Dauer",
         "Save": "Speichern",
@@ -283,7 +283,7 @@
       "source": "08b6f7494fea7ece",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Light: Turn off for 👻": "Leuchte: Ausschalten für 👻",
+        "Light: Turn off for": "Leuchte: Ausschalten für",
         "Targets": "Ziele",
         "Duration": "Dauer",
         "Save": "Speichern",
@@ -309,7 +309,7 @@
       "source": "da506e7b91e85003",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Light: Fade 👻": "Leuchte: Dimmen 👻",
+        "Light: Fade": "Leuchte: Dimmen",
         "Targets": "Ziele",
         "Duration": "Dauer",
         "Brightness": "Helligkeit",
@@ -339,7 +339,7 @@
       "source": "911630daf3169c4a",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Light: Stop fade 👻": "Leuchte: Dimmen stoppen 👻",
+        "Light: Stop fade": "Leuchte: Dimmen stoppen",
         "Targets": "Ziele",
         "Save": "Speichern",
         "action": "Aktion",

@@ -7,7 +7,7 @@
                     "hide_source": "Skjul kjeldeentitet",
                     "name": "Namn"
                 },
-                "title": "Inverter 👻"
+                "title": "Inverter"
             },
             "switch": {
                 "data": {
@@ -15,7 +15,7 @@
                     "hide_source": "Skjul kjeldeentitet",
                     "name": "Namn"
                 },
-                "title": "Inverter 👻"
+                "title": "Inverter"
             },
             "user": {
                 "description": "Denne hjelparen lèt deg invertere åtferda til ein entitet. Til dømes snu opne/lukke eller på/av for binær sensorar og brytarar.",
@@ -23,7 +23,7 @@
                     "binary_sensor": "Inverter ein binærsensor",
                     "switch": "Inverter ein brytar"
                 },
-                "title": "Inverter 👻"
+                "title": "Inverter"
             }
         }
     },
@@ -35,7 +35,7 @@
                     "hide_source": "Skjul kjeldeentitet",
                     "name": "Namn"
                 },
-                "title": "Inverter 👻"
+                "title": "Inverter"
             },
             "switch": {
                 "data": {
@@ -43,9 +43,9 @@
                     "hide_source": "Skjul kjeldeentitet",
                     "name": "Namn"
                 },
-                "title": "Inverter 👻"
+                "title": "Inverter"
             }
         }
     },
-    "title": "Inverter 👻"
+    "title": "Inverter"
 }

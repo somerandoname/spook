@@ -11,7 +11,7 @@
           "states": "Leave empty to tell since when the source has been in the state it is in now. Fill in, for example `on`, to tell since when it last became that state, which stays put after it changes again."
         },
         "description": "This helper tells since when an entity has been in its state, and keeps that across restarts. A moment of the entity being unavailable does not count as a change.",
-        "title": "Time in state 👻"
+        "title": "Time in state"
       }
     }
   },
@@ -25,9 +25,9 @@
         "data_description": {
           "states": "Leave empty to tell since when the source has been in the state it is in now. Fill in, for example `on`, to tell since when it last became that state, which stays put after it changes again."
         },
-        "title": "Time in state 👻"
+        "title": "Time in state"
       }
     }
   },
-  "title": "Time in state 👻"
+  "title": "Time in state"
 }

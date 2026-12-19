@@ -51,7 +51,7 @@
       "source": "8006b3f2b5471a52",
       "glossary": {
         "Add action": "Añadir acción",
-        "Spook: Boo! 👻": "Spook: ¡Bu! 👻",
+        "Spook: Boo!": "Spook: ¡Bu!",
         "Save": "Guardar",
         "action": "acción",
         "automation": "automatización",
@@ -78,7 +78,7 @@
       "source": "60656fbadbc9fc0b",
       "glossary": {
         "Add action": "Añadir acción",
-        "Spook: Random fail 👻": "Spook: Fallo aleatorio 👻",
+        "Spook: Random fail": "Spook: Fallo aleatorio",
         "Save": "Guardar",
         "action": "acción",
         "automation": "automatización",
@@ -107,7 +107,7 @@
       "glossary": {
         "If-then": "Si-entonces",
         "Add action": "Añadir acción",
-        "Spook: Wait for a condition 👻": "Spook: Esperar a una condición 👻",
+        "Spook: Wait for a condition": "Spook: Esperar a una condición",
         "Condition": "Condición",
         "Timeout": "Tiempo de espera",
         "Save": "Guardar",

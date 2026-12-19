@@ -50,7 +50,7 @@
       "source": "a3257f851520ece2",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input button: Create an input button 👻": "Invoerknop: Een invoerknop aanmaken 👻",
+        "Input button: Create an input button": "Invoerknop: Een invoerknop aanmaken",
         "Name": "Naam",
         "Input button entity ID": "Entiteits-ID van invoerknop",
         "Icon": "Icoon",
@@ -77,7 +77,7 @@
       "source": "500ee89b17deec78",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input button: Delete an input button 👻": "Invoerknop: Een invoerknop verwijderen 👻",
+        "Input button: Delete an input button": "Invoerknop: Een invoerknop verwijderen",
         "Entity ID": "Entiteit-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -101,7 +101,7 @@
       "source": "8cccd3d124016bfe",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input button: Update an input button 👻": "Invoerknop: Een invoerknop bijwerken 👻",
+        "Input button: Update an input button": "Invoerknop: Een invoerknop bijwerken",
         "Targets": "Doelen",
         "Name": "Naam",
         "Icon": "Icoon",

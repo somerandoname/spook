@@ -42,7 +42,7 @@
       "source": "3e2807ab41af6586",
       "glossary": {
         "Add action": "添加动作",
-        "Calendar: Find events 👻": "日历: 查找事件 👻",
+        "Calendar: Find events": "日历: 查找事件",
         "Targets": "目标",
         "Search": "搜索",
         "Duration": "持续时间",
@@ -90,7 +90,7 @@
       "source": "ea2914a84fc7ff2a",
       "glossary": {
         "Add action": "添加动作",
-        "Calendar: Delete event 👻": "日历: 删除事件 👻",
+        "Calendar: Delete event": "日历: 删除事件",
         "Targets": "目标",
         "Summary": "标题",
         "Duration": "持续时间",
@@ -133,7 +133,7 @@
       "source": "3bfca617ca19a4fa",
       "glossary": {
         "Add action": "添加动作",
-        "Calendar: Update event 👻": "日历: 更新事件 👻",
+        "Calendar: Update event": "日历: 更新事件",
         "Targets": "目标",
         "Summary": "标题",
         "Duration": "持续时间",

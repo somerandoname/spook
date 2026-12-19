@@ -54,7 +54,7 @@
       "source": "880e4c90402e1eb2",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Create a floor 👻": "Home Assistant Core Integration: フロアを作成 👻",
+        "Home Assistant Core Integration: Create a floor": "Home Assistant Core Integration: フロアを作成",
         "Name": "名前",
         "Icon": "アイコン",
         "Level": "階",
@@ -100,7 +100,7 @@
       "source": "b1ad1f41d72a5747",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Update a floor 👻": "Home Assistant Core Integration: フロアを更新 👻",
+        "Home Assistant Core Integration: Update a floor": "Home Assistant Core Integration: フロアを更新",
         "Floor ID": "フロア ID",
         "Name": "名前",
         "Aliases": "エイリアス",
@@ -148,7 +148,7 @@
       "source": "7a87c0eda856715b",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Delete a floor 👻": "Home Assistant Core Integration: フロアを削除 👻",
+        "Home Assistant Core Integration: Delete a floor": "Home Assistant Core Integration: フロアを削除",
         "Floor ID": "フロア ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -189,7 +189,7 @@
       "source": "7aebdc9968b31b09",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Add an alias to a floor 👻": "Home Assistant Core Integration: フロアにエイリアスを追加 👻",
+        "Home Assistant Core Integration: Add an alias to a floor": "Home Assistant Core Integration: フロアにエイリアスを追加",
         "Floor ID": "フロア ID",
         "Alias": "エイリアス",
         "Save": "保存",
@@ -231,7 +231,7 @@
       "source": "7a7df9e86d9f2a3e",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Remove an alias from a floor 👻": "Home Assistant Core Integration: フロアからエイリアスを削除 👻",
+        "Home Assistant Core Integration: Remove an alias from a floor": "Home Assistant Core Integration: フロアからエイリアスを削除",
         "Floor ID": "フロア ID",
         "Alias": "エイリアス",
         "Save": "保存",
@@ -273,7 +273,7 @@
       "source": "e312d902165c252d",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Sets aliases for a floor 👻": "Home Assistant Core Integration: フロアのエイリアスを設定 👻",
+        "Home Assistant Core Integration: Sets aliases for a floor": "Home Assistant Core Integration: フロアのエイリアスを設定",
         "Floor ID": "フロア ID",
         "Aliases": "エイリアス",
         "Save": "保存",
@@ -315,7 +315,7 @@
       "source": "c9088a655007aa1d",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Add an area to a floor 👻": "Home Assistant Core Integration: フロアにエリアを追加 👻",
+        "Home Assistant Core Integration: Add an area to a floor": "Home Assistant Core Integration: フロアにエリアを追加",
         "Floor ID": "フロア ID",
         "Area ID": "エリア ID",
         "Save": "保存",
@@ -359,7 +359,7 @@
       "source": "7c67d4062ae900fd",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Remove an area from a floor 👻": "Home Assistant Core Integration: フロアからエリアを削除 👻",
+        "Home Assistant Core Integration: Remove an area from a floor": "Home Assistant Core Integration: フロアからエリアを削除",
         "Area ID": "エリア ID",
         "Save": "保存",
         "Attribute": "属性",

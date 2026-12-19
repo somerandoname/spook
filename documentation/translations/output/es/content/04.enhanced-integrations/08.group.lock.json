@@ -50,7 +50,7 @@
       "source": "bd6fade11d6070cf",
       "glossary": {
         "Add action": "Añadir acción",
-        "Group: Add members to a group 👻": "Grupo: Añadir miembros a un grupo 👻",
+        "Group: Add members to a group": "Grupo: Añadir miembros a un grupo",
         "Group": "Grupo",
         "Members": "Miembros",
         "Save": "Guardar",
@@ -94,7 +94,7 @@
       "source": "cc7095939cf6d22e",
       "glossary": {
         "Add action": "Añadir acción",
-        "Group: Remove members from a group 👻": "Grupo: Eliminar miembros del grupo 👻",
+        "Group: Remove members from a group": "Grupo: Eliminar miembros del grupo",
         "Group": "Grupo",
         "Members": "Miembros",
         "Save": "Guardar",
@@ -138,7 +138,7 @@
       "source": "0850756682bdfdf8",
       "glossary": {
         "Add action": "Añadir acción",
-        "Group: Set the members of a group 👻": "Grupo: Establecer los miembros de un grupo 👻",
+        "Group: Set the members of a group": "Grupo: Establecer los miembros de un grupo",
         "Group": "Grupo",
         "Members": "Miembros",
         "Save": "Guardar",

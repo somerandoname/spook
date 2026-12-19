@@ -579,10 +579,10 @@
     },
     "config": {
         "abort": {
-            "already_spooked": "Spook juba kummitab siin 👻\n\nÜhest kummitusest maja kohta piisab küll. Spook asub jaotises [Seadmed ja teenused](/config/integrations/integration/spook).",
-            "enabled_existing": "Spook on jälle ärkvel 👻\n\nAnna talle hetk ringi vaatamiseks. Kõik, mis ta leiab, ilmub jaotisse [Parandused](/config/repairs).",
-            "enable_failed": "Spook ei tahtnud ärgata 👻\n\nProovi see ise uuesti sisse lülitada jaotises [Seadmed ja teenused](/config/integrations/integration/spook).",
-            "kept_sleeping": "Spook magab edasi 👻\n\nIgatsed teda? Saad ta igal ajal äratada jaotises [Seadmed ja teenused](/config/integrations/integration/spook).",
+            "already_spooked": "Spook juba kummitab siin\n\nÜhest kummitusest maja kohta piisab küll. Spook asub jaotises [Seadmed ja teenused](/config/integrations/integration/spook).",
+            "enabled_existing": "Spook on jälle ärkvel\n\nAnna talle hetk ringi vaatamiseks. Kõik, mis ta leiab, ilmub jaotisse [Parandused](/config/repairs).",
+            "enable_failed": "Spook ei tahtnud ärgata\n\nProovi see ise uuesti sisse lülitada jaotises [Seadmed ja teenused](/config/integrations/integration/spook).",
+            "kept_sleeping": "Spook magab edasi\n\nIgatsed teda? Saad ta igal ajal äratada jaotises [Seadmed ja teenused](/config/integrations/integration/spook).",
             "not_needed": "Siin pole enam midagi seadistada: miski muu juba hoolitseb selle seadme eest.",
             "handed_off": "Siit edasi võtab üle sidumise {name} seadistamine.",
             "not_accepted": "{name} on paigaldatud, aga ei võtnud seda seadet vastu: {reason}\n\nSpook ei soovita seda sellele seadmele uuesti enne, kui Home Assistant taaskäivitub.",
@@ -599,11 +599,11 @@
         },
         "step": {
             "user": {
-                "title": "Põõ! Mina olen Spook, sinu semu 👻",
+                "title": "Põõ! Mina olen Spook, sinu semu",
                 "description": "Otsin su Home Assistantist kummitusi: asju, mida su automatiseeringud, skriptid ja vaated ikka veel kasutavad, aga mida enam pole. Ja jääke, mida keegi ära ei koristanud. Mida mina leian, selle leiad sina jaotisest Parandused.\n\nToon kaasa ka lisatoiminguid, päästikuid, tingimusi ja abilisi sinu automatiseeringute jaoks.\n\nÜks aus asi: ma ei ole Home Assistanti enda osa. Kui miski käitub pärast minu sisselaskmist imelikult, [anna mulle teada]({issue_tracker_url}).\n\nKas hõljun sisse?"
             },
             "already_configured": {
-                "title": "Spook magab 👻",
+                "title": "Spook magab",
                 "description": "Spook on juba seadistatud, aga keegi lülitas selle välja. Kas äratada?",
                 "menu_options": {
                     "enable_existing": "Ärata Spook",
@@ -636,7 +636,7 @@
             }
         },
         "create_entry": {
-            "welcome": "Olen sees 👻\n\nAnna mulle paar minutit ringi vaatamiseks. Tõenäoliselt leian ühtteist. Need asjad olid juba enne siin. Täna ei läinud midagi katki. Leiad need jaotisest [Parandused](/config/repairs).\n\nTahad näha, kuidas su kodul läheb, koos numbriga? [Ava minu paneel](/spook). Hiljem leiad selle külgribalt nime **Spook** alt. Seda pole seal? Ava **Seaded** > **Seadmed ja teenused** > **Spook** ja vali **Spooki seaded**.\n\nOled minuga alles tutvumas? [Sinu esimesed kümme minutit]({documentation_url}/usage) teeb sulle ringkäigu."
+            "welcome": "Olen sees\n\nAnna mulle paar minutit ringi vaatamiseks. Tõenäoliselt leian ühtteist. Need asjad olid juba enne siin. Täna ei läinud midagi katki. Leiad need jaotisest [Parandused](/config/repairs).\n\nTahad näha, kuidas su kodul läheb, koos numbriga? [Ava minu paneel](/spook). Hiljem leiad selle külgribalt nime **Spook** alt. Seda pole seal? Ava **Seaded** > **Seadmed ja teenused** > **Spook** ja vali **Spooki seaded**.\n\nOled minuga alles tutvumas? [Sinu esimesed kümme minutit]({documentation_url}/usage) teeb sulle ringkäigu."
         },
         "error": {
             "not_installed": "{name} pole veel paigaldatud. Paigalda see kõigepealt Marketplace'is, seejärel vali Jätka."
@@ -1040,7 +1040,7 @@
             "message": "Anna muudetav miinimum, maksimum või samm."
         },
         "spooked": {
-            "message": "Kummitab! 👻"
+            "message": "Kummitab!"
         },
         "timer_not_editable": {
             "message": "See taimer pole muudetav: {entity_id}."
@@ -1805,42 +1805,42 @@
     "issues": {
         "alert_unknown_entity_references": {
             "title": "{alert} jälgib olemit, mida enam pole",
-            "description": "{alert} (`{entity_id}`) jälgib olemit, mida ma ei leidnud.\n\n{entities}\n\nHoiatus jääb vait ka siis, kui ootaksid, et see käivitub.\n\nSuuna hoiatus oma konfiguratsiooni jaotises `alert:` olemile, mida see sinu soovil jälgima peaks.\n\nSpook 👻 Sinu semu."
+            "description": "{alert} (`{entity_id}`) jälgib olemit, mida ma ei leidnud.\n\n{entities}\n\nHoiatus jääb vait ka siis, kui ootaksid, et see käivitub.\n\nSuuna hoiatus oma konfiguratsiooni jaotises `alert:` olemile, mida see sinu soovil jälgima peaks.\n\nSpook Sinu semu."
         },
         "alert_unknown_notifiers": {
             "title": "{alert} saadab teavitusi toimingute kaudu, mida enam pole",
-            "description": "{alert} (`{entity_id}`) saadab teavitusi toimingute kaudu, mida ma ei leidnud.\n\n{notifiers}\n\nHoiatus käivitub ikka, aga need teavitused ei jõua kunagi kohale.\n\nVali hoiatuse loendis `notifiers:` asemele uued teavitustoimingud või võta vanad välja.\n\nSpook 👻 Sinu semu."
+            "description": "{alert} (`{entity_id}`) saadab teavitusi toimingute kaudu, mida ma ei leidnud.\n\n{notifiers}\n\nHoiatus käivitub ikka, aga need teavitused ei jõua kunagi kohale.\n\nVali hoiatuse loendis `notifiers:` asemele uued teavitustoimingud või võta vanad välja.\n\nSpook Sinu semu."
         },
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab alasid, mida ma su kodust ei leidnud.\n\n{areas}\n\nNeed alad ei ütle sammule enam, milliseid seadmeid kasutada.\n\n[Muuda automatiseeringut]({edit}) ja vali alad, mida mõtlesid, või eemalda vanad.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab alasid, mida ma su kodust ei leidnud.\n\n{areas}\n\nNeed alad ei ütle sammule enam, milliseid seadmeid kasutada.\n\n[Muuda automatiseeringut]({edit}) ja vali alad, mida mõtlesid, või eemalda vanad.\n\nSpook Sinu semu.",
             "title": "{automation} kasutab alasid, mida enam pole"
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab tingimusi, mida ma ei leidnud.\n\n{conditions}\n\nHome Assistant ei saa seda automatiseeringut laadida, kuni tingimuse tüüp puudub.\n\n[Muuda automatiseeringut]({edit}) ja vali mõni muu tingimus või taasta sidumine, mis seda pakkus.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab tingimusi, mida ma ei leidnud.\n\n{conditions}\n\nHome Assistant ei saa seda automatiseeringut laadida, kuni tingimuse tüüp puudub.\n\n[Muuda automatiseeringut]({edit}) ja vali mõni muu tingimus või taasta sidumine, mis seda pakkus.\n\nSpook Sinu semu.",
             "title": "{automation} kasutab tingimusi, mida ma ei leidnud"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab seadmeid, mida ma su kodust ei leidnud.\n\n{devices}\n\nNeid seadmeid kasutavad sammud ei jõua enam nendeni.\n\n[Muuda automatiseeringut]({edit}) ja vali asemele uued seadmed või eemalda sammud, mida enam vaja pole.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab seadmeid, mida ma su kodust ei leidnud.\n\n{devices}\n\nNeid seadmeid kasutavad sammud ei jõua enam nendeni.\n\n[Muuda automatiseeringut]({edit}) ja vali asemele uued seadmed või eemalda sammud, mida enam vaja pole.\n\nSpook Sinu semu.",
             "title": "{automation} kasutab seadmeid, mida enam pole"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab ikka veel olemite nimesid, mida ma su kodust ei leidnud.\n\n{entities}\n\nNeid nimesid kasutavad sammud ei jõua enam oma sihtideni.\n\n[Muuda automatiseeringut]({edit}) ja vali see, mis nende asemele tuli, või eemalda need sammudest, mis neid kasutavad.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab ikka veel olemite nimesid, mida ma su kodust ei leidnud.\n\n{entities}\n\nNeid nimesid kasutavad sammud ei jõua enam oma sihtideni.\n\n[Muuda automatiseeringut]({edit}) ja vali see, mis nende asemele tuli, või eemalda need sammudest, mis neid kasutavad.\n\nSpook Sinu semu.",
             "title": "{automation} kasutab asju, mida enam pole"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab korruseid, mida ma su kodust ei leidnud.\n\n{floors}\n\nNeed korrused ei ütle sammule enam, milliseid seadmeid kasutada.\n\n[Muuda automatiseeringut]({edit}) ja vali korrused, mida mõtlesid, või eemalda vanad.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab korruseid, mida ma su kodust ei leidnud.\n\n{floors}\n\nNeed korrused ei ütle sammule enam, milliseid seadmeid kasutada.\n\n[Muuda automatiseeringut]({edit}) ja vali korrused, mida mõtlesid, või eemalda vanad.\n\nSpook Sinu semu.",
             "title": "{automation} kasutab korruseid, mida enam pole"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab silte, mida ma su kodust ei leidnud.\n\n{labels}\n\nNeid silte kasutavad sammud ei leia nende siltide järgi enam midagi üles.\n\n[Muuda automatiseeringut]({edit}) ja vali sildid, mida mõtlesid, või eemalda vanad.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab silte, mida ma su kodust ei leidnud.\n\n{labels}\n\nNeid silte kasutavad sammud ei leia nende siltide järgi enam midagi üles.\n\n[Muuda automatiseeringut]({edit}) ja vali sildid, mida mõtlesid, või eemalda vanad.\n\nSpook Sinu semu.",
             "title": "{automation} kasutab silte, mida enam pole"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) kutsub välja toiminguid, mida ma Home Assistantist ei leidnud.\n\n{services}\n\nSamm, mis mõne neist toimingutest välja kutsub, ei saa seda käivitada.\n\n[Muuda automatiseeringut]({edit}) ja vali asemele uued toimingud või taasta sidumine, mis neid pakkus.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) kutsub välja toiminguid, mida ma Home Assistantist ei leidnud.\n\n{services}\n\nSamm, mis mõne neist toimingutest välja kutsub, ei saa seda käivitada.\n\n[Muuda automatiseeringut]({edit}) ja vali asemele uued toimingud või taasta sidumine, mis neid pakkus.\n\nSpook Sinu semu.",
             "title": "{automation} kutsub välja toiminguid, mida enam pole"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab päästikuid, mida ma ei leidnud.\n\n{triggers}\n\nHome Assistant ei saa seda automatiseeringut laadida, kuni päästiku tüüp puudub.\n\n[Muuda automatiseeringut]({edit}) ja vali mõni muu päästik või taasta sidumine, mis seda pakkus.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab päästikuid, mida ma ei leidnud.\n\n{triggers}\n\nHome Assistant ei saa seda automatiseeringut laadida, kuni päästiku tüüp puudub.\n\n[Muuda automatiseeringut]({edit}) ja vali mõni muu päästik või taasta sidumine, mis seda pakkus.\n\nSpook Sinu semu.",
             "title": "{automation} kasutab päästikuid, mida ma ei leidnud"
         },
         "empty_areas": {
@@ -1849,7 +1849,7 @@
                 "step": {
                     "init": {
                         "title": "Tühi ala: {area}",
-                        "description": "Alal {area} pole seadmeid ega olemeid ja miski ei maini seda.\n\nEemalda see või jäta alles, siis Spook lõpetab sellele osutamise.\n\nSpook 👻 Sinu semu.",
+                        "description": "Alal {area} pole seadmeid ega olemeid ja miski ei maini seda.\n\nEemalda see või jäta alles, siis Spook lõpetab sellele osutamise.\n\nSpook Sinu semu.",
                         "menu_options": {
                             "remove": "Eemalda see tühi ala",
                             "ignore": "Jäta alles, ära enam ütle",
@@ -1870,7 +1870,7 @@
                 "step": {
                     "init": {
                         "title": "Tühi korrus: {floor}",
-                        "description": "Korrusel {floor} pole alasid ja miski ei maini seda.\n\nEemalda see või jäta alles, siis Spook lõpetab sellele osutamise.\n\nSpook 👻 Sinu semu.",
+                        "description": "Korrusel {floor} pole alasid ja miski ei maini seda.\n\nEemalda see või jäta alles, siis Spook lõpetab sellele osutamise.\n\nSpook Sinu semu.",
                         "menu_options": {
                             "remove": "Eemalda see tühi korrus",
                             "ignore": "Jäta alles, ära enam ütle",
@@ -1891,7 +1891,7 @@
                 "step": {
                     "init": {
                         "title": "Su energiapaneel kasutab olemeid, mida ma ei leidnud",
-                        "description": "Su energiapaneel kasutab olemeid, mida ma ei leidnud.\n\n{entities}\n\nPaneel ei saa neilt uusi näite. Kui andur nimetati ümber, vali see [energiaseadetes](/config/energy) uuesti, et selle ajalugu paneelile jääks.\n\nMa saan välja võtta kirjed, mis on märgitud kustutatuks. Arvesti eemaldamine võtab selle allika või seadme paneelilt maha, koos ajalooga. Hinna või kulu eemaldamine tühjendab ainult selle sätte. Statistika jääb salvestatuks. Ülejäänud kirjed vaata ise üle või ütle mulle, et jätaksin need vahele.\n\nSpook 👻 Sinu semu.",
+                        "description": "Su energiapaneel kasutab olemeid, mida ma ei leidnud.\n\n{entities}\n\nPaneel ei saa neilt uusi näite. Kui andur nimetati ümber, vali see [energiaseadetes](/config/energy) uuesti, et selle ajalugu paneelile jääks.\n\nMa saan välja võtta kirjed, mis on märgitud kustutatuks. Arvesti eemaldamine võtab selle allika või seadme paneelilt maha, koos ajalooga. Hinna või kulu eemaldamine tühjendab ainult selle sätte. Statistika jääb salvestatuks. Ülejäänud kirjed vaata ise üle või ütle mulle, et jätaksin need vahele.\n\nSpook Sinu semu.",
                         "menu_options": {
                             "remove": "Võta kustutatud energiaseadetest välja",
                             "manage": "Las ma teen ise",
@@ -1913,7 +1913,7 @@
                 "step": {
                     "init": {
                         "title": "{group} sisaldab puuduvaid liikmeid",
-                        "description": "{group} (`{entity_id}`) sisaldab liikmeid, mida ma ei leidnud.\n\n{entities}\n\nPuuduvad liikmed ei saa oma olekut grupile anda.\n\nKasutajaliideses tehtud grupis saan ümbernimetatud liikme vahetada selle uue olemi ID vastu. Liikme eemaldan ainult siis, kui Home Assistant on selle kustutatuks märkinud. Mõni muu võib lihtsalt veel puududa, näiteks alles käivituva sidumise olem, nii et need vaata ise üle. Või ütle mulle, et jätaksin need vahele.\n\nSpook 👻 Sinu semu.",
+                        "description": "{group} (`{entity_id}`) sisaldab liikmeid, mida ma ei leidnud.\n\n{entities}\n\nPuuduvad liikmed ei saa oma olekut grupile anda.\n\nKasutajaliideses tehtud grupis saan ümbernimetatud liikme vahetada selle uue olemi ID vastu. Liikme eemaldan ainult siis, kui Home Assistant on selle kustutatuks märkinud. Mõni muu võib lihtsalt veel puududa, näiteks alles käivituva sidumise olem, nii et need vaata ise üle. Või ütle mulle, et jätaksin need vahele.\n\nSpook Sinu semu.",
                         "menu_options": {
                             "remove": "Eemalda kustutatud liikmed",
                             "manage": "Las ma parandan ise",
@@ -1932,19 +1932,19 @@
             }
         },
         "homekit_unknown_entity_references": {
-            "description": "{bridge} kasutab filtrit olemite nimedega, mida ma ei leidnud.\n\n{entities}\n\nVana nime all kaasatud olem kaob rakendusest Kodu. Vana nime all peidetud olem võib uuesti välja ilmuda. Tarvikuga seotud andur, näiteks selle aku või uksekell, võtab kadudes selle osa tarvikust kaasa.\n\nAva [HomeKit Bridge](/config/integrations/integration/homekit), vali selle silla juures **Seadista** ja vali olemid uuesti. HomeKit seob andurid tarvikuga ise ja **Seadista** neid seoseid ei näita: anna andurile selle vana olemi ID tagasi või eemalda see sild ja lisa uuesti.\n\nSpook 👻 Sinu semu.",
+            "description": "{bridge} kasutab filtrit olemite nimedega, mida ma ei leidnud.\n\n{entities}\n\nVana nime all kaasatud olem kaob rakendusest Kodu. Vana nime all peidetud olem võib uuesti välja ilmuda. Tarvikuga seotud andur, näiteks selle aku või uksekell, võtab kadudes selle osa tarvikust kaasa.\n\nAva [HomeKit Bridge](/config/integrations/integration/homekit), vali selle silla juures **Seadista** ja vali olemid uuesti. HomeKit seob andurid tarvikuga ise ja **Seadista** neid seoseid ei näita: anna andurile selle vana olemi ID tagasi või eemalda see sild ja lisa uuesti.\n\nSpook Sinu semu.",
             "title": "{bridge} nimetab olemeid, mida enam pole"
         },
         "homekit_unknown_entity_references_yaml": {
-            "description": "{bridge} kasutab filtrit olemite nimedega, mida ma ei leidnud.\n\n{entities}\n\nVana nime all kaasatud olem kaob rakendusest Kodu. Vana nime all peidetud olem võib uuesti välja ilmuda. Tarvikuga seotud andur, näiteks selle aku või uksekell, võtab kadudes selle osa tarvikust kaasa.\n\nMuuda oma YAML-konfiguratsioonis selle silla `filter` jaotises `homekit:`. Asenda vanad nimed või võta need välja. Seotud andur on selle tarviku `entity_config` all, millega see seotud on.\n\nSpook 👻 Sinu semu.",
+            "description": "{bridge} kasutab filtrit olemite nimedega, mida ma ei leidnud.\n\n{entities}\n\nVana nime all kaasatud olem kaob rakendusest Kodu. Vana nime all peidetud olem võib uuesti välja ilmuda. Tarvikuga seotud andur, näiteks selle aku või uksekell, võtab kadudes selle osa tarvikust kaasa.\n\nMuuda oma YAML-konfiguratsioonis selle silla `filter` jaotises `homekit:`. Asenda vanad nimed või võta need välja. Seotud andur on selle tarviku `entity_config` all, millega see seotud on.\n\nSpook Sinu semu.",
             "title": "{bridge} nimetab olemeid, mida enam pole"
         },
         "lovelace_missing_resources": {
-            "description": "Need vaadete ressursid osutavad failidele, mida ma ei leidnud.\n\n{resources}\n\nKaart, mis mõnda neist vajab, ei laadi. Tavaliselt eemaldati kohandatud kaart ja selle ressurss jäi maha.\n\nAva [ressursside leht](/config/lovelace/resources) ning paranda või eemalda need ressursid. See on vaadete lehel kolme punkti taga, üleval paremal.\n\nSpook 👻 Sinu semu.",
+            "description": "Need vaadete ressursid osutavad failidele, mida ma ei leidnud.\n\n{resources}\n\nKaart, mis mõnda neist vajab, ei laadi. Tavaliselt eemaldati kohandatud kaart ja selle ressurss jäi maha.\n\nAva [ressursside leht](/config/lovelace/resources) ning paranda või eemalda need ressursid. See on vaadete lehel kolme punkti taga, üleval paremal.\n\nSpook Sinu semu.",
             "title": "Vaadete ressursid osutavad failidele, mida enam pole"
         },
         "lovelace_missing_resources_yaml": {
-            "description": "Need vaadete ressursid osutavad failidele, mida ma ei leidnud.\n\n{resources}\n\nKaart, mis mõnda neist vajab, ei laadi. Tavaliselt eemaldati kohandatud kaart ja selle ressurss jäi maha.\n\nNeed ressursid on kirjas sinu YAML-konfiguratsioonis. Paranda või eemalda need oma vaadete konfiguratsiooni jaotises `resources:`.\n\nSpook 👻 Sinu semu.",
+            "description": "Need vaadete ressursid osutavad failidele, mida ma ei leidnud.\n\n{resources}\n\nKaart, mis mõnda neist vajab, ei laadi. Tavaliselt eemaldati kohandatud kaart ja selle ressurss jäi maha.\n\nNeed ressursid on kirjas sinu YAML-konfiguratsioonis. Paranda või eemalda need oma vaadete konfiguratsiooni jaotises `resources:`.\n\nSpook Sinu semu.",
             "title": "Vaadete ressursid osutavad failidele, mida enam pole"
         },
         "lovelace_duplicate_resources": {
@@ -1953,7 +1953,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} on vaadete ressursina kirjas mitu korda",
-                        "description": "See vaadete ressurss on kirjas rohkem kui üks kord. Mitu korda: {count}\n\n{resources}\n\nBrauser laadib iga koopia. Kaart registreerib end esimesega ja järgmine nurjub, mis paistab nagu katkine kaart. Tavaliselt lisati uue versiooni ressurss vana kõrvale.\n\nMa saan lisakoopiad ära koristada ja jätta alles viimati lisatu.\n\nSpook 👻 Sinu semu.",
+                        "description": "See vaadete ressurss on kirjas rohkem kui üks kord. Mitu korda: {count}\n\n{resources}\n\nBrauser laadib iga koopia. Kaart registreerib end esimesega ja järgmine nurjub, mis paistab nagu katkine kaart. Tavaliselt lisati uue versiooni ressurss vana kõrvale.\n\nMa saan lisakoopiad ära koristada ja jätta alles viimati lisatu.\n\nSpook Sinu semu.",
                         "menu_options": {
                             "remove": "Eemalda lisakoopiad, jäta viimane alles",
                             "ignore": "Jäta need, ära enam ütle",
@@ -1969,15 +1969,15 @@
             }
         },
         "lovelace_unknown_area_references": {
-            "description": "{dashboard} kasutab alasid, mida ma su kodust ei leidnud.\n\n{areas}\n\nNeid alasid kasutavad kaardid ei leia neis olevaid seadmeid.\n\n[Muuda vaadet]({edit}) ja vali alad, mida mõtlesid, või eemalda vanad.\n\nSpook 👻 Sinu semu.",
+            "description": "{dashboard} kasutab alasid, mida ma su kodust ei leidnud.\n\n{areas}\n\nNeid alasid kasutavad kaardid ei leia neis olevaid seadmeid.\n\n[Muuda vaadet]({edit}) ja vali alad, mida mõtlesid, või eemalda vanad.\n\nSpook Sinu semu.",
             "title": "{dashboard} kasutab alasid, mida enam pole"
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) kasutab ikka veel olemite nimesid, mida ma su kodust ei leidnud.\n\n{entities}\n\nKaardid ei saa nende nimedega näidata praegust väärtust ega midagi juhtida.\n\n[Muuda vaadet]({edit}) ja vali praegused olemid või eemalda vanad kaartidelt, mis neid kasutavad.\n\nSpook 👻 Sinu semu.",
+            "description": "[{dashboard}]({edit}) kasutab ikka veel olemite nimesid, mida ma su kodust ei leidnud.\n\n{entities}\n\nKaardid ei saa nende nimedega näidata praegust väärtust ega midagi juhtida.\n\n[Muuda vaadet]({edit}) ja vali praegused olemid või eemalda vanad kaartidelt, mis neid kasutavad.\n\nSpook Sinu semu.",
             "title": "{dashboard} kasutab asju, mida enam pole"
         },
         "lovelace_unknown_service_references": {
-            "description": "[{dashboard}]({edit}) kutsub välja toiminguid, mida ma Home Assistantist ei leidnud.\n\n{services}\n\nNupp, mis mõne neist toimingutest välja kutsub, ei tee valimisel midagi.\n\n[Muuda vaadet]({edit}) ja vali asemele uued toimingud või taasta sidumine, mis neid pakkus.\n\nSpook 👻 Sinu semu.",
+            "description": "[{dashboard}]({edit}) kutsub välja toiminguid, mida ma Home Assistantist ei leidnud.\n\n{services}\n\nNupp, mis mõne neist toimingutest välja kutsub, ei tee valimisel midagi.\n\n[Muuda vaadet]({edit}) ja vali asemele uued toimingud või taasta sidumine, mis neid pakkus.\n\nSpook Sinu semu.",
             "title": "{dashboard} kutsub välja toiminguid, mida enam pole"
         },
         "min_max_unknown_sources": {
@@ -1986,7 +1986,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} kasutab andureid, mida ma ei leidnud",
-                        "description": "{helper} (`{entity_id}`) ühendab näite anduritelt, mida ma ei leidnud.\n\n{sources}\n\nNeed andurid ei anna tulemusse ühtegi näitu.\n\nVali abilise sätetes asemele uued andurid, lase mul eemaldada need, mis on kustutatuks märgitud, või ütle mulle, et jätaksin need vahele.\n\nSpook 👻 Sinu semu.",
+                        "description": "{helper} (`{entity_id}`) ühendab näite anduritelt, mida ma ei leidnud.\n\n{sources}\n\nNeed andurid ei anna tulemusse ühtegi näitu.\n\nVali abilise sätetes asemele uued andurid, lase mul eemaldada need, mis on kustutatuks märgitud, või ütle mulle, et jätaksin need vahele.\n\nSpook Sinu semu.",
                         "menu_options": {
                             "remove": "Eemalda kustutatud liikmed",
                             "manage": "Las ma parandan ise",
@@ -2003,7 +2003,7 @@
             }
         },
         "notify_unknown_group_members": {
-            "description": "Teavitusgrupp `{group}` saadab sõnumeid toimingute kaudu, mida ma ei leidnud.\n\n{members}\n\nTeised liikmed saavad oma teavitused ikka kätte. Need saajad ei saa midagi.\n\nKasuta grupi loendis `services:` praeguseid teavitustoiminguid või võta vanad välja.\n\nSpook 👻 Sinu semu.",
+            "description": "Teavitusgrupp `{group}` saadab sõnumeid toimingute kaudu, mida ma ei leidnud.\n\n{members}\n\nTeised liikmed saavad oma teavitused ikka kätte. Need saajad ei saa midagi.\n\nKasuta grupi loendis `services:` praeguseid teavitustoiminguid või võta vanad välja.\n\nSpook Sinu semu.",
             "title": "{group} saadab teavitusi toimingute kaudu, mida enam pole"
         },
         "orphaned_statistics": {
@@ -2012,7 +2012,7 @@
                 "step": {
                     "init": {
                         "title": "Pikaajaline statistika ilma olemita",
-                        "description": "Home Assistant hoiab nende kohta pikaajalist statistikat, aga ühtegi olemit nende juurde enam ei käi.\n\n{statistics}\n\nTavaliselt eemaldati andur ja selle ajalugu jäi alles. Need võtavad su andmebaasis ruumi ning ilmuvad valikutena graafikutes ja energiapaneelil.\n\nMa saan need tühjendada. See viskab ajaloo lõplikult minema, nii et vaatan enne uuesti üle ja jätan rahule kõik, mis on vahepeal tagasi tulnud.\n\nSpook 👻 Sinu semu.",
+                        "description": "Home Assistant hoiab nende kohta pikaajalist statistikat, aga ühtegi olemit nende juurde enam ei käi.\n\n{statistics}\n\nTavaliselt eemaldati andur ja selle ajalugu jäi alles. Need võtavad su andmebaasis ruumi ning ilmuvad valikutena graafikutes ja energiapaneelil.\n\nMa saan need tühjendada. See viskab ajaloo lõplikult minema, nii et vaatan enne uuesti üle ja jätan rahule kõik, mis on vahepeal tagasi tulnud.\n\nSpook Sinu semu.",
                         "menu_options": {
                             "remove": "Tühjenda see statistika",
                             "manage": "Las ma teen ise",
@@ -2035,7 +2035,7 @@
                 "step": {
                     "init": {
                         "title": "{person} kasutab jälgijaid, mida ma ei leidnud",
-                        "description": "{person} kasutab seadme jälgijaid, mida ma ei leidnud.\n\n{device_trackers}\n\nNeed jälgijad ei saa selle isiku asukohta uuendada.\n\nUuenda jälgijaid ise, lase mul eemaldada need, mis on kustutatuks märgitud, või ütle mulle, et jätaksin need vahele.\n\nSpook 👻 Sinu semu.",
+                        "description": "{person} kasutab seadme jälgijaid, mida ma ei leidnud.\n\n{device_trackers}\n\nNeed jälgijad ei saa selle isiku asukohta uuendada.\n\nUuenda jälgijaid ise, lase mul eemaldada need, mis on kustutatuks märgitud, või ütle mulle, et jätaksin need vahele.\n\nSpook Sinu semu.",
                         "menu_options": {
                             "remove": "Eemalda kustutatud seadme jälgijad",
                             "ignore": "Jäta alles, ära enam ütle",
@@ -2052,68 +2052,68 @@
             }
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name} on seatud vahele jätma tsoone, mida ma ei leidnud.\n\n{zones}\n\nNeil nimedel pole mingit mõju. Kui tsoon nimetati ümber, ei jäeta selles olevaid inimesi enam vahele.\n\nMuuda läheduse sätteid ja vali tsoonid, mida tahad vahele jätta, või võta vanad nimed välja.\n\nSpook 👻 Sinu semu.",
+            "description": "{name} on seatud vahele jätma tsoone, mida ma ei leidnud.\n\n{zones}\n\nNeil nimedel pole mingit mõju. Kui tsoon nimetati ümber, ei jäeta selles olevaid inimesi enam vahele.\n\nMuuda läheduse sätteid ja vali tsoonid, mida tahad vahele jätta, või võta vanad nimed välja.\n\nSpook Sinu semu.",
             "title": "{name} jätab vahele tsoone, mida enam pole"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name} jälgib inimesi või seadme jälgijaid, mida ma ei leidnud.\n\n{entities}\n\nLähedus ei saa nende kaugusi uuendada.\n\nMuuda läheduse sätteid ja vali praegused inimesed või jälgijad või võta vanad välja.\n\nSpook 👻 Sinu semu.",
+            "description": "{name} jälgib inimesi või seadme jälgijaid, mida ma ei leidnud.\n\n{entities}\n\nLähedus ei saa nende kaugusi uuendada.\n\nMuuda läheduse sätteid ja vali praegused inimesed või jälgijad või võta vanad välja.\n\nSpook Sinu semu.",
             "title": "{name} jälgib inimesi või seadmeid, mida enam pole"
         },
         "proximity_unknown_zone": {
-            "description": "{name} mõõdab kaugust tsoonist, mida ma ei leidnud: `{zone}`.\n\nIlma selle tsoonita ei saa lähedus öelda, kui kaugel keegi on.\n\nTsoon pannakse paika läheduse seadistamisel. Eemalda see läheduse seadistus ja kui sul seda veel vaja on, seadista see praeguse tsooniga uuesti.\n\nSpook 👻 Sinu semu.",
+            "description": "{name} mõõdab kaugust tsoonist, mida ma ei leidnud: `{zone}`.\n\nIlma selle tsoonita ei saa lähedus öelda, kui kaugel keegi on.\n\nTsoon pannakse paika läheduse seadistamisel. Eemalda see läheduse seadistus ja kui sul seda veel vaja on, seadista see praeguse tsooniga uuesti.\n\nSpook Sinu semu.",
             "title": "Tsooni {zone} enam pole"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) kasutab ikka veel olemite nimesid, mida ma su kodust ei leidnud.\n\n{entities}\n\nStseeni aktiveerimine ei saa neid olemeid muuta.\n\n[Muuda stseeni]({edit}) ja vali olemid, mis need asendasid, või võta need stseenist välja.\n\nSpook 👻 Sinu semu.",
+            "description": "[{scene}]({edit}) kasutab ikka veel olemite nimesid, mida ma su kodust ei leidnud.\n\n{entities}\n\nStseeni aktiveerimine ei saa neid olemeid muuta.\n\n[Muuda stseeni]({edit}) ja vali olemid, mis need asendasid, või võta need stseenist välja.\n\nSpook Sinu semu.",
             "title": "{scene} kasutab asju, mida enam pole"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) kasutab alasid, mida ma su kodust ei leidnud.\n\n{areas}\n\nNeed alad ei ütle sammule enam, milliseid seadmeid kasutada.\n\n[Muuda skripti]({edit}) ja vali alad, mida mõtlesid, või eemalda vanad.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) kasutab alasid, mida ma su kodust ei leidnud.\n\n{areas}\n\nNeed alad ei ütle sammule enam, milliseid seadmeid kasutada.\n\n[Muuda skripti]({edit}) ja vali alad, mida mõtlesid, või eemalda vanad.\n\nSpook Sinu semu.",
             "title": "{script} kasutab alasid, mida enam pole"
         },
         "script_unknown_condition_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) kasutab tingimusi, mida ma ei leidnud.\n\n{conditions}\n\nHome Assistant ei saa seda skripti laadida, kuni tingimuse tüüp puudub.\n\n[Muuda skripti]({edit}) ja vali mõni muu tingimus või taasta sidumine, mis seda pakkus.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) kasutab tingimusi, mida ma ei leidnud.\n\n{conditions}\n\nHome Assistant ei saa seda skripti laadida, kuni tingimuse tüüp puudub.\n\n[Muuda skripti]({edit}) ja vali mõni muu tingimus või taasta sidumine, mis seda pakkus.\n\nSpook Sinu semu.",
             "title": "{script} kasutab tingimusi, mida ma ei leidnud"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) kasutab seadmeid, mida ma su kodust ei leidnud.\n\n{devices}\n\nNeid seadmeid kasutavad sammud ei jõua enam nendeni.\n\n[Muuda skripti]({edit}) ja vali asemele uued seadmed või eemalda sammud, mida enam vaja pole.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) kasutab seadmeid, mida ma su kodust ei leidnud.\n\n{devices}\n\nNeid seadmeid kasutavad sammud ei jõua enam nendeni.\n\n[Muuda skripti]({edit}) ja vali asemele uued seadmed või eemalda sammud, mida enam vaja pole.\n\nSpook Sinu semu.",
             "title": "{script} kasutab seadmeid, mida enam pole"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) kasutab ikka veel olemite nimesid, mida ma su kodust ei leidnud.\n\n{entities}\n\nNeid nimesid kasutavad sammud ei jõua enam oma sihtideni.\n\n[Muuda skripti]({edit}) ja vali see, mis nende asemele tuli, või eemalda need sammudest, mis neid kasutavad.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) kasutab ikka veel olemite nimesid, mida ma su kodust ei leidnud.\n\n{entities}\n\nNeid nimesid kasutavad sammud ei jõua enam oma sihtideni.\n\n[Muuda skripti]({edit}) ja vali see, mis nende asemele tuli, või eemalda need sammudest, mis neid kasutavad.\n\nSpook Sinu semu.",
             "title": "{script} kasutab asju, mida enam pole"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) kasutab korruseid, mida ma su kodust ei leidnud.\n\n{floors}\n\nNeed korrused ei ütle sammule enam, milliseid seadmeid kasutada.\n\n[Muuda skripti]({edit}) ja vali korrused, mida mõtlesid, või eemalda vanad.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) kasutab korruseid, mida ma su kodust ei leidnud.\n\n{floors}\n\nNeed korrused ei ütle sammule enam, milliseid seadmeid kasutada.\n\n[Muuda skripti]({edit}) ja vali korrused, mida mõtlesid, või eemalda vanad.\n\nSpook Sinu semu.",
             "title": "{script} kasutab korruseid, mida enam pole"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) kasutab silte, mida ma su kodust ei leidnud.\n\n{labels}\n\nNeid silte kasutavad sammud ei leia nende siltide järgi enam midagi üles.\n\n[Muuda skripti]({edit}) ja vali sildid, mida mõtlesid, või eemalda vanad.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) kasutab silte, mida ma su kodust ei leidnud.\n\n{labels}\n\nNeid silte kasutavad sammud ei leia nende siltide järgi enam midagi üles.\n\n[Muuda skripti]({edit}) ja vali sildid, mida mõtlesid, või eemalda vanad.\n\nSpook Sinu semu.",
             "title": "{script} kasutab silte, mida enam pole"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) kutsub välja toiminguid, mida ma Home Assistantist ei leidnud.\n\n{services}\n\nSamm, mis mõne neist toimingutest välja kutsub, ei saa seda käivitada.\n\n[Muuda skripti]({edit}) ja vali asemele uued toimingud või taasta sidumine, mis neid pakkus.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) kutsub välja toiminguid, mida ma Home Assistantist ei leidnud.\n\n{services}\n\nSamm, mis mõne neist toimingutest välja kutsub, ei saa seda käivitada.\n\n[Muuda skripti]({edit}) ja vali asemele uued toimingud või taasta sidumine, mis neid pakkus.\n\nSpook Sinu semu.",
             "title": "{script} kutsub välja toiminguid, mida enam pole"
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) kasutab päästikuid, mida ma ei leidnud.\n\n{triggers}\n\nHome Assistant ei saa seda skripti laadida, kuni päästiku tüüp puudub.\n\n[Muuda skripti]({edit}) ja vali mõni muu päästik või taasta sidumine, mis seda pakkus.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) kasutab päästikuid, mida ma ei leidnud.\n\n{triggers}\n\nHome Assistant ei saa seda skripti laadida, kuni päästiku tüüp puudub.\n\n[Muuda skripti]({edit}) ja vali mõni muu päästik või taasta sidumine, mis seda pakkus.\n\nSpook Sinu semu.",
             "title": "{script} kasutab päästikuid, mida ma ei leidnud"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) kasutab ikka veel olemite nimesid, mida ma su kodust ei leidnud.\n\n{entities}\n\nMall ei saa neist olemitest praegust väärtust lugeda.\n\nMuuda mallipõhist abilist ja kasuta praeguseid olemi ID-sid või eemalda vanad.\n\nSpook 👻 Sinu semu.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) kasutab ikka veel olemite nimesid, mida ma su kodust ei leidnud.\n\n{entities}\n\nMall ei saa neist olemitest praegust väärtust lugeda.\n\nMuuda mallipõhist abilist ja kasuta praeguseid olemi ID-sid või eemalda vanad.\n\nSpook Sinu semu.",
             "title": "{helper} kasutab asju, mida enam pole"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) kutsub välja toiminguid, mida ma Home Assistantist ei leidnud.\n\n{services}\n\nMall ei saa neid toiminguid käivitada.\n\nMuuda mallipõhist abilist ja vali asemele uued toimingud või taasta sidumine, mis neid pakkus.\n\nSpook 👻 Sinu semu.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) kutsub välja toiminguid, mida ma Home Assistantist ei leidnud.\n\n{services}\n\nMall ei saa neid toiminguid käivitada.\n\nMuuda mallipõhist abilist ja vali asemele uued toimingud või taasta sidumine, mis neid pakkus.\n\nSpook Sinu semu.",
             "title": "{helper} kutsub välja toiminguid, mida enam pole"
         },
         "unknown_customized_entities": {
-            "description": "Sinu `customize:` sätted nimetavad olemeid, mida ma ei leidnud.\n\n{entities}\n\nSiin valitud nimed, ikoonid ja muud sätted ei kehti enam millelegi.\n\nMuuda oma konfiguratsioonis jaotist `customize:`. Vii sätted üle praegustele olemi ID-dele või eemalda kirjed, mida sa enam ei vaja.\n\nSpook 👻 Sinu semu.",
+            "description": "Sinu `customize:` sätted nimetavad olemeid, mida ma ei leidnud.\n\n{entities}\n\nSiin valitud nimed, ikoonid ja muud sätted ei kehti enam millelegi.\n\nMuuda oma konfiguratsioonis jaotist `customize:`. Vii sätted üle praegustele olemi ID-dele või eemalda kirjed, mida sa enam ei vaja.\n\nSpook Sinu semu.",
             "title": "Sinu kohandused nimetavad kadunud olemeid"
         },
         "unknown_engines": {
             "title": "{pipeline} kasutab kadunud häälmootoreid",
-            "description": "{pipeline} toetub häälmootoritele, mida ma ei leidnud.\n\n{engines}\n\nHäälpäring peatub, kui see jõuab sammuni, mis vajab mõnda neist mootoritest.\n\nAva see assistent jaotises [Häälassistendid](/config/voice-assistants/assistants) ja vali igale puuduvale mootorile asendus.\n\nSpook 👻 Sinu semu."
+            "description": "{pipeline} toetub häälmootoritele, mida ma ei leidnud.\n\n{engines}\n\nHäälpäring peatub, kui see jõuab sammuni, mis vajab mõnda neist mootoritest.\n\nAva see assistent jaotises [Häälassistendid](/config/voice-assistants/assistants) ja vali igale puuduvale mootorile asendus.\n\nSpook Sinu semu."
         },
         "unknown_helper_source_references": {
             "title": "{helper} kasutab allikaid, mida ma ei leidnud",
@@ -2121,7 +2121,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} kasutab allikaid, mida ma ei leidnud",
-                        "description": "{helper} (`{domain}`, `{entity_id}`) kasutab allikaid, mida ma ei leidnud.\n\n{sources}\n\nAbiline ei saa neist allikatest uuendusi. {usage}\n\nKontrolli allikate sätteid ise või ütle mulle, et jätaksin selle abilise vahele. Kui kõik puuduvad allikad on märgitud kustutatuks, saan eemaldada terve abilise.\n\nSpook 👻 Sinu semu.",
+                        "description": "{helper} (`{domain}`, `{entity_id}`) kasutab allikaid, mida ma ei leidnud.\n\n{sources}\n\nAbiline ei saa neist allikatest uuendusi. {usage}\n\nKontrolli allikate sätteid ise või ütle mulle, et jätaksin selle abilise vahele. Kui kõik puuduvad allikad on märgitud kustutatuks, saan eemaldada terve abilise.\n\nSpook Sinu semu.",
                         "menu_options": {
                             "remove": "Eemalda see abiline",
                             "manage": "Las ma parandan ise",
@@ -2142,7 +2142,7 @@
                 "step": {
                     "init": {
                         "title": "Kasutamata kavand: {blueprint}",
-                        "description": "Kavandit {blueprint} ei kasuta ükski {domain}.\n\nEemalda see või jäta alles, siis Spook lõpetab sellele osutamise.\n\nSpook 👻 Sinu semu.",
+                        "description": "Kavandit {blueprint} ei kasuta ükski {domain}.\n\nEemalda see või jäta alles, siis Spook lõpetab sellele osutamise.\n\nSpook Sinu semu.",
                         "menu_options": {
                             "remove": "Eemalda see kasutamata kavand",
                             "ignore": "Jäta alles, ära enam ütle",
@@ -2162,7 +2162,7 @@
                 "step": {
                     "init": {
                         "title": "Kasutamata silt: {label}",
-                        "description": "Silti {label} pole lisatud ühelegi olemile, seadmele ega alale ning miski ei maini seda.\n\nEemalda see või jäta alles, siis Spook lõpetab sellele osutamise.\n\nSpook 👻 Sinu semu.",
+                        "description": "Silti {label} pole lisatud ühelegi olemile, seadmele ega alale ning miski ei maini seda.\n\nEemalda see või jäta alles, siis Spook lõpetab sellele osutamise.\n\nSpook Sinu semu.",
                         "menu_options": {
                             "remove": "Eemalda see kasutamata silt",
                             "ignore": "Jäta alles, ära enam ütle",
@@ -2194,7 +2194,7 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Vajalik on taaskäivitus",
-                        "description": "Et Spook 👻 saaks seadistamise lõpetada, tuleb Home Assistant taaskäivitada.\n\nVali esita, et Home Assistant kohe taaskäivitada.\n\nSpook 👻 Sinu semu."
+                        "description": "Et Spook saaks seadistamise lõpetada, tuleb Home Assistant taaskäivitada.\n\nVali esita, et Home Assistant kohe taaskäivitada.\n\nSpook Sinu semu."
                     }
                 }
             }
@@ -2205,7 +2205,7 @@
                 "step": {
                     "init": {
                         "title": "Ala {area} temperatuuriandur on kadunud",
-                        "description": "Ala {area} kasutab temperatuuriandurit, mida ma ei leidnud.\n\n{entities}\n\nAssist ja alakaardid ei saa sellelt temperatuurinäitu.\n\nVali ala sätetes asendusandur või ütle mulle, et jätaksin selle vahele. Saan sätte tühjendada, kui selle andur on märgitud kustutatuks.\n\nSpook 👻 Sinu semu.",
+                        "description": "Ala {area} kasutab temperatuuriandurit, mida ma ei leidnud.\n\n{entities}\n\nAssist ja alakaardid ei saa sellelt temperatuurinäitu.\n\nVali ala sätetes asendusandur või ütle mulle, et jätaksin selle vahele. Saan sätte tühjendada, kui selle andur on märgitud kustutatuks.\n\nSpook Sinu semu.",
                         "menu_options": {
                             "remove": "Tühjenda säte",
                             "manage": "Las ma parandan ise",
@@ -2226,7 +2226,7 @@
                 "step": {
                     "init": {
                         "title": "Ala {area} niiskusandur on kadunud",
-                        "description": "{area} kasutab niiskusandurit, mida ma ei leidnud.\n\n{entities}\n\nHäälabiline ja alakaardid ei saa sellelt niiskusnäitu.\n\nVali ala sätetes asemele uus andur või ütle mulle, et jätaksin selle vahele. Ma saan sätte tühjendada, kui selle andur on kustutatuks märgitud.\n\nSpook 👻 Sinu semu.",
+                        "description": "{area} kasutab niiskusandurit, mida ma ei leidnud.\n\n{entities}\n\nHäälabiline ja alakaardid ei saa sellelt niiskusnäitu.\n\nVali ala sätetes asemele uus andur või ütle mulle, et jätaksin selle vahele. Ma saan sätte tühjendada, kui selle andur on kustutatuks märgitud.\n\nSpook Sinu semu.",
                         "menu_options": {
                             "remove": "Tühjenda säte",
                             "manage": "Las ma parandan ise",
@@ -2247,7 +2247,7 @@
                 "step": {
                     "init": {
                         "title": "Alal {area} on puuduvad temperatuuri- ja niiskusandurid",
-                        "description": "{area} kasutab temperatuuri- ja niiskusandureid, mida ma ei leidnud.\n\n{entities}\n\nHäälabiline ja alakaardid ei saa neilt neid näite.\n\nVali ala sätetes asemele uued andurid või ütle mulle, et jätaksin selle vahele. Ma saan sätte tühjendada, kui selle andur on kustutatuks märgitud.\n\nSpook 👻 Sinu semu.",
+                        "description": "{area} kasutab temperatuuri- ja niiskusandureid, mida ma ei leidnud.\n\n{entities}\n\nHäälabiline ja alakaardid ei saa neilt neid näite.\n\nVali ala sätetes asemele uued andurid või ütle mulle, et jätaksin selle vahele. Ma saan sätte tühjendada, kui selle andur on kustutatuks märgitud.\n\nSpook Sinu semu.",
                         "menu_options": {
                             "remove": "Tühjenda kustutatud andurite sätted",
                             "manage": "Las ma parandan ise",
@@ -2263,131 +2263,131 @@
             }
         },
         "automation_unknown_attribute_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) loeb atribuute, mida ma ei leidnud.\n\n{attributes}\n\nMõne sellise atribuudi kontroll võib muutuse maha magada. Mall, mis seda loeb, ei saa väärtust.\n\n[Muuda automatiseeringut]({edit}) ja kasuta atribuuti, mida olem pakub.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) loeb atribuute, mida ma ei leidnud.\n\n{attributes}\n\nMõne sellise atribuudi kontroll võib muutuse maha magada. Mall, mis seda loeb, ei saa väärtust.\n\n[Muuda automatiseeringut]({edit}) ja kasuta atribuuti, mida olem pakub.\n\nSpook Sinu semu.",
             "title": "{automation} loeb atribuute, mida ma ei leidnud"
         },
         "automation_unknown_state_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) kontrollib olekuid, mida ma pole näinud.\n\n{states}\n\nPäästik, mis mõnda neist olekutest ootab, ei pruugi kunagi käivituda. Tingimus, mis seda otsib, ei pruugi kunagi kehtida.\n\n[Muuda automatiseeringut]({edit}) ja võrdle kirjapilti olemi tegeliku olekuga. `On` ja `on` on erinevad.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) kontrollib olekuid, mida ma pole näinud.\n\n{states}\n\nPäästik, mis mõnda neist olekutest ootab, ei pruugi kunagi käivituda. Tingimus, mis seda otsib, ei pruugi kunagi kehtida.\n\n[Muuda automatiseeringut]({edit}) ja võrdle kirjapilti olemi tegeliku olekuga. `On` ja `on` on erinevad.\n\nSpook Sinu semu.",
             "title": "{automation} kontrollib olekuid, mida ma pole näinud"
         },
         "automation_unknown_trigger_id_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) kontrollib ID-sid, mida ma ühelgi selle päästikul ei leidnud.\n\n{trigger_ids}\n\nÜhelgi selle päästikul pole neid ID-sid, nii et tingimus, mis mõnda neist ootab, ei saa kokku langeda.\n\n[Muuda automatiseeringut]({edit}) ja kasuta olemasoleva päästiku ID-d või anna õigele päästikule sama ID.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) kontrollib ID-sid, mida ma ühelgi selle päästikul ei leidnud.\n\n{trigger_ids}\n\nÜhelgi selle päästikul pole neid ID-sid, nii et tingimus, mis mõnda neist ootab, ei saa kokku langeda.\n\n[Muuda automatiseeringut]({edit}) ja kasuta olemasoleva päästiku ID-d või anna õigele päästikule sama ID.\n\nSpook Sinu semu.",
             "title": "{automation} kontrollib päästiku ID-sid, mida see kunagi ei saada"
         },
         "lovelace_unknown_attribute_references": {
-            "description": "[{dashboard}]({edit}) loeb atribuute, mida ma ei leidnud.\n\n{attributes}\n\nKaardid ei saa neist atribuutidest väärtust. Nähtavuse kontrollid, mis neid väärtusi vajavad, ei saa nendega kokku langeda.\n\n[Muuda vaadet]({edit}) ja kasuta atribuuti, mida olem pakub.\n\nSpook 👻 Sinu semu.",
+            "description": "[{dashboard}]({edit}) loeb atribuute, mida ma ei leidnud.\n\n{attributes}\n\nKaardid ei saa neist atribuutidest väärtust. Nähtavuse kontrollid, mis neid väärtusi vajavad, ei saa nendega kokku langeda.\n\n[Muuda vaadet]({edit}) ja kasuta atribuuti, mida olem pakub.\n\nSpook Sinu semu.",
             "title": "{dashboard} loeb atribuute, mida ma ei leidnud"
         },
         "lovelace_unknown_state_references": {
-            "description": "[{dashboard}]({edit}) kontrollib olekuid, mida ma pole näinud.\n\n{states}\n\nNähtavustingimus, mis mõnda neist olekutest otsib, ei pruugi kunagi kehtida. Selle oleku jaoks valitud pilt ei pruugi kunagi ilmuda.\n\n[Muuda vaadet]({edit}) ja võrdle kirjapilti olemi tegeliku olekuga. `On` ja `on` on erinevad.\n\nSpook 👻 Sinu semu.",
+            "description": "[{dashboard}]({edit}) kontrollib olekuid, mida ma pole näinud.\n\n{states}\n\nNähtavustingimus, mis mõnda neist olekutest otsib, ei pruugi kunagi kehtida. Selle oleku jaoks valitud pilt ei pruugi kunagi ilmuda.\n\n[Muuda vaadet]({edit}) ja võrdle kirjapilti olemi tegeliku olekuga. `On` ja `on` on erinevad.\n\nSpook Sinu semu.",
             "title": "{dashboard} kontrollib olekuid, mida ma pole näinud"
         },
         "lovelace_unknown_view_references": {
-            "description": "[{dashboard}]({edit}) viitab alamvaadetele, mida ma ei leidnud.\n\n{paths}\n\nNeed lingid avavad selle asemel sihtvaate esimese alamvaate.\n\n[Muuda vaadet]({edit}) ja suuna iga link alamvaatele, mille see sinu soovil avama peaks.\n\nSpook 👻 Sinu semu.",
+            "description": "[{dashboard}]({edit}) viitab alamvaadetele, mida ma ei leidnud.\n\n{paths}\n\nNeed lingid avavad selle asemel sihtvaate esimese alamvaate.\n\n[Muuda vaadet]({edit}) ja suuna iga link alamvaatele, mille see sinu soovil avama peaks.\n\nSpook Sinu semu.",
             "title": "{dashboard} viitab alamvaadetele, mida enam pole"
         },
         "script_unknown_attribute_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) loeb atribuute, mida ma ei leidnud.\n\n{attributes}\n\nMõne sellise atribuudi kontroll võib muutuse maha magada. Mall, mis seda loeb, ei saa väärtust.\n\n[Muuda skripti]({edit}) ja kasuta atribuuti, mida olem pakub.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) loeb atribuute, mida ma ei leidnud.\n\n{attributes}\n\nMõne sellise atribuudi kontroll võib muutuse maha magada. Mall, mis seda loeb, ei saa väärtust.\n\n[Muuda skripti]({edit}) ja kasuta atribuuti, mida olem pakub.\n\nSpook Sinu semu.",
             "title": "{script} loeb atribuute, mida ma ei leidnud"
         },
         "script_unknown_state_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) kontrollib olekuid, mida ma pole näinud.\n\n{states}\n\nPäästik, mis mõnda neist olekutest ootab, ei pruugi kunagi käivituda. Tingimus, mis seda otsib, ei pruugi kunagi kehtida.\n\n[Muuda skripti]({edit}) ja võrdle kirjapilti olemi tegeliku olekuga. `On` ja `on` on erinevad.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) kontrollib olekuid, mida ma pole näinud.\n\n{states}\n\nPäästik, mis mõnda neist olekutest ootab, ei pruugi kunagi käivituda. Tingimus, mis seda otsib, ei pruugi kunagi kehtida.\n\n[Muuda skripti]({edit}) ja võrdle kirjapilti olemi tegeliku olekuga. `On` ja `on` on erinevad.\n\nSpook Sinu semu.",
             "title": "{script} kontrollib olekuid, mida ma pole näinud"
         },
         "template_unknown_attribute_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) loeb atribuute, mida ma ei leidnud.\n\n{attributes}\n\nMall ei saa väärtust, kui see mõnda neist atribuutidest loeb.\n\n[Muuda mallipõhist abilist]({edit}) ja kasuta atribuute, mida olemid pakuvad.\n\nSpook 👻 Sinu semu.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) loeb atribuute, mida ma ei leidnud.\n\n{attributes}\n\nMall ei saa väärtust, kui see mõnda neist atribuutidest loeb.\n\n[Muuda mallipõhist abilist]({edit}) ja kasuta atribuute, mida olemid pakuvad.\n\nSpook Sinu semu.",
             "title": "{helper} loeb atribuute, mida ma ei leidnud"
         },
         "automation_never_true_templates": {
             "title": "{automation} sisaldab malle, mis ei saa kunagi kehtida",
-            "description": "[{automation}]({edit}) (`{entity_id}`) sisaldab malle, mis ei saa kunagi kehtida, ükskõik mis su kodus juhtub.\n\n{templates}\n\nNii nagu need on kirjutatud, ei anna need kunagi tulemuseks `true`. Sellise malliga tingimus ei kehti kunagi, päästik ei käivitu kunagi ja ootamine lõpeb ainult ajalõpuga. Väljal `not_to` või `not_from` ei jäta need midagi vahele.\n\nTavaliselt on põhjuseks jutumärgid malli ümber, puuduvad loogelised sulud või `on` kohas, kus tingimus vajab väärtust `true`. Lisateave loetleb kõik põhjused.\n\n[Muuda automatiseeringut]({edit}) ja tee nii, et iga mall annaks `true`, kui see peaks kehtima. Olekupäästik ega olekutingimus ei renderda kunagi malli oma väljadel `to`, `from`, `not_to`, `not_from` ega `state`: kasuta seal hoopis mallipäästikut või mallitingimust.\n\nSpook 👻 Sinu semu."
+            "description": "[{automation}]({edit}) (`{entity_id}`) sisaldab malle, mis ei saa kunagi kehtida, ükskõik mis su kodus juhtub.\n\n{templates}\n\nNii nagu need on kirjutatud, ei anna need kunagi tulemuseks `true`. Sellise malliga tingimus ei kehti kunagi, päästik ei käivitu kunagi ja ootamine lõpeb ainult ajalõpuga. Väljal `not_to` või `not_from` ei jäta need midagi vahele.\n\nTavaliselt on põhjuseks jutumärgid malli ümber, puuduvad loogelised sulud või `on` kohas, kus tingimus vajab väärtust `true`. Lisateave loetleb kõik põhjused.\n\n[Muuda automatiseeringut]({edit}) ja tee nii, et iga mall annaks `true`, kui see peaks kehtima. Olekupäästik ega olekutingimus ei renderda kunagi malli oma väljadel `to`, `from`, `not_to`, `not_from` ega `state`: kasuta seal hoopis mallipäästikut või mallitingimust.\n\nSpook Sinu semu."
         },
         "script_never_true_templates": {
-            "description": "[{script}]({edit}) (`{entity_id}`) sisaldab malle, mis ei saa kunagi kehtida, ükskõik mis su kodus juhtub.\n\n{templates}\n\nNii nagu need on kirjutatud, ei anna need kunagi tulemuseks `true`. Sellise malliga tingimus ei kehti kunagi ja ootamine lõpeb ainult ajalõpuga. Väljal `not_to` või `not_from` lõpeb ootamine iga muutuse peale.\n\nTavaliselt on põhjuseks jutumärgid malli ümber, puuduvad loogelised sulud või `on` kohas, kus tingimus vajab väärtust `true`. Lisateave loetleb kõik põhjused.\n\n[Muuda skripti]({edit}) ja tee nii, et iga mall annaks `true`, kui see peaks kehtima. Olekupäästik ega olekutingimus ei renderda kunagi malli oma väljadel `to`, `from`, `not_to`, `not_from` ega `state`: kasuta seal hoopis mallipäästikut või mallitingimust.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) sisaldab malle, mis ei saa kunagi kehtida, ükskõik mis su kodus juhtub.\n\n{templates}\n\nNii nagu need on kirjutatud, ei anna need kunagi tulemuseks `true`. Sellise malliga tingimus ei kehti kunagi ja ootamine lõpeb ainult ajalõpuga. Väljal `not_to` või `not_from` lõpeb ootamine iga muutuse peale.\n\nTavaliselt on põhjuseks jutumärgid malli ümber, puuduvad loogelised sulud või `on` kohas, kus tingimus vajab väärtust `true`. Lisateave loetleb kõik põhjused.\n\n[Muuda skripti]({edit}) ja tee nii, et iga mall annaks `true`, kui see peaks kehtima. Olekupäästik ega olekutingimus ei renderda kunagi malli oma väljadel `to`, `from`, `not_to`, `not_from` ega `state`: kasuta seal hoopis mallipäästikut või mallitingimust.\n\nSpook Sinu semu.",
             "title": "{script} sisaldab malle, mis ei saa kunagi kehtida"
         },
         "automation_unknown_config_entry_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) sisaldab toiminguid, mis ei saa kasutada neile valitud sidumisi.\n\n{config_entries}\n\nLeidsin valiku, mida enam pole või mis kuulub teisele sidumisele. Seda kasutav samm ei saa käivituda.\n\n[Muuda automatiseeringut]({edit}) ja vali igas mõjutatud toimingus sidumine uuesti.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) sisaldab toiminguid, mis ei saa kasutada neile valitud sidumisi.\n\n{config_entries}\n\nLeidsin valiku, mida enam pole või mis kuulub teisele sidumisele. Seda kasutav samm ei saa käivituda.\n\n[Muuda automatiseeringut]({edit}) ja vali igas mõjutatud toimingus sidumine uuesti.\n\nSpook Sinu semu.",
             "title": "{automation} sisaldab toiminguid, mille jaoks pead sidumise uuesti valima"
         },
         "script_unknown_config_entry_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) sisaldab toiminguid, mis ei saa kasutada neile valitud sidumisi.\n\n{config_entries}\n\nLeidsin valiku, mida enam pole või mis kuulub teisele sidumisele. Seda kasutav samm ei saa käivituda.\n\n[Muuda skripti]({edit}) ja vali igas mõjutatud toimingus sidumine uuesti.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) sisaldab toiminguid, mis ei saa kasutada neile valitud sidumisi.\n\n{config_entries}\n\nLeidsin valiku, mida enam pole või mis kuulub teisele sidumisele. Seda kasutav samm ei saa käivituda.\n\n[Muuda skripti]({edit}) ja vali igas mõjutatud toimingus sidumine uuesti.\n\nSpook Sinu semu.",
             "title": "{script} sisaldab toiminguid, mille jaoks pead sidumise uuesti valima"
         },
         "automation_unknown_icons": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab ikoone, mida ma ei leidnud.\n\n{icons}\n\nNeed ikoonid ilmuvad tühjade kohtadena.\n\n[Muuda automatiseeringut]({edit}) ja vali ikoonivalijast asendused.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab ikoone, mida ma ei leidnud.\n\n{icons}\n\nNeed ikoonid ilmuvad tühjade kohtadena.\n\n[Muuda automatiseeringut]({edit}) ja vali ikoonivalijast asendused.\n\nSpook Sinu semu.",
             "title": "{automation} kasutab ikoone, mida ma ei leidnud"
         },
         "script_unknown_icons": {
-            "description": "[{script}]({edit}) (`{entity_id}`) kasutab ikoone, mida ma ei leidnud.\n\n{icons}\n\nNeed ikoonid ilmuvad tühjade kohtadena.\n\n[Muuda skripti]({edit}) ja vali ikoonivalijast asendused.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) kasutab ikoone, mida ma ei leidnud.\n\n{icons}\n\nNeed ikoonid ilmuvad tühjade kohtadena.\n\n[Muuda skripti]({edit}) ja vali ikoonivalijast asendused.\n\nSpook Sinu semu.",
             "title": "{script} kasutab ikoone, mida ma ei leidnud"
         },
         "lovelace_unknown_icons": {
-            "description": "[{dashboard}]({edit}) kasutab ikoone, mida ma ei leidnud.\n\n{icons}\n\nNeed ikoonid ilmuvad tühjade kohtadena. Kontrollisin Home Assistantiga kaasas olevaid Material Design Iconsi ikoone (versioon {version}).\n\n[Muuda vaadet]({edit}) ja vali asemele uued ikoonid. Külgriba ikooni jaoks ava vaate sätted.\n\nSpook 👻 Sinu semu.",
+            "description": "[{dashboard}]({edit}) kasutab ikoone, mida ma ei leidnud.\n\n{icons}\n\nNeed ikoonid ilmuvad tühjade kohtadena. Kontrollisin Home Assistantiga kaasas olevaid Material Design Iconsi ikoone (versioon {version}).\n\n[Muuda vaadet]({edit}) ja vali asemele uued ikoonid. Külgriba ikooni jaoks ava vaate sätted.\n\nSpook Sinu semu.",
             "title": "{dashboard} kasutab ikoone, mida ma ei leidnud"
         },
         "unknown_icons": {
-            "description": "Sinu sätted kasutavad ikoone, mida ma ei leidnud Home Assistantiga kaasas olevast Material Design Iconsist (versioon {version}).\n\n{icons}\n\nIga sellise ikooni asemel on tühi koht.\n\nVali asendus seal, kus ikoon määrati. Olemi, abilise, tsooni, ala, korruse või sildi puhul ava selle sätted. Kategooria puhul ava loend, kus seda kasutad. YAML-i kohanduse puhul muuda jaotist `customize:`.\n\nSpook 👻 Sinu semu.",
+            "description": "Sinu sätted kasutavad ikoone, mida ma ei leidnud Home Assistantiga kaasas olevast Material Design Iconsist (versioon {version}).\n\n{icons}\n\nIga sellise ikooni asemel on tühi koht.\n\nVali asendus seal, kus ikoon määrati. Olemi, abilise, tsooni, ala, korruse või sildi puhul ava selle sätted. Kategooria puhul ava loend, kus seda kasutad. YAML-i kohanduse puhul muuda jaotist `customize:`.\n\nSpook Sinu semu.",
             "title": "Sinu sätted kasutavad ikoone, mida ei kuvata"
         },
         "automation_unknown_user_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) nimetab ikka veel kasutajakontosid, mida enam pole.\n\n{users}\n\nMõne sellise kasutaja kontroll ei saa enam kellegagi kokku langeda.\n\n[Muuda automatiseeringut]({edit}) ja vali praegused kasutajad või eemalda kontroll.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) nimetab ikka veel kasutajakontosid, mida enam pole.\n\n{users}\n\nMõne sellise kasutaja kontroll ei saa enam kellegagi kokku langeda.\n\n[Muuda automatiseeringut]({edit}) ja vali praegused kasutajad või eemalda kontroll.\n\nSpook Sinu semu.",
             "title": "{automation} nimetab kasutajakontosid, mida enam pole"
         },
         "script_unknown_user_references": {
             "title": "{script} nimetab kasutajakontosid, mida enam pole",
-            "description": "[{script}]({edit}) (`{entity_id}`) nimetab ikka veel kasutajakontosid, mida enam pole.\n\n{users}\n\nMõne sellise kasutaja kontroll ei saa enam kellegagi kokku langeda.\n\n[Muuda skripti]({edit}) ja vali praegused kasutajad või eemalda kontroll.\n\nSpook 👻 Sinu semu."
+            "description": "[{script}]({edit}) (`{entity_id}`) nimetab ikka veel kasutajakontosid, mida enam pole.\n\n{users}\n\nMõne sellise kasutaja kontroll ei saa enam kellegagi kokku langeda.\n\n[Muuda skripti]({edit}) ja vali praegused kasutajad või eemalda kontroll.\n\nSpook Sinu semu."
         },
         "lovelace_unknown_user_references": {
-            "description": "[{dashboard}]({edit}) nimetab ikka veel kasutajakontosid, mida enam pole.\n\n{users}\n\nKõik, mis on nähtav ainult neile kasutajatele, on kõigi eest peidus. Kinnituse erand nende jaoks enam ei kehti.\n\n[Muuda vaadet]({edit}) ja uuenda mõjutatud sätetes kasutajaid või eemalda sätted, mida sul enam vaja pole.\n\nSpook 👻 Sinu semu.",
+            "description": "[{dashboard}]({edit}) nimetab ikka veel kasutajakontosid, mida enam pole.\n\n{users}\n\nKõik, mis on nähtav ainult neile kasutajatele, on kõigi eest peidus. Kinnituse erand nende jaoks enam ei kehti.\n\n[Muuda vaadet]({edit}) ja uuenda mõjutatud sätetes kasutajaid või eemalda sätted, mida sul enam vaja pole.\n\nSpook Sinu semu.",
             "title": "{dashboard} nimetab kasutajakontosid, mida enam pole"
         },
         "lovelace_unknown_theme_references": {
-            "description": "[{dashboard}]({edit}) küsib teemasid, mida ma ei leidnud.\n\n{themes}\n\nNeid teemasid kasutavad kaardid, jaotised ja alamvaated saavad vaikeilme.\n\n[Muuda vaadet]({edit}) ja vali mõni muu teema või lisa puuduv teema tagasi.\n\nSpook 👻 Sinu semu.",
+            "description": "[{dashboard}]({edit}) küsib teemasid, mida ma ei leidnud.\n\n{themes}\n\nNeid teemasid kasutavad kaardid, jaotised ja alamvaated saavad vaikeilme.\n\n[Muuda vaadet]({edit}) ja vali mõni muu teema või lisa puuduv teema tagasi.\n\nSpook Sinu semu.",
             "title": "{dashboard} kasutab teemasid, mida enam pole"
         },
         "template_unknown_attribute_references_yaml": {
-            "description": "{name} (`{entity_id}`) loeb atribuute, mida ma ei leidnud.\n\n{attributes}\n\nMall ei saa väärtust, kui see mõnda neist atribuutidest loeb.\n\nKasuta oma YAML-konfiguratsiooni jaotises `template:` atribuute, mida olemid pakuvad. Seejärel laadi oma malliolemid uuesti.\n\nSpook 👻 Sinu semu.",
+            "description": "{name} (`{entity_id}`) loeb atribuute, mida ma ei leidnud.\n\n{attributes}\n\nMall ei saa väärtust, kui see mõnda neist atribuutidest loeb.\n\nKasuta oma YAML-konfiguratsiooni jaotises `template:` atribuute, mida olemid pakuvad. Seejärel laadi oma malliolemid uuesti.\n\nSpook Sinu semu.",
             "title": "{name} loeb atribuute, mida ma ei leidnud"
         },
         "template_unknown_service_references_yaml": {
-            "description": "{name} (`{entity_id}`) kutsub välja toiminguid, mida ma Home Assistantist ei leidnud.\n\n{services}\n\nMall ei saa neid toiminguid käivitada.\n\nVali oma YAML-konfiguratsiooni jaotises `template:` asemele uued toimingud või taasta sidumine, mis neid pakkus. Seejärel laadi oma malliolemid uuesti.\n\nSpook 👻 Sinu semu.",
+            "description": "{name} (`{entity_id}`) kutsub välja toiminguid, mida ma Home Assistantist ei leidnud.\n\n{services}\n\nMall ei saa neid toiminguid käivitada.\n\nVali oma YAML-konfiguratsiooni jaotises `template:` asemele uued toimingud või taasta sidumine, mis neid pakkus. Seejärel laadi oma malliolemid uuesti.\n\nSpook Sinu semu.",
             "title": "{name} kutsub välja toiminguid, mida enam pole"
         },
         "template_unknown_entity_references_yaml": {
-            "description": "{name} (`{entity_id}`) kasutab ikka veel olemite nimesid, mida ma su kodust ei leidnud.\n\n{entities}\n\nMall ei saa neist olemitest praegust väärtust lugeda.\n\nKasuta oma YAML-konfiguratsiooni jaotises `template:` praeguseid olemi ID-sid või eemalda vanad. Seejärel laadi oma malliolemid uuesti.\n\nSpook 👻 Sinu semu.",
+            "description": "{name} (`{entity_id}`) kasutab ikka veel olemite nimesid, mida ma su kodust ei leidnud.\n\n{entities}\n\nMall ei saa neist olemitest praegust väärtust lugeda.\n\nKasuta oma YAML-konfiguratsiooni jaotises `template:` praeguseid olemi ID-sid või eemalda vanad. Seejärel laadi oma malliolemid uuesti.\n\nSpook Sinu semu.",
             "title": "{name} kasutab asju, mida enam pole"
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab mallifunktsioone kohas, kus mallid neid kasutada ei saa.\n\n{limited_functions}\n\nMõned mallid arvutatakse välja kohas, kus sinu kodust ei saa midagi järele vaadata: `trigger_variables`, päästiku osad, näiteks ajapäästiku `at`, mallina antud `enabled` ja `wait_for_trigger` päästikud. Seal nurjuvad need iga kord. Kui see on `trigger_variables` sees, ei käivitu automatiseering kunagi. Kui see on päästikus, ei käivitu see päästik kunagi.\n\n[Muuda automatiseeringut]({edit}). Kasuta `trigger_variables` ja päästikute jaoks kindlat väärtust või käivitu hoopis selle peale, mis muutub. Tingimuse `enabled` asemel pane selle kõrvale mallitingimus. `wait_for_trigger` jaoks arvuta väärtus välja sellele eelnevas `variables` sammus.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab mallifunktsioone kohas, kus mallid neid kasutada ei saa.\n\n{limited_functions}\n\nMõned mallid arvutatakse välja kohas, kus sinu kodust ei saa midagi järele vaadata: `trigger_variables`, päästiku osad, näiteks ajapäästiku `at`, mallina antud `enabled` ja `wait_for_trigger` päästikud. Seal nurjuvad need iga kord. Kui see on `trigger_variables` sees, ei käivitu automatiseering kunagi. Kui see on päästikus, ei käivitu see päästik kunagi.\n\n[Muuda automatiseeringut]({edit}). Kasuta `trigger_variables` ja päästikute jaoks kindlat väärtust või käivitu hoopis selle peale, mis muutub. Tingimuse `enabled` asemel pane selle kõrvale mallitingimus. `wait_for_trigger` jaoks arvuta väärtus välja sellele eelnevas `variables` sammus.\n\nSpook Sinu semu.",
             "title": "{automation} kasutab mallifunktsioone seal, kus need ei saa töötada"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) sisaldab sündmusepäästikuid, mis ootavad seadet, mille Home Assistant jagas nii, et iga sidumise kohta on üks seade.\n\n{split_device_event_triggers}\n\nAlates Home Assistant 2026.8-st on igal osal oma ID ja sündmused tulevad uue ID-ga. Need päästikud ei käivitu kunagi.\n\n[Muuda automatiseeringut]({edit}) ja asenda iga päästiku sündmuse andmetes vana `device_id` ülal loetletud uuega. Tee sama iga `wait_for_trigger` puhul toimingutes.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) sisaldab sündmusepäästikuid, mis ootavad seadet, mille Home Assistant jagas nii, et iga sidumise kohta on üks seade.\n\n{split_device_event_triggers}\n\nAlates Home Assistant 2026.8-st on igal osal oma ID ja sündmused tulevad uue ID-ga. Need päästikud ei käivitu kunagi.\n\n[Muuda automatiseeringut]({edit}) ja asenda iga päästiku sündmuse andmetes vana `device_id` ülal loetletud uuega. Tee sama iga `wait_for_trigger` puhul toimingutes.\n\nSpook Sinu semu.",
             "title": "{automation} ootab sündmusi seadmetelt, mis jagati osadeks"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab seadmeid, mille Home Assistant jagas nii, et iga sidumise kohta on üks seade.\n\n{split_devices}\n\nAlates Home Assistant 2026.8-st on seade, mis kuulus mitmele sidumisele, iga sidumise jaoks eraldi seade, igaüks oma ID-ga. Praegu jõuab vana ID veel uute seadmeteni, nii et see töötab edasi kuni Home Assistant 2027.8-ni.\n\n[Muuda automatiseeringut]({edit}) ja vali seade uuesti: redaktor pakub seda, mis selle asemele tuli.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) kasutab seadmeid, mille Home Assistant jagas nii, et iga sidumise kohta on üks seade.\n\n{split_devices}\n\nAlates Home Assistant 2026.8-st on seade, mis kuulus mitmele sidumisele, iga sidumise jaoks eraldi seade, igaüks oma ID-ga. Praegu jõuab vana ID veel uute seadmeteni, nii et see töötab edasi kuni Home Assistant 2027.8-ni.\n\n[Muuda automatiseeringut]({edit}) ja vali seade uuesti: redaktor pakub seda, mis selle asemele tuli.\n\nSpook Sinu semu.",
             "title": "{automation} kasutab seadmeid, mis jagati osadeks"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) sisaldab malle, mis võrdlevad olekut arvuga või väärtusega `true` või `false`.\n\n{states_compared}\n\nOlek on alati tekst, ka siis, kui see näeb välja nagu arv. Seega annab kontroll alati sama tulemuse ja päästik, tingimus või samm, milles see on, ei tee kunagi seda, mida sealt välja loeb.\n\n[Muuda automatiseeringut]({edit}) ja võrdle tekstiga, näiteks `is_state('switch.kitchen', 'on')`, või muuda olek enne arvuks: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) sisaldab malle, mis võrdlevad olekut arvuga või väärtusega `true` või `false`.\n\n{states_compared}\n\nOlek on alati tekst, ka siis, kui see näeb välja nagu arv. Seega annab kontroll alati sama tulemuse ja päästik, tingimus või samm, milles see on, ei tee kunagi seda, mida sealt välja loeb.\n\n[Muuda automatiseeringut]({edit}) ja võrdle tekstiga, näiteks `is_state('switch.kitchen', 'on')`, või muuda olek enne arvuks: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Sinu semu.",
             "title": "{automation} võrdleb olekuid arvudega"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) sisaldab malle, mis arvutavad olekuga sellisel kujul, nagu see on.\n\n{states_as_numbers}\n\nOlek on alati tekst, ka siis, kui see näeb välja nagu arv. Mall jääb selle peal seisma, nii et päästik, tingimus või samm, milles see on, nurjub iga kord.\n\n[Muuda automatiseeringut]({edit}) ja muuda olek enne arvuks, koos vaikeväärtusega juhuks, kui see pole arv: `states('sensor.temperature') | float(0) > 20`, või täisarvude puhul `| int(0)`.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) sisaldab malle, mis arvutavad olekuga sellisel kujul, nagu see on.\n\n{states_as_numbers}\n\nOlek on alati tekst, ka siis, kui see näeb välja nagu arv. Mall jääb selle peal seisma, nii et päästik, tingimus või samm, milles see on, nurjub iga kord.\n\n[Muuda automatiseeringut]({edit}) ja muuda olek enne arvuks, koos vaikeväärtusega juhuks, kui see pole arv: `states('sensor.temperature') | float(0) > 20`, või täisarvude puhul `| int(0)`.\n\nSpook Sinu semu.",
             "title": "{automation} kasutab olekuid arvudena"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) sisaldab malle, mis kutsuvad välja funktsioone, mida Home Assistantil pole.\n\n{functions}\n\nMall jääb mõne sellise juurde jõudes seisma, nii et päästik, tingimus või samm, milles see on, nurjub iga kord.\n\nTavaliselt on see kirjaviga, näiteks `state()`, kui mõeldi `states()`, või funktsioon sidumisest, mis pole enam paigaldatud.\n\n[Muuda automatiseeringut]({edit}) ja kasuta funktsiooni, mis Home Assistantil on, või paigalda uuesti sidumine, mis selle lisab.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) sisaldab malle, mis kutsuvad välja funktsioone, mida Home Assistantil pole.\n\n{functions}\n\nMall jääb mõne sellise juurde jõudes seisma, nii et päästik, tingimus või samm, milles see on, nurjub iga kord.\n\nTavaliselt on see kirjaviga, näiteks `state()`, kui mõeldi `states()`, või funktsioon sidumisest, mis pole enam paigaldatud.\n\n[Muuda automatiseeringut]({edit}) ja kasuta funktsiooni, mis Home Assistantil on, või paigalda uuesti sidumine, mis selle lisab.\n\nSpook Sinu semu.",
             "title": "{automation} kutsub välja mallifunktsioone, mida Home Assistantil pole"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) sisaldab malle, mis loevad nimesid, millele miski väärtust ei anna.\n\n{variables}\n\nSelline nimi jääb tühjaks, nii et võrdlus sellega lõpeb iga kord ühtemoodi. Kui lugeda üks tase sügavamalt, näiteks `sensor.temperature`, jääb mall seisma.\n\nTavaliselt on see jutumärkideta tekst, näiteks `off`, kui mõeldi `'off'`, või muutuja, mida automatiseering kunagi ei määra.\n\n[Muuda automatiseeringut]({edit}) ja pane tekst jutumärkidesse või anna muutujale väärtus jaotises `variables`.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) sisaldab malle, mis loevad nimesid, millele miski väärtust ei anna.\n\n{variables}\n\nSelline nimi jääb tühjaks, nii et võrdlus sellega lõpeb iga kord ühtemoodi. Kui lugeda üks tase sügavamalt, näiteks `sensor.temperature`, jääb mall seisma.\n\nTavaliselt on see jutumärkideta tekst, näiteks `off`, kui mõeldi `'off'`, või muutuja, mida automatiseering kunagi ei määra.\n\n[Muuda automatiseeringut]({edit}) ja pane tekst jutumärkidesse või anna muutujale väärtus jaotises `variables`.\n\nSpook Sinu semu.",
             "title": "{automation} loeb mallimuutujaid, mis ei saa kunagi väärtust"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) annab olemeid toimingutele, mis töötavad ainult teist liiki olemiga.\n\n{targets}\n\nSelline toiming nagu `input_number.set_value` töötab ainult `input_number` olemitega. Kui sellele anda `number` olem, ei tee see midagi ja automatiseering läheb edasi, nagu oleks kõik toiminud.\n\n[Muuda automatiseeringut]({edit}) ja kasuta olemi enda liigi toimingut, näiteks `number.set_value` olemi `number` puhul, või vali olem, mille jaoks toiming mõeldud oli.\n\nSpook 👻 Sinu semu.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) annab olemeid toimingutele, mis töötavad ainult teist liiki olemiga.\n\n{targets}\n\nSelline toiming nagu `input_number.set_value` töötab ainult `input_number` olemitega. Kui sellele anda `number` olem, ei tee see midagi ja automatiseering läheb edasi, nagu oleks kõik toiminud.\n\n[Muuda automatiseeringut]({edit}) ja kasuta olemi enda liigi toimingut, näiteks `number.set_value` olemi `number` puhul, või vali olem, mille jaoks toiming mõeldud oli.\n\nSpook Sinu semu.",
             "title": "{automation} annab toimingutele vale liiki olemeid"
         },
         "energy_unknown_solar_forecasts": {
@@ -2396,7 +2396,7 @@
                 "step": {
                     "init": {
                         "title": "Su energiapaneel kasutab päikeseenergia ennustusi, mida enam pole",
-                        "description": "Su päikesepaneelid saavad oma ennustuse sidumistelt, mida enam pole.\n\n{config_entries}\n\nEnergiapaneel ei näita nende jaoks ennustust. Energiaseaded loetlevad ainult olemasolevaid ennustusi, nii et seal pole midagi, millelt linnuke ära võtta.\n\nLisasid sidumise uuesti? Vali see [energiaseadetes](/config/energy) oma päikesepaneelide all. Või võtan ma vanad sinu eest välja. Su päikesepaneelid ja nende ajalugu jäävad alles.\n\nSpook 👻 Sinu semu.",
+                        "description": "Su päikesepaneelid saavad oma ennustuse sidumistelt, mida enam pole.\n\n{config_entries}\n\nEnergiapaneel ei näita nende jaoks ennustust. Energiaseaded loetlevad ainult olemasolevaid ennustusi, nii et seal pole midagi, millelt linnuke ära võtta.\n\nLisasid sidumise uuesti? Vali see [energiaseadetes](/config/energy) oma päikesepaneelide all. Või võtan ma vanad sinu eest välja. Su päikesepaneelid ja nende ajalugu jäävad alles.\n\nSpook Sinu semu.",
                         "menu_options": {
                             "remove": "Võta need energiaseadetest välja",
                             "manage": "Las ma teen seda ise",
@@ -2413,47 +2413,47 @@
         },
         "lovelace_public_www_files": {
             "title": "Igaüks saab kausta {folder} faile alla laadida",
-            "description": "Kaustas `{folder}` on faile, mis pole vaadete kood, ja ma ei leidnud neile ühtegi linki. Faile: {count}\n\n{files}\n\nHome Assistant jagab kausta `www` aadressil `/local/` ilma sisselogimiseta. Igaüks, kes su Home Assistantini jõuab ja faili nime teab või ära arvab, saab selle alla laadida. Tavaliselt hoiab siin faile mõni sidumine vaate jaoks, näiteks kaamera hetktõmmiseid.\n\nUuri välja, milline sidumine siia kirjutab ja kas see saab oma faile mujal hoida. Kas need on kasutusel kuskil, kuhu ma ei vaadanud, või võivadki avalikud olla? Eira seda parandust ja ma jätan selle kausta rahule. Lisateave ütleb, kust ma otsisin.\n\nSpook 👻 Sinu semu."
+            "description": "Kaustas `{folder}` on faile, mis pole vaadete kood, ja ma ei leidnud neile ühtegi linki. Faile: {count}\n\n{files}\n\nHome Assistant jagab kausta `www` aadressil `/local/` ilma sisselogimiseta. Igaüks, kes su Home Assistantini jõuab ja faili nime teab või ära arvab, saab selle alla laadida. Tavaliselt hoiab siin faile mõni sidumine vaate jaoks, näiteks kaamera hetktõmmiseid.\n\nUuri välja, milline sidumine siia kirjutab ja kas see saab oma faile mujal hoida. Kas need on kasutusel kuskil, kuhu ma ei vaadanud, või võivadki avalikud olla? Eira seda parandust ja ma jätan selle kausta rahule. Lisateave ütleb, kust ma otsisin.\n\nSpook Sinu semu."
         },
         "lovelace_unknown_device_references": {
-            "description": "Vaade [{dashboard}]({edit}) kasutab seadmeid, mida ma su kodust ei leidnud.\n\n{devices}\n\nToiming nende peal ei tee midagi ja kaart ei näita neist midagi.\n\n[Muuda vaadet]({edit}) ja vali seade, mis nende asemele tuli, või võta need välja.\n\nSpook 👻 Sinu semu.",
+            "description": "Vaade [{dashboard}]({edit}) kasutab seadmeid, mida ma su kodust ei leidnud.\n\n{devices}\n\nToiming nende peal ei tee midagi ja kaart ei näita neist midagi.\n\n[Muuda vaadet]({edit}) ja vali seade, mis nende asemele tuli, või võta need välja.\n\nSpook Sinu semu.",
             "title": "{dashboard} kasutab seadmeid, mida enam pole"
         },
         "lovelace_unknown_floor_references": {
-            "description": "Vaade [{dashboard}]({edit}) kasutab korruseid, mida ma su kodust ei leidnud.\n\n{floors}\n\nToiming nende peal ei tee midagi ja kaart ei näita neist midagi.\n\n[Muuda vaadet]({edit}) ja vali korrused, mida mõtlesid, või võta need välja.\n\nSpook 👻 Sinu semu.",
+            "description": "Vaade [{dashboard}]({edit}) kasutab korruseid, mida ma su kodust ei leidnud.\n\n{floors}\n\nToiming nende peal ei tee midagi ja kaart ei näita neist midagi.\n\n[Muuda vaadet]({edit}) ja vali korrused, mida mõtlesid, või võta need välja.\n\nSpook Sinu semu.",
             "title": "{dashboard} kasutab korruseid, mida enam pole"
         },
         "lovelace_unknown_label_references": {
-            "description": "Vaade [{dashboard}]({edit}) kasutab silte, mida ma su kodust ei leidnud.\n\n{labels}\n\nToiming nende peal ei tee midagi ja kaart ei näita neist midagi.\n\n[Muuda vaadet]({edit}) ja vali sildid, mida mõtlesid, või võta need välja.\n\nSpook 👻 Sinu semu.",
+            "description": "Vaade [{dashboard}]({edit}) kasutab silte, mida ma su kodust ei leidnud.\n\n{labels}\n\nToiming nende peal ei tee midagi ja kaart ei näita neist midagi.\n\n[Muuda vaadet]({edit}) ja vali sildid, mida mõtlesid, või võta need välja.\n\nSpook Sinu semu.",
             "title": "{dashboard} kasutab silte, mida enam pole"
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) kasutab mallifunktsioone kohas, kus mallid neid kasutada ei saa.\n\n{limited_functions}\n\nTingimuse mallina antud `enabled` ja `wait_for_trigger` päästikud arvutatakse välja enne, kui sinu kodust saab midagi järele vaadata. Seal nurjuvad need iga kord: tingimuse samm nurjub või päästikut ei seata kunagi üles.\n\n[Muuda skripti]({edit}). Tingimuse `enabled` asemel pane selle kõrvale hoopis mallitingimus. `wait_for_trigger` jaoks arvuta väärtus välja sellele eelnevas `variables` sammus.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) kasutab mallifunktsioone kohas, kus mallid neid kasutada ei saa.\n\n{limited_functions}\n\nTingimuse mallina antud `enabled` ja `wait_for_trigger` päästikud arvutatakse välja enne, kui sinu kodust saab midagi järele vaadata. Seal nurjuvad need iga kord: tingimuse samm nurjub või päästikut ei seata kunagi üles.\n\n[Muuda skripti]({edit}). Tingimuse `enabled` asemel pane selle kõrvale hoopis mallitingimus. `wait_for_trigger` jaoks arvuta väärtus välja sellele eelnevas `variables` sammus.\n\nSpook Sinu semu.",
             "title": "{script} kasutab mallifunktsioone seal, kus need ei saa töötada"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) kasutab seadmeid, mille Home Assistant jagas nii, et iga sidumise kohta on üks seade.\n\n{split_devices}\n\nAlates Home Assistant 2026.8-st on seade, mis kuulus mitmele sidumisele, iga sidumise jaoks eraldi seade, igaüks oma ID-ga. Praegu jõuab vana ID veel uute seadmeteni, nii et see töötab edasi kuni Home Assistant 2027.8-ni.\n\n[Muuda skripti]({edit}) ja vali seade uuesti: redaktor pakub seda, mis selle asemele tuli.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) kasutab seadmeid, mille Home Assistant jagas nii, et iga sidumise kohta on üks seade.\n\n{split_devices}\n\nAlates Home Assistant 2026.8-st on seade, mis kuulus mitmele sidumisele, iga sidumise jaoks eraldi seade, igaüks oma ID-ga. Praegu jõuab vana ID veel uute seadmeteni, nii et see töötab edasi kuni Home Assistant 2027.8-ni.\n\n[Muuda skripti]({edit}) ja vali seade uuesti: redaktor pakub seda, mis selle asemele tuli.\n\nSpook Sinu semu.",
             "title": "{script} kasutab seadmeid, mis jagati osadeks"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) sisaldab malle, mis võrdlevad olekut arvuga või väärtusega `true` või `false`.\n\n{states_compared}\n\nOlek on alati tekst, ka siis, kui see näeb välja nagu arv. Seega annab kontroll alati sama tulemuse ja samm, milles see on, ei tee kunagi seda, mida sealt välja loeb.\n\n[Muuda skripti]({edit}) ja võrdle tekstiga, näiteks `is_state('switch.kitchen', 'on')`, või muuda olek enne arvuks: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) sisaldab malle, mis võrdlevad olekut arvuga või väärtusega `true` või `false`.\n\n{states_compared}\n\nOlek on alati tekst, ka siis, kui see näeb välja nagu arv. Seega annab kontroll alati sama tulemuse ja samm, milles see on, ei tee kunagi seda, mida sealt välja loeb.\n\n[Muuda skripti]({edit}) ja võrdle tekstiga, näiteks `is_state('switch.kitchen', 'on')`, või muuda olek enne arvuks: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Sinu semu.",
             "title": "{script} võrdleb olekuid arvudega"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) sisaldab malle, mis arvutavad olekuga sellisel kujul, nagu see on.\n\n{states_as_numbers}\n\nOlek on alati tekst, ka siis, kui see näeb välja nagu arv. Mall jääb selle peal seisma, nii et samm, milles see on, nurjub iga kord.\n\n[Muuda skripti]({edit}) ja muuda olek enne arvuks, koos vaikeväärtusega juhuks, kui see pole arv: `states('sensor.temperature') | float(0) > 20`, või täisarvude puhul `| int(0)`.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) sisaldab malle, mis arvutavad olekuga sellisel kujul, nagu see on.\n\n{states_as_numbers}\n\nOlek on alati tekst, ka siis, kui see näeb välja nagu arv. Mall jääb selle peal seisma, nii et samm, milles see on, nurjub iga kord.\n\n[Muuda skripti]({edit}) ja muuda olek enne arvuks, koos vaikeväärtusega juhuks, kui see pole arv: `states('sensor.temperature') | float(0) > 20`, või täisarvude puhul `| int(0)`.\n\nSpook Sinu semu.",
             "title": "{script} kasutab olekuid arvudena"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) sisaldab malle, mis kutsuvad välja funktsioone, mida Home Assistantil pole.\n\n{functions}\n\nMall jääb mõne sellise juurde jõudes seisma, nii et samm, milles see on, nurjub iga kord.\n\nTavaliselt on see kirjaviga, näiteks `state()`, kui mõeldi `states()`, või funktsioon sidumisest, mis pole enam paigaldatud.\n\n[Muuda skripti]({edit}) ja kasuta funktsiooni, mis Home Assistantil on, või paigalda uuesti sidumine, mis selle lisab.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) sisaldab malle, mis kutsuvad välja funktsioone, mida Home Assistantil pole.\n\n{functions}\n\nMall jääb mõne sellise juurde jõudes seisma, nii et samm, milles see on, nurjub iga kord.\n\nTavaliselt on see kirjaviga, näiteks `state()`, kui mõeldi `states()`, või funktsioon sidumisest, mis pole enam paigaldatud.\n\n[Muuda skripti]({edit}) ja kasuta funktsiooni, mis Home Assistantil on, või paigalda uuesti sidumine, mis selle lisab.\n\nSpook Sinu semu.",
             "title": "{script} kutsub välja mallifunktsioone, mida Home Assistantil pole"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) annab olemeid toimingutele, mis töötavad ainult teist liiki olemiga.\n\n{targets}\n\nSelline toiming nagu `input_number.set_value` töötab ainult `input_number` olemitega. Kui sellele anda `number` olem, ei tee see midagi ja skript läheb edasi, nagu oleks kõik toiminud.\n\n[Muuda skripti]({edit}) ja kasuta olemi enda liigi toimingut, näiteks `number.set_value` olemi `number` puhul, või vali olem, mille jaoks toiming mõeldud oli.\n\nSpook 👻 Sinu semu.",
+            "description": "[{script}]({edit}) (`{entity_id}`) annab olemeid toimingutele, mis töötavad ainult teist liiki olemiga.\n\n{targets}\n\nSelline toiming nagu `input_number.set_value` töötab ainult `input_number` olemitega. Kui sellele anda `number` olem, ei tee see midagi ja skript läheb edasi, nagu oleks kõik toiminud.\n\n[Muuda skripti]({edit}) ja kasuta olemi enda liigi toimingut, näiteks `number.set_value` olemi `number` puhul, või vali olem, mille jaoks toiming mõeldud oli.\n\nSpook Sinu semu.",
             "title": "{script} annab toimingutele vale liiki olemeid"
         },
         "spook_tools_not_selected": {
             "title": "{name} sisaldab assistente, kellel pole Spooki tööriistu",
-            "description": "Kohas {name} on neil valitud **Home Assistanti** API, aga mitte **Spooki** API.\n\n{assistants}\n\nVarem tulid minu tööriistad kaasa **Home Assistanti** API-ga. Nüüd on need omaette API, **Spook**, ja assistent saab need alles siis, kui see on valitud.\n\n[Ava {name}]({edit}) ja vali igaühe sätetes **Home Assistanti** kõrval ka **Spooki** API. Ei taha seal minu tööriistu? Eira seda parandust.\n\nSpook 👻 Sinu semu."
+            "description": "Kohas {name} on neil valitud **Home Assistanti** API, aga mitte **Spooki** API.\n\n{assistants}\n\nVarem tulid minu tööriistad kaasa **Home Assistanti** API-ga. Nüüd on need omaette API, **Spook**, ja assistent saab need alles siis, kui see on valitud.\n\n[Ava {name}]({edit}) ja vali igaühe sätetes **Home Assistanti** kõrval ka **Spooki** API. Ei taha seal minu tööriistu? Eira seda parandust.\n\nSpook Sinu semu."
         },
         "spook_unusable_icon_files": {
             "title": "Ma ei saa ikoonifaili {file} kasutada",
@@ -2461,7 +2461,7 @@
                 "step": {
                     "init": {
                         "title": "Ma ei saa ikoonifaili {file} kasutada",
-                        "description": "Iga SVG-fail sinu konfiguratsiooni kaustas `{folder}` on ikoon, selle faili puhul `{icon}`. Ma ei saa seda sellisel kujul kasutada.\n\n`{folder}/{file}`: {reason}.\n\nKuni ma seda kasutada ei saa, ilmub `{icon}` tühja kohana kõikjal, kus seda kasutatakse.\n\nMa saan selle oma paneelil puhtaks teha: kujundid ja jooned täidetud radadeks, teisendused rakendatud, värvid eemaldatud, mõõtkava ruudustikuga sobivaks. Näed tulemust enne, kui midagi salvestatakse. Või muuda faili ise. Ei pidanudki ikoon olema? Tõsta see kaustast välja.\n\nSpook 👻 Sinu semu.",
+                        "description": "Iga SVG-fail sinu konfiguratsiooni kaustas `{folder}` on ikoon, selle faili puhul `{icon}`. Ma ei saa seda sellisel kujul kasutada.\n\n`{folder}/{file}`: {reason}.\n\nKuni ma seda kasutada ei saa, ilmub `{icon}` tühja kohana kõikjal, kus seda kasutatakse.\n\nMa saan selle oma paneelil puhtaks teha: kujundid ja jooned täidetud radadeks, teisendused rakendatud, värvid eemaldatud, mõõtkava ruudustikuga sobivaks. Näed tulemust enne, kui midagi salvestatakse. Või muuda faili ise. Ei pidanudki ikoon olema? Tõsta see kaustast välja.\n\nSpook Sinu semu.",
                         "menu_options": {
                             "clean_up": "Puhasta see Spooki paneelil",
                             "manage": "Las ma muudan faili ise",
@@ -2478,64 +2478,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) sisaldab oma toimingutes malle, mis ei saa kunagi kehtida, ükskõik mis su kodus juhtub.\n\n{templates}\n\nNii nagu need on kirjutatud, ei anna need kunagi tulemuseks `true`. Sellise malliga tingimus peatab toimingu kohe seal ja ootamine lõpeb ainult ajalõpuga. Väljal `not_to` või `not_from` lõpeb ootamine iga muutuse peale.\n\nTavaliselt on põhjuseks jutumärgid malli ümber, puuduvad loogelised sulud või `on` kohas, kus tingimus vajab väärtust `true`. Lisateave loetleb kõik põhjused.\n\n[Muuda mallipõhist abilist]({edit}) ja tee nii, et iga mall annaks `true`, kui see peaks kehtima. Olekupäästik ega olekutingimus ei renderda kunagi malli oma väljadel `to`, `from`, `not_to`, `not_from` ega `state`: kasuta seal hoopis mallipäästikut või mallitingimust.\n\nSpook 👻 Sinu semu.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) sisaldab oma toimingutes malle, mis ei saa kunagi kehtida, ükskõik mis su kodus juhtub.\n\n{templates}\n\nNii nagu need on kirjutatud, ei anna need kunagi tulemuseks `true`. Sellise malliga tingimus peatab toimingu kohe seal ja ootamine lõpeb ainult ajalõpuga. Väljal `not_to` või `not_from` lõpeb ootamine iga muutuse peale.\n\nTavaliselt on põhjuseks jutumärgid malli ümber, puuduvad loogelised sulud või `on` kohas, kus tingimus vajab väärtust `true`. Lisateave loetleb kõik põhjused.\n\n[Muuda mallipõhist abilist]({edit}) ja tee nii, et iga mall annaks `true`, kui see peaks kehtima. Olekupäästik ega olekutingimus ei renderda kunagi malli oma väljadel `to`, `from`, `not_to`, `not_from` ega `state`: kasuta seal hoopis mallipäästikut või mallitingimust.\n\nSpook Sinu semu.",
             "title": "{helper} sisaldab malle, mis ei saa kunagi kehtida"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) sisaldab oma päästikutes, tingimustes või toimingutes malle, mis ei saa kunagi kehtida, ükskõik mis su kodus juhtub.\n\n{templates}\n\nNii nagu need on kirjutatud, ei anna need kunagi tulemuseks `true`. Sellise malliga päästik ei käivitu kunagi, nii et olem ei uuene kunagi. Tingimus ei kehti kunagi ja ootamine lõpeb ainult ajalõpuga. Väljal `not_to` või `not_from` käivituvad need iga muutuse peale.\n\nTavaliselt on põhjuseks jutumärgid malli ümber, puuduvad loogelised sulud või `on` kohas, kus tingimus vajab väärtust `true`. Lisateave loetleb kõik põhjused.\n\nSee malliolem on kirjas sinu YAML-konfiguratsioonis. Tee selle jaotises `template:` nii, et iga mall annaks `true`, kui see peaks kehtima, ja laadi siis oma malliolemid uuesti. Olekupäästik ega olekutingimus ei renderda kunagi malli oma väljadel `to`, `from`, `not_to`, `not_from` ega `state`: kasuta seal hoopis mallipäästikut või mallitingimust.\n\nSpook 👻 Sinu semu.",
+            "description": "{name} (`{entity_id}`) sisaldab oma päästikutes, tingimustes või toimingutes malle, mis ei saa kunagi kehtida, ükskõik mis su kodus juhtub.\n\n{templates}\n\nNii nagu need on kirjutatud, ei anna need kunagi tulemuseks `true`. Sellise malliga päästik ei käivitu kunagi, nii et olem ei uuene kunagi. Tingimus ei kehti kunagi ja ootamine lõpeb ainult ajalõpuga. Väljal `not_to` või `not_from` käivituvad need iga muutuse peale.\n\nTavaliselt on põhjuseks jutumärgid malli ümber, puuduvad loogelised sulud või `on` kohas, kus tingimus vajab väärtust `true`. Lisateave loetleb kõik põhjused.\n\nSee malliolem on kirjas sinu YAML-konfiguratsioonis. Tee selle jaotises `template:` nii, et iga mall annaks `true`, kui see peaks kehtima, ja laadi siis oma malliolemid uuesti. Olekupäästik ega olekutingimus ei renderda kunagi malli oma väljadel `to`, `from`, `not_to`, `not_from` ega `state`: kasuta seal hoopis mallipäästikut või mallitingimust.\n\nSpook Sinu semu.",
             "title": "{name} sisaldab malle, mis ei saa kunagi kehtida"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) kasutab alasid, mida ma su kodust ei leidnud.\n\n{areas}\n\nMall, mis mõnda neist otsib, ei saa midagi, ja toiming, mille sihiks mõni neist on, jätab selle vahele.\n\n[Muuda mallipõhist abilist]({edit}) ja vali alad, mida mõtlesid, või võta vanad välja.\n\nSpook 👻 Sinu semu.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) kasutab alasid, mida ma su kodust ei leidnud.\n\n{areas}\n\nMall, mis mõnda neist otsib, ei saa midagi, ja toiming, mille sihiks mõni neist on, jätab selle vahele.\n\n[Muuda mallipõhist abilist]({edit}) ja vali alad, mida mõtlesid, või võta vanad välja.\n\nSpook Sinu semu.",
             "title": "{helper} kasutab alasid, mida enam pole"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) kasutab alasid, mida ma su kodust ei leidnud.\n\n{areas}\n\nMall, mis mõnda neist otsib, ei saa midagi, ja toiming, mille sihiks mõni neist on, jätab selle vahele.\n\nSee malliolem on kirjas sinu YAML-konfiguratsioonis. Vali selle jaotises `template:` alad, mida mõtlesid, või võta vanad välja ja laadi siis oma malliolemid uuesti.\n\nSpook 👻 Sinu semu.",
+            "description": "{name} (`{entity_id}`) kasutab alasid, mida ma su kodust ei leidnud.\n\n{areas}\n\nMall, mis mõnda neist otsib, ei saa midagi, ja toiming, mille sihiks mõni neist on, jätab selle vahele.\n\nSee malliolem on kirjas sinu YAML-konfiguratsioonis. Vali selle jaotises `template:` alad, mida mõtlesid, või võta vanad välja ja laadi siis oma malliolemid uuesti.\n\nSpook Sinu semu.",
             "title": "{name} kasutab alasid, mida enam pole"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) kasutab seadmeid, mida ma su kodust ei leidnud.\n\n{devices}\n\nMall, mis mõnda neist otsib, ei saa midagi, toiming, mille sihiks mõni neist on, jätab selle vahele, ja abiline, mis on mõnega neist seotud, kaotab selle seose.\n\nEnamasti vahetati seade välja. [Muuda mallipõhist abilist]({edit}) ja vali uus või võta vanad välja.\n\nSpook 👻 Sinu semu.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) kasutab seadmeid, mida ma su kodust ei leidnud.\n\n{devices}\n\nMall, mis mõnda neist otsib, ei saa midagi, toiming, mille sihiks mõni neist on, jätab selle vahele, ja abiline, mis on mõnega neist seotud, kaotab selle seose.\n\nEnamasti vahetati seade välja. [Muuda mallipõhist abilist]({edit}) ja vali uus või võta vanad välja.\n\nSpook Sinu semu.",
             "title": "{helper} kasutab seadmeid, mida enam pole"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) kasutab seadmeid, mida ma su kodust ei leidnud.\n\n{devices}\n\nMall, mis mõnda neist otsib, ei saa midagi, ja toiming, mille sihiks mõni neist on, jätab selle vahele. Seadme päästikut, tingimust või toimingut kontrollitakse siis, kui su malliolemid laaditakse: pärast järgmist uuesti laadimist või taaskäivitust ei pruugi see olem, või päästiku või tingimuse puhul kõik su malliolemid, enam laadida.\n\nSee malliolem on kirjas sinu YAML-konfiguratsioonis. Vali selle jaotises `template:` seade, mis selle asemele tuli, või võta vanad välja ja laadi siis oma malliolemid uuesti.\n\nSpook 👻 Sinu semu.",
+            "description": "{name} (`{entity_id}`) kasutab seadmeid, mida ma su kodust ei leidnud.\n\n{devices}\n\nMall, mis mõnda neist otsib, ei saa midagi, ja toiming, mille sihiks mõni neist on, jätab selle vahele. Seadme päästikut, tingimust või toimingut kontrollitakse siis, kui su malliolemid laaditakse: pärast järgmist uuesti laadimist või taaskäivitust ei pruugi see olem, või päästiku või tingimuse puhul kõik su malliolemid, enam laadida.\n\nSee malliolem on kirjas sinu YAML-konfiguratsioonis. Vali selle jaotises `template:` seade, mis selle asemele tuli, või võta vanad välja ja laadi siis oma malliolemid uuesti.\n\nSpook Sinu semu.",
             "title": "{name} kasutab seadmeid, mida enam pole"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) kasutab korruseid, mida ma su kodust ei leidnud.\n\n{floors}\n\nMall, mis mõnda neist otsib, ei saa midagi, ja toiming, mille sihiks mõni neist on, jätab selle vahele.\n\n[Muuda mallipõhist abilist]({edit}) ja vali korrused, mida mõtlesid, või võta vanad välja.\n\nSpook 👻 Sinu semu.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) kasutab korruseid, mida ma su kodust ei leidnud.\n\n{floors}\n\nMall, mis mõnda neist otsib, ei saa midagi, ja toiming, mille sihiks mõni neist on, jätab selle vahele.\n\n[Muuda mallipõhist abilist]({edit}) ja vali korrused, mida mõtlesid, või võta vanad välja.\n\nSpook Sinu semu.",
             "title": "{helper} kasutab korruseid, mida enam pole"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) kasutab korruseid, mida ma su kodust ei leidnud.\n\n{floors}\n\nMall, mis mõnda neist otsib, ei saa midagi, ja toiming, mille sihiks mõni neist on, jätab selle vahele.\n\nSee malliolem on kirjas sinu YAML-konfiguratsioonis. Vali selle jaotises `template:` korrused, mida mõtlesid, või võta vanad välja ja laadi siis oma malliolemid uuesti.\n\nSpook 👻 Sinu semu.",
+            "description": "{name} (`{entity_id}`) kasutab korruseid, mida ma su kodust ei leidnud.\n\n{floors}\n\nMall, mis mõnda neist otsib, ei saa midagi, ja toiming, mille sihiks mõni neist on, jätab selle vahele.\n\nSee malliolem on kirjas sinu YAML-konfiguratsioonis. Vali selle jaotises `template:` korrused, mida mõtlesid, või võta vanad välja ja laadi siis oma malliolemid uuesti.\n\nSpook Sinu semu.",
             "title": "{name} kasutab korruseid, mida enam pole"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) kasutab silte, mida ma su kodust ei leidnud.\n\n{labels}\n\nMall, mis mõnda neist otsib, ei saa midagi, ja toiming, mille sihiks mõni neist on, jätab selle vahele.\n\n[Muuda mallipõhist abilist]({edit}) ja vali sildid, mida mõtlesid, või võta vanad välja.\n\nSpook 👻 Sinu semu.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) kasutab silte, mida ma su kodust ei leidnud.\n\n{labels}\n\nMall, mis mõnda neist otsib, ei saa midagi, ja toiming, mille sihiks mõni neist on, jätab selle vahele.\n\n[Muuda mallipõhist abilist]({edit}) ja vali sildid, mida mõtlesid, või võta vanad välja.\n\nSpook Sinu semu.",
             "title": "{helper} kasutab silte, mida enam pole"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) kasutab silte, mida ma su kodust ei leidnud.\n\n{labels}\n\nMall, mis mõnda neist otsib, ei saa midagi, ja toiming, mille sihiks mõni neist on, jätab selle vahele.\n\nSee malliolem on kirjas sinu YAML-konfiguratsioonis. Vali selle jaotises `template:` sildid, mida mõtlesid, või võta vanad välja ja laadi siis oma malliolemid uuesti.\n\nSpook 👻 Sinu semu.",
+            "description": "{name} (`{entity_id}`) kasutab silte, mida ma su kodust ei leidnud.\n\n{labels}\n\nMall, mis mõnda neist otsib, ei saa midagi, ja toiming, mille sihiks mõni neist on, jätab selle vahele.\n\nSee malliolem on kirjas sinu YAML-konfiguratsioonis. Vali selle jaotises `template:` sildid, mida mõtlesid, või võta vanad välja ja laadi siis oma malliolemid uuesti.\n\nSpook Sinu semu.",
             "title": "{name} kasutab silte, mida enam pole"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) kontrollib olekuid, mida ma pole näinud.\n\n{states}\n\nMall, mis võrdleb olemit mõnega neist, pole kunagi tõene, ja tingimus selle toimingutes, mis mõnda neist otsib, ei kehti kunagi.\n\n[Muuda mallipõhist abilist]({edit}) ja võrdle kirjapilti olemi tegeliku olekuga. `On` ja `on` on erinevad.\n\nSpook 👻 Sinu semu.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) kontrollib olekuid, mida ma pole näinud.\n\n{states}\n\nMall, mis võrdleb olemit mõnega neist, pole kunagi tõene, ja tingimus selle toimingutes, mis mõnda neist otsib, ei kehti kunagi.\n\n[Muuda mallipõhist abilist]({edit}) ja võrdle kirjapilti olemi tegeliku olekuga. `On` ja `on` on erinevad.\n\nSpook Sinu semu.",
             "title": "{helper} kontrollib olekuid, mida ma pole näinud"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) kontrollib olekuid, mida ma pole näinud.\n\n{states}\n\nMall, mis võrdleb olemit mõnega neist, pole kunagi tõene, päästik, mis mõnda neist ootab, ei käivitu kunagi, ja tingimus, mis mõnda neist otsib, ei kehti kunagi.\n\nSee malliolem on kirjas sinu YAML-konfiguratsioonis. Võrdle selle jaotises `template:` kirjapilti olemi tegeliku olekuga ja laadi siis oma malliolemid uuesti. `On` ja `on` on erinevad.\n\nSpook 👻 Sinu semu.",
+            "description": "{name} (`{entity_id}`) kontrollib olekuid, mida ma pole näinud.\n\n{states}\n\nMall, mis võrdleb olemit mõnega neist, pole kunagi tõene, päästik, mis mõnda neist ootab, ei käivitu kunagi, ja tingimus, mis mõnda neist otsib, ei kehti kunagi.\n\nSee malliolem on kirjas sinu YAML-konfiguratsioonis. Võrdle selle jaotises `template:` kirjapilti olemi tegeliku olekuga ja laadi siis oma malliolemid uuesti. `On` ja `on` on erinevad.\n\nSpook Sinu semu.",
             "title": "{name} kontrollib olekuid, mida ma pole näinud"
         },
         "unknown_integration_entities": {
             "title": "Sidumisest {domain} maha jäänud olemid",
-            "description": "Home Assistant ei leia sidumist `{domain}`, aga selle olemid on tal endiselt alles.\n\n{entities}\n\nMiski ei uuenda neid enam. Tavaliselt on sidumine kaustast `custom_components` eemaldatud, selle versioon on blokeeritud või selle manifesti ei saa lugeda. Kahel viimasel juhul logib Home Assistant igal käivitumisel vea.\n\nKasutad seda veel? Paigalda see uuesti või paigalda versioon, mis pole blokeeritud, ja taaskäivita Home Assistant. Ei vaja seda enam? Kustuta iga olem [olemite lehel](/config/entities): vali see, ava selle sätted ja vali **Kustuta**.\n\nSpook 👻 Sinu semu."
+            "description": "Home Assistant ei leia sidumist `{domain}`, aga selle olemid on tal endiselt alles.\n\n{entities}\n\nMiski ei uuenda neid enam. Tavaliselt on sidumine kaustast `custom_components` eemaldatud, selle versioon on blokeeritud või selle manifesti ei saa lugeda. Kahel viimasel juhul logib Home Assistant igal käivitumisel vea.\n\nKasutad seda veel? Paigalda see uuesti või paigalda versioon, mis pole blokeeritud, ja taaskäivita Home Assistant. Ei vaja seda enam? Kustuta iga olem [olemite lehel](/config/entities): vali see, ava selle sätted ja vali **Kustuta**.\n\nSpook Sinu semu."
         },
         "unknown_integration_option_references": {
             "title": "{title} kasutab oma valikutes kadunud olemeid",
-            "description": "Kirje {title} ({integration}) valikud kasutavad olemeid, mida enam pole.\n\n{entities}\n\nSidumine ei saa teada, kui tema valikutes olev olem kustutatakse või ümber nimetatakse. See töötab edasi olemiga, mida pole olemas.\n\nAva [sidumine {integration}](/config/integrations/integration/{domain}), vali kirje {title} juures **Seadista** ja vali olemid, mida see nüüd kasutama peaks. Teise sidumise valikuid ma ei muuda.\n\nSpook 👻 Sinu semu."
+            "description": "Kirje {title} ({integration}) valikud kasutavad olemeid, mida enam pole.\n\n{entities}\n\nSidumine ei saa teada, kui tema valikutes olev olem kustutatakse või ümber nimetatakse. See töötab edasi olemiga, mida pole olemas.\n\nAva [sidumine {integration}](/config/integrations/integration/{domain}), vali kirje {title} juures **Seadista** ja vali olemid, mida see nüüd kasutama peaks. Teise sidumise valikuid ma ei muuda.\n\nSpook Sinu semu."
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper} kasutab lähteolemeid, mida ma ei leidnud",
-            "description": "Abiline {helper} (`{domain}`, `{entity_id}`) kasutab lähteolemeid, mida ma ei leidnud.\n\n{sources}\n\nIlma oma allikateta see abiline ei tööta. Alles käivituva sidumise allikas näeb samasugune välja: siis kaob see parandus ise.\n\nSuuna abiline oma YAML-konfiguratsioonis olemile, mis selle asemele tuli, või eemalda abiline. Seejärel taaskäivita Home Assistant või laadi abiline uuesti, kui seda saab uuesti laadida.\n\nSpook 👻 Sinu semu."
+            "description": "Abiline {helper} (`{domain}`, `{entity_id}`) kasutab lähteolemeid, mida ma ei leidnud.\n\n{sources}\n\nIlma oma allikateta see abiline ei tööta. Alles käivituva sidumise allikas näeb samasugune välja: siis kaob see parandus ise.\n\nSuuna abiline oma YAML-konfiguratsioonis olemile, mis selle asemele tuli, või eemalda abiline. Seejärel taaskäivita Home Assistant või laadi abiline uuesti, kui seda saab uuesti laadida.\n\nSpook Sinu semu."
         },
         "unused_custom_integrations": {
             "title": "{integration} on paigaldatud, aga miski ei kasuta seda",
@@ -2543,7 +2543,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} on paigaldatud, aga miski ei kasuta seda",
-                        "description": "Kohandatud sidumine {integration} (`{domain}`) on paigaldatud alates {since} või kauem ja miski ei kasuta seda. Seda pole lisatud sidumiste lehel ega sinu YAML-konfiguratsioonis ning ükski teine sidumine ei vaja seda.\n\nPaigaldasid selle Marketplace'ist. Ei vaja seda enam? Vali **Eemalda Marketplace'i kaudu**. Kontrollin veel kord, et miski seda ei kasuta, ja lasen siis Marketplace'il selle desinstallida, samamoodi nagu [selle lehel Marketplace'is](/marketplace/repository/{repository_id}).\n\nPlaanid seda veel kasutada? Jäta alles, siis jätan selle rahule.\n\nSpook 👻 Sinu semu.",
+                        "description": "Kohandatud sidumine {integration} (`{domain}`) on paigaldatud alates {since} või kauem ja miski ei kasuta seda. Seda pole lisatud sidumiste lehel ega sinu YAML-konfiguratsioonis ning ükski teine sidumine ei vaja seda.\n\nPaigaldasid selle Marketplace'ist. Ei vaja seda enam? Vali **Eemalda Marketplace'i kaudu**. Kontrollin veel kord, et miski seda ei kasuta, ja lasen siis Marketplace'il selle desinstallida, samamoodi nagu [selle lehel Marketplace'is](/marketplace/repository/{repository_id}).\n\nPlaanid seda veel kasutada? Jäta alles, siis jätan selle rahule.\n\nSpook Sinu semu.",
                         "menu_options": {
                             "remove": "Eemalda Marketplace'i kaudu",
                             "ignore": "Jäta alles, ära enam ütle",
@@ -2560,7 +2560,7 @@
                     "ignored_entry": "Sidumisel {integration} on [sidumiste lehel](/config/integrations/dashboard) endiselt eiratud kirje ja Marketplace jätab alles sidumise, millel on ükskõik milline kirje. Kustuta esmalt see eiratud kirje ja proovi siis uuesti."
                 },
                 "create_entry": {
-                    "removed": "Marketplace desinstallis sidumise {integration}. Kui Home Assistant vajab lõpetamiseks taaskäivitust, palub Marketplace seda jaotises Parandused.\n\nSpook 👻 Sinu semu."
+                    "removed": "Marketplace desinstallis sidumise {integration}. Kui Home Assistant vajab lõpetamiseks taaskäivitust, palub Marketplace seda jaotises Parandused.\n\nSpook Sinu semu."
                 }
             }
         },
@@ -2570,7 +2570,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} on paigaldatud, aga miski ei kasuta seda",
-                        "description": "Kohandatud sidumine {integration} (`{domain}`) on paigaldatud alates {since} või kauem ja miski ei kasuta seda. Seda pole lisatud sidumiste lehel ega sinu YAML-konfiguratsioonis ning ükski teine sidumine ei vaja seda.\n\nSee asub sinu konfiguratsiooni kaustas `{folder}`. Ei vaja seda enam? Vali **Eemalda see kaust**. Kontrollin veel kord, et miski seda ei kasuta, ja eemaldan siis kausta. Home Assistanti taaskäivitus viib töö lõpule.\n\nPlaanid seda veel kasutada? Jäta alles, siis jätan selle rahule.\n\nSpook 👻 Sinu semu.",
+                        "description": "Kohandatud sidumine {integration} (`{domain}`) on paigaldatud alates {since} või kauem ja miski ei kasuta seda. Seda pole lisatud sidumiste lehel ega sinu YAML-konfiguratsioonis ning ükski teine sidumine ei vaja seda.\n\nSee asub sinu konfiguratsiooni kaustas `{folder}`. Ei vaja seda enam? Vali **Eemalda see kaust**. Kontrollin veel kord, et miski seda ei kasuta, ja eemaldan siis kausta. Home Assistanti taaskäivitus viib töö lõpule.\n\nPlaanid seda veel kasutada? Jäta alles, siis jätan selle rahule.\n\nSpook Sinu semu.",
                         "menu_options": {
                             "remove": "Eemalda see kaust",
                             "ignore": "Jäta alles, ära enam ütle",
@@ -2588,7 +2588,7 @@
                     "failed": "Ma ei saanud kausta `{folder}` eemaldada. Põhjus on logis. Eemalda see ise ja taaskäivita Home Assistant."
                 },
                 "create_entry": {
-                    "removed": "Eemaldasin kausta `{folder}`. Lõpetamiseks taaskäivita Home Assistant: seni loetleb see sidumist {integration} endiselt paigaldatuna.\n\nSpook 👻 Sinu semu."
+                    "removed": "Eemaldasin kausta `{folder}`. Lõpetamiseks taaskäivita Home Assistant: seni loetleb see sidumist {integration} endiselt paigaldatuna.\n\nSpook Sinu semu."
                 }
             }
         },
@@ -2596,13 +2596,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Vaatan sinu kodus esimest korda ringi. See, mida leian, ilmub siia parandustesse, otse selle märkuse alla.\n\nKõik see oli olemas juba enne minu tulekut. Täna ei läinud midagi katki ja miski sellest pole kiireloomuline. Võta aega.\n\nPraegu lahtisi: {count}\n\nKõige lihtsam on need läbi käia [minu paneelil](/spook/repairs): üks loend koos selgitusega, mida igaüks tähendab, ja võimalus vahele jätta need, mis sulle korda ei lähe. Või võta need ükshaaval ette siinsamas.\n\nSelle märkuse ärapanemiseks vali **Selge**. Nädala pärast kaob see ise.\n\nSpook 👻 Sinu semu.",
+                        "description": "Vaatan sinu kodus esimest korda ringi. See, mida leian, ilmub siia parandustesse, otse selle märkuse alla.\n\nKõik see oli olemas juba enne minu tulekut. Täna ei läinud midagi katki ja miski sellest pole kiireloomuline. Võta aega.\n\nPraegu lahtisi: {count}\n\nKõige lihtsam on need läbi käia [minu paneelil](/spook/repairs): üks loend koos selgitusega, mida igaüks tähendab, ja võimalus vahele jätta need, mis sulle korda ei lähe. Või võta need ükshaaval ette siinsamas.\n\nSelle märkuse ärapanemiseks vali **Selge**. Nädala pärast kaob see ise.\n\nSpook Sinu semu.",
                         "submit": "Selge",
-                        "title": "Spook kolis sisse 👻"
+                        "title": "Spook kolis sisse"
                     }
                 },
                 "create_entry": {
-                    "default": "Märkus on ära pandud. Sinu leiud jäävad siia parandustesse ja [minu paneelile](/spook/repairs).\n\nSpook 👻 Sinu semu."
+                    "default": "Märkus on ära pandud. Sinu leiud jäävad siia parandustesse ja [minu paneelile](/spook/repairs).\n\nSpook Sinu semu."
                 }
             },
             "title": "Spook kolis sisse: alusta siit"
@@ -8867,10 +8867,10 @@
                 "label": "Vali värv"
             },
             "format": {
-                "label": "👻 Vorminda mall"
+                "label": "Vorminda mall"
             },
             "problems": {
-                "label": "👻 Näita leitud probleeme: {count}"
+                "label": "Näita leitud probleeme: {count}"
             },
             "action_help": {
                 "required": "Kohustuslik",

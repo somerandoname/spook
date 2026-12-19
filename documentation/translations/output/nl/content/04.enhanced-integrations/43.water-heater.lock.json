@@ -42,7 +42,7 @@
       "source": "0c1d2e452496c1fa",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Water heater: Increase temperature 👻": "Boiler: Temperatuur verhogen 👻",
+        "Water heater: Increase temperature": "Boiler: Temperatuur verhogen",
         "Targets": "Doelen",
         "Step": "Stap",
         "Save": "Opslaan",
@@ -64,7 +64,7 @@
       "source": "9fb131c3f2b57fec",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Water heater: Decrease temperature 👻": "Boiler: Temperatuur verlagen 👻",
+        "Water heater: Decrease temperature": "Boiler: Temperatuur verlagen",
         "Targets": "Doelen",
         "Step": "Stap",
         "Save": "Opslaan",
@@ -88,8 +88,8 @@
       "glossary": {
         "Options": "Opties",
         "Add action": "Actie toevoegen",
-        "Water heater: Next operation mode 👻": "Boiler: Volgende bedrijfsmodus 👻",
-        "Water heater: Previous operation mode 👻": "Boiler: Vorige bedrijfsmodus 👻",
+        "Water heater: Next operation mode": "Boiler: Volgende bedrijfsmodus",
+        "Water heater: Previous operation mode": "Boiler: Vorige bedrijfsmodus",
         "Targets": "Doelen",
         "Cycle": "Cyclisch",
         "Save": "Opslaan",

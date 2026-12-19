@@ -55,7 +55,7 @@
       "source": "f435cbbc8bc759b7",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Create a label 👻": "Home Assistant Core Integration: ラベルを作成 👻",
+        "Home Assistant Core Integration: Create a label": "Home Assistant Core Integration: ラベルを作成",
         "Name": "名前",
         "Description": "説明",
         "Icon": "アイコン",
@@ -99,7 +99,7 @@
       "source": "ee8ab1258e6c30fc",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Update a label 👻": "Home Assistant Core Integration: ラベルを更新 👻",
+        "Home Assistant Core Integration: Update a label": "Home Assistant Core Integration: ラベルを更新",
         "Label ID": "ラベル ID",
         "Name": "名前",
         "Description": "説明",
@@ -142,7 +142,7 @@
       "source": "c53365876706a179",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Delete a label 👻": "Home Assistant Core Integration: ラベルを削除 👻",
+        "Home Assistant Core Integration: Delete a label": "Home Assistant Core Integration: ラベルを削除",
         "Label ID": "ラベル ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -184,7 +184,7 @@
       "source": "5c4daeff957e674c",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Add a label to an area 👻": "Home Assistant Core Integration: エリアにラベルを追加 👻",
+        "Home Assistant Core Integration: Add a label to an area": "Home Assistant Core Integration: エリアにラベルを追加",
         "Label ID": "ラベル ID",
         "Area ID": "エリア ID",
         "Save": "保存",
@@ -226,7 +226,7 @@
       "source": "05ab5e159c9fffee",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Remove a label from an area 👻": "Home Assistant Core Integration: エリアからラベルを削除 👻",
+        "Home Assistant Core Integration: Remove a label from an area": "Home Assistant Core Integration: エリアからラベルを削除",
         "Label ID": "ラベル ID",
         "Area ID": "エリア ID",
         "Save": "保存",
@@ -268,7 +268,7 @@
       "source": "bc28de4ab87b2d1a",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Add a label to a device 👻": "Home Assistant Core Integration: デバイスにラベルを追加 👻",
+        "Home Assistant Core Integration: Add a label to a device": "Home Assistant Core Integration: デバイスにラベルを追加",
         "Label ID": "ラベル ID",
         "Device ID": "デバイス ID",
         "Save": "保存",
@@ -310,7 +310,7 @@
       "source": "3077adf0f1e6e2ac",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Remove a label from a device 👻": "Home Assistant Core Integration: デバイスからラベルを削除 👻",
+        "Home Assistant Core Integration: Remove a label from a device": "Home Assistant Core Integration: デバイスからラベルを削除",
         "Label ID": "ラベル ID",
         "Device ID": "デバイス ID",
         "Save": "保存",
@@ -352,7 +352,7 @@
       "source": "2f6eb1241ffd385c",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Add a label to an entity 👻": "Home Assistant Core Integration: エンティティにラベルを追加 👻",
+        "Home Assistant Core Integration: Add a label to an entity": "Home Assistant Core Integration: エンティティにラベルを追加",
         "Label ID": "ラベル ID",
         "Entity ID": "エンティティ ID",
         "Save": "保存",
@@ -398,7 +398,7 @@
       "source": "db7fd197edfab7c3",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Remove a label from an entity 👻": "Home Assistant Core Integration: エンティティからラベルを削除 👻",
+        "Home Assistant Core Integration: Remove a label from an entity": "Home Assistant Core Integration: エンティティからラベルを削除",
         "Label ID": "ラベル ID",
         "Entity ID": "エンティティ ID",
         "Save": "保存",

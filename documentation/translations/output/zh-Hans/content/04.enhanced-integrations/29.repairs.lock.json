@@ -119,7 +119,7 @@
       "source": "2426c96a2ace79fd",
       "glossary": {
         "Add action": "添加动作",
-        "Repairs: Create issue 👻": "Repairs: 创建问题 👻",
+        "Repairs: Create issue": "Repairs: 创建问题",
         "Title": "标题",
         "Description": "描述",
         "Issue ID": "问题 ID",
@@ -172,7 +172,7 @@
       "source": "740384acc606b8ae",
       "glossary": {
         "Add action": "添加动作",
-        "Repairs: Ignore all issues 👻": "Repairs: 忽略所有问题 👻",
+        "Repairs: Ignore all issues": "Repairs: 忽略所有问题",
         "Domain": "域",
         "Save": "保存",
         "Attribute": "属性",
@@ -220,7 +220,7 @@
       "source": "0a974569349f0ba3",
       "glossary": {
         "Add action": "添加动作",
-        "Repairs: List issues 👻": "Repairs: 列出问题 👻",
+        "Repairs: List issues": "Repairs: 列出问题",
         "Domain": "域",
         "Severity": "严重程度",
         "Include ignored": "包含已忽略的",
@@ -267,7 +267,7 @@
       "source": "72fbb029d146fc56",
       "glossary": {
         "Add action": "添加动作",
-        "Repairs: Remove issue 👻": "Repairs: 移除问题 👻",
+        "Repairs: Remove issue": "Repairs: 移除问题",
         "Issue ID": "问题 ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -309,9 +309,9 @@
       "hash": "060aa26d6403a782",
       "source": "95794cf33780a0b7",
       "glossary": {
-        "Repairs: List issues 👻": "Repairs: 列出问题 👻",
+        "Repairs: List issues": "Repairs: 列出问题",
         "Add action": "添加动作",
-        "Repairs: Snooze issue 👻": "Repairs: 稍后处理问题 👻",
+        "Repairs: Snooze issue": "Repairs: 稍后处理问题",
         "Domain": "域",
         "Issue ID": "问题 ID",
         "Duration": "持续时间",
@@ -363,7 +363,7 @@
       "source": "b7c2c0316c026170",
       "glossary": {
         "Add action": "添加动作",
-        "Repairs: Unignore all issues 👻": "Repairs: 取消忽略所有问题 👻",
+        "Repairs: Unignore all issues": "Repairs: 取消忽略所有问题",
         "Domain": "域",
         "Save": "保存",
         "Attribute": "属性",

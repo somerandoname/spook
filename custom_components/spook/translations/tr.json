@@ -579,10 +579,10 @@
     },
     "config": {
         "abort": {
-            "already_spooked": "Spook zaten burada dolaşıyor 👻\n\nBir eve bir hayalet fazlasıyla yeter. Spook'u [Cihazlar ve hizmetler](/config/integrations/integration/spook) altında bulabilirsiniz.",
-            "enabled_existing": "Spook yeniden uyandı 👻\n\nEtrafa bakması için ona biraz zaman verin. Bulduğu her şey [Onarımlar](/config/repairs) altında görünür.",
-            "enable_failed": "Spook uyanmak istemedi 👻\n\nOnu [Cihazlar ve hizmetler](/config/integrations/integration/spook) altından kendiniz yeniden açmayı deneyin.",
-            "kept_sleeping": "Spook uyumaya devam ediyor 👻\n\nÖzlediniz mi? Onu istediğiniz zaman [Cihazlar ve hizmetler](/config/integrations/integration/spook) altından uyandırabilirsiniz.",
+            "already_spooked": "Spook zaten burada dolaşıyor\n\nBir eve bir hayalet fazlasıyla yeter. Spook'u [Cihazlar ve hizmetler](/config/integrations/integration/spook) altında bulabilirsiniz.",
+            "enabled_existing": "Spook yeniden uyandı\n\nEtrafa bakması için ona biraz zaman verin. Bulduğu her şey [Onarımlar](/config/repairs) altında görünür.",
+            "enable_failed": "Spook uyanmak istemedi\n\nOnu [Cihazlar ve hizmetler](/config/integrations/integration/spook) altından kendiniz yeniden açmayı deneyin.",
+            "kept_sleeping": "Spook uyumaya devam ediyor\n\nÖzlediniz mi? Onu istediğiniz zaman [Cihazlar ve hizmetler](/config/integrations/integration/spook) altından uyandırabilirsiniz.",
             "not_needed": "Burada artık kurulacak bir şey yok: bu cihazla zaten başka bir şey ilgileniyor.",
             "handed_off": "Buradan sonrasını {name} kurulumu devralıyor.",
             "not_accepted": "{name} yüklendi ama bu cihazı kabul etmedi: {reason}\n\nSpook, Home Assistant yeniden başlayana kadar bu cihaz için onu bir daha önermez.",
@@ -599,11 +599,11 @@
         },
         "step": {
             "user": {
-                "title": "Böö! Ben Spook, kankan 👻",
+                "title": "Böö! Ben Spook, kankan",
                 "description": "Home Assistant'ınızda hayalet ararım: otomasyonlarınızın, senaryolarınızın ve gösterge panellerinizin hâlâ kullandığı ama artık var olmayan şeyler. Bir de kimsenin temizlemediği artıklar. Bulduklarımı Onarımlar altında bulursunuz.\n\nAyrıca otomasyonlarınız için ek eylemler, tetikleyiciler, koşullar ve yardımcılar getiririm.\n\nDürüst olayım: Home Assistant'ın kendisinin bir parçası değilim. Beni içeri aldıktan sonra bir şey tuhaf davranırsa [bana söyleyin]({issue_tracker_url}).\n\nİçeri süzüleyim mi?"
             },
             "already_configured": {
-                "title": "Spook uyuyor 👻",
+                "title": "Spook uyuyor",
                 "description": "Spook zaten kurulu ama biri onu kapatmış. Uyandıralım mı?",
                 "menu_options": {
                     "enable_existing": "Spook'u uyandır",
@@ -636,7 +636,7 @@
             }
         },
         "create_entry": {
-            "welcome": "İçerideyim 👻\n\nEtrafa bakmam için bana birkaç dakika verin. Muhtemelen birkaç şey bulacağım. Onlar zaten oradaydı. Bugün hiçbir şey bozulmadı. Onları [Onarımlar](/config/repairs) altında bulursunuz.\n\nEvinizin nasıl olduğunu bir sayıyla görmek ister misiniz? [Panelimi açın](/spook). Daha sonra onu kenar çubuğunda **Spook** olarak bulursunuz. Orada değil mi? **Ayarlar** > **Cihazlar ve hizmetler** > **Spook** bölümüne gidin ve **Spook ayarları**'nı seçin.\n\nBenimle yeni mi tanışıyorsunuz? [İlk on dakikanız]({documentation_url}/usage) size etrafı gösterir."
+            "welcome": "İçerideyim\n\nEtrafa bakmam için bana birkaç dakika verin. Muhtemelen birkaç şey bulacağım. Onlar zaten oradaydı. Bugün hiçbir şey bozulmadı. Onları [Onarımlar](/config/repairs) altında bulursunuz.\n\nEvinizin nasıl olduğunu bir sayıyla görmek ister misiniz? [Panelimi açın](/spook). Daha sonra onu kenar çubuğunda **Spook** olarak bulursunuz. Orada değil mi? **Ayarlar** > **Cihazlar ve hizmetler** > **Spook** bölümüne gidin ve **Spook ayarları**'nı seçin.\n\nBenimle yeni mi tanışıyorsunuz? [İlk on dakikanız]({documentation_url}/usage) size etrafı gösterir."
         },
         "error": {
             "not_installed": "{name} henüz yüklü değil. Önce Marketplace'ten yükleyin, sonra Devam'ı seçin."
@@ -1040,7 +1040,7 @@
             "message": "Değiştirilecek bir minimum, maksimum ya da adım verin."
         },
         "spooked": {
-            "message": "Hayalet çarptı! 👻"
+            "message": "Hayalet çarptı!"
         },
         "timer_not_editable": {
             "message": "Bu zamanlayıcı düzenlenemez: {entity_id}."
@@ -1805,42 +1805,42 @@
     "issues": {
         "alert_unknown_entity_references": {
             "title": "{alert} artık olmayan bir varlığı izliyor",
-            "description": "{alert} (`{entity_id}`), bulamadığım bir varlığı izliyor.\n\n{entities}\n\nUyarı, tetiklenmesini bekleyeceğiniz durumlarda bile sessiz kalır.\n\nYapılandırmanızın `alert:` bölümünde uyarıyı izlemesini istediğiniz varlığa yönlendirin.\n\nSpook 👻 Kankan."
+            "description": "{alert} (`{entity_id}`), bulamadığım bir varlığı izliyor.\n\n{entities}\n\nUyarı, tetiklenmesini bekleyeceğiniz durumlarda bile sessiz kalır.\n\nYapılandırmanızın `alert:` bölümünde uyarıyı izlemesini istediğiniz varlığa yönlendirin.\n\nSpook Kankan."
         },
         "alert_unknown_notifiers": {
             "title": "{alert} artık olmayan eylemler üzerinden bildirim gönderiyor",
-            "description": "{alert} (`{entity_id}`), bulamadığım eylemler üzerinden bildirim gönderiyor.\n\n{notifiers}\n\nUyarı hâlâ tetikleniyor, ama bu bildirimler hiç ulaşmıyor.\n\nUyarının `notifiers:` listesinde yerlerine geçen bildirim eylemlerini seçin ya da eskilerini çıkarın.\n\nSpook 👻 Kankan."
+            "description": "{alert} (`{entity_id}`), bulamadığım eylemler üzerinden bildirim gönderiyor.\n\n{notifiers}\n\nUyarı hâlâ tetikleniyor, ama bu bildirimler hiç ulaşmıyor.\n\nUyarının `notifiers:` listesinde yerlerine geçen bildirim eylemlerini seçin ya da eskilerini çıkarın.\n\nSpook Kankan."
         },
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`), evinizde bulamadığım alanları kullanıyor.\n\n{areas}\n\nBu alanlar artık bir adıma hangi cihazları kullanacağını söylemiyor.\n\n[otomasyonu düzenleyin]({edit}) ve kastettiğiniz alanları seçin ya da eskilerini kaldırın.\n\nSpook 👻 Kankan.",
+            "description": "[{automation}]({edit}) (`{entity_id}`), evinizde bulamadığım alanları kullanıyor.\n\n{areas}\n\nBu alanlar artık bir adıma hangi cihazları kullanacağını söylemiyor.\n\n[otomasyonu düzenleyin]({edit}) ve kastettiğiniz alanları seçin ya da eskilerini kaldırın.\n\nSpook Kankan.",
             "title": "{automation} artık olmayan alanları kullanıyor"
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`), bulamadığım koşulları kullanıyor.\n\n{conditions}\n\nBir koşul türü eksik olduğu sürece Home Assistant bu otomasyonu yükleyemez.\n\n[otomasyonu düzenleyin]({edit}) ve başka bir koşul seçin ya da onu sağlayan entegrasyonu geri getirin.\n\nSpook 👻 Kankan.",
+            "description": "[{automation}]({edit}) (`{entity_id}`), bulamadığım koşulları kullanıyor.\n\n{conditions}\n\nBir koşul türü eksik olduğu sürece Home Assistant bu otomasyonu yükleyemez.\n\n[otomasyonu düzenleyin]({edit}) ve başka bir koşul seçin ya da onu sağlayan entegrasyonu geri getirin.\n\nSpook Kankan.",
             "title": "{automation} bulamadığım koşulları kullanıyor"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`), evinizde bulamadığım cihazları kullanıyor.\n\n{devices}\n\nBu cihazları kullanan adımlar artık onlara ulaşamıyor.\n\n[otomasyonu düzenleyin]({edit}) ve yerlerine geçen cihazları seçin ya da artık geçerli olmayan adımları kaldırın.\n\nSpook 👻 Kankan.",
+            "description": "[{automation}]({edit}) (`{entity_id}`), evinizde bulamadığım cihazları kullanıyor.\n\n{devices}\n\nBu cihazları kullanan adımlar artık onlara ulaşamıyor.\n\n[otomasyonu düzenleyin]({edit}) ve yerlerine geçen cihazları seçin ya da artık geçerli olmayan adımları kaldırın.\n\nSpook Kankan.",
             "title": "{automation} artık olmayan cihazları kullanıyor"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`), evinizde bulamadığım varlık adlarını hâlâ kullanıyor.\n\n{entities}\n\nBu adları kullanan adımlar artık hedeflerine ulaşamıyor.\n\n[otomasyonu düzenleyin]({edit}) ve yerlerine geçenleri seçin ya da onları kullanan adımlardan kaldırın.\n\nSpook 👻 Kankan.",
+            "description": "[{automation}]({edit}) (`{entity_id}`), evinizde bulamadığım varlık adlarını hâlâ kullanıyor.\n\n{entities}\n\nBu adları kullanan adımlar artık hedeflerine ulaşamıyor.\n\n[otomasyonu düzenleyin]({edit}) ve yerlerine geçenleri seçin ya da onları kullanan adımlardan kaldırın.\n\nSpook Kankan.",
             "title": "{automation} artık olmayan şeyleri kullanıyor"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`), evinizde bulamadığım katları kullanıyor.\n\n{floors}\n\nBu katlar artık bir adıma hangi cihazları kullanacağını söylemiyor.\n\n[otomasyonu düzenleyin]({edit}) ve kastettiğiniz katları seçin ya da eskilerini kaldırın.\n\nSpook 👻 Kankan.",
+            "description": "[{automation}]({edit}) (`{entity_id}`), evinizde bulamadığım katları kullanıyor.\n\n{floors}\n\nBu katlar artık bir adıma hangi cihazları kullanacağını söylemiyor.\n\n[otomasyonu düzenleyin]({edit}) ve kastettiğiniz katları seçin ya da eskilerini kaldırın.\n\nSpook Kankan.",
             "title": "{automation} artık olmayan katları kullanıyor"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`), evinizde bulamadığım etiketleri kullanıyor.\n\n{labels}\n\nBu etiketleri kullanan adımlar artık bu etiketlerle hiçbir şey bulamıyor.\n\n[otomasyonu düzenleyin]({edit}) ve kastettiğiniz etiketleri seçin ya da eskilerini kaldırın.\n\nSpook 👻 Kankan.",
+            "description": "[{automation}]({edit}) (`{entity_id}`), evinizde bulamadığım etiketleri kullanıyor.\n\n{labels}\n\nBu etiketleri kullanan adımlar artık bu etiketlerle hiçbir şey bulamıyor.\n\n[otomasyonu düzenleyin]({edit}) ve kastettiğiniz etiketleri seçin ya da eskilerini kaldırın.\n\nSpook Kankan.",
             "title": "{automation} artık olmayan etiketleri kullanıyor"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`), Home Assistant'ta bulamadığım eylemleri çağırıyor.\n\n{services}\n\nBu eylemlerden birini çağıran bir adım onu çalıştıramaz.\n\n[otomasyonu düzenleyin]({edit}) ve yerlerine geçen eylemleri seçin ya da onları sağlayan entegrasyonu geri getirin.\n\nSpook 👻 Kankan.",
+            "description": "[{automation}]({edit}) (`{entity_id}`), Home Assistant'ta bulamadığım eylemleri çağırıyor.\n\n{services}\n\nBu eylemlerden birini çağıran bir adım onu çalıştıramaz.\n\n[otomasyonu düzenleyin]({edit}) ve yerlerine geçen eylemleri seçin ya da onları sağlayan entegrasyonu geri getirin.\n\nSpook Kankan.",
             "title": "{automation} artık olmayan eylemleri çağırıyor"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`), bulamadığım tetikleyicileri kullanıyor.\n\n{triggers}\n\nBir tetikleyici türü eksik olduğu sürece Home Assistant bu otomasyonu yükleyemez.\n\n[otomasyonu düzenleyin]({edit}) ve başka bir tetikleyici seçin ya da onu sağlayan entegrasyonu geri getirin.\n\nSpook 👻 Kankan.",
+            "description": "[{automation}]({edit}) (`{entity_id}`), bulamadığım tetikleyicileri kullanıyor.\n\n{triggers}\n\nBir tetikleyici türü eksik olduğu sürece Home Assistant bu otomasyonu yükleyemez.\n\n[otomasyonu düzenleyin]({edit}) ve başka bir tetikleyici seçin ya da onu sağlayan entegrasyonu geri getirin.\n\nSpook Kankan.",
             "title": "{automation} bulamadığım tetikleyicileri kullanıyor"
         },
         "empty_areas": {
@@ -1849,7 +1849,7 @@
                 "step": {
                     "init": {
                         "title": "Boş alan: {area}",
-                        "description": "{area} alanında hiç cihaz, hiç varlık yok ve hiçbir şey ondan bahsetmiyor.\n\nKaldırın ya da tutun, Spook da artık bunu göstermeyi bıraksın.\n\nSpook 👻 Kankan.",
+                        "description": "{area} alanında hiç cihaz, hiç varlık yok ve hiçbir şey ondan bahsetmiyor.\n\nKaldırın ya da tutun, Spook da artık bunu göstermeyi bıraksın.\n\nSpook Kankan.",
                         "menu_options": {
                             "remove": "Bu boş alanı kaldır",
                             "ignore": "Kalsın, bana söylemeyi bırak",
@@ -1870,7 +1870,7 @@
                 "step": {
                     "init": {
                         "title": "Boş kat: {floor}",
-                        "description": "{floor} katında hiç alan yok ve hiçbir şey ondan bahsetmiyor.\n\nKaldırın ya da tutun, Spook da artık bunu göstermeyi bıraksın.\n\nSpook 👻 Kankan.",
+                        "description": "{floor} katında hiç alan yok ve hiçbir şey ondan bahsetmiyor.\n\nKaldırın ya da tutun, Spook da artık bunu göstermeyi bıraksın.\n\nSpook Kankan.",
                         "menu_options": {
                             "remove": "Bu boş katı kaldır",
                             "ignore": "Kalsın, bana söylemeyi bırak",
@@ -1891,7 +1891,7 @@
                 "step": {
                     "init": {
                         "title": "Enerji paneliniz bulamadığım varlıkları kullanıyor",
-                        "description": "Enerji paneliniz bulamadığım varlıkları kullanıyor.\n\n{entities}\n\nPanel bunlardan yeni okuma almıyor. Bir sensör yeniden adlandırıldıysa, geçmişinin panelde kalması için onu [Enerji ayarlarında](/config/energy) yeniden seçin.\n\nSilinmiş olarak işaretlenen girişleri çıkarabilirim. Bir sayacı kaldırmak, kaynağını ya da cihazını geçmişiyle birlikte panelden çıkarır. Bir fiyatı ya da maliyeti kaldırmak yalnızca o ayarı temizler. İstatistikler kayıtlı kalır. Diğer girişleri kendiniz kontrol edin ya da bana onları atlamamı söyleyin.\n\nSpook 👻 Kankan.",
+                        "description": "Enerji paneliniz bulamadığım varlıkları kullanıyor.\n\n{entities}\n\nPanel bunlardan yeni okuma almıyor. Bir sensör yeniden adlandırıldıysa, geçmişinin panelde kalması için onu [Enerji ayarlarında](/config/energy) yeniden seçin.\n\nSilinmiş olarak işaretlenen girişleri çıkarabilirim. Bir sayacı kaldırmak, kaynağını ya da cihazını geçmişiyle birlikte panelden çıkarır. Bir fiyatı ya da maliyeti kaldırmak yalnızca o ayarı temizler. İstatistikler kayıtlı kalır. Diğer girişleri kendiniz kontrol edin ya da bana onları atlamamı söyleyin.\n\nSpook Kankan.",
                         "menu_options": {
                             "remove": "Silinenleri enerji yapılandırmasından çıkar",
                             "manage": "Kendim yapayım",
@@ -1913,7 +1913,7 @@
                 "step": {
                     "init": {
                         "title": "{group} grubunda eksik üyeler var",
-                        "description": "{group} (`{entity_id}`) grubunda bulamadığım üyeler var.\n\n{entities}\n\nEksik üyeler durumlarıyla gruba katkıda bulunamaz.\n\nArayüzde oluşturulmuş bir grup için yeniden adlandırılmış bir üyeyi yeni varlık kimliğiyle değiştirebilirim. Bir üyeyi yalnızca Home Assistant onu silinmiş olarak işaretlediyse kaldırırım. Diğerleri henüz orada olmayabilir, örneğin hâlâ başlamakta olan bir entegrasyonun varlığı, bu yüzden onları kendiniz kontrol edin. Ya da bana onları atlamamı söyleyin.\n\nSpook 👻 Kankan.",
+                        "description": "{group} (`{entity_id}`) grubunda bulamadığım üyeler var.\n\n{entities}\n\nEksik üyeler durumlarıyla gruba katkıda bulunamaz.\n\nArayüzde oluşturulmuş bir grup için yeniden adlandırılmış bir üyeyi yeni varlık kimliğiyle değiştirebilirim. Bir üyeyi yalnızca Home Assistant onu silinmiş olarak işaretlediyse kaldırırım. Diğerleri henüz orada olmayabilir, örneğin hâlâ başlamakta olan bir entegrasyonun varlığı, bu yüzden onları kendiniz kontrol edin. Ya da bana onları atlamamı söyleyin.\n\nSpook Kankan.",
                         "menu_options": {
                             "remove": "Silinmiş üyeleri kaldır",
                             "manage": "Kendim düzelteyim",
@@ -1932,19 +1932,19 @@
             }
         },
         "homekit_unknown_entity_references": {
-            "description": "{bridge}, bulamadığım varlık adlarını içeren bir filtre kullanıyor.\n\n{entities}\n\nEski adıyla dahil edilmiş bir varlık Ev uygulamasından kaybolur. Eski adıyla gizlenmiş bir varlık yeniden görünebilir. Bir aksesuara bağlı bir sensör, örneğin pili ya da kapı zili, giderken aksesuarın o parçasını da beraberinde götürür.\n\n[HomeKit Bridge](/config/integrations/integration/homekit) sayfasını açın, bu köprüde **Yapılandır**'ı seçin ve varlıkları yeniden seçin. HomeKit sensörleri bir aksesuara kendi başına bağlar ve **Yapılandır** bu bağlantıları göstermez: sensöre eski varlık kimliğini geri verin ya da bu köprüyü kaldırıp yeniden ekleyin.\n\nSpook 👻 Kankan.",
+            "description": "{bridge}, bulamadığım varlık adlarını içeren bir filtre kullanıyor.\n\n{entities}\n\nEski adıyla dahil edilmiş bir varlık Ev uygulamasından kaybolur. Eski adıyla gizlenmiş bir varlık yeniden görünebilir. Bir aksesuara bağlı bir sensör, örneğin pili ya da kapı zili, giderken aksesuarın o parçasını da beraberinde götürür.\n\n[HomeKit Bridge](/config/integrations/integration/homekit) sayfasını açın, bu köprüde **Yapılandır**'ı seçin ve varlıkları yeniden seçin. HomeKit sensörleri bir aksesuara kendi başına bağlar ve **Yapılandır** bu bağlantıları göstermez: sensöre eski varlık kimliğini geri verin ya da bu köprüyü kaldırıp yeniden ekleyin.\n\nSpook Kankan.",
             "title": "{bridge} artık olmayan varlıkları adlandırıyor"
         },
         "homekit_unknown_entity_references_yaml": {
-            "description": "{bridge}, bulamadığım varlık adlarını içeren bir filtre kullanıyor.\n\n{entities}\n\nEski adıyla dahil edilmiş bir varlık Ev uygulamasından kaybolur. Eski adıyla gizlenmiş bir varlık yeniden görünebilir. Bir aksesuara bağlı bir sensör, örneğin pili ya da kapı zili, giderken aksesuarın o parçasını da beraberinde götürür.\n\nYAML yapılandırmanızda `homekit:` altındaki bu köprünün `filter` ayarını düzenleyin. Eski adları değiştirin ya da çıkarın. Bağlı bir sensör, bağlı olduğu aksesuarın `entity_config` ayarındadır.\n\nSpook 👻 Kankan.",
+            "description": "{bridge}, bulamadığım varlık adlarını içeren bir filtre kullanıyor.\n\n{entities}\n\nEski adıyla dahil edilmiş bir varlık Ev uygulamasından kaybolur. Eski adıyla gizlenmiş bir varlık yeniden görünebilir. Bir aksesuara bağlı bir sensör, örneğin pili ya da kapı zili, giderken aksesuarın o parçasını da beraberinde götürür.\n\nYAML yapılandırmanızda `homekit:` altındaki bu köprünün `filter` ayarını düzenleyin. Eski adları değiştirin ya da çıkarın. Bağlı bir sensör, bağlı olduğu aksesuarın `entity_config` ayarındadır.\n\nSpook Kankan.",
             "title": "{bridge} artık olmayan varlıkları adlandırıyor"
         },
         "lovelace_missing_resources": {
-            "description": "Bu gösterge paneli kaynakları bulamadığım dosyaları gösteriyor.\n\n{resources}\n\nBunlardan birine ihtiyaç duyan bir kart yüklenmez. Genelde özel kart kaldırılmış ve kaynağı geride kalmıştır.\n\n[Kaynaklar sayfasını](/config/lovelace/resources) açın ve bu kaynakları düzeltin ya da kaldırın. Sayfa, Gösterge panelleri sayfasında sağ üstteki üç noktanın arkasındadır.\n\nSpook 👻 Kankan.",
+            "description": "Bu gösterge paneli kaynakları bulamadığım dosyaları gösteriyor.\n\n{resources}\n\nBunlardan birine ihtiyaç duyan bir kart yüklenmez. Genelde özel kart kaldırılmış ve kaynağı geride kalmıştır.\n\n[Kaynaklar sayfasını](/config/lovelace/resources) açın ve bu kaynakları düzeltin ya da kaldırın. Sayfa, Gösterge panelleri sayfasında sağ üstteki üç noktanın arkasındadır.\n\nSpook Kankan.",
             "title": "Gösterge paneli kaynakları artık olmayan dosyaları gösteriyor"
         },
         "lovelace_missing_resources_yaml": {
-            "description": "Bu gösterge paneli kaynakları bulamadığım dosyaları gösteriyor.\n\n{resources}\n\nBunlardan birine ihtiyaç duyan bir kart yüklenmez. Genelde özel kart kaldırılmış ve kaynağı geride kalmıştır.\n\nBu kaynaklar YAML yapılandırmanızda duruyor. Gösterge paneli yapılandırmanızın `resources:` bölümünde onları düzeltin ya da kaldırın.\n\nSpook 👻 Kankan.",
+            "description": "Bu gösterge paneli kaynakları bulamadığım dosyaları gösteriyor.\n\n{resources}\n\nBunlardan birine ihtiyaç duyan bir kart yüklenmez. Genelde özel kart kaldırılmış ve kaynağı geride kalmıştır.\n\nBu kaynaklar YAML yapılandırmanızda duruyor. Gösterge paneli yapılandırmanızın `resources:` bölümünde onları düzeltin ya da kaldırın.\n\nSpook Kankan.",
             "title": "Gösterge paneli kaynakları artık olmayan dosyaları gösteriyor"
         },
         "lovelace_duplicate_resources": {
@@ -1953,7 +1953,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} birden fazla kez gösterge paneli kaynağı olarak ekli",
-                        "description": "Bu gösterge paneli kaynağı birden fazla kez listelenmiş. Listelenme sayısı: {count}\n\n{resources}\n\nTarayıcı her kopyayı yükler. Kart kendini ilkinde kaydeder ve sonraki başarısız olur, bu da bozuk bir kart gibi görünür. Genelde yeni bir sürümün kaynağı eskisinin yanına eklenmiştir.\n\nFazla kopyaları temizleyip en son ekleneni tutabilirim.\n\nSpook 👻 Kankan.",
+                        "description": "Bu gösterge paneli kaynağı birden fazla kez listelenmiş. Listelenme sayısı: {count}\n\n{resources}\n\nTarayıcı her kopyayı yükler. Kart kendini ilkinde kaydeder ve sonraki başarısız olur, bu da bozuk bir kart gibi görünür. Genelde yeni bir sürümün kaynağı eskisinin yanına eklenmiştir.\n\nFazla kopyaları temizleyip en son ekleneni tutabilirim.\n\nSpook Kankan.",
                         "menu_options": {
                             "remove": "Fazla kopyaları temizle, en yenisini tut",
                             "ignore": "Bırak kalsınlar, bana söylemeyi bırak",
@@ -1969,15 +1969,15 @@
             }
         },
         "lovelace_unknown_area_references": {
-            "description": "{dashboard}, evinizde bulamadığım alanları kullanıyor.\n\n{areas}\n\nBu alanları kullanan kartlar içlerindeki cihazları bulamaz.\n\n[Gösterge panelini düzenleyin]({edit}) ve kastettiğiniz alanları seçin ya da eskilerini kaldırın.\n\nSpook 👻 Kankan.",
+            "description": "{dashboard}, evinizde bulamadığım alanları kullanıyor.\n\n{areas}\n\nBu alanları kullanan kartlar içlerindeki cihazları bulamaz.\n\n[Gösterge panelini düzenleyin]({edit}) ve kastettiğiniz alanları seçin ya da eskilerini kaldırın.\n\nSpook Kankan.",
             "title": "{dashboard} artık olmayan alanları kullanıyor"
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}), evinizde bulamadığım varlık adlarını hâlâ kullanıyor.\n\n{entities}\n\nKartlar bu adlarla güncel bir değer gösteremez ya da hiçbir şeyi kontrol edemez.\n\n[Gösterge panelini düzenleyin]({edit}) ve güncel varlıkları seçin ya da eskilerini onları kullanan kartlardan kaldırın.\n\nSpook 👻 Kankan.",
+            "description": "[{dashboard}]({edit}), evinizde bulamadığım varlık adlarını hâlâ kullanıyor.\n\n{entities}\n\nKartlar bu adlarla güncel bir değer gösteremez ya da hiçbir şeyi kontrol edemez.\n\n[Gösterge panelini düzenleyin]({edit}) ve güncel varlıkları seçin ya da eskilerini onları kullanan kartlardan kaldırın.\n\nSpook Kankan.",
             "title": "{dashboard} artık olmayan şeyleri kullanıyor"
         },
         "lovelace_unknown_service_references": {
-            "description": "[{dashboard}]({edit}), Home Assistant'ta bulamadığım eylemleri çağırıyor.\n\n{services}\n\nBu eylemlerden birini çağıran bir düğme, onu seçtiğinizde hiçbir şey yapmaz.\n\n[Gösterge panelini düzenleyin]({edit}) ve yerlerine geçen eylemleri seçin ya da onları sağlayan entegrasyonu geri getirin.\n\nSpook 👻 Kankan.",
+            "description": "[{dashboard}]({edit}), Home Assistant'ta bulamadığım eylemleri çağırıyor.\n\n{services}\n\nBu eylemlerden birini çağıran bir düğme, onu seçtiğinizde hiçbir şey yapmaz.\n\n[Gösterge panelini düzenleyin]({edit}) ve yerlerine geçen eylemleri seçin ya da onları sağlayan entegrasyonu geri getirin.\n\nSpook Kankan.",
             "title": "{dashboard} artık olmayan eylemleri çağırıyor"
         },
         "min_max_unknown_sources": {
@@ -1986,7 +1986,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} bulamadığım sensörleri kullanıyor",
-                        "description": "{helper} (`{entity_id}`), bulamadığım sensörlerden gelen okumaları birleştiriyor.\n\n{sources}\n\nBu sensörler sonuca hiçbir okuma katmıyor.\n\nYardımcı ayarlarında yerlerine geçen sensörleri seçin, silinmiş olarak işaretlenenleri benim kaldırmama izin verin ya da bana onları atlamamı söyleyin.\n\nSpook 👻 Kankan.",
+                        "description": "{helper} (`{entity_id}`), bulamadığım sensörlerden gelen okumaları birleştiriyor.\n\n{sources}\n\nBu sensörler sonuca hiçbir okuma katmıyor.\n\nYardımcı ayarlarında yerlerine geçen sensörleri seçin, silinmiş olarak işaretlenenleri benim kaldırmama izin verin ya da bana onları atlamamı söyleyin.\n\nSpook Kankan.",
                         "menu_options": {
                             "remove": "Silinmiş üyeleri kaldır",
                             "manage": "Kendim düzelteyim",
@@ -2003,7 +2003,7 @@
             }
         },
         "notify_unknown_group_members": {
-            "description": "`{group}` bildirim grubu, bulamadığım eylemler üzerinden mesaj gönderiyor.\n\n{members}\n\nDiğer üyeler bildirimlerini almaya devam ediyor. Bu alıcılar hiçbir şey almıyor.\n\nGrubun `services:` listesinde güncel bildirim eylemlerini kullanın ya da eskilerini çıkarın.\n\nSpook 👻 Kankan.",
+            "description": "`{group}` bildirim grubu, bulamadığım eylemler üzerinden mesaj gönderiyor.\n\n{members}\n\nDiğer üyeler bildirimlerini almaya devam ediyor. Bu alıcılar hiçbir şey almıyor.\n\nGrubun `services:` listesinde güncel bildirim eylemlerini kullanın ya da eskilerini çıkarın.\n\nSpook Kankan.",
             "title": "{group} artık olmayan eylemler üzerinden bildirim gönderiyor"
         },
         "orphaned_statistics": {
@@ -2012,7 +2012,7 @@
                 "step": {
                     "init": {
                         "title": "Varlığı olmayan uzun vadeli istatistikler",
-                        "description": "Home Assistant bunlar için uzun vadeli istatistikler tutuyor ve artık onlara ait bir varlık yok.\n\n{statistics}\n\nGenelde bir sensör kaldırılmış ve geçmişi kalmıştır. Veritabanınızda yer kaplarlar ve grafiklerde ve enerji panelinde seçenek olarak görünürler.\n\nOnları temizleyebilirim. Bu, geçmişi kalıcı olarak siler, bu yüzden önce yeniden bakarım ve bu arada geri gelen her şeye dokunmam.\n\nSpook 👻 Kankan.",
+                        "description": "Home Assistant bunlar için uzun vadeli istatistikler tutuyor ve artık onlara ait bir varlık yok.\n\n{statistics}\n\nGenelde bir sensör kaldırılmış ve geçmişi kalmıştır. Veritabanınızda yer kaplarlar ve grafiklerde ve enerji panelinde seçenek olarak görünürler.\n\nOnları temizleyebilirim. Bu, geçmişi kalıcı olarak siler, bu yüzden önce yeniden bakarım ve bu arada geri gelen her şeye dokunmam.\n\nSpook Kankan.",
                         "menu_options": {
                             "remove": "Bu istatistikleri temizle",
                             "manage": "Kendim yapayım",
@@ -2035,7 +2035,7 @@
                 "step": {
                     "init": {
                         "title": "{person} bulamadığım izleyicileri kullanıyor",
-                        "description": "{person}, bulamadığım cihaz izleyicilerini kullanıyor.\n\n{device_trackers}\n\nBu izleyiciler bu kişinin konumunu güncelleyemez.\n\nİzleyicileri kendiniz güncelleyin, silinmiş olarak işaretlenenleri benim kaldırmama izin verin ya da bana onları atlamamı söyleyin.\n\nSpook 👻 Kankan.",
+                        "description": "{person}, bulamadığım cihaz izleyicilerini kullanıyor.\n\n{device_trackers}\n\nBu izleyiciler bu kişinin konumunu güncelleyemez.\n\nİzleyicileri kendiniz güncelleyin, silinmiş olarak işaretlenenleri benim kaldırmama izin verin ya da bana onları atlamamı söyleyin.\n\nSpook Kankan.",
                         "menu_options": {
                             "remove": "Silinmiş cihaz izleyicilerini kaldır",
                             "ignore": "Kalsınlar, bana söylemeyi bırak",
@@ -2052,68 +2052,68 @@
             }
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name}, bulamadığım bölgeleri atlayacak şekilde ayarlanmış.\n\n{zones}\n\nBu adların hiçbir etkisi yok. Bir bölge yeniden adlandırıldıysa, içindeki kişiler artık atlanmıyor.\n\nYakınlık ayarlarını düzenleyin ve atlamak istediğiniz bölgeleri seçin ya da eski adları çıkarın.\n\nSpook 👻 Kankan.",
+            "description": "{name}, bulamadığım bölgeleri atlayacak şekilde ayarlanmış.\n\n{zones}\n\nBu adların hiçbir etkisi yok. Bir bölge yeniden adlandırıldıysa, içindeki kişiler artık atlanmıyor.\n\nYakınlık ayarlarını düzenleyin ve atlamak istediğiniz bölgeleri seçin ya da eski adları çıkarın.\n\nSpook Kankan.",
             "title": "{name} artık olmayan bölgeleri atlıyor"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name}, bulamadığım kişileri ya da cihaz izleyicilerini takip ediyor.\n\n{entities}\n\nYakınlık onlar için mesafeleri güncelleyemez.\n\nYakınlık ayarlarını düzenleyin ve güncel kişileri ya da izleyicileri seçin veya eskilerini çıkarın.\n\nSpook 👻 Kankan.",
+            "description": "{name}, bulamadığım kişileri ya da cihaz izleyicilerini takip ediyor.\n\n{entities}\n\nYakınlık onlar için mesafeleri güncelleyemez.\n\nYakınlık ayarlarını düzenleyin ve güncel kişileri ya da izleyicileri seçin veya eskilerini çıkarın.\n\nSpook Kankan.",
             "title": "{name} artık olmayan kişileri ya da cihazları takip ediyor"
         },
         "proximity_unknown_zone": {
-            "description": "{name}, bulamadığım bir bölgeye olan mesafeyi ölçüyor: `{zone}`.\n\nO bölge olmadan Yakınlık kimsenin ne kadar uzakta olduğunu söyleyemez.\n\nBölge, Yakınlık kurulurken sabitlenir. Bu Yakınlık kurulumunu kaldırın ve hâlâ ihtiyacınız varsa güncel bölgeyle yeniden kurun.\n\nSpook 👻 Kankan.",
+            "description": "{name}, bulamadığım bir bölgeye olan mesafeyi ölçüyor: `{zone}`.\n\nO bölge olmadan Yakınlık kimsenin ne kadar uzakta olduğunu söyleyemez.\n\nBölge, Yakınlık kurulurken sabitlenir. Bu Yakınlık kurulumunu kaldırın ve hâlâ ihtiyacınız varsa güncel bölgeyle yeniden kurun.\n\nSpook Kankan.",
             "title": "{zone} artık yok"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}), evinizde bulamadığım varlık adlarını hâlâ kullanıyor.\n\n{entities}\n\nSahneyi etkinleştirmek bu varlıkları değiştiremez.\n\n[Sahneyi düzenleyin]({edit}) ve yerlerine geçen varlıkları seçin ya da onları sahneden çıkarın.\n\nSpook 👻 Kankan.",
+            "description": "[{scene}]({edit}), evinizde bulamadığım varlık adlarını hâlâ kullanıyor.\n\n{entities}\n\nSahneyi etkinleştirmek bu varlıkları değiştiremez.\n\n[Sahneyi düzenleyin]({edit}) ve yerlerine geçen varlıkları seçin ya da onları sahneden çıkarın.\n\nSpook Kankan.",
             "title": "{scene} artık olmayan şeyleri kullanıyor"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`), evinizde bulamadığım alanları kullanıyor.\n\n{areas}\n\nBu alanlar artık bir adıma hangi cihazları kullanacağını söylemiyor.\n\n[senaryoyu düzenleyin]({edit}) ve kastettiğiniz alanları seçin ya da eskilerini kaldırın.\n\nSpook 👻 Kankan.",
+            "description": "[{script}]({edit}) (`{entity_id}`), evinizde bulamadığım alanları kullanıyor.\n\n{areas}\n\nBu alanlar artık bir adıma hangi cihazları kullanacağını söylemiyor.\n\n[senaryoyu düzenleyin]({edit}) ve kastettiğiniz alanları seçin ya da eskilerini kaldırın.\n\nSpook Kankan.",
             "title": "{script} artık olmayan alanları kullanıyor"
         },
         "script_unknown_condition_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`), bulamadığım koşulları kullanıyor.\n\n{conditions}\n\nBir koşul türü eksik olduğu sürece Home Assistant bu senaryoyu yükleyemez.\n\n[senaryoyu düzenleyin]({edit}) ve başka bir koşul seçin ya da onu sağlayan entegrasyonu geri getirin.\n\nSpook 👻 Kankan.",
+            "description": "[{script}]({edit}) (`{entity_id}`), bulamadığım koşulları kullanıyor.\n\n{conditions}\n\nBir koşul türü eksik olduğu sürece Home Assistant bu senaryoyu yükleyemez.\n\n[senaryoyu düzenleyin]({edit}) ve başka bir koşul seçin ya da onu sağlayan entegrasyonu geri getirin.\n\nSpook Kankan.",
             "title": "{script} bulamadığım koşulları kullanıyor"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`), evinizde bulamadığım cihazları kullanıyor.\n\n{devices}\n\nBu cihazları kullanan adımlar artık onlara ulaşamıyor.\n\n[senaryoyu düzenleyin]({edit}) ve yerlerine geçen cihazları seçin ya da artık geçerli olmayan adımları kaldırın.\n\nSpook 👻 Kankan.",
+            "description": "[{script}]({edit}) (`{entity_id}`), evinizde bulamadığım cihazları kullanıyor.\n\n{devices}\n\nBu cihazları kullanan adımlar artık onlara ulaşamıyor.\n\n[senaryoyu düzenleyin]({edit}) ve yerlerine geçen cihazları seçin ya da artık geçerli olmayan adımları kaldırın.\n\nSpook Kankan.",
             "title": "{script} artık olmayan cihazları kullanıyor"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`), evinizde bulamadığım varlık adlarını hâlâ kullanıyor.\n\n{entities}\n\nBu adları kullanan adımlar artık hedeflerine ulaşamıyor.\n\n[senaryoyu düzenleyin]({edit}) ve yerlerine geçenleri seçin ya da onları kullanan adımlardan kaldırın.\n\nSpook 👻 Kankan.",
+            "description": "[{script}]({edit}) (`{entity_id}`), evinizde bulamadığım varlık adlarını hâlâ kullanıyor.\n\n{entities}\n\nBu adları kullanan adımlar artık hedeflerine ulaşamıyor.\n\n[senaryoyu düzenleyin]({edit}) ve yerlerine geçenleri seçin ya da onları kullanan adımlardan kaldırın.\n\nSpook Kankan.",
             "title": "{script} artık olmayan şeyleri kullanıyor"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`), evinizde bulamadığım katları kullanıyor.\n\n{floors}\n\nBu katlar artık bir adıma hangi cihazları kullanacağını söylemiyor.\n\n[senaryoyu düzenleyin]({edit}) ve kastettiğiniz katları seçin ya da eskilerini kaldırın.\n\nSpook 👻 Kankan.",
+            "description": "[{script}]({edit}) (`{entity_id}`), evinizde bulamadığım katları kullanıyor.\n\n{floors}\n\nBu katlar artık bir adıma hangi cihazları kullanacağını söylemiyor.\n\n[senaryoyu düzenleyin]({edit}) ve kastettiğiniz katları seçin ya da eskilerini kaldırın.\n\nSpook Kankan.",
             "title": "{script} artık olmayan katları kullanıyor"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`), evinizde bulamadığım etiketleri kullanıyor.\n\n{labels}\n\nBu etiketleri kullanan adımlar artık bu etiketlerle hiçbir şey bulamıyor.\n\n[senaryoyu düzenleyin]({edit}) ve kastettiğiniz etiketleri seçin ya da eskilerini kaldırın.\n\nSpook 👻 Kankan.",
+            "description": "[{script}]({edit}) (`{entity_id}`), evinizde bulamadığım etiketleri kullanıyor.\n\n{labels}\n\nBu etiketleri kullanan adımlar artık bu etiketlerle hiçbir şey bulamıyor.\n\n[senaryoyu düzenleyin]({edit}) ve kastettiğiniz etiketleri seçin ya da eskilerini kaldırın.\n\nSpook Kankan.",
             "title": "{script} artık olmayan etiketleri kullanıyor"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`), Home Assistant'ta bulamadığım eylemleri çağırıyor.\n\n{services}\n\nBu eylemlerden birini çağıran bir adım onu çalıştıramaz.\n\n[senaryoyu düzenleyin]({edit}) ve yerlerine geçen eylemleri seçin ya da onları sağlayan entegrasyonu geri getirin.\n\nSpook 👻 Kankan.",
+            "description": "[{script}]({edit}) (`{entity_id}`), Home Assistant'ta bulamadığım eylemleri çağırıyor.\n\n{services}\n\nBu eylemlerden birini çağıran bir adım onu çalıştıramaz.\n\n[senaryoyu düzenleyin]({edit}) ve yerlerine geçen eylemleri seçin ya da onları sağlayan entegrasyonu geri getirin.\n\nSpook Kankan.",
             "title": "{script} artık olmayan eylemleri çağırıyor"
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`), bulamadığım tetikleyicileri kullanıyor.\n\n{triggers}\n\nBir tetikleyici türü eksik olduğu sürece Home Assistant bu senaryoyu yükleyemez.\n\n[senaryoyu düzenleyin]({edit}) ve başka bir tetikleyici seçin ya da onu sağlayan entegrasyonu geri getirin.\n\nSpook 👻 Kankan.",
+            "description": "[{script}]({edit}) (`{entity_id}`), bulamadığım tetikleyicileri kullanıyor.\n\n{triggers}\n\nBir tetikleyici türü eksik olduğu sürece Home Assistant bu senaryoyu yükleyemez.\n\n[senaryoyu düzenleyin]({edit}) ve başka bir tetikleyici seçin ya da onu sağlayan entegrasyonu geri getirin.\n\nSpook Kankan.",
             "title": "{script} bulamadığım tetikleyicileri kullanıyor"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`), evinizde bulamadığım varlık adlarını hâlâ kullanıyor.\n\n{entities}\n\nŞablon bu varlıklardan güncel bir değer okuyamaz.\n\nŞablon yardımcısını düzenleyin ve güncel varlık kimliklerini kullanın ya da eskilerini kaldırın.\n\nSpook 👻 Kankan.",
+            "description": "[{helper}]({edit}) (`{entity_id}`), evinizde bulamadığım varlık adlarını hâlâ kullanıyor.\n\n{entities}\n\nŞablon bu varlıklardan güncel bir değer okuyamaz.\n\nŞablon yardımcısını düzenleyin ve güncel varlık kimliklerini kullanın ya da eskilerini kaldırın.\n\nSpook Kankan.",
             "title": "{helper} artık olmayan şeyleri kullanıyor"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`), Home Assistant'ta bulamadığım eylemleri çağırıyor.\n\n{services}\n\nŞablon bu eylemleri çalıştıramaz.\n\nŞablon yardımcısını düzenleyin ve yerlerine geçecek eylemleri seçin ya da onları sağlayan entegrasyonu geri getirin.\n\nSpook 👻 Kankan.",
+            "description": "[{helper}]({edit}) (`{entity_id}`), Home Assistant'ta bulamadığım eylemleri çağırıyor.\n\n{services}\n\nŞablon bu eylemleri çalıştıramaz.\n\nŞablon yardımcısını düzenleyin ve yerlerine geçecek eylemleri seçin ya da onları sağlayan entegrasyonu geri getirin.\n\nSpook Kankan.",
             "title": "{helper} artık olmayan eylemleri çağırıyor"
         },
         "unknown_customized_entities": {
-            "description": "`customize:` ayarlarınız, bulamadığım varlıkların adını veriyor.\n\n{entities}\n\nBurada seçtiğiniz adlar, simgeler ya da diğer ayarlar artık hiçbir şeye uygulanmıyor.\n\nYapılandırmanızdaki `customize:` bölümünü düzenleyin. Ayarları güncel varlık kimliklerine taşıyın ya da artık ihtiyacınız olmayan girdileri kaldırın.\n\nSpook 👻 Kankan.",
+            "description": "`customize:` ayarlarınız, bulamadığım varlıkların adını veriyor.\n\n{entities}\n\nBurada seçtiğiniz adlar, simgeler ya da diğer ayarlar artık hiçbir şeye uygulanmıyor.\n\nYapılandırmanızdaki `customize:` bölümünü düzenleyin. Ayarları güncel varlık kimliklerine taşıyın ya da artık ihtiyacınız olmayan girdileri kaldırın.\n\nSpook Kankan.",
             "title": "Özelleştirmeleriniz artık olmayan varlıkların adını veriyor"
         },
         "unknown_engines": {
             "title": "{pipeline} artık olmayan ses motorları kullanıyor",
-            "description": "{pipeline}, bulamadığım ses motorlarına dayanıyor.\n\n{engines}\n\nBir sesli istek, bu motorlardan birine ihtiyaç duyan bir adıma geldiğinde durur.\n\nBu asistanı [Sesli asistanlar](/config/voice-assistants/assistants) altında açın ve eksik her motor için yerine başka birini seçin.\n\nSpook 👻 Kankan."
+            "description": "{pipeline}, bulamadığım ses motorlarına dayanıyor.\n\n{engines}\n\nBir sesli istek, bu motorlardan birine ihtiyaç duyan bir adıma geldiğinde durur.\n\nBu asistanı [Sesli asistanlar](/config/voice-assistants/assistants) altında açın ve eksik her motor için yerine başka birini seçin.\n\nSpook Kankan."
         },
         "unknown_helper_source_references": {
             "title": "{helper}, bulamadığım kaynaklar kullanıyor",
@@ -2121,7 +2121,7 @@
                 "step": {
                     "init": {
                         "title": "{helper}, bulamadığım kaynaklar kullanıyor",
-                        "description": "{helper} (`{domain}`, `{entity_id}`), bulamadığım kaynaklar kullanıyor.\n\n{sources}\n\nYardımcı bu kaynaklardan güncelleme alamıyor. {usage}\n\nKaynak ayarlarını kendiniz kontrol edin ya da bu yardımcıyı atlamamı söyleyin. Eksik kaynakların hepsi silinmiş olarak işaretlenmişse yardımcının tamamını kaldırabilirim.\n\nSpook 👻 Kankan.",
+                        "description": "{helper} (`{domain}`, `{entity_id}`), bulamadığım kaynaklar kullanıyor.\n\n{sources}\n\nYardımcı bu kaynaklardan güncelleme alamıyor. {usage}\n\nKaynak ayarlarını kendiniz kontrol edin ya da bu yardımcıyı atlamamı söyleyin. Eksik kaynakların hepsi silinmiş olarak işaretlenmişse yardımcının tamamını kaldırabilirim.\n\nSpook Kankan.",
                         "menu_options": {
                             "remove": "Bu yardımcıyı kaldır",
                             "manage": "Kendim düzelteyim",
@@ -2142,7 +2142,7 @@
                 "step": {
                     "init": {
                         "title": "Kullanılmayan taslak: {blueprint}",
-                        "description": "{blueprint} taslağı hiçbir {domain} tarafından kullanılmıyor.\n\nKaldırın ya da tutun, Spook da artık bundan bahsetmesin.\n\nSpook 👻 Kankan.",
+                        "description": "{blueprint} taslağı hiçbir {domain} tarafından kullanılmıyor.\n\nKaldırın ya da tutun, Spook da artık bundan bahsetmesin.\n\nSpook Kankan.",
                         "menu_options": {
                             "remove": "Bu kullanılmayan taslağı kaldır",
                             "ignore": "Kalsın, bana söylemeyi bırak",
@@ -2162,7 +2162,7 @@
                 "step": {
                     "init": {
                         "title": "Kullanılmayan etiket: {label}",
-                        "description": "{label} etiketi hiçbir varlığa, cihaza ya da alana uygulanmamış ve hiçbir şey ondan bahsetmiyor.\n\nKaldırın ya da tutun, Spook da artık onu göstermeyi bıraksın.\n\nSpook 👻 Kankan.",
+                        "description": "{label} etiketi hiçbir varlığa, cihaza ya da alana uygulanmamış ve hiçbir şey ondan bahsetmiyor.\n\nKaldırın ya da tutun, Spook da artık onu göstermeyi bıraksın.\n\nSpook Kankan.",
                         "menu_options": {
                             "remove": "Bu kullanılmayan etiketi kaldır",
                             "ignore": "Kalsın, bana söylemeyi bırak",
@@ -2194,7 +2194,7 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Yeniden başlatma gerekli",
-                        "description": "Spook 👻 kurulumu bitirebilsin diye Home Assistant'ın yeniden başlatılması gerekiyor.\n\nHome Assistant'ı şimdi yeniden başlatmak için Gönder'i seçin.\n\nSpook 👻 Kankan."
+                        "description": "Spook kurulumu bitirebilsin diye Home Assistant'ın yeniden başlatılması gerekiyor.\n\nHome Assistant'ı şimdi yeniden başlatmak için Gönder'i seçin.\n\nSpook Kankan."
                     }
                 }
             }
@@ -2205,7 +2205,7 @@
                 "step": {
                     "init": {
                         "title": "{area} alanında eksik bir sıcaklık sensörü var",
-                        "description": "{area} alanı, bulamadığım bir sıcaklık sensörü kullanıyor.\n\n{entities}\n\nAssist ve alan kartları ondan sıcaklık değeri alamıyor.\n\nAlan ayarlarında yerine başka bir sensör seçin ya da bunu atlamamı söyleyin. Sensörü silinmiş olarak işaretlenmişse ayarı temizleyebilirim.\n\nSpook 👻 Kankan.",
+                        "description": "{area} alanı, bulamadığım bir sıcaklık sensörü kullanıyor.\n\n{entities}\n\nAssist ve alan kartları ondan sıcaklık değeri alamıyor.\n\nAlan ayarlarında yerine başka bir sensör seçin ya da bunu atlamamı söyleyin. Sensörü silinmiş olarak işaretlenmişse ayarı temizleyebilirim.\n\nSpook Kankan.",
                         "menu_options": {
                             "remove": "Ayarı temizle",
                             "manage": "Kendim düzelteyim",
@@ -2226,7 +2226,7 @@
                 "step": {
                     "init": {
                         "title": "{area} alanında eksik bir nem sensörü var",
-                        "description": "{area}, bulamadığım bir nem sensörünü kullanıyor.\n\n{entities}\n\nAssist ve alan kartları ondan nem okuması alamaz.\n\nAlan ayarlarında yerine geçecek bir sensör seçin ya da bana bunu atlamamı söyleyin. Sensörü silinmiş olarak işaretlenmiş bir ayarı temizleyebilirim.\n\nSpook 👻 Kankan.",
+                        "description": "{area}, bulamadığım bir nem sensörünü kullanıyor.\n\n{entities}\n\nAssist ve alan kartları ondan nem okuması alamaz.\n\nAlan ayarlarında yerine geçecek bir sensör seçin ya da bana bunu atlamamı söyleyin. Sensörü silinmiş olarak işaretlenmiş bir ayarı temizleyebilirim.\n\nSpook Kankan.",
                         "menu_options": {
                             "remove": "Ayarı temizle",
                             "manage": "Kendim düzelteyim",
@@ -2247,7 +2247,7 @@
                 "step": {
                     "init": {
                         "title": "{area} alanında eksik sıcaklık ve nem sensörleri var",
-                        "description": "{area}, bulamadığım sıcaklık ve nem sensörlerini kullanıyor.\n\n{entities}\n\nAssist ve alan kartları bu okumaları onlardan alamaz.\n\nAlan ayarlarında yerlerine geçecek sensörleri seçin ya da bana bunu atlamamı söyleyin. Sensörü silinmiş olarak işaretlenmiş bir ayarı temizleyebilirim.\n\nSpook 👻 Kankan.",
+                        "description": "{area}, bulamadığım sıcaklık ve nem sensörlerini kullanıyor.\n\n{entities}\n\nAssist ve alan kartları bu okumaları onlardan alamaz.\n\nAlan ayarlarında yerlerine geçecek sensörleri seçin ya da bana bunu atlamamı söyleyin. Sensörü silinmiş olarak işaretlenmiş bir ayarı temizleyebilirim.\n\nSpook Kankan.",
                         "menu_options": {
                             "remove": "Silinmiş sensörlerin ayarlarını temizle",
                             "manage": "Kendim düzelteyim",
@@ -2263,131 +2263,131 @@
             }
         },
         "automation_unknown_attribute_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`), bulamadığım öznitelikleri okuyor.\n\n{attributes}\n\nBu özniteliklerden birini kontrol eden bir denetim bir değişikliği kaçırabilir. Onu okuyan bir şablon hiçbir değer almaz.\n\n[otomasyonu düzenleyin]({edit}) ve varlığın sunduğu bir öznitelik kullanın.\n\nSpook 👻 Kankan.",
+            "description": "[{automation}]({edit}) (`{entity_id}`), bulamadığım öznitelikleri okuyor.\n\n{attributes}\n\nBu özniteliklerden birini kontrol eden bir denetim bir değişikliği kaçırabilir. Onu okuyan bir şablon hiçbir değer almaz.\n\n[otomasyonu düzenleyin]({edit}) ve varlığın sunduğu bir öznitelik kullanın.\n\nSpook Kankan.",
             "title": "{automation} bulamadığım öznitelikleri okuyor"
         },
         "automation_unknown_state_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`), hiç görmediğim durumları kontrol ediyor.\n\n{states}\n\nBu durumlardan birini bekleyen bir tetikleyici hiç tetiklenmeyebilir. Onu arayan bir koşul hiç geçmeyebilir.\n\n[otomasyonu düzenleyin]({edit}) ve yazımı varlığın gerçek durumuyla karşılaştırın. `On` ile `on` farklıdır.\n\nSpook 👻 Kankan.",
+            "description": "[{automation}]({edit}) (`{entity_id}`), hiç görmediğim durumları kontrol ediyor.\n\n{states}\n\nBu durumlardan birini bekleyen bir tetikleyici hiç tetiklenmeyebilir. Onu arayan bir koşul hiç geçmeyebilir.\n\n[otomasyonu düzenleyin]({edit}) ve yazımı varlığın gerçek durumuyla karşılaştırın. `On` ile `on` farklıdır.\n\nSpook Kankan.",
             "title": "{automation} hiç görmediğim durumları kontrol ediyor"
         },
         "script_unknown_attribute_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`), bulamadığım öznitelikleri okuyor.\n\n{attributes}\n\nBu özniteliklerden birini kontrol eden bir denetim bir değişikliği kaçırabilir. Onu okuyan bir şablon hiçbir değer almaz.\n\n[senaryoyu düzenleyin]({edit}) ve varlığın sunduğu bir öznitelik kullanın.\n\nSpook 👻 Kankan.",
+            "description": "[{script}]({edit}) (`{entity_id}`), bulamadığım öznitelikleri okuyor.\n\n{attributes}\n\nBu özniteliklerden birini kontrol eden bir denetim bir değişikliği kaçırabilir. Onu okuyan bir şablon hiçbir değer almaz.\n\n[senaryoyu düzenleyin]({edit}) ve varlığın sunduğu bir öznitelik kullanın.\n\nSpook Kankan.",
             "title": "{script} bulamadığım öznitelikleri okuyor"
         },
         "script_unknown_state_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`), hiç görmediğim durumları kontrol ediyor.\n\n{states}\n\nBu durumlardan birini bekleyen bir tetikleyici hiç tetiklenmeyebilir. Onu arayan bir koşul hiç geçmeyebilir.\n\n[senaryoyu düzenleyin]({edit}) ve yazımı varlığın gerçek durumuyla karşılaştırın. `On` ile `on` farklıdır.\n\nSpook 👻 Kankan.",
+            "description": "[{script}]({edit}) (`{entity_id}`), hiç görmediğim durumları kontrol ediyor.\n\n{states}\n\nBu durumlardan birini bekleyen bir tetikleyici hiç tetiklenmeyebilir. Onu arayan bir koşul hiç geçmeyebilir.\n\n[senaryoyu düzenleyin]({edit}) ve yazımı varlığın gerçek durumuyla karşılaştırın. `On` ile `on` farklıdır.\n\nSpook Kankan.",
             "title": "{script} hiç görmediğim durumları kontrol ediyor"
         },
         "lovelace_unknown_attribute_references": {
-            "description": "[{dashboard}]({edit}) bulamadığım öznitelikleri okuyor.\n\n{attributes}\n\nKartlar bu özniteliklerden hiçbir değer almaz. Bu değerlere ihtiyaç duyan görünürlük denetimleri onlarla eşleşemez.\n\n[Gösterge panelini düzenleyin]({edit}) ve varlığın sunduğu bir öznitelik kullanın.\n\nSpook 👻 Kankan.",
+            "description": "[{dashboard}]({edit}) bulamadığım öznitelikleri okuyor.\n\n{attributes}\n\nKartlar bu özniteliklerden hiçbir değer almaz. Bu değerlere ihtiyaç duyan görünürlük denetimleri onlarla eşleşemez.\n\n[Gösterge panelini düzenleyin]({edit}) ve varlığın sunduğu bir öznitelik kullanın.\n\nSpook Kankan.",
             "title": "{dashboard} bulamadığım öznitelikleri okuyor"
         },
         "lovelace_unknown_state_references": {
-            "description": "[{dashboard}]({edit}) hiç görmediğim durumları kontrol ediyor.\n\n{states}\n\nBu durumlardan birini arayan bir görünürlük koşulu hiç eşleşmeyebilir. O durum için seçilmiş bir resim hiç görünmeyebilir.\n\n[Gösterge panelini düzenleyin]({edit}) ve yazımı varlığın gerçek durumuyla karşılaştırın. `On` ile `on` farklıdır.\n\nSpook 👻 Kankan.",
+            "description": "[{dashboard}]({edit}) hiç görmediğim durumları kontrol ediyor.\n\n{states}\n\nBu durumlardan birini arayan bir görünürlük koşulu hiç eşleşmeyebilir. O durum için seçilmiş bir resim hiç görünmeyebilir.\n\n[Gösterge panelini düzenleyin]({edit}) ve yazımı varlığın gerçek durumuyla karşılaştırın. `On` ile `on` farklıdır.\n\nSpook Kankan.",
             "title": "{dashboard} hiç görmediğim durumları kontrol ediyor"
         },
         "automation_unknown_trigger_id_references": {
             "title": "{automation} hiç göndermediği tetikleyici kimliklerini kontrol ediyor",
-            "description": "[{automation}]({edit}) (`{entity_id}`), tetikleyicilerinin hiçbirinde bulamadığım kimlikleri kontrol ediyor.\n\n{trigger_ids}\n\nTetikleyicilerinin hiçbiri bu kimliklere sahip değil, bu yüzden bunlardan birini bekleyen bir koşul onunla eşleşemez.\n\n[Otomasyonu düzenleyin]({edit}) ve var olan bir tetikleyicinin kimliğini kullanın ya da kastedilen tetikleyiciye eşleşen kimliği verin.\n\nSpook 👻 Kankan."
+            "description": "[{automation}]({edit}) (`{entity_id}`), tetikleyicilerinin hiçbirinde bulamadığım kimlikleri kontrol ediyor.\n\n{trigger_ids}\n\nTetikleyicilerinin hiçbiri bu kimliklere sahip değil, bu yüzden bunlardan birini bekleyen bir koşul onunla eşleşemez.\n\n[Otomasyonu düzenleyin]({edit}) ve var olan bir tetikleyicinin kimliğini kullanın ya da kastedilen tetikleyiciye eşleşen kimliği verin.\n\nSpook Kankan."
         },
         "lovelace_unknown_view_references": {
             "title": "{dashboard} artık olmayan görünümlere bağlantı veriyor",
-            "description": "[{dashboard}]({edit}) bulamadığım gösterge paneli görünümlerine bağlantı veriyor.\n\n{paths}\n\nBu bağlantılar bunun yerine hedef gösterge panelinin ilk görünümünü açar.\n\n[Gösterge panelini düzenleyin]({edit}) ve her bağlantıyı açmasını istediğiniz görünüme yönlendirin.\n\nSpook 👻 Kankan."
+            "description": "[{dashboard}]({edit}) bulamadığım gösterge paneli görünümlerine bağlantı veriyor.\n\n{paths}\n\nBu bağlantılar bunun yerine hedef gösterge panelinin ilk görünümünü açar.\n\n[Gösterge panelini düzenleyin]({edit}) ve her bağlantıyı açmasını istediğiniz görünüme yönlendirin.\n\nSpook Kankan."
         },
         "template_unknown_attribute_references": {
             "title": "{helper} bulamadığım öznitelikleri okuyor",
-            "description": "[{helper}]({edit}) (`{entity_id}`), bulamadığım öznitelikleri okuyor.\n\n{attributes}\n\nŞablon bu özniteliklerden birini okuduğunda hiçbir değer almaz.\n\n[Şablon yardımcısını düzenleyin]({edit}) ve varlıkların sunduğu öznitelikleri kullanın.\n\nSpook 👻 Kankan."
+            "description": "[{helper}]({edit}) (`{entity_id}`), bulamadığım öznitelikleri okuyor.\n\n{attributes}\n\nŞablon bu özniteliklerden birini okuduğunda hiçbir değer almaz.\n\n[Şablon yardımcısını düzenleyin]({edit}) ve varlıkların sunduğu öznitelikleri kullanın.\n\nSpook Kankan."
         },
         "automation_never_true_templates": {
             "title": "{automation} asla geçemeyecek şablonlar içeriyor",
-            "description": "[{automation}]({edit}) (`{entity_id}`), evinizde ne olursa olsun asla geçemeyecek şablonlar içeriyor.\n\n{templates}\n\nYazılış biçimleri yüzünden asla `true` sonucunu vermezler. Bunlardan birini içeren bir koşul asla geçmez, bir tetikleyici asla tetiklenmez ve bir bekleme yalnızca zaman aşımında biter. Bir `not_to` ya da `not_from` içinde hiçbir şeyi atlamazlar.\n\nGenelde bu, şablonun etrafındaki tırnak işaretleri, eksik süslü parantezler ya da bir koşulun `true` beklediği yerde `on` kullanılmasıdır. Daha fazla bilgi her nedeni listeler.\n\n[Otomasyonu düzenleyin]({edit}) ve her şablonun geçmesi gerektiğinde `true` vermesini sağlayın. Bir durum tetikleyicisi ya da durum koşulu, `to`, `from`, `not_to`, `not_from` veya `state` içindeki bir şablonu asla işlemez: orada bunun yerine bir şablon tetikleyicisi ya da koşulu kullanın.\n\nSpook 👻 Kankan."
+            "description": "[{automation}]({edit}) (`{entity_id}`), evinizde ne olursa olsun asla geçemeyecek şablonlar içeriyor.\n\n{templates}\n\nYazılış biçimleri yüzünden asla `true` sonucunu vermezler. Bunlardan birini içeren bir koşul asla geçmez, bir tetikleyici asla tetiklenmez ve bir bekleme yalnızca zaman aşımında biter. Bir `not_to` ya da `not_from` içinde hiçbir şeyi atlamazlar.\n\nGenelde bu, şablonun etrafındaki tırnak işaretleri, eksik süslü parantezler ya da bir koşulun `true` beklediği yerde `on` kullanılmasıdır. Daha fazla bilgi her nedeni listeler.\n\n[Otomasyonu düzenleyin]({edit}) ve her şablonun geçmesi gerektiğinde `true` vermesini sağlayın. Bir durum tetikleyicisi ya da durum koşulu, `to`, `from`, `not_to`, `not_from` veya `state` içindeki bir şablonu asla işlemez: orada bunun yerine bir şablon tetikleyicisi ya da koşulu kullanın.\n\nSpook Kankan."
         },
         "automation_unknown_config_entry_references": {
             "title": "{automation}, entegrasyonu yeniden seçmenizi gerektiren eylemler içeriyor",
-            "description": "[{automation}]({edit}) (`{entity_id}`), kendileri için seçilen entegrasyonları kullanamayan eylemler içeriyor.\n\n{config_entries}\n\nArtık olmayan ya da başka bir entegrasyona ait bir seçim buldum. Onu kullanan bir adım çalışamaz.\n\n[otomasyonu düzenleyin]({edit}) ve etkilenen her eylemde entegrasyonu yeniden seçin.\n\nSpook 👻 Kankan."
+            "description": "[{automation}]({edit}) (`{entity_id}`), kendileri için seçilen entegrasyonları kullanamayan eylemler içeriyor.\n\n{config_entries}\n\nArtık olmayan ya da başka bir entegrasyona ait bir seçim buldum. Onu kullanan bir adım çalışamaz.\n\n[otomasyonu düzenleyin]({edit}) ve etkilenen her eylemde entegrasyonu yeniden seçin.\n\nSpook Kankan."
         },
         "automation_unknown_icons": {
             "title": "{automation} bulamadığım simgeleri kullanıyor",
-            "description": "[{automation}]({edit}) (`{entity_id}`), bulamadığım simgeleri kullanıyor.\n\n{icons}\n\nBu simgeler boş yerler olarak görünüyor.\n\n[otomasyonu düzenleyin]({edit}) ve simge seçiciden yerlerine yenilerini seçin.\n\nSpook 👻 Kankan."
+            "description": "[{automation}]({edit}) (`{entity_id}`), bulamadığım simgeleri kullanıyor.\n\n{icons}\n\nBu simgeler boş yerler olarak görünüyor.\n\n[otomasyonu düzenleyin]({edit}) ve simge seçiciden yerlerine yenilerini seçin.\n\nSpook Kankan."
         },
         "automation_unknown_user_references": {
             "title": "{automation} artık olmayan kullanıcı hesaplarını adlandırıyor",
-            "description": "[{automation}]({edit}) (`{entity_id}`), artık olmayan kullanıcı hesaplarını hâlâ adlandırıyor.\n\n{users}\n\nBu kullanıcılardan birini kontrol eden bir denetim artık kimseyle eşleşemez.\n\n[otomasyonu düzenleyin]({edit}) ve güncel kullanıcıları seçin ya da denetimi kaldırın.\n\nSpook 👻 Kankan."
+            "description": "[{automation}]({edit}) (`{entity_id}`), artık olmayan kullanıcı hesaplarını hâlâ adlandırıyor.\n\n{users}\n\nBu kullanıcılardan birini kontrol eden bir denetim artık kimseyle eşleşemez.\n\n[otomasyonu düzenleyin]({edit}) ve güncel kullanıcıları seçin ya da denetimi kaldırın.\n\nSpook Kankan."
         },
         "lovelace_unknown_user_references": {
             "title": "{dashboard} artık olmayan kullanıcı hesaplarını adlandırıyor",
-            "description": "[{dashboard}]({edit}), artık olmayan kullanıcı hesaplarını hâlâ adlandırıyor.\n\n{users}\n\nYalnızca bu kullanıcılara görünen her şey herkesten gizlenir. Onlar için bir onay muafiyeti artık geçerli değil.\n\n[Gösterge panelini düzenleyin]({edit}) ve etkilenen ayarlardaki kullanıcıları güncelleyin ya da artık ihtiyacınız olmayan ayarları kaldırın.\n\nSpook 👻 Kankan."
+            "description": "[{dashboard}]({edit}), artık olmayan kullanıcı hesaplarını hâlâ adlandırıyor.\n\n{users}\n\nYalnızca bu kullanıcılara görünen her şey herkesten gizlenir. Onlar için bir onay muafiyeti artık geçerli değil.\n\n[Gösterge panelini düzenleyin]({edit}) ve etkilenen ayarlardaki kullanıcıları güncelleyin ya da artık ihtiyacınız olmayan ayarları kaldırın.\n\nSpook Kankan."
         },
         "lovelace_unknown_theme_references": {
             "title": "{dashboard} artık olmayan temaları kullanıyor",
-            "description": "[{dashboard}]({edit}) bulamadığım temaları istiyor.\n\n{themes}\n\nBu temaları kullanan kartlar, bölümler ve görünümler varsayılan görünümü alır.\n\n[Gösterge panelini düzenleyin]({edit}) ve başka bir tema seçin ya da eksik temayı geri ekleyin.\n\nSpook 👻 Kankan."
+            "description": "[{dashboard}]({edit}) bulamadığım temaları istiyor.\n\n{themes}\n\nBu temaları kullanan kartlar, bölümler ve görünümler varsayılan görünümü alır.\n\n[Gösterge panelini düzenleyin]({edit}) ve başka bir tema seçin ya da eksik temayı geri ekleyin.\n\nSpook Kankan."
         },
         "script_never_true_templates": {
             "title": "{script} asla geçemeyecek şablonlar içeriyor",
-            "description": "[{script}]({edit}) (`{entity_id}`), evinizde ne olursa olsun asla geçemeyecek şablonlar içeriyor.\n\n{templates}\n\nYazılış biçimleri yüzünden asla `true` sonucunu vermezler. Bunlardan birini içeren bir koşul asla geçmez ve bir bekleme yalnızca zaman aşımında biter. Bir `not_to` ya da `not_from` içinde bir bekleme herhangi bir değişiklikte biter.\n\nGenelde bu, şablonun etrafındaki tırnak işaretleri, eksik süslü parantezler ya da bir koşulun `true` beklediği yerde `on` kullanılmasıdır. Daha fazla bilgi her nedeni listeler.\n\n[Senaryoyu düzenleyin]({edit}) ve her şablonun geçmesi gerektiğinde `true` vermesini sağlayın. Bir durum tetikleyicisi ya da durum koşulu, `to`, `from`, `not_to`, `not_from` veya `state` içindeki bir şablonu asla işlemez: orada bunun yerine bir şablon tetikleyicisi ya da koşulu kullanın.\n\nSpook 👻 Kankan."
+            "description": "[{script}]({edit}) (`{entity_id}`), evinizde ne olursa olsun asla geçemeyecek şablonlar içeriyor.\n\n{templates}\n\nYazılış biçimleri yüzünden asla `true` sonucunu vermezler. Bunlardan birini içeren bir koşul asla geçmez ve bir bekleme yalnızca zaman aşımında biter. Bir `not_to` ya da `not_from` içinde bir bekleme herhangi bir değişiklikte biter.\n\nGenelde bu, şablonun etrafındaki tırnak işaretleri, eksik süslü parantezler ya da bir koşulun `true` beklediği yerde `on` kullanılmasıdır. Daha fazla bilgi her nedeni listeler.\n\n[Senaryoyu düzenleyin]({edit}) ve her şablonun geçmesi gerektiğinde `true` vermesini sağlayın. Bir durum tetikleyicisi ya da durum koşulu, `to`, `from`, `not_to`, `not_from` veya `state` içindeki bir şablonu asla işlemez: orada bunun yerine bir şablon tetikleyicisi ya da koşulu kullanın.\n\nSpook Kankan."
         },
         "script_unknown_icons": {
             "title": "{script} bulamadığım simgeleri kullanıyor",
-            "description": "[{script}]({edit}) (`{entity_id}`), bulamadığım simgeleri kullanıyor.\n\n{icons}\n\nBu simgeler boş yerler olarak görünüyor.\n\n[senaryoyu düzenleyin]({edit}) ve simge seçiciden yerlerine yenilerini seçin.\n\nSpook 👻 Kankan."
+            "description": "[{script}]({edit}) (`{entity_id}`), bulamadığım simgeleri kullanıyor.\n\n{icons}\n\nBu simgeler boş yerler olarak görünüyor.\n\n[senaryoyu düzenleyin]({edit}) ve simge seçiciden yerlerine yenilerini seçin.\n\nSpook Kankan."
         },
         "script_unknown_user_references": {
             "title": "{script} artık olmayan kullanıcı hesaplarını adlandırıyor",
-            "description": "[{script}]({edit}) (`{entity_id}`), artık olmayan kullanıcı hesaplarını hâlâ adlandırıyor.\n\n{users}\n\nBu kullanıcılardan birini kontrol eden bir denetim artık kimseyle eşleşemez.\n\n[senaryoyu düzenleyin]({edit}) ve güncel kullanıcıları seçin ya da denetimi kaldırın.\n\nSpook 👻 Kankan."
+            "description": "[{script}]({edit}) (`{entity_id}`), artık olmayan kullanıcı hesaplarını hâlâ adlandırıyor.\n\n{users}\n\nBu kullanıcılardan birini kontrol eden bir denetim artık kimseyle eşleşemez.\n\n[senaryoyu düzenleyin]({edit}) ve güncel kullanıcıları seçin ya da denetimi kaldırın.\n\nSpook Kankan."
         },
         "template_unknown_attribute_references_yaml": {
             "title": "{name} bulamadığım öznitelikleri okuyor",
-            "description": "{name} (`{entity_id}`), bulamadığım öznitelikleri okuyor.\n\n{attributes}\n\nŞablon bu özniteliklerden birini okuduğunda hiçbir değer almaz.\n\nYAML yapılandırmanızın `template:` bölümünde varlıkların sunduğu öznitelikleri kullanın. Ardından şablon varlıklarınızı yeniden yükleyin.\n\nSpook 👻 Kankan."
+            "description": "{name} (`{entity_id}`), bulamadığım öznitelikleri okuyor.\n\n{attributes}\n\nŞablon bu özniteliklerden birini okuduğunda hiçbir değer almaz.\n\nYAML yapılandırmanızın `template:` bölümünde varlıkların sunduğu öznitelikleri kullanın. Ardından şablon varlıklarınızı yeniden yükleyin.\n\nSpook Kankan."
         },
         "template_unknown_entity_references_yaml": {
             "title": "{name} artık olmayan şeyleri kullanıyor",
-            "description": "{name} (`{entity_id}`), evinizde bulamadığım varlık adlarını hâlâ kullanıyor.\n\n{entities}\n\nŞablon bu varlıklardan güncel bir değer okuyamaz.\n\nYAML yapılandırmanızın `template:` bölümünde güncel varlık kimliklerini kullanın ya da eskilerini kaldırın. Ardından şablon varlıklarınızı yeniden yükleyin.\n\nSpook 👻 Kankan."
+            "description": "{name} (`{entity_id}`), evinizde bulamadığım varlık adlarını hâlâ kullanıyor.\n\n{entities}\n\nŞablon bu varlıklardan güncel bir değer okuyamaz.\n\nYAML yapılandırmanızın `template:` bölümünde güncel varlık kimliklerini kullanın ya da eskilerini kaldırın. Ardından şablon varlıklarınızı yeniden yükleyin.\n\nSpook Kankan."
         },
         "template_unknown_service_references_yaml": {
             "title": "{name} artık olmayan eylemleri çağırıyor",
-            "description": "{name} (`{entity_id}`), Home Assistant'ta bulamadığım eylemleri çağırıyor.\n\n{services}\n\nŞablon bu eylemleri çalıştıramaz.\n\nYAML yapılandırmanızın `template:` bölümünde yerlerine geçecek eylemleri seçin ya da onları sağlayan entegrasyonu geri getirin. Ardından şablon varlıklarınızı yeniden yükleyin.\n\nSpook 👻 Kankan."
+            "description": "{name} (`{entity_id}`), Home Assistant'ta bulamadığım eylemleri çağırıyor.\n\n{services}\n\nŞablon bu eylemleri çalıştıramaz.\n\nYAML yapılandırmanızın `template:` bölümünde yerlerine geçecek eylemleri seçin ya da onları sağlayan entegrasyonu geri getirin. Ardından şablon varlıklarınızı yeniden yükleyin.\n\nSpook Kankan."
         },
         "unknown_icons": {
             "title": "Ayarlarınız görünmeyecek simgeler kullanıyor",
-            "description": "Ayarlarınız, Home Assistant ile birlikte gelen Material Design Icons içinde (sürüm {version}) bulamadığım simgeler kullanıyor.\n\n{icons}\n\nHer simgenin yerinde boş bir alan görünür.\n\nSimgenin ayarlandığı yerde yerine başka birini seçin. Bir varlık, yardımcı, bölge, alan, kat ya da etiket için onun ayarlarını açın. Bir kategori için onu kullandığınız listeyi açın. Bir YAML özelleştirmesi için `customize:` bölümünü düzenleyin.\n\nSpook 👻 Kankan."
+            "description": "Ayarlarınız, Home Assistant ile birlikte gelen Material Design Icons içinde (sürüm {version}) bulamadığım simgeler kullanıyor.\n\n{icons}\n\nHer simgenin yerinde boş bir alan görünür.\n\nSimgenin ayarlandığı yerde yerine başka birini seçin. Bir varlık, yardımcı, bölge, alan, kat ya da etiket için onun ayarlarını açın. Bir kategori için onu kullandığınız listeyi açın. Bir YAML özelleştirmesi için `customize:` bölümünü düzenleyin.\n\nSpook Kankan."
         },
         "script_unknown_config_entry_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`), kendileri için seçilen entegrasyonları kullanamayan eylemler içeriyor.\n\n{config_entries}\n\nArtık olmayan ya da başka bir entegrasyona ait bir seçim buldum. Onu kullanan bir adım çalışamaz.\n\n[senaryoyu düzenleyin]({edit}) ve etkilenen her eylemde entegrasyonu yeniden seçin.\n\nSpook 👻 Kankan.",
+            "description": "[{script}]({edit}) (`{entity_id}`), kendileri için seçilen entegrasyonları kullanamayan eylemler içeriyor.\n\n{config_entries}\n\nArtık olmayan ya da başka bir entegrasyona ait bir seçim buldum. Onu kullanan bir adım çalışamaz.\n\n[senaryoyu düzenleyin]({edit}) ve etkilenen her eylemde entegrasyonu yeniden seçin.\n\nSpook Kankan.",
             "title": "{script}, entegrasyonu yeniden seçmenizi gerektiren eylemler içeriyor"
         },
         "lovelace_unknown_icons": {
-            "description": "[{dashboard}]({edit}) bulamadığım simgeleri kullanıyor.\n\n{icons}\n\nBu simgeler boş yerler olarak görünüyor. Home Assistant ile birlikte gelen Material Design Icons'ı (sürüm {version}) kontrol ettim.\n\n[Gösterge panelini düzenleyin]({edit}) ve yerlerine yeni simgeler seçin. Kenar çubuğu simgesi için gösterge paneli ayarlarını açın.\n\nSpook 👻 Kankan.",
+            "description": "[{dashboard}]({edit}) bulamadığım simgeleri kullanıyor.\n\n{icons}\n\nBu simgeler boş yerler olarak görünüyor. Home Assistant ile birlikte gelen Material Design Icons'ı (sürüm {version}) kontrol ettim.\n\n[Gösterge panelini düzenleyin]({edit}) ve yerlerine yeni simgeler seçin. Kenar çubuğu simgesi için gösterge paneli ayarlarını açın.\n\nSpook Kankan.",
             "title": "{dashboard} bulamadığım simgeleri kullanıyor"
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`), şablonların kullanamadığı bir yerde şablon fonksiyonları kullanıyor.\n\n{limited_functions}\n\nBazı şablonlar, evinizdeki hiçbir şeye bakılamayan bir yerde hesaplanır: `trigger_variables`, bir zaman tetikleyicisinin `at` değeri gibi bir tetikleyicinin parçaları, şablonlu bir `enabled` ve bir `wait_for_trigger` içindeki tetikleyiciler. Orada bunlar her seferinde başarısız olur. `trigger_variables` içinde otomasyon hiç çalışmaz. Bir tetikleyicide o tetikleyici hiç tetiklenmez.\n\n[Otomasyonu düzenleyin]({edit}). `trigger_variables` ve tetikleyiciler için sabit bir değer kullanın ya da bunun yerine değişen şeye göre tetikleyin. Bir koşulun `enabled` değeri için yanına bir şablon koşulu koyun. Bir `wait_for_trigger` için değeri ondan önceki bir `variables` adımında hesaplayın.\n\nSpook 👻 Kankan.",
+            "description": "[{automation}]({edit}) (`{entity_id}`), şablonların kullanamadığı bir yerde şablon fonksiyonları kullanıyor.\n\n{limited_functions}\n\nBazı şablonlar, evinizdeki hiçbir şeye bakılamayan bir yerde hesaplanır: `trigger_variables`, bir zaman tetikleyicisinin `at` değeri gibi bir tetikleyicinin parçaları, şablonlu bir `enabled` ve bir `wait_for_trigger` içindeki tetikleyiciler. Orada bunlar her seferinde başarısız olur. `trigger_variables` içinde otomasyon hiç çalışmaz. Bir tetikleyicide o tetikleyici hiç tetiklenmez.\n\n[Otomasyonu düzenleyin]({edit}). `trigger_variables` ve tetikleyiciler için sabit bir değer kullanın ya da bunun yerine değişen şeye göre tetikleyin. Bir koşulun `enabled` değeri için yanına bir şablon koşulu koyun. Bir `wait_for_trigger` için değeri ondan önceki bir `variables` adımında hesaplayın.\n\nSpook Kankan.",
             "title": "{automation} şablon fonksiyonlarını çalışamayacakları yerde kullanıyor"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`), Home Assistant'ın entegrasyon başına bir cihaza böldüğü bir cihazı bekleyen olay tetikleyicileri içeriyor.\n\n{split_device_event_triggers}\n\nHome Assistant 2026.8'den beri her parçanın kendi kimliği var ve olaylar yeni kimlikle geliyor. Bu tetikleyiciler hiç tetiklenmez.\n\n[Otomasyonu düzenleyin]({edit}) ve her tetikleyicinin olay verisinde eski `device_id` değerini yukarıda listelenen yenisiyle değiştirin. Eylemlerdeki her `wait_for_trigger` için de aynısını yapın.\n\nSpook 👻 Kankan.",
+            "description": "[{automation}]({edit}) (`{entity_id}`), Home Assistant'ın entegrasyon başına bir cihaza böldüğü bir cihazı bekleyen olay tetikleyicileri içeriyor.\n\n{split_device_event_triggers}\n\nHome Assistant 2026.8'den beri her parçanın kendi kimliği var ve olaylar yeni kimlikle geliyor. Bu tetikleyiciler hiç tetiklenmez.\n\n[Otomasyonu düzenleyin]({edit}) ve her tetikleyicinin olay verisinde eski `device_id` değerini yukarıda listelenen yenisiyle değiştirin. Eylemlerdeki her `wait_for_trigger` için de aynısını yapın.\n\nSpook Kankan.",
             "title": "{automation} bölünmüş cihazlardan olay bekliyor"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`), Home Assistant'ın entegrasyon başına bir cihaza böldüğü cihazları kullanıyor.\n\n{split_devices}\n\nHome Assistant 2026.8'den beri, birden fazla entegrasyona ait olan bir cihaz, her biri kendi kimliğine sahip, entegrasyon başına bir cihazdır. Şimdilik eski kimlik hâlâ yeni cihazlara ulaşıyor, bu yüzden bu Home Assistant 2027.8'e kadar çalışmaya devam eder.\n\n[otomasyonu düzenleyin]({edit}) ve cihazı yeniden seçin: düzenleyici yerine geçen cihazı sunar.\n\nSpook 👻 Kankan.",
+            "description": "[{automation}]({edit}) (`{entity_id}`), Home Assistant'ın entegrasyon başına bir cihaza böldüğü cihazları kullanıyor.\n\n{split_devices}\n\nHome Assistant 2026.8'den beri, birden fazla entegrasyona ait olan bir cihaz, her biri kendi kimliğine sahip, entegrasyon başına bir cihazdır. Şimdilik eski kimlik hâlâ yeni cihazlara ulaşıyor, bu yüzden bu Home Assistant 2027.8'e kadar çalışmaya devam eder.\n\n[otomasyonu düzenleyin]({edit}) ve cihazı yeniden seçin: düzenleyici yerine geçen cihazı sunar.\n\nSpook Kankan.",
             "title": "{automation} bölünmüş cihazları kullanıyor"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`), bir durumu bir sayıyla ya da `true` veya `false` ile karşılaştıran şablonlar içeriyor.\n\n{states_compared}\n\nBir durum, sayı gibi görünse bile her zaman metindir. Bu yüzden denetim her zaman aynı sonucu verir ve içinde bulunduğu tetikleyici, koşul ya da adım asla okunduğu gibi davranmaz.\n\n[otomasyonu düzenleyin]({edit}) ve metinle karşılaştırın, örneğin `is_state('switch.kitchen', 'on')`, ya da durumu önce bir sayıya çevirin: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Kankan.",
+            "description": "[{automation}]({edit}) (`{entity_id}`), bir durumu bir sayıyla ya da `true` veya `false` ile karşılaştıran şablonlar içeriyor.\n\n{states_compared}\n\nBir durum, sayı gibi görünse bile her zaman metindir. Bu yüzden denetim her zaman aynı sonucu verir ve içinde bulunduğu tetikleyici, koşul ya da adım asla okunduğu gibi davranmaz.\n\n[otomasyonu düzenleyin]({edit}) ve metinle karşılaştırın, örneğin `is_state('switch.kitchen', 'on')`, ya da durumu önce bir sayıya çevirin: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Kankan.",
             "title": "{automation} durumları sayılarla karşılaştırıyor"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`), bir durumla olduğu gibi hesap yapan şablonlar içeriyor.\n\n{states_as_numbers}\n\nBir durum, sayı gibi görünse bile her zaman metindir. Şablon onda durur, bu yüzden içinde bulunduğu tetikleyici, koşul ya da adım her seferinde başarısız olur.\n\n[otomasyonu düzenleyin]({edit}) ve durumu önce bir sayıya çevirin, sayı olmadığı durumlar için bir varsayılanla: `states('sensor.temperature') | float(0) > 20`, ya da tam sayılar için `| int(0)`.\n\nSpook 👻 Kankan.",
+            "description": "[{automation}]({edit}) (`{entity_id}`), bir durumla olduğu gibi hesap yapan şablonlar içeriyor.\n\n{states_as_numbers}\n\nBir durum, sayı gibi görünse bile her zaman metindir. Şablon onda durur, bu yüzden içinde bulunduğu tetikleyici, koşul ya da adım her seferinde başarısız olur.\n\n[otomasyonu düzenleyin]({edit}) ve durumu önce bir sayıya çevirin, sayı olmadığı durumlar için bir varsayılanla: `states('sensor.temperature') | float(0) > 20`, ya da tam sayılar için `| int(0)`.\n\nSpook Kankan.",
             "title": "{automation} durumları sayı olarak kullanıyor"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`), Home Assistant'ta olmayan fonksiyonları çağıran şablonlar içeriyor.\n\n{functions}\n\nBir şablon bunlardan birine geldiğinde durur, bu yüzden içinde bulunduğu tetikleyici, koşul ya da adım her seferinde başarısız olur.\n\nGenelde bu bir yazım hatasıdır, örneğin `states()` kastedilirken yazılan `state()`, ya da artık yüklü olmayan bir entegrasyonun fonksiyonu.\n\n[otomasyonu düzenleyin]({edit}) ve Home Assistant'ta olan bir fonksiyon kullanın ya da onu ekleyen entegrasyonu yeniden yükleyin.\n\nSpook 👻 Kankan.",
+            "description": "[{automation}]({edit}) (`{entity_id}`), Home Assistant'ta olmayan fonksiyonları çağıran şablonlar içeriyor.\n\n{functions}\n\nBir şablon bunlardan birine geldiğinde durur, bu yüzden içinde bulunduğu tetikleyici, koşul ya da adım her seferinde başarısız olur.\n\nGenelde bu bir yazım hatasıdır, örneğin `states()` kastedilirken yazılan `state()`, ya da artık yüklü olmayan bir entegrasyonun fonksiyonu.\n\n[otomasyonu düzenleyin]({edit}) ve Home Assistant'ta olan bir fonksiyon kullanın ya da onu ekleyen entegrasyonu yeniden yükleyin.\n\nSpook Kankan.",
             "title": "{automation}, Home Assistant'ta olmayan şablon fonksiyonlarını çağırıyor"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`), hiçbir şeyin değer vermediği adları okuyan şablonlar içeriyor.\n\n{variables}\n\nBöyle bir ad boş çıkar, bu yüzden onunla yapılan bir karşılaştırma her seferinde aynı şekilde biter. Bir seviye daha derine okuyun, örneğin `sensor.temperature`, şablon durur.\n\nGenelde bu tırnaksız metindir, örneğin `'off'` kastedilirken yazılan `off`, ya da otomasyonun hiç ayarlamadığı bir değişken.\n\n[Otomasyonu düzenleyin]({edit}) ve metnin etrafına tırnak koyun ya da değişkene `variables` altında bir değer verin.\n\nSpook 👻 Kankan.",
+            "description": "[{automation}]({edit}) (`{entity_id}`), hiçbir şeyin değer vermediği adları okuyan şablonlar içeriyor.\n\n{variables}\n\nBöyle bir ad boş çıkar, bu yüzden onunla yapılan bir karşılaştırma her seferinde aynı şekilde biter. Bir seviye daha derine okuyun, örneğin `sensor.temperature`, şablon durur.\n\nGenelde bu tırnaksız metindir, örneğin `'off'` kastedilirken yazılan `off`, ya da otomasyonun hiç ayarlamadığı bir değişken.\n\n[Otomasyonu düzenleyin]({edit}) ve metnin etrafına tırnak koyun ya da değişkene `variables` altında bir değer verin.\n\nSpook Kankan.",
             "title": "{automation}, hiç değer almayan şablon değişkenlerini okuyor"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`), yalnızca başka türde varlıklarla çalışan eylemlere varlık veriyor.\n\n{targets}\n\n`input_number.set_value` gibi bir eylem yalnızca `input_number` varlıklarıyla çalışır. Ona bir `number` varlığı verilirse hiçbir şey yapmaz ve otomasyon sanki çalışmış gibi devam eder.\n\n[otomasyonu düzenleyin]({edit}) ve varlığın kendi türünün eylemini kullanın, örneğin bir `number` varlığı için `number.set_value`, ya da eylemin kastedildiği varlığı seçin.\n\nSpook 👻 Kankan.",
+            "description": "[{automation}]({edit}) (`{entity_id}`), yalnızca başka türde varlıklarla çalışan eylemlere varlık veriyor.\n\n{targets}\n\n`input_number.set_value` gibi bir eylem yalnızca `input_number` varlıklarıyla çalışır. Ona bir `number` varlığı verilirse hiçbir şey yapmaz ve otomasyon sanki çalışmış gibi devam eder.\n\n[otomasyonu düzenleyin]({edit}) ve varlığın kendi türünün eylemini kullanın, örneğin bir `number` varlığı için `number.set_value`, ya da eylemin kastedildiği varlığı seçin.\n\nSpook Kankan.",
             "title": "{automation} eylemlere yanlış türde varlık veriyor"
         },
         "energy_unknown_solar_forecasts": {
@@ -2396,7 +2396,7 @@
                 "step": {
                     "init": {
                         "title": "Enerji paneliniz artık olmayan güneş tahminlerini kullanıyor",
-                        "description": "Güneş panelleriniz tahminlerini artık olmayan entegrasyonlardan alıyor.\n\n{config_entries}\n\nEnerji paneli onlar için hiç tahmin göstermiyor. Enerji ayarları yalnızca var olan tahminleri listeler, bu yüzden orada kaldırılacak bir işaret yok.\n\nEntegrasyonu yeniden mi eklediniz? Onu [Enerji ayarlarında](/config/energy) güneş panellerinizin altında seçin. Ya da eskilerini sizin için ben çıkarayım. Güneş panelleriniz ve geçmişleri kalır.\n\nSpook 👻 Kankan.",
+                        "description": "Güneş panelleriniz tahminlerini artık olmayan entegrasyonlardan alıyor.\n\n{config_entries}\n\nEnerji paneli onlar için hiç tahmin göstermiyor. Enerji ayarları yalnızca var olan tahminleri listeler, bu yüzden orada kaldırılacak bir işaret yok.\n\nEntegrasyonu yeniden mi eklediniz? Onu [Enerji ayarlarında](/config/energy) güneş panellerinizin altında seçin. Ya da eskilerini sizin için ben çıkarayım. Güneş panelleriniz ve geçmişleri kalır.\n\nSpook Kankan.",
                         "menu_options": {
                             "remove": "Onları enerji yapılandırmasından çıkar",
                             "manage": "Kendim yapayım",
@@ -2413,47 +2413,47 @@
         },
         "lovelace_public_www_files": {
             "title": "{folder} içindeki dosyaları herkes indirebilir",
-            "description": "`{folder}` klasöründe gösterge paneli kodu olmayan dosyalar var ve onlara giden bir bağlantı bulamadım. Dosya sayısı: {count}\n\n{files}\n\nHome Assistant `www` klasörünü `/local/` adresinde, oturum açmadan sunar. Home Assistant'ınıza ulaşabilen ve bir dosya adını bilen ya da tahmin eden herkes onu indirebilir. Genelde bir entegrasyon buraya bir gösterge paneli için dosya kaydeder, örneğin kamera anlık görüntüleri.\n\nBuraya hangi entegrasyonun yazdığını ve dosyalarını başka bir yerde saklayıp saklayamayacağını öğrenin. Bakmadığım bir yerde mi kullanılıyor, ya da herkese açık olması sorun değil mi? Bu onarımı yok sayın, ben de bu klasöre dokunmam. Daha fazla bilgi nerelere baktığımı anlatır.\n\nSpook 👻 Kankan."
+            "description": "`{folder}` klasöründe gösterge paneli kodu olmayan dosyalar var ve onlara giden bir bağlantı bulamadım. Dosya sayısı: {count}\n\n{files}\n\nHome Assistant `www` klasörünü `/local/` adresinde, oturum açmadan sunar. Home Assistant'ınıza ulaşabilen ve bir dosya adını bilen ya da tahmin eden herkes onu indirebilir. Genelde bir entegrasyon buraya bir gösterge paneli için dosya kaydeder, örneğin kamera anlık görüntüleri.\n\nBuraya hangi entegrasyonun yazdığını ve dosyalarını başka bir yerde saklayıp saklayamayacağını öğrenin. Bakmadığım bir yerde mi kullanılıyor, ya da herkese açık olması sorun değil mi? Bu onarımı yok sayın, ben de bu klasöre dokunmam. Daha fazla bilgi nerelere baktığımı anlatır.\n\nSpook Kankan."
         },
         "lovelace_unknown_device_references": {
-            "description": "[{dashboard}]({edit}) gösterge paneli, evinizde bulamadığım cihazları kullanıyor.\n\n{devices}\n\nBunlar üzerindeki bir eylem hiçbir şey yapmaz ve bir kart onlardan hiçbir şey göstermez.\n\n[Gösterge panelini düzenleyin]({edit}) ve yerlerine geçen cihazı seçin ya da onları çıkarın.\n\nSpook 👻 Kankan.",
+            "description": "[{dashboard}]({edit}) gösterge paneli, evinizde bulamadığım cihazları kullanıyor.\n\n{devices}\n\nBunlar üzerindeki bir eylem hiçbir şey yapmaz ve bir kart onlardan hiçbir şey göstermez.\n\n[Gösterge panelini düzenleyin]({edit}) ve yerlerine geçen cihazı seçin ya da onları çıkarın.\n\nSpook Kankan.",
             "title": "{dashboard} artık olmayan cihazları kullanıyor"
         },
         "lovelace_unknown_floor_references": {
-            "description": "[{dashboard}]({edit}) gösterge paneli, evinizde bulamadığım katları kullanıyor.\n\n{floors}\n\nBunlar üzerindeki bir eylem hiçbir şey yapmaz ve bir kart onlardan hiçbir şey göstermez.\n\n[Gösterge panelini düzenleyin]({edit}) ve kastettiğiniz katları seçin ya da onları çıkarın.\n\nSpook 👻 Kankan.",
+            "description": "[{dashboard}]({edit}) gösterge paneli, evinizde bulamadığım katları kullanıyor.\n\n{floors}\n\nBunlar üzerindeki bir eylem hiçbir şey yapmaz ve bir kart onlardan hiçbir şey göstermez.\n\n[Gösterge panelini düzenleyin]({edit}) ve kastettiğiniz katları seçin ya da onları çıkarın.\n\nSpook Kankan.",
             "title": "{dashboard} artık olmayan katları kullanıyor"
         },
         "lovelace_unknown_label_references": {
-            "description": "[{dashboard}]({edit}) gösterge paneli, evinizde bulamadığım etiketleri kullanıyor.\n\n{labels}\n\nBunlar üzerindeki bir eylem hiçbir şey yapmaz ve bir kart onlardan hiçbir şey göstermez.\n\n[Gösterge panelini düzenleyin]({edit}) ve kastettiğiniz etiketleri seçin ya da onları çıkarın.\n\nSpook 👻 Kankan.",
+            "description": "[{dashboard}]({edit}) gösterge paneli, evinizde bulamadığım etiketleri kullanıyor.\n\n{labels}\n\nBunlar üzerindeki bir eylem hiçbir şey yapmaz ve bir kart onlardan hiçbir şey göstermez.\n\n[Gösterge panelini düzenleyin]({edit}) ve kastettiğiniz etiketleri seçin ya da onları çıkarın.\n\nSpook Kankan.",
             "title": "{dashboard} artık olmayan etiketleri kullanıyor"
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`), şablonların kullanamadığı bir yerde şablon fonksiyonları kullanıyor.\n\n{limited_functions}\n\nBir koşulun şablonlu `enabled` değeri ve bir `wait_for_trigger` içindeki tetikleyiciler, evinizdeki herhangi bir şeye bakılabilmeden önce hesaplanır. Orada bunlar her seferinde başarısız olur: koşulun adımı başarısız olur ya da tetikleyici hiç kurulmaz.\n\n[Senaryoyu düzenleyin]({edit}). Bir koşulun `enabled` değeri için bunun yerine yanına bir şablon koşulu koyun. Bir `wait_for_trigger` için değeri ondan önceki bir `variables` adımında hesaplayın.\n\nSpook 👻 Kankan.",
+            "description": "[{script}]({edit}) (`{entity_id}`), şablonların kullanamadığı bir yerde şablon fonksiyonları kullanıyor.\n\n{limited_functions}\n\nBir koşulun şablonlu `enabled` değeri ve bir `wait_for_trigger` içindeki tetikleyiciler, evinizdeki herhangi bir şeye bakılabilmeden önce hesaplanır. Orada bunlar her seferinde başarısız olur: koşulun adımı başarısız olur ya da tetikleyici hiç kurulmaz.\n\n[Senaryoyu düzenleyin]({edit}). Bir koşulun `enabled` değeri için bunun yerine yanına bir şablon koşulu koyun. Bir `wait_for_trigger` için değeri ondan önceki bir `variables` adımında hesaplayın.\n\nSpook Kankan.",
             "title": "{script} şablon fonksiyonlarını çalışamayacakları yerde kullanıyor"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`), Home Assistant'ın entegrasyon başına bir cihaza böldüğü cihazları kullanıyor.\n\n{split_devices}\n\nHome Assistant 2026.8'den beri, birden fazla entegrasyona ait olan bir cihaz, her biri kendi kimliğine sahip, entegrasyon başına bir cihazdır. Şimdilik eski kimlik hâlâ yeni cihazlara ulaşıyor, bu yüzden bu Home Assistant 2027.8'e kadar çalışmaya devam eder.\n\n[senaryoyu düzenleyin]({edit}) ve cihazı yeniden seçin: düzenleyici yerine geçen cihazı sunar.\n\nSpook 👻 Kankan.",
+            "description": "[{script}]({edit}) (`{entity_id}`), Home Assistant'ın entegrasyon başına bir cihaza böldüğü cihazları kullanıyor.\n\n{split_devices}\n\nHome Assistant 2026.8'den beri, birden fazla entegrasyona ait olan bir cihaz, her biri kendi kimliğine sahip, entegrasyon başına bir cihazdır. Şimdilik eski kimlik hâlâ yeni cihazlara ulaşıyor, bu yüzden bu Home Assistant 2027.8'e kadar çalışmaya devam eder.\n\n[senaryoyu düzenleyin]({edit}) ve cihazı yeniden seçin: düzenleyici yerine geçen cihazı sunar.\n\nSpook Kankan.",
             "title": "{script} bölünmüş cihazları kullanıyor"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`), bir durumu bir sayıyla ya da `true` veya `false` ile karşılaştıran şablonlar içeriyor.\n\n{states_compared}\n\nBir durum, sayı gibi görünse bile her zaman metindir. Bu yüzden denetim her zaman aynı sonucu verir ve içinde bulunduğu adım asla okunduğu gibi davranmaz.\n\n[senaryoyu düzenleyin]({edit}) ve metinle karşılaştırın, örneğin `is_state('switch.kitchen', 'on')`, ya da durumu önce bir sayıya çevirin: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Kankan.",
+            "description": "[{script}]({edit}) (`{entity_id}`), bir durumu bir sayıyla ya da `true` veya `false` ile karşılaştıran şablonlar içeriyor.\n\n{states_compared}\n\nBir durum, sayı gibi görünse bile her zaman metindir. Bu yüzden denetim her zaman aynı sonucu verir ve içinde bulunduğu adım asla okunduğu gibi davranmaz.\n\n[senaryoyu düzenleyin]({edit}) ve metinle karşılaştırın, örneğin `is_state('switch.kitchen', 'on')`, ya da durumu önce bir sayıya çevirin: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Kankan.",
             "title": "{script} durumları sayılarla karşılaştırıyor"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`), bir durumla olduğu gibi hesap yapan şablonlar içeriyor.\n\n{states_as_numbers}\n\nBir durum, sayı gibi görünse bile her zaman metindir. Şablon onda durur, bu yüzden içinde bulunduğu adım her seferinde başarısız olur.\n\n[senaryoyu düzenleyin]({edit}) ve durumu önce bir sayıya çevirin, sayı olmadığı durumlar için bir varsayılanla: `states('sensor.temperature') | float(0) > 20`, ya da tam sayılar için `| int(0)`.\n\nSpook 👻 Kankan.",
+            "description": "[{script}]({edit}) (`{entity_id}`), bir durumla olduğu gibi hesap yapan şablonlar içeriyor.\n\n{states_as_numbers}\n\nBir durum, sayı gibi görünse bile her zaman metindir. Şablon onda durur, bu yüzden içinde bulunduğu adım her seferinde başarısız olur.\n\n[senaryoyu düzenleyin]({edit}) ve durumu önce bir sayıya çevirin, sayı olmadığı durumlar için bir varsayılanla: `states('sensor.temperature') | float(0) > 20`, ya da tam sayılar için `| int(0)`.\n\nSpook Kankan.",
             "title": "{script} durumları sayı olarak kullanıyor"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`), Home Assistant'ta olmayan fonksiyonları çağıran şablonlar içeriyor.\n\n{functions}\n\nBir şablon bunlardan birine geldiğinde durur, bu yüzden içinde bulunduğu adım her seferinde başarısız olur.\n\nGenelde bu bir yazım hatasıdır, örneğin `states()` kastedilirken yazılan `state()`, ya da artık yüklü olmayan bir entegrasyonun fonksiyonu.\n\n[senaryoyu düzenleyin]({edit}) ve Home Assistant'ta olan bir fonksiyon kullanın ya da onu ekleyen entegrasyonu yeniden yükleyin.\n\nSpook 👻 Kankan.",
+            "description": "[{script}]({edit}) (`{entity_id}`), Home Assistant'ta olmayan fonksiyonları çağıran şablonlar içeriyor.\n\n{functions}\n\nBir şablon bunlardan birine geldiğinde durur, bu yüzden içinde bulunduğu adım her seferinde başarısız olur.\n\nGenelde bu bir yazım hatasıdır, örneğin `states()` kastedilirken yazılan `state()`, ya da artık yüklü olmayan bir entegrasyonun fonksiyonu.\n\n[senaryoyu düzenleyin]({edit}) ve Home Assistant'ta olan bir fonksiyon kullanın ya da onu ekleyen entegrasyonu yeniden yükleyin.\n\nSpook Kankan.",
             "title": "{script}, Home Assistant'ta olmayan şablon fonksiyonlarını çağırıyor"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`), yalnızca başka türde varlıklarla çalışan eylemlere varlık veriyor.\n\n{targets}\n\n`input_number.set_value` gibi bir eylem yalnızca `input_number` varlıklarıyla çalışır. Ona bir `number` varlığı verilirse hiçbir şey yapmaz ve senaryo sanki çalışmış gibi devam eder.\n\n[senaryoyu düzenleyin]({edit}) ve varlığın kendi türünün eylemini kullanın, örneğin bir `number` varlığı için `number.set_value`, ya da eylemin kastedildiği varlığı seçin.\n\nSpook 👻 Kankan.",
+            "description": "[{script}]({edit}) (`{entity_id}`), yalnızca başka türde varlıklarla çalışan eylemlere varlık veriyor.\n\n{targets}\n\n`input_number.set_value` gibi bir eylem yalnızca `input_number` varlıklarıyla çalışır. Ona bir `number` varlığı verilirse hiçbir şey yapmaz ve senaryo sanki çalışmış gibi devam eder.\n\n[senaryoyu düzenleyin]({edit}) ve varlığın kendi türünün eylemini kullanın, örneğin bir `number` varlığı için `number.set_value`, ya da eylemin kastedildiği varlığı seçin.\n\nSpook Kankan.",
             "title": "{script} eylemlere yanlış türde varlık veriyor"
         },
         "spook_tools_not_selected": {
             "title": "{name} içinde Spook'un araçları olmayan asistanlar var",
-            "description": "{name} içinde bunlarda **Spook** API'si değil, **Home Assistant** API'si seçili.\n\n{assistants}\n\nAraçlarım eskiden **Home Assistant** API'siyle birlikte gelirdi. Artık kendi API'leri var, **Spook**, ve bir asistan onları ancak bu seçildiğinde alır.\n\n[{name} sayfasını açın]({edit}) ve her birinin ayarlarında **Home Assistant**'ın yanında **Spook** API'sini seçin. Araçlarımı orada istemiyor musunuz? Bu onarımı yok sayın.\n\nSpook 👻 Kankan."
+            "description": "{name} içinde bunlarda **Spook** API'si değil, **Home Assistant** API'si seçili.\n\n{assistants}\n\nAraçlarım eskiden **Home Assistant** API'siyle birlikte gelirdi. Artık kendi API'leri var, **Spook**, ve bir asistan onları ancak bu seçildiğinde alır.\n\n[{name} sayfasını açın]({edit}) ve her birinin ayarlarında **Home Assistant**'ın yanında **Spook** API'sini seçin. Araçlarımı orada istemiyor musunuz? Bu onarımı yok sayın.\n\nSpook Kankan."
         },
         "spook_unusable_icon_files": {
             "title": "{file} simge dosyasını kullanamıyorum",
@@ -2461,7 +2461,7 @@
                 "step": {
                     "init": {
                         "title": "{file} simge dosyasını kullanamıyorum",
-                        "description": "Yapılandırmanızın `{folder}` klasöründeki her SVG dosyası bir simgedir, bu dosya için `{icon}`. Onu olduğu gibi kullanamıyorum.\n\n`{folder}/{file}`: {reason}.\n\nKullanabilene kadar `{icon}`, kullanıldığı her yerde boş bir yer olarak görünür.\n\nOnu panelimde temizleyebilirim: şekiller ve çizgiler dolgulu yollara dönüşür, dönüşümler uygulanır, renkler atılır, ızgaraya göre ölçeklenir. Herhangi bir şey kaydedilmeden önce sonucu görürsünüz. Ya da dosyayı kendiniz değiştirin. Simge olması gerekmiyor mu? Onu klasörün dışına taşıyın.\n\nSpook 👻 Kankan.",
+                        "description": "Yapılandırmanızın `{folder}` klasöründeki her SVG dosyası bir simgedir, bu dosya için `{icon}`. Onu olduğu gibi kullanamıyorum.\n\n`{folder}/{file}`: {reason}.\n\nKullanabilene kadar `{icon}`, kullanıldığı her yerde boş bir yer olarak görünür.\n\nOnu panelimde temizleyebilirim: şekiller ve çizgiler dolgulu yollara dönüşür, dönüşümler uygulanır, renkler atılır, ızgaraya göre ölçeklenir. Herhangi bir şey kaydedilmeden önce sonucu görürsünüz. Ya da dosyayı kendiniz değiştirin. Simge olması gerekmiyor mu? Onu klasörün dışına taşıyın.\n\nSpook Kankan.",
                         "menu_options": {
                             "clean_up": "Spook'un panelinde temizle",
                             "manage": "Dosyayı kendim değiştireyim",
@@ -2478,64 +2478,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`), eylemlerinde evinizde ne olursa olsun asla geçemeyecek şablonlar içeriyor.\n\n{templates}\n\nYazılış biçimleri yüzünden asla `true` sonucunu vermezler. Bunlardan birini içeren bir koşul eylemi orada durdurur ve bir bekleme yalnızca zaman aşımında biter. Bir `not_to` ya da `not_from` içinde bir bekleme herhangi bir değişiklikte biter.\n\nGenelde bu, şablonun etrafındaki tırnak işaretleri, eksik süslü parantezler ya da bir koşulun `true` beklediği yerde `on` kullanılmasıdır. Daha fazla bilgi her nedeni listeler.\n\n[Şablon yardımcısını düzenleyin]({edit}) ve her şablonun geçmesi gerektiğinde `true` vermesini sağlayın. Bir durum tetikleyicisi ya da durum koşulu, `to`, `from`, `not_to`, `not_from` veya `state` içindeki bir şablonu asla işlemez: orada bunun yerine bir şablon tetikleyicisi ya da koşulu kullanın.\n\nSpook 👻 Kankan.",
+            "description": "[{helper}]({edit}) (`{entity_id}`), eylemlerinde evinizde ne olursa olsun asla geçemeyecek şablonlar içeriyor.\n\n{templates}\n\nYazılış biçimleri yüzünden asla `true` sonucunu vermezler. Bunlardan birini içeren bir koşul eylemi orada durdurur ve bir bekleme yalnızca zaman aşımında biter. Bir `not_to` ya da `not_from` içinde bir bekleme herhangi bir değişiklikte biter.\n\nGenelde bu, şablonun etrafındaki tırnak işaretleri, eksik süslü parantezler ya da bir koşulun `true` beklediği yerde `on` kullanılmasıdır. Daha fazla bilgi her nedeni listeler.\n\n[Şablon yardımcısını düzenleyin]({edit}) ve her şablonun geçmesi gerektiğinde `true` vermesini sağlayın. Bir durum tetikleyicisi ya da durum koşulu, `to`, `from`, `not_to`, `not_from` veya `state` içindeki bir şablonu asla işlemez: orada bunun yerine bir şablon tetikleyicisi ya da koşulu kullanın.\n\nSpook Kankan.",
             "title": "{helper} asla geçemeyecek şablonlar içeriyor"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`), tetikleyicilerinde, koşullarında ya da eylemlerinde evinizde ne olursa olsun asla geçemeyecek şablonlar içeriyor.\n\n{templates}\n\nYazılış biçimleri yüzünden asla `true` sonucunu vermezler. Bunlardan birini içeren bir tetikleyici asla tetiklenmez, bu yüzden varlık hiç güncellenmez. Bir koşul asla geçmez ve bir bekleme yalnızca zaman aşımında biter. Bir `not_to` ya da `not_from` içinde her değişiklikte tetiklenirler.\n\nGenelde bu, şablonun etrafındaki tırnak işaretleri, eksik süslü parantezler ya da bir koşulun `true` beklediği yerde `on` kullanılmasıdır. Daha fazla bilgi her nedeni listeler.\n\nBu şablon varlığı YAML yapılandırmanızda duruyor. `template:` bölümünde her şablonun geçmesi gerektiğinde `true` vermesini sağlayın, ardından şablon varlıklarınızı yeniden yükleyin. Bir durum tetikleyicisi ya da durum koşulu, `to`, `from`, `not_to`, `not_from` veya `state` içindeki bir şablonu asla işlemez: orada bunun yerine bir şablon tetikleyicisi ya da koşulu kullanın.\n\nSpook 👻 Kankan.",
+            "description": "{name} (`{entity_id}`), tetikleyicilerinde, koşullarında ya da eylemlerinde evinizde ne olursa olsun asla geçemeyecek şablonlar içeriyor.\n\n{templates}\n\nYazılış biçimleri yüzünden asla `true` sonucunu vermezler. Bunlardan birini içeren bir tetikleyici asla tetiklenmez, bu yüzden varlık hiç güncellenmez. Bir koşul asla geçmez ve bir bekleme yalnızca zaman aşımında biter. Bir `not_to` ya da `not_from` içinde her değişiklikte tetiklenirler.\n\nGenelde bu, şablonun etrafındaki tırnak işaretleri, eksik süslü parantezler ya da bir koşulun `true` beklediği yerde `on` kullanılmasıdır. Daha fazla bilgi her nedeni listeler.\n\nBu şablon varlığı YAML yapılandırmanızda duruyor. `template:` bölümünde her şablonun geçmesi gerektiğinde `true` vermesini sağlayın, ardından şablon varlıklarınızı yeniden yükleyin. Bir durum tetikleyicisi ya da durum koşulu, `to`, `from`, `not_to`, `not_from` veya `state` içindeki bir şablonu asla işlemez: orada bunun yerine bir şablon tetikleyicisi ya da koşulu kullanın.\n\nSpook Kankan.",
             "title": "{name} asla geçemeyecek şablonlar içeriyor"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`), evinizde bulamadığım alanları kullanıyor.\n\n{areas}\n\nBunlardan birine bakan bir şablon hiçbir şey almaz ve bunlardan birini hedefleyen bir eylem onu atlar.\n\n[Şablon yardımcısını düzenleyin]({edit}) ve kastettiğiniz alanları seçin ya da eskilerini çıkarın.\n\nSpook 👻 Kankan.",
+            "description": "[{helper}]({edit}) (`{entity_id}`), evinizde bulamadığım alanları kullanıyor.\n\n{areas}\n\nBunlardan birine bakan bir şablon hiçbir şey almaz ve bunlardan birini hedefleyen bir eylem onu atlar.\n\n[Şablon yardımcısını düzenleyin]({edit}) ve kastettiğiniz alanları seçin ya da eskilerini çıkarın.\n\nSpook Kankan.",
             "title": "{helper} artık olmayan alanları kullanıyor"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`), evinizde bulamadığım alanları kullanıyor.\n\n{areas}\n\nBunlardan birine bakan bir şablon hiçbir şey almaz ve bunlardan birini hedefleyen bir eylem onu atlar.\n\nBu şablon varlığı YAML yapılandırmanızda duruyor. `template:` bölümünde kastettiğiniz alanları seçin ya da eskilerini çıkarın, ardından şablon varlıklarınızı yeniden yükleyin.\n\nSpook 👻 Kankan.",
+            "description": "{name} (`{entity_id}`), evinizde bulamadığım alanları kullanıyor.\n\n{areas}\n\nBunlardan birine bakan bir şablon hiçbir şey almaz ve bunlardan birini hedefleyen bir eylem onu atlar.\n\nBu şablon varlığı YAML yapılandırmanızda duruyor. `template:` bölümünde kastettiğiniz alanları seçin ya da eskilerini çıkarın, ardından şablon varlıklarınızı yeniden yükleyin.\n\nSpook Kankan.",
             "title": "{name} artık olmayan alanları kullanıyor"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`), evinizde bulamadığım cihazları kullanıyor.\n\n{devices}\n\nBunlardan birine bakan bir şablon hiçbir şey almaz, bunlardan birini hedefleyen bir eylem onu atlar ve bunlardan birine bağlı bir yardımcı o bağlantıyı kaybeder.\n\nÇoğu zaman bir cihaz değiştirilmiştir. [Şablon yardımcısını düzenleyin]({edit}) ve yenisini seçin ya da eskilerini çıkarın.\n\nSpook 👻 Kankan.",
+            "description": "[{helper}]({edit}) (`{entity_id}`), evinizde bulamadığım cihazları kullanıyor.\n\n{devices}\n\nBunlardan birine bakan bir şablon hiçbir şey almaz, bunlardan birini hedefleyen bir eylem onu atlar ve bunlardan birine bağlı bir yardımcı o bağlantıyı kaybeder.\n\nÇoğu zaman bir cihaz değiştirilmiştir. [Şablon yardımcısını düzenleyin]({edit}) ve yenisini seçin ya da eskilerini çıkarın.\n\nSpook Kankan.",
             "title": "{helper} artık olmayan cihazları kullanıyor"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`), evinizde bulamadığım cihazları kullanıyor.\n\n{devices}\n\nBunlardan birine bakan bir şablon hiçbir şey almaz ve bunlardan birini hedefleyen bir eylem onu atlar. Bir cihaz tetikleyicisi, koşulu ya da eylemi şablon varlıklarınız yüklenirken denetlenir: bir sonraki yeniden yüklemeden ya da yeniden başlatmadan sonra bu varlık, bir tetikleyici ya da koşul söz konusuysa tüm şablon varlıklarınız yüklenmeyebilir.\n\nBu şablon varlığı YAML yapılandırmanızda duruyor. `template:` bölümünde yerine geçen cihazı seçin ya da eskilerini çıkarın, ardından şablon varlıklarınızı yeniden yükleyin.\n\nSpook 👻 Kankan.",
+            "description": "{name} (`{entity_id}`), evinizde bulamadığım cihazları kullanıyor.\n\n{devices}\n\nBunlardan birine bakan bir şablon hiçbir şey almaz ve bunlardan birini hedefleyen bir eylem onu atlar. Bir cihaz tetikleyicisi, koşulu ya da eylemi şablon varlıklarınız yüklenirken denetlenir: bir sonraki yeniden yüklemeden ya da yeniden başlatmadan sonra bu varlık, bir tetikleyici ya da koşul söz konusuysa tüm şablon varlıklarınız yüklenmeyebilir.\n\nBu şablon varlığı YAML yapılandırmanızda duruyor. `template:` bölümünde yerine geçen cihazı seçin ya da eskilerini çıkarın, ardından şablon varlıklarınızı yeniden yükleyin.\n\nSpook Kankan.",
             "title": "{name} artık olmayan cihazları kullanıyor"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`), evinizde bulamadığım katları kullanıyor.\n\n{floors}\n\nBunlardan birine bakan bir şablon hiçbir şey almaz ve bunlardan birini hedefleyen bir eylem onu atlar.\n\n[Şablon yardımcısını düzenleyin]({edit}) ve kastettiğiniz katları seçin ya da eskilerini çıkarın.\n\nSpook 👻 Kankan.",
+            "description": "[{helper}]({edit}) (`{entity_id}`), evinizde bulamadığım katları kullanıyor.\n\n{floors}\n\nBunlardan birine bakan bir şablon hiçbir şey almaz ve bunlardan birini hedefleyen bir eylem onu atlar.\n\n[Şablon yardımcısını düzenleyin]({edit}) ve kastettiğiniz katları seçin ya da eskilerini çıkarın.\n\nSpook Kankan.",
             "title": "{helper} artık olmayan katları kullanıyor"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`), evinizde bulamadığım katları kullanıyor.\n\n{floors}\n\nBunlardan birine bakan bir şablon hiçbir şey almaz ve bunlardan birini hedefleyen bir eylem onu atlar.\n\nBu şablon varlığı YAML yapılandırmanızda duruyor. `template:` bölümünde kastettiğiniz katları seçin ya da eskilerini çıkarın, ardından şablon varlıklarınızı yeniden yükleyin.\n\nSpook 👻 Kankan.",
+            "description": "{name} (`{entity_id}`), evinizde bulamadığım katları kullanıyor.\n\n{floors}\n\nBunlardan birine bakan bir şablon hiçbir şey almaz ve bunlardan birini hedefleyen bir eylem onu atlar.\n\nBu şablon varlığı YAML yapılandırmanızda duruyor. `template:` bölümünde kastettiğiniz katları seçin ya da eskilerini çıkarın, ardından şablon varlıklarınızı yeniden yükleyin.\n\nSpook Kankan.",
             "title": "{name} artık olmayan katları kullanıyor"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`), evinizde bulamadığım etiketleri kullanıyor.\n\n{labels}\n\nBunlardan birine bakan bir şablon hiçbir şey almaz ve bunlardan birini hedefleyen bir eylem onu atlar.\n\n[Şablon yardımcısını düzenleyin]({edit}) ve kastettiğiniz etiketleri seçin ya da eskilerini çıkarın.\n\nSpook 👻 Kankan.",
+            "description": "[{helper}]({edit}) (`{entity_id}`), evinizde bulamadığım etiketleri kullanıyor.\n\n{labels}\n\nBunlardan birine bakan bir şablon hiçbir şey almaz ve bunlardan birini hedefleyen bir eylem onu atlar.\n\n[Şablon yardımcısını düzenleyin]({edit}) ve kastettiğiniz etiketleri seçin ya da eskilerini çıkarın.\n\nSpook Kankan.",
             "title": "{helper} artık olmayan etiketleri kullanıyor"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`), evinizde bulamadığım etiketleri kullanıyor.\n\n{labels}\n\nBunlardan birine bakan bir şablon hiçbir şey almaz ve bunlardan birini hedefleyen bir eylem onu atlar.\n\nBu şablon varlığı YAML yapılandırmanızda duruyor. `template:` bölümünde kastettiğiniz etiketleri seçin ya da eskilerini çıkarın, ardından şablon varlıklarınızı yeniden yükleyin.\n\nSpook 👻 Kankan.",
+            "description": "{name} (`{entity_id}`), evinizde bulamadığım etiketleri kullanıyor.\n\n{labels}\n\nBunlardan birine bakan bir şablon hiçbir şey almaz ve bunlardan birini hedefleyen bir eylem onu atlar.\n\nBu şablon varlığı YAML yapılandırmanızda duruyor. `template:` bölümünde kastettiğiniz etiketleri seçin ya da eskilerini çıkarın, ardından şablon varlıklarınızı yeniden yükleyin.\n\nSpook Kankan.",
             "title": "{name} artık olmayan etiketleri kullanıyor"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`), hiç görmediğim durumları kontrol ediyor.\n\n{states}\n\nBir varlığı bunlardan birine göre denetleyen bir şablon asla doğru olmaz ve eylemlerinde bunlardan birini arayan bir koşul asla geçmez.\n\n[Şablon yardımcısını düzenleyin]({edit}) ve yazımı varlığın gerçek durumuyla karşılaştırın. `On` ile `on` farklıdır.\n\nSpook 👻 Kankan.",
+            "description": "[{helper}]({edit}) (`{entity_id}`), hiç görmediğim durumları kontrol ediyor.\n\n{states}\n\nBir varlığı bunlardan birine göre denetleyen bir şablon asla doğru olmaz ve eylemlerinde bunlardan birini arayan bir koşul asla geçmez.\n\n[Şablon yardımcısını düzenleyin]({edit}) ve yazımı varlığın gerçek durumuyla karşılaştırın. `On` ile `on` farklıdır.\n\nSpook Kankan.",
             "title": "{helper} hiç görmediğim durumları kontrol ediyor"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`), hiç görmediğim durumları kontrol ediyor.\n\n{states}\n\nBir varlığı bunlardan birine göre denetleyen bir şablon asla doğru olmaz, bunlardan birini bekleyen bir tetikleyici asla tetiklenmez ve bunlardan birini arayan bir koşul asla geçmez.\n\nBu şablon varlığı YAML yapılandırmanızda duruyor. `template:` bölümünde yazımı varlığın gerçek durumuyla karşılaştırın, ardından şablon varlıklarınızı yeniden yükleyin. `On` ile `on` farklıdır.\n\nSpook 👻 Kankan.",
+            "description": "{name} (`{entity_id}`), hiç görmediğim durumları kontrol ediyor.\n\n{states}\n\nBir varlığı bunlardan birine göre denetleyen bir şablon asla doğru olmaz, bunlardan birini bekleyen bir tetikleyici asla tetiklenmez ve bunlardan birini arayan bir koşul asla geçmez.\n\nBu şablon varlığı YAML yapılandırmanızda duruyor. `template:` bölümünde yazımı varlığın gerçek durumuyla karşılaştırın, ardından şablon varlıklarınızı yeniden yükleyin. `On` ile `on` farklıdır.\n\nSpook Kankan.",
             "title": "{name} hiç görmediğim durumları kontrol ediyor"
         },
         "unknown_integration_entities": {
             "title": "{domain} tarafından geride bırakılan varlıklar",
-            "description": "Home Assistant `{domain}` entegrasyonunu bulamıyor ama ona ait şu varlıklar hâlâ duruyor.\n\n{entities}\n\nArtık hiçbir şey onları güncellemiyor. Genelde entegrasyon `custom_components` içinden kaldırılmıştır, sürümü engellenmiştir ya da manifest dosyası okunamıyordur. Son ikisinde Home Assistant her başlangıçta bir hata kaydeder.\n\nHâlâ kullanıyor musunuz? Yeniden kurun ya da engellenmemiş bir sürümünü kurun ve Home Assistant'ı yeniden başlatın. İşiniz bitti mi? Her varlığı [Varlıklar sayfasında](/config/entities) silin: varlığı seçin, ayarlarını açın ve **Sil**'i seçin.\n\nSpook 👻 Kankan."
+            "description": "Home Assistant `{domain}` entegrasyonunu bulamıyor ama ona ait şu varlıklar hâlâ duruyor.\n\n{entities}\n\nArtık hiçbir şey onları güncellemiyor. Genelde entegrasyon `custom_components` içinden kaldırılmıştır, sürümü engellenmiştir ya da manifest dosyası okunamıyordur. Son ikisinde Home Assistant her başlangıçta bir hata kaydeder.\n\nHâlâ kullanıyor musunuz? Yeniden kurun ya da engellenmemiş bir sürümünü kurun ve Home Assistant'ı yeniden başlatın. İşiniz bitti mi? Her varlığı [Varlıklar sayfasında](/config/entities) silin: varlığı seçin, ayarlarını açın ve **Sil**'i seçin.\n\nSpook Kankan."
         },
         "unknown_integration_option_references": {
             "title": "{title}, seçeneklerinde artık olmayan varlıklar kullanıyor",
-            "description": "{title} ({integration}) seçenekleri artık olmayan varlıklar kullanıyor.\n\n{entities}\n\nBir entegrasyon, seçeneklerindeki bir varlığın silindiğini ya da yeniden adlandırıldığını duymaz. Orada olmayan bir varlıkla çalışmaya devam eder.\n\n[{integration} entegrasyonunu](/config/integrations/integration/{domain}) açın, {title} üzerinde **Yapılandır**'ı seçin ve şimdi kullanması gereken varlıkları seçin. Başka bir entegrasyonun seçeneklerini ben değiştirmem.\n\nSpook 👻 Kankan."
+            "description": "{title} ({integration}) seçenekleri artık olmayan varlıklar kullanıyor.\n\n{entities}\n\nBir entegrasyon, seçeneklerindeki bir varlığın silindiğini ya da yeniden adlandırıldığını duymaz. Orada olmayan bir varlıkla çalışmaya devam eder.\n\n[{integration} entegrasyonunu](/config/integrations/integration/{domain}) açın, {title} üzerinde **Yapılandır**'ı seçin ve şimdi kullanması gereken varlıkları seçin. Başka bir entegrasyonun seçeneklerini ben değiştirmem.\n\nSpook Kankan."
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper}, bulamadığım kaynak varlıklar kullanıyor",
-            "description": "{helper} yardımcısı (`{domain}`, `{entity_id}`), bulamadığım kaynak varlıklar kullanıyor.\n\n{sources}\n\nKaynakları olmadan bu yardımcı çalışmaz. Hâlâ başlamakta olan bir entegrasyonun kaynağı da aynı görünür: o durumda bu onarım kendiliğinden kaybolur.\n\nYAML yapılandırmanızda yardımcıyı, yerini alan varlığa yönlendirin ya da yardımcıyı kaldırın. Ardından Home Assistant'ı yeniden başlatın ya da yeniden yüklenebiliyorsa yardımcıyı yeniden yükleyin.\n\nSpook 👻 Kankan."
+            "description": "{helper} yardımcısı (`{domain}`, `{entity_id}`), bulamadığım kaynak varlıklar kullanıyor.\n\n{sources}\n\nKaynakları olmadan bu yardımcı çalışmaz. Hâlâ başlamakta olan bir entegrasyonun kaynağı da aynı görünür: o durumda bu onarım kendiliğinden kaybolur.\n\nYAML yapılandırmanızda yardımcıyı, yerini alan varlığa yönlendirin ya da yardımcıyı kaldırın. Ardından Home Assistant'ı yeniden başlatın ya da yeniden yüklenebiliyorsa yardımcıyı yeniden yükleyin.\n\nSpook Kankan."
         },
         "unused_custom_integrations": {
             "title": "{integration} kurulu ve hiçbir şey onu kullanmıyor",
@@ -2543,7 +2543,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} kurulu ve hiçbir şey onu kullanmıyor",
-                        "description": "{integration} (`{domain}`) özel entegrasyonu {since} tarihinden beri ya da daha uzun süredir kurulu ve hiçbir şey onu kullanmıyor. Entegrasyonlar sayfasında eklenmemiş, YAML yapılandırmanızda yok ve başka hiçbir entegrasyonun ona ihtiyacı yok.\n\nOnu Marketplace'ten kurdunuz. Artık ihtiyacınız yok mu? **Marketplace üzerinden kaldır**'ı seçin. Hiçbir şeyin onu kullanmadığını bir kez daha kontrol ederim, sonra [Marketplace'teki sayfasında](/marketplace/repository/{repository_id}) olduğu gibi Marketplace'e kaldırtırım.\n\nHâlâ kullanmayı mı düşünüyorsunuz? Tutun, ben de ona dokunmam.\n\nSpook 👻 Kankan.",
+                        "description": "{integration} (`{domain}`) özel entegrasyonu {since} tarihinden beri ya da daha uzun süredir kurulu ve hiçbir şey onu kullanmıyor. Entegrasyonlar sayfasında eklenmemiş, YAML yapılandırmanızda yok ve başka hiçbir entegrasyonun ona ihtiyacı yok.\n\nOnu Marketplace'ten kurdunuz. Artık ihtiyacınız yok mu? **Marketplace üzerinden kaldır**'ı seçin. Hiçbir şeyin onu kullanmadığını bir kez daha kontrol ederim, sonra [Marketplace'teki sayfasında](/marketplace/repository/{repository_id}) olduğu gibi Marketplace'e kaldırtırım.\n\nHâlâ kullanmayı mı düşünüyorsunuz? Tutun, ben de ona dokunmam.\n\nSpook Kankan.",
                         "menu_options": {
                             "remove": "Marketplace üzerinden kaldır",
                             "ignore": "Kalsın, bana söylemeyi bırak",
@@ -2560,7 +2560,7 @@
                     "ignored_entry": "{integration} için [Entegrasyonlar sayfasında](/config/integrations/dashboard) hâlâ yoksayılmış bir giriş var ve Marketplace, herhangi türden bir girişi olan entegrasyonu tutar. Önce yoksayılan o girişi silin, sonra yeniden deneyin."
                 },
                 "create_entry": {
-                    "removed": "Marketplace {integration} entegrasyonunu kaldırdı. Home Assistant'ın bitirmek için yeniden başlatılması gerekiyorsa Marketplace bunu Onarımlar altında ister.\n\nSpook 👻 Kankan."
+                    "removed": "Marketplace {integration} entegrasyonunu kaldırdı. Home Assistant'ın bitirmek için yeniden başlatılması gerekiyorsa Marketplace bunu Onarımlar altında ister.\n\nSpook Kankan."
                 }
             }
         },
@@ -2570,7 +2570,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} kurulu ve hiçbir şey onu kullanmıyor",
-                        "description": "{integration} (`{domain}`) özel entegrasyonu {since} tarihinden beri ya da daha uzun süredir kurulu ve hiçbir şey onu kullanmıyor. Entegrasyonlar sayfasında eklenmemiş, YAML yapılandırmanızda yok ve başka hiçbir entegrasyonun ona ihtiyacı yok.\n\nYapılandırmanızdaki `{folder}` klasöründe duruyor. Artık ihtiyacınız yok mu? **Bu klasörü kaldır**'ı seçin. Hiçbir şeyin onu kullanmadığını bir kez daha kontrol ederim, sonra klasörü kaldırırım. Home Assistant'ı yeniden başlatmak işi bitirir.\n\nHâlâ kullanmayı mı düşünüyorsunuz? Tutun, ben de ona dokunmam.\n\nSpook 👻 Kankan.",
+                        "description": "{integration} (`{domain}`) özel entegrasyonu {since} tarihinden beri ya da daha uzun süredir kurulu ve hiçbir şey onu kullanmıyor. Entegrasyonlar sayfasında eklenmemiş, YAML yapılandırmanızda yok ve başka hiçbir entegrasyonun ona ihtiyacı yok.\n\nYapılandırmanızdaki `{folder}` klasöründe duruyor. Artık ihtiyacınız yok mu? **Bu klasörü kaldır**'ı seçin. Hiçbir şeyin onu kullanmadığını bir kez daha kontrol ederim, sonra klasörü kaldırırım. Home Assistant'ı yeniden başlatmak işi bitirir.\n\nHâlâ kullanmayı mı düşünüyorsunuz? Tutun, ben de ona dokunmam.\n\nSpook Kankan.",
                         "menu_options": {
                             "remove": "Bu klasörü kaldır",
                             "ignore": "Kalsın, bana söylemeyi bırak",
@@ -2588,7 +2588,7 @@
                     "failed": "`{folder}` klasörünü kaldıramadım. Nedeni günlükte yazıyor. Onu kendiniz kaldırın ve Home Assistant'ı yeniden başlatın."
                 },
                 "create_entry": {
-                    "removed": "`{folder}` klasörünü kaldırdım. Bitirmek için Home Assistant'ı yeniden başlatın: o zamana kadar {integration} hâlâ kurulu olarak listelenir.\n\nSpook 👻 Kankan."
+                    "removed": "`{folder}` klasörünü kaldırdım. Bitirmek için Home Assistant'ı yeniden başlatın: o zamana kadar {integration} hâlâ kurulu olarak listelenir.\n\nSpook Kankan."
                 }
             }
         },
@@ -2596,13 +2596,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Evinize ilk kez göz gezdiriyorum. Bulduklarım burada, Onarımlar'da, bu notun hemen altında görünür.\n\nHepsi ben gelmeden önce de oradaydı. Bugün hiçbir şey bozulmadı ve hiçbiri acil değil. Acele etmeyin.\n\nŞu anda açık: {count}\n\nOnların üzerinden geçmenin en kolay yolu [panelim](/spook/repairs): tek bir liste, her birinin ne anlama geldiğiyle birlikte ve umursamadıklarınızı atlamanın bir yolu. Ya da onları burada tek tek seçin.\n\nBu notu kaldırmak için **Anladım**'ı seçin. Bir hafta sonra kendiliğinden gider.\n\nSpook 👻 Kankan.",
+                        "description": "Evinize ilk kez göz gezdiriyorum. Bulduklarım burada, Onarımlar'da, bu notun hemen altında görünür.\n\nHepsi ben gelmeden önce de oradaydı. Bugün hiçbir şey bozulmadı ve hiçbiri acil değil. Acele etmeyin.\n\nŞu anda açık: {count}\n\nOnların üzerinden geçmenin en kolay yolu [panelim](/spook/repairs): tek bir liste, her birinin ne anlama geldiğiyle birlikte ve umursamadıklarınızı atlamanın bir yolu. Ya da onları burada tek tek seçin.\n\nBu notu kaldırmak için **Anladım**'ı seçin. Bir hafta sonra kendiliğinden gider.\n\nSpook Kankan.",
                         "submit": "Anladım",
-                        "title": "Spook taşındı 👻"
+                        "title": "Spook taşındı"
                     }
                 },
                 "create_entry": {
-                    "default": "Not kaldırıldı. Bulduklarım burada, Onarımlar'da ve [panelimde](/spook/repairs) duruyor.\n\nSpook 👻 Kankan."
+                    "default": "Not kaldırıldı. Bulduklarım burada, Onarımlar'da ve [panelimde](/spook/repairs) duruyor.\n\nSpook Kankan."
                 }
             },
             "title": "Spook taşındı: buradan başlayın"
@@ -8867,10 +8867,10 @@
                 "label": "Renk seç"
             },
             "format": {
-                "label": "👻 Şablonu biçimlendir"
+                "label": "Şablonu biçimlendir"
             },
             "problems": {
-                "label": "👻 Bulunan {count} sorunu göster"
+                "label": "Bulunan {count} sorunu göster"
             },
             "action_help": {
                 "required": "Gerekli",

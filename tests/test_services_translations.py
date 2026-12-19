@@ -44,7 +44,7 @@ def _in_dutch(*path: str) -> str:
 
 # Spook adds a ghost to the name of its own actions, unless the translation
 # brought one along.
-DUTCH_RESTART_NAME = name if "👻" in (name := _in_dutch("name")) else f"{name} 👻"
+DUTCH_RESTART_NAME = name if "" in (name := _in_dutch("name")) else f"{name}"
 
 
 def _given_a_cached_translation(hass: HomeAssistant, key: str, value: str) -> None:
@@ -254,7 +254,7 @@ async def test_service_translations_are_injected(hass: HomeAssistant) -> None:
         "services",
         "homeassistant",
     )
-    assert translations["component.homeassistant.services.restart.name"] == "Restart 👻"
+    assert translations["component.homeassistant.services.restart.name"] == "Restart"
     assert (
         translations["component.homeassistant.services.restart.description"]
         == "Restarts Home Assistant."
@@ -301,7 +301,7 @@ async def test_service_translation_overrides_are_restored(
         "services",
         "homeassistant",
     )
-    assert translations["component.homeassistant.services.restart.name"] == "Restart 👻"
+    assert translations["component.homeassistant.services.restart.name"] == "Restart"
 
     manager.async_clear_service_translation_overrides()
 
@@ -401,7 +401,7 @@ def test_service_translation_names_do_not_include_ghost() -> None:
     translations = json.loads((SPOOK_ROOT / "translations" / "en.json").read_text())
 
     assert all(
-        "👻" not in service["name"] for service in translations["services"].values()
+        "" not in service["name"] for service in translations["services"].values()
     )
 
 

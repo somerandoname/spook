@@ -1,10 +1,10 @@
 {
     "config": {
         "abort": {
-            "already_spooked": "Spook već opseda ovo mesto 👻\n\nJedan duh po domu je sasvim dovoljan. Spook-a možete pronaći pod [Uređaji i servisi](/config/integrations/integration/spook).",
-            "enabled_existing": "Spook je ponovo budan 👻\n\nDajte mu trenutak da se osvrne oko sebe. Sve što pronađe biće prikazano pod [Popravke](/config/repairs).",
-            "enable_failed": "Spook ne želi da se probudi 👻\n\nPokušajte da ga sami ponovo uključite pod [Uređaji i servisi](/config/integrations/integration/spook).",
-            "kept_sleeping": "Spook ostaje da spava 👻\n\nNedostaje vam? Možete ga probuditi bilo kada pod [Uređaji i servisi](/config/integrations/integration/spook).",
+            "already_spooked": "Spook već opseda ovo mesto\n\nJedan duh po domu je sasvim dovoljan. Spook-a možete pronaći pod [Uređaji i servisi](/config/integrations/integration/spook).",
+            "enabled_existing": "Spook je ponovo budan\n\nDajte mu trenutak da se osvrne oko sebe. Sve što pronađe biće prikazano pod [Popravke](/config/repairs).",
+            "enable_failed": "Spook ne želi da se probudi\n\nPokušajte da ga sami ponovo uključite pod [Uređaji i servisi](/config/integrations/integration/spook).",
+            "kept_sleeping": "Spook ostaje da spava\n\nNedostaje vam? Možete ga probuditi bilo kada pod [Uređaji i servisi](/config/integrations/integration/spook).",
             "not_needed": "Ovde više nema šta da se podešava: nešto drugo već pokriva ovaj uređaj.",
             "handed_off": "Podešavanje za {name} preuzima odavde.",
             "not_accepted": "{name} je instaliran, ali nije prihvatio ovaj uređaj: {reason}\n\nSpook ga više neće predlagati za ovaj uređaj dok se Home Assistant ponovo ne pokrene.",
@@ -22,7 +22,7 @@
         "step": {
             "user": {
                 "description": "Pregledam vaš Home Assistant tražeći duhove: stvari koje vaše automatizacije, skripte i kontrolne table i dalje koriste, a kojih više nema. Kao i ostatke koje niko nije počistio. Ono što pronađem, naći ćete pod Popravke.\n\nTakođe donosim dodatne akcije, pokretače, uslove i pomoćnike za vaše automatizacije.\n\nJedna iskrena stvar: ja nisam deo samog Home Assistanta. Ako se nešto ponaša čudno nakon što me pustite unutra, [javite mi]({issue_tracker_url}).\n\nDa uletim?",
-                "title": "Bu! Ja sam Spook, vaš pomoćnik 👻"
+                "title": "Bu! Ja sam Spook, vaš pomoćnik"
             },
             "already_configured": {
                 "description": "Spook je već podešen, ali ga je neko isključio. Želite li da ga probudite?",
@@ -30,7 +30,7 @@
                     "enable_existing": "Probudite Spook-a",
                     "keep_sleeping": "Pustite ga da spava"
                 },
-                "title": "Spook spava 👻"
+                "title": "Spook spava"
             },
             "explain": {
                 "title": "Pronađeno: {device}",
@@ -66,7 +66,7 @@
             "start": "Pokretanje podešavanja za {name}."
         },
         "create_entry": {
-            "welcome": "Tu sam 👻\n\nDajte mi nekoliko minuta da razgledam unaokolo. Verovatno ću pronaći nekoliko stvari. Već su bile tamo. Ništa se nije pokvarilo danas. Pronaći ćete ih pod [Popravke](/config/repairs).\n\nŽelite da vidite kako vaš dom napreduje, u brojkama? [Otvorite moj panel](/spook). Kasnije ćete ga pronaći kao **Spook** u bočnoj traci. Nije tamo? Idite na **Podešavanja** > **Uređaji i servisi** > **Spook** i izaberite **Podešavanja Spook-a**.\n\nNovi ste ovde? [Vaših prvih deset minuta]({documentation_url}/usage) će vam pokazati put."
+            "welcome": "Tu sam\n\nDajte mi nekoliko minuta da razgledam unaokolo. Verovatno ću pronaći nekoliko stvari. Već su bile tamo. Ništa se nije pokvarilo danas. Pronaći ćete ih pod [Popravke](/config/repairs).\n\nŽelite da vidite kako vaš dom napreduje, u brojkama? [Otvorite moj panel](/spook). Kasnije ćete ga pronaći kao **Spook** u bočnoj traci. Nije tamo? Idite na **Podešavanja** > **Uređaji i servisi** > **Spook** i izaberite **Podešavanja Spook-a**.\n\nNovi ste ovde? [Vaših prvih deset minuta]({documentation_url}/usage) će vam pokazati put."
         }
     },
     "entity": {
@@ -462,7 +462,7 @@
             "message": "Navedite minimum, maksimum ili korak koji treba promeniti."
         },
         "spooked": {
-            "message": "Uplašeno! 👻"
+            "message": "Uplašeno!"
         },
         "timer_not_editable": {
             "message": "Ovaj tajmer ne može da se menja: {entity_id}."
@@ -1226,27 +1226,27 @@
     },
     "issues": {
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) koristi prostorije koje nisam mogao da pronađem u vašem domu:\n\n{areas}\n\nOve prostorije više ne određuju koraku koje uređaje da koristi.\n\n[Uredite automatizaciju]({edit}) i izaberite prostorije na koje ste mislili, ili uklonite stare.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) koristi prostorije koje nisam mogao da pronađem u vašem domu:\n\n{areas}\n\nOve prostorije više ne određuju koraku koje uređaje da koristi.\n\n[Uredite automatizaciju]({edit}) i izaberite prostorije na koje ste mislili, ili uklonite stare.\n\nSpook Vaš pomoćnik.",
             "title": "{automation} koristi prostorije koje više ne postoje"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) koristi uređaje koje nisam mogao da pronađem u vašem domu:\n\n{devices}\n\nKoraci koji koriste ove uređaje više ne mogu da dopru do njih.\n\n[Uredite automatizaciju]({edit}) i izaberite zamenske uređaje, ili uklonite korake koji više ne važe.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) koristi uređaje koje nisam mogao da pronađem u vašem domu:\n\n{devices}\n\nKoraci koji koriste ove uređaje više ne mogu da dopru do njih.\n\n[Uredite automatizaciju]({edit}) i izaberite zamenske uređaje, ili uklonite korake koji više ne važe.\n\nSpook Vaš pomoćnik.",
             "title": "{automation} koristi uređaje koji više ne postoje"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) i dalje koristi nazive entiteta koje nisam mogao da pronađem u vašem domu:\n\n{entities}\n\nKoraci koji koriste ove nazive više ne mogu da dopru do svojih ciljeva.\n\n[Uredite automatizaciju]({edit}) i izaberite one koji su zauzeli njihovo mesto, ili ih uklonite iz koraka koji ih koriste.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) i dalje koristi nazive entiteta koje nisam mogao da pronađem u vašem domu:\n\n{entities}\n\nKoraci koji koriste ove nazive više ne mogu da dopru do svojih ciljeva.\n\n[Uredite automatizaciju]({edit}) i izaberite one koji su zauzeli njihovo mesto, ili ih uklonite iz koraka koji ih koriste.\n\nSpook Vaš pomoćnik.",
             "title": "{automation} koristi stvari koje više ne postoje"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) koristi spratove koje nisam mogao da pronađem u vašem domu:\n\n{floors}\n\nOvi spratovi više ne određuju koraku koje uređaje da koristi.\n\n[Uredite automatizaciju]({edit}) i izaberite spratove na koje ste mislili, ili uklonite stare.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) koristi spratove koje nisam mogao da pronađem u vašem domu:\n\n{floors}\n\nOvi spratovi više ne određuju koraku koje uređaje da koristi.\n\n[Uredite automatizaciju]({edit}) i izaberite spratove na koje ste mislili, ili uklonite stare.\n\nSpook Vaš pomoćnik.",
             "title": "{automation} koristi spratove koji više ne postoje"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) koristi oznake koje nisam mogao da pronađem u vašem domu:\n\n{labels}\n\nKoraci koji koriste ove oznake više ne mogu da pronađu stvari prema tim oznakama.\n\n[Uredite automatizaciju]({edit}) i izaberite oznake na koje ste mislili, ili uklonite stare.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) koristi oznake koje nisam mogao da pronađem u vašem domu:\n\n{labels}\n\nKoraci koji koriste ove oznake više ne mogu da pronađu stvari prema tim oznakama.\n\n[Uredite automatizaciju]({edit}) i izaberite oznake na koje ste mislili, ili uklonite stare.\n\nSpook Vaš pomoćnik.",
             "title": "{automation} koristi oznake koje više ne postoje"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) poziva akcije koje nisam mogao da pronađem u Home Assistant-u:\n\n{services}\n\nKorak koji poziva neku od ovih akcija ne može da je izvrši.\n\n[Uredite automatizaciju]({edit}) i izaberite zamenske akcije, ili vratite integraciju koja ih je pružala.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) poziva akcije koje nisam mogao da pronađem u Home Assistant-u:\n\n{services}\n\nKorak koji poziva neku od ovih akcija ne može da je izvrši.\n\n[Uredite automatizaciju]({edit}) i izaberite zamenske akcije, ili vratite integraciju koja ih je pružala.\n\nSpook Vaš pomoćnik.",
             "title": "{automation} poziva akcije koje više ne postoje"
         },
         "group_unknown_members": {
@@ -1254,7 +1254,7 @@
             "fix_flow": {
                 "step": {
                     "init": {
-                        "description": "{group} (`{entity_id}`) ima članove koje nisam mogao da pronađem:\n\n{entities}\n\nČlanovi koji nedostaju ne mogu da doprinesu svojim stanjem grupi.\n\nZa grupu napravljenu u korisničkom interfejsu mogu da zamenim preimenovanog člana njegovim novim ID-jem entiteta. Člana uklanjam samo kada ga je Home Assistant označio kao obrisanog. Svaki drugi možda još nije tu, poput entiteta integracije koja se još pokreće, pa ih sami proverite. Ili mi recite da ih preskočim.\n\nSpook 👻 Vaš pomoćnik.",
+                        "description": "{group} (`{entity_id}`) ima članove koje nisam mogao da pronađem:\n\n{entities}\n\nČlanovi koji nedostaju ne mogu da doprinesu svojim stanjem grupi.\n\nZa grupu napravljenu u korisničkom interfejsu mogu da zamenim preimenovanog člana njegovim novim ID-jem entiteta. Člana uklanjam samo kada ga je Home Assistant označio kao obrisanog. Svaki drugi možda još nije tu, poput entiteta integracije koja se još pokreće, pa ih sami proverite. Ili mi recite da ih preskočim.\n\nSpook Vaš pomoćnik.",
                         "title": "Grupi {group} nedostaju članovi",
                         "menu_options": {
                             "remove": "Ukloni obrisane članove",
@@ -1274,47 +1274,47 @@
             }
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) i dalje koristi nazive entiteta koje nisam mogao da pronađem u vašem domu:\n\n{entities}\n\nKartice ne mogu da prikažu trenutnu vrednost niti da upravljaju bilo čime koristeći ove nazive.\n\n[Uredite kontrolnu tablu]({edit}) i izaberite trenutne entitete, ili uklonite stare sa kartica koje ih koriste.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{dashboard}]({edit}) i dalje koristi nazive entiteta koje nisam mogao da pronađem u vašem domu:\n\n{entities}\n\nKartice ne mogu da prikažu trenutnu vrednost niti da upravljaju bilo čime koristeći ove nazive.\n\n[Uredite kontrolnu tablu]({edit}) i izaberite trenutne entitete, ili uklonite stare sa kartica koje ih koriste.\n\nSpook Vaš pomoćnik.",
             "title": "Nepoznati entiteti u: {dashboard}"
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name} je podešen da preskače zone koje nisam mogao da pronađem:\n\n{zones}\n\nOvi nazivi nemaju nikakav efekat. Ako je zona preimenovana, osobe u njoj se više ne preskaču.\n\nUredite podešavanja blizine i izaberite zone koje želite da preskočite, ili uklonite stare nazive.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "{name} je podešen da preskače zone koje nisam mogao da pronađem:\n\n{zones}\n\nOvi nazivi nemaju nikakav efekat. Ako je zona preimenovana, osobe u njoj se više ne preskaču.\n\nUredite podešavanja blizine i izaberite zone koje želite da preskočite, ili uklonite stare nazive.\n\nSpook Vaš pomoćnik.",
             "title": "{name} preskače zone koje više ne postoje"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name} prati osobe ili uređaje koji se prate koje nisam mogao da pronađem:\n\n{entities}\n\nIntegracija Proximity ne može da ažurira udaljenosti za njih.\n\nUredite podešavanja blizine i izaberite trenutne osobe ili uređaje koji se prate, ili uklonite stare.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "{name} prati osobe ili uređaje koji se prate koje nisam mogao da pronađem:\n\n{entities}\n\nIntegracija Proximity ne može da ažurira udaljenosti za njih.\n\nUredite podešavanja blizine i izaberite trenutne osobe ili uređaje koji se prate, ili uklonite stare.\n\nSpook Vaš pomoćnik.",
             "title": "{name} prati osobe ili uređaje koji više ne postoje"
         },
         "proximity_unknown_zone": {
-            "description": "{name} meri udaljenost do zone koju nisam mogao da pronađem, `{zone}`.\n\nBez te zone, integracija Proximity ne može da utvrdi koliko je ko udaljen.\n\nZona je fiksna kada podesite Proximity. Uklonite ovo podešavanje integracije Proximity i, ako vam je i dalje potrebno, ponovo ga podesite sa trenutnom zonom.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "{name} meri udaljenost do zone koju nisam mogao da pronađem, `{zone}`.\n\nBez te zone, integracija Proximity ne može da utvrdi koliko je ko udaljen.\n\nZona je fiksna kada podesite Proximity. Uklonite ovo podešavanje integracije Proximity i, ako vam je i dalje potrebno, ponovo ga podesite sa trenutnom zonom.\n\nSpook Vaš pomoćnik.",
             "title": "Zona {zone} više ne postoji"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) i dalje koristi nazive entiteta koje nisam mogao da pronađem u vašem domu:\n\n{entities}\n\nAktiviranje scene ne može da promeni ove entitete.\n\n[Uredite scenu]({edit}) i izaberite entitete koji su ih zamenili, ili ih uklonite iz scene.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{scene}]({edit}) i dalje koristi nazive entiteta koje nisam mogao da pronađem u vašem domu:\n\n{entities}\n\nAktiviranje scene ne može da promeni ove entitete.\n\n[Uredite scenu]({edit}) i izaberite entitete koji su ih zamenili, ili ih uklonite iz scene.\n\nSpook Vaš pomoćnik.",
             "title": "{scene} koristi stvari koje više ne postoje"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) koristi prostorije koje nisam mogao da pronađem u vašem domu:\n\n{areas}\n\nOve prostorije više ne određuju koraku koje uređaje da koristi.\n\n[Uredite skriptu]({edit}) i izaberite prostorije na koje ste mislili, ili uklonite stare.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{script}]({edit}) (`{entity_id}`) koristi prostorije koje nisam mogao da pronađem u vašem domu:\n\n{areas}\n\nOve prostorije više ne određuju koraku koje uređaje da koristi.\n\n[Uredite skriptu]({edit}) i izaberite prostorije na koje ste mislili, ili uklonite stare.\n\nSpook Vaš pomoćnik.",
             "title": "{script} koristi prostorije koje više ne postoje"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) koristi uređaje koje nisam mogao da pronađem u vašem domu:\n\n{devices}\n\nKoraci koji koriste ove uređaje više ne mogu da dopru do njih.\n\n[Uredite skriptu]({edit}) i izaberite zamenske uređaje, ili uklonite korake koji više ne važe.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{script}]({edit}) (`{entity_id}`) koristi uređaje koje nisam mogao da pronađem u vašem domu:\n\n{devices}\n\nKoraci koji koriste ove uređaje više ne mogu da dopru do njih.\n\n[Uredite skriptu]({edit}) i izaberite zamenske uređaje, ili uklonite korake koji više ne važe.\n\nSpook Vaš pomoćnik.",
             "title": "{script} koristi uređaje koje više ne postoje"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) i dalje koristi nazive entiteta koje nisam mogao da pronađem u vašem domu:\n\n{entities}\n\nKoraci koji koriste ove nazive više ne mogu da dopru do svojih ciljeva.\n\n[Uredite skriptu]({edit}) i izaberite one koji su zauzeli njihovo mesto, ili ih uklonite iz koraka koji ih koriste.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{script}]({edit}) (`{entity_id}`) i dalje koristi nazive entiteta koje nisam mogao da pronađem u vašem domu:\n\n{entities}\n\nKoraci koji koriste ove nazive više ne mogu da dopru do svojih ciljeva.\n\n[Uredite skriptu]({edit}) i izaberite one koji su zauzeli njihovo mesto, ili ih uklonite iz koraka koji ih koriste.\n\nSpook Vaš pomoćnik.",
             "title": "{script} koristi stvari koje više ne postoje"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) koristi spratove koje nisam mogao da pronađem u vašem domu:\n\n{floors}\n\nOvi spratovi više ne određuju koraku koje uređaje da koristi.\n\n[Uredite skriptu]({edit}) i izaberite spratove na koje ste mislili, ili uklonite stare.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{script}]({edit}) (`{entity_id}`) koristi spratove koje nisam mogao da pronađem u vašem domu:\n\n{floors}\n\nOvi spratovi više ne određuju koraku koje uređaje da koristi.\n\n[Uredite skriptu]({edit}) i izaberite spratove na koje ste mislili, ili uklonite stare.\n\nSpook Vaš pomoćnik.",
             "title": "{script} koristi spratove koje više ne postoje"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) koristi oznake koje nisam mogao da pronađem u vašem domu:\n\n{labels}\n\nKoraci koji koriste ove oznake više ne mogu da pronađu stvari prema tim oznakama.\n\n[Uredite skriptu]({edit}) i izaberite oznake na koje ste mislili, ili uklonite stare.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{script}]({edit}) (`{entity_id}`) koristi oznake koje nisam mogao da pronađem u vašem domu:\n\n{labels}\n\nKoraci koji koriste ove oznake više ne mogu da pronađu stvari prema tim oznakama.\n\n[Uredite skriptu]({edit}) i izaberite oznake na koje ste mislili, ili uklonite stare.\n\nSpook Vaš pomoćnik.",
             "title": "{script} koristi oznake koje više ne postoje"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) poziva akcije koje nisam mogao da pronađem u Home Assistant-u:\n\n{services}\n\nKorak koji poziva neku od ovih akcija ne može da je izvrši.\n\n[Uredite skriptu]({edit}) i izaberite zamenske akcije, ili vratite integraciju koja ih je pružala.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{script}]({edit}) (`{entity_id}`) poziva akcije koje nisam mogao da pronađem u Home Assistant-u:\n\n{services}\n\nKorak koji poziva neku od ovih akcija ne može da je izvrši.\n\n[Uredite skriptu]({edit}) i izaberite zamenske akcije, ili vratite integraciju koja ih je pružala.\n\nSpook Vaš pomoćnik.",
             "title": "{script} poziva akcije koje više ne postoje"
         },
         "user_issue": {
@@ -1334,37 +1334,37 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Potrebno je ponovno pokretanje",
-                        "description": "Da bi se Spook 👻 potpuno podesio, potrebno je ponovo pokrenuti Home Assistant.\n\nIzaberite Potvrdi da biste sada ponovo pokrenuli Home Assistant.\n\nSpook 👻 Vaš pomoćnik."
+                        "description": "Da bi se Spook potpuno podesio, potrebno je ponovo pokrenuti Home Assistant.\n\nIzaberite Potvrdi da biste sada ponovo pokrenuli Home Assistant.\n\nSpook Vaš pomoćnik."
                     }
                 }
             }
         },
         "alert_unknown_notifiers": {
-            "description": "{alert} (`{entity_id}`) šalje obaveštenja putem akcija koje nisam mogao da pronađem:\n\n{notifiers}\n\nUpozorenje se i dalje aktivira, ali ova obaveštenja nikada ne stižu.\n\nNa listi `notifiers` ovog upozorenja izaberite zamenske akcije obaveštavanja ili uklonite stare.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "{alert} (`{entity_id}`) šalje obaveštenja putem akcija koje nisam mogao da pronađem:\n\n{notifiers}\n\nUpozorenje se i dalje aktivira, ali ova obaveštenja nikada ne stižu.\n\nNa listi `notifiers` ovog upozorenja izaberite zamenske akcije obaveštavanja ili uklonite stare.\n\nSpook Vaš pomoćnik.",
             "title": "{alert} šalje obaveštenja putem akcija koje više ne postoje"
         },
         "alert_unknown_entity_references": {
-            "description": "{alert} (`{entity_id}`) nadgleda entitet koji nisam mogao da pronađem:\n\n{entities}\n\nUpozorenje ostaje neaktivno čak i kada biste očekivali da se aktivira.\n\nU odeljku `alert:` vaše konfiguracije, usmerite upozorenje na entitet koji želite da nadgleda.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "{alert} (`{entity_id}`) nadgleda entitet koji nisam mogao da pronađem:\n\n{entities}\n\nUpozorenje ostaje neaktivno čak i kada biste očekivali da se aktivira.\n\nU odeljku `alert:` vaše konfiguracije, usmerite upozorenje na entitet koji želite da nadgleda.\n\nSpook Vaš pomoćnik.",
             "title": "{alert} nadgleda entitet koji više ne postoji"
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) koristi uslove koje nisam mogao da pronađem:\n\n{conditions}\n\nHome Assistant ne može da učita ovu automatizaciju dok nedostaje tip uslova.\n\n[Uredite automatizaciju]({edit}) i izaberite drugi uslov, ili vratite integraciju koja ga je pružala.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) koristi uslove koje nisam mogao da pronađem:\n\n{conditions}\n\nHome Assistant ne može da učita ovu automatizaciju dok nedostaje tip uslova.\n\n[Uredite automatizaciju]({edit}) i izaberite drugi uslov, ili vratite integraciju koja ga je pružala.\n\nSpook Vaš pomoćnik.",
             "title": "{automation} koristi uslove koje nisam mogao da pronađem"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) koristi pokretače koje nisam mogao da pronađem:\n\n{triggers}\n\nHome Assistant ne može da učita ovu automatizaciju dok nedostaje tip pokretača.\n\n[Uredite automatizaciju]({edit}) i izaberite drugi pokretač, ili vratite integraciju koja ga je pružala.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) koristi pokretače koje nisam mogao da pronađem:\n\n{triggers}\n\nHome Assistant ne može da učita ovu automatizaciju dok nedostaje tip pokretača.\n\n[Uredite automatizaciju]({edit}) i izaberite drugi pokretač, ili vratite integraciju koja ga je pružala.\n\nSpook Vaš pomoćnik.",
             "title": "{automation} koristi pokretače koje nisam mogao da pronađem"
         },
         "unknown_customized_entities": {
-            "description": "Vaša podešavanja `customize:` navode entitete koje nisam mogao da pronađem:\n\n{entities}\n\nNazivi, ikone ili druga podešavanja koja ste ovde izabrali više se ni na šta ne primenjuju.\n\nUredite `customize:` u svojoj konfiguraciji. Premestite podešavanja na trenutne ID-jeve entiteta ili uklonite stavke koje vam više nisu potrebne.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "Vaša podešavanja `customize:` navode entitete koje nisam mogao da pronađem:\n\n{entities}\n\nNazivi, ikone ili druga podešavanja koja ste ovde izabrali više se ni na šta ne primenjuju.\n\nUredite `customize:` u svojoj konfiguraciji. Premestite podešavanja na trenutne ID-jeve entiteta ili uklonite stavke koje vam više nisu potrebne.\n\nSpook Vaš pomoćnik.",
             "title": "Vaša prilagođavanja navode entitete koji više ne postoje"
         },
         "lovelace_missing_resources": {
-            "description": "Ovi resursi kontrolne table upućuju na datoteke koje nisam mogao da pronađem:\n\n{resources}\n\nKartica kojoj je potreban neki od njih ne može da se učita. Obično je prilagođena kartica uklonjena, a njen resurs je ostao.\n\nOtvorite [stranicu Resursi](/config/lovelace/resources) i ispravite ili uklonite ove resurse. Nalazi se iza tri tačke, gore desno, na stranici Kontrolne table.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "Ovi resursi kontrolne table upućuju na datoteke koje nisam mogao da pronađem:\n\n{resources}\n\nKartica kojoj je potreban neki od njih ne može da se učita. Obično je prilagođena kartica uklonjena, a njen resurs je ostao.\n\nOtvorite [stranicu Resursi](/config/lovelace/resources) i ispravite ili uklonite ove resurse. Nalazi se iza tri tačke, gore desno, na stranici Kontrolne table.\n\nSpook Vaš pomoćnik.",
             "title": "Resursi kontrolne table upućuju na datoteke koje više ne postoje"
         },
         "lovelace_unknown_area_references": {
-            "description": "[{dashboard}]({edit}) koristi prostorije koje nisam mogao da pronađem u vašem domu:\n\n{areas}\n\nKartice koje koriste ove prostorije ne mogu da pronađu uređaje u njima.\n\n[Uredite kontrolnu tablu]({edit}) i izaberite prostorije na koje ste mislili, ili uklonite stare.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{dashboard}]({edit}) koristi prostorije koje nisam mogao da pronađem u vašem domu:\n\n{areas}\n\nKartice koje koriste ove prostorije ne mogu da pronađu uređaje u njima.\n\n[Uredite kontrolnu tablu]({edit}) i izaberite prostorije na koje ste mislili, ili uklonite stare.\n\nSpook Vaš pomoćnik.",
             "title": "{dashboard} koristi prostorije koje više ne postoje"
         },
         "energy_unknown_references": {
@@ -1373,7 +1373,7 @@
                 "step": {
                     "init": {
                         "title": "Vaša kontrolna tabla energije koristi entitete koje nisam mogao da pronađem",
-                        "description": "Vaša kontrolna tabla energije koristi entitete koje nisam mogao da pronađem:\n\n{entities}\n\nKontrolna tabla ne dobija nova očitavanja od njih. Ako je senzor preimenovan, ponovo ga izaberite u [podešavanjima energije](/config/energy) da biste sačuvali njegovu istoriju na kontrolnoj tabli.\n\nMogu da uklonim stavke označene kao obrisane. Uklanjanje merača uklanja njegov izvor ili uređaj sa kontrolne table, uključujući i njegovu istoriju. Uklanjanje cene ili troška briše samo to podešavanje, dok statistika ostaje sačuvana. Sami proverite ostale stavke ili mi recite da ih preskočim.\n\nSpook 👻 Vaš pomoćnik.",
+                        "description": "Vaša kontrolna tabla energije koristi entitete koje nisam mogao da pronađem:\n\n{entities}\n\nKontrolna tabla ne dobija nova očitavanja od njih. Ako je senzor preimenovan, ponovo ga izaberite u [podešavanjima energije](/config/energy) da biste sačuvali njegovu istoriju na kontrolnoj tabli.\n\nMogu da uklonim stavke označene kao obrisane. Uklanjanje merača uklanja njegov izvor ili uređaj sa kontrolne table, uključujući i njegovu istoriju. Uklanjanje cene ili troška briše samo to podešavanje, dok statistika ostaje sačuvana. Sami proverite ostale stavke ili mi recite da ih preskočim.\n\nSpook Vaš pomoćnik.",
                         "menu_options": {
                             "remove": "Izbaci obrisane iz konfiguracije energije",
                             "manage": "Dozvoli mi da sam popravim",
@@ -1393,7 +1393,7 @@
             "fix_flow": {
                 "step": {
                     "init": {
-                        "description": "{helper} (`{domain}`, `{entity_id}`) koristi izvore koje nisam mogao da pronađem:\n\n{sources}\n\nPomoćnik ne može da dobija ažuriranja od ovih izvora. {usage}\n\nSami proverite podešavanja izvora ili mi recite da preskočim ovog pomoćnika. Ako je svaki izvor koji nedostaje označen kao obrisan, mogu da uklonim celog pomoćnika.\n\nSpook 👻 Vaš pomoćnik.",
+                        "description": "{helper} (`{domain}`, `{entity_id}`) koristi izvore koje nisam mogao da pronađem:\n\n{sources}\n\nPomoćnik ne može da dobija ažuriranja od ovih izvora. {usage}\n\nSami proverite podešavanja izvora ili mi recite da preskočim ovog pomoćnika. Ako je svaki izvor koji nedostaje označen kao obrisan, mogu da uklonim celog pomoćnika.\n\nSpook Vaš pomoćnik.",
                         "menu_options": {
                             "ignore": "Zadrži, prestani da me obaveštavaš",
                             "manage": "Dozvoli mi da sam popravim",
@@ -1414,7 +1414,7 @@
             "fix_flow": {
                 "step": {
                     "init": {
-                        "description": "{helper} (`{entity_id}`) kombinuje očitavanja sa senzora koje nisam mogao da pronađem:\n\n{sources}\n\nOvi senzori ne doprinose rezultatu ni sa jednim očitavanjem.\n\nIzaberite zamenske senzore u podešavanjima pomoćnika, dozvolite mi da uklonim one označene kao obrisane ili mi recite da ih preskočim.\n\nSpook 👻 Vaš pomoćnik.",
+                        "description": "{helper} (`{entity_id}`) kombinuje očitavanja sa senzora koje nisam mogao da pronađem:\n\n{sources}\n\nOvi senzori ne doprinose rezultatu ni sa jednim očitavanjem.\n\nIzaberite zamenske senzore u podešavanjima pomoćnika, dozvolite mi da uklonim one označene kao obrisane ili mi recite da ih preskočim.\n\nSpook Vaš pomoćnik.",
                         "title": "{helper} koristi senzore koje nisam mogao da pronađem",
                         "menu_options": {
                             "remove": "Ukloni obrisane članove",
@@ -1438,7 +1438,7 @@
                 "step": {
                     "init": {
                         "title": "Prazna prostorija: {area}",
-                        "description": "Prostorija {area} nema uređaja ni entiteta, i ništa je ne pominje.\n\nUklonite je ili je zadržite i „Spook“ je više neće prijavljivati.\n\n„Spook“ 👻 Vaš pomoćnik.",
+                        "description": "Prostorija {area} nema uređaja ni entiteta, i ništa je ne pominje.\n\nUklonite je ili je zadržite i „Spook“ je više neće prijavljivati.\n\n„Spook“ Vaš pomoćnik.",
                         "menu_options": {
                             "remove": "Ukloni ovu praznu prostoriju",
                             "ignore": "Zadrži, prestani da me obaveštavaš",
@@ -1459,7 +1459,7 @@
                 "step": {
                     "init": {
                         "title": "Prazan sprat: {floor}",
-                        "description": "Sprat {floor} nema prostorija i ništa ga ne pominje.\n\nUklonite ga ili ga zadržite i Spook ga više neće prijavljivati.\n\nSpook 👻 Vaš pomoćnik.",
+                        "description": "Sprat {floor} nema prostorija i ništa ga ne pominje.\n\nUklonite ga ili ga zadržite i Spook ga više neće prijavljivati.\n\nSpook Vaš pomoćnik.",
                         "menu_options": {
                             "remove": "Ukloni ovaj prazan sprat",
                             "ignore": "Zadrži, prestani da me obaveštavaš",
@@ -1483,7 +1483,7 @@
                             "remove": "Ukloni obrisane uređaje za praćenje",
                             "manage": "Dozvoli mi da sam popravim"
                         },
-                        "description": "{person} koristi uređaje koji se prate koje nisam mogao da pronađem:\n\n{device_trackers}\n\nOvi uređaji koji se prate ne mogu da ažuriraju lokaciju ove osobe.\n\nSami ažurirajte uređaje koji se prate, dozvolite mi da uklonim one označene kao obrisane ili mi recite da ih preskočim.\n\nSpook 👻 Vaš pomoćnik.",
+                        "description": "{person} koristi uređaje koji se prate koje nisam mogao da pronađem:\n\n{device_trackers}\n\nOvi uređaji koji se prate ne mogu da ažuriraju lokaciju ove osobe.\n\nSami ažurirajte uređaje koji se prate, dozvolite mi da uklonim one označene kao obrisane ili mi recite da ih preskočim.\n\nSpook Vaš pomoćnik.",
                         "title": "{person} koristi uređaje koji se prate koje nisam mogao da pronađem"
                     }
                 },
@@ -1506,7 +1506,7 @@
                             "manage": "Dozvoli mi da sam popravim"
                         },
                         "title": "Neiskorišćena oznaka: {label}",
-                        "description": "Oznaka {label} nije dodeljena nijednom entitetu, uređaju niti prostoriji, i ništa je ne pominje.\n\nUklonite je ili je zadržite, a Spook je više neće prijavljivati.\n\nSpook 👻 Vaš pomoćnik."
+                        "description": "Oznaka {label} nije dodeljena nijednom entitetu, uređaju niti prostoriji, i ništa je ne pominje.\n\nUklonite je ili je zadržite, a Spook je više neće prijavljivati.\n\nSpook Vaš pomoćnik."
                     }
                 },
                 "abort": {
@@ -1526,7 +1526,7 @@
                             "remove": "Ukloni ovaj neiskorišćeni nacrt",
                             "manage": "Dozvoli mi da sam popravim"
                         },
-                        "description": "Nacrt {blueprint} ne koristi nijedan {domain}.\n\nUklonite ga, ili ga zadržite i Spook će prestati da ukazuje na njega.\n\nSpook 👻 Vaš pomoćnik.",
+                        "description": "Nacrt {blueprint} ne koristi nijedan {domain}.\n\nUklonite ga, ili ga zadržite i Spook će prestati da ukazuje na njega.\n\nSpook Vaš pomoćnik.",
                         "title": "Nekorišćeni nacrt: {blueprint}"
                     }
                 },
@@ -1538,19 +1538,19 @@
             "title": "Nekorišćeni nacrt: {blueprint}"
         },
         "script_unknown_condition_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) koristi uslove koje nisam mogao da pronađem:\n\n{conditions}\n\nHome Assistant ne može da učita ovu skriptu dok nedostaje tip uslova.\n\n[Uredite skriptu]({edit}) i izaberite drugi uslov, ili vratite integraciju koja ga je pružala.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{script}]({edit}) (`{entity_id}`) koristi uslove koje nisam mogao da pronađem:\n\n{conditions}\n\nHome Assistant ne može da učita ovu skriptu dok nedostaje tip uslova.\n\n[Uredite skriptu]({edit}) i izaberite drugi uslov, ili vratite integraciju koja ga je pružala.\n\nSpook Vaš pomoćnik.",
             "title": "{script} koristi uslove koje nisam mogao da pronađem"
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) koristi pokretače koje nisam mogao da pronađem:\n\n{triggers}\n\nHome Assistant ne može da učita ovu skriptu dok nedostaje tip pokretača.\n\n[Uredite skriptu]({edit}) i izaberite drugi pokretač, ili vratite integraciju koja ga je pružala.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{script}]({edit}) (`{entity_id}`) koristi pokretače koje nisam mogao da pronađem:\n\n{triggers}\n\nHome Assistant ne može da učita ovu skriptu dok nedostaje tip pokretača.\n\n[Uredite skriptu]({edit}) i izaberite drugi pokretač, ili vratite integraciju koja ga je pružala.\n\nSpook Vaš pomoćnik.",
             "title": "{script} koristi pokretače koje nisam mogao da pronađem"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) poziva akcije koje nisam mogao da pronađem u Home Assistant-u:\n\n{services}\n\nŠablon ne može da pokrene ove akcije.\n\nUredite pomoćnika šablona i izaberite zamenske akcije, ili vratite integraciju koja ih je pružala.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) poziva akcije koje nisam mogao da pronađem u Home Assistant-u:\n\n{services}\n\nŠablon ne može da pokrene ove akcije.\n\nUredite pomoćnika šablona i izaberite zamenske akcije, ili vratite integraciju koja ih je pružala.\n\nSpook Vaš pomoćnik.",
             "title": "{helper} poziva akcije koje više ne postoje"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) i dalje koristi nazive entiteta koje nisam mogao da pronađem u vašem domu:\n\n{entities}\n\nŠablon ne može da pročita trenutnu vrednost od ovih entiteta.\n\nUredite pomoćnika šablona i upotrebite trenutne ID-jeve entiteta, ili uklonite stare.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) i dalje koristi nazive entiteta koje nisam mogao da pronađem u vašem domu:\n\n{entities}\n\nŠablon ne može da pročita trenutnu vrednost od ovih entiteta.\n\nUredite pomoćnika šablona i upotrebite trenutne ID-jeve entiteta, ili uklonite stare.\n\nSpook Vaš pomoćnik.",
             "title": "{helper} koristi stvari koje više ne postoje"
         },
         "orphaned_statistics": {
@@ -1564,7 +1564,7 @@
                             "manage": "Dozvoli mi da sam popravim"
                         },
                         "title": "Dugoročna statistika bez entiteta",
-                        "description": "Home Assistant čuva dugoročnu statistiku za ove stavke, a nijedan entitet više nije povezan sa njima:\n\n{statistics}\n\nObično je senzor uklonjen, a njegova istorija je ostala. One zauzimaju prostor u vašoj bazi podataka i prikazuju se kao opcije u graficima i na kontrolnoj tabli energije.\n\nMogu da ih obrišem. To trajno briše istoriju, pa ću prvo ponovo proveriti i ostaviti sve što se u međuvremenu vratilo.\n\nSpook 👻 Vaš pomoćnik."
+                        "description": "Home Assistant čuva dugoročnu statistiku za ove stavke, a nijedan entitet više nije povezan sa njima:\n\n{statistics}\n\nObično je senzor uklonjen, a njegova istorija je ostala. One zauzimaju prostor u vašoj bazi podataka i prikazuju se kao opcije u graficima i na kontrolnoj tabli energije.\n\nMogu da ih obrišem. To trajno briše istoriju, pa ću prvo ponovo proveriti i ostaviti sve što se u međuvremenu vratilo.\n\nSpook Vaš pomoćnik."
                     }
                 },
                 "abort": {
@@ -1577,7 +1577,7 @@
             }
         },
         "notify_unknown_group_members": {
-            "description": "Grupa za obaveštavanje `{group}` šalje poruke putem akcija koje nisam mogao da pronađem:\n\n{members}\n\nOstali članovi i dalje dobijaju svoja obaveštenja. Ovi primaoci ne dobijaju ništa.\n\nNa listi `services:` ove grupe izaberite trenutne akcije obaveštavanja ili uklonite stare.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "Grupa za obaveštavanje `{group}` šalje poruke putem akcija koje nisam mogao da pronađem:\n\n{members}\n\nOstali članovi i dalje dobijaju svoja obaveštenja. Ovi primaoci ne dobijaju ništa.\n\nNa listi `services:` ove grupe izaberite trenutne akcije obaveštavanja ili uklonite stare.\n\nSpook Vaš pomoćnik.",
             "title": "{group} šalje obaveštenja putem akcija koje više ne postoje"
         },
         "lovelace_duplicate_resources": {
@@ -1590,7 +1590,7 @@
                             "manage": "Dozvoli mi da sam popravim"
                         },
                         "title": "Resurs kontrolne table {resource} je naveden više puta",
-                        "description": "Ovaj resurs kontrolne table je naveden više puta. Broj pojavljivanja: {count}.\n\n{resources}\n\nPregledač učitava svaku kopiju. Kartica se registruje na prvoj, a sledeća ne uspeva, što izgleda kao pokvarena kartica. Obično je resurs za novu verziju dodat pored starog.\n\nMogu da obrišem suvišne kopije. Zadržavam onu koju Marketplace održava ažurnom, ili u suprotnom onu koja je poslednja dodata.\n\nSpook 👻 Vaš pomoćnik."
+                        "description": "Ovaj resurs kontrolne table je naveden više puta. Broj pojavljivanja: {count}.\n\n{resources}\n\nPregledač učitava svaku kopiju. Kartica se registruje na prvoj, a sledeća ne uspeva, što izgleda kao pokvarena kartica. Obično je resurs za novu verziju dodat pored starog.\n\nMogu da obrišem suvišne kopije. Zadržavam onu koju Marketplace održava ažurnom, ili u suprotnom onu koja je poslednja dodata.\n\nSpook Vaš pomoćnik."
                     }
                 },
                 "abort": {
@@ -1603,22 +1603,22 @@
         },
         "lovelace_missing_resources_yaml": {
             "title": "Resursi kontrolne table upućuju na datoteke koje više ne postoje",
-            "description": "Ovi resursi kontrolne table upućuju na datoteke koje nisam mogao da pronađem:\n\n{resources}\n\nKartica kojoj je potreban neki od njih ne može da se učita. Obično je prilagođena kartica uklonjena, a njen resurs je ostao.\n\nOvi resursi se nalaze u vašoj YAML konfiguraciji. U odeljku `resources:` konfiguracije vaše kontrolne table ispravite ih ili uklonite.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "Ovi resursi kontrolne table upućuju na datoteke koje nisam mogao da pronađem:\n\n{resources}\n\nKartica kojoj je potreban neki od njih ne može da se učita. Obično je prilagođena kartica uklonjena, a njen resurs je ostao.\n\nOvi resursi se nalaze u vašoj YAML konfiguraciji. U odeljku `resources:` konfiguracije vaše kontrolne table ispravite ih ili uklonite.\n\nSpook Vaš pomoćnik."
         },
         "unknown_engines": {
             "title": "{pipeline} koristi glasovne mehanizme koji više ne postoje",
-            "description": "{pipeline} se oslanja na glasovne mehanizme koje nisam mogao da pronađem:\n\n{engines}\n\nGlasovni zahtev se zaustavlja kada dođe do koraka kojem je potreban neki od ovih mehanizama.\n\nOtvorite ovog asistenta pod [Glasovni asistenti](/config/voice-assistants/assistants) i izaberite zamenu za svaki mehanizam koji nedostaje.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "{pipeline} se oslanja na glasovne mehanizme koje nisam mogao da pronađem:\n\n{engines}\n\nGlasovni zahtev se zaustavlja kada dođe do koraka kojem je potreban neki od ovih mehanizama.\n\nOtvorite ovog asistenta pod [Glasovni asistenti](/config/voice-assistants/assistants) i izaberite zamenu za svaki mehanizam koji nedostaje.\n\nSpook Vaš pomoćnik."
         },
         "homekit_unknown_entity_references": {
-            "description": "{bridge} koristi filter sa nazivima entiteta koje nisam mogao da pronađem:\n\n{entities}\n\nEntitet uključen pod starim nazivom nestaje iz aplikacije Home. Onaj koji je skriven pod starim nazivom može ponovo da se pojavi. Senzor povezan sa dodatkom, poput njegove baterije ili zvona na vratima, odnosi taj deo dodatka sa sobom kada nestane.\n\nOtvorite [HomeKit Bridge](/config/integrations/integration/homekit), izaberite **Podesi** na ovom mostu i ponovo izaberite entitete. HomeKit sam povezuje senzore sa dodatkom, a **Podesi** ne prikazuje te veze: vratite senzoru njegov stari ID entiteta, ili uklonite ovaj most i ponovo ga dodajte.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "{bridge} koristi filter sa nazivima entiteta koje nisam mogao da pronađem:\n\n{entities}\n\nEntitet uključen pod starim nazivom nestaje iz aplikacije Home. Onaj koji je skriven pod starim nazivom može ponovo da se pojavi. Senzor povezan sa dodatkom, poput njegove baterije ili zvona na vratima, odnosi taj deo dodatka sa sobom kada nestane.\n\nOtvorite [HomeKit Bridge](/config/integrations/integration/homekit), izaberite **Podesi** na ovom mostu i ponovo izaberite entitete. HomeKit sam povezuje senzore sa dodatkom, a **Podesi** ne prikazuje te veze: vratite senzoru njegov stari ID entiteta, ili uklonite ovaj most i ponovo ga dodajte.\n\nSpook Vaš pomoćnik.",
             "title": "{bridge} navodi entitete koji više ne postoje"
         },
         "homekit_unknown_entity_references_yaml": {
-            "description": "{bridge} koristi filter sa nazivima entiteta koje nisam mogao da pronađem:\n\n{entities}\n\nEntitet uključen pod starim nazivom nestaje iz aplikacije Home. Onaj koji je skriven pod starim nazivom može ponovo da se pojavi. Senzor povezan sa dodatkom, poput njegove baterije ili zvona na vratima, odnosi taj deo dodatka sa sobom kada nestane.\n\nUredite `filter` ovog mosta pod `homekit:` u vašoj YAML konfiguraciji. Zamenite stare nazive ili ih uklonite. Povezani senzor se nalazi u `entity_config` dodatka sa kojim je povezan.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "{bridge} koristi filter sa nazivima entiteta koje nisam mogao da pronađem:\n\n{entities}\n\nEntitet uključen pod starim nazivom nestaje iz aplikacije Home. Onaj koji je skriven pod starim nazivom može ponovo da se pojavi. Senzor povezan sa dodatkom, poput njegove baterije ili zvona na vratima, odnosi taj deo dodatka sa sobom kada nestane.\n\nUredite `filter` ovog mosta pod `homekit:` u vašoj YAML konfiguraciji. Zamenite stare nazive ili ih uklonite. Povezani senzor se nalazi u `entity_config` dodatka sa kojim je povezan.\n\nSpook Vaš pomoćnik.",
             "title": "{bridge} navodi entitete koji više ne postoje"
         },
         "lovelace_unknown_service_references": {
-            "description": "[{dashboard}]({edit}) poziva akcije koje nisam mogao da pronađem u Home Assistant-u:\n\n{services}\n\nDugme koje poziva neku od ovih akcija ne radi ništa kada ga izaberete.\n\n[Uredite kontrolnu tablu]({edit}) i izaberite zamenske akcije, ili vratite integraciju koja ih je pružala.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{dashboard}]({edit}) poziva akcije koje nisam mogao da pronađem u Home Assistant-u:\n\n{services}\n\nDugme koje poziva neku od ovih akcija ne radi ništa kada ga izaberete.\n\n[Uredite kontrolnu tablu]({edit}) i izaberite zamenske akcije, ili vratite integraciju koja ih je pružala.\n\nSpook Vaš pomoćnik.",
             "title": "{dashboard} poziva akcije koje više ne postoje"
         },
         "unknown_area_sensors_temperature": {
@@ -1627,7 +1627,7 @@
                 "step": {
                     "init": {
                         "title": "Prostoriji {area} nedostaje senzor temperature",
-                        "description": "{area} koristi senzor temperature koji nisam mogao da pronađem:\n\n{entities}\n\nAssist i kartice prostorije ne mogu da očitaju temperaturu sa njega.\n\nIzaberite zamenski senzor u podešavanjima prostorije ili mi recite da ovo preskočim. Mogu da obrišem podešavanje ako je njegov senzor označen kao obrisan.\n\nSpook 👻 Vaš pomoćnik.",
+                        "description": "{area} koristi senzor temperature koji nisam mogao da pronađem:\n\n{entities}\n\nAssist i kartice prostorije ne mogu da očitaju temperaturu sa njega.\n\nIzaberite zamenski senzor u podešavanjima prostorije ili mi recite da ovo preskočim. Mogu da obrišem podešavanje ako je njegov senzor označen kao obrisan.\n\nSpook Vaš pomoćnik.",
                         "menu_options": {
                             "remove": "Obriši podešavanje",
                             "manage": "Dozvoli mi da sam popravim",
@@ -1648,7 +1648,7 @@
                 "step": {
                     "init": {
                         "title": "Prostoriji {area} nedostaje senzor vlažnosti",
-                        "description": "{area} koristi senzor vlažnosti koji nisam mogao da pronađem:\n\n{entities}\n\nAssist i kartice prostorije ne mogu da očitaju vlažnost sa njega.\n\nIzaberite zamenski senzor u podešavanjima prostorije ili mi recite da ovo preskočim. Mogu da obrišem podešavanje ako je njegov senzor označen kao obrisan.\n\nSpook 👻 Vaš pomoćnik.",
+                        "description": "{area} koristi senzor vlažnosti koji nisam mogao da pronađem:\n\n{entities}\n\nAssist i kartice prostorije ne mogu da očitaju vlažnost sa njega.\n\nIzaberite zamenski senzor u podešavanjima prostorije ili mi recite da ovo preskočim. Mogu da obrišem podešavanje ako je njegov senzor označen kao obrisan.\n\nSpook Vaš pomoćnik.",
                         "menu_options": {
                             "remove": "Obriši podešavanje",
                             "manage": "Dozvoli mi da sam popravim",
@@ -1669,7 +1669,7 @@
                 "step": {
                     "init": {
                         "title": "Prostoriji {area} nedostaju senzori temperature i vlažnosti",
-                        "description": "{area} koristi senzore temperature i vlažnosti koje nisam mogao da pronađem:\n\n{entities}\n\nAssist i kartice prostorije ne mogu da preuzmu ova očitavanja sa njih.\n\nIzaberite zamenske senzore u podešavanjima prostorije ili mi recite da ovo preskočim. Mogu da obrišem podešavanje ako je njegov senzor označen kao obrisan.\n\nSpook 👻 Vaš pomoćnik.",
+                        "description": "{area} koristi senzore temperature i vlažnosti koje nisam mogao da pronađem:\n\n{entities}\n\nAssist i kartice prostorije ne mogu da preuzmu ova očitavanja sa njih.\n\nIzaberite zamenske senzore u podešavanjima prostorije ili mi recite da ovo preskočim. Mogu da obrišem podešavanje ako je njegov senzor označen kao obrisan.\n\nSpook Vaš pomoćnik.",
                         "menu_options": {
                             "remove": "Obriši podešavanja obrisanih senzora",
                             "manage": "Dozvoli mi da sam popravim",
@@ -1686,110 +1686,110 @@
         },
         "lovelace_unknown_view_references": {
             "title": "{dashboard} vodi do prikaza koji više ne postoje",
-            "description": "[{dashboard}]({edit}) vodi do prikaza kontrolne table koje nisam mogao da pronađem:\n\n{paths}\n\nOve veze umesto toga otvaraju prvi prikaz odredišne kontrolne table.\n\n[Uredite kontrolnu tablu]({edit}) i usmerite svaku vezu na prikaz koji želite da otvori.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "[{dashboard}]({edit}) vodi do prikaza kontrolne table koje nisam mogao da pronađem:\n\n{paths}\n\nOve veze umesto toga otvaraju prvi prikaz odredišne kontrolne table.\n\n[Uredite kontrolnu tablu]({edit}) i usmerite svaku vezu na prikaz koji želite da otvori.\n\nSpook Vaš pomoćnik."
         },
         "automation_unknown_attribute_references": {
             "title": "{automation} čita atribute koje nisam mogao da pronađem",
-            "description": "[{automation}]({edit}) (`{entity_id}`) čita atribute koje nisam mogao da pronađem:\n\n{attributes}\n\nProvera nekog od ovih atributa može da propusti promenu. Šablon koji ga čita ne dobija nikakvu vrednost.\n\n[Uredite automatizaciju]({edit}) i upotrebite atribut koji entitet pruža.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "[{automation}]({edit}) (`{entity_id}`) čita atribute koje nisam mogao da pronađem:\n\n{attributes}\n\nProvera nekog od ovih atributa može da propusti promenu. Šablon koji ga čita ne dobija nikakvu vrednost.\n\n[Uredite automatizaciju]({edit}) i upotrebite atribut koji entitet pruža.\n\nSpook Vaš pomoćnik."
         },
         "lovelace_unknown_attribute_references": {
             "title": "{dashboard} čita atribute koje nisam mogao da pronađem",
-            "description": "[{dashboard}]({edit}) čita atribute koje nisam mogao da pronađem:\n\n{attributes}\n\nKartice ne dobijaju nikakvu vrednost od ovih atributa. Provere vidljivosti kojima su potrebne te vrednosti ne mogu da se poklope sa njima.\n\n[Uredite kontrolnu tablu]({edit}) i upotrebite atribut koji entitet pruža.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "[{dashboard}]({edit}) čita atribute koje nisam mogao da pronađem:\n\n{attributes}\n\nKartice ne dobijaju nikakvu vrednost od ovih atributa. Provere vidljivosti kojima su potrebne te vrednosti ne mogu da se poklope sa njima.\n\n[Uredite kontrolnu tablu]({edit}) i upotrebite atribut koji entitet pruža.\n\nSpook Vaš pomoćnik."
         },
         "script_unknown_attribute_references": {
             "title": "{script} čita atribute koje nisam mogao da pronađem",
-            "description": "[{script}]({edit}) (`{entity_id}`) čita atribute koje nisam mogao da pronađem:\n\n{attributes}\n\nProvera nekog od ovih atributa može da propusti promenu. Šablon koji ga čita ne dobija nikakvu vrednost.\n\n[Uredite skriptu]({edit}) i upotrebite atribut koji entitet pruža.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "[{script}]({edit}) (`{entity_id}`) čita atribute koje nisam mogao da pronađem:\n\n{attributes}\n\nProvera nekog od ovih atributa može da propusti promenu. Šablon koji ga čita ne dobija nikakvu vrednost.\n\n[Uredite skriptu]({edit}) i upotrebite atribut koji entitet pruža.\n\nSpook Vaš pomoćnik."
         },
         "template_unknown_attribute_references": {
             "title": "{helper} čita atribute koje nisam mogao da pronađem",
-            "description": "[{helper}]({edit}) (`{entity_id}`) čita atribute koje nisam mogao da pronađem:\n\n{attributes}\n\nŠablon ne dobija nikakvu vrednost kada čita neki od ovih atributa.\n\n[Uredite pomoćnika šablona]({edit}) i upotrebite atribute koje entiteti pružaju.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "[{helper}]({edit}) (`{entity_id}`) čita atribute koje nisam mogao da pronađem:\n\n{attributes}\n\nŠablon ne dobija nikakvu vrednost kada čita neki od ovih atributa.\n\n[Uredite pomoćnika šablona]({edit}) i upotrebite atribute koje entiteti pružaju.\n\nSpook Vaš pomoćnik."
         },
         "automation_unknown_state_references": {
             "title": "{automation} proverava stanja koja nisam video",
-            "description": "[{automation}]({edit}) (`{entity_id}`) proverava stanja koja nisam video:\n\n{states}\n\nPokretač koji čeka na neko od ovih stanja možda se neće aktivirati. Uslov koji ga traži možda nikada neće proći.\n\n[Uredite automatizaciju]({edit}) i proverite pravopis u odnosu na stvarno stanje entiteta. `On` i `on` se razlikuju.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "[{automation}]({edit}) (`{entity_id}`) proverava stanja koja nisam video:\n\n{states}\n\nPokretač koji čeka na neko od ovih stanja možda se neće aktivirati. Uslov koji ga traži možda nikada neće proći.\n\n[Uredite automatizaciju]({edit}) i proverite pravopis u odnosu na stvarno stanje entiteta. `On` i `on` se razlikuju.\n\nSpook Vaš pomoćnik."
         },
         "lovelace_unknown_state_references": {
             "title": "{dashboard} proverava stanja koja nisam video",
-            "description": "[{dashboard}]({edit}) proverava stanja koja nisam video:\n\n{states}\n\nUslov vidljivosti koji traži neko od ovih stanja možda se nikada neće poklopiti. Slika izabrana za to stanje možda se nikada neće pojaviti.\n\n[Uredite kontrolnu tablu]({edit}) i proverite pravopis u odnosu na stvarno stanje entiteta. `On` i `on` se razlikuju.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "[{dashboard}]({edit}) proverava stanja koja nisam video:\n\n{states}\n\nUslov vidljivosti koji traži neko od ovih stanja možda se nikada neće poklopiti. Slika izabrana za to stanje možda se nikada neće pojaviti.\n\n[Uredite kontrolnu tablu]({edit}) i proverite pravopis u odnosu na stvarno stanje entiteta. `On` i `on` se razlikuju.\n\nSpook Vaš pomoćnik."
         },
         "script_unknown_state_references": {
             "title": "{script} proverava stanja koja nisam video",
-            "description": "[{script}]({edit}) (`{entity_id}`) proverava stanja koja nisam video:\n\n{states}\n\nPokretač koji čeka na neko od ovih stanja možda se neće aktivirati. Uslov koji ga traži možda nikada neće proći.\n\n[Uredite skriptu]({edit}) i proverite pravopis u odnosu na stvarno stanje entiteta. `On` i `on` se razlikuju.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "[{script}]({edit}) (`{entity_id}`) proverava stanja koja nisam video:\n\n{states}\n\nPokretač koji čeka na neko od ovih stanja možda se neće aktivirati. Uslov koji ga traži možda nikada neće proći.\n\n[Uredite skriptu]({edit}) i proverite pravopis u odnosu na stvarno stanje entiteta. `On` i `on` se razlikuju.\n\nSpook Vaš pomoćnik."
         },
         "automation_unknown_trigger_id_references": {
             "title": "{automation} proverava ID-jeve pokretača koje nikada ne šalje",
-            "description": "[{automation}]({edit}) (`{entity_id}`) proverava ID-jeve koje nisam mogao da pronađem ni na jednom od njenih pokretača:\n\n{trigger_ids}\n\nNijedan od njenih pokretača nema ove ID-jeve, tako da uslov koji čeka na neki od njih ne može da se poklopi.\n\n[Uredite automatizaciju]({edit}) i upotrebite ID postojećeg pokretača, ili dajte željenom pokretaču odgovarajući ID.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "[{automation}]({edit}) (`{entity_id}`) proverava ID-jeve koje nisam mogao da pronađem ni na jednom od njenih pokretača:\n\n{trigger_ids}\n\nNijedan od njenih pokretača nema ove ID-jeve, tako da uslov koji čeka na neki od njih ne može da se poklopi.\n\n[Uredite automatizaciju]({edit}) i upotrebite ID postojećeg pokretača, ili dajte željenom pokretaču odgovarajući ID.\n\nSpook Vaš pomoćnik."
         },
         "automation_unknown_user_references": {
             "title": "{automation} navodi korisničke naloge koji više ne postoje",
-            "description": "[{automation}]({edit}) (`{entity_id}`) i dalje navodi korisničke naloge koji više ne postoje:\n\n{users}\n\nProvera nekog od ovih korisnika više ne može da se poklopi ni sa kim.\n\n[Uredite automatizaciju]({edit}) i izaberite trenutne korisnike, ili uklonite proveru.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "[{automation}]({edit}) (`{entity_id}`) i dalje navodi korisničke naloge koji više ne postoje:\n\n{users}\n\nProvera nekog od ovih korisnika više ne može da se poklopi ni sa kim.\n\n[Uredite automatizaciju]({edit}) i izaberite trenutne korisnike, ili uklonite proveru.\n\nSpook Vaš pomoćnik."
         },
         "lovelace_unknown_user_references": {
             "title": "{dashboard} navodi korisničke naloge koji više ne postoje",
-            "description": "[{dashboard}]({edit}) i dalje navodi korisničke naloge koji više ne postoje:\n\n{users}\n\nSve što je vidljivo samo ovim korisnicima sakriveno je od svih. Izuzeće od potvrde za njih više ne važi.\n\n[Uredite kontrolnu tablu]({edit}) i ažurirajte korisnike u zahvaćenim podešavanjima, ili uklonite podešavanja koja vam više nisu potrebna.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "[{dashboard}]({edit}) i dalje navodi korisničke naloge koji više ne postoje:\n\n{users}\n\nSve što je vidljivo samo ovim korisnicima sakriveno je od svih. Izuzeće od potvrde za njih više ne važi.\n\n[Uredite kontrolnu tablu]({edit}) i ažurirajte korisnike u zahvaćenim podešavanjima, ili uklonite podešavanja koja vam više nisu potrebna.\n\nSpook Vaš pomoćnik."
         },
         "script_unknown_user_references": {
             "title": "{script} navodi korisničke naloge koji više ne postoje",
-            "description": "[{script}]({edit}) (`{entity_id}`) i dalje navodi korisničke naloge koji više ne postoje:\n\n{users}\n\nProvera nekog od ovih korisnika više ne može da se poklopi ni sa kim.\n\n[Uredite skriptu]({edit}) i izaberite trenutne korisnike, ili uklonite proveru.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "[{script}]({edit}) (`{entity_id}`) i dalje navodi korisničke naloge koji više ne postoje:\n\n{users}\n\nProvera nekog od ovih korisnika više ne može da se poklopi ni sa kim.\n\n[Uredite skriptu]({edit}) i izaberite trenutne korisnike, ili uklonite proveru.\n\nSpook Vaš pomoćnik."
         },
         "automation_unknown_config_entry_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ima akcije koje ne mogu da koriste integracije izabrane za njih:\n\n{config_entries}\n\nPronašao sam izbor koji više ne postoji ili pripada drugoj integraciji. Korak koji ga koristi ne može da se pokrene.\n\n[Uredite automatizaciju]({edit}) i ponovo izaberite integraciju u svakoj zahvaćenoj akciji.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ima akcije koje ne mogu da koriste integracije izabrane za njih:\n\n{config_entries}\n\nPronašao sam izbor koji više ne postoji ili pripada drugoj integraciji. Korak koji ga koristi ne može da se pokrene.\n\n[Uredite automatizaciju]({edit}) i ponovo izaberite integraciju u svakoj zahvaćenoj akciji.\n\nSpook Vaš pomoćnik.",
             "title": "{automation} ima akcije za koje treba ponovo da izaberete integraciju"
         },
         "automation_unknown_icons": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) koristi ikone koje nisam mogao da pronađem:\n\n{icons}\n\nOve ikone se prikazuju kao prazna mesta.\n\n[Uredite automatizaciju]({edit}) i izaberite zamene iz birača ikona.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) koristi ikone koje nisam mogao da pronađem:\n\n{icons}\n\nOve ikone se prikazuju kao prazna mesta.\n\n[Uredite automatizaciju]({edit}) i izaberite zamene iz birača ikona.\n\nSpook Vaš pomoćnik.",
             "title": "{automation} koristi ikone koje nisam mogao da pronađem"
         },
         "automation_never_true_templates": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ima šablone koji nikada ne mogu da prođu, šta god da se desi u vašem domu:\n\n{templates}\n\nOnako kako su napisani, nikada ne daju rezultat `true`. Uslov sa takvim šablonom nikada ne prolazi, pokretač se nikada ne aktivira, a čekanje se završava tek po isteku vremena. U `not_to` ili `not_from` oni ne preskaču ništa.\n\nObično su u pitanju navodnici oko šablona, nedostatak vitičastih zagrada ili `on` tamo gde uslov traži `true`. Više detalja navodi svaki mogući uzrok.\n\n[Uredite automatizaciju]({edit}) i učinite da svaki šablon daje `true` kada treba da prođe. Pokretač stanja ili uslov stanja nikada ne obrađuje šablon u svojim poljima `to`, `from`, `not_to`, `not_from` ili `state`: umesto toga koristite šablonski pokretač ili uslov.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ima šablone koji nikada ne mogu da prođu, šta god da se desi u vašem domu:\n\n{templates}\n\nOnako kako su napisani, nikada ne daju rezultat `true`. Uslov sa takvim šablonom nikada ne prolazi, pokretač se nikada ne aktivira, a čekanje se završava tek po isteku vremena. U `not_to` ili `not_from` oni ne preskaču ništa.\n\nObično su u pitanju navodnici oko šablona, nedostatak vitičastih zagrada ili `on` tamo gde uslov traži `true`. Više detalja navodi svaki mogući uzrok.\n\n[Uredite automatizaciju]({edit}) i učinite da svaki šablon daje `true` kada treba da prođe. Pokretač stanja ili uslov stanja nikada ne obrađuje šablon u svojim poljima `to`, `from`, `not_to`, `not_from` ili `state`: umesto toga koristite šablonski pokretač ili uslov.\n\nSpook Vaš pomoćnik.",
             "title": "{automation} ima šablone koji nikada ne mogu da prođu"
         },
         "lovelace_unknown_icons": {
-            "description": "[{dashboard}]({edit}) koristi ikone koje nisam mogao da pronađem:\n\n{icons}\n\nOve ikone se prikazuju kao prazna mesta. Proverio sam skup Material Design Icons uključen uz Home Assistant (verzija {version}).\n\n[Uredite kontrolnu tablu]({edit}) i izaberite zamenske ikone. Za ikonu u bočnoj traci otvorite podešavanja kontrolne table.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{dashboard}]({edit}) koristi ikone koje nisam mogao da pronađem:\n\n{icons}\n\nOve ikone se prikazuju kao prazna mesta. Proverio sam skup Material Design Icons uključen uz Home Assistant (verzija {version}).\n\n[Uredite kontrolnu tablu]({edit}) i izaberite zamenske ikone. Za ikonu u bočnoj traci otvorite podešavanja kontrolne table.\n\nSpook Vaš pomoćnik.",
             "title": "{dashboard} koristi ikone koje nisam mogao da pronađem"
         },
         "lovelace_unknown_theme_references": {
-            "description": "[{dashboard}]({edit}) traži teme koje nisam mogao da pronađem:\n\n{themes}\n\nKartice, odeljci i prikazi koji koriste ove teme dobijaju podrazumevani izgled.\n\n[Uredite kontrolnu tablu]({edit}) i izaberite drugu temu, ili vratite temu koja nedostaje.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{dashboard}]({edit}) traži teme koje nisam mogao da pronađem:\n\n{themes}\n\nKartice, odeljci i prikazi koji koriste ove teme dobijaju podrazumevani izgled.\n\n[Uredite kontrolnu tablu]({edit}) i izaberite drugu temu, ili vratite temu koja nedostaje.\n\nSpook Vaš pomoćnik.",
             "title": "{dashboard} koristi teme koje više ne postoje"
         },
         "script_unknown_config_entry_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ima akcije koje ne mogu da koriste integracije izabrane za njih:\n\n{config_entries}\n\nPronašao sam izbor koji više ne postoji ili pripada drugoj integraciji. Korak koji ga koristi ne može da se pokrene.\n\n[Uredite skriptu]({edit}) i ponovo izaberite integraciju u svakoj zahvaćenoj akciji.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ima akcije koje ne mogu da koriste integracije izabrane za njih:\n\n{config_entries}\n\nPronašao sam izbor koji više ne postoji ili pripada drugoj integraciji. Korak koji ga koristi ne može da se pokrene.\n\n[Uredite skriptu]({edit}) i ponovo izaberite integraciju u svakoj zahvaćenoj akciji.\n\nSpook Vaš pomoćnik.",
             "title": "{script} ima akcije za koje treba ponovo da izaberete integraciju"
         },
         "script_never_true_templates": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ima šablone koji nikada ne mogu da prođu, šta god da se desi u vašem domu:\n\n{templates}\n\nOnako kako su napisani, nikada ne daju rezultat `true`. Uslov sa takvim šablonom nikada ne prolazi, a čekanje se završava tek po isteku vremena. U `not_to` ili `not_from`, čekanje se završava pri svakoj promeni.\n\nObično su u pitanju navodnici oko šablona, nedostatak vitičastih zagrada ili `on` tamo gde uslov traži `true`. Više detalja navodi svaki mogući uzrok.\n\n[Uredite skriptu]({edit}) i učinite da svaki šablon daje `true` kada treba da prođe. Pokretač stanja ili uslov stanja nikada ne obrađuje šablon u svojim poljima `to`, `from`, `not_to`, `not_from` ili `state`: umesto toga koristite šablonski pokretač ili uslov.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ima šablone koji nikada ne mogu da prođu, šta god da se desi u vašem domu:\n\n{templates}\n\nOnako kako su napisani, nikada ne daju rezultat `true`. Uslov sa takvim šablonom nikada ne prolazi, a čekanje se završava tek po isteku vremena. U `not_to` ili `not_from`, čekanje se završava pri svakoj promeni.\n\nObično su u pitanju navodnici oko šablona, nedostatak vitičastih zagrada ili `on` tamo gde uslov traži `true`. Više detalja navodi svaki mogući uzrok.\n\n[Uredite skriptu]({edit}) i učinite da svaki šablon daje `true` kada treba da prođe. Pokretač stanja ili uslov stanja nikada ne obrađuje šablon u svojim poljima `to`, `from`, `not_to`, `not_from` ili `state`: umesto toga koristite šablonski pokretač ili uslov.\n\nSpook Vaš pomoćnik.",
             "title": "{script} ima šablone koji nikada ne mogu da prođu"
         },
         "script_unknown_icons": {
-            "description": "[{script}]({edit}) (`{entity_id}`) koristi ikone koje nisam mogao da pronađem:\n\n{icons}\n\nOve ikone se prikazuju kao prazna mesta.\n\n[Uredite skriptu]({edit}) i izaberite zamene iz birača ikona.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{script}]({edit}) (`{entity_id}`) koristi ikone koje nisam mogao da pronađem:\n\n{icons}\n\nOve ikone se prikazuju kao prazna mesta.\n\n[Uredite skriptu]({edit}) i izaberite zamene iz birača ikona.\n\nSpook Vaš pomoćnik.",
             "title": "{script} koristi ikone koje nisam mogao da pronađem"
         },
         "unknown_icons": {
-            "description": "Vaša podešavanja koriste ikone koje nisam mogao da pronađem u skupu Material Design Icons uključenom uz Home Assistant (verzija {version}):\n\n{icons}\n\nUmesto svake od ovih ikona prikazuje se prazno mesto.\n\nIzaberite zamenu tamo gde je ikona podešena. Za entitet, pomoćnika, zonu, prostoriju, sprat ili oznaku otvorite njihova podešavanja. Za kategoriju otvorite listu na kojoj je koristite. Za YAML prilagođavanje uredite `customize:`.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "Vaša podešavanja koriste ikone koje nisam mogao da pronađem u skupu Material Design Icons uključenom uz Home Assistant (verzija {version}):\n\n{icons}\n\nUmesto svake od ovih ikona prikazuje se prazno mesto.\n\nIzaberite zamenu tamo gde je ikona podešena. Za entitet, pomoćnika, zonu, prostoriju, sprat ili oznaku otvorite njihova podešavanja. Za kategoriju otvorite listu na kojoj je koristite. Za YAML prilagođavanje uredite `customize:`.\n\nSpook Vaš pomoćnik.",
             "title": "Vaša podešavanja koriste ikone koje se neće prikazati"
         },
         "template_unknown_service_references_yaml": {
-            "description": "{name} (`{entity_id}`) poziva akcije koje nisam mogao da pronađem u Home Assistant-u:\n\n{services}\n\nŠablon ne može da pokrene ove akcije.\n\nU odeljku `template:` vaše YAML konfiguracije izaberite zamenske akcije, ili vratite integraciju koja ih je pružala. Zatim ponovo učitajte entitete šablona.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "{name} (`{entity_id}`) poziva akcije koje nisam mogao da pronađem u Home Assistant-u:\n\n{services}\n\nŠablon ne može da pokrene ove akcije.\n\nU odeljku `template:` vaše YAML konfiguracije izaberite zamenske akcije, ili vratite integraciju koja ih je pružala. Zatim ponovo učitajte entitete šablona.\n\nSpook Vaš pomoćnik.",
             "title": "{name} poziva akcije koje više ne postoje"
         },
         "template_unknown_entity_references_yaml": {
-            "description": "{name} (`{entity_id}`) i dalje koristi nazive entiteta koje nisam mogao da pronađem u vašem domu:\n\n{entities}\n\nŠablon ne može da pročita trenutnu vrednost od ovih entiteta.\n\nU odeljku `template:` vaše YAML konfiguracije upotrebite trenutne ID-jeve entiteta, ili uklonite stare. Zatim ponovo učitajte entitete šablona.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "{name} (`{entity_id}`) i dalje koristi nazive entiteta koje nisam mogao da pronađem u vašem domu:\n\n{entities}\n\nŠablon ne može da pročita trenutnu vrednost od ovih entiteta.\n\nU odeljku `template:` vaše YAML konfiguracije upotrebite trenutne ID-jeve entiteta, ili uklonite stare. Zatim ponovo učitajte entitete šablona.\n\nSpook Vaš pomoćnik.",
             "title": "{name} koristi stvari koje više ne postoje"
         },
         "template_unknown_attribute_references_yaml": {
-            "description": "{name} (`{entity_id}`) čita atribute koje nisam mogao da pronađem:\n\n{attributes}\n\nŠablon ne dobija nikakvu vrednost kada čita neki od ovih atributa.\n\nU odeljku `template:` vaše YAML konfiguracije upotrebite atribute koje entiteti pružaju. Zatim ponovo učitajte entitete šablona.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "{name} (`{entity_id}`) čita atribute koje nisam mogao da pronađem:\n\n{attributes}\n\nŠablon ne dobija nikakvu vrednost kada čita neki od ovih atributa.\n\nU odeljku `template:` vaše YAML konfiguracije upotrebite atribute koje entiteti pružaju. Zatim ponovo učitajte entitete šablona.\n\nSpook Vaš pomoćnik.",
             "title": "{name} čita atribute koje nisam mogao da pronađem"
         },
         "lovelace_public_www_files": {
             "title": "Svako može da preuzme datoteke u fascikli {folder}",
-            "description": "Fascikla `{folder}` sadrži datoteke koje nisu kôd kontrolne table, a nisam pronašao nikakvu vezu ka njima. Datoteke: {count}.\n\n{files}\n\nHome Assistant poslužuje fasciklu `www` na putanji `/local/` bez prijavljivanja. Svako ko može da pristupi vašem Home Assistant-u, a zna ili pogodi naziv datoteke, može da je preuzme. Obično neka integracija ovde čuva datoteke za kontrolnu tablu, poput snimaka sa kamere.\n\nSaznajte koja integracija upisuje ovde i da li može da čuva svoje datoteke na drugom mestu. Koristi se negde gde nisam proveravao, ili vam ne smeta da bude javno? Ignorišite ovu popravku, a ja ću ovu fasciklu ostaviti na miru. Više detalja navodi gde sam proveravao.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "Fascikla `{folder}` sadrži datoteke koje nisu kôd kontrolne table, a nisam pronašao nikakvu vezu ka njima. Datoteke: {count}.\n\n{files}\n\nHome Assistant poslužuje fasciklu `www` na putanji `/local/` bez prijavljivanja. Svako ko može da pristupi vašem Home Assistant-u, a zna ili pogodi naziv datoteke, može da je preuzme. Obično neka integracija ovde čuva datoteke za kontrolnu tablu, poput snimaka sa kamere.\n\nSaznajte koja integracija upisuje ovde i da li može da čuva svoje datoteke na drugom mestu. Koristi se negde gde nisam proveravao, ili vam ne smeta da bude javno? Ignorišite ovu popravku, a ja ću ovu fasciklu ostaviti na miru. Više detalja navodi gde sam proveravao.\n\nSpook Vaš pomoćnik."
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ima šablone koji pozivaju funkcije koje Home Assistant nema:\n\n{functions}\n\nŠablon staje kada dođe do neke od ovih funkcija, pa pokretač, uslov ili korak u kom se nalazi svaki put ne uspeva.\n\nObično je u pitanju greška u kucanju, poput `state()` gde je trebalo `states()`, ili funkcija integracije koja više nije instalirana.\n\n[Uredite automatizaciju]({edit}) i upotrebite funkciju koju Home Assistant ima, ili ponovo instalirajte integraciju koja je dodaje.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ima šablone koji pozivaju funkcije koje Home Assistant nema:\n\n{functions}\n\nŠablon staje kada dođe do neke od ovih funkcija, pa pokretač, uslov ili korak u kom se nalazi svaki put ne uspeva.\n\nObično je u pitanju greška u kucanju, poput `state()` gde je trebalo `states()`, ili funkcija integracije koja više nije instalirana.\n\n[Uredite automatizaciju]({edit}) i upotrebite funkciju koju Home Assistant ima, ili ponovo instalirajte integraciju koja je dodaje.\n\nSpook Vaš pomoćnik.",
             "title": "{automation} poziva šablonske funkcije koje Home Assistant nema"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ima šablone koji pozivaju funkcije koje Home Assistant nema:\n\n{functions}\n\nŠablon staje kada dođe do neke od ovih funkcija, pa korak u kom se nalazi svaki put ne uspeva.\n\nObično je u pitanju greška u kucanju, poput `state()` gde je trebalo `states()`, ili funkcija integracije koja više nije instalirana.\n\n[Uredite skriptu]({edit}) i upotrebite funkciju koju Home Assistant ima, ili ponovo instalirajte integraciju koja je dodaje.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ima šablone koji pozivaju funkcije koje Home Assistant nema:\n\n{functions}\n\nŠablon staje kada dođe do neke od ovih funkcija, pa korak u kom se nalazi svaki put ne uspeva.\n\nObično je u pitanju greška u kucanju, poput `state()` gde je trebalo `states()`, ili funkcija integracije koja više nije instalirana.\n\n[Uredite skriptu]({edit}) i upotrebite funkciju koju Home Assistant ima, ili ponovo instalirajte integraciju koja je dodaje.\n\nSpook Vaš pomoćnik.",
             "title": "{script} poziva šablonske funkcije koje Home Assistant nema"
         },
         "unused_custom_integrations": {
@@ -1810,12 +1810,12 @@
                             "manage": "Dozvoli mi da sam popravim",
                             "remove": "Ukloni je preko Marketplace-a"
                         },
-                        "description": "Prilagođena integracija {integration} (`{domain}`) je instalirana od {since}, ili duže, i ništa je ne koristi. Nije dodata na stranici Integracije, nije u vašoj YAML konfiguraciji i nijednoj drugoj integraciji nije potrebna.\n\nInstalirali ste je preko Marketplace-a. Više vam nije potrebna? Izaberite **Ukloni je preko Marketplace-a**. Proveriću još jednom da je ništa ne koristi, a zatim prepustiti Marketplace-u da je deinstalira, isto kao na [njenoj stranici u Marketplace-u](/marketplace/repository/{repository_id}).\n\nI dalje planirate da je koristite? Zadržite je, a ja ću je ostaviti na miru.\n\nSpook 👻 Vaš pomoćnik.",
+                        "description": "Prilagođena integracija {integration} (`{domain}`) je instalirana od {since}, ili duže, i ništa je ne koristi. Nije dodata na stranici Integracije, nije u vašoj YAML konfiguraciji i nijednoj drugoj integraciji nije potrebna.\n\nInstalirali ste je preko Marketplace-a. Više vam nije potrebna? Izaberite **Ukloni je preko Marketplace-a**. Proveriću još jednom da je ništa ne koristi, a zatim prepustiti Marketplace-u da je deinstalira, isto kao na [njenoj stranici u Marketplace-u](/marketplace/repository/{repository_id}).\n\nI dalje planirate da je koristite? Zadržite je, a ja ću je ostaviti na miru.\n\nSpook Vaš pomoćnik.",
                         "title": "Integracija {integration} je instalirana, a ništa je ne koristi"
                     }
                 },
                 "create_entry": {
-                    "removed": "Marketplace je deinstalirao integraciju {integration}. Kada je Home Assistantu potrebno ponovno pokretanje da bi završio, Marketplace to traži pod Popravke.\n\nSpook 👻 Vaš pomoćnik."
+                    "removed": "Marketplace je deinstalirao integraciju {integration}. Kada je Home Assistantu potrebno ponovno pokretanje da bi završio, Marketplace to traži pod Popravke.\n\nSpook Vaš pomoćnik."
                 }
             }
         },
@@ -1838,26 +1838,26 @@
                             "manage": "Dozvoli mi da uradim to sam",
                             "remove": "Ukloni ovu fasciklu"
                         },
-                        "description": "Prilagođena integracija {integration} (`{domain}`) je instalirana od {since}, ili duže, i ništa je ne koristi. Nije dodata na stranici Integracije, nije u vašoj YAML konfiguraciji i nijednoj drugoj integraciji nije potrebna.\n\nNalazi se u fascikli `{folder}` vaše konfiguracije. Više vam nije potrebna? Izaberite **Ukloni ovu fasciklu**. Proveriću još jednom da je ništa ne koristi, a zatim ukloniti fasciklu. Ponovno pokretanje Home Assistant-a dovršava posao.\n\nI dalje planirate da je koristite? Zadržite je, a ja ću je ostaviti na miru.\n\nSpook 👻 Vaš pomoćnik.",
+                        "description": "Prilagođena integracija {integration} (`{domain}`) je instalirana od {since}, ili duže, i ništa je ne koristi. Nije dodata na stranici Integracije, nije u vašoj YAML konfiguraciji i nijednoj drugoj integraciji nije potrebna.\n\nNalazi se u fascikli `{folder}` vaše konfiguracije. Više vam nije potrebna? Izaberite **Ukloni ovu fasciklu**. Proveriću još jednom da je ništa ne koristi, a zatim ukloniti fasciklu. Ponovno pokretanje Home Assistant-a dovršava posao.\n\nI dalje planirate da je koristite? Zadržite je, a ja ću je ostaviti na miru.\n\nSpook Vaš pomoćnik.",
                         "title": "Integracija {integration} je instalirana, a ništa je ne koristi"
                     }
                 },
                 "create_entry": {
-                    "removed": "Uklonio sam fasciklu `{folder}`. Ponovo pokrenite Home Assistant da biste dovršili: do tada će se {integration} i dalje navoditi kao instalirana integracija.\n\nSpook 👻 Vaš pomoćnik."
+                    "removed": "Uklonio sam fasciklu `{folder}`. Ponovo pokrenite Home Assistant da biste dovršili: do tada će se {integration} i dalje navoditi kao instalirana integracija.\n\nSpook Vaš pomoćnik."
                 }
             }
         },
         "automation_split_device_event_triggers": {
             "title": "{automation} čeka na događaje sa uređaja koji su podeljeni",
-            "description": "[{automation}]({edit}) (`{entity_id}`) ima pokretače događaja koji čekaju na uređaj koji je Home Assistant podelio na po jedan uređaj po integraciji:\n\n{split_device_event_triggers}\n\nOd verzije Home Assistant 2026.8, svaki deo ima sopstveni ID i događaji stižu sa novim ID-jem. Ovi pokretači se nikada ne aktiviraju.\n\n[Uredite automatizaciju]({edit}) i u podacima događaja svakog pokretača zamenite stari `device_id` novim koji je naveden iznad. Uradite isto i za svaki `wait_for_trigger` u akcijama.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "[{automation}]({edit}) (`{entity_id}`) ima pokretače događaja koji čekaju na uređaj koji je Home Assistant podelio na po jedan uređaj po integraciji:\n\n{split_device_event_triggers}\n\nOd verzije Home Assistant 2026.8, svaki deo ima sopstveni ID i događaji stižu sa novim ID-jem. Ovi pokretači se nikada ne aktiviraju.\n\n[Uredite automatizaciju]({edit}) i u podacima događaja svakog pokretača zamenite stari `device_id` novim koji je naveden iznad. Uradite isto i za svaki `wait_for_trigger` u akcijama.\n\nSpook Vaš pomoćnik."
         },
         "automation_limited_template_functions": {
             "title": "{automation} koristi šablonske funkcije tamo gde ne mogu da rade",
-            "description": "[{automation}]({edit}) (`{entity_id}`) koristi šablonske funkcije na mestu gde šabloni ne mogu da ih koriste:\n\n{limited_functions}\n\nNekoliko šablona se obrađuje tamo gde ništa u vašem domu ne može da se proveri: u polju `trigger_variables`, delovima pokretača poput `at` kod vremenskog pokretača, u polju `enabled` sa šablonom i u pokretačima unutar `wait_for_trigger`. Tamo one svaki put ne uspevaju. U `trigger_variables` automatizacija se nikada ne pokreće, a u pokretaču se taj pokretač nikada ne aktivira.\n\n[Uredite automatizaciju]({edit}). Za `trigger_variables` i pokretače upotrebite fiksnu vrednost ili pokretač na osnovu onoga što se menja. Za `enabled` uslova, stavite šablonski uslov pored njega. Za `wait_for_trigger`, izračunajte vrednost u koraku `variables` pre njega.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "[{automation}]({edit}) (`{entity_id}`) koristi šablonske funkcije na mestu gde šabloni ne mogu da ih koriste:\n\n{limited_functions}\n\nNekoliko šablona se obrađuje tamo gde ništa u vašem domu ne može da se proveri: u polju `trigger_variables`, delovima pokretača poput `at` kod vremenskog pokretača, u polju `enabled` sa šablonom i u pokretačima unutar `wait_for_trigger`. Tamo one svaki put ne uspevaju. U `trigger_variables` automatizacija se nikada ne pokreće, a u pokretaču se taj pokretač nikada ne aktivira.\n\n[Uredite automatizaciju]({edit}). Za `trigger_variables` i pokretače upotrebite fiksnu vrednost ili pokretač na osnovu onoga što se menja. Za `enabled` uslova, stavite šablonski uslov pored njega. Za `wait_for_trigger`, izračunajte vrednost u koraku `variables` pre njega.\n\nSpook Vaš pomoćnik."
         },
         "script_limited_template_functions": {
             "title": "{script} koristi šablonske funkcije tamo gde ne mogu da rade",
-            "description": "[{script}]({edit}) (`{entity_id}`) koristi šablonske funkcije na mestu gde šabloni ne mogu da ih koriste:\n\n{limited_functions}\n\nPolje `enabled` uslova sa šablonom i pokretači unutar `wait_for_trigger` obrađuju se pre nego što išta u vašem domu može da se proveri. Tamo one svaki put ne uspevaju: korak uslova ne uspeva ili se pokretač nikada ne postavlja.\n\n[Uredite skriptu]({edit}). Za `enabled` uslova, umesto toga stavite šablonski uslov pored njega. Za `wait_for_trigger`, izračunajte vrednost u koraku `variables` pre njega.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "[{script}]({edit}) (`{entity_id}`) koristi šablonske funkcije na mestu gde šabloni ne mogu da ih koriste:\n\n{limited_functions}\n\nPolje `enabled` uslova sa šablonom i pokretači unutar `wait_for_trigger` obrađuju se pre nego što išta u vašem domu može da se proveri. Tamo one svaki put ne uspevaju: korak uslova ne uspeva ili se pokretač nikada ne postavlja.\n\n[Uredite skriptu]({edit}). Za `enabled` uslova, umesto toga stavite šablonski uslov pored njega. Za `wait_for_trigger`, izračunajte vrednost u koraku `variables` pre njega.\n\nSpook Vaš pomoćnik."
         },
         "spook_unusable_icon_files": {
             "title": "Ne mogu da koristim datoteku ikone {file}",
@@ -1876,7 +1876,7 @@
                             "manage": "Dozvoli mi da sam izmenim datoteku"
                         },
                         "title": "Ne mogu da koristim datoteku ikone {file}",
-                        "description": "Svaka SVG datoteka u fascikli `{folder}` vaše konfiguracije jeste ikona, a za ovu to je `{icon}`. Ne mogu da je koristim ovakvu kakva jeste:\n\n`{folder}/{file}`: {reason}\n\nDok ne budem mogao, `{icon}` se prikazuje kao prazno mesto svuda gde se koristi.\n\nMogu da je očistim na svom panelu: oblici i potezi pretvoreni u ispunjene putanje, primenjene transformacije, uklonjene boje, skalirano na mrežu. Videćete rezultat pre nego što se bilo šta sačuva. Ili sami izmenite datoteku. Nije namenjena da bude ikona? Premestite je iz fascikle.\n\nSpook 👻 Vaš pomoćnik."
+                        "description": "Svaka SVG datoteka u fascikli `{folder}` vaše konfiguracije jeste ikona, a za ovu to je `{icon}`. Ne mogu da je koristim ovakvu kakva jeste:\n\n`{folder}/{file}`: {reason}\n\nDok ne budem mogao, `{icon}` se prikazuje kao prazno mesto svuda gde se koristi.\n\nMogu da je očistim na svom panelu: oblici i potezi pretvoreni u ispunjene putanje, primenjene transformacije, uklonjene boje, skalirano na mrežu. Videćete rezultat pre nego što se bilo šta sačuva. Ili sami izmenite datoteku. Nije namenjena da bude ikona? Premestite je iz fascikle.\n\nSpook Vaš pomoćnik."
                     }
                 }
             }
@@ -1891,7 +1891,7 @@
                             "remove": "Ukloni ih iz konfiguracije energije"
                         },
                         "title": "Vaša kontrolna tabla energije koristi solarne prognoze koje više ne postoje",
-                        "description": "Vaši solarni paneli preuzimaju prognozu od integracija koje više ne postoje:\n\n{config_entries}\n\nKontrolna tabla energije ne prikazuje prognozu za njih. Podešavanja energije prikazuju samo prognoze koje postoje, tako da tamo nema ničega što biste mogli da odčekirate.\n\nPonovo ste dodali integraciju? Izaberite je u [podešavanjima energije](/config/energy) ispod vaših solarnih panela. Ili mogu ja da uklonim stare umesto vas. Vaši solarni paneli i njihova istorija ostaju sačuvani.\n\nSpook 👻 Vaš pomoćnik."
+                        "description": "Vaši solarni paneli preuzimaju prognozu od integracija koje više ne postoje:\n\n{config_entries}\n\nKontrolna tabla energije ne prikazuje prognozu za njih. Podešavanja energije prikazuju samo prognoze koje postoje, tako da tamo nema ničega što biste mogli da odčekirate.\n\nPonovo ste dodali integraciju? Izaberite je u [podešavanjima energije](/config/energy) ispod vaših solarnih panela. Ili mogu ja da uklonim stare umesto vas. Vaši solarni paneli i njihova istorija ostaju sačuvani.\n\nSpook Vaš pomoćnik."
                     }
                 },
                 "abort": {
@@ -1904,127 +1904,127 @@
         },
         "automation_split_device_references": {
             "title": "{automation} koristi uređaje koji su podeljeni",
-            "description": "[{automation}]({edit}) (`{entity_id}`) koristi uređaje koje je Home Assistant podelio na po jedan uređaj po integraciji:\n\n{split_devices}\n\nOd verzije Home Assistant 2026.8, uređaj koji je pripadao više nego jednoj integraciji postaje po jedan uređaj po integraciji, svaki sa sopstvenim ID-jem. Za sada stari ID i dalje dopire do novih uređaja, tako da ovo nastavlja da radi do verzije Home Assistant 2027.8.\n\n[Uredite automatizaciju]({edit}) i ponovo izaberite uređaj: uređivač nudi onaj koji je zauzeo njegovo mesto.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "[{automation}]({edit}) (`{entity_id}`) koristi uređaje koje je Home Assistant podelio na po jedan uređaj po integraciji:\n\n{split_devices}\n\nOd verzije Home Assistant 2026.8, uređaj koji je pripadao više nego jednoj integraciji postaje po jedan uređaj po integraciji, svaki sa sopstvenim ID-jem. Za sada stari ID i dalje dopire do novih uređaja, tako da ovo nastavlja da radi do verzije Home Assistant 2027.8.\n\n[Uredite automatizaciju]({edit}) i ponovo izaberite uređaj: uređivač nudi onaj koji je zauzeo njegovo mesto.\n\nSpook Vaš pomoćnik."
         },
         "script_split_device_references": {
             "title": "{script} koristi uređaje koji su podeljeni",
-            "description": "[{script}]({edit}) (`{entity_id}`) koristi uređaje koje je Home Assistant podelio na po jedan uređaj po integraciji:\n\n{split_devices}\n\nOd verzije Home Assistant 2026.8, uređaj koji je pripadao više nego jednoj integraciji postaje po jedan uređaj po integraciji, svaki sa sopstvenim ID-jem. Za sada stari ID i dalje dopire do novih uređaja, tako da ovo nastavlja da radi do verzije Home Assistant 2027.8.\n\n[Uredite skriptu]({edit}) i ponovo izaberite uređaj: uređivač nudi onaj koji je zauzeo njegovo mesto.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "[{script}]({edit}) (`{entity_id}`) koristi uređaje koje je Home Assistant podelio na po jedan uređaj po integraciji:\n\n{split_devices}\n\nOd verzije Home Assistant 2026.8, uređaj koji je pripadao više nego jednoj integraciji postaje po jedan uređaj po integraciji, svaki sa sopstvenim ID-jem. Za sada stari ID i dalje dopire do novih uređaja, tako da ovo nastavlja da radi do verzije Home Assistant 2027.8.\n\n[Uredite skriptu]({edit}) i ponovo izaberite uređaj: uređivač nudi onaj koji je zauzeo njegovo mesto.\n\nSpook Vaš pomoćnik."
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) prosleđuje entitete akcijama koje rade samo sa drugom vrstom entiteta:\n\n{targets}\n\nAkcija poput `input_number.set_value` radi samo sa entitetima `input_number`. Ako joj se prosledi entitet `number`, ne radi ništa, a automatizacija nastavlja dalje kao da je uspelo.\n\n[Uredite automatizaciju]({edit}) i upotrebite akciju odgovarajuće vrste entiteta, poput `number.set_value` za entitet `number`, ili izaberite entitet kojem je akcija bila namenjena.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) prosleđuje entitete akcijama koje rade samo sa drugom vrstom entiteta:\n\n{targets}\n\nAkcija poput `input_number.set_value` radi samo sa entitetima `input_number`. Ako joj se prosledi entitet `number`, ne radi ništa, a automatizacija nastavlja dalje kao da je uspelo.\n\n[Uredite automatizaciju]({edit}) i upotrebite akciju odgovarajuće vrste entiteta, poput `number.set_value` za entitet `number`, ili izaberite entitet kojem je akcija bila namenjena.\n\nSpook Vaš pomoćnik.",
             "title": "{automation} prosleđuje akcijama pogrešnu vrstu entiteta"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ima šablone koji porede stanje sa brojem, ili sa `true` ili `false`:\n\n{states_compared}\n\nStanje je uvek tekst, čak i kada izgleda kao broj. Zato provera uvek daje isti ishod, a pokretač, uslov ili korak u kom se nalazi nikada ne radi ono što piše.\n\n[Uredite automatizaciju]({edit}) i poredite sa tekstom, poput `is_state('switch.kitchen', 'on')`, ili prvo pretvorite stanje u broj: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ima šablone koji porede stanje sa brojem, ili sa `true` ili `false`:\n\n{states_compared}\n\nStanje je uvek tekst, čak i kada izgleda kao broj. Zato provera uvek daje isti ishod, a pokretač, uslov ili korak u kom se nalazi nikada ne radi ono što piše.\n\n[Uredite automatizaciju]({edit}) i poredite sa tekstom, poput `is_state('switch.kitchen', 'on')`, ili prvo pretvorite stanje u broj: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Vaš pomoćnik.",
             "title": "{automation} poredi stanja sa brojevima"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ima šablone koji čitaju nazive kojima ništa ne daje vrednost:\n\n{variables}\n\nTakav naziv ispada prazan, pa se poređenje sa njim svaki put završava na isti način. Pročitajte jedan nivo dublje, poput `sensor.temperature`, i šablon staje.\n\nObično je u pitanju tekst bez navodnika, poput `off` tamo gde je trebalo `'off'`, ili promenljiva koju automatizacija nikada ne postavlja.\n\n[Uredite automatizaciju]({edit}) i stavite navodnike oko teksta, ili dajte promenljivoj vrednost pod `variables`.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ima šablone koji čitaju nazive kojima ništa ne daje vrednost:\n\n{variables}\n\nTakav naziv ispada prazan, pa se poređenje sa njim svaki put završava na isti način. Pročitajte jedan nivo dublje, poput `sensor.temperature`, i šablon staje.\n\nObično je u pitanju tekst bez navodnika, poput `off` tamo gde je trebalo `'off'`, ili promenljiva koju automatizacija nikada ne postavlja.\n\n[Uredite automatizaciju]({edit}) i stavite navodnike oko teksta, ili dajte promenljivoj vrednost pod `variables`.\n\nSpook Vaš pomoćnik.",
             "title": "{automation} čita šablonske promenljive koje nikada ne dobijaju vrednost"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ima šablone koji obavljaju računske operacije sa stanjem takvim kakvo jeste:\n\n{states_as_numbers}\n\nStanje je uvek tekst, čak i kada izgleda kao broj. Šablon staje na njemu, pa pokretač, uslov ili korak u kom se nalazi svaki put ne uspeva.\n\n[Uredite automatizaciju]({edit}) i prvo pretvorite stanje u broj, uz podrazumevanu vrednost za slučaj kada nije broj: `states('sensor.temperature') | float(0) > 20`, ili `int(0)` za cele brojeve.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ima šablone koji obavljaju računske operacije sa stanjem takvim kakvo jeste:\n\n{states_as_numbers}\n\nStanje je uvek tekst, čak i kada izgleda kao broj. Šablon staje na njemu, pa pokretač, uslov ili korak u kom se nalazi svaki put ne uspeva.\n\n[Uredite automatizaciju]({edit}) i prvo pretvorite stanje u broj, uz podrazumevanu vrednost za slučaj kada nije broj: `states('sensor.temperature') | float(0) > 20`, ili `int(0)` za cele brojeve.\n\nSpook Vaš pomoćnik.",
             "title": "{automation} koristi stanja kao brojeve"
         },
         "lovelace_unknown_device_references": {
-            "description": "Kontrolna tabla [{dashboard}]({edit}) koristi uređaje koje nisam mogao da pronađem u vašem domu:\n\n{devices}\n\nAkcija nad njima ne radi ništa, a kartica ne prikazuje ništa o njima.\n\n[Uredite kontrolnu tablu]({edit}) i izaberite uređaj koji je zauzeo njihovo mesto, ili ih uklonite.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "Kontrolna tabla [{dashboard}]({edit}) koristi uređaje koje nisam mogao da pronađem u vašem domu:\n\n{devices}\n\nAkcija nad njima ne radi ništa, a kartica ne prikazuje ništa o njima.\n\n[Uredite kontrolnu tablu]({edit}) i izaberite uređaj koji je zauzeo njihovo mesto, ili ih uklonite.\n\nSpook Vaš pomoćnik.",
             "title": "{dashboard} koristi uređaje koji više ne postoje"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ima šablone koji porede stanje sa brojem, ili sa `true` ili `false`:\n\n{states_compared}\n\nStanje je uvek tekst, čak i kada izgleda kao broj. Zato provera uvek daje isti ishod, a korak u kom se nalazi nikada ne radi ono što piše.\n\n[Uredite skriptu]({edit}) i poredite sa tekstom, poput `is_state('switch.kitchen', 'on')`, ili prvo pretvorite stanje u broj: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ima šablone koji porede stanje sa brojem, ili sa `true` ili `false`:\n\n{states_compared}\n\nStanje je uvek tekst, čak i kada izgleda kao broj. Zato provera uvek daje isti ishod, a korak u kom se nalazi nikada ne radi ono što piše.\n\n[Uredite skriptu]({edit}) i poredite sa tekstom, poput `is_state('switch.kitchen', 'on')`, ili prvo pretvorite stanje u broj: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Vaš pomoćnik.",
             "title": "{script} poredi stanja sa brojevima"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ima šablone koji obavljaju računske operacije sa stanjem takvim kakvo jeste:\n\n{states_as_numbers}\n\nStanje je uvek tekst, čak i kada izgleda kao broj. Šablon staje na njemu, pa korak u kom se nalazi svaki put ne uspeva.\n\n[Uredite skriptu]({edit}) i prvo pretvorite stanje u broj, uz podrazumevanu vrednost za slučaj kada nije broj: `states('sensor.temperature') | float(0) > 20`, ili `int(0)` za cele brojeve.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ima šablone koji obavljaju računske operacije sa stanjem takvim kakvo jeste:\n\n{states_as_numbers}\n\nStanje je uvek tekst, čak i kada izgleda kao broj. Šablon staje na njemu, pa korak u kom se nalazi svaki put ne uspeva.\n\n[Uredite skriptu]({edit}) i prvo pretvorite stanje u broj, uz podrazumevanu vrednost za slučaj kada nije broj: `states('sensor.temperature') | float(0) > 20`, ili `int(0)` za cele brojeve.\n\nSpook Vaš pomoćnik.",
             "title": "{script} koristi stanja kao brojeve"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) prosleđuje entitete akcijama koje rade samo sa drugom vrstom entiteta:\n\n{targets}\n\nAkcija poput `input_number.set_value` radi samo sa entitetima `input_number`. Ako joj se prosledi entitet `number`, ne radi ništa, a skripta nastavlja dalje kao da je uspelo.\n\n[Uredite skriptu]({edit}) i upotrebite akciju odgovarajuće vrste entiteta, poput `number.set_value` za entitet `number`, ili izaberite entitet kojem je akcija bila namenjena.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{script}]({edit}) (`{entity_id}`) prosleđuje entitete akcijama koje rade samo sa drugom vrstom entiteta:\n\n{targets}\n\nAkcija poput `input_number.set_value` radi samo sa entitetima `input_number`. Ako joj se prosledi entitet `number`, ne radi ništa, a skripta nastavlja dalje kao da je uspelo.\n\n[Uredite skriptu]({edit}) i upotrebite akciju odgovarajuće vrste entiteta, poput `number.set_value` za entitet `number`, ili izaberite entitet kojem je akcija bila namenjena.\n\nSpook Vaš pomoćnik.",
             "title": "{script} prosleđuje akcijama pogrešnu vrstu entiteta"
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) ima šablone u svojim akcijama koji nikada ne mogu da prođu, šta god da se desi u vašem domu:\n\n{templates}\n\nOnako kako su napisani, nikada ne daju rezultat `true`. Uslov sa takvim šablonom tu odmah zaustavlja akciju, a čekanje se završava tek po isteku vremena. U `not_to` ili `not_from`, čekanje se završava pri svakoj promeni.\n\nObično su u pitanju navodnici oko šablona, nedostatak vitičastih zagrada ili `on` tamo gde uslov traži `true`. Više detalja navodi svaki mogući uzrok.\n\n[Uredite pomoćnika šablona]({edit}) i učinite da svaki šablon daje `true` kada treba da prođe. Pokretač stanja ili uslov stanja nikada ne obrađuje šablon u svojim poljima `to`, `from`, `not_to`, `not_from` ili `state`: umesto toga koristite šablonski pokretač ili uslov.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) ima šablone u svojim akcijama koji nikada ne mogu da prođu, šta god da se desi u vašem domu:\n\n{templates}\n\nOnako kako su napisani, nikada ne daju rezultat `true`. Uslov sa takvim šablonom tu odmah zaustavlja akciju, a čekanje se završava tek po isteku vremena. U `not_to` ili `not_from`, čekanje se završava pri svakoj promeni.\n\nObično su u pitanju navodnici oko šablona, nedostatak vitičastih zagrada ili `on` tamo gde uslov traži `true`. Više detalja navodi svaki mogući uzrok.\n\n[Uredite pomoćnika šablona]({edit}) i učinite da svaki šablon daje `true` kada treba da prođe. Pokretač stanja ili uslov stanja nikada ne obrađuje šablon u svojim poljima `to`, `from`, `not_to`, `not_from` ili `state`: umesto toga koristite šablonski pokretač ili uslov.\n\nSpook Vaš pomoćnik.",
             "title": "{helper} ima šablone koji nikada ne mogu da prođu"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) ima šablone u svojim pokretačima, uslovima ili akcijama koji nikada ne mogu da prođu, šta god da se desi u vašem domu:\n\n{templates}\n\nOnako kako su napisani, nikada ne daju rezultat `true`. Pokretač sa takvim šablonom nikada se ne aktivira, pa se entitet nikada ne ažurira. Uslov nikada ne prolazi, a čekanje se završava tek po isteku vremena. U `not_to` ili `not_from`, aktiviraju se pri svakoj promeni.\n\nObično su u pitanju navodnici oko šablona, nedostatak vitičastih zagrada ili `on` tamo gde uslov traži `true`. Više detalja navodi svaki mogući uzrok.\n\nOvaj entitet šablona nalazi se u vašoj YAML konfiguraciji. U odeljku `template:`, učinite da svaki šablon daje `true` kada treba da prođe, a zatim ponovo učitajte entitete šablona. Pokretač stanja ili uslov stanja nikada ne obrađuje šablon u svojim poljima `to`, `from`, `not_to`, `not_from` ili `state`: umesto toga koristite šablonski pokretač ili uslov.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "{name} (`{entity_id}`) ima šablone u svojim pokretačima, uslovima ili akcijama koji nikada ne mogu da prođu, šta god da se desi u vašem domu:\n\n{templates}\n\nOnako kako su napisani, nikada ne daju rezultat `true`. Pokretač sa takvim šablonom nikada se ne aktivira, pa se entitet nikada ne ažurira. Uslov nikada ne prolazi, a čekanje se završava tek po isteku vremena. U `not_to` ili `not_from`, aktiviraju se pri svakoj promeni.\n\nObično su u pitanju navodnici oko šablona, nedostatak vitičastih zagrada ili `on` tamo gde uslov traži `true`. Više detalja navodi svaki mogući uzrok.\n\nOvaj entitet šablona nalazi se u vašoj YAML konfiguraciji. U odeljku `template:`, učinite da svaki šablon daje `true` kada treba da prođe, a zatim ponovo učitajte entitete šablona. Pokretač stanja ili uslov stanja nikada ne obrađuje šablon u svojim poljima `to`, `from`, `not_to`, `not_from` ili `state`: umesto toga koristite šablonski pokretač ili uslov.\n\nSpook Vaš pomoćnik.",
             "title": "{name} ima šablone koji nikada ne mogu da prođu"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) koristi prostorije koje nisam mogao da pronađem u vašem domu:\n\n{areas}\n\nŠablon koji traži neku od njih ne dobija ništa, a akcija koja cilja neku od njih je preskače.\n\n[Uredite pomoćnika šablona]({edit}) i izaberite prostorije na koje ste mislili, ili uklonite stare.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) koristi prostorije koje nisam mogao da pronađem u vašem domu:\n\n{areas}\n\nŠablon koji traži neku od njih ne dobija ništa, a akcija koja cilja neku od njih je preskače.\n\n[Uredite pomoćnika šablona]({edit}) i izaberite prostorije na koje ste mislili, ili uklonite stare.\n\nSpook Vaš pomoćnik.",
             "title": "{helper} koristi prostorije koje više ne postoje"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) koristi prostorije koje nisam mogao da pronađem u vašem domu:\n\n{areas}\n\nŠablon koji traži neku od njih ne dobija ništa, a akcija koja cilja neku od njih je preskače.\n\nOvaj entitet šablona nalazi se u vašoj YAML konfiguraciji. U odeljku `template:`, izaberite prostorije na koje ste mislili ili uklonite stare, a zatim ponovo učitajte entitete šablona.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "{name} (`{entity_id}`) koristi prostorije koje nisam mogao da pronađem u vašem domu:\n\n{areas}\n\nŠablon koji traži neku od njih ne dobija ništa, a akcija koja cilja neku od njih je preskače.\n\nOvaj entitet šablona nalazi se u vašoj YAML konfiguraciji. U odeljku `template:`, izaberite prostorije na koje ste mislili ili uklonite stare, a zatim ponovo učitajte entitete šablona.\n\nSpook Vaš pomoćnik.",
             "title": "{name} koristi prostorije koje više ne postoje"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) koristi uređaje koje nisam mogao da pronađem u vašem domu:\n\n{devices}\n\nŠablon koji traži neki od njih ne dobija ništa, akcija koja cilja neki od njih ga preskače, a pomoćnik povezan sa nekim od njih gubi tu vezu.\n\nU većini slučajeva uređaj je zamenjen. [Uredite pomoćnika šablona]({edit}) i izaberite novi, ili uklonite stare.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) koristi uređaje koje nisam mogao da pronađem u vašem domu:\n\n{devices}\n\nŠablon koji traži neki od njih ne dobija ništa, akcija koja cilja neki od njih ga preskače, a pomoćnik povezan sa nekim od njih gubi tu vezu.\n\nU većini slučajeva uređaj je zamenjen. [Uredite pomoćnika šablona]({edit}) i izaberite novi, ili uklonite stare.\n\nSpook Vaš pomoćnik.",
             "title": "{helper} koristi uređaje koji više ne postoje"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) koristi uređaje koje nisam mogao da pronađem u vašem domu:\n\n{devices}\n\nŠablon koji traži neki od njih ne dobija ništa, a akcija koja cilja neki od njih ga preskače. Pokretač, uslov ili akcija uređaja proverava se prilikom učitavanja entiteta šablona: nakon sledećeg ponovnog učitavanja ili ponovnog pokretanja, ovaj entitet — ili kod pokretača ili uslova svi vaši entiteti šablona — možda se neće učitati.\n\nOvaj entitet šablona nalazi se u vašoj YAML konfiguraciji. U odeljku `template:`, izaberite uređaj koji je zauzeo njegovo mesto ili uklonite stare, a zatim ponovo učitajte entitete šablona.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "{name} (`{entity_id}`) koristi uređaje koje nisam mogao da pronađem u vašem domu:\n\n{devices}\n\nŠablon koji traži neki od njih ne dobija ništa, a akcija koja cilja neki od njih ga preskače. Pokretač, uslov ili akcija uređaja proverava se prilikom učitavanja entiteta šablona: nakon sledećeg ponovnog učitavanja ili ponovnog pokretanja, ovaj entitet — ili kod pokretača ili uslova svi vaši entiteti šablona — možda se neće učitati.\n\nOvaj entitet šablona nalazi se u vašoj YAML konfiguraciji. U odeljku `template:`, izaberite uređaj koji je zauzeo njegovo mesto ili uklonite stare, a zatim ponovo učitajte entitete šablona.\n\nSpook Vaš pomoćnik.",
             "title": "{name} koristi uređaje koje više ne postoje"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) koristi spratove koje nisam mogao da pronađem u vašem domu:\n\n{floors}\n\nŠablon koji traži neki od njih ne dobija ništa, a akcija koja cilja neki od njih ga preskače.\n\n[Uredite pomoćnika šablona]({edit}) i izaberite spratove na koje ste mislili, ili uklonite stare.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) koristi spratove koje nisam mogao da pronađem u vašem domu:\n\n{floors}\n\nŠablon koji traži neki od njih ne dobija ništa, a akcija koja cilja neki od njih ga preskače.\n\n[Uredite pomoćnika šablona]({edit}) i izaberite spratove na koje ste mislili, ili uklonite stare.\n\nSpook Vaš pomoćnik.",
             "title": "{helper} koristi spratove koje više ne postoje"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) koristi spratove koje nisam mogao da pronađem u vašem domu:\n\n{floors}\n\nŠablon koji traži neki od njih ne dobija ništa, a akcija koja cilja neki od njih ga preskače.\n\nOvaj entitet šablona nalazi se u vašoj YAML konfiguraciji. U odeljku `template:`, izaberite spratove na koje ste mislili ili uklonite stare, a zatim ponovo učitajte entitete šablona.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "{name} (`{entity_id}`) koristi spratove koje nisam mogao da pronađem u vašem domu:\n\n{floors}\n\nŠablon koji traži neki od njih ne dobija ništa, a akcija koja cilja neki od njih ga preskače.\n\nOvaj entitet šablona nalazi se u vašoj YAML konfiguraciji. U odeljku `template:`, izaberite spratove na koje ste mislili ili uklonite stare, a zatim ponovo učitajte entitete šablona.\n\nSpook Vaš pomoćnik.",
             "title": "{name} koristi spratove koje više ne postoje"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) koristi oznake koje nisam mogao da pronađem u vašem domu:\n\n{labels}\n\nŠablon koji traži neku od njih ne dobija ništa, a akcija koja cilja neku od njih je preskače.\n\n[Uredite pomoćnika šablona]({edit}) i izaberite oznake na koje ste mislili, ili uklonite stare.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) koristi oznake koje nisam mogao da pronađem u vašem domu:\n\n{labels}\n\nŠablon koji traži neku od njih ne dobija ništa, a akcija koja cilja neku od njih je preskače.\n\n[Uredite pomoćnika šablona]({edit}) i izaberite oznake na koje ste mislili, ili uklonite stare.\n\nSpook Vaš pomoćnik.",
             "title": "{helper} koristi oznake koje više ne postoje"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) koristi oznake koje nisam mogao da pronađem u vašem domu:\n\n{labels}\n\nŠablon koji traži neku od njih ne dobija ništa, a akcija koja cilja neku od njih je preskače.\n\nOvaj entitet šablona nalazi se u vašoj YAML konfiguraciji. U odeljku `template:`, izaberite oznake na koje ste mislili ili uklonite stare, a zatim ponovo učitajte entitete šablona.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "{name} (`{entity_id}`) koristi oznake koje nisam mogao da pronađem u vašem domu:\n\n{labels}\n\nŠablon koji traži neku od njih ne dobija ništa, a akcija koja cilja neku od njih je preskače.\n\nOvaj entitet šablona nalazi se u vašoj YAML konfiguraciji. U odeljku `template:`, izaberite oznake na koje ste mislili ili uklonite stare, a zatim ponovo učitajte entitete šablona.\n\nSpook Vaš pomoćnik.",
             "title": "{name} koristi oznake koje više ne postoje"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) proverava stanja koja nisam video:\n\n{states}\n\nŠablon koji proverava neki entitet na jedno od ovih stanja nikada nije tačan, a uslov u njegovim akcijama koji ga traži nikada ne prolazi.\n\n[Uredite pomoćnika šablona]({edit}) i proverite pravopis u odnosu na stvarno stanje entiteta. `On` i `on` se razlikuju.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) proverava stanja koja nisam video:\n\n{states}\n\nŠablon koji proverava neki entitet na jedno od ovih stanja nikada nije tačan, a uslov u njegovim akcijama koji ga traži nikada ne prolazi.\n\n[Uredite pomoćnika šablona]({edit}) i proverite pravopis u odnosu na stvarno stanje entiteta. `On` i `on` se razlikuju.\n\nSpook Vaš pomoćnik.",
             "title": "{helper} proverava stanja koja nisam video"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) proverava stanja koja nisam video:\n\n{states}\n\nŠablon koji proverava neki entitet na jedno od ovih stanja nikada nije tačan, pokretač koji čeka na jedno od njih nikada se ne aktivira, a uslov koji ga traži nikada ne prolazi.\n\nOvaj entitet šablona nalazi se u vašoj YAML konfiguraciji. U odeljku `template:`, proverite pravopis u odnosu na stvarno stanje entiteta, a zatim ponovo učitajte entitete šablona. `On` i `on` se razlikuju.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "{name} (`{entity_id}`) proverava stanja koja nisam video:\n\n{states}\n\nŠablon koji proverava neki entitet na jedno od ovih stanja nikada nije tačan, pokretač koji čeka na jedno od njih nikada se ne aktivira, a uslov koji ga traži nikada ne prolazi.\n\nOvaj entitet šablona nalazi se u vašoj YAML konfiguraciji. U odeljku `template:`, proverite pravopis u odnosu na stvarno stanje entiteta, a zatim ponovo učitajte entitete šablona. `On` i `on` se razlikuju.\n\nSpook Vaš pomoćnik.",
             "title": "{name} proverava stanja koja nisam video"
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper} koristi izvorne entitete koje nisam mogao da pronađem",
-            "description": "Pomoćnik {helper} (`{domain}`, `{entity_id}`) koristi izvorne entitete koje nisam mogao da pronađem:\n\n{sources}\n\nBez svojih izvora ovaj pomoćnik ne radi. Izvor iz integracije koja se još pokreće izgleda isto: tada ova popravka nestaje sama od sebe.\n\nU vašoj YAML konfiguraciji usmerite pomoćnika na entitet koji je zauzeo njegovo mesto, ili uklonite pomoćnika. Zatim ponovo pokrenite Home Assistant, ili ponovo učitajte pomoćnika ako može ponovo da se učita.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "Pomoćnik {helper} (`{domain}`, `{entity_id}`) koristi izvorne entitete koje nisam mogao da pronađem:\n\n{sources}\n\nBez svojih izvora ovaj pomoćnik ne radi. Izvor iz integracije koja se još pokreće izgleda isto: tada ova popravka nestaje sama od sebe.\n\nU vašoj YAML konfiguraciji usmerite pomoćnika na entitet koji je zauzeo njegovo mesto, ili uklonite pomoćnika. Zatim ponovo pokrenite Home Assistant, ili ponovo učitajte pomoćnika ako može ponovo da se učita.\n\nSpook Vaš pomoćnik."
         },
         "lovelace_unknown_floor_references": {
-            "description": "Kontrolna tabla [{dashboard}]({edit}) koristi spratove koje nisam mogao da pronađem u vašem domu:\n\n{floors}\n\nAkcija nad njima ne radi ništa, a kartica ne prikazuje ništa o njima.\n\n[Uredite kontrolnu tablu]({edit}) i izaberite spratove na koje ste mislili, ili ih uklonite.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "Kontrolna tabla [{dashboard}]({edit}) koristi spratove koje nisam mogao da pronađem u vašem domu:\n\n{floors}\n\nAkcija nad njima ne radi ništa, a kartica ne prikazuje ništa o njima.\n\n[Uredite kontrolnu tablu]({edit}) i izaberite spratove na koje ste mislili, ili ih uklonite.\n\nSpook Vaš pomoćnik.",
             "title": "{dashboard} koristi spratove koji više ne postoje"
         },
         "lovelace_unknown_label_references": {
-            "description": "Kontrolna tabla [{dashboard}]({edit}) koristi oznake koje nisam mogao da pronađem u vašem domu:\n\n{labels}\n\nAkcija nad njima ne radi ništa, a kartica ne prikazuje ništa o njima.\n\n[Uredite kontrolnu tablu]({edit}) i izaberite oznake na koje ste mislili, ili ih uklonite.\n\nSpook 👻 Vaš pomoćnik.",
+            "description": "Kontrolna tabla [{dashboard}]({edit}) koristi oznake koje nisam mogao da pronađem u vašem domu:\n\n{labels}\n\nAkcija nad njima ne radi ništa, a kartica ne prikazuje ništa o njima.\n\n[Uredite kontrolnu tablu]({edit}) i izaberite oznake na koje ste mislili, ili ih uklonite.\n\nSpook Vaš pomoćnik.",
             "title": "{dashboard} koristi oznake koje više ne postoje"
         },
         "spook_tools_not_selected": {
             "title": "{name} ima asistente bez alata integracije Spook",
-            "description": "U integraciji {name}, za ove stavke je izabran **Home Assistant** API, a ne **Spook** API.\n\n{assistants}\n\nMoji alati su ranije dolazili uz **Home Assistant** API. Sada imaju sopstveni API, **Spook**, i asistent ih dobija tek kada je on izabran.\n\n[Otvorite {name}]({edit}) i izaberite **Spook** API u podešavanjima svake stavke, pored opcije **Home Assistant**. Ne zanimaju vas moji alati tamo? Ignorišite ovu popravku.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "U integraciji {name}, za ove stavke je izabran **Home Assistant** API, a ne **Spook** API.\n\n{assistants}\n\nMoji alati su ranije dolazili uz **Home Assistant** API. Sada imaju sopstveni API, **Spook**, i asistent ih dobija tek kada je on izabran.\n\n[Otvorite {name}]({edit}) i izaberite **Spook** API u podešavanjima svake stavke, pored opcije **Home Assistant**. Ne zanimaju vas moji alati tamo? Ignorišite ovu popravku.\n\nSpook Vaš pomoćnik."
         },
         "unknown_integration_entities": {
             "title": "Entiteti koje je ostavila integracija {domain}",
-            "description": "Home Assistant ne može da pronađe integraciju `{domain}`, a i dalje ima ove njene entitete:\n\n{entities}\n\nNišta ih više ne ažurira. Obično je integracija uklonjena iz `custom_components`, njena verzija je blokirana ili njen manifest ne može da se pročita. Za poslednja dva slučaja, Home Assistant beleži grešku pri svakom pokretanju.\n\nI dalje je koristite? Instalirajte je ponovo, ili verziju koja nije blokirana, i ponovo pokrenite Home Assistant. Završili ste s njom? Obrišite svaki entitet na [stranici Entiteti](/config/entities): izaberite ga, otvorite njegova podešavanja i izaberite **Obriši**.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "Home Assistant ne može da pronađe integraciju `{domain}`, a i dalje ima ove njene entitete:\n\n{entities}\n\nNišta ih više ne ažurira. Obično je integracija uklonjena iz `custom_components`, njena verzija je blokirana ili njen manifest ne može da se pročita. Za poslednja dva slučaja, Home Assistant beleži grešku pri svakom pokretanju.\n\nI dalje je koristite? Instalirajte je ponovo, ili verziju koja nije blokirana, i ponovo pokrenite Home Assistant. Završili ste s njom? Obrišite svaki entitet na [stranici Entiteti](/config/entities): izaberite ga, otvorite njegova podešavanja i izaberite **Obriši**.\n\nSpook Vaš pomoćnik."
         },
         "unknown_integration_option_references": {
             "title": "{title} u svojim opcijama koristi entitete koji više ne postoje",
-            "description": "Opcije stavke {title} ({integration}) koriste entitete koji više ne postoje:\n\n{entities}\n\nIntegracija ne zna za obrisan ili preimenovan entitet u svojim opcijama. Nastavlja da radi sa onim koji više ne postoji.\n\nOtvorite [integraciju {integration}](/config/integrations/integration/{domain}), izaberite **Podesi** na stavci {title} i izaberite entitete koje sada treba da koristi. Ne menjam opcije druge integracije.\n\nSpook 👻 Vaš pomoćnik."
+            "description": "Opcije stavke {title} ({integration}) koriste entitete koji više ne postoje:\n\n{entities}\n\nIntegracija ne zna za obrisan ili preimenovan entitet u svojim opcijama. Nastavlja da radi sa onim koji više ne postoji.\n\nOtvorite [integraciju {integration}](/config/integrations/integration/{domain}), izaberite **Podesi** na stavci {title} i izaberite entitete koje sada treba da koristi. Ne menjam opcije druge integracije.\n\nSpook Vaš pomoćnik."
         },
         "welcome": {
             "fix_flow": {
                 "step": {
                     "confirm": {
                         "submit": "Razumem",
-                        "description": "Bacam prvi pogled po vašem domu. Ono što pronađem prikazuje se ovde u Popravkama, odmah ispod ove napomene.\n\nSve je to bilo tu i pre nego što sam došao. Ništa se nije pokvarilo danas i ništa od toga nije hitno. Uzmite sebi vremena.\n\nTrenutno otvoreno: {count}.\n\nNajlakši način da prođete kroz njih jeste [moj panel](/spook/repairs): jedna lista, sa objašnjenjem šta svaka stavka znači i načinom da preskočite ono što vam nije bitno. Ili ih birajte jednu po jednu, upravo ovde.\n\nIzaberite **Razumem** da sklonite ovu napomenu. Nakon nedelju dana, nestaje sama od sebe.\n\nSpook 👻 Vaš pomoćnik.",
-                        "title": "Spook se uselio 👻"
+                        "description": "Bacam prvi pogled po vašem domu. Ono što pronađem prikazuje se ovde u Popravkama, odmah ispod ove napomene.\n\nSve je to bilo tu i pre nego što sam došao. Ništa se nije pokvarilo danas i ništa od toga nije hitno. Uzmite sebi vremena.\n\nTrenutno otvoreno: {count}.\n\nNajlakši način da prođete kroz njih jeste [moj panel](/spook/repairs): jedna lista, sa objašnjenjem šta svaka stavka znači i načinom da preskočite ono što vam nije bitno. Ili ih birajte jednu po jednu, upravo ovde.\n\nIzaberite **Razumem** da sklonite ovu napomenu. Nakon nedelju dana, nestaje sama od sebe.\n\nSpook Vaš pomoćnik.",
+                        "title": "Spook se uselio"
                     }
                 },
                 "create_entry": {
-                    "default": "Napomena je sklonjena. Vaši nalazi ostaju upravo ovde u Popravkama, kao i na [mom panelu](/spook/repairs).\n\nSpook 👻 Vaš pomoćnik."
+                    "default": "Napomena je sklonjena. Vaši nalazi ostaju upravo ovde u Popravkama, kao i na [mom panelu](/spook/repairs).\n\nSpook Vaš pomoćnik."
                 }
             },
             "title": "Spook se uselio: počnite ovde"
@@ -10600,14 +10600,14 @@
                 "unknown_state_always_a_number": "{entity_id} je uvek broj, tako da nikada nema stanje {state}."
             },
             "format": {
-                "label": "👻 Formatiraj šablon"
+                "label": "Formatiraj šablon"
             },
             "states_hint": {
                 "replace": "Zameni",
                 "message": "Koristite {replacement} ovde: nastavlja da radi dok {entity_id} nedostaje."
             },
             "problems": {
-                "label": "👻 Prikaži pronađene probleme ({count})"
+                "label": "Prikaži pronađene probleme ({count})"
             },
             "navigate": {
                 "kinds": {

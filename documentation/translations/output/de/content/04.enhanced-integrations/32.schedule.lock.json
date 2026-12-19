@@ -45,7 +45,7 @@
       "source": "856bc38b4f5c982a",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Schedule: Create a schedule 👻": "Zeitplan: Zeitplan anlegen 👻",
+        "Schedule: Create a schedule": "Zeitplan: Zeitplan anlegen",
         "Name": "Name",
         "Monday": "Montag",
         "Schedule entity ID": "Zeitplan-Entitäts-ID",
@@ -74,7 +74,7 @@
       "source": "e267aac0b0416dda",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Schedule: Delete a schedule 👻": "Zeitplan: Zeitplan löschen 👻",
+        "Schedule: Delete a schedule": "Zeitplan: Zeitplan löschen",
         "Entity ID": "Entitäts-ID",
         "Save": "Speichern",
         "Attribute": "Attribut",
@@ -98,7 +98,7 @@
       "source": "8823ff37419864f7",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Schedule: Set the time blocks of a day 👻": "Zeitplan: Zeitblöcke eines Tages festlegen 👻",
+        "Schedule: Set the time blocks of a day": "Zeitplan: Zeitblöcke eines Tages festlegen",
         "Targets": "Ziele",
         "Day": "Tag",
         "Time blocks": "Zeitblöcke",

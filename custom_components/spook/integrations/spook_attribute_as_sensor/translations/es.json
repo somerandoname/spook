@@ -20,7 +20,7 @@
                     "unit_of_measurement": "La unidad en la que está el atributo. Opcional."
                 },
                 "description": "Elige el atributo. Si dejas el resto vacío, el sensor toma el atributo tal cual, aunque sea texto. Si rellenas una unidad, una clase de dispositivo o una clase de estado, contiene un número.",
-                "title": "Atributo como sensor 👻"
+                "title": "Atributo como sensor"
             },
             "user": {
                 "data": {
@@ -31,7 +31,7 @@
                     "entity_id": "La entidad que tiene el atributo. El atributo lo eliges en el siguiente paso."
                 },
                 "description": "Este ayudante convierte un atributo de una entidad en un sensor propio. Como la temperatura a la que está puesto un termostato, o la consigna que pide ahora mismo una programación. Con una unidad, una clase de dispositivo y estadísticas a largo plazo, si quieres.",
-                "title": "Atributo como sensor 👻"
+                "title": "Atributo como sensor"
             }
         }
     },
@@ -57,9 +57,9 @@
                     "state_class": "Configúralo para guardar estadísticas a largo plazo. El sensor solo aceptará números. Opcional.",
                     "unit_of_measurement": "La unidad en la que está el atributo. Opcional."
                 },
-                "title": "Atributo como sensor 👻"
+                "title": "Atributo como sensor"
             }
         }
     },
-    "title": "Atributo como sensor 👻"
+    "title": "Atributo como sensor"
 }

@@ -41,7 +41,7 @@ jobs:
       actions: write
       contents: read
     steps:
-      - name: ⤵️ Check out code from GitHub
+      - name: Check out code from GitHub
         uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
@@ -49,24 +49,24 @@ jobs:
           # the last commit to its file. A shallow clone has one commit.
           fetch-depth: 0
 
-      - name: 🏗 Set up Node.js
+      - name: Set up Node.js
         uses: actions/setup-node@v7.2.0
         with:
           node-version-file: "documentation/.nvmrc"
 
-      - name: 🏗 Install Docus
+      - name: Install Docus
         working-directory: ./documentation
         run: npm ci --ignore-scripts
 
-      - name: 🧪 Test the build tools of the site
+      - name: Test the build tools of the site
         working-directory: ./documentation
         run: npm run test:site
 
-      - name: 🚀 Build documentation
+      - name: Build documentation
         working-directory: ./documentation
         run: npm run build
 
-      - name: 🆙 Upload artifact
+      - name: Upload artifact
         uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: ./documentation/.output/public
@@ -93,13 +93,13 @@ jobs:
       # the site (`documentation/public/`), which anyone can read.
       INDEXNOW_KEY: e063a3eef69cd8c556e635676cf7fde2
     steps:
-      - name: 📥 Fetch the sitemap that is live now
+      - name: Fetch the sitemap that is live now
         run: |
           curl --silent --fail --retry 3 --output "${RUNNER_TEMP}/before.xml" \
             "${SITE_URL}/sitemap.xml?before=${GITHUB_SHA}" \
             || echo "<urlset/>" > "${RUNNER_TEMP}/before.xml"
 
-      - name: 🚀 Deploy to GitHub Pages
+      - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5.0.1
 
@@ -107,7 +107,7 @@ jobs:
       # that are new, or changed since the last deploy (`lastmod`), right
       # away. Most pushes change no page, and then nothing is sent. A failure
       # here is not a failed deploy.
-      - name: 📣 Tell search engines about changed pages
+      - name: Tell search engines about changed pages
         continue-on-error: true
         run: |
           # The query string gets past the cache of Pages, which may still

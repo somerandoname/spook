@@ -9,7 +9,7 @@ import {
 const context = {
   translate: (key: string) => `[${key.split(".").pop()}]`,
   stringKey: (key: string) => `component.spook.config_panel.code_editor.${key}`,
-  source: "👻 Spook",
+  source: "Spook",
 };
 
 /** The labels offered at the `‸`, with their details, or undefined. */
@@ -950,7 +950,7 @@ describe("installVariables", () => {
     };
     expect(result.options[0]).toMatchObject({
       label: "state",
-      section: "👻 Spook",
+      section: "Spook",
     });
   });
 

@@ -42,7 +42,7 @@
       "source": "3e2807ab41af6586",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Calendar: Find events 👻": "Calendário: Encontrar eventos 👻",
+        "Calendar: Find events": "Calendário: Encontrar eventos",
         "Targets": "Alvos",
         "Search": "Pesquisar",
         "Duration": "Duração",
@@ -74,7 +74,7 @@
       "source": "ea2914a84fc7ff2a",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Calendar: Delete event 👻": "Calendário: Excluir evento 👻",
+        "Calendar: Delete event": "Calendário: Excluir evento",
         "Targets": "Alvos",
         "Summary": "Resumo",
         "Duration": "Duração",
@@ -100,7 +100,7 @@
       "source": "3bfca617ca19a4fa",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Calendar: Update event 👻": "Calendário: Atualizar evento 👻",
+        "Calendar: Update event": "Calendário: Atualizar evento",
         "Targets": "Alvos",
         "Summary": "Resumo",
         "Duration": "Duração",

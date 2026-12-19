@@ -45,7 +45,7 @@
       "source": "856bc38b4f5c982a",
       "glossary": {
         "Add action": "Añadir acción",
-        "Schedule: Create a schedule 👻": "Programación: Crear una programación 👻",
+        "Schedule: Create a schedule": "Programación: Crear una programación",
         "Name": "Nombre",
         "Monday": "Lunes",
         "Schedule entity ID": "ID de entidad de la programación",
@@ -91,7 +91,7 @@
       "source": "e267aac0b0416dda",
       "glossary": {
         "Add action": "Añadir acción",
-        "Schedule: Delete a schedule 👻": "Programación: Eliminar una programación 👻",
+        "Schedule: Delete a schedule": "Programación: Eliminar una programación",
         "Entity ID": "ID de entidad",
         "Save": "Guardar",
         "Attribute": "Atributo",
@@ -133,7 +133,7 @@
       "source": "8823ff37419864f7",
       "glossary": {
         "Add action": "Añadir acción",
-        "Schedule: Set the time blocks of a day 👻": "Programación: Establecer los bloques de tiempo de un día 👻",
+        "Schedule: Set the time blocks of a day": "Programación: Establecer los bloques de tiempo de un día",
         "Targets": "Objetivos",
         "Day": "Día",
         "Time blocks": "Bloques de tiempo",

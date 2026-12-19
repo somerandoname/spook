@@ -20,7 +20,7 @@
                     "source": "Un sensor que va sumando, como el total de horas que ha funcionado una bomba de calor. Cuenta eso en lugar de los días del calendario. Opcional."
                 },
                 "description": "Una tarea que se repite, como cambiar el filtro de aire cada 90 días. Obtienes un sensor que dice cuándo toca, y un botón para pulsar cuando esté hecha.",
-                "title": "Tarea recurrente 👻"
+                "title": "Tarea recurrente"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Volver a empezar a contar cuando esté hecha, o mantener un ritmo fijo.",
                     "source": "Un sensor que va sumando, como el total de horas que ha funcionado una bomba de calor. Cuenta eso en lugar de los días del calendario. Opcional."
                 },
-                "title": "Tarea recurrente 👻"
+                "title": "Tarea recurrente"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Tarea recurrente 👻"
+    "title": "Tarea recurrente"
 }

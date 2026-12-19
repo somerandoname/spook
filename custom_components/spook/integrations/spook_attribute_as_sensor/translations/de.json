@@ -20,7 +20,7 @@
                     "unit_of_measurement": "Die Einheit, in der das Attribut angegeben ist. Optional."
                 },
                 "description": "Wähle das Attribut. Lässt du den Rest leer, übernimmt der Sensor das Attribut so, wie es ist, auch Text. Gibst du eine Einheit, Geräteklasse oder Zustandsklasse an, enthält er eine Zahl.",
-                "title": "Attribut als Sensor 👻"
+                "title": "Attribut als Sensor"
             },
             "user": {
                 "data": {
@@ -31,7 +31,7 @@
                     "entity_id": "Die Entität mit dem Attribut. Das Attribut wählst du im nächsten Schritt."
                 },
                 "description": "Dieser Helfer macht aus einem Attribut einer Entität einen eigenen Sensor. Zum Beispiel aus der Temperatur, auf die ein Thermostat eingestellt ist, oder aus dem Sollwert, den ein Zeitplan gerade vorgibt. Auf Wunsch mit Einheit, Geräteklasse und Langzeitstatistiken.",
-                "title": "Attribut als Sensor 👻"
+                "title": "Attribut als Sensor"
             }
         }
     },
@@ -57,9 +57,9 @@
                     "state_class": "Lege das fest, um Langzeitstatistiken zu führen. Der Sensor nimmt dann nur noch Zahlen an. Optional.",
                     "unit_of_measurement": "Die Einheit, in der das Attribut angegeben ist. Optional."
                 },
-                "title": "Attribut als Sensor 👻"
+                "title": "Attribut als Sensor"
             }
         }
     },
-    "title": "Attribut als Sensor 👻"
+    "title": "Attribut als Sensor"
 }

@@ -5,11 +5,11 @@ description: Spook adds actions, helpers and sensors to the places of Home Assis
 # Its card in the Tour menu of the header: a name, and one short line.
 menu:
   title: Toolbox
-  description: Type 👻 and see everything Spook adds.
+  description: Type and see everything Spook adds.
 
 hero:
-  headline: The rest of the toolbox 🧰
-  title: Type 👻. See all of it.
+  headline: The rest of the toolbox
+  title: Type. See all of it.
   description: Spook has {actions} actions, seven helpers and a sensor for everything in your home. No list to memorize. Search for the ghost when you add an action or a helper, and you get exactly what Spook brings. It works in every language, too.
   screenshot: actions-ghost-search
   alt: The Add action dialog of Home Assistant, searched for the ghost emoji, listing Spook's actions like Snooze, Increase temperature and Increase position.

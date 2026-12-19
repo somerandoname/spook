@@ -50,7 +50,7 @@
       "source": "d26c66427a99fb90",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input datetime: Create an input datetime 👻": "日時入力: 日時入力を作成 👻",
+        "Input datetime: Create an input datetime": "日時入力: 日時入力を作成",
         "Name": "名前",
         "Has a date": "日付あり",
         "Has a time": "時刻あり",
@@ -97,7 +97,7 @@
       "source": "7db69b744f1fd53d",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input datetime: Delete an input datetime 👻": "日時入力: 日時入力を削除 👻",
+        "Input datetime: Delete an input datetime": "日時入力: 日時入力を削除",
         "Entity ID": "エンティティ ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -140,7 +140,7 @@
       "source": "62af925ffb230eaf",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input datetime: Update an input datetime 👻": "日時入力: 日時入力を更新 👻",
+        "Input datetime: Update an input datetime": "日時入力: 日時入力を更新",
         "Targets": "対象",
         "Name": "名前",
         "Has a date": "日付あり",

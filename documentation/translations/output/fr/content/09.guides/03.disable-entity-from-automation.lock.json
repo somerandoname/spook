@@ -58,7 +58,7 @@
       "source": "f3f8dbaebeb5bf7f",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Home Assistant Core Integration: Disable an entity 👻": "Home Assistant Core Integration: Désactiver une entité 👻",
+        "Home Assistant Core Integration: Disable an entity": "Home Assistant Core Integration: Désactiver une entité",
         "Entity": "Entité",
         "Save": "Enregistrer",
         "Disable an entity": "Désactiver une entité",

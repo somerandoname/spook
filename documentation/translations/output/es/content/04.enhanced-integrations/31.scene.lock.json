@@ -52,7 +52,7 @@
       "source": "b5ddaeb6339e11ac",
       "glossary": {
         "Add action": "Añadir acción",
-        "Scene: Snapshot 👻": "Escena: Instantánea 👻",
+        "Scene: Snapshot": "Escena: Instantánea",
         "Targets": "Objetivos",
         "Snapshot ID": "ID de instantánea",
         "Save": "Guardar",
@@ -98,7 +98,7 @@
       "source": "2905ca2d40ff5838",
       "glossary": {
         "Add action": "Añadir acción",
-        "Scene: Restore 👻": "Escena: Restaurar 👻",
+        "Scene: Restore": "Escena: Restaurar",
         "Snapshot ID": "ID de instantánea",
         "Transition": "Transición",
         "Save": "Guardar",
@@ -140,7 +140,7 @@
       "source": "497cae403a4dc833",
       "glossary": {
         "Add action": "Añadir acción",
-        "Scene: Forget 👻": "Escena: Olvidar 👻",
+        "Scene: Forget": "Escena: Olvidar",
         "Snapshot ID": "ID de instantánea",
         "Save": "Guardar",
         "Attribute": "Atributo",

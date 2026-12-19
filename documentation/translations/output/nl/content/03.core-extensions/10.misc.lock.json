@@ -41,7 +41,7 @@
       "glossary": {
         "Force restart": "Forceer herstart",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Restart 👻": "Home Assistant Core Integration: Herstarten 👻",
+        "Home Assistant Core Integration: Restart": "Home Assistant Core Integration: Herstarten",
         "Safe mode": "Veilige modus",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -66,7 +66,7 @@
       "source": "4fb093d0310cfa75",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Turn on for 👻": "Home Assistant Core Integration: Aanzetten voor 👻",
+        "Home Assistant Core Integration: Turn on for": "Home Assistant Core Integration: Aanzetten voor",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Save": "Opslaan",
@@ -96,7 +96,7 @@
       "source": "05298b3aca9c5144",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Turn off for 👻": "Home Assistant Core Integration: Uitzetten voor 👻",
+        "Home Assistant Core Integration: Turn off for": "Home Assistant Core Integration: Uitzetten voor",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Save": "Opslaan",
@@ -123,7 +123,7 @@
       "source": "79e8adea5b68c115",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Set time zone 👻": "Home Assistant Core Integration: Tijdzone instellen 👻",
+        "Home Assistant Core Integration: Set time zone": "Home Assistant Core Integration: Tijdzone instellen",
         "Time zone": "Tijdzone",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -152,7 +152,7 @@
       "source": "54f11df925ba249d",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: List devices and entities 👻": "Home Assistant Core Integration: Apparaten en entiteiten opsommen 👻",
+        "Home Assistant Core Integration: List devices and entities": "Home Assistant Core Integration: Apparaten en entiteiten opsommen",
         "Response variable": "Antwoordvariabele",
         "Save": "Opslaan",
         "Attribute": "Attribuut",

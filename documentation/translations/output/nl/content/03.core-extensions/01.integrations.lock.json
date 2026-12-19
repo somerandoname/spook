@@ -51,7 +51,7 @@
       "glossary": {
         "Settings": "Instellingen",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Disable an integration 👻": "Home Assistant Core Integration: Een integratie deactiveren 👻",
+        "Home Assistant Core Integration: Disable an integration": "Home Assistant Core Integration: Een integratie deactiveren",
         "Integration entry": "Integratie-instantie",
         "Integration": "Integratie",
         "Save": "Opslaan",
@@ -77,7 +77,7 @@
       "glossary": {
         "Settings": "Instellingen",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Enable an integration 👻": "Home Assistant Core Integration: Een integratie activeren 👻",
+        "Home Assistant Core Integration: Enable an integration": "Home Assistant Core Integration: Een integratie activeren",
         "Integration entry": "Integratie-instantie",
         "Integration": "Integratie",
         "Save": "Opslaan",
@@ -101,7 +101,7 @@
       "source": "e585a8522e1696a7",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Disable polling for updates 👻": "Home Assistant Core Integration: Pollen voor updates deactiveren 👻",
+        "Home Assistant Core Integration: Disable polling for updates": "Home Assistant Core Integration: Pollen voor updates deactiveren",
         "Integration entry": "Integratie-instantie",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -125,7 +125,7 @@
       "source": "939a806224e2ecd9",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Enable polling for updates 👻": "Home Assistant Core Integration: Pollen voor updates activeren 👻",
+        "Home Assistant Core Integration: Enable polling for updates": "Home Assistant Core Integration: Pollen voor updates activeren",
         "Integration entry": "Integratie-instantie",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -151,7 +151,7 @@
         "Settings": "Instellingen",
         "Devices & services": "Apparaten en diensten",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Ignore all currently discovered devices 👻": "Home Assistant Core Integration: Alle nu ontdekte apparaten negeren 👻",
+        "Home Assistant Core Integration: Ignore all currently discovered devices": "Home Assistant Core Integration: Alle nu ontdekte apparaten negeren",
         "Integration domain": "Integratiedomein",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -176,7 +176,7 @@
         "Settings": "Instellingen",
         "Devices & services": "Apparaten en diensten",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: List integrations 👻": "Home Assistant Core Integration: Integraties opsommen 👻",
+        "Home Assistant Core Integration: List integrations": "Home Assistant Core Integration: Integraties opsommen",
         "State": "Status",
         "Waiting to retry": "Wacht om opnieuw te proberen",
         "Integration": "Integratie",
@@ -210,7 +210,7 @@
       "glossary": {
         "Enable newly added entities": "Nieuw toegevoegde entiteiten inschakelen",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Update an integration 👻": "Home Assistant Core Integration: Een integratie bijwerken 👻",
+        "Home Assistant Core Integration: Update an integration": "Home Assistant Core Integration: Een integratie bijwerken",
         "Integration entry": "Integratie-instantie",
         "Name": "Naam",
         "Disable new entities": "Nieuwe entiteiten deactiveren",

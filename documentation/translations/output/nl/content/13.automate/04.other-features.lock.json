@@ -50,7 +50,7 @@
       "source": "8006b3f2b5471a52",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Spook: Boo! 👻": "Spook: Boe! 👻",
+        "Spook: Boo!": "Spook: Boe!",
         "Save": "Opslaan",
         "action": "actie",
         "automation": "automatisering",
@@ -66,7 +66,7 @@
       "source": "60656fbadbc9fc0b",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Spook: Random fail 👻": "Spook: Willekeurige mislukking 👻",
+        "Spook: Random fail": "Spook: Willekeurige mislukking",
         "Save": "Opslaan",
         "action": "actie",
         "automation": "automatisering",
@@ -84,7 +84,7 @@
       "glossary": {
         "If-then": "Als-dan",
         "Add action": "Actie toevoegen",
-        "Spook: Wait for a condition 👻": "Spook: Wachten op een voorwaarde 👻",
+        "Spook: Wait for a condition": "Spook: Wachten op een voorwaarde",
         "Condition": "Voorwaarde",
         "Timeout": "Time-out",
         "Save": "Opslaan",

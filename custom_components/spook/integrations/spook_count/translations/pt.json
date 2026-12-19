@@ -24,7 +24,7 @@
                     "target": "Entidades, dispositivos, áreas, pisos ou etiquetas. As entidades escondidas, de configuração e de diagnóstico só contam quando és tu a escolhê-las, ou quando são membros de um grupo da seleção. Um grupo conta os seus membros, nunca a si próprio."
                 },
                 "description": "Este assistente conta as entidades que cumprem uma regra: quantas luzes estão acesas, quantas janelas estão abertas ou quantas coisas estão indisponíveis. Ficas com um sensor com o total, e um sensor binário que está ligado quando alguma entidade conta.",
-                "title": "Contagem 👻"
+                "title": "Contagem"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "Para \"Está num destes estados\", como `on` ou `open`.",
                     "target": "Entidades, dispositivos, áreas, pisos ou etiquetas. As entidades escondidas, de configuração e de diagnóstico só contam quando és tu a escolhê-las, ou quando são membros de um grupo da seleção. Um grupo conta os seus membros, nunca a si próprio."
                 },
-                "title": "Contagem 👻"
+                "title": "Contagem"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Contagem 👻"
+    "title": "Contagem"
 }

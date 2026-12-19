@@ -13,7 +13,7 @@ menu:
   description: Attivazioni, condizioni e azioni per l'editor di automazione.
 
 hero:
-  headline: Attivazioni, condizioni e azioni 🧰
+  headline: Attivazioni, condizioni e azioni
   title: Automazioni, senza espedienti.
   description: Spook aggiunge {triggers} attivazioni, {conditions} condizioni e {actions} azioni per tutte quelle cose per cui continuavi a creare aiutanti. Stanno nell'editor di automazione, proprio accanto a quelle di Home Assistant.
   screenshot: automation-editor
@@ -43,7 +43,7 @@ sections:
     alt: La finestra Aggiungi azione nell'editor di automazione, con la ricerca Rimanda e l'azione Rimanda di Spook evidenziata.
     features:
       - title: Cerca, seleziona, fatto
-        description: Le azioni di Spook compaiono quando aggiungi un'azione, ognuna segnata con un 👻.
+        description: Le azioni di Spook compaiono quando aggiungi un'azione, ognuna segnata con un.
         icon: i-mdi-magnify
       - title: Sopravvive a un riavvio
         description: Rimandata è rimandata. Se Home Assistant si riavvia nel frattempo, non la sveglia prima del tempo.

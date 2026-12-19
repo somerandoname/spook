@@ -7,7 +7,7 @@
                     "hide_source": "Nascondi entità sorgente",
                     "name": "Nome"
                 },
-                "title": "Inverso 👻"
+                "title": "Inverso"
             },
             "cover": {
                 "data": {
@@ -17,7 +17,7 @@
                     "inverse_tilt": "Inverti inclinazione",
                     "name": "Nome"
                 },
-                "title": "Inverso 👻"
+                "title": "Inverso"
             },
             "switch": {
                 "data": {
@@ -25,7 +25,7 @@
                     "hide_source": "Nascondi entità sorgente",
                     "name": "Nome"
                 },
-                "title": "Inverso 👻"
+                "title": "Inverso"
             },
             "valve": {
                 "data": {
@@ -33,7 +33,7 @@
                     "hide_source": "Nascondi entità sorgente",
                     "name": "Nome"
                 },
-                "title": "Inverso 👻"
+                "title": "Inverso"
             },
             "user": {
                 "description": "Questo aiutante ti permette di invertire il comportamento di un'entità. Per esempio, inverti aperto/chiuso o acceso/spento di sensori binari, coperture, interruttori e valvole.",
@@ -43,7 +43,7 @@
                     "switch": "Inverti un interruttore",
                     "valve": "Inverti una valvola"
                 },
-                "title": "Inverso 👻"
+                "title": "Inverso"
             }
         }
     },
@@ -55,7 +55,7 @@
                     "hide_source": "Nascondi entità sorgente",
                     "name": "Nome"
                 },
-                "title": "Inverso 👻"
+                "title": "Inverso"
             },
             "valve": {
                 "data": {
@@ -63,7 +63,7 @@
                     "hide_source": "Nascondi entità sorgente",
                     "name": "Nome"
                 },
-                "title": "Inverso 👻"
+                "title": "Inverso"
             },
             "binary_sensor": {
                 "data": {
@@ -71,7 +71,7 @@
                     "hide_source": "Nascondi entità sorgente",
                     "name": "Nome"
                 },
-                "title": "Inverso 👻"
+                "title": "Inverso"
             },
             "cover": {
                 "data": {
@@ -81,9 +81,9 @@
                     "inverse_tilt": "Inverti inclinazione",
                     "name": "Nome"
                 },
-                "title": "Inverso 👻"
+                "title": "Inverso"
             }
         }
     },
-    "title": "Inverso 👻"
+    "title": "Inverso"
 }

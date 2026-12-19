@@ -35,17 +35,17 @@ jobs:
       run:
         working-directory: ./frontend
     steps:
-      - name: ⤵️ Check out code from GitHub
+      - name: Check out code from GitHub
         uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
 
-      - name: 🏗 Set up Node.js
+      - name: Set up Node.js
         uses: actions/setup-node@v7.2.0
         with:
           node-version-file: "frontend/.nvmrc"
 
       # Nothing to install: the script uses Node.js alone, and installs the
       # CodeMirror the frontend pins into a directory of its own.
-      - name: 🐤 Check what Spook leans on is still there
+      - name: Check what Spook leans on is still there
         run: npm run canary

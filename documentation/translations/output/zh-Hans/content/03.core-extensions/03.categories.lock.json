@@ -52,7 +52,7 @@
       "source": "ae40da1aba6fd7c8",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Create a category 👻": "Home Assistant Core Integration: 创建类别 👻",
+        "Home Assistant Core Integration: Create a category": "Home Assistant Core Integration: 创建类别",
         "Scope": "范围",
         "Automations": "自动化",
         "Helpers": "辅助元素",
@@ -99,7 +99,7 @@
       "source": "239ef7abd74a0437",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Update a category 👻": "Home Assistant Core Integration: 更新类别 👻",
+        "Home Assistant Core Integration: Update a category": "Home Assistant Core Integration: 更新类别",
         "Scope": "范围",
         "Category": "类别",
         "Name": "名称",
@@ -141,7 +141,7 @@
       "source": "917f63a01d78362e",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Delete a category 👻": "Home Assistant Core Integration: 删除类别 👻",
+        "Home Assistant Core Integration: Delete a category": "Home Assistant Core Integration: 删除类别",
         "Scope": "范围",
         "Category": "类别",
         "Save": "保存",
@@ -181,7 +181,7 @@
       "glossary": {
         "Scope": "范围",
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Add a category to an entity 👻": "Home Assistant Core Integration: 为实体添加类别 👻",
+        "Home Assistant Core Integration: Add a category to an entity": "Home Assistant Core Integration: 为实体添加类别",
         "Category": "类别",
         "Entity ID": "实体 ID",
         "Save": "保存",
@@ -226,7 +226,7 @@
       "source": "fe23ebb79e985109",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Remove a category from an entity 👻": "Home Assistant Core Integration: 从实体移除类别 👻",
+        "Home Assistant Core Integration: Remove a category from an entity": "Home Assistant Core Integration: 从实体移除类别",
         "Category": "类别",
         "Entity ID": "实体 ID",
         "Save": "保存",

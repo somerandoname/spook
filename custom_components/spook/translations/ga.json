@@ -579,10 +579,10 @@
     },
     "config": {
         "abort": {
-            "already_spooked": "Tá Spook ag tathaigh na háite seo cheana féin 👻\n\nIs leor taibhse amháin in aghaidh an tí. Gheobhaidh tú Spook faoi [Gléasanna & seirbhísí](/config/integrations/integration/spook).",
-            "enabled_existing": "Tá Spook ina dhúiseacht arís 👻\n\nTabhair nóiméad dó breathnú thart. Taispeántar aon rud a aimsíonn sé faoi [Deisiúcháin](/config/repairs).",
-            "enable_failed": "Ní dhúiseodh Spook 👻\n\nBain triail as é a chasadh air arís tú féin faoi [Gléasanna & seirbhísí](/config/integrations/integration/spook).",
-            "kept_sleeping": "Fanann Spook ina chodladh 👻\n\nAn mbraitheann tú uait é? Is féidir leat é a dhúiseacht am ar bith faoi [Gléasanna & seirbhísí](/config/integrations/integration/spook).",
+            "already_spooked": "Tá Spook ag tathaigh na háite seo cheana féin\n\nIs leor taibhse amháin in aghaidh an tí. Gheobhaidh tú Spook faoi [Gléasanna & seirbhísí](/config/integrations/integration/spook).",
+            "enabled_existing": "Tá Spook ina dhúiseacht arís\n\nTabhair nóiméad dó breathnú thart. Taispeántar aon rud a aimsíonn sé faoi [Deisiúcháin](/config/repairs).",
+            "enable_failed": "Ní dhúiseodh Spook\n\nBain triail as é a chasadh air arís tú féin faoi [Gléasanna & seirbhísí](/config/integrations/integration/spook).",
+            "kept_sleeping": "Fanann Spook ina chodladh\n\nAn mbraitheann tú uait é? Is féidir leat é a dhúiseacht am ar bith faoi [Gléasanna & seirbhísí](/config/integrations/integration/spook).",
             "not_needed": "Níl aon rud le socrú anseo a thuilleadh: tá rud éigin eile ag tabhairt aire don ghléas seo.",
             "handed_off": "Leanann socrú {name} ar aghaidh as seo.",
             "not_accepted": "Tá {name} suiteáilte, ach níor ghlac sé leis an ngléas seo: {reason}\n\nNí mholfaidh Spook arís é don ghléas seo go dtí go n-atosóidh Home Assistant.",
@@ -599,11 +599,11 @@
         },
         "step": {
             "user": {
-                "title": "Bú! Is mise Spook, do chara 👻",
+                "title": "Bú! Is mise Spook, do chara",
                 "description": "Téim trí do Home Assistant ag lorg taibhsí: rudaí a úsáideann d'uathoibrithe, do scripteanna agus do dheaiseanna fós, ach atá imithe. Agus fuílleach nár ghlan aon duine suas. An rud a aimsímse, gheobhaidh tusa é faoi Deisiúcháin.\n\nTugaim gníomhartha, truicearacha, coinníollacha agus cúntóirí breise liom freisin do d'uathoibrithe.\n\nRud amháin go hionraic: ní cuid de Home Assistant féin mé. Má bhíonn aon rud ag iompar go haisteach tar éis duit mé a ligean isteach, [inis dom]({issue_tracker_url}).\n\nAn snámhfaidh mé isteach?"
             },
             "already_configured": {
-                "title": "Tá Spook ina chodladh 👻",
+                "title": "Tá Spook ina chodladh",
                 "description": "Tá Spook socraithe cheana, ach mhúch duine éigin é. Dúisigh é?",
                 "menu_options": {
                     "enable_existing": "Dúisigh Spook",
@@ -636,7 +636,7 @@
             }
         },
         "create_entry": {
-            "welcome": "Táim istigh 👻\n\nTabhair cúpla nóiméad dom chun breathnú thart. Is dócha go n-aimseoidh mé cúpla rud. Bhí siad ann cheana. Níor bhris aon rud inniu. Gheobhaidh tú iad faoi [Deisiúcháin](/config/repairs).\n\nAr mhaith leat a fheiceáil conas atá ag éirí le do theach, le huimhir? [Oscail mo phainéal](/spook). Níos déanaí, gheobhaidh tú é mar **Spook** sa bharra taoibh. Nach bhfuil sé ann? Téigh go **Socruithe** > **Gléasanna & seirbhísí** > **Spook** agus roghnaigh **Socruithe Spook**.\n\nAn bhfuil tú nua ar m'aithne? Taispeánann [do chéad deich nóiméad]({documentation_url}/usage) an áit duit."
+            "welcome": "Táim istigh\n\nTabhair cúpla nóiméad dom chun breathnú thart. Is dócha go n-aimseoidh mé cúpla rud. Bhí siad ann cheana. Níor bhris aon rud inniu. Gheobhaidh tú iad faoi [Deisiúcháin](/config/repairs).\n\nAr mhaith leat a fheiceáil conas atá ag éirí le do theach, le huimhir? [Oscail mo phainéal](/spook). Níos déanaí, gheobhaidh tú é mar **Spook** sa bharra taoibh. Nach bhfuil sé ann? Téigh go **Socruithe** > **Gléasanna & seirbhísí** > **Spook** agus roghnaigh **Socruithe Spook**.\n\nAn bhfuil tú nua ar m'aithne? Taispeánann [do chéad deich nóiméad]({documentation_url}/usage) an áit duit."
         },
         "error": {
             "not_installed": "Níl {name} suiteáilte fós. Suiteáil sa Mhargadh é ar dtús, ansin roghnaigh Lean ar aghaidh."
@@ -1040,7 +1040,7 @@
             "message": "Tabhair íosmhéid, uasmhéid nó céim le hathrú."
         },
         "spooked": {
-            "message": "Spookáilte! 👻"
+            "message": "Spookáilte!"
         },
         "timer_not_editable": {
             "message": "Ní féidir an t-amaireadóir seo a chur in eagar: {entity_id}."
@@ -1805,42 +1805,42 @@
     "issues": {
         "alert_unknown_entity_references": {
             "title": "Tá {alert} ag faire ar aonán atá imithe",
-            "description": "Tá {alert} (`{entity_id}`) ag faire ar aonán nár aimsigh mé.\n\n{entities}\n\nFanann an foláireamh ciúin fiú nuair a bheifeá ag súil go spreagfadh sé.\n\nSa chuid `alert:` de do chumraíocht, dírigh an foláireamh ar an aonán ar mhaith leat go bhfairfeadh sé air.\n\nSpook 👻 Do chara."
+            "description": "Tá {alert} (`{entity_id}`) ag faire ar aonán nár aimsigh mé.\n\n{entities}\n\nFanann an foláireamh ciúin fiú nuair a bheifeá ag súil go spreagfadh sé.\n\nSa chuid `alert:` de do chumraíocht, dírigh an foláireamh ar an aonán ar mhaith leat go bhfairfeadh sé air.\n\nSpook Do chara."
         },
         "alert_unknown_notifiers": {
             "title": "Seolann {alert} fógraí trí ghníomhartha atá imithe",
-            "description": "Seolann {alert} (`{entity_id}`) fógraí trí ghníomhartha nár aimsigh mé.\n\n{notifiers}\n\nSpreagann an foláireamh fós, ach ní shroicheann na fógraí seo aon duine riamh.\n\nI liosta `notifiers:` an fholáirimh, roghnaigh na gníomhartha fógraí atá le teacht ina n-áit nó bain na seancheannanna amach.\n\nSpook 👻 Do chara."
+            "description": "Seolann {alert} (`{entity_id}`) fógraí trí ghníomhartha nár aimsigh mé.\n\n{notifiers}\n\nSpreagann an foláireamh fós, ach ní shroicheann na fógraí seo aon duine riamh.\n\nI liosta `notifiers:` an fholáirimh, roghnaigh na gníomhartha fógraí atá le teacht ina n-áit nó bain na seancheannanna amach.\n\nSpook Do chara."
         },
         "automation_unknown_area_references": {
-            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) limistéir nár aimsigh mé i do theach.\n\n{areas}\n\nNí insíonn na limistéir seo do chéim a thuilleadh cé na gléasanna atá le húsáid.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh na limistéir a bhí i gceist agat, nó bain na seancheannanna.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) limistéir nár aimsigh mé i do theach.\n\n{areas}\n\nNí insíonn na limistéir seo do chéim a thuilleadh cé na gléasanna atá le húsáid.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh na limistéir a bhí i gceist agat, nó bain na seancheannanna.\n\nSpook Do chara.",
             "title": "Úsáideann {automation} limistéir atá imithe"
         },
         "automation_unknown_condition_references": {
-            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) coinníollacha nár aimsigh mé.\n\n{conditions}\n\nNí féidir le Home Assistant an t-uathoibriú seo a lódáil fad is atá cineál coinníll ar iarraidh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh coinníoll eile, nó cuir ar ais an comhtháthú a sholáthair é.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) coinníollacha nár aimsigh mé.\n\n{conditions}\n\nNí féidir le Home Assistant an t-uathoibriú seo a lódáil fad is atá cineál coinníll ar iarraidh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh coinníoll eile, nó cuir ar ais an comhtháthú a sholáthair é.\n\nSpook Do chara.",
             "title": "Úsáideann {automation} coinníollacha nár aimsigh mé"
         },
         "automation_unknown_device_references": {
-            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) gléasanna nár aimsigh mé i do theach.\n\n{devices}\n\nNí féidir le céimeanna a úsáideann na gléasanna seo iad a shroicheadh a thuilleadh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh na gléasanna atá le teacht ina n-áit, nó bain na céimeanna nach mbaineann le hábhar a thuilleadh.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) gléasanna nár aimsigh mé i do theach.\n\n{devices}\n\nNí féidir le céimeanna a úsáideann na gléasanna seo iad a shroicheadh a thuilleadh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh na gléasanna atá le teacht ina n-áit, nó bain na céimeanna nach mbaineann le hábhar a thuilleadh.\n\nSpook Do chara.",
             "title": "Úsáideann {automation} gléasanna atá imithe"
         },
         "automation_unknown_entity_references": {
-            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) ainmneacha aonán fós nár aimsigh mé i do theach.\n\n{entities}\n\nNí féidir le céimeanna a úsáideann na hainmneacha seo a spriocanna a shroicheadh a thuilleadh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh an rud a tháinig ina n-áit, nó bain iad as na céimeanna a úsáideann iad.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) ainmneacha aonán fós nár aimsigh mé i do theach.\n\n{entities}\n\nNí féidir le céimeanna a úsáideann na hainmneacha seo a spriocanna a shroicheadh a thuilleadh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh an rud a tháinig ina n-áit, nó bain iad as na céimeanna a úsáideann iad.\n\nSpook Do chara.",
             "title": "Úsáideann {automation} rudaí atá imithe"
         },
         "automation_unknown_floor_references": {
-            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) urláir nár aimsigh mé i do theach.\n\n{floors}\n\nNí insíonn na hurláir seo do chéim a thuilleadh cé na gléasanna atá le húsáid.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh na hurláir a bhí i gceist agat, nó bain na seancheannanna.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) urláir nár aimsigh mé i do theach.\n\n{floors}\n\nNí insíonn na hurláir seo do chéim a thuilleadh cé na gléasanna atá le húsáid.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh na hurláir a bhí i gceist agat, nó bain na seancheannanna.\n\nSpook Do chara.",
             "title": "Úsáideann {automation} urláir atá imithe"
         },
         "automation_unknown_label_references": {
-            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) lipéid nár aimsigh mé i do theach.\n\n{labels}\n\nNí féidir le céimeanna a úsáideann na lipéid seo rudaí a aimsiú leis na lipéid sin a thuilleadh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh na lipéid a bhí i gceist agat, nó bain na seancheannanna.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) lipéid nár aimsigh mé i do theach.\n\n{labels}\n\nNí féidir le céimeanna a úsáideann na lipéid seo rudaí a aimsiú leis na lipéid sin a thuilleadh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh na lipéid a bhí i gceist agat, nó bain na seancheannanna.\n\nSpook Do chara.",
             "title": "Úsáideann {automation} lipéid atá imithe"
         },
         "automation_unknown_service_references": {
-            "description": "Glaonn [{automation}]({edit}) (`{entity_id}`) ar ghníomhartha nár aimsigh mé in Home Assistant.\n\n{services}\n\nNí féidir le céim a ghlaonn ar cheann de na gníomhartha seo é a rith.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh na gníomhartha atá le teacht ina n-áit, nó cuir ar ais an comhtháthú a sholáthair iad.\n\nSpook 👻 Do chara.",
+            "description": "Glaonn [{automation}]({edit}) (`{entity_id}`) ar ghníomhartha nár aimsigh mé in Home Assistant.\n\n{services}\n\nNí féidir le céim a ghlaonn ar cheann de na gníomhartha seo é a rith.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh na gníomhartha atá le teacht ina n-áit, nó cuir ar ais an comhtháthú a sholáthair iad.\n\nSpook Do chara.",
             "title": "Glaonn {automation} ar ghníomhartha atá imithe"
         },
         "automation_unknown_trigger_references": {
-            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) truicir nár aimsigh mé.\n\n{triggers}\n\nNí féidir le Home Assistant an t-uathoibriú seo a lódáil fad is atá cineál truicir ar iarraidh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh truicear eile, nó cuir ar ais an comhtháthú a sholáthair é.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) truicir nár aimsigh mé.\n\n{triggers}\n\nNí féidir le Home Assistant an t-uathoibriú seo a lódáil fad is atá cineál truicir ar iarraidh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh truicear eile, nó cuir ar ais an comhtháthú a sholáthair é.\n\nSpook Do chara.",
             "title": "Úsáideann {automation} truicir nár aimsigh mé"
         },
         "empty_areas": {
@@ -1849,7 +1849,7 @@
                 "step": {
                     "init": {
                         "title": "Limistéar folamh: {area}",
-                        "description": "Níl aon ghléasanna ná aonáin sa limistéar {area}, agus ní luann aon rud é.\n\nBain é, nó coinnigh é agus stopfaidh Spook ag tarraingt airde air.\n\nSpook 👻 Do chara.",
+                        "description": "Níl aon ghléasanna ná aonáin sa limistéar {area}, agus ní luann aon rud é.\n\nBain é, nó coinnigh é agus stopfaidh Spook ag tarraingt airde air.\n\nSpook Do chara.",
                         "menu_options": {
                             "remove": "Bain an limistéar folamh seo",
                             "ignore": "Coinnigh é, ná habair liom é arís",
@@ -1870,7 +1870,7 @@
                 "step": {
                     "init": {
                         "title": "Urlár folamh: {floor}",
-                        "description": "Níl aon limistéir ar an urlár {floor}, agus ní luann aon rud é.\n\nBain é, nó coinnigh é agus stopfaidh Spook ag tarraingt airde air.\n\nSpook 👻 Do chara.",
+                        "description": "Níl aon limistéir ar an urlár {floor}, agus ní luann aon rud é.\n\nBain é, nó coinnigh é agus stopfaidh Spook ag tarraingt airde air.\n\nSpook Do chara.",
                         "menu_options": {
                             "remove": "Bain an t-urlár folamh seo",
                             "ignore": "Coinnigh é, ná habair liom é arís",
@@ -1891,7 +1891,7 @@
                 "step": {
                     "init": {
                         "title": "Úsáideann do phainéal fuinnimh aonáin nár aimsigh mé",
-                        "description": "Úsáideann do phainéal fuinnimh aonáin nár aimsigh mé.\n\n{entities}\n\nNí fhaigheann an painéal aon léamha nua uathu. Má athainmníodh braiteoir, roghnaigh arís é sna [socruithe fuinnimh](/config/energy) chun a stair a choinneáil ar an bpainéal.\n\nIs féidir liom iontrálacha atá marcáilte mar scriosta a bhaint amach. Má bhaintear méadar, imíonn a fhoinse nó a ghléas den phainéal, a stair san áireamh. Má bhaintear praghas nó costas, ní ghlantar ach an socrú sin. Fanann na staitisticí sábháilte. Seiceáil na hiontrálacha eile tú féin, nó abair liom neamhaird a dhéanamh díobh.\n\nSpook 👻 Do chara.",
+                        "description": "Úsáideann do phainéal fuinnimh aonáin nár aimsigh mé.\n\n{entities}\n\nNí fhaigheann an painéal aon léamha nua uathu. Má athainmníodh braiteoir, roghnaigh arís é sna [socruithe fuinnimh](/config/energy) chun a stair a choinneáil ar an bpainéal.\n\nIs féidir liom iontrálacha atá marcáilte mar scriosta a bhaint amach. Má bhaintear méadar, imíonn a fhoinse nó a ghléas den phainéal, a stair san áireamh. Má bhaintear praghas nó costas, ní ghlantar ach an socrú sin. Fanann na staitisticí sábháilte. Seiceáil na hiontrálacha eile tú féin, nó abair liom neamhaird a dhéanamh díobh.\n\nSpook Do chara.",
                         "menu_options": {
                             "remove": "Bain na cinn scriosta as an gcumraíocht fuinnimh",
                             "manage": "Déanfaidh mé féin é",
@@ -1913,7 +1913,7 @@
                 "step": {
                     "init": {
                         "title": "Tá baill ar iarraidh ó {group}",
-                        "description": "Tá baill ag {group} (`{entity_id}`) nár aimsigh mé.\n\n{entities}\n\nNí féidir le baill atá ar iarraidh a staid a chur leis an ngrúpa.\n\nI gcás grúpa a rinneadh sa chomhéadan, is féidir liom a ID aonáin nua a chur in áit baill athainmnithe. Ní bhainim ball ach nuair a mharcáil Home Assistant mar scriosta é. D'fhéadfadh sé nach bhfuil aon cheann eile ann go fóill, cosúil le haonán de chuid comhtháthaithe atá fós ag tosú, mar sin seiceáil iad sin tú féin. Nó abair liom neamhaird a dhéanamh díobh.\n\nSpook 👻 Do chara.",
+                        "description": "Tá baill ag {group} (`{entity_id}`) nár aimsigh mé.\n\n{entities}\n\nNí féidir le baill atá ar iarraidh a staid a chur leis an ngrúpa.\n\nI gcás grúpa a rinneadh sa chomhéadan, is féidir liom a ID aonáin nua a chur in áit baill athainmnithe. Ní bhainim ball ach nuair a mharcáil Home Assistant mar scriosta é. D'fhéadfadh sé nach bhfuil aon cheann eile ann go fóill, cosúil le haonán de chuid comhtháthaithe atá fós ag tosú, mar sin seiceáil iad sin tú féin. Nó abair liom neamhaird a dhéanamh díobh.\n\nSpook Do chara.",
                         "menu_options": {
                             "remove": "Bain na baill scriosta",
                             "manage": "Réiteoidh mé féin é",
@@ -1932,19 +1932,19 @@
             }
         },
         "homekit_unknown_entity_references": {
-            "description": "Úsáideann {bridge} scagaire le hainmneacha aonán nár aimsigh mé.\n\n{entities}\n\nImíonn aonán atá san áireamh faoina sheanainm ón aip Home. Is féidir le ceann atá i bhfolach faoina sheanainm nochtadh arís. Maidir le braiteoir atá nasctha le gabhálas, cosúil lena cheallra nó a chloigín dorais, tugann sé an chuid sin den ghabhálas leis nuair a imíonn sé.\n\nOscail [HomeKit Bridge](/config/integrations/integration/homekit), roghnaigh **Cumraigh** ar an droichead seo agus roghnaigh na haonáin arís. Nascann HomeKit braiteoirí le gabhálas uaidh féin, agus ní thaispeánann **Cumraigh** na naisc sin: tabhair a shean-ID aonáin ar ais don bhraiteoir, nó bain an droichead seo agus cuir leis arís é.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann {bridge} scagaire le hainmneacha aonán nár aimsigh mé.\n\n{entities}\n\nImíonn aonán atá san áireamh faoina sheanainm ón aip Home. Is féidir le ceann atá i bhfolach faoina sheanainm nochtadh arís. Maidir le braiteoir atá nasctha le gabhálas, cosúil lena cheallra nó a chloigín dorais, tugann sé an chuid sin den ghabhálas leis nuair a imíonn sé.\n\nOscail [HomeKit Bridge](/config/integrations/integration/homekit), roghnaigh **Cumraigh** ar an droichead seo agus roghnaigh na haonáin arís. Nascann HomeKit braiteoirí le gabhálas uaidh féin, agus ní thaispeánann **Cumraigh** na naisc sin: tabhair a shean-ID aonáin ar ais don bhraiteoir, nó bain an droichead seo agus cuir leis arís é.\n\nSpook Do chara.",
             "title": "Ainmníonn {bridge} aonáin atá imithe"
         },
         "homekit_unknown_entity_references_yaml": {
-            "description": "Úsáideann {bridge} scagaire le hainmneacha aonán nár aimsigh mé.\n\n{entities}\n\nImíonn aonán atá san áireamh faoina sheanainm ón aip Home. Is féidir le ceann atá i bhfolach faoina sheanainm nochtadh arís. Maidir le braiteoir atá nasctha le gabhálas, cosúil lena cheallra nó a chloigín dorais, tugann sé an chuid sin den ghabhálas leis nuair a imíonn sé.\n\nCuir `filter` an droichid seo in eagar faoi `homekit:` i do chumraíocht YAML. Cuir cinn eile in áit na seanainmneacha nó bain amach iad. Tá braiteoir nasctha in `entity_config` an ghabhálais a bhfuil sé nasctha leis.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann {bridge} scagaire le hainmneacha aonán nár aimsigh mé.\n\n{entities}\n\nImíonn aonán atá san áireamh faoina sheanainm ón aip Home. Is féidir le ceann atá i bhfolach faoina sheanainm nochtadh arís. Maidir le braiteoir atá nasctha le gabhálas, cosúil lena cheallra nó a chloigín dorais, tugann sé an chuid sin den ghabhálas leis nuair a imíonn sé.\n\nCuir `filter` an droichid seo in eagar faoi `homekit:` i do chumraíocht YAML. Cuir cinn eile in áit na seanainmneacha nó bain amach iad. Tá braiteoir nasctha in `entity_config` an ghabhálais a bhfuil sé nasctha leis.\n\nSpook Do chara.",
             "title": "Ainmníonn {bridge} aonáin atá imithe"
         },
         "lovelace_missing_resources": {
-            "description": "Díríonn na hacmhainní deais seo ar chomhaid nár aimsigh mé.\n\n{resources}\n\nNí lódálann cárta a dteastaíonn ceann acu uaidh. De ghnáth baineadh an cárta saincheaptha, agus fágadh a acmhainn ina dhiaidh.\n\nOscail an [leathanach Acmhainní](/config/lovelace/resources) agus ceartaigh nó bain na hacmhainní seo. Tá sé taobh thiar de na trí phonc, ag an mbarr ar dheis, ar an leathanach Deaiseanna.\n\nSpook 👻 Do chara.",
+            "description": "Díríonn na hacmhainní deais seo ar chomhaid nár aimsigh mé.\n\n{resources}\n\nNí lódálann cárta a dteastaíonn ceann acu uaidh. De ghnáth baineadh an cárta saincheaptha, agus fágadh a acmhainn ina dhiaidh.\n\nOscail an [leathanach Acmhainní](/config/lovelace/resources) agus ceartaigh nó bain na hacmhainní seo. Tá sé taobh thiar de na trí phonc, ag an mbarr ar dheis, ar an leathanach Deaiseanna.\n\nSpook Do chara.",
             "title": "Díríonn acmhainní deais ar chomhaid atá imithe"
         },
         "lovelace_missing_resources_yaml": {
-            "description": "Díríonn na hacmhainní deais seo ar chomhaid nár aimsigh mé.\n\n{resources}\n\nNí lódálann cárta a dteastaíonn ceann acu uaidh. De ghnáth baineadh an cárta saincheaptha, agus fágadh a acmhainn ina dhiaidh.\n\nTá na hacmhainní seo i do chumraíocht YAML. Sa chuid `resources:` de do chumraíocht deais, ceartaigh nó bain iad.\n\nSpook 👻 Do chara.",
+            "description": "Díríonn na hacmhainní deais seo ar chomhaid nár aimsigh mé.\n\n{resources}\n\nNí lódálann cárta a dteastaíonn ceann acu uaidh. De ghnáth baineadh an cárta saincheaptha, agus fágadh a acmhainn ina dhiaidh.\n\nTá na hacmhainní seo i do chumraíocht YAML. Sa chuid `resources:` de do chumraíocht deais, ceartaigh nó bain iad.\n\nSpook Do chara.",
             "title": "Díríonn acmhainní deais ar chomhaid atá imithe"
         },
         "lovelace_duplicate_resources": {
@@ -1953,7 +1953,7 @@
                 "step": {
                     "init": {
                         "title": "Tá {resource} ina acmhainn deais níos mó ná uair amháin",
-                        "description": "Tá an acmhainn deais seo liostaithe níos mó ná uair amháin. Líon uaireanta liostaithe: {count}\n\n{resources}\n\nLódálann an brabhsálaí gach cóip. Cláraíonn an cárta é féin ar an gcéad cheann, agus teipeann ar an gcéad cheann eile, rud a bhreathnaíonn cosúil le cárta briste. De ghnáth cuireadh acmhainn do leagan nua leis in aice leis an seancheann.\n\nIs féidir liom na cóipeanna breise a ghlanadh agus an ceann is déanaí a cuireadh leis a choinneáil.\n\nSpook 👻 Do chara.",
+                        "description": "Tá an acmhainn deais seo liostaithe níos mó ná uair amháin. Líon uaireanta liostaithe: {count}\n\n{resources}\n\nLódálann an brabhsálaí gach cóip. Cláraíonn an cárta é féin ar an gcéad cheann, agus teipeann ar an gcéad cheann eile, rud a bhreathnaíonn cosúil le cárta briste. De ghnáth cuireadh acmhainn do leagan nua leis in aice leis an seancheann.\n\nIs féidir liom na cóipeanna breise a ghlanadh agus an ceann is déanaí a cuireadh leis a choinneáil.\n\nSpook Do chara.",
                         "menu_options": {
                             "remove": "Glan na cóipeanna breise, coinnigh an ceann is déanaí",
                             "ignore": "Fág iad, ná habair liom é arís",
@@ -1969,15 +1969,15 @@
             }
         },
         "lovelace_unknown_area_references": {
-            "description": "Úsáideann {dashboard} limistéir nár aimsigh mé i do theach.\n\n{areas}\n\nNí féidir le cártaí a úsáideann na limistéir seo na gléasanna iontu a aimsiú.\n\n[Cuir an deais in eagar]({edit}) agus roghnaigh na limistéir a bhí i gceist agat, nó bain na seancheannanna.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann {dashboard} limistéir nár aimsigh mé i do theach.\n\n{areas}\n\nNí féidir le cártaí a úsáideann na limistéir seo na gléasanna iontu a aimsiú.\n\n[Cuir an deais in eagar]({edit}) agus roghnaigh na limistéir a bhí i gceist agat, nó bain na seancheannanna.\n\nSpook Do chara.",
             "title": "Úsáideann {dashboard} limistéir atá imithe"
         },
         "lovelace_unknown_entity_references": {
-            "description": "Úsáideann [{dashboard}]({edit}) ainmneacha aonán fós nár aimsigh mé i do theach.\n\n{entities}\n\nNí féidir le cártaí luach reatha a thaispeáint ná aon rud a rialú leis na hainmneacha seo.\n\n[Cuir an deais in eagar]({edit}) agus roghnaigh na haonáin reatha, nó bain na seancheannanna as na cártaí a úsáideann iad.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{dashboard}]({edit}) ainmneacha aonán fós nár aimsigh mé i do theach.\n\n{entities}\n\nNí féidir le cártaí luach reatha a thaispeáint ná aon rud a rialú leis na hainmneacha seo.\n\n[Cuir an deais in eagar]({edit}) agus roghnaigh na haonáin reatha, nó bain na seancheannanna as na cártaí a úsáideann iad.\n\nSpook Do chara.",
             "title": "Úsáideann {dashboard} rudaí atá imithe"
         },
         "lovelace_unknown_service_references": {
-            "description": "Glaonn [{dashboard}]({edit}) ar ghníomhartha nár aimsigh mé in Home Assistant.\n\n{services}\n\nNí dhéanann cnaipe a ghlaonn ar cheann de na gníomhartha seo aon rud nuair a roghnaíonn tú é.\n\n[Cuir an deais in eagar]({edit}) agus roghnaigh na gníomhartha atá le teacht ina n-áit, nó cuir ar ais an comhtháthú a sholáthair iad.\n\nSpook 👻 Do chara.",
+            "description": "Glaonn [{dashboard}]({edit}) ar ghníomhartha nár aimsigh mé in Home Assistant.\n\n{services}\n\nNí dhéanann cnaipe a ghlaonn ar cheann de na gníomhartha seo aon rud nuair a roghnaíonn tú é.\n\n[Cuir an deais in eagar]({edit}) agus roghnaigh na gníomhartha atá le teacht ina n-áit, nó cuir ar ais an comhtháthú a sholáthair iad.\n\nSpook Do chara.",
             "title": "Glaonn {dashboard} ar ghníomhartha atá imithe"
         },
         "min_max_unknown_sources": {
@@ -1986,7 +1986,7 @@
                 "step": {
                     "init": {
                         "title": "Úsáideann {helper} braiteoirí nár aimsigh mé",
-                        "description": "Cuireann {helper} (`{entity_id}`) léamha le chéile ó bhraiteoirí nár aimsigh mé.\n\n{sources}\n\nNí chuireann na braiteoirí seo aon léamha leis an toradh.\n\nRoghnaigh braiteoirí eile ina n-áit i socruithe an chúntóra, lig domsa na cinn atá marcáilte mar scriosta a bhaint, nó abair liom neamhaird a dhéanamh díobh.\n\nSpook 👻 Do chara.",
+                        "description": "Cuireann {helper} (`{entity_id}`) léamha le chéile ó bhraiteoirí nár aimsigh mé.\n\n{sources}\n\nNí chuireann na braiteoirí seo aon léamha leis an toradh.\n\nRoghnaigh braiteoirí eile ina n-áit i socruithe an chúntóra, lig domsa na cinn atá marcáilte mar scriosta a bhaint, nó abair liom neamhaird a dhéanamh díobh.\n\nSpook Do chara.",
                         "menu_options": {
                             "remove": "Bain na baill scriosta",
                             "manage": "Réiteoidh mé féin é",
@@ -2003,7 +2003,7 @@
             }
         },
         "notify_unknown_group_members": {
-            "description": "Seolann an grúpa fógraí `{group}` teachtaireachtaí trí ghníomhartha nár aimsigh mé.\n\n{members}\n\nFaigheann baill eile a gcuid fógraí fós. Ní fhaigheann na faighteoirí seo aon rud.\n\nI liosta `services:` an ghrúpa, úsáid na gníomhartha fógraí reatha nó bain na seancheannanna amach.\n\nSpook 👻 Do chara.",
+            "description": "Seolann an grúpa fógraí `{group}` teachtaireachtaí trí ghníomhartha nár aimsigh mé.\n\n{members}\n\nFaigheann baill eile a gcuid fógraí fós. Ní fhaigheann na faighteoirí seo aon rud.\n\nI liosta `services:` an ghrúpa, úsáid na gníomhartha fógraí reatha nó bain na seancheannanna amach.\n\nSpook Do chara.",
             "title": "Seolann {group} fógraí trí ghníomhartha atá imithe"
         },
         "orphaned_statistics": {
@@ -2012,7 +2012,7 @@
                 "step": {
                     "init": {
                         "title": "Staitisticí fadtéarmacha gan aonán",
-                        "description": "Coinníonn Home Assistant staitisticí fadtéarmacha dóibh seo, agus níl aon aonán ag dul leo a thuilleadh.\n\n{statistics}\n\nDe ghnáth baineadh braiteoir agus d'fhan a stair. Tógann siad spás i do bhunachar sonraí, agus taispeántar mar roghanna iad i ngraif agus sa phainéal fuinnimh.\n\nIs féidir liom iad a ghlanadh. Caitheann sé sin an stair amach go deo, mar sin féachaim arís ar dtús, agus fágaim aon rud a tháinig ar ais idir an dá linn ina aonar.\n\nSpook 👻 Do chara.",
+                        "description": "Coinníonn Home Assistant staitisticí fadtéarmacha dóibh seo, agus níl aon aonán ag dul leo a thuilleadh.\n\n{statistics}\n\nDe ghnáth baineadh braiteoir agus d'fhan a stair. Tógann siad spás i do bhunachar sonraí, agus taispeántar mar roghanna iad i ngraif agus sa phainéal fuinnimh.\n\nIs féidir liom iad a ghlanadh. Caitheann sé sin an stair amach go deo, mar sin féachaim arís ar dtús, agus fágaim aon rud a tháinig ar ais idir an dá linn ina aonar.\n\nSpook Do chara.",
                         "menu_options": {
                             "remove": "Glan na staitisticí seo",
                             "manage": "Déanfaidh mé féin é",
@@ -2035,7 +2035,7 @@
                 "step": {
                     "init": {
                         "title": "Úsáideann {person} rianaitheoirí nár aimsigh mé",
-                        "description": "Úsáideann {person} rianaitheoirí gléis nár aimsigh mé.\n\n{device_trackers}\n\nNí féidir leis na rianaitheoirí seo suíomh an duine seo a nuashonrú.\n\nNuashonraigh na rianaitheoirí tú féin, lig domsa na cinn atá marcáilte mar scriosta a bhaint, nó abair liom neamhaird a dhéanamh díobh.\n\nSpook 👻 Do chara.",
+                        "description": "Úsáideann {person} rianaitheoirí gléis nár aimsigh mé.\n\n{device_trackers}\n\nNí féidir leis na rianaitheoirí seo suíomh an duine seo a nuashonrú.\n\nNuashonraigh na rianaitheoirí tú féin, lig domsa na cinn atá marcáilte mar scriosta a bhaint, nó abair liom neamhaird a dhéanamh díobh.\n\nSpook Do chara.",
                         "menu_options": {
                             "remove": "Bain na rianaitheoirí gléis scriosta",
                             "ignore": "Coinnigh iad, ná habair liom é arís",
@@ -2052,68 +2052,68 @@
             }
         },
         "proximity_unknown_ignored_zones": {
-            "description": "Tá {name} socraithe chun zóin nár aimsigh mé a scipeáil.\n\n{zones}\n\nNíl aon éifeacht ag na hainmneacha seo. Má athainmníodh zón, ní scipeáiltear na daoine atá ann a thuilleadh.\n\nCuir na socruithe gaireachta in eagar agus roghnaigh na zóin ar mhaith leat a scipeáil, nó bain na seanainmneacha amach.\n\nSpook 👻 Do chara.",
+            "description": "Tá {name} socraithe chun zóin nár aimsigh mé a scipeáil.\n\n{zones}\n\nNíl aon éifeacht ag na hainmneacha seo. Má athainmníodh zón, ní scipeáiltear na daoine atá ann a thuilleadh.\n\nCuir na socruithe gaireachta in eagar agus roghnaigh na zóin ar mhaith leat a scipeáil, nó bain na seanainmneacha amach.\n\nSpook Do chara.",
             "title": "Scipeálann {name} zóin atá imithe"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "Rianaíonn {name} daoine nó rianaitheoirí gléis nár aimsigh mé.\n\n{entities}\n\nNí féidir le Gaireacht faid a nuashonrú dóibh.\n\nCuir na socruithe gaireachta in eagar agus roghnaigh na daoine nó na rianaitheoirí reatha, nó bain na seancheannanna amach.\n\nSpook 👻 Do chara.",
+            "description": "Rianaíonn {name} daoine nó rianaitheoirí gléis nár aimsigh mé.\n\n{entities}\n\nNí féidir le Gaireacht faid a nuashonrú dóibh.\n\nCuir na socruithe gaireachta in eagar agus roghnaigh na daoine nó na rianaitheoirí reatha, nó bain na seancheannanna amach.\n\nSpook Do chara.",
             "title": "Rianaíonn {name} daoine nó gléasanna atá imithe"
         },
         "proximity_unknown_zone": {
-            "description": "Tomhaiseann {name} an fad go dtí zón nár aimsigh mé, `{zone}`.\n\nGan an zón sin, ní féidir le Gaireacht a rá cé chomh fada ar shiúl is atá aon duine.\n\nSocraítear an zón go buan nuair a shocraíonn tú Gaireacht. Bain an socrú Gaireachta seo agus, má theastaíonn sé uait fós, socraigh arís é leis an zón reatha.\n\nSpook 👻 Do chara.",
+            "description": "Tomhaiseann {name} an fad go dtí zón nár aimsigh mé, `{zone}`.\n\nGan an zón sin, ní féidir le Gaireacht a rá cé chomh fada ar shiúl is atá aon duine.\n\nSocraítear an zón go buan nuair a shocraíonn tú Gaireacht. Bain an socrú Gaireachta seo agus, má theastaíonn sé uait fós, socraigh arís é leis an zón reatha.\n\nSpook Do chara.",
             "title": "Tá {zone} imithe"
         },
         "scene_unknown_entity_references": {
-            "description": "Úsáideann [{scene}]({edit}) ainmneacha aonán fós nár aimsigh mé i do theach.\n\n{entities}\n\nNí féidir na haonáin seo a athrú tríd an radharc a ghníomhachtú.\n\n[Cuir an radharc in eagar]({edit}) agus roghnaigh na haonáin a tháinig ina n-áit, nó bain amach as an radharc iad.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{scene}]({edit}) ainmneacha aonán fós nár aimsigh mé i do theach.\n\n{entities}\n\nNí féidir na haonáin seo a athrú tríd an radharc a ghníomhachtú.\n\n[Cuir an radharc in eagar]({edit}) agus roghnaigh na haonáin a tháinig ina n-áit, nó bain amach as an radharc iad.\n\nSpook Do chara.",
             "title": "Úsáideann {scene} rudaí atá imithe"
         },
         "script_unknown_area_references": {
-            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) limistéir nár aimsigh mé i do theach.\n\n{areas}\n\nNí insíonn na limistéir seo do chéim a thuilleadh cé na gléasanna atá le húsáid.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh na limistéir a bhí i gceist agat, nó bain na seancheannanna.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) limistéir nár aimsigh mé i do theach.\n\n{areas}\n\nNí insíonn na limistéir seo do chéim a thuilleadh cé na gléasanna atá le húsáid.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh na limistéir a bhí i gceist agat, nó bain na seancheannanna.\n\nSpook Do chara.",
             "title": "Úsáideann {script} limistéir atá imithe"
         },
         "script_unknown_condition_references": {
-            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) coinníollacha nár aimsigh mé.\n\n{conditions}\n\nNí féidir le Home Assistant an script seo a lódáil fad is atá cineál coinníll ar iarraidh.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh coinníoll eile, nó cuir ar ais an comhtháthú a sholáthair é.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) coinníollacha nár aimsigh mé.\n\n{conditions}\n\nNí féidir le Home Assistant an script seo a lódáil fad is atá cineál coinníll ar iarraidh.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh coinníoll eile, nó cuir ar ais an comhtháthú a sholáthair é.\n\nSpook Do chara.",
             "title": "Úsáideann {script} coinníollacha nár aimsigh mé"
         },
         "script_unknown_device_references": {
-            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) gléasanna nár aimsigh mé i do theach.\n\n{devices}\n\nNí féidir le céimeanna a úsáideann na gléasanna seo iad a shroicheadh a thuilleadh.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh na gléasanna atá le teacht ina n-áit, nó bain na céimeanna nach mbaineann le hábhar a thuilleadh.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) gléasanna nár aimsigh mé i do theach.\n\n{devices}\n\nNí féidir le céimeanna a úsáideann na gléasanna seo iad a shroicheadh a thuilleadh.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh na gléasanna atá le teacht ina n-áit, nó bain na céimeanna nach mbaineann le hábhar a thuilleadh.\n\nSpook Do chara.",
             "title": "Úsáideann {script} gléasanna atá imithe"
         },
         "script_unknown_entity_references": {
-            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) ainmneacha aonán fós nár aimsigh mé i do theach.\n\n{entities}\n\nNí féidir le céimeanna a úsáideann na hainmneacha seo a spriocanna a shroicheadh a thuilleadh.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh an rud a tháinig ina n-áit, nó bain iad as na céimeanna a úsáideann iad.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) ainmneacha aonán fós nár aimsigh mé i do theach.\n\n{entities}\n\nNí féidir le céimeanna a úsáideann na hainmneacha seo a spriocanna a shroicheadh a thuilleadh.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh an rud a tháinig ina n-áit, nó bain iad as na céimeanna a úsáideann iad.\n\nSpook Do chara.",
             "title": "Úsáideann {script} rudaí atá imithe"
         },
         "script_unknown_floor_references": {
-            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) urláir nár aimsigh mé i do theach.\n\n{floors}\n\nNí insíonn na hurláir seo do chéim a thuilleadh cé na gléasanna atá le húsáid.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh na hurláir a bhí i gceist agat, nó bain na seancheannanna.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) urláir nár aimsigh mé i do theach.\n\n{floors}\n\nNí insíonn na hurláir seo do chéim a thuilleadh cé na gléasanna atá le húsáid.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh na hurláir a bhí i gceist agat, nó bain na seancheannanna.\n\nSpook Do chara.",
             "title": "Úsáideann {script} urláir atá imithe"
         },
         "script_unknown_label_references": {
-            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) lipéid nár aimsigh mé i do theach.\n\n{labels}\n\nNí féidir le céimeanna a úsáideann na lipéid seo rudaí a aimsiú leis na lipéid sin a thuilleadh.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh na lipéid a bhí i gceist agat, nó bain na seancheannanna.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) lipéid nár aimsigh mé i do theach.\n\n{labels}\n\nNí féidir le céimeanna a úsáideann na lipéid seo rudaí a aimsiú leis na lipéid sin a thuilleadh.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh na lipéid a bhí i gceist agat, nó bain na seancheannanna.\n\nSpook Do chara.",
             "title": "Úsáideann {script} lipéid atá imithe"
         },
         "script_unknown_service_references": {
-            "description": "Glaonn [{script}]({edit}) (`{entity_id}`) ar ghníomhartha nár aimsigh mé in Home Assistant.\n\n{services}\n\nNí féidir le céim a ghlaonn ar cheann de na gníomhartha seo é a rith.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh na gníomhartha atá le teacht ina n-áit, nó cuir ar ais an comhtháthú a sholáthair iad.\n\nSpook 👻 Do chara.",
+            "description": "Glaonn [{script}]({edit}) (`{entity_id}`) ar ghníomhartha nár aimsigh mé in Home Assistant.\n\n{services}\n\nNí féidir le céim a ghlaonn ar cheann de na gníomhartha seo é a rith.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh na gníomhartha atá le teacht ina n-áit, nó cuir ar ais an comhtháthú a sholáthair iad.\n\nSpook Do chara.",
             "title": "Glaonn {script} ar ghníomhartha atá imithe"
         },
         "script_unknown_trigger_references": {
-            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) truicir nár aimsigh mé.\n\n{triggers}\n\nNí féidir le Home Assistant an script seo a lódáil fad is atá cineál truicir ar iarraidh.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh truicear eile, nó cuir ar ais an comhtháthú a sholáthair é.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) truicir nár aimsigh mé.\n\n{triggers}\n\nNí féidir le Home Assistant an script seo a lódáil fad is atá cineál truicir ar iarraidh.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh truicear eile, nó cuir ar ais an comhtháthú a sholáthair é.\n\nSpook Do chara.",
             "title": "Úsáideann {script} truicir nár aimsigh mé"
         },
         "template_unknown_entity_references": {
-            "description": "Úsáideann [{helper}]({edit}) (`{entity_id}`) ainmneacha aonán fós nár aimsigh mé i do theach.\n\n{entities}\n\nNí féidir leis an teimpléad luach reatha a léamh ó na haonáin seo.\n\nCuir an cúntóir teimpléid in eagar agus úsáid na ID aonáin reatha, nó bain na seancheannanna.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{helper}]({edit}) (`{entity_id}`) ainmneacha aonán fós nár aimsigh mé i do theach.\n\n{entities}\n\nNí féidir leis an teimpléad luach reatha a léamh ó na haonáin seo.\n\nCuir an cúntóir teimpléid in eagar agus úsáid na ID aonáin reatha, nó bain na seancheannanna.\n\nSpook Do chara.",
             "title": "Úsáideann {helper} rudaí atá imithe"
         },
         "template_unknown_service_references": {
-            "description": "Glaonn [{helper}]({edit}) (`{entity_id}`) ar ghníomhartha nár aimsigh mé in Home Assistant.\n\n{services}\n\nNí féidir leis an teimpléad na gníomhartha seo a rith.\n\nCuir an cúntóir teimpléid in eagar agus roghnaigh gníomhartha eile ina n-áit, nó cuir ar ais an comhtháthú a sholáthair iad.\n\nSpook 👻 Do chara.",
+            "description": "Glaonn [{helper}]({edit}) (`{entity_id}`) ar ghníomhartha nár aimsigh mé in Home Assistant.\n\n{services}\n\nNí féidir leis an teimpléad na gníomhartha seo a rith.\n\nCuir an cúntóir teimpléid in eagar agus roghnaigh gníomhartha eile ina n-áit, nó cuir ar ais an comhtháthú a sholáthair iad.\n\nSpook Do chara.",
             "title": "Glaonn {helper} ar ghníomhartha atá imithe"
         },
         "unknown_customized_entities": {
-            "description": "Ainmníonn do shocruithe `customize:` aonáin nach bhfuair mé.\n\n{entities}\n\nNí bhaineann na hainmneacha, na deilbhíní ná na socruithe eile a roghnaigh tú anseo le haon rud a thuilleadh.\n\nCuir `customize:` in eagar i do chumraíocht. Bog na socruithe go dtí na ID aonáin reatha nó bain na hiontrálacha nach bhfuil uait a thuilleadh.\n\nSpook 👻 Do chara.",
+            "description": "Ainmníonn do shocruithe `customize:` aonáin nach bhfuair mé.\n\n{entities}\n\nNí bhaineann na hainmneacha, na deilbhíní ná na socruithe eile a roghnaigh tú anseo le haon rud a thuilleadh.\n\nCuir `customize:` in eagar i do chumraíocht. Bog na socruithe go dtí na ID aonáin reatha nó bain na hiontrálacha nach bhfuil uait a thuilleadh.\n\nSpook Do chara.",
             "title": "Ainmníonn do shaincheapacháin aonáin atá imithe"
         },
         "unknown_engines": {
             "title": "Úsáideann {pipeline} innill ghutha atá imithe",
-            "description": "Braitheann {pipeline} ar innill ghutha nach bhfuair mé.\n\n{engines}\n\nStopann iarratas gutha nuair a shroicheann sé céim a bhfuil ceann de na hinnill seo ag teastáil uaithi.\n\nOscail an cúntóir seo faoi [Cúntóirí gutha](/config/voice-assistants/assistants) agus roghnaigh ceann eile in áit gach innill atá ar iarraidh.\n\nSpook 👻 Do chara."
+            "description": "Braitheann {pipeline} ar innill ghutha nach bhfuair mé.\n\n{engines}\n\nStopann iarratas gutha nuair a shroicheann sé céim a bhfuil ceann de na hinnill seo ag teastáil uaithi.\n\nOscail an cúntóir seo faoi [Cúntóirí gutha](/config/voice-assistants/assistants) agus roghnaigh ceann eile in áit gach innill atá ar iarraidh.\n\nSpook Do chara."
         },
         "unknown_helper_source_references": {
             "title": "Úsáideann {helper} foinsí nach bhfuair mé",
@@ -2121,7 +2121,7 @@
                 "step": {
                     "init": {
                         "title": "Úsáideann {helper} foinsí nach bhfuair mé",
-                        "description": "Úsáideann {helper} (`{domain}`, `{entity_id}`) foinsí nach bhfuair mé.\n\n{sources}\n\nNí féidir leis an gcúntóir nuashonruithe a fháil ó na foinsí seo. {usage}\n\nSeiceáil socruithe na bhfoinsí tú féin, nó abair liom an cúntóir seo a scipeáil. Má tá gach foinse atá ar iarraidh marcáilte mar scriosta, is féidir liom an cúntóir iomlán a bhaint.\n\nSpook 👻 Do chara.",
+                        "description": "Úsáideann {helper} (`{domain}`, `{entity_id}`) foinsí nach bhfuair mé.\n\n{sources}\n\nNí féidir leis an gcúntóir nuashonruithe a fháil ó na foinsí seo. {usage}\n\nSeiceáil socruithe na bhfoinsí tú féin, nó abair liom an cúntóir seo a scipeáil. Má tá gach foinse atá ar iarraidh marcáilte mar scriosta, is féidir liom an cúntóir iomlán a bhaint.\n\nSpook Do chara.",
                         "menu_options": {
                             "remove": "Bain an cúntóir seo",
                             "manage": "Réiteoidh mé féin é",
@@ -2142,7 +2142,7 @@
                 "step": {
                     "init": {
                         "title": "Gormchló gan úsáid: {blueprint}",
-                        "description": "Níl an gormchló {blueprint} in úsáid ag aon {domain}.\n\nBain é, nó coinnigh é agus stopfaidh Spook ag tarraingt airde air.\n\nSpook 👻 Do chara.",
+                        "description": "Níl an gormchló {blueprint} in úsáid ag aon {domain}.\n\nBain é, nó coinnigh é agus stopfaidh Spook ag tarraingt airde air.\n\nSpook Do chara.",
                         "menu_options": {
                             "remove": "Bain an gormchló seo nach bhfuil in úsáid",
                             "ignore": "Coinnigh é, ná habair liom é arís",
@@ -2162,7 +2162,7 @@
                 "step": {
                     "init": {
                         "title": "Lipéad gan úsáid: {label}",
-                        "description": "Níl an lipéad {label} curtha ar aon aonán, gléas ná limistéar, agus ní luann aon rud é.\n\nBain é, nó coinnigh é agus stopfaidh Spook ag tarraingt airde air.\n\nSpook 👻 Do chara.",
+                        "description": "Níl an lipéad {label} curtha ar aon aonán, gléas ná limistéar, agus ní luann aon rud é.\n\nBain é, nó coinnigh é agus stopfaidh Spook ag tarraingt airde air.\n\nSpook Do chara.",
                         "menu_options": {
                             "remove": "Bain an lipéad seo nach bhfuil in úsáid",
                             "ignore": "Coinnigh é, ná habair liom é arís",
@@ -2194,7 +2194,7 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Atosú ag teastáil",
-                        "description": "Ionas gur féidir le Spook 👻 an socrú a chríochnú, ní mór Home Assistant a atosú.\n\nRoghnaigh cuir isteach chun Home Assistant a atosú anois.\n\nSpook 👻 Do chara."
+                        "description": "Ionas gur féidir le Spook an socrú a chríochnú, ní mór Home Assistant a atosú.\n\nRoghnaigh cuir isteach chun Home Assistant a atosú anois.\n\nSpook Do chara."
                     }
                 }
             }
@@ -2205,7 +2205,7 @@
                 "step": {
                     "init": {
                         "title": "Tá braiteoir teochta ar iarraidh ó {area}",
-                        "description": "Úsáideann {area} braiteoir teochta nach bhfuair mé.\n\n{entities}\n\nNí féidir le Assist ná le cártaí limistéir léamh teochta a fháil uaidh.\n\nRoghnaigh braiteoir eile ina áit i socruithe an limistéir, nó abair liom é seo a scipeáil. Is féidir liom socrú a ghlanadh má tá a bhraiteoir marcáilte mar scriosta.\n\nSpook 👻 Do chara.",
+                        "description": "Úsáideann {area} braiteoir teochta nach bhfuair mé.\n\n{entities}\n\nNí féidir le Assist ná le cártaí limistéir léamh teochta a fháil uaidh.\n\nRoghnaigh braiteoir eile ina áit i socruithe an limistéir, nó abair liom é seo a scipeáil. Is féidir liom socrú a ghlanadh má tá a bhraiteoir marcáilte mar scriosta.\n\nSpook Do chara.",
                         "menu_options": {
                             "remove": "Glan an socrú",
                             "manage": "Réiteoidh mé féin é",
@@ -2226,7 +2226,7 @@
                 "step": {
                     "init": {
                         "title": "Tá braiteoir taiseachta ar iarraidh ó {area}",
-                        "description": "Úsáideann {area} braiteoir taiseachais nár aimsigh mé.\n\n{entities}\n\nNí féidir le Assist ná le cártaí limistéir léamh taiseachais a fháil uaidh.\n\nRoghnaigh braiteoir eile ina áit i socruithe an limistéir, nó abair liom neamhaird a dhéanamh de seo. Is féidir liom socrú a ghlanadh má tá a bhraiteoir marcáilte mar scriosta.\n\nSpook 👻 Do chara.",
+                        "description": "Úsáideann {area} braiteoir taiseachais nár aimsigh mé.\n\n{entities}\n\nNí féidir le Assist ná le cártaí limistéir léamh taiseachais a fháil uaidh.\n\nRoghnaigh braiteoir eile ina áit i socruithe an limistéir, nó abair liom neamhaird a dhéanamh de seo. Is féidir liom socrú a ghlanadh má tá a bhraiteoir marcáilte mar scriosta.\n\nSpook Do chara.",
                         "menu_options": {
                             "remove": "Glan an socrú",
                             "manage": "Réiteoidh mé féin é",
@@ -2247,7 +2247,7 @@
                 "step": {
                     "init": {
                         "title": "Tá braiteoirí teochta agus taiseachais ar iarraidh ó {area}",
-                        "description": "Úsáideann {area} braiteoirí teochta agus taiseachais nár aimsigh mé.\n\n{entities}\n\nNí féidir le Assist ná le cártaí limistéir na léamha seo a fháil uathu.\n\nRoghnaigh braiteoirí eile ina n-áit i socruithe an limistéir, nó abair liom neamhaird a dhéanamh de seo. Is féidir liom socrú a ghlanadh má tá a bhraiteoir marcáilte mar scriosta.\n\nSpook 👻 Do chara.",
+                        "description": "Úsáideann {area} braiteoirí teochta agus taiseachais nár aimsigh mé.\n\n{entities}\n\nNí féidir le Assist ná le cártaí limistéir na léamha seo a fháil uathu.\n\nRoghnaigh braiteoirí eile ina n-áit i socruithe an limistéir, nó abair liom neamhaird a dhéanamh de seo. Is féidir liom socrú a ghlanadh má tá a bhraiteoir marcáilte mar scriosta.\n\nSpook Do chara.",
                         "menu_options": {
                             "remove": "Glan socruithe na mbraiteoirí scriosta",
                             "manage": "Réiteoidh mé féin é",
@@ -2263,131 +2263,131 @@
             }
         },
         "automation_unknown_attribute_references": {
-            "description": "Léann [{automation}]({edit}) (`{entity_id}`) tréithe nár aimsigh mé.\n\n{attributes}\n\nD'fhéadfadh seiceáil ar cheann de na tréithe seo athrú a chailleadh. Ní fhaigheann teimpléad a léann í aon luach.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus úsáid tréith a sholáthraíonn an t-aonán.\n\nSpook 👻 Do chara.",
+            "description": "Léann [{automation}]({edit}) (`{entity_id}`) tréithe nár aimsigh mé.\n\n{attributes}\n\nD'fhéadfadh seiceáil ar cheann de na tréithe seo athrú a chailleadh. Ní fhaigheann teimpléad a léann í aon luach.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus úsáid tréith a sholáthraíonn an t-aonán.\n\nSpook Do chara.",
             "title": "Léann {automation} tréithe nár aimsigh mé"
         },
         "automation_unknown_state_references": {
-            "description": "Seiceálann [{automation}]({edit}) (`{entity_id}`) staideanna nach bhfaca mé.\n\n{states}\n\nB'fhéidir nach spreagfaidh truicear atá ag fanacht ar cheann de na staideanna seo riamh. B'fhéidir nach mbeidh coinníoll atá á lorg fíor riamh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus seiceáil an litriú i gcoinne fhíorstaid an aonáin. Ní hionann `On` agus `on`.\n\nSpook 👻 Do chara.",
+            "description": "Seiceálann [{automation}]({edit}) (`{entity_id}`) staideanna nach bhfaca mé.\n\n{states}\n\nB'fhéidir nach spreagfaidh truicear atá ag fanacht ar cheann de na staideanna seo riamh. B'fhéidir nach mbeidh coinníoll atá á lorg fíor riamh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus seiceáil an litriú i gcoinne fhíorstaid an aonáin. Ní hionann `On` agus `on`.\n\nSpook Do chara.",
             "title": "Seiceálann {automation} staideanna nach bhfaca mé"
         },
         "automation_unknown_trigger_id_references": {
-            "description": "Seiceálann [{automation}]({edit}) (`{entity_id}`) ID nár aimsigh mé ar aon cheann dá thruicir.\n\n{trigger_ids}\n\nNíl na ID seo ag aon cheann dá thruicir, mar sin ní féidir le coinníoll atá ag fanacht ar cheann acu é a mheaitseáil.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus úsáid ID truicir atá ann, nó tabhair an ID céanna don truicear a bhí i gceist.\n\nSpook 👻 Do chara.",
+            "description": "Seiceálann [{automation}]({edit}) (`{entity_id}`) ID nár aimsigh mé ar aon cheann dá thruicir.\n\n{trigger_ids}\n\nNíl na ID seo ag aon cheann dá thruicir, mar sin ní féidir le coinníoll atá ag fanacht ar cheann acu é a mheaitseáil.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus úsáid ID truicir atá ann, nó tabhair an ID céanna don truicear a bhí i gceist.\n\nSpook Do chara.",
             "title": "Seiceálann {automation} ID truicir nach seolann sé riamh"
         },
         "lovelace_unknown_attribute_references": {
-            "description": "Léann [{dashboard}]({edit}) tréithe nár aimsigh mé.\n\n{attributes}\n\nNí fhaigheann cártaí aon luach ó na tréithe seo. Ní féidir le seiceálacha infheictheachta a dteastaíonn na luachanna sin uathu iad a mheaitseáil.\n\n[Cuir an deais in eagar]({edit}) agus úsáid tréith a sholáthraíonn an t-aonán.\n\nSpook 👻 Do chara.",
+            "description": "Léann [{dashboard}]({edit}) tréithe nár aimsigh mé.\n\n{attributes}\n\nNí fhaigheann cártaí aon luach ó na tréithe seo. Ní féidir le seiceálacha infheictheachta a dteastaíonn na luachanna sin uathu iad a mheaitseáil.\n\n[Cuir an deais in eagar]({edit}) agus úsáid tréith a sholáthraíonn an t-aonán.\n\nSpook Do chara.",
             "title": "Léann {dashboard} tréithe nár aimsigh mé"
         },
         "lovelace_unknown_state_references": {
-            "description": "Seiceálann [{dashboard}]({edit}) staideanna nach bhfaca mé.\n\n{states}\n\nB'fhéidir nach mbeidh coinníoll infheictheachta atá ag lorg ceann de na staideanna seo fíor riamh. B'fhéidir nach dtaispeánfar pictiúr a roghnaíodh don staid sin riamh.\n\n[Cuir an deais in eagar]({edit}) agus seiceáil an litriú i gcoinne fhíorstaid an aonáin. Ní hionann `On` agus `on`.\n\nSpook 👻 Do chara.",
+            "description": "Seiceálann [{dashboard}]({edit}) staideanna nach bhfaca mé.\n\n{states}\n\nB'fhéidir nach mbeidh coinníoll infheictheachta atá ag lorg ceann de na staideanna seo fíor riamh. B'fhéidir nach dtaispeánfar pictiúr a roghnaíodh don staid sin riamh.\n\n[Cuir an deais in eagar]({edit}) agus seiceáil an litriú i gcoinne fhíorstaid an aonáin. Ní hionann `On` agus `on`.\n\nSpook Do chara.",
             "title": "Seiceálann {dashboard} staideanna nach bhfaca mé"
         },
         "lovelace_unknown_view_references": {
-            "description": "Nascann [{dashboard}]({edit}) le hamhairc deais nár aimsigh mé.\n\n{paths}\n\nOsclaíonn na naisc seo an chéad amharc den sprioc-dheais ina ionad.\n\n[Cuir an deais in eagar]({edit}) agus dírigh gach nasc ar an amharc ar mhaith leat go n-osclódh sé.\n\nSpook 👻 Do chara.",
+            "description": "Nascann [{dashboard}]({edit}) le hamhairc deais nár aimsigh mé.\n\n{paths}\n\nOsclaíonn na naisc seo an chéad amharc den sprioc-dheais ina ionad.\n\n[Cuir an deais in eagar]({edit}) agus dírigh gach nasc ar an amharc ar mhaith leat go n-osclódh sé.\n\nSpook Do chara.",
             "title": "Nascann {dashboard} le hamhairc atá imithe"
         },
         "script_unknown_attribute_references": {
-            "description": "Léann [{script}]({edit}) (`{entity_id}`) tréithe nár aimsigh mé.\n\n{attributes}\n\nD'fhéadfadh seiceáil ar cheann de na tréithe seo athrú a chailleadh. Ní fhaigheann teimpléad a léann í aon luach.\n\n[Cuir an script in eagar]({edit}) agus úsáid tréith a sholáthraíonn an t-aonán.\n\nSpook 👻 Do chara.",
+            "description": "Léann [{script}]({edit}) (`{entity_id}`) tréithe nár aimsigh mé.\n\n{attributes}\n\nD'fhéadfadh seiceáil ar cheann de na tréithe seo athrú a chailleadh. Ní fhaigheann teimpléad a léann í aon luach.\n\n[Cuir an script in eagar]({edit}) agus úsáid tréith a sholáthraíonn an t-aonán.\n\nSpook Do chara.",
             "title": "Léann {script} tréithe nár aimsigh mé"
         },
         "script_unknown_state_references": {
-            "description": "Seiceálann [{script}]({edit}) (`{entity_id}`) staideanna nach bhfaca mé.\n\n{states}\n\nB'fhéidir nach spreagfaidh truicear atá ag fanacht ar cheann de na staideanna seo riamh. B'fhéidir nach mbeidh coinníoll atá á lorg fíor riamh.\n\n[Cuir an script in eagar]({edit}) agus seiceáil an litriú i gcoinne fhíorstaid an aonáin. Ní hionann `On` agus `on`.\n\nSpook 👻 Do chara.",
+            "description": "Seiceálann [{script}]({edit}) (`{entity_id}`) staideanna nach bhfaca mé.\n\n{states}\n\nB'fhéidir nach spreagfaidh truicear atá ag fanacht ar cheann de na staideanna seo riamh. B'fhéidir nach mbeidh coinníoll atá á lorg fíor riamh.\n\n[Cuir an script in eagar]({edit}) agus seiceáil an litriú i gcoinne fhíorstaid an aonáin. Ní hionann `On` agus `on`.\n\nSpook Do chara.",
             "title": "Seiceálann {script} staideanna nach bhfaca mé"
         },
         "template_unknown_attribute_references": {
-            "description": "Léann [{helper}]({edit}) (`{entity_id}`) tréithe nár aimsigh mé.\n\n{attributes}\n\nNí fhaigheann an teimpléad aon luach nuair a léann sé ceann de na tréithe seo.\n\n[Cuir an cúntóir teimpléid in eagar]({edit}) agus úsáid tréithe a sholáthraíonn na haonáin.\n\nSpook 👻 Do chara.",
+            "description": "Léann [{helper}]({edit}) (`{entity_id}`) tréithe nár aimsigh mé.\n\n{attributes}\n\nNí fhaigheann an teimpléad aon luach nuair a léann sé ceann de na tréithe seo.\n\n[Cuir an cúntóir teimpléid in eagar]({edit}) agus úsáid tréithe a sholáthraíonn na haonáin.\n\nSpook Do chara.",
             "title": "Léann {helper} tréithe nár aimsigh mé"
         },
         "automation_never_true_templates": {
-            "description": "Tá teimpléid ag [{automation}]({edit}) (`{entity_id}`) nach féidir leo a bheith fíor riamh, cibé rud a tharlaíonn i do theach.\n\n{templates}\n\nMar atá siad scríofa, ní thagann `true` astu riamh. Ní bhíonn coinníoll le ceann acu fíor riamh, ní spreagann truicear riamh, agus ní chríochnaíonn fanacht ach ar a theorainn ama. In `not_to` nó `not_from`, ní scipeálann siad aon rud.\n\nDe ghnáth is comharthaí athfhriotail timpeall an teimpléid, lúibíní slabhracha atá ar iarraidh, nó `on` san áit a dteastaíonn `true` ó choinníoll is cúis leis. Tá gach cúis liostaithe faoi Tuilleadh eolais.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus cuir ar gach teimpléad `true` a thabhairt nuair ba chóir dó a bheith fíor. Ní dhéanann truicear staide ná coinníoll staide teimpléad ina `to`, `from`, `not_to`, `not_from` ná `state` a rindreáil riamh: úsáid truicear teimpléid nó coinníoll teimpléid ansin ina ionad.\n\nSpook 👻 Do chara.",
+            "description": "Tá teimpléid ag [{automation}]({edit}) (`{entity_id}`) nach féidir leo a bheith fíor riamh, cibé rud a tharlaíonn i do theach.\n\n{templates}\n\nMar atá siad scríofa, ní thagann `true` astu riamh. Ní bhíonn coinníoll le ceann acu fíor riamh, ní spreagann truicear riamh, agus ní chríochnaíonn fanacht ach ar a theorainn ama. In `not_to` nó `not_from`, ní scipeálann siad aon rud.\n\nDe ghnáth is comharthaí athfhriotail timpeall an teimpléid, lúibíní slabhracha atá ar iarraidh, nó `on` san áit a dteastaíonn `true` ó choinníoll is cúis leis. Tá gach cúis liostaithe faoi Tuilleadh eolais.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus cuir ar gach teimpléad `true` a thabhairt nuair ba chóir dó a bheith fíor. Ní dhéanann truicear staide ná coinníoll staide teimpléad ina `to`, `from`, `not_to`, `not_from` ná `state` a rindreáil riamh: úsáid truicear teimpléid nó coinníoll teimpléid ansin ina ionad.\n\nSpook Do chara.",
             "title": "Tá teimpléid ag {automation} nach féidir leo a bheith fíor riamh"
         },
         "automation_unknown_config_entry_references": {
-            "description": "Tá gníomhartha ag [{automation}]({edit}) (`{entity_id}`) nach féidir leo na comhtháthuithe a roghnaíodh dóibh a úsáid.\n\n{config_entries}\n\nD'aimsigh mé rogha atá imithe nó a bhaineann le comhtháthú eile. Ní féidir le céim a úsáideann í rith.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh an comhtháthú arís i ngach gníomh lena mbaineann.\n\nSpook 👻 Do chara.",
+            "description": "Tá gníomhartha ag [{automation}]({edit}) (`{entity_id}`) nach féidir leo na comhtháthuithe a roghnaíodh dóibh a úsáid.\n\n{config_entries}\n\nD'aimsigh mé rogha atá imithe nó a bhaineann le comhtháthú eile. Ní féidir le céim a úsáideann í rith.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh an comhtháthú arís i ngach gníomh lena mbaineann.\n\nSpook Do chara.",
             "title": "Tá gníomhartha ag {automation} ar gá duit comhtháthú a roghnú arís dóibh"
         },
         "automation_unknown_icons": {
-            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) deilbhíní nár aimsigh mé.\n\n{icons}\n\nTaispeántar na deilbhíní seo mar spásanna folmha.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh cinn eile ina n-áit ón roghnóir deilbhíní.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) deilbhíní nár aimsigh mé.\n\n{icons}\n\nTaispeántar na deilbhíní seo mar spásanna folmha.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh cinn eile ina n-áit ón roghnóir deilbhíní.\n\nSpook Do chara.",
             "title": "Úsáideann {automation} deilbhíní nár aimsigh mé"
         },
         "automation_unknown_user_references": {
-            "description": "Ainmníonn [{automation}]({edit}) (`{entity_id}`) cuntais úsáideora fós atá imithe.\n\n{users}\n\nNí féidir le seiceáil ar cheann de na húsáideoirí seo aon duine a mheaitseáil a thuilleadh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh na húsáideoirí reatha, nó bain an tseiceáil.\n\nSpook 👻 Do chara.",
+            "description": "Ainmníonn [{automation}]({edit}) (`{entity_id}`) cuntais úsáideora fós atá imithe.\n\n{users}\n\nNí féidir le seiceáil ar cheann de na húsáideoirí seo aon duine a mheaitseáil a thuilleadh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh na húsáideoirí reatha, nó bain an tseiceáil.\n\nSpook Do chara.",
             "title": "Ainmníonn {automation} cuntais úsáideora atá imithe"
         },
         "lovelace_unknown_icons": {
-            "description": "Úsáideann [{dashboard}]({edit}) deilbhíní nár aimsigh mé.\n\n{icons}\n\nTaispeántar na deilbhíní seo mar spásanna folmha. Sheiceáil mé na Material Design Icons a thagann le Home Assistant (leagan {version}).\n\n[Cuir an deais in eagar]({edit}) agus roghnaigh deilbhíní eile ina n-áit. Maidir leis an deilbhín sa bharra taoibh, oscail socruithe an deais.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{dashboard}]({edit}) deilbhíní nár aimsigh mé.\n\n{icons}\n\nTaispeántar na deilbhíní seo mar spásanna folmha. Sheiceáil mé na Material Design Icons a thagann le Home Assistant (leagan {version}).\n\n[Cuir an deais in eagar]({edit}) agus roghnaigh deilbhíní eile ina n-áit. Maidir leis an deilbhín sa bharra taoibh, oscail socruithe an deais.\n\nSpook Do chara.",
             "title": "Úsáideann {dashboard} deilbhíní nár aimsigh mé"
         },
         "lovelace_unknown_user_references": {
-            "description": "Ainmníonn [{dashboard}]({edit}) cuntais úsáideora fós atá imithe.\n\n{users}\n\nTá aon rud nach bhfuil infheicthe ach ag na húsáideoirí seo i bhfolach ar gach duine. Níl feidhm a thuilleadh ag díolúine ó dheimhniú dóibh.\n\n[Cuir an deais in eagar]({edit}) agus nuashonraigh na húsáideoirí sna socruithe lena mbaineann, nó bain na socruithe nach bhfuil uait a thuilleadh.\n\nSpook 👻 Do chara.",
+            "description": "Ainmníonn [{dashboard}]({edit}) cuntais úsáideora fós atá imithe.\n\n{users}\n\nTá aon rud nach bhfuil infheicthe ach ag na húsáideoirí seo i bhfolach ar gach duine. Níl feidhm a thuilleadh ag díolúine ó dheimhniú dóibh.\n\n[Cuir an deais in eagar]({edit}) agus nuashonraigh na húsáideoirí sna socruithe lena mbaineann, nó bain na socruithe nach bhfuil uait a thuilleadh.\n\nSpook Do chara.",
             "title": "Ainmníonn {dashboard} cuntais úsáideora atá imithe"
         },
         "lovelace_unknown_theme_references": {
-            "description": "Iarrann [{dashboard}]({edit}) téamaí nár aimsigh mé.\n\n{themes}\n\nFaigheann cártaí, rannáin agus amhairc a úsáideann na téamaí seo an chuma réamhshocraithe.\n\n[Cuir an deais in eagar]({edit}) agus roghnaigh téama eile, nó cuir an téama atá ar iarraidh ar ais.\n\nSpook 👻 Do chara.",
+            "description": "Iarrann [{dashboard}]({edit}) téamaí nár aimsigh mé.\n\n{themes}\n\nFaigheann cártaí, rannáin agus amhairc a úsáideann na téamaí seo an chuma réamhshocraithe.\n\n[Cuir an deais in eagar]({edit}) agus roghnaigh téama eile, nó cuir an téama atá ar iarraidh ar ais.\n\nSpook Do chara.",
             "title": "Úsáideann {dashboard} téamaí atá imithe"
         },
         "script_never_true_templates": {
-            "description": "Tá teimpléid ag [{script}]({edit}) (`{entity_id}`) nach féidir leo a bheith fíor riamh, cibé rud a tharlaíonn i do theach.\n\n{templates}\n\nMar atá siad scríofa, ní thagann `true` astu riamh. Ní bhíonn coinníoll le ceann acu fíor riamh, agus ní chríochnaíonn fanacht ach ar a theorainn ama. In `not_to` nó `not_from`, críochnaíonn fanacht ar athrú ar bith.\n\nDe ghnáth is comharthaí athfhriotail timpeall an teimpléid, lúibíní slabhracha atá ar iarraidh, nó `on` san áit a dteastaíonn `true` ó choinníoll is cúis leis. Tá gach cúis liostaithe faoi Tuilleadh eolais.\n\n[Cuir an script in eagar]({edit}) agus cuir ar gach teimpléad `true` a thabhairt nuair ba chóir dó a bheith fíor. Ní dhéanann truicear staide ná coinníoll staide teimpléad ina `to`, `from`, `not_to`, `not_from` ná `state` a rindreáil riamh: úsáid truicear teimpléid nó coinníoll teimpléid ansin ina ionad.\n\nSpook 👻 Do chara.",
+            "description": "Tá teimpléid ag [{script}]({edit}) (`{entity_id}`) nach féidir leo a bheith fíor riamh, cibé rud a tharlaíonn i do theach.\n\n{templates}\n\nMar atá siad scríofa, ní thagann `true` astu riamh. Ní bhíonn coinníoll le ceann acu fíor riamh, agus ní chríochnaíonn fanacht ach ar a theorainn ama. In `not_to` nó `not_from`, críochnaíonn fanacht ar athrú ar bith.\n\nDe ghnáth is comharthaí athfhriotail timpeall an teimpléid, lúibíní slabhracha atá ar iarraidh, nó `on` san áit a dteastaíonn `true` ó choinníoll is cúis leis. Tá gach cúis liostaithe faoi Tuilleadh eolais.\n\n[Cuir an script in eagar]({edit}) agus cuir ar gach teimpléad `true` a thabhairt nuair ba chóir dó a bheith fíor. Ní dhéanann truicear staide ná coinníoll staide teimpléad ina `to`, `from`, `not_to`, `not_from` ná `state` a rindreáil riamh: úsáid truicear teimpléid nó coinníoll teimpléid ansin ina ionad.\n\nSpook Do chara.",
             "title": "Tá teimpléid ag {script} nach féidir leo a bheith fíor riamh"
         },
         "script_unknown_config_entry_references": {
-            "description": "Tá gníomhartha ag [{script}]({edit}) (`{entity_id}`) nach féidir leo na comhtháthuithe a roghnaíodh dóibh a úsáid.\n\n{config_entries}\n\nD'aimsigh mé rogha atá imithe nó a bhaineann le comhtháthú eile. Ní féidir le céim a úsáideann í rith.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh an comhtháthú arís i ngach gníomh lena mbaineann.\n\nSpook 👻 Do chara.",
+            "description": "Tá gníomhartha ag [{script}]({edit}) (`{entity_id}`) nach féidir leo na comhtháthuithe a roghnaíodh dóibh a úsáid.\n\n{config_entries}\n\nD'aimsigh mé rogha atá imithe nó a bhaineann le comhtháthú eile. Ní féidir le céim a úsáideann í rith.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh an comhtháthú arís i ngach gníomh lena mbaineann.\n\nSpook Do chara.",
             "title": "Tá gníomhartha ag {script} ar gá duit comhtháthú a roghnú arís dóibh"
         },
         "script_unknown_icons": {
             "title": "Úsáideann {script} deilbhíní nár aimsigh mé",
-            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) deilbhíní nár aimsigh mé.\n\n{icons}\n\nTaispeántar na deilbhíní seo mar spásanna folmha.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh cinn eile ina n-áit ón roghnóir deilbhíní.\n\nSpook 👻 Do chara."
+            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) deilbhíní nár aimsigh mé.\n\n{icons}\n\nTaispeántar na deilbhíní seo mar spásanna folmha.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh cinn eile ina n-áit ón roghnóir deilbhíní.\n\nSpook Do chara."
         },
         "script_unknown_user_references": {
             "title": "Ainmníonn {script} cuntais úsáideora atá imithe",
-            "description": "Ainmníonn [{script}]({edit}) (`{entity_id}`) cuntais úsáideora fós atá imithe.\n\n{users}\n\nNí féidir le seiceáil ar cheann de na húsáideoirí seo aon duine a mheaitseáil a thuilleadh.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh na húsáideoirí reatha, nó bain an tseiceáil.\n\nSpook 👻 Do chara."
+            "description": "Ainmníonn [{script}]({edit}) (`{entity_id}`) cuntais úsáideora fós atá imithe.\n\n{users}\n\nNí féidir le seiceáil ar cheann de na húsáideoirí seo aon duine a mheaitseáil a thuilleadh.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh na húsáideoirí reatha, nó bain an tseiceáil.\n\nSpook Do chara."
         },
         "template_unknown_attribute_references_yaml": {
-            "description": "Léann {name} (`{entity_id}`) tréithe nár aimsigh mé.\n\n{attributes}\n\nNí fhaigheann an teimpléad aon luach nuair a léann sé ceann de na tréithe seo.\n\nSa chuid `template:` de do chumraíocht YAML, úsáid tréithe a sholáthraíonn na haonáin. Ansin athlódáil d'aonáin teimpléid.\n\nSpook 👻 Do chara.",
+            "description": "Léann {name} (`{entity_id}`) tréithe nár aimsigh mé.\n\n{attributes}\n\nNí fhaigheann an teimpléad aon luach nuair a léann sé ceann de na tréithe seo.\n\nSa chuid `template:` de do chumraíocht YAML, úsáid tréithe a sholáthraíonn na haonáin. Ansin athlódáil d'aonáin teimpléid.\n\nSpook Do chara.",
             "title": "Léann {name} tréithe nár aimsigh mé"
         },
         "template_unknown_entity_references_yaml": {
-            "description": "Úsáideann {name} (`{entity_id}`) ainmneacha aonán fós nár aimsigh mé i do theach.\n\n{entities}\n\nNí féidir leis an teimpléad luach reatha a léamh ó na haonáin seo.\n\nSa chuid `template:` de do chumraíocht YAML, úsáid na ID aonáin reatha, nó bain na seancheannanna. Ansin athlódáil d'aonáin teimpléid.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann {name} (`{entity_id}`) ainmneacha aonán fós nár aimsigh mé i do theach.\n\n{entities}\n\nNí féidir leis an teimpléad luach reatha a léamh ó na haonáin seo.\n\nSa chuid `template:` de do chumraíocht YAML, úsáid na ID aonáin reatha, nó bain na seancheannanna. Ansin athlódáil d'aonáin teimpléid.\n\nSpook Do chara.",
             "title": "Úsáideann {name} rudaí atá imithe"
         },
         "template_unknown_service_references_yaml": {
-            "description": "Glaonn {name} (`{entity_id}`) ar ghníomhartha nár aimsigh mé in Home Assistant.\n\n{services}\n\nNí féidir leis an teimpléad na gníomhartha seo a rith.\n\nSa chuid `template:` de do chumraíocht YAML, roghnaigh gníomhartha eile ina n-áit, nó cuir ar ais an comhtháthú a sholáthair iad. Ansin athlódáil d'aonáin teimpléid.\n\nSpook 👻 Do chara.",
+            "description": "Glaonn {name} (`{entity_id}`) ar ghníomhartha nár aimsigh mé in Home Assistant.\n\n{services}\n\nNí féidir leis an teimpléad na gníomhartha seo a rith.\n\nSa chuid `template:` de do chumraíocht YAML, roghnaigh gníomhartha eile ina n-áit, nó cuir ar ais an comhtháthú a sholáthair iad. Ansin athlódáil d'aonáin teimpléid.\n\nSpook Do chara.",
             "title": "Glaonn {name} ar ghníomhartha atá imithe"
         },
         "unknown_icons": {
-            "description": "Úsáideann do shocruithe deilbhíní nach bhfuair mé sna Material Design Icons a thagann le Home Assistant (leagan {version}).\n\n{icons}\n\nTaispeántar spás folamh in áit gach deilbhín.\n\nRoghnaigh ceann eile san áit ar socraíodh an deilbhín. I gcás aonáin, cúntóra, zóin, limistéir, urláir nó lipéid, oscail a shocruithe. I gcás catagóire, oscail an liosta ina n-úsáideann tú í. I gcás saincheapadh YAML, cuir `customize:` in eagar.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann do shocruithe deilbhíní nach bhfuair mé sna Material Design Icons a thagann le Home Assistant (leagan {version}).\n\n{icons}\n\nTaispeántar spás folamh in áit gach deilbhín.\n\nRoghnaigh ceann eile san áit ar socraíodh an deilbhín. I gcás aonáin, cúntóra, zóin, limistéir, urláir nó lipéid, oscail a shocruithe. I gcás catagóire, oscail an liosta ina n-úsáideann tú í. I gcás saincheapadh YAML, cuir `customize:` in eagar.\n\nSpook Do chara.",
             "title": "Úsáideann do shocruithe deilbhíní nach dtaispeánfar"
         },
         "automation_limited_template_functions": {
-            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) feidhmeanna teimpléid in áit nach féidir le teimpléid iad a úsáid.\n\n{limited_functions}\n\nOibrítear amach cúpla teimpléad san áit nach féidir aon rud i do theach a chuardach: na `trigger_variables`, codanna de thruicear cosúil le `at` truicir ama, `enabled` atá ina theimpléad, agus truicir `wait_for_trigger`. Teipeann orthu seo ansin gach uair. In `trigger_variables`, ní ritheann an t-uathoibriú riamh. I dtruicear, ní spreagann an truicear sin riamh.\n\n[Cuir an t-uathoibriú in eagar]({edit}). I gcás na `trigger_variables` agus na dtruicear, úsáid luach seasta, nó bíodh an rud a athraíonn ina thruicear agat ina ionad. I gcás `enabled` coinníll, cuir coinníoll teimpléid in aice leis. I gcás `wait_for_trigger`, oibrigh an luach amach i gcéim `variables` roimhe.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) feidhmeanna teimpléid in áit nach féidir le teimpléid iad a úsáid.\n\n{limited_functions}\n\nOibrítear amach cúpla teimpléad san áit nach féidir aon rud i do theach a chuardach: na `trigger_variables`, codanna de thruicear cosúil le `at` truicir ama, `enabled` atá ina theimpléad, agus truicir `wait_for_trigger`. Teipeann orthu seo ansin gach uair. In `trigger_variables`, ní ritheann an t-uathoibriú riamh. I dtruicear, ní spreagann an truicear sin riamh.\n\n[Cuir an t-uathoibriú in eagar]({edit}). I gcás na `trigger_variables` agus na dtruicear, úsáid luach seasta, nó bíodh an rud a athraíonn ina thruicear agat ina ionad. I gcás `enabled` coinníll, cuir coinníoll teimpléid in aice leis. I gcás `wait_for_trigger`, oibrigh an luach amach i gcéim `variables` roimhe.\n\nSpook Do chara.",
             "title": "Úsáideann {automation} feidhmeanna teimpléid san áit nach féidir leo oibriú"
         },
         "automation_split_device_event_triggers": {
-            "description": "Tá truicir imeachta ag [{automation}]({edit}) (`{entity_id}`) atá ag fanacht ar ghléas a roinn Home Assistant ina ghléas amháin in aghaidh gach comhtháthaithe.\n\n{split_device_event_triggers}\n\nÓ Home Assistant 2026.8 ar aghaidh, tá a ID féin ag gach cuid, agus tagann na himeachtaí leis an ID nua. Ní spreagann na truicir seo riamh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus, i sonraí imeachta gach truicir, cuir an ceann nua atá liostaithe thuas in áit an tsean-`device_id`. Déan an rud céanna le haon `wait_for_trigger` sna gníomhartha.\n\nSpook 👻 Do chara.",
+            "description": "Tá truicir imeachta ag [{automation}]({edit}) (`{entity_id}`) atá ag fanacht ar ghléas a roinn Home Assistant ina ghléas amháin in aghaidh gach comhtháthaithe.\n\n{split_device_event_triggers}\n\nÓ Home Assistant 2026.8 ar aghaidh, tá a ID féin ag gach cuid, agus tagann na himeachtaí leis an ID nua. Ní spreagann na truicir seo riamh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus, i sonraí imeachta gach truicir, cuir an ceann nua atá liostaithe thuas in áit an tsean-`device_id`. Déan an rud céanna le haon `wait_for_trigger` sna gníomhartha.\n\nSpook Do chara.",
             "title": "Tá {automation} ag fanacht ar imeachtaí ó ghléasanna a roinneadh"
         },
         "automation_split_device_references": {
-            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) gléasanna a roinn Home Assistant ina ngléas amháin in aghaidh gach comhtháthaithe.\n\n{split_devices}\n\nÓ Home Assistant 2026.8 ar aghaidh, is gléas amháin in aghaidh gach comhtháthaithe é gléas a bhain le níos mó ná comhtháthú amháin, agus a ID féin ag gach ceann. Faoi láthair sroicheann an sean-ID na gléasanna nua fós, mar sin leanann sé seo ag obair go dtí Home Assistant 2027.8.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh an gléas arís: tairgeann an t-eagarthóir an ceann a tháinig ina áit.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{automation}]({edit}) (`{entity_id}`) gléasanna a roinn Home Assistant ina ngléas amháin in aghaidh gach comhtháthaithe.\n\n{split_devices}\n\nÓ Home Assistant 2026.8 ar aghaidh, is gléas amháin in aghaidh gach comhtháthaithe é gléas a bhain le níos mó ná comhtháthú amháin, agus a ID féin ag gach ceann. Faoi láthair sroicheann an sean-ID na gléasanna nua fós, mar sin leanann sé seo ag obair go dtí Home Assistant 2027.8.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus roghnaigh an gléas arís: tairgeann an t-eagarthóir an ceann a tháinig ina áit.\n\nSpook Do chara.",
             "title": "Úsáideann {automation} gléasanna a roinneadh"
         },
         "automation_state_compared_with_number": {
-            "description": "Tá teimpléid ag [{automation}]({edit}) (`{entity_id}`) a chuireann staid i gcomparáid le huimhir, nó le `true` nó `false`.\n\n{states_compared}\n\nIs téacs í staid i gcónaí, fiú nuair a bhreathnaíonn sí cosúil le huimhir. Mar sin bíonn an toradh céanna ar an tseiceáil i gcónaí, agus ní dhéanann an truicear, an coinníoll nó an chéim ina bhfuil sí an rud a shílfeá óna léamh riamh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus déan comparáid le téacs, cosúil le `is_state('switch.kitchen', 'on')`, nó déan uimhir den staid ar dtús: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Do chara.",
+            "description": "Tá teimpléid ag [{automation}]({edit}) (`{entity_id}`) a chuireann staid i gcomparáid le huimhir, nó le `true` nó `false`.\n\n{states_compared}\n\nIs téacs í staid i gcónaí, fiú nuair a bhreathnaíonn sí cosúil le huimhir. Mar sin bíonn an toradh céanna ar an tseiceáil i gcónaí, agus ní dhéanann an truicear, an coinníoll nó an chéim ina bhfuil sí an rud a shílfeá óna léamh riamh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus déan comparáid le téacs, cosúil le `is_state('switch.kitchen', 'on')`, nó déan uimhir den staid ar dtús: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Do chara.",
             "title": "Cuireann {automation} staideanna i gcomparáid le huimhreacha"
         },
         "automation_state_used_as_number": {
-            "description": "Tá teimpléid ag [{automation}]({edit}) (`{entity_id}`) a dhéanann matamaitic le staid mar atá sí.\n\n{states_as_numbers}\n\nIs téacs í staid i gcónaí, fiú nuair a bhreathnaíonn sí cosúil le huimhir. Stopann an teimpléad uirthi, mar sin teipeann ar an truicear, an coinníoll nó an chéim ina bhfuil sé gach uair.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus déan uimhir den staid ar dtús, le luach réamhshocraithe don uair nach uimhir í: `states('sensor.temperature') | float(0) > 20`, nó `| int(0)` le haghaidh slánuimhreacha.\n\nSpook 👻 Do chara.",
+            "description": "Tá teimpléid ag [{automation}]({edit}) (`{entity_id}`) a dhéanann matamaitic le staid mar atá sí.\n\n{states_as_numbers}\n\nIs téacs í staid i gcónaí, fiú nuair a bhreathnaíonn sí cosúil le huimhir. Stopann an teimpléad uirthi, mar sin teipeann ar an truicear, an coinníoll nó an chéim ina bhfuil sé gach uair.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus déan uimhir den staid ar dtús, le luach réamhshocraithe don uair nach uimhir í: `states('sensor.temperature') | float(0) > 20`, nó `| int(0)` le haghaidh slánuimhreacha.\n\nSpook Do chara.",
             "title": "Úsáideann {automation} staideanna mar uimhreacha"
         },
         "automation_unknown_template_functions": {
-            "description": "Tá teimpléid ag [{automation}]({edit}) (`{entity_id}`) a ghlaonn ar fheidhmeanna nach bhfuil ag Home Assistant.\n\n{functions}\n\nStopann teimpléad nuair a shroicheann sé ceann acu seo, mar sin teipeann ar an truicear, an coinníoll nó an chéim ina bhfuil sé gach uair.\n\nDe ghnáth is botún clóscríofa é, cosúil le `state()` san áit a raibh `states()` i gceist, nó feidhm de chuid comhtháthaithe nach bhfuil suiteáilte a thuilleadh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus úsáid feidhm atá ag Home Assistant, nó suiteáil an comhtháthú a chuireann leis arís í.\n\nSpook 👻 Do chara.",
+            "description": "Tá teimpléid ag [{automation}]({edit}) (`{entity_id}`) a ghlaonn ar fheidhmeanna nach bhfuil ag Home Assistant.\n\n{functions}\n\nStopann teimpléad nuair a shroicheann sé ceann acu seo, mar sin teipeann ar an truicear, an coinníoll nó an chéim ina bhfuil sé gach uair.\n\nDe ghnáth is botún clóscríofa é, cosúil le `state()` san áit a raibh `states()` i gceist, nó feidhm de chuid comhtháthaithe nach bhfuil suiteáilte a thuilleadh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus úsáid feidhm atá ag Home Assistant, nó suiteáil an comhtháthú a chuireann leis arís í.\n\nSpook Do chara.",
             "title": "Glaonn {automation} ar fheidhmeanna teimpléid nach bhfuil ag Home Assistant"
         },
         "automation_unknown_template_variables": {
-            "description": "Tá teimpléid ag [{automation}]({edit}) (`{entity_id}`) a léann ainmneacha nach dtugann aon rud luach dóibh.\n\n{variables}\n\nTagann ainm mar sin amach folamh, mar sin bíonn an toradh céanna ar chomparáid leis gach uair. Léigh leibhéal amháin níos doimhne, cosúil le `sensor.temperature`, agus stopann an teimpléad.\n\nDe ghnáth is téacs gan chomharthaí athfhriotail é, cosúil le `off` san áit a raibh `'off'` i gceist, nó athróg nach socraíonn an t-uathoibriú riamh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus cuir comharthaí athfhriotail timpeall an téacs, nó tabhair luach don athróg faoi `variables`.\n\nSpook 👻 Do chara.",
+            "description": "Tá teimpléid ag [{automation}]({edit}) (`{entity_id}`) a léann ainmneacha nach dtugann aon rud luach dóibh.\n\n{variables}\n\nTagann ainm mar sin amach folamh, mar sin bíonn an toradh céanna ar chomparáid leis gach uair. Léigh leibhéal amháin níos doimhne, cosúil le `sensor.temperature`, agus stopann an teimpléad.\n\nDe ghnáth is téacs gan chomharthaí athfhriotail é, cosúil le `off` san áit a raibh `'off'` i gceist, nó athróg nach socraíonn an t-uathoibriú riamh.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus cuir comharthaí athfhriotail timpeall an téacs, nó tabhair luach don athróg faoi `variables`.\n\nSpook Do chara.",
             "title": "Léann {automation} athróga teimpléid nach bhfaigheann luach riamh"
         },
         "automation_wrong_domain_targets": {
-            "description": "Tugann [{automation}]({edit}) (`{entity_id}`) aonáin do ghníomhartha nach n-oibríonn ach ar chineál eile aonáin.\n\n{targets}\n\nNí oibríonn gníomh cosúil le `input_number.set_value` ach ar aonáin `input_number`. Má thugtar aonán `number` dó, ní dhéanann sé aon rud, agus leanann an t-uathoibriú ar aghaidh amhail is gur oibrigh sé.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus úsáid gníomh chineál an aonáin féin, cosúil le `number.set_value` d'aonán `number`, nó roghnaigh an t-aonán a raibh an gníomh ceaptha dó.\n\nSpook 👻 Do chara.",
+            "description": "Tugann [{automation}]({edit}) (`{entity_id}`) aonáin do ghníomhartha nach n-oibríonn ach ar chineál eile aonáin.\n\n{targets}\n\nNí oibríonn gníomh cosúil le `input_number.set_value` ach ar aonáin `input_number`. Má thugtar aonán `number` dó, ní dhéanann sé aon rud, agus leanann an t-uathoibriú ar aghaidh amhail is gur oibrigh sé.\n\n[Cuir an t-uathoibriú in eagar]({edit}) agus úsáid gníomh chineál an aonáin féin, cosúil le `number.set_value` d'aonán `number`, nó roghnaigh an t-aonán a raibh an gníomh ceaptha dó.\n\nSpook Do chara.",
             "title": "Tugann {automation} an cineál mícheart aonáin do ghníomhartha"
         },
         "energy_unknown_solar_forecasts": {
@@ -2396,7 +2396,7 @@
                 "step": {
                     "init": {
                         "title": "Úsáideann do phainéal fuinnimh réamhaisnéisí gréine atá imithe",
-                        "description": "Faigheann do phainéil ghréine a réamhaisnéis ó chomhtháthuithe atá imithe.\n\n{config_entries}\n\nNí thaispeánann an painéal fuinnimh aon réamhaisnéis dóibh. Ní liostaíonn na socruithe fuinnimh ach réamhaisnéisí atá ann, mar sin níl aon rud le díthiceáil ansin.\n\nAr chuir tú an comhtháthú leis arís? Roghnaigh é sna [socruithe fuinnimh](/config/energy) faoi do phainéil ghréine. Nó bainfidh mise na seancheannanna amach duit. Fanann do phainéil ghréine agus a stair.\n\nSpook 👻 Do chara.",
+                        "description": "Faigheann do phainéil ghréine a réamhaisnéis ó chomhtháthuithe atá imithe.\n\n{config_entries}\n\nNí thaispeánann an painéal fuinnimh aon réamhaisnéis dóibh. Ní liostaíonn na socruithe fuinnimh ach réamhaisnéisí atá ann, mar sin níl aon rud le díthiceáil ansin.\n\nAr chuir tú an comhtháthú leis arís? Roghnaigh é sna [socruithe fuinnimh](/config/energy) faoi do phainéil ghréine. Nó bainfidh mise na seancheannanna amach duit. Fanann do phainéil ghréine agus a stair.\n\nSpook Do chara.",
                         "menu_options": {
                             "remove": "Bain iad as an gcumraíocht fuinnimh",
                             "manage": "Déanfaidh mé féin é",
@@ -2413,47 +2413,47 @@
         },
         "lovelace_public_www_files": {
             "title": "Is féidir le duine ar bith na comhaid in {folder} a íoslódáil",
-            "description": "Tá comhaid san fhillteán `{folder}` nach cód deais iad, agus níor aimsigh mé aon nasc chucu. Comhaid: {count}\n\n{files}\n\nFreastalaíonn Home Assistant ar an bhfillteán `www` ag `/local/` gan logáil isteach. Duine ar bith atá in ann do Home Assistant a shroicheadh, agus a bhfuil ainm comhaid ar eolas aige nó a thomhaiseann é, is féidir leis é a íoslódáil. De ghnáth stórálann comhtháthú comhaid anseo le haghaidh deais, cosúil le pictiúir ó cheamara.\n\nFaigh amach cén comhtháthú a scríobhann anseo, agus an féidir leis a chuid comhad a stóráil in áit eile. In úsáid áit éigin nár fhéach mé, nó ceart go leor a bheith poiblí? Déan neamhaird den deisiúchán seo, agus fágfaidh mé an fillteán seo ina aonar. Insíonn Tuilleadh eolais cár fhéach mé.\n\nSpook 👻 Do chara."
+            "description": "Tá comhaid san fhillteán `{folder}` nach cód deais iad, agus níor aimsigh mé aon nasc chucu. Comhaid: {count}\n\n{files}\n\nFreastalaíonn Home Assistant ar an bhfillteán `www` ag `/local/` gan logáil isteach. Duine ar bith atá in ann do Home Assistant a shroicheadh, agus a bhfuil ainm comhaid ar eolas aige nó a thomhaiseann é, is féidir leis é a íoslódáil. De ghnáth stórálann comhtháthú comhaid anseo le haghaidh deais, cosúil le pictiúir ó cheamara.\n\nFaigh amach cén comhtháthú a scríobhann anseo, agus an féidir leis a chuid comhad a stóráil in áit eile. In úsáid áit éigin nár fhéach mé, nó ceart go leor a bheith poiblí? Déan neamhaird den deisiúchán seo, agus fágfaidh mé an fillteán seo ina aonar. Insíonn Tuilleadh eolais cár fhéach mé.\n\nSpook Do chara."
         },
         "lovelace_unknown_device_references": {
-            "description": "Úsáideann an deais [{dashboard}]({edit}) gléasanna nár aimsigh mé i do theach.\n\n{devices}\n\nNí dhéanann gníomh orthu seo aon rud, agus ní thaispeánann cárta aon rud díobh.\n\n[Cuir an deais in eagar]({edit}) agus roghnaigh an gléas a tháinig ina n-áit, nó bain amach iad.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann an deais [{dashboard}]({edit}) gléasanna nár aimsigh mé i do theach.\n\n{devices}\n\nNí dhéanann gníomh orthu seo aon rud, agus ní thaispeánann cárta aon rud díobh.\n\n[Cuir an deais in eagar]({edit}) agus roghnaigh an gléas a tháinig ina n-áit, nó bain amach iad.\n\nSpook Do chara.",
             "title": "Úsáideann {dashboard} gléasanna atá imithe"
         },
         "lovelace_unknown_floor_references": {
-            "description": "Úsáideann an deais [{dashboard}]({edit}) urláir nár aimsigh mé i do theach.\n\n{floors}\n\nNí dhéanann gníomh orthu seo aon rud, agus ní thaispeánann cárta aon rud díobh.\n\n[Cuir an deais in eagar]({edit}) agus roghnaigh na hurláir a bhí i gceist agat, nó bain amach iad.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann an deais [{dashboard}]({edit}) urláir nár aimsigh mé i do theach.\n\n{floors}\n\nNí dhéanann gníomh orthu seo aon rud, agus ní thaispeánann cárta aon rud díobh.\n\n[Cuir an deais in eagar]({edit}) agus roghnaigh na hurláir a bhí i gceist agat, nó bain amach iad.\n\nSpook Do chara.",
             "title": "Úsáideann {dashboard} urláir atá imithe"
         },
         "lovelace_unknown_label_references": {
-            "description": "Úsáideann an deais [{dashboard}]({edit}) lipéid nár aimsigh mé i do theach.\n\n{labels}\n\nNí dhéanann gníomh orthu seo aon rud, agus ní thaispeánann cárta aon rud díobh.\n\n[Cuir an deais in eagar]({edit}) agus roghnaigh na lipéid a bhí i gceist agat, nó bain amach iad.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann an deais [{dashboard}]({edit}) lipéid nár aimsigh mé i do theach.\n\n{labels}\n\nNí dhéanann gníomh orthu seo aon rud, agus ní thaispeánann cárta aon rud díobh.\n\n[Cuir an deais in eagar]({edit}) agus roghnaigh na lipéid a bhí i gceist agat, nó bain amach iad.\n\nSpook Do chara.",
             "title": "Úsáideann {dashboard} lipéid atá imithe"
         },
         "script_limited_template_functions": {
-            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) feidhmeanna teimpléid in áit nach féidir le teimpléid iad a úsáid.\n\n{limited_functions}\n\nOibrítear amach `enabled` coinníll atá ina theimpléad, agus truicir `wait_for_trigger`, sular féidir aon rud i do theach a chuardach. Teipeann orthu seo ansin gach uair: teipeann ar chéim an choinníll, nó ní shocraítear an truicear riamh.\n\n[Cuir an script in eagar]({edit}). I gcás `enabled` coinníll, cuir coinníoll teimpléid in aice leis ina ionad. I gcás `wait_for_trigger`, oibrigh an luach amach i gcéim `variables` roimhe.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) feidhmeanna teimpléid in áit nach féidir le teimpléid iad a úsáid.\n\n{limited_functions}\n\nOibrítear amach `enabled` coinníll atá ina theimpléad, agus truicir `wait_for_trigger`, sular féidir aon rud i do theach a chuardach. Teipeann orthu seo ansin gach uair: teipeann ar chéim an choinníll, nó ní shocraítear an truicear riamh.\n\n[Cuir an script in eagar]({edit}). I gcás `enabled` coinníll, cuir coinníoll teimpléid in aice leis ina ionad. I gcás `wait_for_trigger`, oibrigh an luach amach i gcéim `variables` roimhe.\n\nSpook Do chara.",
             "title": "Úsáideann {script} feidhmeanna teimpléid san áit nach féidir leo oibriú"
         },
         "script_split_device_references": {
-            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) gléasanna a roinn Home Assistant ina ngléas amháin in aghaidh gach comhtháthaithe.\n\n{split_devices}\n\nÓ Home Assistant 2026.8 ar aghaidh, is gléas amháin in aghaidh gach comhtháthaithe é gléas a bhain le níos mó ná comhtháthú amháin, agus a ID féin ag gach ceann. Faoi láthair sroicheann an sean-ID na gléasanna nua fós, mar sin leanann sé seo ag obair go dtí Home Assistant 2027.8.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh an gléas arís: tairgeann an t-eagarthóir an ceann a tháinig ina áit.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{script}]({edit}) (`{entity_id}`) gléasanna a roinn Home Assistant ina ngléas amháin in aghaidh gach comhtháthaithe.\n\n{split_devices}\n\nÓ Home Assistant 2026.8 ar aghaidh, is gléas amháin in aghaidh gach comhtháthaithe é gléas a bhain le níos mó ná comhtháthú amháin, agus a ID féin ag gach ceann. Faoi láthair sroicheann an sean-ID na gléasanna nua fós, mar sin leanann sé seo ag obair go dtí Home Assistant 2027.8.\n\n[Cuir an script in eagar]({edit}) agus roghnaigh an gléas arís: tairgeann an t-eagarthóir an ceann a tháinig ina áit.\n\nSpook Do chara.",
             "title": "Úsáideann {script} gléasanna a roinneadh"
         },
         "script_state_compared_with_number": {
-            "description": "Tá teimpléid ag [{script}]({edit}) (`{entity_id}`) a chuireann staid i gcomparáid le huimhir, nó le `true` nó `false`.\n\n{states_compared}\n\nIs téacs í staid i gcónaí, fiú nuair a bhreathnaíonn sí cosúil le huimhir. Mar sin bíonn an toradh céanna ar an tseiceáil i gcónaí, agus ní dhéanann an chéim ina bhfuil sí an rud a shílfeá óna léamh riamh.\n\n[Cuir an script in eagar]({edit}) agus déan comparáid le téacs, cosúil le `is_state('switch.kitchen', 'on')`, nó déan uimhir den staid ar dtús: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Do chara.",
+            "description": "Tá teimpléid ag [{script}]({edit}) (`{entity_id}`) a chuireann staid i gcomparáid le huimhir, nó le `true` nó `false`.\n\n{states_compared}\n\nIs téacs í staid i gcónaí, fiú nuair a bhreathnaíonn sí cosúil le huimhir. Mar sin bíonn an toradh céanna ar an tseiceáil i gcónaí, agus ní dhéanann an chéim ina bhfuil sí an rud a shílfeá óna léamh riamh.\n\n[Cuir an script in eagar]({edit}) agus déan comparáid le téacs, cosúil le `is_state('switch.kitchen', 'on')`, nó déan uimhir den staid ar dtús: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Do chara.",
             "title": "Cuireann {script} staideanna i gcomparáid le huimhreacha"
         },
         "script_state_used_as_number": {
-            "description": "Tá teimpléid ag [{script}]({edit}) (`{entity_id}`) a dhéanann matamaitic le staid mar atá sí.\n\n{states_as_numbers}\n\nIs téacs í staid i gcónaí, fiú nuair a bhreathnaíonn sí cosúil le huimhir. Stopann an teimpléad uirthi, mar sin teipeann ar an chéim ina bhfuil sé gach uair.\n\n[Cuir an script in eagar]({edit}) agus déan uimhir den staid ar dtús, le luach réamhshocraithe don uair nach uimhir í: `states('sensor.temperature') | float(0) > 20`, nó `| int(0)` le haghaidh slánuimhreacha.\n\nSpook 👻 Do chara.",
+            "description": "Tá teimpléid ag [{script}]({edit}) (`{entity_id}`) a dhéanann matamaitic le staid mar atá sí.\n\n{states_as_numbers}\n\nIs téacs í staid i gcónaí, fiú nuair a bhreathnaíonn sí cosúil le huimhir. Stopann an teimpléad uirthi, mar sin teipeann ar an chéim ina bhfuil sé gach uair.\n\n[Cuir an script in eagar]({edit}) agus déan uimhir den staid ar dtús, le luach réamhshocraithe don uair nach uimhir í: `states('sensor.temperature') | float(0) > 20`, nó `| int(0)` le haghaidh slánuimhreacha.\n\nSpook Do chara.",
             "title": "Úsáideann {script} staideanna mar uimhreacha"
         },
         "script_unknown_template_functions": {
-            "description": "Tá teimpléid ag [{script}]({edit}) (`{entity_id}`) a ghlaonn ar fheidhmeanna nach bhfuil ag Home Assistant.\n\n{functions}\n\nStopann teimpléad nuair a shroicheann sé ceann acu seo, mar sin teipeann ar an chéim ina bhfuil sé gach uair.\n\nDe ghnáth is botún clóscríofa é, cosúil le `state()` san áit a raibh `states()` i gceist, nó feidhm de chuid comhtháthaithe nach bhfuil suiteáilte a thuilleadh.\n\n[Cuir an script in eagar]({edit}) agus úsáid feidhm atá ag Home Assistant, nó suiteáil an comhtháthú a chuireann leis arís í.\n\nSpook 👻 Do chara.",
+            "description": "Tá teimpléid ag [{script}]({edit}) (`{entity_id}`) a ghlaonn ar fheidhmeanna nach bhfuil ag Home Assistant.\n\n{functions}\n\nStopann teimpléad nuair a shroicheann sé ceann acu seo, mar sin teipeann ar an chéim ina bhfuil sé gach uair.\n\nDe ghnáth is botún clóscríofa é, cosúil le `state()` san áit a raibh `states()` i gceist, nó feidhm de chuid comhtháthaithe nach bhfuil suiteáilte a thuilleadh.\n\n[Cuir an script in eagar]({edit}) agus úsáid feidhm atá ag Home Assistant, nó suiteáil an comhtháthú a chuireann leis arís í.\n\nSpook Do chara.",
             "title": "Glaonn {script} ar fheidhmeanna teimpléid nach bhfuil ag Home Assistant"
         },
         "script_wrong_domain_targets": {
-            "description": "Tugann [{script}]({edit}) (`{entity_id}`) aonáin do ghníomhartha nach n-oibríonn ach ar chineál eile aonáin.\n\n{targets}\n\nNí oibríonn gníomh cosúil le `input_number.set_value` ach ar aonáin `input_number`. Má thugtar aonán `number` dó, ní dhéanann sé aon rud, agus leanann an script ar aghaidh amhail is gur oibrigh sé.\n\n[Cuir an script in eagar]({edit}) agus úsáid gníomh chineál an aonáin féin, cosúil le `number.set_value` d'aonán `number`, nó roghnaigh an t-aonán a raibh an gníomh ceaptha dó.\n\nSpook 👻 Do chara.",
+            "description": "Tugann [{script}]({edit}) (`{entity_id}`) aonáin do ghníomhartha nach n-oibríonn ach ar chineál eile aonáin.\n\n{targets}\n\nNí oibríonn gníomh cosúil le `input_number.set_value` ach ar aonáin `input_number`. Má thugtar aonán `number` dó, ní dhéanann sé aon rud, agus leanann an script ar aghaidh amhail is gur oibrigh sé.\n\n[Cuir an script in eagar]({edit}) agus úsáid gníomh chineál an aonáin féin, cosúil le `number.set_value` d'aonán `number`, nó roghnaigh an t-aonán a raibh an gníomh ceaptha dó.\n\nSpook Do chara.",
             "title": "Tugann {script} an cineál mícheart aonáin do ghníomhartha"
         },
         "spook_tools_not_selected": {
             "title": "Tá cúntóirí ag {name} gan uirlisí Spook",
-            "description": "In {name}, tá an API **Home Assistant** roghnaithe ag na cinn seo, agus níl an API **Spook**.\n\n{assistants}\n\nBa ghnách le mo chuid uirlisí teacht in éineacht leis an API **Home Assistant**. Is API dá gcuid féin iad anois, **Spook**, agus ní fhaigheann cúntóir iad ach nuair atá sé sin roghnaithe.\n\n[Oscail {name}]({edit}) agus roghnaigh an API **Spook** i socruithe gach ceann acu, in aice le **Home Assistant**. Níl suim agat i mo chuid uirlisí ansin? Déan neamhaird den deisiúchán seo.\n\nSpook 👻 Do chara."
+            "description": "In {name}, tá an API **Home Assistant** roghnaithe ag na cinn seo, agus níl an API **Spook**.\n\n{assistants}\n\nBa ghnách le mo chuid uirlisí teacht in éineacht leis an API **Home Assistant**. Is API dá gcuid féin iad anois, **Spook**, agus ní fhaigheann cúntóir iad ach nuair atá sé sin roghnaithe.\n\n[Oscail {name}]({edit}) agus roghnaigh an API **Spook** i socruithe gach ceann acu, in aice le **Home Assistant**. Níl suim agat i mo chuid uirlisí ansin? Déan neamhaird den deisiúchán seo.\n\nSpook Do chara."
         },
         "spook_unusable_icon_files": {
             "title": "Ní féidir liom an comhad deilbhín {file} a úsáid",
@@ -2461,7 +2461,7 @@
                 "step": {
                     "init": {
                         "title": "Ní féidir liom an comhad deilbhín {file} a úsáid",
-                        "description": "Is deilbhín é gach comhad SVG san fhillteán `{folder}` de do chumraíocht, `{icon}` i gcás an chinn seo. Ní féidir liom é a úsáid mar atá sé.\n\n`{folder}/{file}`: {reason}.\n\nGo dtí go mbeidh mé in ann, taispeántar `{icon}` mar spás folamh, cibé áit a n-úsáidtear é.\n\nIs féidir liom é a ghlanadh suas i mo phainéal: cruthanna agus stríoca ina gcosáin líonta, claochluithe curtha i bhfeidhm, dathanna bainte, scálaithe don ghreille. Feiceann tú an toradh sula sábháiltear aon rud. Nó athraigh an comhad tú féin. Níl sé ceaptha a bheith ina dheilbhín? Bog amach as an bhfillteán é.\n\nSpook 👻 Do chara.",
+                        "description": "Is deilbhín é gach comhad SVG san fhillteán `{folder}` de do chumraíocht, `{icon}` i gcás an chinn seo. Ní féidir liom é a úsáid mar atá sé.\n\n`{folder}/{file}`: {reason}.\n\nGo dtí go mbeidh mé in ann, taispeántar `{icon}` mar spás folamh, cibé áit a n-úsáidtear é.\n\nIs féidir liom é a ghlanadh suas i mo phainéal: cruthanna agus stríoca ina gcosáin líonta, claochluithe curtha i bhfeidhm, dathanna bainte, scálaithe don ghreille. Feiceann tú an toradh sula sábháiltear aon rud. Nó athraigh an comhad tú féin. Níl sé ceaptha a bheith ina dheilbhín? Bog amach as an bhfillteán é.\n\nSpook Do chara.",
                         "menu_options": {
                             "clean_up": "Glan suas é i bpainéal Spook",
                             "manage": "Athróidh mé féin an comhad",
@@ -2478,64 +2478,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "Tá teimpléid ag [{helper}]({edit}) (`{entity_id}`) ina ghníomhartha nach féidir leo a bheith fíor riamh, cibé rud a tharlaíonn i do theach.\n\n{templates}\n\nMar atá siad scríofa, ní thagann `true` astu riamh. Stopann coinníoll le ceann acu an gníomh láithreach, agus ní chríochnaíonn fanacht ach ar a theorainn ama. In `not_to` nó `not_from`, críochnaíonn fanacht ar athrú ar bith.\n\nDe ghnáth is comharthaí athfhriotail timpeall an teimpléid, lúibíní slabhracha atá ar iarraidh, nó `on` san áit a dteastaíonn `true` ó choinníoll is cúis leis. Tá gach cúis liostaithe faoi Tuilleadh eolais.\n\n[Cuir an cúntóir teimpléid in eagar]({edit}) agus cuir ar gach teimpléad `true` a thabhairt nuair ba chóir dó a bheith fíor. Ní dhéanann truicear staide ná coinníoll staide teimpléad ina `to`, `from`, `not_to`, `not_from` ná `state` a rindreáil riamh: úsáid truicear teimpléid nó coinníoll teimpléid ansin ina ionad.\n\nSpook 👻 Do chara.",
+            "description": "Tá teimpléid ag [{helper}]({edit}) (`{entity_id}`) ina ghníomhartha nach féidir leo a bheith fíor riamh, cibé rud a tharlaíonn i do theach.\n\n{templates}\n\nMar atá siad scríofa, ní thagann `true` astu riamh. Stopann coinníoll le ceann acu an gníomh láithreach, agus ní chríochnaíonn fanacht ach ar a theorainn ama. In `not_to` nó `not_from`, críochnaíonn fanacht ar athrú ar bith.\n\nDe ghnáth is comharthaí athfhriotail timpeall an teimpléid, lúibíní slabhracha atá ar iarraidh, nó `on` san áit a dteastaíonn `true` ó choinníoll is cúis leis. Tá gach cúis liostaithe faoi Tuilleadh eolais.\n\n[Cuir an cúntóir teimpléid in eagar]({edit}) agus cuir ar gach teimpléad `true` a thabhairt nuair ba chóir dó a bheith fíor. Ní dhéanann truicear staide ná coinníoll staide teimpléad ina `to`, `from`, `not_to`, `not_from` ná `state` a rindreáil riamh: úsáid truicear teimpléid nó coinníoll teimpléid ansin ina ionad.\n\nSpook Do chara.",
             "title": "Tá teimpléid ag {helper} nach féidir leo a bheith fíor riamh"
         },
         "template_never_true_templates_yaml": {
-            "description": "Tá teimpléid ag {name} (`{entity_id}`) ina thruicir, ina choinníollacha nó ina ghníomhartha nach féidir leo a bheith fíor riamh, cibé rud a tharlaíonn i do theach.\n\n{templates}\n\nMar atá siad scríofa, ní thagann `true` astu riamh. Ní spreagann truicear le ceann acu riamh, mar sin ní nuashonraítear an t-aonán riamh. Ní bhíonn coinníoll fíor riamh, agus ní chríochnaíonn fanacht ach ar a theorainn ama. In `not_to` nó `not_from`, spreagann siad ar gach athrú.\n\nDe ghnáth is comharthaí athfhriotail timpeall an teimpléid, lúibíní slabhracha atá ar iarraidh, nó `on` san áit a dteastaíonn `true` ó choinníoll is cúis leis. Tá gach cúis liostaithe faoi Tuilleadh eolais.\n\nTá an t-aonán teimpléid seo i do chumraíocht YAML. Sa chuid `template:` di, cuir ar gach teimpléad `true` a thabhairt nuair ba chóir dó a bheith fíor, ansin athlódáil d'aonáin teimpléid. Ní dhéanann truicear staide ná coinníoll staide teimpléad ina `to`, `from`, `not_to`, `not_from` ná `state` a rindreáil riamh: úsáid truicear teimpléid nó coinníoll teimpléid ansin ina ionad.\n\nSpook 👻 Do chara.",
+            "description": "Tá teimpléid ag {name} (`{entity_id}`) ina thruicir, ina choinníollacha nó ina ghníomhartha nach féidir leo a bheith fíor riamh, cibé rud a tharlaíonn i do theach.\n\n{templates}\n\nMar atá siad scríofa, ní thagann `true` astu riamh. Ní spreagann truicear le ceann acu riamh, mar sin ní nuashonraítear an t-aonán riamh. Ní bhíonn coinníoll fíor riamh, agus ní chríochnaíonn fanacht ach ar a theorainn ama. In `not_to` nó `not_from`, spreagann siad ar gach athrú.\n\nDe ghnáth is comharthaí athfhriotail timpeall an teimpléid, lúibíní slabhracha atá ar iarraidh, nó `on` san áit a dteastaíonn `true` ó choinníoll is cúis leis. Tá gach cúis liostaithe faoi Tuilleadh eolais.\n\nTá an t-aonán teimpléid seo i do chumraíocht YAML. Sa chuid `template:` di, cuir ar gach teimpléad `true` a thabhairt nuair ba chóir dó a bheith fíor, ansin athlódáil d'aonáin teimpléid. Ní dhéanann truicear staide ná coinníoll staide teimpléad ina `to`, `from`, `not_to`, `not_from` ná `state` a rindreáil riamh: úsáid truicear teimpléid nó coinníoll teimpléid ansin ina ionad.\n\nSpook Do chara.",
             "title": "Tá teimpléid ag {name} nach féidir leo a bheith fíor riamh"
         },
         "template_unknown_area_references": {
-            "description": "Úsáideann [{helper}]({edit}) (`{entity_id}`) limistéir nár aimsigh mé i do theach.\n\n{areas}\n\nNí fhaigheann teimpléad a chuardaíonn ceann acu aon rud, agus scipeálann gníomh atá dírithe ar cheann acu é.\n\n[Cuir an cúntóir teimpléid in eagar]({edit}) agus roghnaigh na limistéir a bhí i gceist agat, nó bain na seancheannanna amach.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{helper}]({edit}) (`{entity_id}`) limistéir nár aimsigh mé i do theach.\n\n{areas}\n\nNí fhaigheann teimpléad a chuardaíonn ceann acu aon rud, agus scipeálann gníomh atá dírithe ar cheann acu é.\n\n[Cuir an cúntóir teimpléid in eagar]({edit}) agus roghnaigh na limistéir a bhí i gceist agat, nó bain na seancheannanna amach.\n\nSpook Do chara.",
             "title": "Úsáideann {helper} limistéir atá imithe"
         },
         "template_unknown_area_references_yaml": {
-            "description": "Úsáideann {name} (`{entity_id}`) limistéir nár aimsigh mé i do theach.\n\n{areas}\n\nNí fhaigheann teimpléad a chuardaíonn ceann acu aon rud, agus scipeálann gníomh atá dírithe ar cheann acu é.\n\nTá an t-aonán teimpléid seo i do chumraíocht YAML. Sa chuid `template:` di, roghnaigh na limistéir a bhí i gceist agat nó bain na seancheannanna amach, ansin athlódáil d'aonáin teimpléid.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann {name} (`{entity_id}`) limistéir nár aimsigh mé i do theach.\n\n{areas}\n\nNí fhaigheann teimpléad a chuardaíonn ceann acu aon rud, agus scipeálann gníomh atá dírithe ar cheann acu é.\n\nTá an t-aonán teimpléid seo i do chumraíocht YAML. Sa chuid `template:` di, roghnaigh na limistéir a bhí i gceist agat nó bain na seancheannanna amach, ansin athlódáil d'aonáin teimpléid.\n\nSpook Do chara.",
             "title": "Úsáideann {name} limistéir atá imithe"
         },
         "template_unknown_device_references": {
-            "description": "Úsáideann [{helper}]({edit}) (`{entity_id}`) gléasanna nár aimsigh mé i do theach.\n\n{devices}\n\nNí fhaigheann teimpléad a chuardaíonn ceann acu aon rud, scipeálann gníomh atá dírithe ar cheann acu é, agus cailleann cúntóir atá nasctha le ceann acu an nasc sin.\n\nCuireadh gléas nua in áit seanghléis an chuid is mó den am. [Cuir an cúntóir teimpléid in eagar]({edit}) agus roghnaigh an ceann nua, nó bain na seancheannanna amach.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{helper}]({edit}) (`{entity_id}`) gléasanna nár aimsigh mé i do theach.\n\n{devices}\n\nNí fhaigheann teimpléad a chuardaíonn ceann acu aon rud, scipeálann gníomh atá dírithe ar cheann acu é, agus cailleann cúntóir atá nasctha le ceann acu an nasc sin.\n\nCuireadh gléas nua in áit seanghléis an chuid is mó den am. [Cuir an cúntóir teimpléid in eagar]({edit}) agus roghnaigh an ceann nua, nó bain na seancheannanna amach.\n\nSpook Do chara.",
             "title": "Úsáideann {helper} gléasanna atá imithe"
         },
         "template_unknown_device_references_yaml": {
-            "description": "Úsáideann {name} (`{entity_id}`) gléasanna nár aimsigh mé i do theach.\n\n{devices}\n\nNí fhaigheann teimpléad a chuardaíonn ceann acu aon rud, agus scipeálann gníomh atá dírithe ar cheann acu é. Seiceáiltear truicear, coinníoll nó gníomh gléis nuair a lódáiltear d'aonáin teimpléid: tar éis an chéad athlódála nó an chéad atosaithe eile, d'fhéadfadh sé nach lódálfar an t-aonán seo, nó, i gcás truicir nó coinníll, aon cheann de d'aonáin teimpléid.\n\nTá an t-aonán teimpléid seo i do chumraíocht YAML. Sa chuid `template:` di, roghnaigh an gléas a tháinig ina n-áit nó bain na seancheannanna amach, ansin athlódáil d'aonáin teimpléid.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann {name} (`{entity_id}`) gléasanna nár aimsigh mé i do theach.\n\n{devices}\n\nNí fhaigheann teimpléad a chuardaíonn ceann acu aon rud, agus scipeálann gníomh atá dírithe ar cheann acu é. Seiceáiltear truicear, coinníoll nó gníomh gléis nuair a lódáiltear d'aonáin teimpléid: tar éis an chéad athlódála nó an chéad atosaithe eile, d'fhéadfadh sé nach lódálfar an t-aonán seo, nó, i gcás truicir nó coinníll, aon cheann de d'aonáin teimpléid.\n\nTá an t-aonán teimpléid seo i do chumraíocht YAML. Sa chuid `template:` di, roghnaigh an gléas a tháinig ina n-áit nó bain na seancheannanna amach, ansin athlódáil d'aonáin teimpléid.\n\nSpook Do chara.",
             "title": "Úsáideann {name} gléasanna atá imithe"
         },
         "template_unknown_floor_references": {
-            "description": "Úsáideann [{helper}]({edit}) (`{entity_id}`) urláir nár aimsigh mé i do theach.\n\n{floors}\n\nNí fhaigheann teimpléad a chuardaíonn ceann acu aon rud, agus scipeálann gníomh atá dírithe ar cheann acu é.\n\n[Cuir an cúntóir teimpléid in eagar]({edit}) agus roghnaigh na hurláir a bhí i gceist agat, nó bain na seancheannanna amach.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{helper}]({edit}) (`{entity_id}`) urláir nár aimsigh mé i do theach.\n\n{floors}\n\nNí fhaigheann teimpléad a chuardaíonn ceann acu aon rud, agus scipeálann gníomh atá dírithe ar cheann acu é.\n\n[Cuir an cúntóir teimpléid in eagar]({edit}) agus roghnaigh na hurláir a bhí i gceist agat, nó bain na seancheannanna amach.\n\nSpook Do chara.",
             "title": "Úsáideann {helper} urláir atá imithe"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "Úsáideann {name} (`{entity_id}`) urláir nár aimsigh mé i do theach.\n\n{floors}\n\nNí fhaigheann teimpléad a chuardaíonn ceann acu aon rud, agus scipeálann gníomh atá dírithe ar cheann acu é.\n\nTá an t-aonán teimpléid seo i do chumraíocht YAML. Sa chuid `template:` di, roghnaigh na hurláir a bhí i gceist agat nó bain na seancheannanna amach, ansin athlódáil d'aonáin teimpléid.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann {name} (`{entity_id}`) urláir nár aimsigh mé i do theach.\n\n{floors}\n\nNí fhaigheann teimpléad a chuardaíonn ceann acu aon rud, agus scipeálann gníomh atá dírithe ar cheann acu é.\n\nTá an t-aonán teimpléid seo i do chumraíocht YAML. Sa chuid `template:` di, roghnaigh na hurláir a bhí i gceist agat nó bain na seancheannanna amach, ansin athlódáil d'aonáin teimpléid.\n\nSpook Do chara.",
             "title": "Úsáideann {name} urláir atá imithe"
         },
         "template_unknown_label_references": {
-            "description": "Úsáideann [{helper}]({edit}) (`{entity_id}`) lipéid nár aimsigh mé i do theach.\n\n{labels}\n\nNí fhaigheann teimpléad a chuardaíonn ceann acu aon rud, agus scipeálann gníomh atá dírithe ar cheann acu é.\n\n[Cuir an cúntóir teimpléid in eagar]({edit}) agus roghnaigh na lipéid a bhí i gceist agat, nó bain na seancheannanna amach.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann [{helper}]({edit}) (`{entity_id}`) lipéid nár aimsigh mé i do theach.\n\n{labels}\n\nNí fhaigheann teimpléad a chuardaíonn ceann acu aon rud, agus scipeálann gníomh atá dírithe ar cheann acu é.\n\n[Cuir an cúntóir teimpléid in eagar]({edit}) agus roghnaigh na lipéid a bhí i gceist agat, nó bain na seancheannanna amach.\n\nSpook Do chara.",
             "title": "Úsáideann {helper} lipéid atá imithe"
         },
         "template_unknown_label_references_yaml": {
-            "description": "Úsáideann {name} (`{entity_id}`) lipéid nár aimsigh mé i do theach.\n\n{labels}\n\nNí fhaigheann teimpléad a chuardaíonn ceann acu aon rud, agus scipeálann gníomh atá dírithe ar cheann acu é.\n\nTá an t-aonán teimpléid seo i do chumraíocht YAML. Sa chuid `template:` di, roghnaigh na lipéid a bhí i gceist agat nó bain na seancheannanna amach, ansin athlódáil d'aonáin teimpléid.\n\nSpook 👻 Do chara.",
+            "description": "Úsáideann {name} (`{entity_id}`) lipéid nár aimsigh mé i do theach.\n\n{labels}\n\nNí fhaigheann teimpléad a chuardaíonn ceann acu aon rud, agus scipeálann gníomh atá dírithe ar cheann acu é.\n\nTá an t-aonán teimpléid seo i do chumraíocht YAML. Sa chuid `template:` di, roghnaigh na lipéid a bhí i gceist agat nó bain na seancheannanna amach, ansin athlódáil d'aonáin teimpléid.\n\nSpook Do chara.",
             "title": "Úsáideann {name} lipéid atá imithe"
         },
         "template_unknown_state_references": {
-            "description": "Seiceálann [{helper}]({edit}) (`{entity_id}`) staideanna nach bhfaca mé.\n\n{states}\n\nNí bhíonn teimpléad a chuireann aonán i gcomparáid le ceann acu seo fíor riamh, agus ní bhíonn coinníoll ina ghníomhartha atá ag lorg ceann acu fíor riamh.\n\n[Cuir an cúntóir teimpléid in eagar]({edit}) agus seiceáil an litriú i gcoinne fhíorstaid an aonáin. Ní hionann `On` agus `on`.\n\nSpook 👻 Do chara.",
+            "description": "Seiceálann [{helper}]({edit}) (`{entity_id}`) staideanna nach bhfaca mé.\n\n{states}\n\nNí bhíonn teimpléad a chuireann aonán i gcomparáid le ceann acu seo fíor riamh, agus ní bhíonn coinníoll ina ghníomhartha atá ag lorg ceann acu fíor riamh.\n\n[Cuir an cúntóir teimpléid in eagar]({edit}) agus seiceáil an litriú i gcoinne fhíorstaid an aonáin. Ní hionann `On` agus `on`.\n\nSpook Do chara.",
             "title": "Seiceálann {helper} staideanna nach bhfaca mé"
         },
         "template_unknown_state_references_yaml": {
-            "description": "Seiceálann {name} (`{entity_id}`) staideanna nach bhfaca mé.\n\n{states}\n\nNí bhíonn teimpléad a chuireann aonán i gcomparáid le ceann acu seo fíor riamh, ní spreagann truicear atá ag fanacht ar cheann acu riamh, agus ní bhíonn coinníoll atá ag lorg ceann acu fíor riamh.\n\nTá an t-aonán teimpléid seo i do chumraíocht YAML. Sa chuid `template:` di, seiceáil an litriú i gcoinne fhíorstaid an aonáin, ansin athlódáil d'aonáin teimpléid. Ní hionann `On` agus `on`.\n\nSpook 👻 Do chara.",
+            "description": "Seiceálann {name} (`{entity_id}`) staideanna nach bhfaca mé.\n\n{states}\n\nNí bhíonn teimpléad a chuireann aonán i gcomparáid le ceann acu seo fíor riamh, ní spreagann truicear atá ag fanacht ar cheann acu riamh, agus ní bhíonn coinníoll atá ag lorg ceann acu fíor riamh.\n\nTá an t-aonán teimpléid seo i do chumraíocht YAML. Sa chuid `template:` di, seiceáil an litriú i gcoinne fhíorstaid an aonáin, ansin athlódáil d'aonáin teimpléid. Ní hionann `On` agus `on`.\n\nSpook Do chara.",
             "title": "Seiceálann {name} staideanna nach bhfaca mé"
         },
         "unknown_integration_entities": {
             "title": "Aonáin a d'fhág {domain} ina dhiaidh",
-            "description": "Ní féidir le Home Assistant an comhtháthú `{domain}` a aimsiú, agus tá na haonáin seo leis aige fós.\n\n{entities}\n\nNí nuashonraíonn aon rud iad a thuilleadh. De ghnáth baineadh an comhtháthú as `custom_components`, tá bac ar a leagan, nó ní féidir a mhanifest a léamh. Sa dá chás dheireanacha, logálann Home Assistant earráid gach uair a thosaíonn sé.\n\nAn bhfuil tú fós á úsáid? Suiteáil arís é, nó leagan nach bhfuil bac air, agus atosaigh Home Assistant. Réidh leis? Scrios gach aonán ar an [leathanach Aonáin](/config/entities): roghnaigh é, oscail a shocruithe, agus roghnaigh **Scrios**.\n\nSpook 👻 Do chara."
+            "description": "Ní féidir le Home Assistant an comhtháthú `{domain}` a aimsiú, agus tá na haonáin seo leis aige fós.\n\n{entities}\n\nNí nuashonraíonn aon rud iad a thuilleadh. De ghnáth baineadh an comhtháthú as `custom_components`, tá bac ar a leagan, nó ní féidir a mhanifest a léamh. Sa dá chás dheireanacha, logálann Home Assistant earráid gach uair a thosaíonn sé.\n\nAn bhfuil tú fós á úsáid? Suiteáil arís é, nó leagan nach bhfuil bac air, agus atosaigh Home Assistant. Réidh leis? Scrios gach aonán ar an [leathanach Aonáin](/config/entities): roghnaigh é, oscail a shocruithe, agus roghnaigh **Scrios**.\n\nSpook Do chara."
         },
         "unknown_integration_option_references": {
             "title": "Úsáideann {title} aonáin atá imithe ina roghanna",
-            "description": "Úsáideann roghanna {title} ({integration}) aonáin atá imithe.\n\n{entities}\n\nNí chloiseann comhtháthú faoi aonán ina roghanna a scriosadh nó a athainmníodh. Leanann sé air ag obair le ceann nach bhfuil ann.\n\nOscail an [comhtháthú {integration}](/config/integrations/integration/{domain}), roghnaigh **Cumraigh** ar {title}, agus roghnaigh na haonáin ba chóir dó a úsáid anois. Ní athraím roghanna comhtháthaithe eile.\n\nSpook 👻 Do chara."
+            "description": "Úsáideann roghanna {title} ({integration}) aonáin atá imithe.\n\n{entities}\n\nNí chloiseann comhtháthú faoi aonán ina roghanna a scriosadh nó a athainmníodh. Leanann sé air ag obair le ceann nach bhfuil ann.\n\nOscail an [comhtháthú {integration}](/config/integrations/integration/{domain}), roghnaigh **Cumraigh** ar {title}, agus roghnaigh na haonáin ba chóir dó a úsáid anois. Ní athraím roghanna comhtháthaithe eile.\n\nSpook Do chara."
         },
         "unknown_yaml_helper_sources": {
             "title": "Úsáideann {helper} aonáin foinse nach bhfuair mé",
-            "description": "Úsáideann an cúntóir {helper} (`{domain}`, `{entity_id}`) aonáin foinse nach bhfuair mé.\n\n{sources}\n\nGan a fhoinsí ní oibríonn an cúntóir seo. Tá an chuma chéanna ar fhoinse ó chomhtháthú atá fós ag tosú: sa chás sin imíonn an deisiúchán seo as a stuaim féin.\n\nI do chumraíocht YAML, dírigh an cúntóir ar an aonán a tháinig ina áit, nó bain an cúntóir. Ansin atosaigh Home Assistant, nó athlódáil an cúntóir más féidir é a athlódáil.\n\nSpook 👻 Do chara."
+            "description": "Úsáideann an cúntóir {helper} (`{domain}`, `{entity_id}`) aonáin foinse nach bhfuair mé.\n\n{sources}\n\nGan a fhoinsí ní oibríonn an cúntóir seo. Tá an chuma chéanna ar fhoinse ó chomhtháthú atá fós ag tosú: sa chás sin imíonn an deisiúchán seo as a stuaim féin.\n\nI do chumraíocht YAML, dírigh an cúntóir ar an aonán a tháinig ina áit, nó bain an cúntóir. Ansin atosaigh Home Assistant, nó athlódáil an cúntóir más féidir é a athlódáil.\n\nSpook Do chara."
         },
         "unused_custom_integrations": {
             "title": "Tá {integration} suiteáilte, agus níl aon rud á úsáid",
@@ -2543,7 +2543,7 @@
                 "step": {
                     "init": {
                         "title": "Tá {integration} suiteáilte, agus níl aon rud á úsáid",
-                        "description": "Tá an comhtháthú saincheaptha {integration} (`{domain}`) suiteáilte ó {since}, nó níos faide, agus níl aon rud á úsáid. Níl sé curtha leis ar an leathanach Comhtháthaithe, níl sé i do chumraíocht YAML, agus níl sé ag teastáil ó aon chomhtháthú eile.\n\nShuiteáil tú ón Margadh é. Nach bhfuil sé uait a thuilleadh? Roghnaigh **Bain é tríd an Margadh**. Seiceálaim uair amháin eile nach bhfuil aon rud á úsáid, ansin cuirim ar an Margadh é a dhíshuiteáil, díreach mar ar [a leathanach sa Mhargadh](/marketplace/repository/{repository_id}).\n\nAn bhfuil sé ar intinn agat fós é a úsáid? Coinnigh é, agus fágfaidh mé mar atá é.\n\nSpook 👻 Do chara.",
+                        "description": "Tá an comhtháthú saincheaptha {integration} (`{domain}`) suiteáilte ó {since}, nó níos faide, agus níl aon rud á úsáid. Níl sé curtha leis ar an leathanach Comhtháthaithe, níl sé i do chumraíocht YAML, agus níl sé ag teastáil ó aon chomhtháthú eile.\n\nShuiteáil tú ón Margadh é. Nach bhfuil sé uait a thuilleadh? Roghnaigh **Bain é tríd an Margadh**. Seiceálaim uair amháin eile nach bhfuil aon rud á úsáid, ansin cuirim ar an Margadh é a dhíshuiteáil, díreach mar ar [a leathanach sa Mhargadh](/marketplace/repository/{repository_id}).\n\nAn bhfuil sé ar intinn agat fós é a úsáid? Coinnigh é, agus fágfaidh mé mar atá é.\n\nSpook Do chara.",
                         "menu_options": {
                             "remove": "Bain é tríd an Margadh",
                             "ignore": "Coinnigh é, ná habair liom é arís",
@@ -2560,7 +2560,7 @@
                     "ignored_entry": "Tá iontráil a ndearnadh neamhaird di fós ag {integration} ar an [leathanach Comhtháthaithe](/config/integrations/dashboard), agus coinníonn an Margadh comhtháthú a bhfuil iontráil de chineál ar bith aige. Scrios an iontráil sin ar dtús, ansin bain triail eile as."
                 },
                 "create_entry": {
-                    "removed": "Dhíshuiteáil an Margadh {integration}. Nuair a theastaíonn atosú ó Home Assistant chun críochnú, iarrann an Margadh ceann faoi Deisiúcháin.\n\nSpook 👻 Do chara."
+                    "removed": "Dhíshuiteáil an Margadh {integration}. Nuair a theastaíonn atosú ó Home Assistant chun críochnú, iarrann an Margadh ceann faoi Deisiúcháin.\n\nSpook Do chara."
                 }
             }
         },
@@ -2570,7 +2570,7 @@
                 "step": {
                     "init": {
                         "title": "Tá {integration} suiteáilte, agus níl aon rud á úsáid",
-                        "description": "Tá an comhtháthú saincheaptha {integration} (`{domain}`) suiteáilte ó {since}, nó níos faide, agus níl aon rud á úsáid. Níl sé curtha leis ar an leathanach Comhtháthaithe, níl sé i do chumraíocht YAML, agus níl sé ag teastáil ó aon chomhtháthú eile.\n\nTá sé ina chónaí san fhillteán `{folder}` i do chumraíocht. Nach bhfuil sé uait a thuilleadh? Roghnaigh **Bain an fillteán seo**. Seiceálaim uair amháin eile nach bhfuil aon rud á úsáid, ansin bainim an fillteán. Críochnaíonn atosú Home Assistant an obair.\n\nAn bhfuil sé ar intinn agat fós é a úsáid? Coinnigh é, agus fágfaidh mé mar atá é.\n\nSpook 👻 Do chara.",
+                        "description": "Tá an comhtháthú saincheaptha {integration} (`{domain}`) suiteáilte ó {since}, nó níos faide, agus níl aon rud á úsáid. Níl sé curtha leis ar an leathanach Comhtháthaithe, níl sé i do chumraíocht YAML, agus níl sé ag teastáil ó aon chomhtháthú eile.\n\nTá sé ina chónaí san fhillteán `{folder}` i do chumraíocht. Nach bhfuil sé uait a thuilleadh? Roghnaigh **Bain an fillteán seo**. Seiceálaim uair amháin eile nach bhfuil aon rud á úsáid, ansin bainim an fillteán. Críochnaíonn atosú Home Assistant an obair.\n\nAn bhfuil sé ar intinn agat fós é a úsáid? Coinnigh é, agus fágfaidh mé mar atá é.\n\nSpook Do chara.",
                         "menu_options": {
                             "remove": "Bain an fillteán seo",
                             "ignore": "Coinnigh é, ná habair liom é arís",
@@ -2588,7 +2588,7 @@
                     "failed": "Níor éirigh liom an fillteán `{folder}` a bhaint. Tá an fáth sa loga. Bain tú féin é, agus atosaigh Home Assistant."
                 },
                 "create_entry": {
-                    "removed": "Bhain mé an fillteán `{folder}`. Atosaigh Home Assistant chun críochnú: go dtí sin, liostaíonn sé {integration} mar shuiteáilte fós.\n\nSpook 👻 Do chara."
+                    "removed": "Bhain mé an fillteán `{folder}`. Atosaigh Home Assistant chun críochnú: go dtí sin, liostaíonn sé {integration} mar shuiteáilte fós.\n\nSpook Do chara."
                 }
             }
         },
@@ -2596,13 +2596,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Táim ag breathnú thart ar do theach den chéad uair. Taispeántar a bhfaighim anseo i nDeisiúcháin, díreach faoin nóta seo.\n\nBhí sé ar fad ann sular tháinig mé. Níor bhris aon rud inniu, agus níl aon chuid de práinneach. Tóg d'am.\n\nOscailte faoi láthair: {count}\n\nIs é [mo phainéal](/spook/repairs) an bealach is éasca tríothu: liosta amháin, le brí gach ceann acu, agus bealach chun an rud is cuma leat faoi a scipeáil. Nó téigh tríothu ceann ar cheann, anseo féin.\n\nRoghnaigh **Tuigim** chun an nóta seo a chur i leataobh. Tar éis seachtaine, imíonn sé as a stuaim féin.\n\nSpook 👻 Do chara.",
+                        "description": "Táim ag breathnú thart ar do theach den chéad uair. Taispeántar a bhfaighim anseo i nDeisiúcháin, díreach faoin nóta seo.\n\nBhí sé ar fad ann sular tháinig mé. Níor bhris aon rud inniu, agus níl aon chuid de práinneach. Tóg d'am.\n\nOscailte faoi láthair: {count}\n\nIs é [mo phainéal](/spook/repairs) an bealach is éasca tríothu: liosta amháin, le brí gach ceann acu, agus bealach chun an rud is cuma leat faoi a scipeáil. Nó téigh tríothu ceann ar cheann, anseo féin.\n\nRoghnaigh **Tuigim** chun an nóta seo a chur i leataobh. Tar éis seachtaine, imíonn sé as a stuaim féin.\n\nSpook Do chara.",
                         "submit": "Tuigim",
-                        "title": "Bhog Spook isteach 👻"
+                        "title": "Bhog Spook isteach"
                     }
                 },
                 "create_entry": {
-                    "default": "Nóta curtha i leataobh. Fanann a bhfuair mé anseo i nDeisiúcháin, agus i [mo phainéal](/spook/repairs).\n\nSpook 👻 Do chara."
+                    "default": "Nóta curtha i leataobh. Fanann a bhfuair mé anseo i nDeisiúcháin, agus i [mo phainéal](/spook/repairs).\n\nSpook Do chara."
                 }
             },
             "title": "Bhog Spook isteach: tosaigh anseo"
@@ -8867,10 +8867,10 @@
                 "label": "Roghnaigh dath"
             },
             "format": {
-                "label": "👻 Formáidigh an teimpléad"
+                "label": "Formáidigh an teimpléad"
             },
             "problems": {
-                "label": "👻 Taispeáin {count} fadhb a aimsíodh"
+                "label": "Taispeáin {count} fadhb a aimsíodh"
             },
             "action_help": {
                 "required": "Riachtanach",

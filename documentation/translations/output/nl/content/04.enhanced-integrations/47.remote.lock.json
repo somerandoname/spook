@@ -43,7 +43,7 @@
       "source": "35511680723a71b4",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Remote: Turn on for 👻": "Afstandsbediening: Aanzetten voor 👻",
+        "Remote: Turn on for": "Afstandsbediening: Aanzetten voor",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Save": "Opslaan",
@@ -69,7 +69,7 @@
       "source": "64cbbfcffcdda537",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Remote: Turn off for 👻": "Afstandsbediening: Uitzetten voor 👻",
+        "Remote: Turn off for": "Afstandsbediening: Uitzetten voor",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Save": "Opslaan",
@@ -95,8 +95,8 @@
       "source": "12f050cf91e8d634",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Remote: Next activity 👻": "Afstandsbediening: Volgende activiteit 👻",
-        "Remote: Previous activity 👻": "Afstandsbediening: Vorige activiteit 👻",
+        "Remote: Next activity": "Afstandsbediening: Volgende activiteit",
+        "Remote: Previous activity": "Afstandsbediening: Vorige activiteit",
         "Targets": "Doelen",
         "Cycle": "Cyclisch",
         "Options": "Opties",

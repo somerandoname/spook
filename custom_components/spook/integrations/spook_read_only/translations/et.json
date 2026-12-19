@@ -10,7 +10,7 @@
                     "entity_id": "Lukk, kardin, ventiil, lüliti, valgusti või muu sarnane, mida näidata. Koopia järgib originaali, aga ei saa seda juhtida."
                 },
                 "description": "See abiline näitab luku, garaažiukse või lüliti olekut, aga ei saa seda muuta. Pane koopia töölauale või avalda see häälassistendile ja originaal jääb käeulatusest välja.",
-                "title": "Kirjutuskaitstud koopia 👻"
+                "title": "Kirjutuskaitstud koopia"
             }
         }
     },
@@ -23,9 +23,9 @@
                 "data_description": {
                     "entity_id": "Lukk, kardin, ventiil, lüliti, valgusti või muu sarnane, mida näidata. Koopia järgib originaali, aga ei saa seda juhtida."
                 },
-                "title": "Kirjutuskaitstud koopia 👻"
+                "title": "Kirjutuskaitstud koopia"
             }
         }
     },
-    "title": "Kirjutuskaitstud koopia 👻"
+    "title": "Kirjutuskaitstud koopia"
 }

@@ -24,7 +24,7 @@
                     "target": "Entiteiten, apparaten, romten, ferdjippingen of labels. Ferburgen, konfiguraasje- en diagnostyske entiteiten telle allinnich mei ast se sels kiest, of as se lid binne fan in groep yn de seleksje. In groep telt syn leden, nea himsels."
                 },
                 "description": "Dizze helper telt de entiteiten dy't oan in regel foldogge: hoefolle lampen oan binne, hoefolle ruten iepen steane of hoefolle dingen net beskikber binne. Do krijst in sensor mei it oantal, en in binêre sensor dy't oan is sa gau't der in entiteit meitelt.",
-                "title": "Telling 👻"
+                "title": "Telling"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "Foar \"Ien fan dizze steaten is\", lykas `on` of `open`.",
                     "target": "Entiteiten, apparaten, romten, ferdjippingen of labels. Ferburgen, konfiguraasje- en diagnostyske entiteiten telle allinnich mei ast se sels kiest, of as se lid binne fan in groep yn de seleksje. In groep telt syn leden, nea himsels."
                 },
-                "title": "Telling 👻"
+                "title": "Telling"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Telling 👻"
+    "title": "Telling"
 }

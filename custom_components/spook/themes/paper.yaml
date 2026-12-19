@@ -8,7 +8,7 @@
 #
 # Every bit of text reads at level AA, 4.5:1 or more, apart from
 # grayed-out text.
-Paper 👻:
+Paper:
   # The blue of a fountain pen at 40, lifted for the night at 60, and the
   # steps of the frontend around them.
   ha-color-primary-05: "#00133d"

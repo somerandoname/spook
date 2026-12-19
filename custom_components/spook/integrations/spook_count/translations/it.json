@@ -24,7 +24,7 @@
                     "target": "Entità, dispositivi, aree, piani o etichette. Le entità nascoste, di configurazione e di diagnostica contano solo se le scegli tu, o se fanno parte di un gruppo nella selezione. Un gruppo conta i suoi membri, mai se stesso."
                 },
                 "description": "Questo aiutante conta le entità che rispettano una regola: quante luci sono accese, quante finestre sono aperte o quante cose non sono disponibili. Ottieni un sensore con il totale, e un sensore binario che è acceso quando almeno un'entità conta.",
-                "title": "Conteggio 👻"
+                "title": "Conteggio"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "Per \"È in uno di questi stati\", come `on` o `open`.",
                     "target": "Entità, dispositivi, aree, piani o etichette. Le entità nascoste, di configurazione e di diagnostica contano solo se le scegli tu, o se fanno parte di un gruppo nella selezione. Un gruppo conta i suoi membri, mai se stesso."
                 },
-                "title": "Conteggio 👻"
+                "title": "Conteggio"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Conteggio 👻"
+    "title": "Conteggio"
 }

@@ -42,7 +42,7 @@
       "source": "3e2807ab41af6586",
       "glossary": {
         "Add action": "アクションを追加",
-        "Calendar: Find events 👻": "カレンダー: イベントを検索 👻",
+        "Calendar: Find events": "カレンダー: イベントを検索",
         "Targets": "対象",
         "Search": "検索",
         "Duration": "期間",
@@ -89,7 +89,7 @@
       "source": "ea2914a84fc7ff2a",
       "glossary": {
         "Add action": "アクションを追加",
-        "Calendar: Delete event 👻": "カレンダー: イベントを削除 👻",
+        "Calendar: Delete event": "カレンダー: イベントを削除",
         "Targets": "対象",
         "Summary": "概要",
         "Duration": "期間",
@@ -131,7 +131,7 @@
       "source": "3bfca617ca19a4fa",
       "glossary": {
         "Add action": "アクションを追加",
-        "Calendar: Update event 👻": "カレンダー: イベントを更新 👻",
+        "Calendar: Update event": "カレンダー: イベントを更新",
         "Targets": "対象",
         "Summary": "概要",
         "Duration": "期間",

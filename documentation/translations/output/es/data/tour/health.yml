@@ -13,7 +13,7 @@ menu:
   description: Un número para cómo está tu casa.
 
 hero:
-  headline: ¿Qué tal está la casa? 👻
+  headline: ¿Qué tal está la casa?
   title: Un número para toda tu casa.
   description: Más de 120 comprobaciones miran lo que has construido, lo que se ejecuta, las actualizaciones, las copias de seguridad, la seguridad y la máquina que hay debajo. Solo cuesta puntos lo que está mal. Spook lo convierte en un número de 0 a 100, con su estado de ánimo encima, y te dice qué es lo que más le animaría.
   screenshot: panel-guide-home

@@ -45,7 +45,7 @@
       "source": "0f957052f3ffd48b",
       "glossary": {
         "Add action": "アクションを追加",
-        "Timer: Create a timer 👻": "タイマー: タイマーを作成 👻",
+        "Timer: Create a timer": "タイマー: タイマーを作成",
         "Name": "名前",
         "Duration": "期間",
         "Timer entity ID": "タイマーのエンティティ ID",
@@ -92,7 +92,7 @@
       "source": "d7e9e085425b10f6",
       "glossary": {
         "Add action": "アクションを追加",
-        "Timer: Delete a timer 👻": "タイマー: タイマーを削除 👻",
+        "Timer: Delete a timer": "タイマー: タイマーを削除",
         "Entity ID": "エンティティ ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -135,7 +135,7 @@
       "source": "503771ffd39f065c",
       "glossary": {
         "Add action": "アクションを追加",
-        "Timer: Update a timer 👻": "タイマー: タイマーを更新 👻",
+        "Timer: Update a timer": "タイマー: タイマーを更新",
         "Targets": "対象",
         "Name": "名前",
         "Duration": "期間",
@@ -183,7 +183,7 @@
       "source": "4ee0679030720850",
       "glossary": {
         "Add action": "アクションを追加",
-        "Timer: Set duration 👻": "タイマー: 期間を設定 👻",
+        "Timer: Set duration": "タイマー: 期間を設定",
         "Targets": "対象",
         "Duration": "期間",
         "Save": "保存",
@@ -222,7 +222,7 @@
       "source": "11d64153608d6c30",
       "glossary": {
         "Add action": "アクションを追加",
-        "Timer: Set remaining time 👻": "タイマー: 残り時間を設定 👻",
+        "Timer: Set remaining time": "タイマー: 残り時間を設定",
         "Targets": "対象",
         "Remaining time": "残り時間",
         "Mode": "モード",

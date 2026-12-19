@@ -7,7 +7,7 @@
                     "hide_source": "Sakrij izvorni entitet",
                     "name": "Ime"
                 },
-                "title": "Obrnite 👻"
+                "title": "Obrnite"
             },
             "switch": {
                 "data": {
@@ -15,7 +15,7 @@
                     "hide_source": "Sakrij izvorni entitet",
                     "name": "Ime"
                 },
-                "title": "Obrnite 👻"
+                "title": "Obrnite"
             },
             "user": {
                 "description": "Ovaj pomoćnik vam omogućuje da promijenite ponašanje entiteta. Na primjer, inverzija otvaranja/zatvaranja ili uključivanja/isključivanja binarnih senzora i prekidača.",
@@ -23,7 +23,7 @@
                     "binary_sensor": "Obrnite binarni senzor",
                     "switch": "Obrnite prekidač"
                 },
-                "title": "Obrnite 👻"
+                "title": "Obrnite"
             }
         }
     },
@@ -35,7 +35,7 @@
                     "hide_source": "Sakrij izvorni entitet",
                     "name": "Ime"
                 },
-                "title": "Obrnite 👻"
+                "title": "Obrnite"
             },
             "switch": {
                 "data": {
@@ -43,9 +43,9 @@
                     "hide_source": "Sakrij izvorni entitet",
                     "name": "Ime"
                 },
-                "title": "Obrnite 👻"
+                "title": "Obrnite"
             }
         }
     },
-    "title": "Obrnite 👻"
+    "title": "Obrnite"
 }

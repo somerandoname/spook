@@ -81,7 +81,7 @@
   },
   "footer": {
     "tagline": "A scary powerful toolbox for Home Assistant. But don't be scared, Spook is your homie.",
-    "madeWith": "Made with ❤️ by",
+    "madeWith": "Made with by",
     "notAffiliated": "Not affiliated with, endorsed or supported by the Home Assistant project.",
     "columns": {
       "tour": "Tour",
@@ -125,9 +125,9 @@
       "condition": "{count} condition | {count} conditions"
     },
     "none": {
-      "action": "No action matches that. Not yet, anyway. 👻",
-      "trigger": "No trigger matches that. Not yet, anyway. 👻",
-      "condition": "No condition matches that. Not yet, anyway. 👻"
+      "action": "No action matches that. Not yet, anyway.",
+      "trigger": "No trigger matches that. Not yet, anyway.",
+      "condition": "No condition matches that. Not yet, anyway."
     },
     "shown": "{shown} of {total}",
     "clear": "Clear",
@@ -139,7 +139,7 @@
     "lookUp": "Look up a word",
     "words": "{count} word | {count} words",
     "letters": "Letters",
-    "noWord": "Not a word we know. Yet. 👻"
+    "noWord": "Not a word we know. Yet."
   },
   "hub": {
     "panel": "Spook's panel",
@@ -241,7 +241,7 @@
   "agentTools": {
     "find": "Find a tool",
     "count": "{count} tool | {count} tools",
-    "none": "No tool matches that. Not yet, anyway. 👻",
+    "none": "No tool matches that. Not yet, anyway.",
     "asksFirst": "Asks first",
     "needs": "Needs {integration}",
     "kinds": {
@@ -344,7 +344,7 @@
       "rainbow": "Rainbow"
     },
     "shown": "{shown} of {total} themes",
-    "none": "No theme is all of that. Not yet, anyway. 👻",
+    "none": "No theme is all of that. Not yet, anyway.",
     "reset": "Show every theme"
   },
   "themeSwatches": {
@@ -377,13 +377,13 @@
   },
   "home": {
     "meta": {
-      "title": "Spook 👻 A scary powerful toolbox for Home Assistant",
-      "description": "Spook is a scary powerful toolbox for Home Assistant 👻 Hundreds of extras: actions, helpers, themes, icons, a dashboard, and a score that tells you how your home is doing."
+      "title": "Spook A scary powerful toolbox for Home Assistant",
+      "description": "Spook is a scary powerful toolbox for Home Assistant Hundreds of extras: actions, helpers, themes, icons, a dashboard, and a score that tells you how your home is doing."
     },
     "headline": "A scary powerful toolbox{br}for Home Assistant",
     "titleStart": "Scary powerful.",
     "titleEnd": "Your homie.",
-    "description": "Hi! I'm Spook 👻 Hundreds of extras for your Home Assistant: actions, helpers, themes, icons and more. I also tell you when something quietly broke.",
+    "description": "Hi! I'm Spook Hundreds of extras for your Home Assistant: actions, helpers, themes, icons and more. I also tell you when something quietly broke.",
     "free": "Free & MIT licensed",
     "requires": "Home Assistant 2026.12.1 or newer",
     "noYaml": "No YAML needed",
@@ -399,7 +399,7 @@
     "madeBy": "Made by {frenck}, who also works on Home Assistant itself.",
     "estimate": "Estimated from Home Assistant's opt-in analytics: about one in four installations shares its data, so the count there is multiplied by four.",
     "problem": {
-      "headline": "Sound familiar? 🫣",
+      "headline": "Sound familiar?",
       "title": "Homes change. Quietly.",
       "lamp": "You replaced a lamp. Three automations still point at the old one.",
       "plug": "You removed a plug last spring. Your dashboard still shows it.",
@@ -413,7 +413,7 @@
       "repairs": "problems it finds"
     },
     "repairs": {
-      "headline": "Repairs 🔦",
+      "headline": "Repairs",
       "title": "I find it. Sometimes I fix it too.",
       "description": "I look through your automations, scripts and dashboards for things that are gone, and put what I find where you already look: Home Assistant's repairs. {count} kinds of problems. Some come with a button that fixes it.",
       "alt": "A repair from Spook in Home Assistant: “Spook has found a ghost in your automations”, for the Doorbell flash automation, which still uses a device that no longer exists.",
@@ -423,7 +423,7 @@
       "discoveryLink": "How discovery works"
     },
     "happiness": {
-      "headline": "Happiness 💛",
+      "headline": "Happiness",
       "title": "How is your home doing?",
       "description": "One number from 0 to 100, and a ghost with a mood to match. Is Home Assistant up to date? Is there a backup that works? Are batteries running low? When the number drops, I tell you why, and what to fix first.",
       "alt": "Spook's happiness card on a dashboard: the ghost, happy, at 88 percent, and six lenses, two of them with something to look at.",
@@ -431,14 +431,14 @@
       "panel": "Spook's panel"
     },
     "xray": {
-      "headline": "X-ray 🩻",
+      "headline": "X-ray",
       "title": "I see right through your walls.",
       "description": "X-ray draws your home as a house: every floor, every room, and a square for every device. See what is not reachable, which battery runs low, and what uses that one lamp before you replace it. X-ray only looks, it changes nothing.",
       "alt": "X-ray in Spook's panel: a house with three floors, a square for every device in each room, and the garden under the house. Next to it, the counts of the home and what is worth a look, like four devices that are not reachable and two low batteries.",
       "more": "How X-ray works"
     },
     "automations": {
-      "headline": "Triggers, conditions and actions ⚡",
+      "headline": "Triggers, conditions and actions",
       "title": "Teach your automations new tricks.",
       "description": "You pick them in the automation editor you already know, fill them in, and save. Rather write YAML? That works too.",
       "snooze": "Turn an automation off for two hours. It comes back on by itself.",
@@ -454,14 +454,14 @@
       "alt": "The automation in the Home Assistant editor, using Spook's cron schedule trigger and cooldown condition."
     },
     "helpers": {
-      "headline": "Helpers 🧩",
+      "headline": "Helpers",
       "title": "Little helpers for little annoyances.",
       "description": "{count} helpers, set up in the Home Assistant interface. Flip a switch that works the wrong way round. Correct a thermometer that reads a degree too high. Know since when the door has been shut. Keep track of when the filter needs changing.",
       "alt": "The calibration helper dialog, filled in to correct the living room temperature by -1.5 degrees.",
       "all": "Meet the helpers"
     },
     "looks": {
-      "headline": "Looks 🎨",
+      "headline": "Looks",
       "title": "Pretty helps.",
       "description": "Themes, icons and cards for your dashboards. They come with me: nothing to copy, no YAML.",
       "themesTitle": "{count} themes. Pick one, done.",
@@ -477,34 +477,34 @@
       "cardsAll": "See the cards and badges"
     },
     "agents": {
-      "headline": "AI agents 🤖",
+      "headline": "AI agents",
       "title": "Hey, what's wrong with my home?",
       "description": "Do you use ChatGPT, Claude, Copilot or another AI app? Connect it to your home, and I hand it what I know. It can ask me what is broken, where a light is used, and why an automation did not run.",
       "admins": "For administrators only, and not for Assist, your voice assistant.",
       "wink": "Scary powerful. Still your homie.",
       "more": "Connect your AI app",
       "question": "What's wrong with my home?",
-      "answer": "Spook 👻 found two things. The Garden hub integration did not set up, and keeps retrying. And three batteries are low: the porch, outside temperature and shed sensors.",
+      "answer": "Spook found two things. The Garden hub integration did not set up, and keeps retrying. And three batteries are low: the porch, outside temperature and shed sensors.",
       "sketch": "A sketch of a conversation, not a screenshot."
     },
     "steps": {
-      "headline": "How the haunting works 🕯️",
+      "headline": "How the haunting works",
       "title": "Three steps to spooked.",
       "install": "Install",
       "installText": "Find Spook in the Marketplace of your Home Assistant, and select Install.",
       "setUp": "Set it up",
       "setUpText": "Add the Spook integration, read what it says hello with, and select Submit.",
       "see": "See what it finds",
-      "seeText": "Problems show up on your repairs dashboard, and the new actions, triggers and conditions are ready to use. 👻",
+      "seeText": "Problems show up on your repairs dashboard, and the new actions, triggers and conditions are ready to use.",
       "guide": "The full installation guide"
     },
     "quotes": {
-      "headline": "What people say 💬",
+      "headline": "What people say",
       "title": "Don't take my word for it.",
       "description": "{count} people on the forum, GitHub, Mastodon and more. Word for word, typos included, each with a link to where they said it."
     },
     "answers": {
-      "headline": "Straight answers 🙋",
+      "headline": "Straight answers",
       "title": "Not sold yet? Fair.",
       "description": "Spook is not supported by the Home Assistant project, and it bends a few rules to do what it does. Here's what that means for you.",
       "all": "All the straight answers"
@@ -526,7 +526,7 @@
     "title": "The tour",
     "seoTitle": "See what Spook does in Home Assistant, in screenshots",
     "description": "See what Spook does in your Home Assistant before you install it: the problems it finds, the automations it makes possible, and the rest of the toolbox.",
-    "headline": "The tour 🕯️",
+    "headline": "The tour",
     "titleStart": "See it before",
     "titleEnd": "you install it.",
     "intro": "Every screenshot here is a real Home Assistant with Spook in it. {repairs} kinds of problems found, {actions} actions to use, and this is what that looks like.",
@@ -544,20 +544,20 @@
     },
     "card": "Take this part of the tour",
     "more": {
-      "headline": "The tour goes on 🕯️",
+      "headline": "The tour goes on",
       "title": "Seen this part? There is more.",
       "questions": {
         "safe": "Is it safe?",
         "cost": "What does it cost?",
         "remove": "Can I get rid of it again?"
       },
-      "answersHeadline": "Straight answers 🙋",
+      "answersHeadline": "Straight answers",
       "answersText": "What it is, what can break, and what happens when you remove it. No marketing."
     },
     "end": "Free and MIT licensed. Install it from the Marketplace in your Home Assistant."
   },
   "answers": {
-    "headline": "Straight answers 🙋",
+    "headline": "Straight answers",
     "titleStart": "Before you install:",
     "titleEnd": "the honest bits.",
     "description": "What it is, what it costs, what can go wrong, and how to get rid of it again. Asked by people before they installed it, answered without the marketing.",

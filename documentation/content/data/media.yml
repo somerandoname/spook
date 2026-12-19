@@ -16,13 +16,13 @@ videos:
     language: tr
     date: "2026-11-06"
     start: 500
-  - title: "Ma nouvelle base domotique en 2026 🏠 Pourquoi et comment je mise sur Home Assistant pour la suite !"
+  - title: "Ma nouvelle base domotique en 2026 Pourquoi et comment je mise sur Home Assistant pour la suite !"
     author: "GuiPoM - G. testé !"
     youtube: ErnOCyb-hh0
     language: fr
     date: "2025-12-25"
     start: 854
-  - title: "Spook 👻 Your homie - Una cassetta degli attrezzi incredibilmente potente per Home Assistant"
+  - title: "Spook Your homie - Una cassetta degli attrezzi incredibilmente potente per Home Assistant"
     author: Roberto Bonetto
     youtube: Jd_hmS9VQUw
     language: it
@@ -72,7 +72,7 @@ videos:
     youtube: uuApXFwGppI
     language: es
     date: "2025-10-19"
-  - title: "Spook: l’integrazione segreta di Home Assistant 👻"
+  - title: "Spook: l’integrazione segreta di Home Assistant"
     author: Matteo Bruschi | Smart Home
     youtube: f5mq_Fo4ozw
     language: it
@@ -102,7 +102,7 @@ videos:
     youtube: dLGbzgCS2sU
     language: de
     date: "2024-07-28"
-  - title: "Diese Integration braucht (fast) JEDER & kennt (fast) KEINER 🤫"
+  - title: "Diese Integration braucht (fast) JEDER & kennt (fast) KEINER"
     author: simon42
     youtube: fx8DEp5fdjo
     language: de
@@ -146,7 +146,7 @@ articles:
     image: /images/media/frenck-hacs-is-now-the-marketplace.webp
     language: en
     date: "2026-10-26"
-  - title: "Spook 👻 Your homie"
+  - title: "Spook Your homie"
     author: bonetto.cloud
     url: https://www.bonetto.cloud/2026/10/08/spook-%f0%9f%91%bb-your-homie/
     image: /images/media/bonetto-spook-your-homie.webp
@@ -228,7 +228,7 @@ articles:
     image: /images/media/letsautomate-spook.webp
     language: en
     date: "2024-01-20"
-  - title: "Spook 👻 Zestaw narzędzi dla Home Assistant"
+  - title: "Spook Zestaw narzędzi dla Home Assistant"
     author: artpc, ArturHome forum
     url: https://forum.arturhome.pl/t/spook-zestaw-narzedzi-dla-home-assistant/11306
     image: /images/media/arturhome-spook.webp

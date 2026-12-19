@@ -20,7 +20,7 @@
                     "source": "A sensor that counts up, like the total hours a heat pump has run. Counts that instead of days on the calendar. Optional."
                 },
                 "description": "One task that comes back, like changing the air filter every 90 days. You get a sensor that says when it is due, and a button to press when it is done.",
-                "title": "Recurring task 👻"
+                "title": "Recurring task"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Start counting again when it is done, or keep a steady rhythm.",
                     "source": "A sensor that counts up, like the total hours a heat pump has run. Counts that instead of days on the calendar. Optional."
                 },
-                "title": "Recurring task 👻"
+                "title": "Recurring task"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Recurring task 👻"
+    "title": "Recurring task"
 }

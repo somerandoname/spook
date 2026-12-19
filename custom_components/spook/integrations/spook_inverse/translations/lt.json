@@ -7,7 +7,7 @@
                     "entity_id": "Šaltinio subjektas",
                     "hide_source": "Slėpti šaltinio subjektą"
                 },
-                "title": "Inversija 👻"
+                "title": "Inversija"
             },
             "cover": {
                 "data": {
@@ -17,7 +17,7 @@
                     "inverse_tilt": "Invertuoti pakreipimą",
                     "name": "Pavadinimas"
                 },
-                "title": "Inversija 👻"
+                "title": "Inversija"
             },
             "switch": {
                 "data": {
@@ -25,7 +25,7 @@
                     "entity_id": "Šaltinio subjektas",
                     "hide_source": "Slėpti šaltinio subjektą"
                 },
-                "title": "Inversija 👻"
+                "title": "Inversija"
             },
             "valve": {
                 "data": {
@@ -33,7 +33,7 @@
                     "hide_source": "Slėpti šaltinio subjektą",
                     "name": "Pavadinimas"
                 },
-                "title": "Inversija 👻"
+                "title": "Inversija"
             },
             "user": {
                 "menu_options": {
@@ -42,7 +42,7 @@
                     "switch": "Invertuoti jungiklį",
                     "valve": "Invertuoti vožtuvą"
                 },
-                "title": "Inversija 👻",
+                "title": "Inversija",
                 "description": "Šis pagalbininkas leidžia invertuoti subjekto elgseną. Pavyzdžiui, sukeisti atidaryta/uždaryta arba įjungta/išjungta dvejetainiams jutikliams, uždangoms, jungikliams ir vožtuvams."
             }
         }
@@ -55,7 +55,7 @@
                     "entity_id": "Šaltinio subjektas",
                     "hide_source": "Slėpti šaltinio subjektą"
                 },
-                "title": "Inversija 👻"
+                "title": "Inversija"
             },
             "cover": {
                 "data": {
@@ -65,7 +65,7 @@
                     "inverse_tilt": "Invertuoti pakreipimą",
                     "name": "Pavadinimas"
                 },
-                "title": "Inversija 👻"
+                "title": "Inversija"
             },
             "switch": {
                 "data": {
@@ -73,7 +73,7 @@
                     "hide_source": "Slėpti šaltinio subjektą",
                     "name": "Pavadinimas"
                 },
-                "title": "Inversija 👻"
+                "title": "Inversija"
             },
             "valve": {
                 "data": {
@@ -81,9 +81,9 @@
                     "hide_source": "Slėpti šaltinio subjektą",
                     "name": "Pavadinimas"
                 },
-                "title": "Inversija 👻"
+                "title": "Inversija"
             }
         }
     },
-    "title": "Inversija 👻"
+    "title": "Inversija"
 }

@@ -48,7 +48,7 @@
       "glossary": {
         "Rebuild routes": "Reconstruir rotas",
         "Add action": "Adicionar ação",
-        "Z-Wave: Rebuild device routes 👻": "Z-Wave: Reconstruir rotas do dispositivo 👻",
+        "Z-Wave: Rebuild device routes": "Z-Wave: Reconstruir rotas do dispositivo",
         "Save": "Salvar",
         "Attribute": "Atributo",
         "Type": "Tipo",
@@ -78,7 +78,7 @@
         "Rebuild": "Reconstruir",
         "Network": "Rede",
         "Add action": "Adicionar ação",
-        "Z-Wave: Rebuild network routes 👻": "Z-Wave: Reconstruir rotas da rede 👻",
+        "Z-Wave: Rebuild network routes": "Z-Wave: Reconstruir rotas da rede",
         "Save": "Salvar",
         "Attribute": "Atributo",
         "Type": "Tipo",
@@ -104,7 +104,7 @@
       "glossary": {
         "Re-interview": "Reentrevistar",
         "Add action": "Adicionar ação",
-        "Z-Wave: Re-interview devices 👻": "Z-Wave: Reentrevistar dispositivos 👻",
+        "Z-Wave: Re-interview devices": "Z-Wave: Reentrevistar dispositivos",
         "Save": "Salvar",
         "Attribute": "Atributo",
         "Type": "Tipo",

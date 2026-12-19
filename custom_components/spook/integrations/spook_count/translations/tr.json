@@ -24,7 +24,7 @@
                     "target": "Varlıklar, cihazlar, alanlar, katlar ya da etiketler. Gizli, yapılandırma ve tanılama varlıkları yalnızca elle seçildiklerinde ya da seçimdeki bir grubun üyesi olduklarında sayılır. Bir grubun üyeleri sayılır, kendisi asla."
                 },
                 "description": "Bu yardımcı, bir kurala uyan varlıkları sayar: kaç ışık yanıyor, kaç pencere açık ya da kaç şey kullanım dışı. Sayıyı gösteren bir sensörünüz ve en az bir varlık sayıldığında açık olan bir ikili sensörünüz olur.",
-                "title": "Sayım 👻"
+                "title": "Sayım"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "\"Bu durumlardan birindeyse\" için, örneğin `on` ya da `open`.",
                     "target": "Varlıklar, cihazlar, alanlar, katlar ya da etiketler. Gizli, yapılandırma ve tanılama varlıkları yalnızca elle seçildiklerinde ya da seçimdeki bir grubun üyesi olduklarında sayılır. Bir grubun üyeleri sayılır, kendisi asla."
                 },
-                "title": "Sayım 👻"
+                "title": "Sayım"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Sayım 👻"
+    "title": "Sayım"
 }

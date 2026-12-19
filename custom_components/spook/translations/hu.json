@@ -1,10 +1,10 @@
 {
     "config": {
         "abort": {
-            "already_spooked": "A Spook már kísért ezen a helyen 👻\n\nEgy házba egy szellem is bőven elég. A Spookot az [Eszközök és szolgáltatások](/config/integrations/integration/spook) alatt találod.",
-            "enabled_existing": "Spook újra ébren van 👻\n\nAdj neki egy percet, hogy körülnézzen. Amit talál, megjelenik a [Javítások](/config/repairs) alatt.",
-            "enable_failed": "Spook nem akart felébredni 👻\n\nPróbáld meg te magad visszakapcsolni az [Eszközök és szolgáltatások](/config/integrations/integration/spook) alatt.",
-            "kept_sleeping": "Spook alva marad 👻\n\nHiányzik? Bármikor felébresztheted az [Eszközök és szolgáltatások](/config/integrations/integration/spook) alatt.",
+            "already_spooked": "A Spook már kísért ezen a helyen\n\nEgy házba egy szellem is bőven elég. A Spookot az [Eszközök és szolgáltatások](/config/integrations/integration/spook) alatt találod.",
+            "enabled_existing": "Spook újra ébren van\n\nAdj neki egy percet, hogy körülnézzen. Amit talál, megjelenik a [Javítások](/config/repairs) alatt.",
+            "enable_failed": "Spook nem akart felébredni\n\nPróbáld meg te magad visszakapcsolni az [Eszközök és szolgáltatások](/config/integrations/integration/spook) alatt.",
+            "kept_sleeping": "Spook alva marad\n\nHiányzik? Bármikor felébresztheted az [Eszközök és szolgáltatások](/config/integrations/integration/spook) alatt.",
             "not_needed": "Itt már nincs mit beállítani: valami más gondoskodik erről az eszközről.",
             "handed_off": "A beállítást innentől a(z) {name} veszi át.",
             "not_accepted": "A(z) {name} telepítve van, de nem fogadta el ezt az eszközt: {reason}\n\nSpook a Home Assistant újraindulásáig nem javasolja újra ehhez az eszközhöz.",
@@ -20,7 +20,7 @@
             "no_infrared_emitter": "A(z) {name} infravörös adón keresztül küldi a parancsait, a Home Assistantnak pedig jelenleg nincs ilyen. Ha lesz, a beállításához keresd meg a(z) {name} integrációt a **Beállítások** > **Eszközök és szolgáltatások** alatt."
         },
         "create_entry": {
-            "welcome": "Itt vagyok 👻\n\nAdj néhány percet, hogy körülnézzek. Valószínűleg találok egy-két dolgot. Azok már korábban is ott voltak. Ma semmi sem romlott el. A [Javítások](/config/repairs) alatt találod őket.\n\nSzeretnéd látni, hogyan áll az otthonod, egy számmal? [Nyisd meg a panelemet](/spook). Később **Spook** néven találod az oldalsávban. Nincs ott? Menj a **Beállítások** > **Eszközök és szolgáltatások** > **Spook** oldalra, és válaszd a **Spook beállításai** lehetőséget.\n\nÚj vagy nálam? [Az első tíz perced]({documentation_url}/usage) körbevezet."
+            "welcome": "Itt vagyok\n\nAdj néhány percet, hogy körülnézzek. Valószínűleg találok egy-két dolgot. Azok már korábban is ott voltak. Ma semmi sem romlott el. A [Javítások](/config/repairs) alatt találod őket.\n\nSzeretnéd látni, hogyan áll az otthonod, egy számmal? [Nyisd meg a panelemet](/spook). Később **Spook** néven találod az oldalsávban. Nincs ott? Menj a **Beállítások** > **Eszközök és szolgáltatások** > **Spook** oldalra, és válaszd a **Spook beállításai** lehetőséget.\n\nÚj vagy nálam? [Az első tíz perced]({documentation_url}/usage) körbevezet."
         },
         "error": {
             "not_installed": "A(z) {name} még nincs telepítve. Telepítsd előbb a Marketplace-en, majd válaszd a Folytatás lehetőséget."
@@ -32,11 +32,11 @@
         },
         "step": {
             "user": {
-                "title": "Bú! Spook vagyok, a haverod 👻",
+                "title": "Bú! Spook vagyok, a haverod",
                 "description": "Átnézem a Home Assistantodat szellemek után: olyan dolgok után, amelyeket az automatizálásaid, szkriptjeid és irányítópultjaid még használnak, de már nincsenek meg. És olyan maradványok után, amelyeket senki sem takarított el. Amit találok, a Javításoknál találod meg.\n\nExtra műveleteket, eseményindítókat, feltételeket és segédeket is hozok az automatizálásaidhoz.\n\nEgy őszinte dolog: nem vagyok a Home Assistant része. Ha bármi furcsán viselkedik, miután beengedtél, [szólj nekem]({issue_tracker_url}).\n\nBelebeghessek?"
             },
             "already_configured": {
-                "title": "Spook alszik 👻",
+                "title": "Spook alszik",
                 "description": "Spook már be van állítva, de valaki kikapcsolta. Felébresszük?",
                 "menu_options": {
                     "enable_existing": "Spook felébresztése",
@@ -315,27 +315,27 @@
     },
     "issues": {
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan területeket használ, amelyeket nem találtam az otthonodban.\n\n{areas}\n\nEzek a területek már nem mondják meg egy lépésnek, mely eszközöket használja.\n\n[Szerkeszd az automatizálást]({edit}), és válaszd ki a kívánt területeket, vagy távolítsd el a régieket.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan területeket használ, amelyeket nem találtam az otthonodban.\n\n{areas}\n\nEzek a területek már nem mondják meg egy lépésnek, mely eszközöket használja.\n\n[Szerkeszd az automatizálást]({edit}), és válaszd ki a kívánt területeket, vagy távolítsd el a régieket.\n\nSpook A haverod.",
             "title": "A(z) {automation} megszűnt területeket használ"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan eszközöket használ, amelyeket nem találtam az otthonodban.\n\n{devices}\n\nAz ezeket használó lépések már nem érik el őket.\n\n[Szerkeszd az automatizálást]({edit}), és válaszd ki a helyettük használt eszközöket, vagy távolítsd el a már nem érvényes lépéseket.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan eszközöket használ, amelyeket nem találtam az otthonodban.\n\n{devices}\n\nAz ezeket használó lépések már nem érik el őket.\n\n[Szerkeszd az automatizálást]({edit}), és válaszd ki a helyettük használt eszközöket, vagy távolítsd el a már nem érvényes lépéseket.\n\nSpook A haverod.",
             "title": "A(z) {automation} megszűnt eszközöket használ"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) még olyan entitásneveket használ, amelyeket nem találtam az otthonodban.\n\n{entities}\n\nAz ezeket a neveket használó lépések már nem érik el a céljukat.\n\n[Szerkeszd az automatizálást]({edit}), és válaszd ki, mi lépett a helyükre, vagy töröld őket az őket használó lépésekből.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) még olyan entitásneveket használ, amelyeket nem találtam az otthonodban.\n\n{entities}\n\nAz ezeket a neveket használó lépések már nem érik el a céljukat.\n\n[Szerkeszd az automatizálást]({edit}), és válaszd ki, mi lépett a helyükre, vagy töröld őket az őket használó lépésekből.\n\nSpook A haverod.",
             "title": "A(z) {automation} megszűnt dolgokat használ"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan szinteket használ, amelyeket nem találtam az otthonodban.\n\n{floors}\n\nEzek a szintek már nem mondják meg egy lépésnek, mely eszközöket használja.\n\n[Szerkeszd az automatizálást]({edit}), és válaszd ki a kívánt szinteket, vagy távolítsd el a régieket.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan szinteket használ, amelyeket nem találtam az otthonodban.\n\n{floors}\n\nEzek a szintek már nem mondják meg egy lépésnek, mely eszközöket használja.\n\n[Szerkeszd az automatizálást]({edit}), és válaszd ki a kívánt szinteket, vagy távolítsd el a régieket.\n\nSpook A haverod.",
             "title": "A(z) {automation} megszűnt szinteket használ"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan címkéket használ, amelyeket nem találtam az otthonodban.\n\n{labels}\n\nAz ezeket a címkéket használó lépések már nem találnak meg semmit ezekkel a címkékkel.\n\n[Szerkeszd az automatizálást]({edit}), és válaszd ki a kívánt címkéket, vagy távolítsd el a régieket.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan címkéket használ, amelyeket nem találtam az otthonodban.\n\n{labels}\n\nAz ezeket a címkéket használó lépések már nem találnak meg semmit ezekkel a címkékkel.\n\n[Szerkeszd az automatizálást]({edit}), és válaszd ki a kívánt címkéket, vagy távolítsd el a régieket.\n\nSpook A haverod.",
             "title": "A(z) {automation} megszűnt címkéket használ"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan műveleteket hív, amelyeket nem találtam a Home Assistantban.\n\n{services}\n\nAz ezek valamelyikét hívó lépés nem tudja végrehajtani.\n\n[Szerkeszd az automatizálást]({edit}), és válaszd ki a helyettük használt műveleteket, vagy állítsd vissza az integrációt, amely biztosította őket.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan műveleteket hív, amelyeket nem találtam a Home Assistantban.\n\n{services}\n\nAz ezek valamelyikét hívó lépés nem tudja végrehajtani.\n\n[Szerkeszd az automatizálást]({edit}), és válaszd ki a helyettük használt műveleteket, vagy állítsd vissza az integrációt, amely biztosította őket.\n\nSpook A haverod.",
             "title": "A(z) {automation} megszűnt műveleteket hív"
         },
         "group_unknown_members": {
@@ -344,7 +344,7 @@
                 "step": {
                     "init": {
                         "title": "A(z) {group} tagjai hiányoznak",
-                        "description": "A(z) {group} (`{entity_id}`) olyan tagokat tartalmaz, amelyeket nem találtam.\n\n{entities}\n\nA hiányzó tagok nem tudják hozzátenni az állapotukat a csoporthoz.\n\nA felhasználói felületen létrehozott csoportnál az átnevezett tagot ki tudom cserélni az új entitásazonosítójára. Tagot csak akkor távolítok el, ha a Home Assistant töröltként jelölte meg. Bármelyik másik csak még nincs ott, például egy még induló integráció entitása, ezért azokat ellenőrizd magad. Vagy mondd meg, hogy hagyjam ki őket.\n\nSpook 👻 A haverod.",
+                        "description": "A(z) {group} (`{entity_id}`) olyan tagokat tartalmaz, amelyeket nem találtam.\n\n{entities}\n\nA hiányzó tagok nem tudják hozzátenni az állapotukat a csoporthoz.\n\nA felhasználói felületen létrehozott csoportnál az átnevezett tagot ki tudom cserélni az új entitásazonosítójára. Tagot csak akkor távolítok el, ha a Home Assistant töröltként jelölte meg. Bármelyik másik csak még nincs ott, például egy még induló integráció entitása, ezért azokat ellenőrizd magad. Vagy mondd meg, hogy hagyjam ki őket.\n\nSpook A haverod.",
                         "menu_options": {
                             "replace": "Az átnevezett tagok cseréje",
                             "remove": "A törölt tagok eltávolítása",
@@ -363,47 +363,47 @@
             }
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) még olyan entitásneveket használ, amelyeket nem találtam az otthonodban.\n\n{entities}\n\nA kártyák ezekkel a nevekkel nem tudnak aktuális értéket mutatni és semmit sem tudnak vezérelni.\n\n[Szerkeszd az irányítópultot]({edit}), és válaszd ki az aktuális entitásokat, vagy távolítsd el a régieket az őket használó kártyákról.\n\nSpook 👻 A haverod.",
+            "description": "[{dashboard}]({edit}) még olyan entitásneveket használ, amelyeket nem találtam az otthonodban.\n\n{entities}\n\nA kártyák ezekkel a nevekkel nem tudnak aktuális értéket mutatni és semmit sem tudnak vezérelni.\n\n[Szerkeszd az irányítópultot]({edit}), és válaszd ki az aktuális entitásokat, vagy távolítsd el a régieket az őket használó kártyákról.\n\nSpook A haverod.",
             "title": "A(z) {dashboard} megszűnt dolgokat használ"
         },
         "proximity_unknown_ignored_zones": {
-            "description": "A(z) {name} úgy van beállítva, hogy kihagyjon olyan zónákat, amelyeket nem találtam.\n\n{zones}\n\nEzeknek a neveknek nincs hatásuk. Ha egy zónát átneveztek, a benne tartózkodó személyeket már nem hagyja ki.\n\nSzerkeszd a közelség beállításait, és válaszd ki a kihagyandó zónákat, vagy töröld a régi neveket.\n\nSpook 👻 A haverod.",
+            "description": "A(z) {name} úgy van beállítva, hogy kihagyjon olyan zónákat, amelyeket nem találtam.\n\n{zones}\n\nEzeknek a neveknek nincs hatásuk. Ha egy zónát átneveztek, a benne tartózkodó személyeket már nem hagyja ki.\n\nSzerkeszd a közelség beállításait, és válaszd ki a kihagyandó zónákat, vagy töröld a régi neveket.\n\nSpook A haverod.",
             "title": "A(z) {name} megszűnt zónákat hagy ki"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "A(z) {name} olyan személyeket vagy eszközkövetőket követ, amelyeket nem találtam.\n\n{entities}\n\nA közelség nem tudja frissíteni a távolságukat.\n\nSzerkeszd a közelség beállításait, és válaszd ki az aktuális személyeket vagy követőket, vagy töröld a régieket.\n\nSpook 👻 A haverod.",
+            "description": "A(z) {name} olyan személyeket vagy eszközkövetőket követ, amelyeket nem találtam.\n\n{entities}\n\nA közelség nem tudja frissíteni a távolságukat.\n\nSzerkeszd a közelség beállításait, és válaszd ki az aktuális személyeket vagy követőket, vagy töröld a régieket.\n\nSpook A haverod.",
             "title": "A(z) {name} megszűnt személyeket vagy eszközöket követ"
         },
         "proximity_unknown_zone": {
-            "description": "A(z) {name} egy olyan zónától méri a távolságot, amelyet nem találtam: `{zone}`.\n\nE zóna nélkül a közelség nem tudja megmondani, ki milyen messze van.\n\nA zónát a közelség beállításakor kell megadni, később nem módosítható. Töröld ezt a közelség-beállítást, és ha még szükséged van rá, állítsd be újra az aktuális zónával.\n\nSpook 👻 A haverod.",
+            "description": "A(z) {name} egy olyan zónától méri a távolságot, amelyet nem találtam: `{zone}`.\n\nE zóna nélkül a közelség nem tudja megmondani, ki milyen messze van.\n\nA zónát a közelség beállításakor kell megadni, később nem módosítható. Töröld ezt a közelség-beállítást, és ha még szükséged van rá, állítsd be újra az aktuális zónával.\n\nSpook A haverod.",
             "title": "A(z) {zone} megszűnt"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) még olyan entitásneveket használ, amelyeket nem találtam az otthonodban.\n\n{entities}\n\nA jelenet aktiválása nem tudja megváltoztatni ezeket az entitásokat.\n\n[Szerkeszd a jelenetet]({edit}), és válaszd ki a helyettük használt entitásokat, vagy vedd ki őket a jelenetből.\n\nSpook 👻 A haverod.",
+            "description": "[{scene}]({edit}) még olyan entitásneveket használ, amelyeket nem találtam az otthonodban.\n\n{entities}\n\nA jelenet aktiválása nem tudja megváltoztatni ezeket az entitásokat.\n\n[Szerkeszd a jelenetet]({edit}), és válaszd ki a helyettük használt entitásokat, vagy vedd ki őket a jelenetből.\n\nSpook A haverod.",
             "title": "A(z) {scene} megszűnt dolgokat használ"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) olyan területeket használ, amelyeket nem találtam az otthonodban.\n\n{areas}\n\nEzek a területek már nem mondják meg egy lépésnek, mely eszközöket használja.\n\n[Szerkeszd a szkriptet]({edit}), és válaszd ki a kívánt területeket, vagy távolítsd el a régieket.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) olyan területeket használ, amelyeket nem találtam az otthonodban.\n\n{areas}\n\nEzek a területek már nem mondják meg egy lépésnek, mely eszközöket használja.\n\n[Szerkeszd a szkriptet]({edit}), és válaszd ki a kívánt területeket, vagy távolítsd el a régieket.\n\nSpook A haverod.",
             "title": "A(z) {script} megszűnt területeket használ"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) olyan eszközöket használ, amelyeket nem találtam az otthonodban.\n\n{devices}\n\nAz ezeket használó lépések már nem érik el őket.\n\n[Szerkeszd a szkriptet]({edit}), és válaszd ki a helyettük használt eszközöket, vagy távolítsd el a már nem érvényes lépéseket.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) olyan eszközöket használ, amelyeket nem találtam az otthonodban.\n\n{devices}\n\nAz ezeket használó lépések már nem érik el őket.\n\n[Szerkeszd a szkriptet]({edit}), és válaszd ki a helyettük használt eszközöket, vagy távolítsd el a már nem érvényes lépéseket.\n\nSpook A haverod.",
             "title": "A(z) {script} megszűnt eszközöket használ"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) még olyan entitásneveket használ, amelyeket nem találtam az otthonodban.\n\n{entities}\n\nAz ezeket a neveket használó lépések már nem érik el a céljukat.\n\n[Szerkeszd a szkriptet]({edit}), és válaszd ki, mi lépett a helyükre, vagy töröld őket az őket használó lépésekből.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) még olyan entitásneveket használ, amelyeket nem találtam az otthonodban.\n\n{entities}\n\nAz ezeket a neveket használó lépések már nem érik el a céljukat.\n\n[Szerkeszd a szkriptet]({edit}), és válaszd ki, mi lépett a helyükre, vagy töröld őket az őket használó lépésekből.\n\nSpook A haverod.",
             "title": "A(z) {script} megszűnt dolgokat használ"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) olyan szinteket használ, amelyeket nem találtam az otthonodban.\n\n{floors}\n\nEzek a szintek már nem mondják meg egy lépésnek, mely eszközöket használja.\n\n[Szerkeszd a szkriptet]({edit}), és válaszd ki a kívánt szinteket, vagy távolítsd el a régieket.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) olyan szinteket használ, amelyeket nem találtam az otthonodban.\n\n{floors}\n\nEzek a szintek már nem mondják meg egy lépésnek, mely eszközöket használja.\n\n[Szerkeszd a szkriptet]({edit}), és válaszd ki a kívánt szinteket, vagy távolítsd el a régieket.\n\nSpook A haverod.",
             "title": "A(z) {script} megszűnt szinteket használ"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) olyan címkéket használ, amelyeket nem találtam az otthonodban.\n\n{labels}\n\nAz ezeket a címkéket használó lépések már nem találnak meg semmit ezekkel a címkékkel.\n\n[Szerkeszd a szkriptet]({edit}), és válaszd ki a kívánt címkéket, vagy távolítsd el a régieket.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) olyan címkéket használ, amelyeket nem találtam az otthonodban.\n\n{labels}\n\nAz ezeket a címkéket használó lépések már nem találnak meg semmit ezekkel a címkékkel.\n\n[Szerkeszd a szkriptet]({edit}), és válaszd ki a kívánt címkéket, vagy távolítsd el a régieket.\n\nSpook A haverod.",
             "title": "A(z) {script} megszűnt címkéket használ"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) olyan műveleteket hív, amelyeket nem találtam a Home Assistantban.\n\n{services}\n\nAz ezek valamelyikét hívó lépés nem tudja végrehajtani.\n\n[Szerkeszd a szkriptet]({edit}), és válaszd ki a helyettük használt műveleteket, vagy állítsd vissza az integrációt, amely biztosította őket.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) olyan műveleteket hív, amelyeket nem találtam a Home Assistantban.\n\n{services}\n\nAz ezek valamelyikét hívó lépés nem tudja végrehajtani.\n\n[Szerkeszd a szkriptet]({edit}), és válaszd ki a helyettük használt műveleteket, vagy állítsd vissza az integrációt, amely biztosította őket.\n\nSpook A haverod.",
             "title": "A(z) {script} megszűnt műveleteket hív"
         },
         "user_issue": {
@@ -423,85 +423,85 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Újraindítás szükséges",
-                        "description": "Ahhoz, hogy a Spook 👻 befejezhesse a beállítást, a Home Assistantot újra kell indítani.\n\nVálaszd a Küldés gombot a Home Assistant azonnali újraindításához.\n\nSpook 👻 A haverod."
+                        "description": "Ahhoz, hogy a Spook befejezhesse a beállítást, a Home Assistantot újra kell indítani.\n\nVálaszd a Küldés gombot a Home Assistant azonnali újraindításához.\n\nSpook A haverod."
                     }
                 }
             }
         },
         "alert_unknown_entity_references": {
             "title": "{alert} egy entitást figyel, amely már nincs meg",
-            "description": "A(z) {alert} (`{entity_id}`) egy olyan entitást figyel, amelyet nem találtam.\n\n{entities}\n\nA riasztás akkor is csendben marad, amikor azt várnád, hogy aktiválódjon.\n\nA konfigurációd `alert:` részében irányítsd a riasztást arra az entitásra, amelyet figyelnie kell.\n\nSpook 👻 A haverod."
+            "description": "A(z) {alert} (`{entity_id}`) egy olyan entitást figyel, amelyet nem találtam.\n\n{entities}\n\nA riasztás akkor is csendben marad, amikor azt várnád, hogy aktiválódjon.\n\nA konfigurációd `alert:` részében irányítsd a riasztást arra az entitásra, amelyet figyelnie kell.\n\nSpook A haverod."
         },
         "alert_unknown_notifiers": {
             "title": "{alert} olyan műveleteken keresztül küld értesítést, amelyek már nincsenek meg",
-            "description": "A(z) {alert} (`{entity_id}`) olyan műveleteken keresztül küld értesítést, amelyeket nem találtam.\n\n{notifiers}\n\nA riasztás még aktiválódik, de ezek az értesítések sosem érkeznek meg.\n\nA riasztás `notifiers:` listájában válaszd ki a helyettesítő értesítési műveleteket, vagy vedd ki a régieket.\n\nSpook 👻 A haverod."
+            "description": "A(z) {alert} (`{entity_id}`) olyan műveleteken keresztül küld értesítést, amelyeket nem találtam.\n\n{notifiers}\n\nA riasztás még aktiválódik, de ezek az értesítések sosem érkeznek meg.\n\nA riasztás `notifiers:` listájában válaszd ki a helyettesítő értesítési műveleteket, vagy vedd ki a régieket.\n\nSpook A haverod."
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan helyen használ sablonfüggvényeket, ahol a sablonok nem használhatják őket.\n\n{limited_functions}\n\nPár sablon olyan helyen értékelődik ki, ahol az otthonodban semmi sem kereshető ki: a `trigger_variables`, az eseményindító egyes részei, például az idő-eseményindító `at` mezője, a sablonozott `enabled`, és a `wait_for_trigger` eseményindítói. Ott ezek minden alkalommal hibáznak. A `trigger_variables` esetén az automatizálás sosem fut le. Egy eseményindítónál az az eseményindító sosem aktiválódik.\n\n[Az automatizálás szerkesztése]({edit}). A `trigger_variables` és az eseményindítók esetén használj fix értéket, vagy inkább arra indíts, ami változik. Egy feltétel `enabled` mezőjéhez tegyél mellé sablonfeltételt. A `wait_for_trigger` esetén az értéket egy előtte lévő `variables` lépésben számold ki.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan helyen használ sablonfüggvényeket, ahol a sablonok nem használhatják őket.\n\n{limited_functions}\n\nPár sablon olyan helyen értékelődik ki, ahol az otthonodban semmi sem kereshető ki: a `trigger_variables`, az eseményindító egyes részei, például az idő-eseményindító `at` mezője, a sablonozott `enabled`, és a `wait_for_trigger` eseményindítói. Ott ezek minden alkalommal hibáznak. A `trigger_variables` esetén az automatizálás sosem fut le. Egy eseményindítónál az az eseményindító sosem aktiválódik.\n\n[Az automatizálás szerkesztése]({edit}). A `trigger_variables` és az eseményindítók esetén használj fix értéket, vagy inkább arra indíts, ami változik. Egy feltétel `enabled` mezőjéhez tegyél mellé sablonfeltételt. A `wait_for_trigger` esetén az értéket egy előtte lévő `variables` lépésben számold ki.\n\nSpook A haverod.",
             "title": "A(z) {automation} olyan helyen használ sablonfüggvényeket, ahol nem működhetnek"
         },
         "automation_never_true_templates": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan sablonokat tartalmaz, amelyek soha nem teljesülhetnek, bármi történik is otthon.\n\n{templates}\n\nÍgy leírva soha nem adnak `true` értéket. Az ilyen feltétel soha nem teljesül, az eseményindító soha nem lép működésbe, a várakozás pedig csak az időkorlát lejártakor ér véget. A `not_to` vagy `not_from` mezőben semmit sem szűrnek ki.\n\nÁltalában a sablon körüli idézőjelek, hiányzó kapcsos zárójelek, vagy `on` áll ott, ahol a feltételnek `true` kell. A További információ minden okot felsorol.\n\n[Szerkeszd az automatizálást]({edit}), és állítsd be, hogy minden sablon `true` értéket adjon, amikor teljesülnie kell. Az állapot-eseményindító és az állapot-feltétel soha nem rendereli a sablont a `to`, `from`, `not_to`, `not_from` vagy `state` mezőben: ott használj inkább sablon-eseményindítót vagy -feltételt.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan sablonokat tartalmaz, amelyek soha nem teljesülhetnek, bármi történik is otthon.\n\n{templates}\n\nÍgy leírva soha nem adnak `true` értéket. Az ilyen feltétel soha nem teljesül, az eseményindító soha nem lép működésbe, a várakozás pedig csak az időkorlát lejártakor ér véget. A `not_to` vagy `not_from` mezőben semmit sem szűrnek ki.\n\nÁltalában a sablon körüli idézőjelek, hiányzó kapcsos zárójelek, vagy `on` áll ott, ahol a feltételnek `true` kell. A További információ minden okot felsorol.\n\n[Szerkeszd az automatizálást]({edit}), és állítsd be, hogy minden sablon `true` értéket adjon, amikor teljesülnie kell. Az állapot-eseményindító és az állapot-feltétel soha nem rendereli a sablont a `to`, `from`, `not_to`, `not_from` vagy `state` mezőben: ott használj inkább sablon-eseményindítót vagy -feltételt.\n\nSpook A haverod.",
             "title": "A(z) {automation} olyan sablonokat tartalmaz, amelyek soha nem teljesülhetnek"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan eseményindítókat tartalmaz, amelyek egy olyan eszközre várnak, amelyet a Home Assistant integrációnként külön eszközre bontott.\n\n{split_device_event_triggers}\n\nA Home Assistant 2026.8 óta minden résznek saját azonosítója van, és az események az új azonosítóval érkeznek. Ezek az eseményindítók soha nem lépnek működésbe.\n\n[Szerkeszd az automatizálást]({edit}), és minden eseményindító eseményadataiban cseréld le a régi `device_id` értéket a fent felsorolt újra. Ugyanezt tedd a műveletekben lévő `wait_for_trigger` elemekkel is.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan eseményindítókat tartalmaz, amelyek egy olyan eszközre várnak, amelyet a Home Assistant integrációnként külön eszközre bontott.\n\n{split_device_event_triggers}\n\nA Home Assistant 2026.8 óta minden résznek saját azonosítója van, és az események az új azonosítóval érkeznek. Ezek az eseményindítók soha nem lépnek működésbe.\n\n[Szerkeszd az automatizálást]({edit}), és minden eseményindító eseményadataiban cseréld le a régi `device_id` értéket a fent felsorolt újra. Ugyanezt tedd a műveletekben lévő `wait_for_trigger` elemekkel is.\n\nSpook A haverod.",
             "title": "A(z) {automation} olyan eszközök eseményeire vár, amelyek szét lettek bontva"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan eszközöket használ, amelyeket a Home Assistant integrációnként külön eszközre bontott.\n\n{split_devices}\n\nA Home Assistant 2026.8 óta az egynél több integrációhoz tartozó eszköz integrációnként egy-egy külön eszköz, mindegyik saját azonosítóval. Egyelőre a régi azonosító még eléri az új eszközöket, így ez a Home Assistant 2027.8-ig működik.\n\n[Szerkeszd az automatizálást]({edit}), és válaszd ki újra az eszközt: a szerkesztő felajánlja azt, amelyik a helyére lépett.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan eszközöket használ, amelyeket a Home Assistant integrációnként külön eszközre bontott.\n\n{split_devices}\n\nA Home Assistant 2026.8 óta az egynél több integrációhoz tartozó eszköz integrációnként egy-egy külön eszköz, mindegyik saját azonosítóval. Egyelőre a régi azonosító még eléri az új eszközöket, így ez a Home Assistant 2027.8-ig működik.\n\n[Szerkeszd az automatizálást]({edit}), és válaszd ki újra az eszközt: a szerkesztő felajánlja azt, amelyik a helyére lépett.\n\nSpook A haverod.",
             "title": "A(z) {automation} olyan eszközöket használ, amelyek szét lettek bontva"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan sablonokat tartalmaz, amelyek egy állapotot számmal, illetve `true` vagy `false` értékkel hasonlítanak össze.\n\n{states_compared}\n\nAz állapot mindig szöveg, még ha számnak látszik is. Ezért az ellenőrzés mindig ugyanúgy végződik, és az eseményindító, feltétel vagy lépés, amelyben szerepel, soha nem azt teszi, aminek látszik.\n\n[Szerkeszd az automatizálást]({edit}), és szöveggel hasonlíts össze, például `is_state('switch.kitchen', 'on')`, vagy előbb alakítsd számmá az állapotot: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan sablonokat tartalmaz, amelyek egy állapotot számmal, illetve `true` vagy `false` értékkel hasonlítanak össze.\n\n{states_compared}\n\nAz állapot mindig szöveg, még ha számnak látszik is. Ezért az ellenőrzés mindig ugyanúgy végződik, és az eseményindító, feltétel vagy lépés, amelyben szerepel, soha nem azt teszi, aminek látszik.\n\n[Szerkeszd az automatizálást]({edit}), és szöveggel hasonlíts össze, például `is_state('switch.kitchen', 'on')`, vagy előbb alakítsd számmá az állapotot: `states('sensor.people_home') | int(0) == 2`.\n\nSpook A haverod.",
             "title": "A(z) {automation} állapotokat hasonlít össze számokkal"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan sablonokat tartalmaz, amelyek az állapottal úgy számolnak, ahogy van.\n\n{states_as_numbers}\n\nAz állapot mindig szöveg, még ha számnak látszik is. A sablon megakad rajta, így az eseményindító, feltétel vagy lépés, amelyben szerepel, minden alkalommal hibázik.\n\n[Szerkeszd az automatizálást]({edit}), és előbb alakítsd számmá az állapotot, alapértékkel arra az esetre, ha nem szám: `states('sensor.temperature') | float(0) > 20`, egész számokhoz pedig `| int(0)`.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan sablonokat tartalmaz, amelyek az állapottal úgy számolnak, ahogy van.\n\n{states_as_numbers}\n\nAz állapot mindig szöveg, még ha számnak látszik is. A sablon megakad rajta, így az eseményindító, feltétel vagy lépés, amelyben szerepel, minden alkalommal hibázik.\n\n[Szerkeszd az automatizálást]({edit}), és előbb alakítsd számmá az állapotot, alapértékkel arra az esetre, ha nem szám: `states('sensor.temperature') | float(0) > 20`, egész számokhoz pedig `| int(0)`.\n\nSpook A haverod.",
             "title": "A(z) {automation} az állapotokat számként használja"
         },
         "automation_unknown_attribute_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan attribútumokat olvas, amelyeket nem találtam.\n\n{attributes}\n\nAz ilyen attribútum ellenőrzése lemaradhat egy változásról. Az azt olvasó sablon nem kap értéket.\n\n[Szerkeszd az automatizálást]({edit}), és használj olyan attribútumot, amelyet az entitás nyújt.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan attribútumokat olvas, amelyeket nem találtam.\n\n{attributes}\n\nAz ilyen attribútum ellenőrzése lemaradhat egy változásról. Az azt olvasó sablon nem kap értéket.\n\n[Szerkeszd az automatizálást]({edit}), és használj olyan attribútumot, amelyet az entitás nyújt.\n\nSpook A haverod.",
             "title": "A(z) {automation} olyan attribútumokat olvas, amelyeket nem találtam"
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan feltételeket használ, amelyeket nem találtam.\n\n{conditions}\n\nA Home Assistant nem tudja betölteni ezt az automatizálást, amíg egy feltételtípus hiányzik.\n\n[Szerkeszd az automatizálást]({edit}), és válassz másik feltételt, vagy állítsd vissza az azt nyújtó integrációt.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan feltételeket használ, amelyeket nem találtam.\n\n{conditions}\n\nA Home Assistant nem tudja betölteni ezt az automatizálást, amíg egy feltételtípus hiányzik.\n\n[Szerkeszd az automatizálást]({edit}), és válassz másik feltételt, vagy állítsd vissza az azt nyújtó integrációt.\n\nSpook A haverod.",
             "title": "A(z) {automation} olyan feltételeket használ, amelyeket nem találtam"
         },
         "automation_unknown_config_entry_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan műveleteket tartalmaz, amelyek nem tudják használni a hozzájuk kiválasztott integrációkat.\n\n{config_entries}\n\nMegszűnt vagy másik integrációhoz tartozó választást találtam. Az ilyet használó lépés nem tud lefutni.\n\n[Szerkeszd az automatizálást]({edit}), és válaszd ki újra az integrációt minden érintett műveletben.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan műveleteket tartalmaz, amelyek nem tudják használni a hozzájuk kiválasztott integrációkat.\n\n{config_entries}\n\nMegszűnt vagy másik integrációhoz tartozó választást találtam. Az ilyet használó lépés nem tud lefutni.\n\n[Szerkeszd az automatizálást]({edit}), és válaszd ki újra az integrációt minden érintett műveletben.\n\nSpook A haverod.",
             "title": "A(z) {automation} műveleteiben újra ki kell választanod egy integrációt"
         },
         "automation_unknown_icons": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan ikonokat használ, amelyeket nem találtam.\n\n{icons}\n\nEzek az ikonok üres helyként jelennek meg.\n\n[Szerkeszd az automatizálást]({edit}), és az ikonválasztóból válassz helyettük másokat.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan ikonokat használ, amelyeket nem találtam.\n\n{icons}\n\nEzek az ikonok üres helyként jelennek meg.\n\n[Szerkeszd az automatizálást]({edit}), és az ikonválasztóból válassz helyettük másokat.\n\nSpook A haverod.",
             "title": "A(z) {automation} olyan ikonokat használ, amelyeket nem találtam"
         },
         "automation_unknown_state_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan állapotokat keres, amelyeket még nem láttam.\n\n{states}\n\nAz ilyen állapotra váró eseményindító talán soha nem lép működésbe. Az ilyet kereső feltétel talán soha nem teljesül.\n\n[Szerkeszd az automatizálást]({edit}), és ellenőrizd a helyesírást az entitás tényleges állapotával szemben. Az `On` és az `on` különböző.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan állapotokat keres, amelyeket még nem láttam.\n\n{states}\n\nAz ilyen állapotra váró eseményindító talán soha nem lép működésbe. Az ilyet kereső feltétel talán soha nem teljesül.\n\n[Szerkeszd az automatizálást]({edit}), és ellenőrizd a helyesírást az entitás tényleges állapotával szemben. Az `On` és az `on` különböző.\n\nSpook A haverod.",
             "title": "A(z) {automation} olyan állapotokat keres, amelyeket még nem láttam"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan sablonokat tartalmaz, amelyek a Home Assistantban nem létező függvényeket hívnak.\n\n{functions}\n\nA sablon megakad, amikor ilyenhez ér, így az eseményindító, feltétel vagy lépés, amelyben szerepel, minden alkalommal hibázik.\n\nÁltalában elírás, például `state()` áll ott, ahol `states()` kellett volna, vagy egy már nem telepített integráció függvénye.\n\n[Szerkeszd az automatizálást]({edit}), és használj olyan függvényt, amely létezik a Home Assistantban, vagy telepítsd újra az azt hozzáadó integrációt.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan sablonokat tartalmaz, amelyek a Home Assistantban nem létező függvényeket hívnak.\n\n{functions}\n\nA sablon megakad, amikor ilyenhez ér, így az eseményindító, feltétel vagy lépés, amelyben szerepel, minden alkalommal hibázik.\n\nÁltalában elírás, például `state()` áll ott, ahol `states()` kellett volna, vagy egy már nem telepített integráció függvénye.\n\n[Szerkeszd az automatizálást]({edit}), és használj olyan függvényt, amely létezik a Home Assistantban, vagy telepítsd újra az azt hozzáadó integrációt.\n\nSpook A haverod.",
             "title": "A(z) {automation} olyan sablonfüggvényeket hív, amelyek nem léteznek a Home Assistantban"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan sablonokat tartalmaz, amelyek olyan neveket olvasnak, amelyeknek semmi sem ad értéket.\n\n{variables}\n\nAz ilyen név üresen jön ki, így az ezzel végzett összehasonlítás minden alkalommal ugyanúgy végződik. Ha eggyel mélyebbre olvasol, például `sensor.temperature`, a sablon megakad.\n\nÁltalában idézőjel nélküli szövegről van szó, például `off` áll ott, ahol `'off'` kellett volna, vagy olyan változóról, amelyet az automatizálás soha nem állít be.\n\n[Szerkeszd az automatizálást]({edit}), és tedd idézőjelbe a szöveget, vagy adj értéket a változónak a `variables` alatt.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan sablonokat tartalmaz, amelyek olyan neveket olvasnak, amelyeknek semmi sem ad értéket.\n\n{variables}\n\nAz ilyen név üresen jön ki, így az ezzel végzett összehasonlítás minden alkalommal ugyanúgy végződik. Ha eggyel mélyebbre olvasol, például `sensor.temperature`, a sablon megakad.\n\nÁltalában idézőjel nélküli szövegről van szó, például `off` áll ott, ahol `'off'` kellett volna, vagy olyan változóról, amelyet az automatizálás soha nem állít be.\n\n[Szerkeszd az automatizálást]({edit}), és tedd idézőjelbe a szöveget, vagy adj értéket a változónak a `variables` alatt.\n\nSpook A haverod.",
             "title": "A(z) {automation} olyan sablonváltozókat olvas, amelyek soha nem kapnak értéket"
         },
         "automation_unknown_trigger_id_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan azonosítókat keres, amelyeket egyik eseményindítóján sem találtam.\n\n{trigger_ids}\n\nEgyik eseményindítójának sincs ilyen azonosítója, így az egyikre váró feltétel nem tud egyezni vele.\n\n[Szerkeszd az automatizálást]({edit}), és használj egy létező eseményindító azonosítóját, vagy add meg a kívánt eseményindítónak az egyező azonosítót.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan azonosítókat keres, amelyeket egyik eseményindítóján sem találtam.\n\n{trigger_ids}\n\nEgyik eseményindítójának sincs ilyen azonosítója, így az egyikre váró feltétel nem tud egyezni vele.\n\n[Szerkeszd az automatizálást]({edit}), és használj egy létező eseményindító azonosítóját, vagy add meg a kívánt eseményindítónak az egyező azonosítót.\n\nSpook A haverod.",
             "title": "A(z) {automation} olyan eseményindító-azonosítókat keres, amelyeket sosem küld"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan eseményindítókat használ, amelyeket nem találtam.\n\n{triggers}\n\nA Home Assistant nem tudja betölteni ezt az automatizálást, amíg egy eseményindító-típus hiányzik.\n\n[Szerkeszd az automatizálást]({edit}), és válassz másik eseményindítót, vagy állítsd vissza az azt nyújtó integrációt.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan eseményindítókat használ, amelyeket nem találtam.\n\n{triggers}\n\nA Home Assistant nem tudja betölteni ezt az automatizálást, amíg egy eseményindító-típus hiányzik.\n\n[Szerkeszd az automatizálást]({edit}), és válassz másik eseményindítót, vagy állítsd vissza az azt nyújtó integrációt.\n\nSpook A haverod.",
             "title": "A(z) {automation} olyan eseményindítókat használ, amelyeket nem találtam"
         },
         "automation_unknown_user_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) még mindig olyan felhasználói fiókokat nevez meg, amelyek megszűntek.\n\n{users}\n\nAz ilyen felhasználók ellenőrzése már senkivel sem tud egyezni.\n\n[Szerkeszd az automatizálást]({edit}), és válaszd ki a jelenlegi felhasználókat, vagy távolítsd el az ellenőrzést.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) még mindig olyan felhasználói fiókokat nevez meg, amelyek megszűntek.\n\n{users}\n\nAz ilyen felhasználók ellenőrzése már senkivel sem tud egyezni.\n\n[Szerkeszd az automatizálást]({edit}), és válaszd ki a jelenlegi felhasználókat, vagy távolítsd el az ellenőrzést.\n\nSpook A haverod.",
             "title": "A(z) {automation} megszűnt felhasználói fiókokat nevez meg"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) olyan entitásokat ad át műveleteknek, amelyek csak másfajta entitáson működnek.\n\n{targets}\n\nAz olyan művelet, mint az `input_number.set_value`, csak `input_number` entitásokon működik. Ha `number` entitást kap, nem csinál semmit, az automatizálás pedig úgy megy tovább, mintha működött volna.\n\n[Szerkeszd az automatizálást]({edit}), és használd az entitás saját fajtájának műveletét, például `number.set_value` egy `number` entitáshoz, vagy válaszd ki azt az entitást, amelyre a műveletet szánták.\n\nSpook 👻 A haverod.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) olyan entitásokat ad át műveleteknek, amelyek csak másfajta entitáson működnek.\n\n{targets}\n\nAz olyan művelet, mint az `input_number.set_value`, csak `input_number` entitásokon működik. Ha `number` entitást kap, nem csinál semmit, az automatizálás pedig úgy megy tovább, mintha működött volna.\n\n[Szerkeszd az automatizálást]({edit}), és használd az entitás saját fajtájának műveletét, például `number.set_value` egy `number` entitáshoz, vagy válaszd ki azt az entitást, amelyre a műveletet szánták.\n\nSpook A haverod.",
             "title": "A(z) {automation} rossz fajta entitást ad át a műveleteknek"
         },
         "empty_areas": {
@@ -510,7 +510,7 @@
                 "step": {
                     "init": {
                         "title": "Üres terület: {area}",
-                        "description": "A(z) {area} területen nincs eszköz, nincs entitás, és semmi sem hivatkozik rá.\n\nTávolítsd el, vagy tartsd meg, és a Spook nem fog többet szólni miatta.\n\nSpook 👻 A haverod.",
+                        "description": "A(z) {area} területen nincs eszköz, nincs entitás, és semmi sem hivatkozik rá.\n\nTávolítsd el, vagy tartsd meg, és a Spook nem fog többet szólni miatta.\n\nSpook A haverod.",
                         "menu_options": {
                             "remove": "Az üres terület eltávolítása",
                             "ignore": "Megtartom, ne szólj többet",
@@ -531,7 +531,7 @@
                 "step": {
                     "init": {
                         "title": "Üres szint: {floor}",
-                        "description": "A(z) {floor} szinten nincs terület, és semmi sem hivatkozik rá.\n\nTávolítsd el, vagy tartsd meg, és a Spook nem fog többet szólni miatta.\n\nSpook 👻 A haverod.",
+                        "description": "A(z) {floor} szinten nincs terület, és semmi sem hivatkozik rá.\n\nTávolítsd el, vagy tartsd meg, és a Spook nem fog többet szólni miatta.\n\nSpook A haverod.",
                         "menu_options": {
                             "remove": "Az üres szint eltávolítása",
                             "ignore": "Megtartom, ne szólj többet",
@@ -552,7 +552,7 @@
                 "step": {
                     "init": {
                         "title": "Az energia irányítópultod olyan entitásokat használ, amelyeket nem találtam",
-                        "description": "Az energia irányítópultod olyan entitásokat használ, amelyeket nem találtam.\n\n{entities}\n\nAz irányítópult nem kap tőlük új értékeket. Ha egy érzékelőt átneveztek, válaszd ki újra az [Energia beállításokban](/config/energy), hogy az előzményei megmaradjanak az irányítópulton.\n\nAz törölttel megjelölt bejegyzéseket el tudom távolítani. Egy mérő eltávolítása a forrását vagy eszközét is leveszi az irányítópultról, az előzményeivel együtt. Egy ár vagy költség eltávolítása csak a beállítást törli. A statisztikák megmaradnak. A többi bejegyzést ellenőrizd magad, vagy mondd meg, hogy hagyjam ki őket.\n\nSpook 👻 A haverod.",
+                        "description": "Az energia irányítópultod olyan entitásokat használ, amelyeket nem találtam.\n\n{entities}\n\nAz irányítópult nem kap tőlük új értékeket. Ha egy érzékelőt átneveztek, válaszd ki újra az [Energia beállításokban](/config/energy), hogy az előzményei megmaradjanak az irányítópulton.\n\nAz törölttel megjelölt bejegyzéseket el tudom távolítani. Egy mérő eltávolítása a forrását vagy eszközét is leveszi az irányítópultról, az előzményeivel együtt. Egy ár vagy költség eltávolítása csak a beállítást törli. A statisztikák megmaradnak. A többi bejegyzést ellenőrizd magad, vagy mondd meg, hogy hagyjam ki őket.\n\nSpook A haverod.",
                         "menu_options": {
                             "remove": "A töröltek eltávolítása az energiakonfigurációból",
                             "manage": "Majd én megcsinálom",
@@ -574,7 +574,7 @@
                 "step": {
                     "init": {
                         "title": "Az energia irányítópultod megszűnt napelemes előrejelzéseket használ",
-                        "description": "A napelemeid az előrejelzésüket megszűnt integrációktól kapják.\n\n{config_entries}\n\nAz energia irányítópult nem mutat hozzájuk előrejelzést. Az energiabeállítások csak a létező előrejelzéseket listázzák, így ott nincs mit kipipálatlanná tenni.\n\nHozzáadtad újra az integrációt? Válaszd ki az [Energia beállításokban](/config/energy) a napelemeid alatt. Vagy eltávolítom neked a régieket. A napelemeid és az előzményeik megmaradnak.\n\nSpook 👻 A haverod.",
+                        "description": "A napelemeid az előrejelzésüket megszűnt integrációktól kapják.\n\n{config_entries}\n\nAz energia irányítópult nem mutat hozzájuk előrejelzést. Az energiabeállítások csak a létező előrejelzéseket listázzák, így ott nincs mit kipipálatlanná tenni.\n\nHozzáadtad újra az integrációt? Válaszd ki az [Energia beállításokban](/config/energy) a napelemeid alatt. Vagy eltávolítom neked a régieket. A napelemeid és az előzményeik megmaradnak.\n\nSpook A haverod.",
                         "menu_options": {
                             "remove": "Eltávolításuk az energiakonfigurációból",
                             "manage": "Majd én megcsinálom",
@@ -590,24 +590,24 @@
             }
         },
         "homekit_unknown_entity_references": {
-            "description": "A(z) {bridge} olyan entitásneveket használ a szűrőjében, amelyeket nem találtam.\n\n{entities}\n\nA régi néven felvett entitás eltűnik a Home alkalmazásból. A régi néven elrejtett újra megjelenhet. Az olyan érzékelő, amely egy tartozékhoz kapcsolódik, például az akkumulátora vagy a csengője, magával viszi a tartozék ezt a részét, amikor eltűnik.\n\nNyisd meg a [HomeKit Bridge](/config/integrations/integration/homekit) integrációt, válaszd a **Konfigurálás** lehetőséget ezen a hídon, és válaszd ki újra az entitásokat. A HomeKit magától kapcsolja az érzékelőket a tartozékhoz, és a **Konfigurálás** ezeket a kapcsolatokat nem mutatja: add vissza az érzékelőnek a régi entitásazonosítóját, vagy távolítsd el ezt a hidat, és add hozzá újra.\n\nSpook 👻 A haverod.",
+            "description": "A(z) {bridge} olyan entitásneveket használ a szűrőjében, amelyeket nem találtam.\n\n{entities}\n\nA régi néven felvett entitás eltűnik a Home alkalmazásból. A régi néven elrejtett újra megjelenhet. Az olyan érzékelő, amely egy tartozékhoz kapcsolódik, például az akkumulátora vagy a csengője, magával viszi a tartozék ezt a részét, amikor eltűnik.\n\nNyisd meg a [HomeKit Bridge](/config/integrations/integration/homekit) integrációt, válaszd a **Konfigurálás** lehetőséget ezen a hídon, és válaszd ki újra az entitásokat. A HomeKit magától kapcsolja az érzékelőket a tartozékhoz, és a **Konfigurálás** ezeket a kapcsolatokat nem mutatja: add vissza az érzékelőnek a régi entitásazonosítóját, vagy távolítsd el ezt a hidat, és add hozzá újra.\n\nSpook A haverod.",
             "title": "A(z) {bridge} megszűnt entitásokat nevez meg"
         },
         "homekit_unknown_entity_references_yaml": {
-            "description": "A(z) {bridge} olyan entitásneveket használ a szűrőjében, amelyeket nem találtam.\n\n{entities}\n\nA régi néven felvett entitás eltűnik a Home alkalmazásból. A régi néven elrejtett újra megjelenhet. Az olyan érzékelő, amely egy tartozékhoz kapcsolódik, például az akkumulátora vagy a csengője, magával viszi a tartozék ezt a részét, amikor eltűnik.\n\nSzerkeszd a híd `filter` beállítását a YAML-konfiguráció `homekit:` részében. Cseréld le a régi neveket, vagy vedd ki őket. A kapcsolt érzékelő annak a tartozéknak az `entity_config` részében van, amelyhez kapcsolódik.\n\nSpook 👻 A haverod.",
+            "description": "A(z) {bridge} olyan entitásneveket használ a szűrőjében, amelyeket nem találtam.\n\n{entities}\n\nA régi néven felvett entitás eltűnik a Home alkalmazásból. A régi néven elrejtett újra megjelenhet. Az olyan érzékelő, amely egy tartozékhoz kapcsolódik, például az akkumulátora vagy a csengője, magával viszi a tartozék ezt a részét, amikor eltűnik.\n\nSzerkeszd a híd `filter` beállítását a YAML-konfiguráció `homekit:` részében. Cseréld le a régi neveket, vagy vedd ki őket. A kapcsolt érzékelő annak a tartozéknak az `entity_config` részében van, amelyhez kapcsolódik.\n\nSpook A haverod.",
             "title": "A(z) {bridge} megszűnt entitásokat nevez meg"
         },
         "lovelace_missing_resources": {
-            "description": "Ezek az irányítópult-erőforrások olyan fájlokra mutatnak, amelyeket nem találtam.\n\n{resources}\n\nAz a kártya, amelynek szüksége van rájuk, nem töltődik be. Általában az egyedi kártyát eltávolították, az erőforrása pedig megmaradt.\n\nNyisd meg az [Erőforrások oldalt](/config/lovelace/resources), és javítsd vagy távolítsd el ezeket az erőforrásokat. Az Irányítópultok oldalon a jobb felső három pont mögött található.\n\nSpook 👻 A haverod.",
+            "description": "Ezek az irányítópult-erőforrások olyan fájlokra mutatnak, amelyeket nem találtam.\n\n{resources}\n\nAz a kártya, amelynek szüksége van rájuk, nem töltődik be. Általában az egyedi kártyát eltávolították, az erőforrása pedig megmaradt.\n\nNyisd meg az [Erőforrások oldalt](/config/lovelace/resources), és javítsd vagy távolítsd el ezeket az erőforrásokat. Az Irányítópultok oldalon a jobb felső három pont mögött található.\n\nSpook A haverod.",
             "title": "Az irányítópult-erőforrások megszűnt fájlokra mutatnak"
         },
         "lovelace_missing_resources_yaml": {
-            "description": "Ezek az irányítópult-erőforrások olyan fájlokra mutatnak, amelyeket nem találtam.\n\n{resources}\n\nAz a kártya, amelynek szüksége van rájuk, nem töltődik be. Általában az egyedi kártyát eltávolították, az erőforrása pedig megmaradt.\n\nEzek az erőforrások a YAML-konfigurációdban vannak. Az irányítópult-konfiguráció `resources:` részében javítsd vagy távolítsd el őket.\n\nSpook 👻 A haverod.",
+            "description": "Ezek az irányítópult-erőforrások olyan fájlokra mutatnak, amelyeket nem találtam.\n\n{resources}\n\nAz a kártya, amelynek szüksége van rájuk, nem töltődik be. Általában az egyedi kártyát eltávolították, az erőforrása pedig megmaradt.\n\nEzek az erőforrások a YAML-konfigurációdban vannak. Az irányítópult-konfiguráció `resources:` részében javítsd vagy távolítsd el őket.\n\nSpook A haverod.",
             "title": "Az irányítópult-erőforrások megszűnt fájlokra mutatnak"
         },
         "lovelace_public_www_files": {
             "title": "Bárki letöltheti a(z) {folder} mappa fájljait",
-            "description": "A(z) `{folder}` mappa olyan fájlokat tartalmaz, amelyek nem irányítópult-kódok, és nem találtam rájuk hivatkozást. Fájlok száma: {count}\n\n{files}\n\nA Home Assistant a `www` mappát bejelentkezés nélkül szolgálja ki a `/local/` címen. Bárki, aki eléri a Home Assistantodat, és ismeri vagy kitalálja a fájlnevet, letöltheti azt. Általában egy integráció tárol itt fájlokat egy irányítópulthoz, például kamerapillanatképeket.\n\nDerítsd ki, melyik integráció ír ide, és tudja-e máshol tárolni a fájljait. Valahol használatban van, ahol nem néztem, vagy nyugodtan lehet nyilvános? Hagyd figyelmen kívül ezt a javítást, és békén hagyom ezt a mappát. A További információ megmondja, hol néztem.\n\nSpook 👻 A haverod."
+            "description": "A(z) `{folder}` mappa olyan fájlokat tartalmaz, amelyek nem irányítópult-kódok, és nem találtam rájuk hivatkozást. Fájlok száma: {count}\n\n{files}\n\nA Home Assistant a `www` mappát bejelentkezés nélkül szolgálja ki a `/local/` címen. Bárki, aki eléri a Home Assistantodat, és ismeri vagy kitalálja a fájlnevet, letöltheti azt. Általában egy integráció tárol itt fájlokat egy irányítópulthoz, például kamerapillanatképeket.\n\nDerítsd ki, melyik integráció ír ide, és tudja-e máshol tárolni a fájljait. Valahol használatban van, ahol nem néztem, vagy nyugodtan lehet nyilvános? Hagyd figyelmen kívül ezt a javítást, és békén hagyom ezt a mappát. A További információ megmondja, hol néztem.\n\nSpook A haverod."
         },
         "lovelace_duplicate_resources": {
             "title": "A(z) {resource} többször is irányítópult-erőforrás",
@@ -615,7 +615,7 @@
                 "step": {
                     "init": {
                         "title": "A(z) {resource} többször is irányítópult-erőforrás",
-                        "description": "Ez az irányítópult-erőforrás többször szerepel a listán. Előfordulások száma: {count}\n\n{resources}\n\nA böngésző minden példányt betölt. A kártya az elsőnél regisztrálja magát, a következő pedig hibázik, ami elromlott kártyának látszik. Általában az új verzió erőforrását a régi mellé adták hozzá.\n\nA felesleges példányokat ki tudom törölni, és a legutóbb hozzáadottat megtartom.\n\nSpook 👻 A haverod.",
+                        "description": "Ez az irányítópult-erőforrás többször szerepel a listán. Előfordulások száma: {count}\n\n{resources}\n\nA böngésző minden példányt betölt. A kártya az elsőnél regisztrálja magát, a következő pedig hibázik, ami elromlott kártyának látszik. Általában az új verzió erőforrását a régi mellé adták hozzá.\n\nA felesleges példányokat ki tudom törölni, és a legutóbb hozzáadottat megtartom.\n\nSpook A haverod.",
                         "menu_options": {
                             "remove": "A felesleges példányok törlése, a legfrissebb marad",
                             "ignore": "Meghagyom, ne szólj többet",
@@ -631,47 +631,47 @@
             }
         },
         "lovelace_unknown_attribute_references": {
-            "description": "[{dashboard}]({edit}) olyan attribútumokat olvas, amelyeket nem találtam.\n\n{attributes}\n\nA kártyák nem kapnak értéket ezekből az attribútumokból. Az ezekre az értékekre támaszkodó láthatósági feltételek nem tudnak egyezni velük.\n\n[Szerkeszd az irányítópultot]({edit}), és használj olyan attribútumot, amelyet az entitás nyújt.\n\nSpook 👻 A haverod.",
+            "description": "[{dashboard}]({edit}) olyan attribútumokat olvas, amelyeket nem találtam.\n\n{attributes}\n\nA kártyák nem kapnak értéket ezekből az attribútumokból. Az ezekre az értékekre támaszkodó láthatósági feltételek nem tudnak egyezni velük.\n\n[Szerkeszd az irányítópultot]({edit}), és használj olyan attribútumot, amelyet az entitás nyújt.\n\nSpook A haverod.",
             "title": "A(z) {dashboard} olyan attribútumokat olvas, amelyeket nem találtam"
         },
         "lovelace_unknown_area_references": {
-            "description": "A(z) {dashboard} olyan területeket használ, amelyeket nem találtam az otthonodban.\n\n{areas}\n\nAz ezeket a területeket használó kártyák nem találják a bennük lévő eszközöket.\n\n[Szerkeszd az irányítópultot]({edit}), és válaszd ki a kívánt területeket, vagy távolítsd el a régieket.\n\nSpook 👻 A haverod.",
+            "description": "A(z) {dashboard} olyan területeket használ, amelyeket nem találtam az otthonodban.\n\n{areas}\n\nAz ezeket a területeket használó kártyák nem találják a bennük lévő eszközöket.\n\n[Szerkeszd az irányítópultot]({edit}), és válaszd ki a kívánt területeket, vagy távolítsd el a régieket.\n\nSpook A haverod.",
             "title": "A(z) {dashboard} megszűnt területeket használ"
         },
         "lovelace_unknown_device_references": {
-            "description": "A(z) [{dashboard}]({edit}) irányítópult olyan eszközöket használ, amelyeket nem találtam az otthonodban.\n\n{devices}\n\nAz ezeken végzett művelet nem csinál semmit, a kártya pedig nem mutat belőlük semmit.\n\n[Szerkeszd az irányítópultot]({edit}), és válaszd ki a helyükre lépett eszközt, vagy vedd ki őket.\n\nSpook 👻 A haverod.",
+            "description": "A(z) [{dashboard}]({edit}) irányítópult olyan eszközöket használ, amelyeket nem találtam az otthonodban.\n\n{devices}\n\nAz ezeken végzett művelet nem csinál semmit, a kártya pedig nem mutat belőlük semmit.\n\n[Szerkeszd az irányítópultot]({edit}), és válaszd ki a helyükre lépett eszközt, vagy vedd ki őket.\n\nSpook A haverod.",
             "title": "A(z) {dashboard} megszűnt eszközöket használ"
         },
         "lovelace_unknown_floor_references": {
-            "description": "A(z) [{dashboard}]({edit}) irányítópult olyan szinteket használ, amelyeket nem találtam az otthonodban.\n\n{floors}\n\nAz ezeken végzett művelet nem csinál semmit, a kártya pedig nem mutat belőlük semmit.\n\n[Szerkeszd az irányítópultot]({edit}), és válaszd ki a kívánt szinteket, vagy vedd ki őket.\n\nSpook 👻 A haverod.",
+            "description": "A(z) [{dashboard}]({edit}) irányítópult olyan szinteket használ, amelyeket nem találtam az otthonodban.\n\n{floors}\n\nAz ezeken végzett művelet nem csinál semmit, a kártya pedig nem mutat belőlük semmit.\n\n[Szerkeszd az irányítópultot]({edit}), és válaszd ki a kívánt szinteket, vagy vedd ki őket.\n\nSpook A haverod.",
             "title": "A(z) {dashboard} megszűnt szinteket használ"
         },
         "lovelace_unknown_icons": {
-            "description": "[{dashboard}]({edit}) olyan ikonokat használ, amelyeket nem találtam.\n\n{icons}\n\nEzek az ikonok üres helyként jelennek meg. A Home Assistanttal együtt szállított Material Design Icons készletet ellenőriztem (verzió: {version}).\n\n[Szerkeszd az irányítópultot]({edit}), és válassz helyettük másik ikonokat. Az oldalsáv ikonjához nyisd meg az irányítópult beállításait.\n\nSpook 👻 A haverod.",
+            "description": "[{dashboard}]({edit}) olyan ikonokat használ, amelyeket nem találtam.\n\n{icons}\n\nEzek az ikonok üres helyként jelennek meg. A Home Assistanttal együtt szállított Material Design Icons készletet ellenőriztem (verzió: {version}).\n\n[Szerkeszd az irányítópultot]({edit}), és válassz helyettük másik ikonokat. Az oldalsáv ikonjához nyisd meg az irányítópult beállításait.\n\nSpook A haverod.",
             "title": "A(z) {dashboard} olyan ikonokat használ, amelyeket nem találtam"
         },
         "lovelace_unknown_label_references": {
-            "description": "A(z) [{dashboard}]({edit}) irányítópult olyan címkéket használ, amelyeket nem találtam az otthonodban.\n\n{labels}\n\nAz ezeken végzett művelet nem csinál semmit, a kártya pedig nem mutat belőlük semmit.\n\n[Szerkeszd az irányítópultot]({edit}), és válaszd ki a kívánt címkéket, vagy vedd ki őket.\n\nSpook 👻 A haverod.",
+            "description": "A(z) [{dashboard}]({edit}) irányítópult olyan címkéket használ, amelyeket nem találtam az otthonodban.\n\n{labels}\n\nAz ezeken végzett művelet nem csinál semmit, a kártya pedig nem mutat belőlük semmit.\n\n[Szerkeszd az irányítópultot]({edit}), és válaszd ki a kívánt címkéket, vagy vedd ki őket.\n\nSpook A haverod.",
             "title": "A(z) {dashboard} megszűnt címkéket használ"
         },
         "lovelace_unknown_service_references": {
-            "description": "[{dashboard}]({edit}) olyan műveleteket hív, amelyeket nem találtam a Home Assistantban.\n\n{services}\n\nAz ilyen műveletet hívó gomb nem csinál semmit, amikor kiválasztod.\n\n[Szerkeszd az irányítópultot]({edit}), és válaszd ki a helyettesítő műveleteket, vagy állítsd vissza az azokat nyújtó integrációt.\n\nSpook 👻 A haverod.",
+            "description": "[{dashboard}]({edit}) olyan műveleteket hív, amelyeket nem találtam a Home Assistantban.\n\n{services}\n\nAz ilyen műveletet hívó gomb nem csinál semmit, amikor kiválasztod.\n\n[Szerkeszd az irányítópultot]({edit}), és válaszd ki a helyettesítő műveleteket, vagy állítsd vissza az azokat nyújtó integrációt.\n\nSpook A haverod.",
             "title": "A(z) {dashboard} megszűnt műveleteket hív"
         },
         "lovelace_unknown_state_references": {
-            "description": "[{dashboard}]({edit}) olyan állapotokat keres, amelyeket még nem láttam.\n\n{states}\n\nAz ilyen állapotot kereső láthatósági feltétel talán soha nem egyezik. Az ahhoz az állapothoz választott kép talán soha nem jelenik meg.\n\n[Szerkeszd az irányítópultot]({edit}), és ellenőrizd a helyesírást az entitás tényleges állapotával szemben. Az `On` és az `on` különböző.\n\nSpook 👻 A haverod.",
+            "description": "[{dashboard}]({edit}) olyan állapotokat keres, amelyeket még nem láttam.\n\n{states}\n\nAz ilyen állapotot kereső láthatósági feltétel talán soha nem egyezik. Az ahhoz az állapothoz választott kép talán soha nem jelenik meg.\n\n[Szerkeszd az irányítópultot]({edit}), és ellenőrizd a helyesírást az entitás tényleges állapotával szemben. Az `On` és az `on` különböző.\n\nSpook A haverod.",
             "title": "A(z) {dashboard} olyan állapotokat keres, amelyeket még nem láttam"
         },
         "lovelace_unknown_user_references": {
-            "description": "[{dashboard}]({edit}) még mindig olyan felhasználói fiókokat nevez meg, amelyek megszűntek.\n\n{users}\n\nMinden, ami csak ezeknek a felhasználóknak látható, mindenki elől rejtve marad. A számukra megadott megerősítési kivétel már nem érvényes.\n\n[Szerkeszd az irányítópultot]({edit}), és frissítsd a felhasználókat az érintett beállításokban, vagy távolítsd el a már nem szükséges beállításokat.\n\nSpook 👻 A haverod.",
+            "description": "[{dashboard}]({edit}) még mindig olyan felhasználói fiókokat nevez meg, amelyek megszűntek.\n\n{users}\n\nMinden, ami csak ezeknek a felhasználóknak látható, mindenki elől rejtve marad. A számukra megadott megerősítési kivétel már nem érvényes.\n\n[Szerkeszd az irányítópultot]({edit}), és frissítsd a felhasználókat az érintett beállításokban, vagy távolítsd el a már nem szükséges beállításokat.\n\nSpook A haverod.",
             "title": "A(z) {dashboard} megszűnt felhasználói fiókokat nevez meg"
         },
         "lovelace_unknown_view_references": {
-            "description": "[{dashboard}]({edit}) olyan irányítópult-nézetekre hivatkozik, amelyeket nem találtam.\n\n{paths}\n\nEzek a hivatkozások helyette a célirányítópult első nézetét nyitják meg.\n\n[Szerkeszd az irányítópultot]({edit}), és állítsd be, hogy minden hivatkozás a kívánt nézetre mutasson.\n\nSpook 👻 A haverod.",
+            "description": "[{dashboard}]({edit}) olyan irányítópult-nézetekre hivatkozik, amelyeket nem találtam.\n\n{paths}\n\nEzek a hivatkozások helyette a célirányítópult első nézetét nyitják meg.\n\n[Szerkeszd az irányítópultot]({edit}), és állítsd be, hogy minden hivatkozás a kívánt nézetre mutasson.\n\nSpook A haverod.",
             "title": "A(z) {dashboard} megszűnt nézetekre hivatkozik"
         },
         "lovelace_unknown_theme_references": {
-            "description": "[{dashboard}]({edit}) olyan témákat kér, amelyeket nem találtam.\n\n{themes}\n\nAz ezeket a témákat használó kártyák, szakaszok és nézetek az alapértelmezett megjelenést kapják.\n\n[Szerkeszd az irányítópultot]({edit}), és válassz másik témát, vagy add vissza a hiányzó témát.\n\nSpook 👻 A haverod.",
+            "description": "[{dashboard}]({edit}) olyan témákat kér, amelyeket nem találtam.\n\n{themes}\n\nAz ezeket a témákat használó kártyák, szakaszok és nézetek az alapértelmezett megjelenést kapják.\n\n[Szerkeszd az irányítópultot]({edit}), és válassz másik témát, vagy add vissza a hiányzó témát.\n\nSpook A haverod.",
             "title": "A(z) {dashboard} megszűnt témákat használ"
         },
         "min_max_unknown_sources": {
@@ -680,7 +680,7 @@
                 "step": {
                     "init": {
                         "title": "A(z) {helper} olyan érzékelőket használ, amelyeket nem találtam",
-                        "description": "A(z) {helper} (`{entity_id}`) olyan érzékelők értékeit vonja össze, amelyeket nem találtam.\n\n{sources}\n\nEzek az érzékelők nem adnak értéket az eredményhez.\n\nVálassz helyettesítő érzékelőket a segéd beállításaiban, hagyd, hogy eltávolítsam a töröltként megjelölteket, vagy mondd meg, hogy hagyjam ki őket.\n\nSpook 👻 A haverod.",
+                        "description": "A(z) {helper} (`{entity_id}`) olyan érzékelők értékeit vonja össze, amelyeket nem találtam.\n\n{sources}\n\nEzek az érzékelők nem adnak értéket az eredményhez.\n\nVálassz helyettesítő érzékelőket a segéd beállításaiban, hagyd, hogy eltávolítsam a töröltként megjelölteket, vagy mondd meg, hogy hagyjam ki őket.\n\nSpook A haverod.",
                         "menu_options": {
                             "remove": "A törölt tagok eltávolítása",
                             "manage": "Majd én megoldom",
@@ -697,7 +697,7 @@
             }
         },
         "notify_unknown_group_members": {
-            "description": "A(z) `{group}` értesítési csoport olyan műveleteken keresztül küld üzeneteket, amelyeket nem találtam.\n\n{members}\n\nA többi tag továbbra is megkapja az értesítéseit. Ezek a címzettek semmit sem kapnak.\n\nA csoport `services:` listájában használd a jelenlegi értesítési műveleteket, vagy vedd ki a régieket.\n\nSpook 👻 A haverod.",
+            "description": "A(z) `{group}` értesítési csoport olyan műveleteken keresztül küld üzeneteket, amelyeket nem találtam.\n\n{members}\n\nA többi tag továbbra is megkapja az értesítéseit. Ezek a címzettek semmit sem kapnak.\n\nA csoport `services:` listájában használd a jelenlegi értesítési műveleteket, vagy vedd ki a régieket.\n\nSpook A haverod.",
             "title": "A(z) {group} megszűnt műveleteken keresztül küld értesítéseket"
         },
         "orphaned_statistics": {
@@ -706,7 +706,7 @@
                 "step": {
                     "init": {
                         "title": "Entitás nélküli hosszú távú statisztikák",
-                        "description": "A Home Assistant hosszú távú statisztikákat őriz ezekhez, de már egy entitás sem tartozik hozzájuk.\n\n{statistics}\n\nÁltalában egy érzékelőt eltávolítottak, az előzményei pedig megmaradtak. Helyet foglalnak az adatbázisodban, és választási lehetőségként megjelennek a grafikonokon és az energia irányítópulton.\n\nKi tudom törölni őket. Ez végleg eldobja az előzményeket, ezért előbb újra megnézem, és békén hagyok mindent, ami időközben visszatért.\n\nSpook 👻 A haverod.",
+                        "description": "A Home Assistant hosszú távú statisztikákat őriz ezekhez, de már egy entitás sem tartozik hozzájuk.\n\n{statistics}\n\nÁltalában egy érzékelőt eltávolítottak, az előzményei pedig megmaradtak. Helyet foglalnak az adatbázisodban, és választási lehetőségként megjelennek a grafikonokon és az energia irányítópulton.\n\nKi tudom törölni őket. Ez végleg eldobja az előzményeket, ezért előbb újra megnézem, és békén hagyok mindent, ami időközben visszatért.\n\nSpook A haverod.",
                         "menu_options": {
                             "remove": "Ezek a statisztikák törlése",
                             "manage": "Majd én megcsinálom",
@@ -729,7 +729,7 @@
                 "step": {
                     "init": {
                         "title": "A(z) {person} olyan követőket használ, amelyeket nem találtam",
-                        "description": "A(z) {person} olyan eszközkövetőket használ, amelyeket nem találtam.\n\n{device_trackers}\n\nEzek a követők nem tudják frissíteni ennek a személynek a helyzetét.\n\nFrissítsd magad a követőket, hagyd, hogy eltávolítsam a töröltként megjelölteket, vagy mondd meg, hogy hagyjam ki őket.\n\nSpook 👻 A haverod.",
+                        "description": "A(z) {person} olyan eszközkövetőket használ, amelyeket nem találtam.\n\n{device_trackers}\n\nEzek a követők nem tudják frissíteni ennek a személynek a helyzetét.\n\nFrissítsd magad a követőket, hagyd, hogy eltávolítsam a töröltként megjelölteket, vagy mondd meg, hogy hagyjam ki őket.\n\nSpook A haverod.",
                         "menu_options": {
                             "remove": "A törölt eszközkövetők eltávolítása",
                             "ignore": "Megtartom, ne szólj többet",
@@ -746,64 +746,64 @@
             }
         },
         "script_limited_template_functions": {
-            "description": "A [{script}]({edit}) (`{entity_id}`) olyan helyen használ sablonfüggvényeket, ahol a sablonok nem használhatják őket.\n\n{limited_functions}\n\nA feltétel sablonos `enabled` értékét és a `wait_for_trigger` eseményindítóit még azelőtt kiszámolja a rendszer, hogy bármit le lehetne kérdezni otthonról. Ott ezek minden alkalommal hibáznak: a feltétel lépése hibázik, vagy az eseményindító sosem jön létre.\n\n[Szerkeszd a szkriptet]({edit}). A feltétel `enabled` értékénél tegyél mellé inkább egy sablonfeltételt. A `wait_for_trigger` esetén számold ki az értéket egy előtte lévő `variables` lépésben.\n\nSpook 👻 A haverod.",
+            "description": "A [{script}]({edit}) (`{entity_id}`) olyan helyen használ sablonfüggvényeket, ahol a sablonok nem használhatják őket.\n\n{limited_functions}\n\nA feltétel sablonos `enabled` értékét és a `wait_for_trigger` eseményindítóit még azelőtt kiszámolja a rendszer, hogy bármit le lehetne kérdezni otthonról. Ott ezek minden alkalommal hibáznak: a feltétel lépése hibázik, vagy az eseményindító sosem jön létre.\n\n[Szerkeszd a szkriptet]({edit}). A feltétel `enabled` értékénél tegyél mellé inkább egy sablonfeltételt. A `wait_for_trigger` esetén számold ki az értéket egy előtte lévő `variables` lépésben.\n\nSpook A haverod.",
             "title": "A(z) {script} olyan helyen használ sablonfüggvényeket, ahol nem működhetnek"
         },
         "script_never_true_templates": {
-            "description": "[{script}]({edit}) (`{entity_id}`) olyan sablonokat tartalmaz, amelyek soha nem teljesülhetnek, bármi történik is otthon.\n\n{templates}\n\nÍgy leírva soha nem adnak `true` értéket. Az ilyen feltétel soha nem teljesül, a várakozás pedig csak az időkorlát lejártakor ér véget. A `not_to` vagy `not_from` mezőben a várakozás bármilyen változásra véget ér.\n\nÁltalában a sablon körüli idézőjelek, hiányzó kapcsos zárójelek, vagy `on` áll ott, ahol a feltételnek `true` kell. A További információ minden okot felsorol.\n\n[Szerkeszd a szkriptet]({edit}), és állítsd be, hogy minden sablon `true` értéket adjon, amikor teljesülnie kell. Az állapot-eseményindító és az állapot-feltétel soha nem rendereli a sablont a `to`, `from`, `not_to`, `not_from` vagy `state` mezőben: ott használj inkább sablon-eseményindítót vagy -feltételt.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) olyan sablonokat tartalmaz, amelyek soha nem teljesülhetnek, bármi történik is otthon.\n\n{templates}\n\nÍgy leírva soha nem adnak `true` értéket. Az ilyen feltétel soha nem teljesül, a várakozás pedig csak az időkorlát lejártakor ér véget. A `not_to` vagy `not_from` mezőben a várakozás bármilyen változásra véget ér.\n\nÁltalában a sablon körüli idézőjelek, hiányzó kapcsos zárójelek, vagy `on` áll ott, ahol a feltételnek `true` kell. A További információ minden okot felsorol.\n\n[Szerkeszd a szkriptet]({edit}), és állítsd be, hogy minden sablon `true` értéket adjon, amikor teljesülnie kell. Az állapot-eseményindító és az állapot-feltétel soha nem rendereli a sablont a `to`, `from`, `not_to`, `not_from` vagy `state` mezőben: ott használj inkább sablon-eseményindítót vagy -feltételt.\n\nSpook A haverod.",
             "title": "A(z) {script} olyan sablonokat tartalmaz, amelyek soha nem teljesülhetnek"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) olyan eszközöket használ, amelyeket a Home Assistant integrációnként külön eszközre bontott.\n\n{split_devices}\n\nA Home Assistant 2026.8 óta az egynél több integrációhoz tartozó eszköz integrációnként egy-egy külön eszköz, mindegyik saját azonosítóval. Egyelőre a régi azonosító még eléri az új eszközöket, így ez a Home Assistant 2027.8-ig működik.\n\n[Szerkeszd a szkriptet]({edit}), és válaszd ki újra az eszközt: a szerkesztő felajánlja azt, amelyik a helyére lépett.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) olyan eszközöket használ, amelyeket a Home Assistant integrációnként külön eszközre bontott.\n\n{split_devices}\n\nA Home Assistant 2026.8 óta az egynél több integrációhoz tartozó eszköz integrációnként egy-egy külön eszköz, mindegyik saját azonosítóval. Egyelőre a régi azonosító még eléri az új eszközöket, így ez a Home Assistant 2027.8-ig működik.\n\n[Szerkeszd a szkriptet]({edit}), és válaszd ki újra az eszközt: a szerkesztő felajánlja azt, amelyik a helyére lépett.\n\nSpook A haverod.",
             "title": "A(z) {script} olyan eszközöket használ, amelyek szét lettek bontva"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) olyan sablonokat tartalmaz, amelyek egy állapotot számmal, illetve `true` vagy `false` értékkel hasonlítanak össze.\n\n{states_compared}\n\nAz állapot mindig szöveg, még ha számnak látszik is. Ezért az ellenőrzés mindig ugyanúgy végződik, és a lépés, amelyben szerepel, soha nem azt teszi, aminek látszik.\n\n[Szerkeszd a szkriptet]({edit}), és szöveggel hasonlíts össze, például `is_state('switch.kitchen', 'on')`, vagy előbb alakítsd számmá az állapotot: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) olyan sablonokat tartalmaz, amelyek egy állapotot számmal, illetve `true` vagy `false` értékkel hasonlítanak össze.\n\n{states_compared}\n\nAz állapot mindig szöveg, még ha számnak látszik is. Ezért az ellenőrzés mindig ugyanúgy végződik, és a lépés, amelyben szerepel, soha nem azt teszi, aminek látszik.\n\n[Szerkeszd a szkriptet]({edit}), és szöveggel hasonlíts össze, például `is_state('switch.kitchen', 'on')`, vagy előbb alakítsd számmá az állapotot: `states('sensor.people_home') | int(0) == 2`.\n\nSpook A haverod.",
             "title": "A(z) {script} állapotokat hasonlít össze számokkal"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) olyan sablonokat tartalmaz, amelyek az állapottal úgy számolnak, ahogy van.\n\n{states_as_numbers}\n\nAz állapot mindig szöveg, még ha számnak látszik is. A sablon megakad rajta, így a lépés, amelyben szerepel, minden alkalommal hibázik.\n\n[Szerkeszd a szkriptet]({edit}), és előbb alakítsd számmá az állapotot, alapértékkel arra az esetre, ha nem szám: `states('sensor.temperature') | float(0) > 20`, egész számokhoz pedig `| int(0)`.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) olyan sablonokat tartalmaz, amelyek az állapottal úgy számolnak, ahogy van.\n\n{states_as_numbers}\n\nAz állapot mindig szöveg, még ha számnak látszik is. A sablon megakad rajta, így a lépés, amelyben szerepel, minden alkalommal hibázik.\n\n[Szerkeszd a szkriptet]({edit}), és előbb alakítsd számmá az állapotot, alapértékkel arra az esetre, ha nem szám: `states('sensor.temperature') | float(0) > 20`, egész számokhoz pedig `| int(0)`.\n\nSpook A haverod.",
             "title": "A(z) {script} az állapotokat számként használja"
         },
         "script_unknown_attribute_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) olyan attribútumokat olvas, amelyeket nem találtam.\n\n{attributes}\n\nAz ilyen attribútum ellenőrzése lemaradhat egy változásról. Az azt olvasó sablon nem kap értéket.\n\n[Szerkeszd a szkriptet]({edit}), és használj olyan attribútumot, amelyet az entitás nyújt.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) olyan attribútumokat olvas, amelyeket nem találtam.\n\n{attributes}\n\nAz ilyen attribútum ellenőrzése lemaradhat egy változásról. Az azt olvasó sablon nem kap értéket.\n\n[Szerkeszd a szkriptet]({edit}), és használj olyan attribútumot, amelyet az entitás nyújt.\n\nSpook A haverod.",
             "title": "A(z) {script} olyan attribútumokat olvas, amelyeket nem találtam"
         },
         "script_unknown_condition_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) olyan feltételeket használ, amelyeket nem találtam.\n\n{conditions}\n\nA Home Assistant nem tudja betölteni ezt a szkriptet, amíg egy feltételtípus hiányzik.\n\n[Szerkeszd a szkriptet]({edit}), és válassz másik feltételt, vagy állítsd vissza az azt nyújtó integrációt.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) olyan feltételeket használ, amelyeket nem találtam.\n\n{conditions}\n\nA Home Assistant nem tudja betölteni ezt a szkriptet, amíg egy feltételtípus hiányzik.\n\n[Szerkeszd a szkriptet]({edit}), és válassz másik feltételt, vagy állítsd vissza az azt nyújtó integrációt.\n\nSpook A haverod.",
             "title": "A(z) {script} olyan feltételeket használ, amelyeket nem találtam"
         },
         "script_unknown_config_entry_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) olyan műveleteket tartalmaz, amelyek nem tudják használni a hozzájuk kiválasztott integrációkat.\n\n{config_entries}\n\nMegszűnt vagy másik integrációhoz tartozó választást találtam. Az ilyet használó lépés nem tud lefutni.\n\n[Szerkeszd a szkriptet]({edit}), és válaszd ki újra az integrációt minden érintett műveletben.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) olyan műveleteket tartalmaz, amelyek nem tudják használni a hozzájuk kiválasztott integrációkat.\n\n{config_entries}\n\nMegszűnt vagy másik integrációhoz tartozó választást találtam. Az ilyet használó lépés nem tud lefutni.\n\n[Szerkeszd a szkriptet]({edit}), és válaszd ki újra az integrációt minden érintett műveletben.\n\nSpook A haverod.",
             "title": "A(z) {script} műveleteiben újra ki kell választanod egy integrációt"
         },
         "script_unknown_icons": {
-            "description": "[{script}]({edit}) (`{entity_id}`) olyan ikonokat használ, amelyeket nem találtam.\n\n{icons}\n\nEzek az ikonok üres helyként jelennek meg.\n\n[Szerkeszd a szkriptet]({edit}), és az ikonválasztóból válassz helyettük másokat.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) olyan ikonokat használ, amelyeket nem találtam.\n\n{icons}\n\nEzek az ikonok üres helyként jelennek meg.\n\n[Szerkeszd a szkriptet]({edit}), és az ikonválasztóból válassz helyettük másokat.\n\nSpook A haverod.",
             "title": "A(z) {script} olyan ikonokat használ, amelyeket nem találtam"
         },
         "script_unknown_state_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) olyan állapotokat keres, amelyeket még nem láttam.\n\n{states}\n\nAz ilyen állapotra váró eseményindító talán soha nem lép működésbe. Az ilyet kereső feltétel talán soha nem teljesül.\n\n[Szerkeszd a szkriptet]({edit}), és ellenőrizd a helyesírást az entitás tényleges állapotával szemben. Az `On` és az `on` különböző.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) olyan állapotokat keres, amelyeket még nem láttam.\n\n{states}\n\nAz ilyen állapotra váró eseményindító talán soha nem lép működésbe. Az ilyet kereső feltétel talán soha nem teljesül.\n\n[Szerkeszd a szkriptet]({edit}), és ellenőrizd a helyesírást az entitás tényleges állapotával szemben. Az `On` és az `on` különböző.\n\nSpook A haverod.",
             "title": "A(z) {script} olyan állapotokat keres, amelyeket még nem láttam"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) olyan sablonokat tartalmaz, amelyek a Home Assistantban nem létező függvényeket hívnak.\n\n{functions}\n\nA sablon megakad, amikor ilyenhez ér, így a lépés, amelyben szerepel, minden alkalommal hibázik.\n\nÁltalában elírás, például `state()` áll ott, ahol `states()` kellett volna, vagy egy már nem telepített integráció függvénye.\n\n[Szerkeszd a szkriptet]({edit}), és használj olyan függvényt, amely létezik a Home Assistantban, vagy telepítsd újra az azt hozzáadó integrációt.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) olyan sablonokat tartalmaz, amelyek a Home Assistantban nem létező függvényeket hívnak.\n\n{functions}\n\nA sablon megakad, amikor ilyenhez ér, így a lépés, amelyben szerepel, minden alkalommal hibázik.\n\nÁltalában elírás, például `state()` áll ott, ahol `states()` kellett volna, vagy egy már nem telepített integráció függvénye.\n\n[Szerkeszd a szkriptet]({edit}), és használj olyan függvényt, amely létezik a Home Assistantban, vagy telepítsd újra az azt hozzáadó integrációt.\n\nSpook A haverod.",
             "title": "A(z) {script} olyan sablonfüggvényeket hív, amelyek nem léteznek a Home Assistantban"
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) olyan eseményindítókat használ, amelyeket nem találtam.\n\n{triggers}\n\nA Home Assistant nem tudja betölteni ezt a szkriptet, amíg egy eseményindító-típus hiányzik.\n\n[Szerkeszd a szkriptet]({edit}), és válassz másik eseményindítót, vagy állítsd vissza az azt nyújtó integrációt.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) olyan eseményindítókat használ, amelyeket nem találtam.\n\n{triggers}\n\nA Home Assistant nem tudja betölteni ezt a szkriptet, amíg egy eseményindító-típus hiányzik.\n\n[Szerkeszd a szkriptet]({edit}), és válassz másik eseményindítót, vagy állítsd vissza az azt nyújtó integrációt.\n\nSpook A haverod.",
             "title": "A(z) {script} olyan eseményindítókat használ, amelyeket nem találtam"
         },
         "script_unknown_user_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) még mindig olyan felhasználói fiókokat nevez meg, amelyek megszűntek.\n\n{users}\n\nAz ilyen felhasználók ellenőrzése már senkivel sem tud egyezni.\n\n[Szerkeszd a szkriptet]({edit}), és válaszd ki a jelenlegi felhasználókat, vagy távolítsd el az ellenőrzést.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) még mindig olyan felhasználói fiókokat nevez meg, amelyek megszűntek.\n\n{users}\n\nAz ilyen felhasználók ellenőrzése már senkivel sem tud egyezni.\n\n[Szerkeszd a szkriptet]({edit}), és válaszd ki a jelenlegi felhasználókat, vagy távolítsd el az ellenőrzést.\n\nSpook A haverod.",
             "title": "A(z) {script} megszűnt felhasználói fiókokat nevez meg"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) olyan entitásokat ad át műveleteknek, amelyek csak másfajta entitáson működnek.\n\n{targets}\n\nAz olyan művelet, mint az `input_number.set_value`, csak `input_number` entitásokon működik. Ha `number` entitást kap, nem csinál semmit, a szkript pedig úgy megy tovább, mintha működött volna.\n\n[Szerkeszd a szkriptet]({edit}), és használd az entitás saját fajtájának műveletét, például `number.set_value` egy `number` entitáshoz, vagy válaszd ki azt az entitást, amelyre a műveletet szánták.\n\nSpook 👻 A haverod.",
+            "description": "[{script}]({edit}) (`{entity_id}`) olyan entitásokat ad át műveleteknek, amelyek csak másfajta entitáson működnek.\n\n{targets}\n\nAz olyan művelet, mint az `input_number.set_value`, csak `input_number` entitásokon működik. Ha `number` entitást kap, nem csinál semmit, a szkript pedig úgy megy tovább, mintha működött volna.\n\n[Szerkeszd a szkriptet]({edit}), és használd az entitás saját fajtájának műveletét, például `number.set_value` egy `number` entitáshoz, vagy válaszd ki azt az entitást, amelyre a műveletet szánták.\n\nSpook A haverod.",
             "title": "A(z) {script} rossz fajta entitást ad át a műveleteknek"
         },
         "spook_tools_not_selected": {
             "title": "A(z) {name} asszisztensei nem használják a Spook eszközeit",
-            "description": "A(z) {name} alábbi asszisztenseinél a **Home Assistant** API van kiválasztva, a **Spook** API nincs.\n\n{assistants}\n\nAz eszközeim korábban a **Home Assistant** API-val együtt jöttek. Most már külön API-t alkotnak, **Spook** néven, és az asszisztens csak akkor kapja meg őket, ha ez ki van választva.\n\n[Nyisd meg: {name}]({edit}), és mindegyik beállításaiban válaszd ki a **Spook** API-t a **Home Assistant** mellett. Nem kellenek ott az eszközeim? Hagyd figyelmen kívül ezt a javítást.\n\nSpook 👻 A haverod."
+            "description": "A(z) {name} alábbi asszisztenseinél a **Home Assistant** API van kiválasztva, a **Spook** API nincs.\n\n{assistants}\n\nAz eszközeim korábban a **Home Assistant** API-val együtt jöttek. Most már külön API-t alkotnak, **Spook** néven, és az asszisztens csak akkor kapja meg őket, ha ez ki van választva.\n\n[Nyisd meg: {name}]({edit}), és mindegyik beállításaiban válaszd ki a **Spook** API-t a **Home Assistant** mellett. Nem kellenek ott az eszközeim? Hagyd figyelmen kívül ezt a javítást.\n\nSpook A haverod."
         },
         "spook_unusable_icon_files": {
             "title": "Nem tudom használni a(z) {file} ikonfájlt",
@@ -811,7 +811,7 @@
                 "step": {
                     "init": {
                         "title": "Nem tudom használni a(z) {file} ikonfájlt",
-                        "description": "A konfigurációd `{folder}` mappájában minden SVG-fájl egy ikon, ennél `{icon}`. Így, ahogy van, nem tudom használni.\n\n`{folder}/{file}`: {reason}.\n\nAmíg nem tudom, a(z) `{icon}` üres helyként jelenik meg, bárhol is használják.\n\nA panelemben ki tudom tisztítani: az alakzatokat és vonalakat kitöltött útvonalakká alakítom, alkalmazom az átalakításokat, elhagyom a színeket, és a rácshoz igazítom a méretet. Az eredményt mentés előtt látod. Vagy módosítsd te magad a fájlt. Nem ikonnak szánták? Told ki a mappából.\n\nSpook 👻 A haverod.",
+                        "description": "A konfigurációd `{folder}` mappájában minden SVG-fájl egy ikon, ennél `{icon}`. Így, ahogy van, nem tudom használni.\n\n`{folder}/{file}`: {reason}.\n\nAmíg nem tudom, a(z) `{icon}` üres helyként jelenik meg, bárhol is használják.\n\nA panelemben ki tudom tisztítani: az alakzatokat és vonalakat kitöltött útvonalakká alakítom, alkalmazom az átalakításokat, elhagyom a színeket, és a rácshoz igazítom a méretet. Az eredményt mentés előtt látod. Vagy módosítsd te magad a fájlt. Nem ikonnak szánták? Told ki a mappából.\n\nSpook A haverod.",
                         "menu_options": {
                             "clean_up": "Kitisztítás a Spook paneljében",
                             "manage": "Majd én módosítom a fájlt",
@@ -828,75 +828,75 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) műveleteiben olyan sablonok vannak, amelyek soha nem teljesülhetnek, bármi történik is otthon.\n\n{templates}\n\nÍgy leírva soha nem adnak `true` értéket. Az ilyen feltétel ott helyben megállítja a műveletet, a várakozás pedig csak az időkorlát lejártakor ér véget. A `not_to` vagy `not_from` mezőben a várakozás bármilyen változásra véget ér.\n\nÁltalában a sablon körüli idézőjelek, hiányzó kapcsos zárójelek, vagy `on` áll ott, ahol a feltételnek `true` kell. A További információ minden okot felsorol.\n\n[Szerkeszd a sablonsegédet]({edit}), és állítsd be, hogy minden sablon `true` értéket adjon, amikor teljesülnie kell. Az állapot-eseményindító és az állapot-feltétel soha nem rendereli a sablont a `to`, `from`, `not_to`, `not_from` vagy `state` mezőben: ott használj inkább sablon-eseményindítót vagy -feltételt.\n\nSpook 👻 A haverod.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) műveleteiben olyan sablonok vannak, amelyek soha nem teljesülhetnek, bármi történik is otthon.\n\n{templates}\n\nÍgy leírva soha nem adnak `true` értéket. Az ilyen feltétel ott helyben megállítja a műveletet, a várakozás pedig csak az időkorlát lejártakor ér véget. A `not_to` vagy `not_from` mezőben a várakozás bármilyen változásra véget ér.\n\nÁltalában a sablon körüli idézőjelek, hiányzó kapcsos zárójelek, vagy `on` áll ott, ahol a feltételnek `true` kell. A További információ minden okot felsorol.\n\n[Szerkeszd a sablonsegédet]({edit}), és állítsd be, hogy minden sablon `true` értéket adjon, amikor teljesülnie kell. Az állapot-eseményindító és az állapot-feltétel soha nem rendereli a sablont a `to`, `from`, `not_to`, `not_from` vagy `state` mezőben: ott használj inkább sablon-eseményindítót vagy -feltételt.\n\nSpook A haverod.",
             "title": "A(z) {helper} olyan sablonokat tartalmaz, amelyek soha nem teljesülhetnek"
         },
         "template_never_true_templates_yaml": {
-            "description": "A(z) {name} (`{entity_id}`) eseményindítóiban, feltételeiben vagy műveleteiben olyan sablonok vannak, amelyek soha nem teljesülhetnek, bármi történik is otthon.\n\n{templates}\n\nÍgy leírva soha nem adnak `true` értéket. Az ilyen eseményindító soha nem lép működésbe, így az entitás sosem frissül. Az ilyen feltétel soha nem teljesül, a várakozás pedig csak az időkorlát lejártakor ér véget. A `not_to` vagy `not_from` mezőben minden változásra működésbe lépnek.\n\nÁltalában a sablon körüli idézőjelek, hiányzó kapcsos zárójelek, vagy `on` áll ott, ahol a feltételnek `true` kell. A További információ minden okot felsorol.\n\nEz a sablonentitás a YAML-konfigurációdban van. A `template:` részében állítsd be, hogy minden sablon `true` értéket adjon, amikor teljesülnie kell, majd töltsd újra a sablonentitásaidat. Az állapot-eseményindító és az állapot-feltétel soha nem rendereli a sablont a `to`, `from`, `not_to`, `not_from` vagy `state` mezőben: ott használj inkább sablon-eseményindítót vagy -feltételt.\n\nSpook 👻 A haverod.",
+            "description": "A(z) {name} (`{entity_id}`) eseményindítóiban, feltételeiben vagy műveleteiben olyan sablonok vannak, amelyek soha nem teljesülhetnek, bármi történik is otthon.\n\n{templates}\n\nÍgy leírva soha nem adnak `true` értéket. Az ilyen eseményindító soha nem lép működésbe, így az entitás sosem frissül. Az ilyen feltétel soha nem teljesül, a várakozás pedig csak az időkorlát lejártakor ér véget. A `not_to` vagy `not_from` mezőben minden változásra működésbe lépnek.\n\nÁltalában a sablon körüli idézőjelek, hiányzó kapcsos zárójelek, vagy `on` áll ott, ahol a feltételnek `true` kell. A További információ minden okot felsorol.\n\nEz a sablonentitás a YAML-konfigurációdban van. A `template:` részében állítsd be, hogy minden sablon `true` értéket adjon, amikor teljesülnie kell, majd töltsd újra a sablonentitásaidat. Az állapot-eseményindító és az állapot-feltétel soha nem rendereli a sablont a `to`, `from`, `not_to`, `not_from` vagy `state` mezőben: ott használj inkább sablon-eseményindítót vagy -feltételt.\n\nSpook A haverod.",
             "title": "A(z) {name} olyan sablonokat tartalmaz, amelyek soha nem teljesülhetnek"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) olyan területeket használ, amelyeket nem találtam az otthonodban.\n\n{areas}\n\nAz ilyet lekérdező sablon semmit sem kap, az ilyet célzó művelet pedig kihagyja.\n\n[Szerkeszd a sablonsegédet]({edit}), és válaszd ki a kívánt területeket, vagy vedd ki a régieket.\n\nSpook 👻 A haverod.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) olyan területeket használ, amelyeket nem találtam az otthonodban.\n\n{areas}\n\nAz ilyet lekérdező sablon semmit sem kap, az ilyet célzó művelet pedig kihagyja.\n\n[Szerkeszd a sablonsegédet]({edit}), és válaszd ki a kívánt területeket, vagy vedd ki a régieket.\n\nSpook A haverod.",
             "title": "A(z) {helper} megszűnt területeket használ"
         },
         "template_unknown_area_references_yaml": {
-            "description": "A(z) {name} (`{entity_id}`) olyan területeket használ, amelyeket nem találtam az otthonodban.\n\n{areas}\n\nAz ilyet lekérdező sablon semmit sem kap, az ilyet célzó művelet pedig kihagyja.\n\nEz a sablonentitás a YAML-konfigurációdban van. A `template:` részében válaszd ki a kívánt területeket, vagy vedd ki a régieket, majd töltsd újra a sablonentitásaidat.\n\nSpook 👻 A haverod.",
+            "description": "A(z) {name} (`{entity_id}`) olyan területeket használ, amelyeket nem találtam az otthonodban.\n\n{areas}\n\nAz ilyet lekérdező sablon semmit sem kap, az ilyet célzó művelet pedig kihagyja.\n\nEz a sablonentitás a YAML-konfigurációdban van. A `template:` részében válaszd ki a kívánt területeket, vagy vedd ki a régieket, majd töltsd újra a sablonentitásaidat.\n\nSpook A haverod.",
             "title": "A(z) {name} megszűnt területeket használ"
         },
         "template_unknown_attribute_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) olyan attribútumokat olvas, amelyeket nem találtam.\n\n{attributes}\n\nA sablon nem kap értéket, ha ilyen attribútumot olvas.\n\n[Szerkeszd a sablonsegédet]({edit}), és használj olyan attribútumokat, amelyeket az entitások nyújtanak.\n\nSpook 👻 A haverod.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) olyan attribútumokat olvas, amelyeket nem találtam.\n\n{attributes}\n\nA sablon nem kap értéket, ha ilyen attribútumot olvas.\n\n[Szerkeszd a sablonsegédet]({edit}), és használj olyan attribútumokat, amelyeket az entitások nyújtanak.\n\nSpook A haverod.",
             "title": "A(z) {helper} olyan attribútumokat olvas, amelyeket nem találtam"
         },
         "template_unknown_attribute_references_yaml": {
-            "description": "A(z) {name} (`{entity_id}`) olyan attribútumokat olvas, amelyeket nem találtam.\n\n{attributes}\n\nA sablon nem kap értéket, ha ilyen attribútumot olvas.\n\nA YAML-konfiguráció `template:` részében használj olyan attribútumokat, amelyeket az entitások nyújtanak. Majd töltsd újra a sablonentitásaidat.\n\nSpook 👻 A haverod.",
+            "description": "A(z) {name} (`{entity_id}`) olyan attribútumokat olvas, amelyeket nem találtam.\n\n{attributes}\n\nA sablon nem kap értéket, ha ilyen attribútumot olvas.\n\nA YAML-konfiguráció `template:` részében használj olyan attribútumokat, amelyeket az entitások nyújtanak. Majd töltsd újra a sablonentitásaidat.\n\nSpook A haverod.",
             "title": "A(z) {name} olyan attribútumokat olvas, amelyeket nem találtam"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) olyan eszközöket használ, amelyeket nem találtam az otthonodban.\n\n{devices}\n\nAz ilyet lekérdező sablon semmit sem kap, az ilyet célzó művelet kihagyja, az ilyenhez kapcsolt segéd pedig elveszíti ezt a kapcsolatot.\n\nLegtöbbször egy eszközt lecseréltek. [Szerkeszd a sablonsegédet]({edit}), és válaszd ki az újat, vagy vedd ki a régieket.\n\nSpook 👻 A haverod.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) olyan eszközöket használ, amelyeket nem találtam az otthonodban.\n\n{devices}\n\nAz ilyet lekérdező sablon semmit sem kap, az ilyet célzó művelet kihagyja, az ilyenhez kapcsolt segéd pedig elveszíti ezt a kapcsolatot.\n\nLegtöbbször egy eszközt lecseréltek. [Szerkeszd a sablonsegédet]({edit}), és válaszd ki az újat, vagy vedd ki a régieket.\n\nSpook A haverod.",
             "title": "A(z) {helper} megszűnt eszközöket használ"
         },
         "template_unknown_device_references_yaml": {
-            "description": "A(z) {name} (`{entity_id}`) olyan eszközöket használ, amelyeket nem találtam az otthonodban.\n\n{devices}\n\nAz ilyet lekérdező sablon semmit sem kap, az ilyet célzó művelet pedig kihagyja. Az eszköz-eseményindítót, -feltételt vagy -műveletet a sablonentitásaid betöltésekor ellenőrzi a rendszer: a következő újratöltés vagy újraindítás után ez az entitás, eseményindító vagy feltétel esetén pedig az összes sablonentitásod, lehet, hogy nem töltődik be.\n\nEz a sablonentitás a YAML-konfigurációdban van. A `template:` részében válaszd ki a helyére lépett eszközt, vagy vedd ki a régieket, majd töltsd újra a sablonentitásaidat.\n\nSpook 👻 A haverod.",
+            "description": "A(z) {name} (`{entity_id}`) olyan eszközöket használ, amelyeket nem találtam az otthonodban.\n\n{devices}\n\nAz ilyet lekérdező sablon semmit sem kap, az ilyet célzó művelet pedig kihagyja. Az eszköz-eseményindítót, -feltételt vagy -műveletet a sablonentitásaid betöltésekor ellenőrzi a rendszer: a következő újratöltés vagy újraindítás után ez az entitás, eseményindító vagy feltétel esetén pedig az összes sablonentitásod, lehet, hogy nem töltődik be.\n\nEz a sablonentitás a YAML-konfigurációdban van. A `template:` részében válaszd ki a helyére lépett eszközt, vagy vedd ki a régieket, majd töltsd újra a sablonentitásaidat.\n\nSpook A haverod.",
             "title": "A(z) {name} megszűnt eszközöket használ"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) még mindig olyan entitásneveket használ, amelyeket nem találtam az otthonodban.\n\n{entities}\n\nA sablon nem tud aktuális értéket olvasni ezekből az entitásokból.\n\nSzerkeszd a sablonsegédet, és használd az aktuális entitásazonosítókat, vagy távolítsd el a régieket.\n\nSpook 👻 A haverod.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) még mindig olyan entitásneveket használ, amelyeket nem találtam az otthonodban.\n\n{entities}\n\nA sablon nem tud aktuális értéket olvasni ezekből az entitásokból.\n\nSzerkeszd a sablonsegédet, és használd az aktuális entitásazonosítókat, vagy távolítsd el a régieket.\n\nSpook A haverod.",
             "title": "A(z) {helper} olyan dolgokat használ, amelyek megszűntek"
         },
         "template_unknown_entity_references_yaml": {
-            "description": "A(z) {name} (`{entity_id}`) még mindig olyan entitásneveket használ, amelyeket nem találtam az otthonodban.\n\n{entities}\n\nA sablon nem tud aktuális értéket olvasni ezekből az entitásokból.\n\nA YAML-konfiguráció `template:` részében használd az aktuális entitásazonosítókat, vagy távolítsd el a régieket. Majd töltsd újra a sablonentitásaidat.\n\nSpook 👻 A haverod.",
+            "description": "A(z) {name} (`{entity_id}`) még mindig olyan entitásneveket használ, amelyeket nem találtam az otthonodban.\n\n{entities}\n\nA sablon nem tud aktuális értéket olvasni ezekből az entitásokból.\n\nA YAML-konfiguráció `template:` részében használd az aktuális entitásazonosítókat, vagy távolítsd el a régieket. Majd töltsd újra a sablonentitásaidat.\n\nSpook A haverod.",
             "title": "A(z) {name} olyan dolgokat használ, amelyek megszűntek"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) olyan szinteket használ, amelyeket nem találtam az otthonodban.\n\n{floors}\n\nAz ilyet lekérdező sablon semmit sem kap, az ilyet célzó művelet pedig kihagyja.\n\n[Szerkeszd a sablonsegédet]({edit}), és válaszd ki a kívánt szinteket, vagy vedd ki a régieket.\n\nSpook 👻 A haverod.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) olyan szinteket használ, amelyeket nem találtam az otthonodban.\n\n{floors}\n\nAz ilyet lekérdező sablon semmit sem kap, az ilyet célzó művelet pedig kihagyja.\n\n[Szerkeszd a sablonsegédet]({edit}), és válaszd ki a kívánt szinteket, vagy vedd ki a régieket.\n\nSpook A haverod.",
             "title": "A(z) {helper} megszűnt szinteket használ"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "A(z) {name} (`{entity_id}`) olyan szinteket használ, amelyeket nem találtam az otthonodban.\n\n{floors}\n\nAz ilyet lekérdező sablon semmit sem kap, az ilyet célzó művelet pedig kihagyja.\n\nEz a sablonentitás a YAML-konfigurációdban van. A `template:` részében válaszd ki a kívánt szinteket, vagy vedd ki a régieket, majd töltsd újra a sablonentitásaidat.\n\nSpook 👻 A haverod.",
+            "description": "A(z) {name} (`{entity_id}`) olyan szinteket használ, amelyeket nem találtam az otthonodban.\n\n{floors}\n\nAz ilyet lekérdező sablon semmit sem kap, az ilyet célzó művelet pedig kihagyja.\n\nEz a sablonentitás a YAML-konfigurációdban van. A `template:` részében válaszd ki a kívánt szinteket, vagy vedd ki a régieket, majd töltsd újra a sablonentitásaidat.\n\nSpook A haverod.",
             "title": "A(z) {name} megszűnt szinteket használ"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) olyan címkéket használ, amelyeket nem találtam az otthonodban.\n\n{labels}\n\nAz ilyet lekérdező sablon semmit sem kap, az ilyet célzó művelet pedig kihagyja.\n\n[Szerkeszd a sablonsegédet]({edit}), és válaszd ki a kívánt címkéket, vagy vedd ki a régieket.\n\nSpook 👻 A haverod.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) olyan címkéket használ, amelyeket nem találtam az otthonodban.\n\n{labels}\n\nAz ilyet lekérdező sablon semmit sem kap, az ilyet célzó művelet pedig kihagyja.\n\n[Szerkeszd a sablonsegédet]({edit}), és válaszd ki a kívánt címkéket, vagy vedd ki a régieket.\n\nSpook A haverod.",
             "title": "A(z) {helper} megszűnt címkéket használ"
         },
         "template_unknown_label_references_yaml": {
-            "description": "A(z) {name} (`{entity_id}`) olyan címkéket használ, amelyeket nem találtam az otthonodban.\n\n{labels}\n\nAz ilyet lekérdező sablon semmit sem kap, az ilyet célzó művelet pedig kihagyja.\n\nEz a sablonentitás a YAML-konfigurációdban van. A `template:` részében válaszd ki a kívánt címkéket, vagy vedd ki a régieket, majd töltsd újra a sablonentitásaidat.\n\nSpook 👻 A haverod.",
+            "description": "A(z) {name} (`{entity_id}`) olyan címkéket használ, amelyeket nem találtam az otthonodban.\n\n{labels}\n\nAz ilyet lekérdező sablon semmit sem kap, az ilyet célzó művelet pedig kihagyja.\n\nEz a sablonentitás a YAML-konfigurációdban van. A `template:` részében válaszd ki a kívánt címkéket, vagy vedd ki a régieket, majd töltsd újra a sablonentitásaidat.\n\nSpook A haverod.",
             "title": "A(z) {name} megszűnt címkéket használ"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) olyan műveleteket hív, amelyeket nem találtam a Home Assistantban.\n\n{services}\n\nA sablon nem tudja lefuttatni ezeket a műveleteket.\n\nSzerkeszd a sablonsegédet, és válaszd ki a helyettesítő műveleteket, vagy állítsd vissza az azokat nyújtó integrációt.\n\nSpook 👻 A haverod.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) olyan műveleteket hív, amelyeket nem találtam a Home Assistantban.\n\n{services}\n\nA sablon nem tudja lefuttatni ezeket a műveleteket.\n\nSzerkeszd a sablonsegédet, és válaszd ki a helyettesítő műveleteket, vagy állítsd vissza az azokat nyújtó integrációt.\n\nSpook A haverod.",
             "title": "A(z) {helper} megszűnt műveleteket hív"
         },
         "template_unknown_service_references_yaml": {
-            "description": "A(z) {name} (`{entity_id}`) olyan műveleteket hív, amelyeket nem találtam a Home Assistantban.\n\n{services}\n\nA sablon nem tudja lefuttatni ezeket a műveleteket.\n\nA YAML-konfiguráció `template:` részében válaszd ki a helyettesítő műveleteket, vagy állítsd vissza az azokat nyújtó integrációt. Majd töltsd újra a sablonentitásaidat.\n\nSpook 👻 A haverod.",
+            "description": "A(z) {name} (`{entity_id}`) olyan műveleteket hív, amelyeket nem találtam a Home Assistantban.\n\n{services}\n\nA sablon nem tudja lefuttatni ezeket a műveleteket.\n\nA YAML-konfiguráció `template:` részében válaszd ki a helyettesítő műveleteket, vagy állítsd vissza az azokat nyújtó integrációt. Majd töltsd újra a sablonentitásaidat.\n\nSpook A haverod.",
             "title": "A(z) {name} megszűnt műveleteket hív"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) olyan állapotokat keres, amelyeket még nem láttam.\n\n{states}\n\nAz az entitást ilyen állapothoz kötő sablon soha nem igaz, a műveleteiben az ilyet kereső feltétel pedig soha nem teljesül.\n\n[Szerkeszd a sablonsegédet]({edit}), és ellenőrizd a helyesírást az entitás tényleges állapotával szemben. Az `On` és az `on` különböző.\n\nSpook 👻 A haverod.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) olyan állapotokat keres, amelyeket még nem láttam.\n\n{states}\n\nAz az entitást ilyen állapothoz kötő sablon soha nem igaz, a műveleteiben az ilyet kereső feltétel pedig soha nem teljesül.\n\n[Szerkeszd a sablonsegédet]({edit}), és ellenőrizd a helyesírást az entitás tényleges állapotával szemben. Az `On` és az `on` különböző.\n\nSpook A haverod.",
             "title": "A(z) {helper} olyan állapotokat keres, amelyeket még nem láttam"
         },
         "template_unknown_state_references_yaml": {
-            "description": "A(z) {name} (`{entity_id}`) olyan állapotokat keres, amelyeket még nem láttam.\n\n{states}\n\nAz az entitást ilyen állapothoz kötő sablon soha nem igaz, az ilyenre váró eseményindító soha nem lép működésbe, az ilyet kereső feltétel pedig soha nem teljesül.\n\nEz a sablonentitás a YAML-konfigurációdban van. A `template:` részében ellenőrizd a helyesírást az entitás tényleges állapotával szemben, majd töltsd újra a sablonentitásaidat. Az `On` és az `on` különböző.\n\nSpook 👻 A haverod.",
+            "description": "A(z) {name} (`{entity_id}`) olyan állapotokat keres, amelyeket még nem láttam.\n\n{states}\n\nAz az entitást ilyen állapothoz kötő sablon soha nem igaz, az ilyenre váró eseményindító soha nem lép működésbe, az ilyet kereső feltétel pedig soha nem teljesül.\n\nEz a sablonentitás a YAML-konfigurációdban van. A `template:` részében ellenőrizd a helyesírást az entitás tényleges állapotával szemben, majd töltsd újra a sablonentitásaidat. Az `On` és az `on` különböző.\n\nSpook A haverod.",
             "title": "A(z) {name} olyan állapotokat keres, amelyeket még nem láttam"
         },
         "unknown_area_sensors_temperature": {
@@ -905,7 +905,7 @@
                 "step": {
                     "init": {
                         "title": "A(z) {area} területről hiányzik a hőmérséklet-érzékelő",
-                        "description": "A(z) {area} olyan hőmérséklet-érzékelőt használ, amelyet nem találtam.\n\n{entities}\n\nAz Assist és a területkártyák nem tudnak belőle hőmérséklet-értéket kapni.\n\nVálassz helyettesítő érzékelőt a terület beállításaiban, vagy mondd meg, hogy hagyjam ki. A beállítást ki tudom törölni, ha az érzékelőjét töröltként jelölték meg.\n\nSpook 👻 A haverod.",
+                        "description": "A(z) {area} olyan hőmérséklet-érzékelőt használ, amelyet nem találtam.\n\n{entities}\n\nAz Assist és a területkártyák nem tudnak belőle hőmérséklet-értéket kapni.\n\nVálassz helyettesítő érzékelőt a terület beállításaiban, vagy mondd meg, hogy hagyjam ki. A beállítást ki tudom törölni, ha az érzékelőjét töröltként jelölték meg.\n\nSpook A haverod.",
                         "menu_options": {
                             "remove": "A beállítás törlése",
                             "manage": "Majd én megoldom",
@@ -926,7 +926,7 @@
                 "step": {
                     "init": {
                         "title": "A(z) {area} területről hiányzik a páratartalom-érzékelő",
-                        "description": "A(z) {area} olyan páratartalom-érzékelőt használ, amelyet nem találtam.\n\n{entities}\n\nAz Assist és a területkártyák nem tudnak belőle páratartalom-értéket kapni.\n\nVálassz helyettesítő érzékelőt a terület beállításaiban, vagy mondd meg, hogy hagyjam ki. A beállítást ki tudom törölni, ha az érzékelőjét töröltként jelölték meg.\n\nSpook 👻 A haverod.",
+                        "description": "A(z) {area} olyan páratartalom-érzékelőt használ, amelyet nem találtam.\n\n{entities}\n\nAz Assist és a területkártyák nem tudnak belőle páratartalom-értéket kapni.\n\nVálassz helyettesítő érzékelőt a terület beállításaiban, vagy mondd meg, hogy hagyjam ki. A beállítást ki tudom törölni, ha az érzékelőjét töröltként jelölték meg.\n\nSpook A haverod.",
                         "menu_options": {
                             "remove": "A beállítás törlése",
                             "manage": "Majd én megoldom",
@@ -947,7 +947,7 @@
                 "step": {
                     "init": {
                         "title": "A(z) {area} területről hiányzik a hőmérséklet- és a páratartalom-érzékelő",
-                        "description": "A(z) {area} olyan hőmérséklet- és páratartalom-érzékelőket használ, amelyeket nem találtam.\n\n{entities}\n\nAz Assist és a területkártyák nem tudnak tőlük értékeket kapni.\n\nVálassz helyettesítő érzékelőket a terület beállításaiban, vagy mondd meg, hogy hagyjam ki. A beállítást ki tudom törölni, ha az érzékelőjét töröltként jelölték meg.\n\nSpook 👻 A haverod.",
+                        "description": "A(z) {area} olyan hőmérséklet- és páratartalom-érzékelőket használ, amelyeket nem találtam.\n\n{entities}\n\nAz Assist és a területkártyák nem tudnak tőlük értékeket kapni.\n\nVálassz helyettesítő érzékelőket a terület beállításaiban, vagy mondd meg, hogy hagyjam ki. A beállítást ki tudom törölni, ha az érzékelőjét töröltként jelölték meg.\n\nSpook A haverod.",
                         "menu_options": {
                             "remove": "A törölt érzékelők beállításainak törlése",
                             "manage": "Majd én megoldom",
@@ -963,12 +963,12 @@
             }
         },
         "unknown_customized_entities": {
-            "description": "A `customize:` beállításaid olyan entitásokat neveznek meg, amelyeket nem találtam.\n\n{entities}\n\nAz itt megadott nevek, ikonok vagy egyéb beállítások már semmire sem vonatkoznak.\n\nSzerkeszd a `customize:` részt a konfigurációdban. Told át a beállításokat az aktuális entitásazonosítókra, vagy távolítsd el a már nem szükséges bejegyzéseket.\n\nSpook 👻 A haverod.",
+            "description": "A `customize:` beállításaid olyan entitásokat neveznek meg, amelyeket nem találtam.\n\n{entities}\n\nAz itt megadott nevek, ikonok vagy egyéb beállítások már semmire sem vonatkoznak.\n\nSzerkeszd a `customize:` részt a konfigurációdban. Told át a beállításokat az aktuális entitásazonosítókra, vagy távolítsd el a már nem szükséges bejegyzéseket.\n\nSpook A haverod.",
             "title": "A testreszabásaid megszűnt entitásokat neveznek meg"
         },
         "unknown_engines": {
             "title": "A(z) {pipeline} megszűnt hangmotorokat használ",
-            "description": "A(z) {pipeline} olyan hangmotorokra támaszkodik, amelyeket nem találtam.\n\n{engines}\n\nA hangkérés megáll, amikor olyan lépéshez ér, amelynek szüksége van az egyik ilyen motorra.\n\nNyisd meg ezt az asszisztenst a [Hangasszisztensek](/config/voice-assistants/assistants) oldalon, és válassz helyettesítőt minden hiányzó motorhoz.\n\nSpook 👻 A haverod."
+            "description": "A(z) {pipeline} olyan hangmotorokra támaszkodik, amelyeket nem találtam.\n\n{engines}\n\nA hangkérés megáll, amikor olyan lépéshez ér, amelynek szüksége van az egyik ilyen motorra.\n\nNyisd meg ezt az asszisztenst a [Hangasszisztensek](/config/voice-assistants/assistants) oldalon, és válassz helyettesítőt minden hiányzó motorhoz.\n\nSpook A haverod."
         },
         "unknown_helper_source_references": {
             "title": "A(z) {helper} olyan forrásokat használ, amelyeket nem találtam",
@@ -976,7 +976,7 @@
                 "step": {
                     "init": {
                         "title": "A(z) {helper} olyan forrásokat használ, amelyeket nem találtam",
-                        "description": "A(z) {helper} (`{domain}`, `{entity_id}`) olyan forrásokat használ, amelyeket nem találtam.\n\n{sources}\n\nA segéd nem kap frissítéseket ezekből a forrásokból. {usage}\n\nEllenőrizd magad a forrásbeállításokat, vagy mondd meg, hogy hagyjam ki ezt a segédet. Ha minden hiányzó forrás töröltként van megjelölve, az egész segédet el tudom távolítani.\n\nSpook 👻 A haverod.",
+                        "description": "A(z) {helper} (`{domain}`, `{entity_id}`) olyan forrásokat használ, amelyeket nem találtam.\n\n{sources}\n\nA segéd nem kap frissítéseket ezekből a forrásokból. {usage}\n\nEllenőrizd magad a forrásbeállításokat, vagy mondd meg, hogy hagyjam ki ezt a segédet. Ha minden hiányzó forrás töröltként van megjelölve, az egész segédet el tudom távolítani.\n\nSpook A haverod.",
                         "menu_options": {
                             "remove": "A segéd eltávolítása",
                             "manage": "Majd én megoldom",
@@ -992,20 +992,20 @@
             }
         },
         "unknown_icons": {
-            "description": "A beállításaid olyan ikonokat használnak, amelyeket nem találtam a Home Assistanttal együtt szállított Material Design Icons készletben (verzió: {version}).\n\n{icons}\n\nMinden ikon helyén üres hely jelenik meg.\n\nVálassz helyettesítőt ott, ahol az ikont beállították. Entitásnál, segédnél, zónánál, területnél, szintnél vagy címkénél nyisd meg a beállításait. Kategóriánál nyisd meg a listát, ahol használod. YAML-testreszabásnál szerkeszd a `customize:` részt.\n\nSpook 👻 A haverod.",
+            "description": "A beállításaid olyan ikonokat használnak, amelyeket nem találtam a Home Assistanttal együtt szállított Material Design Icons készletben (verzió: {version}).\n\n{icons}\n\nMinden ikon helyén üres hely jelenik meg.\n\nVálassz helyettesítőt ott, ahol az ikont beállították. Entitásnál, segédnél, zónánál, területnél, szintnél vagy címkénél nyisd meg a beállításait. Kategóriánál nyisd meg a listát, ahol használod. YAML-testreszabásnál szerkeszd a `customize:` részt.\n\nSpook A haverod.",
             "title": "A beállításaid olyan ikonokat használnak, amelyek nem fognak megjelenni"
         },
         "unknown_integration_entities": {
             "title": "A(z) {domain} által hátrahagyott entitások",
-            "description": "A Home Assistant nem találja a(z) `{domain}` integrációt, és még mindig megvannak ennek az entitásai.\n\n{entities}\n\nSemmi sem frissíti őket többé. Általában az integrációt eltávolították a `custom_components` mappából, a verziója le van tiltva, vagy a manifestje nem olvasható. Az utóbbi kettőnél a Home Assistant minden induláskor hibát naplóz.\n\nMég használod? Telepítsd újra, vagy egy nem letiltott verzióját, és indítsd újra a Home Assistantot. Már nincs rá szükséged? Töröld az entitásokat az [Entitások oldalon](/config/entities): válaszd ki, nyisd meg a beállításait, és válaszd a **Törlés** lehetőséget.\n\nSpook 👻 A haverod."
+            "description": "A Home Assistant nem találja a(z) `{domain}` integrációt, és még mindig megvannak ennek az entitásai.\n\n{entities}\n\nSemmi sem frissíti őket többé. Általában az integrációt eltávolították a `custom_components` mappából, a verziója le van tiltva, vagy a manifestje nem olvasható. Az utóbbi kettőnél a Home Assistant minden induláskor hibát naplóz.\n\nMég használod? Telepítsd újra, vagy egy nem letiltott verzióját, és indítsd újra a Home Assistantot. Már nincs rá szükséged? Töröld az entitásokat az [Entitások oldalon](/config/entities): válaszd ki, nyisd meg a beállításait, és válaszd a **Törlés** lehetőséget.\n\nSpook A haverod."
         },
         "unknown_integration_option_references": {
             "title": "A(z) {title} beállításai megszűnt entitásokat használnak",
-            "description": "A(z) {title} ({integration}) beállításai megszűnt entitásokat használnak.\n\n{entities}\n\nAz integráció nem értesül a beállításaiban törölt vagy átnevezett entitásról. Úgy működik tovább, hogy az nincs ott.\n\nNyisd meg a [{integration} integrációt](/config/integrations/integration/{domain}), válaszd a **Konfigurálás** lehetőséget a(z) {title} mellett, és válaszd ki azokat az entitásokat, amelyeket mostantól használnia kell. Más integráció beállításait nem módosítom.\n\nSpook 👻 A haverod."
+            "description": "A(z) {title} ({integration}) beállításai megszűnt entitásokat használnak.\n\n{entities}\n\nAz integráció nem értesül a beállításaiban törölt vagy átnevezett entitásról. Úgy működik tovább, hogy az nincs ott.\n\nNyisd meg a [{integration} integrációt](/config/integrations/integration/{domain}), válaszd a **Konfigurálás** lehetőséget a(z) {title} mellett, és válaszd ki azokat az entitásokat, amelyeket mostantól használnia kell. Más integráció beállításait nem módosítom.\n\nSpook A haverod."
         },
         "unknown_yaml_helper_sources": {
             "title": "A(z) {helper} olyan forrásentitásokat használ, amelyeket nem találtam",
-            "description": "A(z) {helper} segéd (`{domain}`, `{entity_id}`) olyan forrásentitásokat használ, amelyeket nem találtam.\n\n{sources}\n\nA források nélkül ez a segéd nem működik. Egy még induló integráció forrása ugyanígy néz ki: ilyenkor ez a javítás magától eltűnik.\n\nA YAML-konfigurációdban irányítsd a segédet a helyére lépett entitásra, vagy távolítsd el a segédet. Majd indítsd újra a Home Assistantot, vagy töltsd újra a segédet, ha újratölthető.\n\nSpook 👻 A haverod."
+            "description": "A(z) {helper} segéd (`{domain}`, `{entity_id}`) olyan forrásentitásokat használ, amelyeket nem találtam.\n\n{sources}\n\nA források nélkül ez a segéd nem működik. Egy még induló integráció forrása ugyanígy néz ki: ilyenkor ez a javítás magától eltűnik.\n\nA YAML-konfigurációdban irányítsd a segédet a helyére lépett entitásra, vagy távolítsd el a segédet. Majd indítsd újra a Home Assistantot, vagy töltsd újra a segédet, ha újratölthető.\n\nSpook A haverod."
         },
         "unused_blueprints": {
             "title": "Nem használt tervrajz: {blueprint}",
@@ -1013,7 +1013,7 @@
                 "step": {
                     "init": {
                         "title": "Nem használt tervrajz: {blueprint}",
-                        "description": "A(z) {blueprint} tervrajzot egyetlen {domain} sem használja.\n\nTávolítsd el, vagy tartsd meg, és a Spook nem fog többet szólni miatta.\n\nSpook 👻 A haverod.",
+                        "description": "A(z) {blueprint} tervrajzot egyetlen {domain} sem használja.\n\nTávolítsd el, vagy tartsd meg, és a Spook nem fog többet szólni miatta.\n\nSpook A haverod.",
                         "menu_options": {
                             "remove": "A nem használt tervrajz eltávolítása",
                             "ignore": "Megtartom, ne szólj többet",
@@ -1033,7 +1033,7 @@
                 "step": {
                     "init": {
                         "title": "A(z) {integration} telepítve van, és semmi sem használja",
-                        "description": "A(z) {integration} (`{domain}`) egyedi integráció {since} óta, vagy még régebben telepítve van, és semmi sem használja. Nincs hozzáadva az Integrációk oldalon, nincs a YAML-konfigurációdban, és más integrációnak sincs rá szüksége.\n\nA Marketplace-ről telepítetted. Már nincs rá szükséged? Válaszd az **Eltávolítás a Marketplace-en keresztül** lehetőséget. Még egyszer ellenőrzöm, hogy semmi sem használja, majd a Marketplace-szel eltávolíttatom, ugyanúgy, mint [a Marketplace-oldalán](/marketplace/repository/{repository_id}).\n\nMég tervezed használni? Tartsd meg, és békén hagyom.\n\nSpook 👻 A haverod.",
+                        "description": "A(z) {integration} (`{domain}`) egyedi integráció {since} óta, vagy még régebben telepítve van, és semmi sem használja. Nincs hozzáadva az Integrációk oldalon, nincs a YAML-konfigurációdban, és más integrációnak sincs rá szüksége.\n\nA Marketplace-ről telepítetted. Már nincs rá szükséged? Válaszd az **Eltávolítás a Marketplace-en keresztül** lehetőséget. Még egyszer ellenőrzöm, hogy semmi sem használja, majd a Marketplace-szel eltávolíttatom, ugyanúgy, mint [a Marketplace-oldalán](/marketplace/repository/{repository_id}).\n\nMég tervezed használni? Tartsd meg, és békén hagyom.\n\nSpook A haverod.",
                         "menu_options": {
                             "remove": "Eltávolítás a Marketplace-en keresztül",
                             "ignore": "Megtartom, ne szólj többet",
@@ -1050,7 +1050,7 @@
                     "ignored_entry": "A(z) {integration} integrációnak még van egy figyelmen kívül hagyott bejegyzése az [Integrációk oldalon](/config/integrations/dashboard), a Marketplace pedig megtartja azt az integrációt, amelynek bármilyen bejegyzése van. Előbb töröld a figyelmen kívül hagyott bejegyzést, majd próbáld újra."
                 },
                 "create_entry": {
-                    "removed": "A Marketplace eltávolította a(z) {integration} integrációt. Ha a Home Assistantot újra kell indítani a befejezéshez, a Marketplace kér egyet a Javítások alatt.\n\nSpook 👻 A haverod."
+                    "removed": "A Marketplace eltávolította a(z) {integration} integrációt. Ha a Home Assistantot újra kell indítani a befejezéshez, a Marketplace kér egyet a Javítások alatt.\n\nSpook A haverod."
                 }
             }
         },
@@ -1060,7 +1060,7 @@
                 "step": {
                     "init": {
                         "title": "A(z) {integration} telepítve van, és semmi sem használja",
-                        "description": "A(z) {integration} (`{domain}`) egyedi integráció {since} óta, vagy még régebben telepítve van, és semmi sem használja. Nincs hozzáadva az Integrációk oldalon, nincs a YAML-konfigurációdban, és más integrációnak sincs rá szüksége.\n\nA konfigurációd `{folder}` mappájában van. Már nincs rá szükséged? Válaszd a **Mappa eltávolítása** lehetőséget. Még egyszer ellenőrzöm, hogy semmi sem használja, majd eltávolítom a mappát. A Home Assistant újraindítása fejezi be a munkát.\n\nMég tervezed használni? Tartsd meg, és békén hagyom.\n\nSpook 👻 A haverod.",
+                        "description": "A(z) {integration} (`{domain}`) egyedi integráció {since} óta, vagy még régebben telepítve van, és semmi sem használja. Nincs hozzáadva az Integrációk oldalon, nincs a YAML-konfigurációdban, és más integrációnak sincs rá szüksége.\n\nA konfigurációd `{folder}` mappájában van. Már nincs rá szükséged? Válaszd a **Mappa eltávolítása** lehetőséget. Még egyszer ellenőrzöm, hogy semmi sem használja, majd eltávolítom a mappát. A Home Assistant újraindítása fejezi be a munkát.\n\nMég tervezed használni? Tartsd meg, és békén hagyom.\n\nSpook A haverod.",
                         "menu_options": {
                             "remove": "Mappa eltávolítása",
                             "ignore": "Megtartom, ne szólj többet",
@@ -1078,7 +1078,7 @@
                     "failed": "Nem tudtam eltávolítani a(z) `{folder}` mappát. A napló megmondja, miért. Távolítsd el magad, és indítsd újra a Home Assistantot."
                 },
                 "create_entry": {
-                    "removed": "Eltávolítottam a(z) `{folder}` mappát. A befejezéshez indítsd újra a Home Assistantot: addig a(z) {integration} még telepítettként szerepel a listán.\n\nSpook 👻 A haverod."
+                    "removed": "Eltávolítottam a(z) `{folder}` mappát. A befejezéshez indítsd újra a Home Assistantot: addig a(z) {integration} még telepítettként szerepel a listán.\n\nSpook A haverod."
                 }
             }
         },
@@ -1088,7 +1088,7 @@
                 "step": {
                     "init": {
                         "title": "Nem használt címke: {label}",
-                        "description": "A(z) {label} címkét egyetlen entitás, eszköz vagy terület sem használja, és semmi sem hivatkozik rá.\n\nTávolítsd el, vagy tartsd meg, és a Spook nem fog többet szólni miatta.\n\nSpook 👻 A haverod.",
+                        "description": "A(z) {label} címkét egyetlen entitás, eszköz vagy terület sem használja, és semmi sem hivatkozik rá.\n\nTávolítsd el, vagy tartsd meg, és a Spook nem fog többet szólni miatta.\n\nSpook A haverod.",
                         "menu_options": {
                             "remove": "A nem használt címke eltávolítása",
                             "ignore": "Megtartom, ne szólj többet",
@@ -1107,13 +1107,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Most nézek körül először az otthonodban. Amit találok, itt jelenik meg a Javításokban, közvetlenül ez a megjegyzés alatt.\n\nMindez már megvolt, mielőtt megjelentem. Ma semmi sem romlott el, és semmi sem sürgős. Nyugodtan, ráérősen.\n\nMost nyitott: {count}\n\nA legegyszerűbb végigmenni rajtuk [a panelemben](/spook/repairs): egy lista, mindegyik jelentésével, és lehetőséggel arra, hogy átugord, ami nem érdekel. Vagy válogasd ki őket egyenként, itt helyben.\n\nA **Értem** gombbal teszed el ezt a megjegyzést. Egy hét után magától eltűnik.\n\nSpook 👻 A haverod.",
+                        "description": "Most nézek körül először az otthonodban. Amit találok, itt jelenik meg a Javításokban, közvetlenül ez a megjegyzés alatt.\n\nMindez már megvolt, mielőtt megjelentem. Ma semmi sem romlott el, és semmi sem sürgős. Nyugodtan, ráérősen.\n\nMost nyitott: {count}\n\nA legegyszerűbb végigmenni rajtuk [a panelemben](/spook/repairs): egy lista, mindegyik jelentésével, és lehetőséggel arra, hogy átugord, ami nem érdekel. Vagy válogasd ki őket egyenként, itt helyben.\n\nA **Értem** gombbal teszed el ezt a megjegyzést. Egy hét után magától eltűnik.\n\nSpook A haverod.",
                         "submit": "Értem",
-                        "title": "A Spook beköltözött 👻"
+                        "title": "A Spook beköltözött"
                     }
                 },
                 "create_entry": {
-                    "default": "A megjegyzés elrakva. A leleteid itt maradnak a Javításokban és [a panelemben](/spook/repairs).\n\nSpook 👻 A haverod."
+                    "default": "A megjegyzés elrakva. A leleteid itt maradnak a Javításokban és [a panelemben](/spook/repairs).\n\nSpook A haverod."
                 }
             },
             "title": "A Spook beköltözött: itt kezdd"
@@ -2242,7 +2242,7 @@
             "message": "Adj meg minimumot, maximumot vagy lépésközt a módosításhoz."
         },
         "spooked": {
-            "message": "Megszellemültem! 👻"
+            "message": "Megszellemültem!"
         },
         "time_zone_in_yaml": {
             "message": "Az időzóna nem módosítható erre: {time_zone}: a Home Assistant általános beállításai a configuration.yaml fájlban vannak megadva, a `homeassistant:` alatt. Ott módosítsd, vagy vedd ki onnan ezeket a beállításokat, hogy a beállításokban és ezzel a művelettel módosíthasd őket."
@@ -8870,10 +8870,10 @@
                 "label": "Válassz színt"
             },
             "format": {
-                "label": "👻 Sablon formázása"
+                "label": "Sablon formázása"
             },
             "problems": {
-                "label": "👻 {count} talált probléma megjelenítése"
+                "label": "{count} talált probléma megjelenítése"
             },
             "action_help": {
                 "required": "Kötelező",

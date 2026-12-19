@@ -8,8 +8,8 @@
 # own dark mode, which only reads better on black: every bit of text at
 # level AA, 4.5:1 or more, apart from grayed-out text. Light mode is the
 # Spook theme's own: midnight is for the dark.
-Spook Midnight 👻:
-  extends: Spook 👻
+Spook Midnight:
+  extends: Spook
 
   modes:
     dark:

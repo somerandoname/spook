@@ -13,7 +13,7 @@ menu:
   description: Encontra o que quebrou sem avisar.
 
 hero:
-  headline: Encontra os fantasmas 👻
+  headline: Encontra os fantasmas
   title: Ele encontra o que quebrou em silêncio.
   description: Renomeie uma luminária, troque um sensor, remova uma integração, e em algum lugar uma automação para de funcionar sem dizer nada. O Spook percebe, e avisa na sua página de reparos. {repairs} tipos de problemas, e ele continua procurando.
   screenshot: repairs-list

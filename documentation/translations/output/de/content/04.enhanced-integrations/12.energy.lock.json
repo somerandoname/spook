@@ -63,7 +63,7 @@
       "glossary": {
         "Add device": "Gerät hinzufügen",
         "Add action": "Aktion hinzufügen",
-        "Energy: Add an individual device 👻": "Energie: Einzelnes Gerät hinzufügen 👻",
+        "Energy: Add an individual device": "Energie: Einzelnes Gerät hinzufügen",
         "Device energy consumption": "Energieverbrauch des Geräts",
         "Display name": "Anzeigename",
         "Device power consumption": "Leistungsaufnahme des Geräts",
@@ -94,7 +94,7 @@
       "source": "cebe445f669b0856",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Energy: Remove an individual device 👻": "Energie: Einzelnes Gerät entfernen 👻",
+        "Energy: Remove an individual device": "Energie: Einzelnes Gerät entfernen",
         "Device energy consumption": "Energieverbrauch des Geräts",
         "Save": "Speichern",
         "Attribute": "Attribut",

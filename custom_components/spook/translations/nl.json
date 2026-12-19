@@ -1,10 +1,10 @@
 {
     "config": {
         "abort": {
-            "already_spooked": "Spook spookt hier al rond 👻\n\nEén spook per huis is meer dan genoeg. Je vindt Spook onder [Apparaten & diensten](/config/integrations/integration/spook).",
-            "enabled_existing": "Spook is weer wakker 👻\n\nGeef het even de tijd om rond te kijken. Alles wat het vindt, verschijnt onder [Reparaties](/config/repairs).",
-            "enable_failed": "Spook wilde niet wakker worden 👻\n\nProbeer het zelf weer aan te zetten onder [Apparaten & diensten](/config/integrations/integration/spook).",
-            "kept_sleeping": "Spook slaapt verder 👻\n\nMis je het? Je kunt het altijd wakker maken onder [Apparaten & diensten](/config/integrations/integration/spook).",
+            "already_spooked": "Spook spookt hier al rond\n\nEén spook per huis is meer dan genoeg. Je vindt Spook onder [Apparaten & diensten](/config/integrations/integration/spook).",
+            "enabled_existing": "Spook is weer wakker\n\nGeef het even de tijd om rond te kijken. Alles wat het vindt, verschijnt onder [Reparaties](/config/repairs).",
+            "enable_failed": "Spook wilde niet wakker worden\n\nProbeer het zelf weer aan te zetten onder [Apparaten & diensten](/config/integrations/integration/spook).",
+            "kept_sleeping": "Spook slaapt verder\n\nMis je het? Je kunt het altijd wakker maken onder [Apparaten & diensten](/config/integrations/integration/spook).",
             "not_needed": "Hier valt niets meer in te stellen: iets anders zorgt al voor dit apparaat.",
             "handed_off": "De installatie van {name} neemt het vanaf hier over.",
             "not_accepted": "{name} is geïnstalleerd, maar het accepteerde dit apparaat niet: {reason}\n\nSpook stelt het niet meer voor voor dit apparaat tot Home Assistant herstart.",
@@ -22,7 +22,7 @@
         "step": {
             "user": {
                 "description": "Ik kijk door je Home Assistant op zoek naar spoken: dingen die je automatiseringen, scripts en dashboards nog gebruiken, maar die weg zijn. En naar restjes die niemand heeft opgeruimd. Wat ik vind, vind jij onder Reparaties.\n\nIk breng ook extra acties, triggers, voorwaarden en helpers mee voor je automatiseringen.\n\nEén ding, eerlijk is eerlijk: ik ben geen onderdeel van Home Assistant zelf. Doet er iets vreemd nadat je me binnenlaat, [laat het me weten]({issue_tracker_url}).\n\nZal ik naar binnen zweven?",
-                "title": "Boe! Ik ben Spook, je homie 👻"
+                "title": "Boe! Ik ben Spook, je homie"
             },
             "already_configured": {
                 "description": "Spook is al ingesteld, maar iemand heeft het uitgezet. Wakker maken?",
@@ -30,7 +30,7 @@
                     "enable_existing": "Spook wakker maken",
                     "keep_sleeping": "Laat het slapen"
                 },
-                "title": "Spook slaapt 👻"
+                "title": "Spook slaapt"
             },
             "choose": {
                 "title": "Kies een integratie",
@@ -66,7 +66,7 @@
             "start": "De installatie van {name} wordt gestart."
         },
         "create_entry": {
-            "welcome": "Ik ben binnen 👻\n\nGeef me een paar minuten om rond te kijken. Ik vind vast een paar dingen. Die waren er al. Er is vandaag niets kapotgegaan. Je vindt ze onder [Reparaties](/config/repairs).\n\nWil je zien hoe het met je huis gaat, met een cijfer? [Open mijn paneel](/spook). Later vind je het als **Spook** in de zijbalk. Staat het daar niet? Ga naar **Instellingen** > **Apparaten & diensten** > **Spook** en selecteer **Spook-instellingen**.\n\nNieuw met mij? [Je eerste tien minuten]({documentation_url}/usage) laat je de weg zien."
+            "welcome": "Ik ben binnen\n\nGeef me een paar minuten om rond te kijken. Ik vind vast een paar dingen. Die waren er al. Er is vandaag niets kapotgegaan. Je vindt ze onder [Reparaties](/config/repairs).\n\nWil je zien hoe het met je huis gaat, met een cijfer? [Open mijn paneel](/spook). Later vind je het als **Spook** in de zijbalk. Staat het daar niet? Ga naar **Instellingen** > **Apparaten & diensten** > **Spook** en selecteer **Spook-instellingen**.\n\nNieuw met mij? [Je eerste tien minuten]({documentation_url}/usage) laat je de weg zien."
         }
     },
     "entity": {
@@ -462,7 +462,7 @@
             "message": "Geef een minimum, een maximum of een stap om te wijzigen."
         },
         "spooked": {
-            "message": "Gespookt! 👻"
+            "message": "Gespookt!"
         },
         "timer_not_editable": {
             "message": "Deze timer kan niet worden bewerkt: {entity_id}."
@@ -1226,27 +1226,27 @@
     },
     "issues": {
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt ruimtes die ik niet kon vinden in je huis.\n\n{areas}\n\nDeze ruimtes vertellen een stap niet meer welke apparaten hij moet gebruiken.\n\n[Bewerk de automatisering]({edit}) en kies de ruimtes die je bedoelde, of verwijder de oude.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt ruimtes die ik niet kon vinden in je huis.\n\n{areas}\n\nDeze ruimtes vertellen een stap niet meer welke apparaten hij moet gebruiken.\n\n[Bewerk de automatisering]({edit}) en kies de ruimtes die je bedoelde, of verwijder de oude.\n\nSpook Je homie.",
             "title": "{automation} gebruikt ruimtes die er niet meer zijn"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt apparaten die ik niet kon vinden in je huis.\n\n{devices}\n\nStappen die deze apparaten gebruiken, kunnen ze niet meer bereiken.\n\n[Bewerk de automatisering]({edit}) en kies de vervangende apparaten, of verwijder de stappen die niet meer van toepassing zijn.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt apparaten die ik niet kon vinden in je huis.\n\n{devices}\n\nStappen die deze apparaten gebruiken, kunnen ze niet meer bereiken.\n\n[Bewerk de automatisering]({edit}) en kies de vervangende apparaten, of verwijder de stappen die niet meer van toepassing zijn.\n\nSpook Je homie.",
             "title": "{automation} gebruikt apparaten die er niet meer zijn"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt nog entiteitnamen die ik niet kon vinden in je huis.\n\n{entities}\n\nStappen die deze namen gebruiken, kunnen hun doel niet meer bereiken.\n\n[Bewerk de automatisering]({edit}) en kies wat hun plaats heeft ingenomen, of haal ze uit de stappen die ze gebruiken.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt nog entiteitnamen die ik niet kon vinden in je huis.\n\n{entities}\n\nStappen die deze namen gebruiken, kunnen hun doel niet meer bereiken.\n\n[Bewerk de automatisering]({edit}) en kies wat hun plaats heeft ingenomen, of haal ze uit de stappen die ze gebruiken.\n\nSpook Je homie.",
             "title": "{automation} gebruikt dingen die er niet meer zijn"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt verdiepingen die ik niet kon vinden in je huis.\n\n{floors}\n\nDeze verdiepingen vertellen een stap niet meer welke apparaten hij moet gebruiken.\n\n[Bewerk de automatisering]({edit}) en kies de verdiepingen die je bedoelde, of verwijder de oude.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt verdiepingen die ik niet kon vinden in je huis.\n\n{floors}\n\nDeze verdiepingen vertellen een stap niet meer welke apparaten hij moet gebruiken.\n\n[Bewerk de automatisering]({edit}) en kies de verdiepingen die je bedoelde, of verwijder de oude.\n\nSpook Je homie.",
             "title": "{automation} gebruikt verdiepingen die er niet meer zijn"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt labels die ik niet kon vinden in je huis.\n\n{labels}\n\nStappen die deze labels gebruiken, kunnen er niets meer mee vinden.\n\n[Bewerk de automatisering]({edit}) en kies de labels die je bedoelde, of verwijder de oude.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt labels die ik niet kon vinden in je huis.\n\n{labels}\n\nStappen die deze labels gebruiken, kunnen er niets meer mee vinden.\n\n[Bewerk de automatisering]({edit}) en kies de labels die je bedoelde, of verwijder de oude.\n\nSpook Je homie.",
             "title": "{automation} gebruikt labels die er niet meer zijn"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) roept acties aan die ik niet kon vinden in Home Assistant.\n\n{services}\n\nEen stap die een van deze acties aanroept, kan hem niet uitvoeren.\n\n[Bewerk de automatisering]({edit}) en kies de vervangende acties, of zet de integratie terug die ze leverde.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) roept acties aan die ik niet kon vinden in Home Assistant.\n\n{services}\n\nEen stap die een van deze acties aanroept, kan hem niet uitvoeren.\n\n[Bewerk de automatisering]({edit}) en kies de vervangende acties, of zet de integratie terug die ze leverde.\n\nSpook Je homie.",
             "title": "{automation} roept acties aan die er niet meer zijn"
         },
         "group_unknown_members": {
@@ -1261,7 +1261,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "{group} (`{entity_id}`) heeft leden die ik niet kon vinden.\n\n{entities}\n\nOntbrekende leden kunnen hun status niet aan de groep bijdragen.\n\nBij een groep die in de UI is gemaakt, kan ik een hernoemd lid vervangen door zijn nieuwe entiteit-ID. Ik verwijder een lid alleen als Home Assistant het als verwijderd heeft gemarkeerd. Een ander lid is er misschien gewoon nog niet, zoals een entiteit van een integratie die nog aan het opstarten is, dus controleer die zelf. Of laat me ze overslaan.\n\nSpook 👻 Je homie.",
+                        "description": "{group} (`{entity_id}`) heeft leden die ik niet kon vinden.\n\n{entities}\n\nOntbrekende leden kunnen hun status niet aan de groep bijdragen.\n\nBij een groep die in de UI is gemaakt, kan ik een hernoemd lid vervangen door zijn nieuwe entiteit-ID. Ik verwijder een lid alleen als Home Assistant het als verwijderd heeft gemarkeerd. Een ander lid is er misschien gewoon nog niet, zoals een entiteit van een integratie die nog aan het opstarten is, dus controleer die zelf. Of laat me ze overslaan.\n\nSpook Je homie.",
                         "menu_options": {
                             "ignore": "Houden, zeg er niets meer over",
                             "manage": "Ik los het zelf op",
@@ -1274,47 +1274,47 @@
             }
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) gebruikt nog entiteitnamen die ik niet kon vinden in je huis.\n\n{entities}\n\nKaarten kunnen met deze namen geen actuele waarde tonen of iets bedienen.\n\n[Bewerk het dashboard]({edit}) en kies de huidige entiteiten, of verwijder de oude uit de kaarten die ze gebruiken.\n\nSpook 👻 Je homie.",
+            "description": "[{dashboard}]({edit}) gebruikt nog entiteitnamen die ik niet kon vinden in je huis.\n\n{entities}\n\nKaarten kunnen met deze namen geen actuele waarde tonen of iets bedienen.\n\n[Bewerk het dashboard]({edit}) en kies de huidige entiteiten, of verwijder de oude uit de kaarten die ze gebruiken.\n\nSpook Je homie.",
             "title": "{dashboard} gebruikt dingen die er niet meer zijn"
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name} is ingesteld om zones over te slaan die ik niet kon vinden.\n\n{zones}\n\nDeze namen hebben geen effect. Is een zone hernoemd, dan worden mensen erin niet meer overgeslagen.\n\nBewerk de instellingen van Nabijheid en selecteer de zones die je wilt overslaan, of haal de oude namen eruit.\n\nSpook 👻 Je homie.",
+            "description": "{name} is ingesteld om zones over te slaan die ik niet kon vinden.\n\n{zones}\n\nDeze namen hebben geen effect. Is een zone hernoemd, dan worden mensen erin niet meer overgeslagen.\n\nBewerk de instellingen van Nabijheid en selecteer de zones die je wilt overslaan, of haal de oude namen eruit.\n\nSpook Je homie.",
             "title": "{name} slaat zones over die er niet meer zijn"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name} volgt personen of apparaattrackers die ik niet kon vinden.\n\n{entities}\n\nNabijheid kan de afstanden voor hen niet bijwerken.\n\nBewerk de instellingen van Nabijheid en kies de huidige personen of trackers, of haal de oude eruit.\n\nSpook 👻 Je homie.",
+            "description": "{name} volgt personen of apparaattrackers die ik niet kon vinden.\n\n{entities}\n\nNabijheid kan de afstanden voor hen niet bijwerken.\n\nBewerk de instellingen van Nabijheid en kies de huidige personen of trackers, of haal de oude eruit.\n\nSpook Je homie.",
             "title": "{name} volgt personen of apparaten die er niet meer zijn"
         },
         "proximity_unknown_zone": {
-            "description": "{name} meet de afstand tot een zone die ik niet kon vinden, `{zone}`.\n\nZonder die zone kan Nabijheid niet bepalen hoe ver iemand weg is.\n\nDe zone ligt vast wanneer je Nabijheid instelt. Verwijder deze Nabijheid-instelling en stel hem, als je hem nog nodig hebt, opnieuw in met de huidige zone.\n\nSpook 👻 Je homie.",
+            "description": "{name} meet de afstand tot een zone die ik niet kon vinden, `{zone}`.\n\nZonder die zone kan Nabijheid niet bepalen hoe ver iemand weg is.\n\nDe zone ligt vast wanneer je Nabijheid instelt. Verwijder deze Nabijheid-instelling en stel hem, als je hem nog nodig hebt, opnieuw in met de huidige zone.\n\nSpook Je homie.",
             "title": "{zone} is er niet meer"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) gebruikt nog entiteitnamen die ik niet kon vinden in je huis.\n\n{entities}\n\nDe scène activeren kan deze entiteiten niet veranderen.\n\n[Bewerk de scène]({edit}) en kies de entiteiten die ze hebben vervangen, of haal ze uit de scène.\n\nSpook 👻 Je homie.",
+            "description": "[{scene}]({edit}) gebruikt nog entiteitnamen die ik niet kon vinden in je huis.\n\n{entities}\n\nDe scène activeren kan deze entiteiten niet veranderen.\n\n[Bewerk de scène]({edit}) en kies de entiteiten die ze hebben vervangen, of haal ze uit de scène.\n\nSpook Je homie.",
             "title": "{scene} gebruikt dingen die er niet meer zijn"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt ruimtes die ik niet kon vinden in je huis.\n\n{areas}\n\nDeze ruimtes vertellen een stap niet meer welke apparaten hij moet gebruiken.\n\n[Bewerk het script]({edit}) en kies de ruimtes die je bedoelde, of verwijder de oude.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt ruimtes die ik niet kon vinden in je huis.\n\n{areas}\n\nDeze ruimtes vertellen een stap niet meer welke apparaten hij moet gebruiken.\n\n[Bewerk het script]({edit}) en kies de ruimtes die je bedoelde, of verwijder de oude.\n\nSpook Je homie.",
             "title": "{script} gebruikt ruimtes die er niet meer zijn"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt apparaten die ik niet kon vinden in je huis.\n\n{devices}\n\nStappen die deze apparaten gebruiken, kunnen ze niet meer bereiken.\n\n[Bewerk het script]({edit}) en kies de vervangende apparaten, of verwijder de stappen die niet meer van toepassing zijn.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt apparaten die ik niet kon vinden in je huis.\n\n{devices}\n\nStappen die deze apparaten gebruiken, kunnen ze niet meer bereiken.\n\n[Bewerk het script]({edit}) en kies de vervangende apparaten, of verwijder de stappen die niet meer van toepassing zijn.\n\nSpook Je homie.",
             "title": "{script} gebruikt apparaten die er niet meer zijn"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt nog entiteitnamen die ik niet kon vinden in je huis.\n\n{entities}\n\nStappen die deze namen gebruiken, kunnen hun doel niet meer bereiken.\n\n[Bewerk het script]({edit}) en kies wat hun plaats heeft ingenomen, of haal ze uit de stappen die ze gebruiken.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt nog entiteitnamen die ik niet kon vinden in je huis.\n\n{entities}\n\nStappen die deze namen gebruiken, kunnen hun doel niet meer bereiken.\n\n[Bewerk het script]({edit}) en kies wat hun plaats heeft ingenomen, of haal ze uit de stappen die ze gebruiken.\n\nSpook Je homie.",
             "title": "{script} gebruikt dingen die er niet meer zijn"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt verdiepingen die ik niet kon vinden in je huis.\n\n{floors}\n\nDeze verdiepingen vertellen een stap niet meer welke apparaten hij moet gebruiken.\n\n[Bewerk het script]({edit}) en kies de verdiepingen die je bedoelde, of verwijder de oude.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt verdiepingen die ik niet kon vinden in je huis.\n\n{floors}\n\nDeze verdiepingen vertellen een stap niet meer welke apparaten hij moet gebruiken.\n\n[Bewerk het script]({edit}) en kies de verdiepingen die je bedoelde, of verwijder de oude.\n\nSpook Je homie.",
             "title": "{script} gebruikt verdiepingen die er niet meer zijn"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt labels die ik niet kon vinden in je huis.\n\n{labels}\n\nStappen die deze labels gebruiken, kunnen er niets meer mee vinden.\n\n[Bewerk het script]({edit}) en kies de labels die je bedoelde, of verwijder de oude.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt labels die ik niet kon vinden in je huis.\n\n{labels}\n\nStappen die deze labels gebruiken, kunnen er niets meer mee vinden.\n\n[Bewerk het script]({edit}) en kies de labels die je bedoelde, of verwijder de oude.\n\nSpook Je homie.",
             "title": "{script} gebruikt labels die er niet meer zijn"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) roept acties aan die ik niet kon vinden in Home Assistant.\n\n{services}\n\nEen stap die een van deze acties aanroept, kan hem niet uitvoeren.\n\n[Bewerk het script]({edit}) en kies de vervangende acties, of zet de integratie terug die ze leverde.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) roept acties aan die ik niet kon vinden in Home Assistant.\n\n{services}\n\nEen stap die een van deze acties aanroept, kan hem niet uitvoeren.\n\n[Bewerk het script]({edit}) en kies de vervangende acties, of zet de integratie terug die ze leverde.\n\nSpook Je homie.",
             "title": "{script} roept acties aan die er niet meer zijn"
         },
         "user_issue": {
@@ -1334,29 +1334,29 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Herstart vereist",
-                        "description": "Om de instelling van Spook 👻 af te ronden moet Home Assistant worden herstart.\n\nDruk Bevestigen om Home Assistant nu te herstarten.\n\nSpook 👻 Je homie."
+                        "description": "Om de instelling van Spook af te ronden moet Home Assistant worden herstart.\n\nDruk Bevestigen om Home Assistant nu te herstarten.\n\nSpook Je homie."
                     }
                 }
             }
         },
         "lovelace_missing_resources": {
             "title": "Dashboardbronnen wijzen naar bestanden die er niet meer zijn",
-            "description": "Deze dashboardbronnen wijzen naar bestanden die ik niet kon vinden.\n\n{resources}\n\nEen kaart die er een van nodig heeft, laadt niet. Meestal is de aangepaste kaart verwijderd en is de bron achtergebleven.\n\nOpen de [pagina Bronnen](/config/lovelace/resources) en corrigeer of verwijder deze bronnen. Je vindt hem achter de drie puntjes rechtsboven op de pagina Dashboards.\n\nSpook 👻 Je homie."
+            "description": "Deze dashboardbronnen wijzen naar bestanden die ik niet kon vinden.\n\n{resources}\n\nEen kaart die er een van nodig heeft, laadt niet. Meestal is de aangepaste kaart verwijderd en is de bron achtergebleven.\n\nOpen de [pagina Bronnen](/config/lovelace/resources) en corrigeer of verwijder deze bronnen. Je vindt hem achter de drie puntjes rechtsboven op de pagina Dashboards.\n\nSpook Je homie."
         },
         "alert_unknown_entity_references": {
-            "description": "{alert} (`{entity_id}`) bewaakt een entiteit die ik niet kon vinden.\n\n{entities}\n\nHet alert blijft stil, ook als je zou verwachten dat het afgaat.\n\nLaat het alert in de `alert:`-sectie van je configuratie wijzen naar de entiteit die het moet bewaken.\n\nSpook 👻 Je homie.",
+            "description": "{alert} (`{entity_id}`) bewaakt een entiteit die ik niet kon vinden.\n\n{entities}\n\nHet alert blijft stil, ook als je zou verwachten dat het afgaat.\n\nLaat het alert in de `alert:`-sectie van je configuratie wijzen naar de entiteit die het moet bewaken.\n\nSpook Je homie.",
             "title": "{alert} bewaakt een entiteit die er niet meer is"
         },
         "alert_unknown_notifiers": {
-            "description": "{alert} (`{entity_id}`) verstuurt meldingen via acties die ik niet kon vinden.\n\n{notifiers}\n\nHet alert gaat nog wel af, maar deze meldingen komen nooit aan.\n\nKies in de `notifiers:`-lijst van het alert de vervangende meldingsacties, of haal de oude eruit.\n\nSpook 👻 Je homie.",
+            "description": "{alert} (`{entity_id}`) verstuurt meldingen via acties die ik niet kon vinden.\n\n{notifiers}\n\nHet alert gaat nog wel af, maar deze meldingen komen nooit aan.\n\nKies in de `notifiers:`-lijst van het alert de vervangende meldingsacties, of haal de oude eruit.\n\nSpook Je homie.",
             "title": "{alert} verstuurt meldingen via acties die er niet meer zijn"
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt voorwaarden die ik niet kon vinden.\n\n{conditions}\n\nHome Assistant kan deze automatisering niet laden zolang er een voorwaardetype ontbreekt.\n\n[Bewerk de automatisering]({edit}) en kies een andere voorwaarde, of zet de integratie terug die hem leverde.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt voorwaarden die ik niet kon vinden.\n\n{conditions}\n\nHome Assistant kan deze automatisering niet laden zolang er een voorwaardetype ontbreekt.\n\n[Bewerk de automatisering]({edit}) en kies een andere voorwaarde, of zet de integratie terug die hem leverde.\n\nSpook Je homie.",
             "title": "{automation} gebruikt voorwaarden die ik niet kon vinden"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt triggers die ik niet kon vinden.\n\n{triggers}\n\nHome Assistant kan deze automatisering niet laden zolang er een triggertype ontbreekt.\n\n[Bewerk de automatisering]({edit}) en kies een andere trigger, of zet de integratie terug die hem leverde.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt triggers die ik niet kon vinden.\n\n{triggers}\n\nHome Assistant kan deze automatisering niet laden zolang er een triggertype ontbreekt.\n\n[Bewerk de automatisering]({edit}) en kies een andere trigger, of zet de integratie terug die hem leverde.\n\nSpook Je homie.",
             "title": "{automation} gebruikt triggers die ik niet kon vinden"
         },
         "empty_areas": {
@@ -1368,7 +1368,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "De ruimte {area} heeft geen apparaten, geen entiteiten, en niets noemt hem.\n\nVerwijder hem, of laat hem staan en Spook zwijgt er verder over.\n\nSpook 👻 Je homie.",
+                        "description": "De ruimte {area} heeft geen apparaten, geen entiteiten, en niets noemt hem.\n\nVerwijder hem, of laat hem staan en Spook zwijgt er verder over.\n\nSpook Je homie.",
                         "menu_options": {
                             "ignore": "Houden, zeg er niets meer over",
                             "manage": "Ik los het zelf op",
@@ -1389,7 +1389,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "De verdieping {floor} heeft geen ruimtes, en niets noemt hem.\n\nVerwijder hem, of laat hem staan en Spook zwijgt er verder over.\n\nSpook 👻 Je homie.",
+                        "description": "De verdieping {floor} heeft geen ruimtes, en niets noemt hem.\n\nVerwijder hem, of laat hem staan en Spook zwijgt er verder over.\n\nSpook Je homie.",
                         "menu_options": {
                             "ignore": "Houden, zeg er niets meer over",
                             "manage": "Ik los het zelf op",
@@ -1407,7 +1407,7 @@
                 "step": {
                     "init": {
                         "title": "Je energiedashboard gebruikt entiteiten die ik niet kon vinden",
-                        "description": "Je energiedashboard gebruikt entiteiten die ik niet kon vinden.\n\n{entities}\n\nHet dashboard krijgt er geen nieuwe metingen meer van. Is een sensor hernoemd, kies hem dan opnieuw in de [Energie-instellingen](/config/energy) om zijn geschiedenis op het dashboard te houden.\n\nIk kan items die als verwijderd zijn gemarkeerd eruit halen. Een meter verwijderen haalt zijn bron of apparaat van het dashboard, inclusief de geschiedenis. Een prijs of kosten verwijderen wist alleen die instelling. De statistieken blijven bewaard. Controleer de andere items zelf, of laat me ze overslaan.\n\nSpook 👻 Je homie.",
+                        "description": "Je energiedashboard gebruikt entiteiten die ik niet kon vinden.\n\n{entities}\n\nHet dashboard krijgt er geen nieuwe metingen meer van. Is een sensor hernoemd, kies hem dan opnieuw in de [Energie-instellingen](/config/energy) om zijn geschiedenis op het dashboard te houden.\n\nIk kan items die als verwijderd zijn gemarkeerd eruit halen. Een meter verwijderen haalt zijn bron of apparaat van het dashboard, inclusief de geschiedenis. Een prijs of kosten verwijderen wist alleen die instelling. De statistieken blijven bewaard. Controleer de andere items zelf, of laat me ze overslaan.\n\nSpook Je homie.",
                         "menu_options": {
                             "remove": "Haal de verwijderde uit de energieconfiguratie",
                             "manage": "Laat mij het zelf doen",
@@ -1424,7 +1424,7 @@
             }
         },
         "lovelace_unknown_area_references": {
-            "description": "{dashboard} gebruikt ruimtes die ik niet kon vinden in je huis.\n\n{areas}\n\nKaarten die deze ruimtes gebruiken, kunnen de apparaten erin niet vinden.\n\n[Bewerk het dashboard]({edit}) en kies de ruimtes die je bedoelde, of verwijder de oude.\n\nSpook 👻 Je homie.",
+            "description": "{dashboard} gebruikt ruimtes die ik niet kon vinden in je huis.\n\n{areas}\n\nKaarten die deze ruimtes gebruiken, kunnen de apparaten erin niet vinden.\n\n[Bewerk het dashboard]({edit}) en kies de ruimtes die je bedoelde, of verwijder de oude.\n\nSpook Je homie.",
             "title": "{dashboard} gebruikt ruimtes die er niet meer zijn"
         },
         "min_max_unknown_sources": {
@@ -1437,7 +1437,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "{helper} (`{entity_id}`) combineert metingen van sensoren die ik niet kon vinden.\n\n{sources}\n\nDeze sensoren dragen geen metingen bij aan het resultaat.\n\nKies vervangende sensoren in de instellingen van de helper, laat mij de sensoren verwijderen die als verwijderd zijn gemarkeerd, of laat me ze overslaan.\n\nSpook 👻 Je homie.",
+                        "description": "{helper} (`{entity_id}`) combineert metingen van sensoren die ik niet kon vinden.\n\n{sources}\n\nDeze sensoren dragen geen metingen bij aan het resultaat.\n\nKies vervangende sensoren in de instellingen van de helper, laat mij de sensoren verwijderen die als verwijderd zijn gemarkeerd, of laat me ze overslaan.\n\nSpook Je homie.",
                         "menu_options": {
                             "ignore": "Houden, zeg er niets meer over",
                             "manage": "Ik los het zelf op",
@@ -1455,7 +1455,7 @@
                 "step": {
                     "init": {
                         "title": "Langetermijnstatistieken zonder entiteit",
-                        "description": "Home Assistant houdt hiervoor langetermijnstatistieken bij, en er hoort geen entiteit meer bij.\n\n{statistics}\n\nMeestal is een sensor verwijderd en is zijn geschiedenis gebleven. Ze nemen ruimte in je database in, en verschijnen als keuze in grafieken en het energiedashboard.\n\nIk kan ze wissen. Dat gooit de geschiedenis voorgoed weg, dus ik kijk eerst opnieuw, en laat alles met rust wat in de tussentijd terug is gekomen.\n\nSpook 👻 Je homie.",
+                        "description": "Home Assistant houdt hiervoor langetermijnstatistieken bij, en er hoort geen entiteit meer bij.\n\n{statistics}\n\nMeestal is een sensor verwijderd en is zijn geschiedenis gebleven. Ze nemen ruimte in je database in, en verschijnen als keuze in grafieken en het energiedashboard.\n\nIk kan ze wissen. Dat gooit de geschiedenis voorgoed weg, dus ik kijk eerst opnieuw, en laat alles met rust wat in de tussentijd terug is gekomen.\n\nSpook Je homie.",
                         "menu_options": {
                             "remove": "Deze statistieken wissen",
                             "manage": "Laat mij het zelf doen",
@@ -1482,7 +1482,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "{person} gebruikt apparaattrackers die ik niet kon vinden.\n\n{device_trackers}\n\nDeze trackers kunnen de locatie van deze persoon niet bijwerken.\n\nWerk de trackers zelf bij, laat mij de trackers verwijderen die als verwijderd zijn gemarkeerd, of laat me ze overslaan.\n\nSpook 👻 Je homie.",
+                        "description": "{person} gebruikt apparaattrackers die ik niet kon vinden.\n\n{device_trackers}\n\nDeze trackers kunnen de locatie van deze persoon niet bijwerken.\n\nWerk de trackers zelf bij, laat mij de trackers verwijderen die als verwijderd zijn gemarkeerd, of laat me ze overslaan.\n\nSpook Je homie.",
                         "menu_options": {
                             "ignore": "Houden, zeg er niets meer over",
                             "manage": "Ik los het zelf op",
@@ -1495,23 +1495,23 @@
             "title": "{person} gebruikt trackers die ik niet kon vinden"
         },
         "script_unknown_condition_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt voorwaarden die ik niet kon vinden.\n\n{conditions}\n\nHome Assistant kan dit script niet laden zolang er een voorwaardetype ontbreekt.\n\n[Bewerk het script]({edit}) en kies een andere voorwaarde, of zet de integratie terug die hem leverde.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt voorwaarden die ik niet kon vinden.\n\n{conditions}\n\nHome Assistant kan dit script niet laden zolang er een voorwaardetype ontbreekt.\n\n[Bewerk het script]({edit}) en kies een andere voorwaarde, of zet de integratie terug die hem leverde.\n\nSpook Je homie.",
             "title": "{script} gebruikt voorwaarden die ik niet kon vinden"
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt triggers die ik niet kon vinden.\n\n{triggers}\n\nHome Assistant kan dit script niet laden zolang er een triggertype ontbreekt.\n\n[Bewerk het script]({edit}) en kies een andere trigger, of zet de integratie terug die hem leverde.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt triggers die ik niet kon vinden.\n\n{triggers}\n\nHome Assistant kan dit script niet laden zolang er een triggertype ontbreekt.\n\n[Bewerk het script]({edit}) en kies een andere trigger, of zet de integratie terug die hem leverde.\n\nSpook Je homie.",
             "title": "{script} gebruikt triggers die ik niet kon vinden"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) gebruikt nog entiteitnamen die ik niet kon vinden in je huis.\n\n{entities}\n\nDe template kan van deze entiteiten geen actuele waarde lezen.\n\nBewerk de templatehelper en gebruik de huidige entiteit-ID's, of verwijder de oude.\n\nSpook 👻 Je homie.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) gebruikt nog entiteitnamen die ik niet kon vinden in je huis.\n\n{entities}\n\nDe template kan van deze entiteiten geen actuele waarde lezen.\n\nBewerk de templatehelper en gebruik de huidige entiteit-ID's, of verwijder de oude.\n\nSpook Je homie.",
             "title": "{helper} gebruikt dingen die er niet meer zijn"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) roept acties aan die ik niet kon vinden in Home Assistant.\n\n{services}\n\nDe template kan deze acties niet uitvoeren.\n\nBewerk de templatehelper en kies vervangende acties, of zet de integratie terug die ze leverde.\n\nSpook 👻 Je homie.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) roept acties aan die ik niet kon vinden in Home Assistant.\n\n{services}\n\nDe template kan deze acties niet uitvoeren.\n\nBewerk de templatehelper en kies vervangende acties, of zet de integratie terug die ze leverde.\n\nSpook Je homie.",
             "title": "{helper} roept acties aan die er niet meer zijn"
         },
         "unknown_customized_entities": {
-            "description": "Je `customize:`-instellingen noemen entiteiten die ik niet kon vinden.\n\n{entities}\n\nDe namen, iconen of andere instellingen die je hier koos, gelden nergens meer voor.\n\nBewerk `customize:` in je configuratie. Zet de instellingen over naar de huidige entiteit-ID's of verwijder de items die je niet meer nodig hebt.\n\nSpook 👻 Je homie.",
+            "description": "Je `customize:`-instellingen noemen entiteiten die ik niet kon vinden.\n\n{entities}\n\nDe namen, iconen of andere instellingen die je hier koos, gelden nergens meer voor.\n\nBewerk `customize:` in je configuratie. Zet de instellingen over naar de huidige entiteit-ID's of verwijder de items die je niet meer nodig hebt.\n\nSpook Je homie.",
             "title": "Je aanpassingen noemen entiteiten die weg zijn"
         },
         "unknown_helper_source_references": {
@@ -1523,7 +1523,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "{helper} (`{domain}`, `{entity_id}`) gebruikt bronnen die ik niet kon vinden.\n\n{sources}\n\nDe helper krijgt geen updates van deze bronnen. {usage}\n\nControleer de broninstellingen zelf, of zeg dat ik deze helper moet overslaan. Als elke ontbrekende bron als verwijderd is gemarkeerd, kan ik de hele helper verwijderen.\n\nSpook 👻 Je homie.",
+                        "description": "{helper} (`{domain}`, `{entity_id}`) gebruikt bronnen die ik niet kon vinden.\n\n{sources}\n\nDe helper krijgt geen updates van deze bronnen. {usage}\n\nControleer de broninstellingen zelf, of zeg dat ik deze helper moet overslaan. Als elke ontbrekende bron als verwijderd is gemarkeerd, kan ik de hele helper verwijderen.\n\nSpook Je homie.",
                         "menu_options": {
                             "ignore": "Houden, zeg er niets meer over",
                             "manage": "Ik los het zelf op",
@@ -1543,7 +1543,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "De blueprint {blueprint} wordt door geen enkele {domain} gebruikt.\n\nVerwijder hem, of laat hem staan en Spook zwijgt er verder over.\n\nSpook 👻 Je homie.",
+                        "description": "De blueprint {blueprint} wordt door geen enkele {domain} gebruikt.\n\nVerwijder hem, of laat hem staan en Spook zwijgt er verder over.\n\nSpook Je homie.",
                         "menu_options": {
                             "ignore": "Houden, zeg er niets meer over",
                             "manage": "Ik los het zelf op",
@@ -1564,7 +1564,7 @@
                 },
                 "step": {
                     "init": {
-                        "description": "Het label {label} is niet toegewezen aan een entiteit, apparaat of ruimte, en niets noemt het.\n\nVerwijder het, of laat het staan en Spook zwijgt er verder over.\n\nSpook 👻 Je homie.",
+                        "description": "Het label {label} is niet toegewezen aan een entiteit, apparaat of ruimte, en niets noemt het.\n\nVerwijder het, of laat het staan en Spook zwijgt er verder over.\n\nSpook Je homie.",
                         "menu_options": {
                             "ignore": "Houden, zeg er niets meer over",
                             "manage": "Ik los het zelf op",
@@ -1577,7 +1577,7 @@
             "title": "Ongebruikt label: {label}"
         },
         "notify_unknown_group_members": {
-            "description": "De meldingsgroep `{group}` verstuurt berichten via acties die ik niet kon vinden.\n\n{members}\n\nAndere leden krijgen hun meldingen nog wel. Deze ontvangers krijgen niets.\n\nGebruik in de `services:`-lijst van de groep de huidige meldingsacties, of haal de oude eruit.\n\nSpook 👻 Je homie.",
+            "description": "De meldingsgroep `{group}` verstuurt berichten via acties die ik niet kon vinden.\n\n{members}\n\nAndere leden krijgen hun meldingen nog wel. Deze ontvangers krijgen niets.\n\nGebruik in de `services:`-lijst van de groep de huidige meldingsacties, of haal de oude eruit.\n\nSpook Je homie.",
             "title": "{group} verstuurt meldingen via acties die er niet meer zijn"
         },
         "lovelace_duplicate_resources": {
@@ -1586,7 +1586,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} is meer dan eens een dashboardbron",
-                        "description": "Deze dashboardbron staat er meer dan eens in. Aantal keer: {count}\n\n{resources}\n\nDe browser laadt elke kopie. De kaart registreert zich bij de eerste, en de volgende mislukt, wat eruitziet als een kapotte kaart. Meestal is er een bron voor een nieuwe versie naast de oude toegevoegd.\n\nIk kan de extra kopieën wissen en de laatst toegevoegde houden.\n\nSpook 👻 Je homie.",
+                        "description": "Deze dashboardbron staat er meer dan eens in. Aantal keer: {count}\n\n{resources}\n\nDe browser laadt elke kopie. De kaart registreert zich bij de eerste, en de volgende mislukt, wat eruitziet als een kapotte kaart. Meestal is er een bron voor een nieuwe versie naast de oude toegevoegd.\n\nIk kan de extra kopieën wissen en de laatst toegevoegde houden.\n\nSpook Je homie.",
                         "menu_options": {
                             "remove": "Ruim de extra kopieën op, behoud de recentste",
                             "ignore": "Laat ze staan, zeg er niets meer over",
@@ -1602,24 +1602,24 @@
             }
         },
         "lovelace_missing_resources_yaml": {
-            "description": "Deze dashboardbronnen wijzen naar bestanden die ik niet kon vinden.\n\n{resources}\n\nEen kaart die er een van nodig heeft, laadt niet. Meestal is de aangepaste kaart verwijderd en is de bron achtergebleven.\n\nDeze bronnen staan in je YAML-configuratie. Corrigeer of verwijder ze in de `resources:`-sectie van je dashboardconfiguratie.\n\nSpook 👻 Je homie.",
+            "description": "Deze dashboardbronnen wijzen naar bestanden die ik niet kon vinden.\n\n{resources}\n\nEen kaart die er een van nodig heeft, laadt niet. Meestal is de aangepaste kaart verwijderd en is de bron achtergebleven.\n\nDeze bronnen staan in je YAML-configuratie. Corrigeer of verwijder ze in de `resources:`-sectie van je dashboardconfiguratie.\n\nSpook Je homie.",
             "title": "Dashboardbronnen wijzen naar bestanden die er niet meer zijn"
         },
         "unknown_engines": {
             "title": "{pipeline} gebruikt spraakengines die weg zijn",
-            "description": "{pipeline} leunt op spraakengines die ik niet kon vinden.\n\n{engines}\n\nEen spraakverzoek stopt zodra het bij een stap komt die een van deze engines nodig heeft.\n\nOpen deze assistent onder [Spraakassistenten](/config/voice-assistants/assistants) en kies een vervanger voor elke ontbrekende engine.\n\nSpook 👻 Je homie."
+            "description": "{pipeline} leunt op spraakengines die ik niet kon vinden.\n\n{engines}\n\nEen spraakverzoek stopt zodra het bij een stap komt die een van deze engines nodig heeft.\n\nOpen deze assistent onder [Spraakassistenten](/config/voice-assistants/assistants) en kies een vervanger voor elke ontbrekende engine.\n\nSpook Je homie."
         },
         "lovelace_unknown_service_references": {
             "title": "{dashboard} roept acties aan die er niet meer zijn",
-            "description": "[{dashboard}]({edit}) roept acties aan die ik niet kon vinden in Home Assistant.\n\n{services}\n\nEen knop die een van deze acties aanroept, doet niets als je hem selecteert.\n\n[Bewerk het dashboard]({edit}) en kies de vervangende acties, of zet de integratie terug die ze leverde.\n\nSpook 👻 Je homie."
+            "description": "[{dashboard}]({edit}) roept acties aan die ik niet kon vinden in Home Assistant.\n\n{services}\n\nEen knop die een van deze acties aanroept, doet niets als je hem selecteert.\n\n[Bewerk het dashboard]({edit}) en kies de vervangende acties, of zet de integratie terug die ze leverde.\n\nSpook Je homie."
         },
         "homekit_unknown_entity_references": {
             "title": "{bridge} noemt entiteiten die er niet meer zijn",
-            "description": "{bridge} gebruikt een filter met entiteitnamen die ik niet kon vinden.\n\n{entities}\n\nEen entiteit die onder haar oude naam is opgenomen, verdwijnt uit de Woning-app. Een entiteit die onder haar oude naam verborgen is, kan weer opduiken. Een sensor die aan een accessoire gekoppeld is, zoals de batterij of deurbel ervan, neemt dat deel van het accessoire mee als hij verdwijnt.\n\nOpen [HomeKit Bridge](/config/integrations/integration/homekit), selecteer **Configureren** bij deze bridge en kies de entiteiten opnieuw. HomeKit koppelt sensoren zelf aan een accessoire, en **Configureren** toont die koppelingen niet: geef de sensor zijn oude entiteit-ID terug, of verwijder deze bridge en voeg hem opnieuw toe.\n\nSpook 👻 Je homie."
+            "description": "{bridge} gebruikt een filter met entiteitnamen die ik niet kon vinden.\n\n{entities}\n\nEen entiteit die onder haar oude naam is opgenomen, verdwijnt uit de Woning-app. Een entiteit die onder haar oude naam verborgen is, kan weer opduiken. Een sensor die aan een accessoire gekoppeld is, zoals de batterij of deurbel ervan, neemt dat deel van het accessoire mee als hij verdwijnt.\n\nOpen [HomeKit Bridge](/config/integrations/integration/homekit), selecteer **Configureren** bij deze bridge en kies de entiteiten opnieuw. HomeKit koppelt sensoren zelf aan een accessoire, en **Configureren** toont die koppelingen niet: geef de sensor zijn oude entiteit-ID terug, of verwijder deze bridge en voeg hem opnieuw toe.\n\nSpook Je homie."
         },
         "homekit_unknown_entity_references_yaml": {
             "title": "{bridge} noemt entiteiten die er niet meer zijn",
-            "description": "{bridge} gebruikt een filter met entiteitnamen die ik niet kon vinden.\n\n{entities}\n\nEen entiteit die onder haar oude naam is opgenomen, verdwijnt uit de Woning-app. Een entiteit die onder haar oude naam verborgen is, kan weer opduiken. Een sensor die aan een accessoire gekoppeld is, zoals de batterij of deurbel ervan, neemt dat deel van het accessoire mee als hij verdwijnt.\n\nBewerk de `filter` van deze bridge onder `homekit:` in je YAML-configuratie. Vervang de oude namen of haal ze eruit. Een gekoppelde sensor staat in de `entity_config` van het accessoire waaraan hij gekoppeld is.\n\nSpook 👻 Je homie."
+            "description": "{bridge} gebruikt een filter met entiteitnamen die ik niet kon vinden.\n\n{entities}\n\nEen entiteit die onder haar oude naam is opgenomen, verdwijnt uit de Woning-app. Een entiteit die onder haar oude naam verborgen is, kan weer opduiken. Een sensor die aan een accessoire gekoppeld is, zoals de batterij of deurbel ervan, neemt dat deel van het accessoire mee als hij verdwijnt.\n\nBewerk de `filter` van deze bridge onder `homekit:` in je YAML-configuratie. Vervang de oude namen of haal ze eruit. Een gekoppelde sensor staat in de `entity_config` van het accessoire waaraan hij gekoppeld is.\n\nSpook Je homie."
         },
         "unknown_area_sensors_temperature": {
             "title": "{area} mist een temperatuursensor",
@@ -1627,7 +1627,7 @@
                 "step": {
                     "init": {
                         "title": "{area} mist een temperatuursensor",
-                        "description": "{area} gebruikt een temperatuursensor die ik niet kon vinden.\n\n{entities}\n\nAssist en ruimtekaarten kunnen er geen temperatuurmeting van krijgen.\n\nKies een vervangende sensor in de ruimte-instellingen, of laat me dit overslaan. Ik kan een instelling wissen als de sensor ervan als verwijderd is gemarkeerd.\n\nSpook 👻 Je homie.",
+                        "description": "{area} gebruikt een temperatuursensor die ik niet kon vinden.\n\n{entities}\n\nAssist en ruimtekaarten kunnen er geen temperatuurmeting van krijgen.\n\nKies een vervangende sensor in de ruimte-instellingen, of laat me dit overslaan. Ik kan een instelling wissen als de sensor ervan als verwijderd is gemarkeerd.\n\nSpook Je homie.",
                         "menu_options": {
                             "remove": "Instelling wissen",
                             "manage": "Ik los het zelf op",
@@ -1648,7 +1648,7 @@
                 "step": {
                     "init": {
                         "title": "{area} heeft een ontbrekende vochtigheidssensor",
-                        "description": "{area} gebruikt een vochtigheidssensor die ik niet kon vinden.\n\n{entities}\n\nAssist en ruimtekaarten kunnen er geen vochtigheidsmeting van krijgen.\n\nKies een vervangende sensor in de ruimte-instellingen, of laat me dit overslaan. Ik kan een instelling wissen als de sensor ervan als verwijderd is gemarkeerd.\n\nSpook 👻 Je homie.",
+                        "description": "{area} gebruikt een vochtigheidssensor die ik niet kon vinden.\n\n{entities}\n\nAssist en ruimtekaarten kunnen er geen vochtigheidsmeting van krijgen.\n\nKies een vervangende sensor in de ruimte-instellingen, of laat me dit overslaan. Ik kan een instelling wissen als de sensor ervan als verwijderd is gemarkeerd.\n\nSpook Je homie.",
                         "menu_options": {
                             "remove": "Instelling wissen",
                             "manage": "Ik los het zelf op",
@@ -1669,7 +1669,7 @@
                 "step": {
                     "init": {
                         "title": "{area} heeft ontbrekende temperatuur- en vochtigheidssensoren",
-                        "description": "{area} gebruikt temperatuur- en vochtigheidssensoren die ik niet kon vinden.\n\n{entities}\n\nAssist en ruimtekaarten kunnen deze metingen er niet van krijgen.\n\nKies vervangende sensoren in de ruimte-instellingen, of laat me dit overslaan. Ik kan een instelling wissen als de sensor ervan als verwijderd is gemarkeerd.\n\nSpook 👻 Je homie.",
+                        "description": "{area} gebruikt temperatuur- en vochtigheidssensoren die ik niet kon vinden.\n\n{entities}\n\nAssist en ruimtekaarten kunnen deze metingen er niet van krijgen.\n\nKies vervangende sensoren in de ruimte-instellingen, of laat me dit overslaan. Ik kan een instelling wissen als de sensor ervan als verwijderd is gemarkeerd.\n\nSpook Je homie.",
                         "menu_options": {
                             "remove": "Wis de instellingen van verwijderde sensoren",
                             "manage": "Ik los het zelf op",
@@ -1685,135 +1685,135 @@
             }
         },
         "automation_unknown_attribute_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) leest attributen die ik niet kon vinden.\n\n{attributes}\n\nEen controle op een van deze attributen kan een verandering missen. Een template die er een leest, krijgt geen waarde.\n\n[Bewerk de automatisering]({edit}) en gebruik een attribuut dat de entiteit heeft.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) leest attributen die ik niet kon vinden.\n\n{attributes}\n\nEen controle op een van deze attributen kan een verandering missen. Een template die er een leest, krijgt geen waarde.\n\n[Bewerk de automatisering]({edit}) en gebruik een attribuut dat de entiteit heeft.\n\nSpook Je homie.",
             "title": "{automation} leest attributen die ik niet kon vinden"
         },
         "automation_unknown_state_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) controleert op statussen die ik nog nooit heb gezien.\n\n{states}\n\nEen trigger die op een van deze statussen wacht, gaat misschien nooit af. Een voorwaarde die erop let, slaagt misschien nooit.\n\n[Bewerk de automatisering]({edit}) en controleer de spelling tegen de werkelijke status van de entiteit. `On` en `on` zijn niet hetzelfde.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) controleert op statussen die ik nog nooit heb gezien.\n\n{states}\n\nEen trigger die op een van deze statussen wacht, gaat misschien nooit af. Een voorwaarde die erop let, slaagt misschien nooit.\n\n[Bewerk de automatisering]({edit}) en controleer de spelling tegen de werkelijke status van de entiteit. `On` en `on` zijn niet hetzelfde.\n\nSpook Je homie.",
             "title": "{automation} controleert op statussen die ik nog nooit heb gezien"
         },
         "automation_unknown_trigger_id_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) controleert op ID's die ik op geen van haar triggers kon vinden.\n\n{trigger_ids}\n\nGeen van haar triggers heeft deze ID's, dus een voorwaarde die op een ervan wacht, kan er nooit op passen.\n\n[Bewerk de automatisering]({edit}) en gebruik de ID van een bestaande trigger, of geef de bedoelde trigger de passende ID.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) controleert op ID's die ik op geen van haar triggers kon vinden.\n\n{trigger_ids}\n\nGeen van haar triggers heeft deze ID's, dus een voorwaarde die op een ervan wacht, kan er nooit op passen.\n\n[Bewerk de automatisering]({edit}) en gebruik de ID van een bestaande trigger, of geef de bedoelde trigger de passende ID.\n\nSpook Je homie.",
             "title": "{automation} controleert op trigger-ID's die ze nooit verstuurt"
         },
         "lovelace_unknown_attribute_references": {
-            "description": "[{dashboard}]({edit}) leest attributen die ik niet kon vinden.\n\n{attributes}\n\nKaarten krijgen geen waarde uit deze attributen. Zichtbaarheidscontroles die die waarden nodig hebben, kunnen er niet op passen.\n\n[Bewerk het dashboard]({edit}) en gebruik een attribuut dat de entiteit heeft.\n\nSpook 👻 Je homie.",
+            "description": "[{dashboard}]({edit}) leest attributen die ik niet kon vinden.\n\n{attributes}\n\nKaarten krijgen geen waarde uit deze attributen. Zichtbaarheidscontroles die die waarden nodig hebben, kunnen er niet op passen.\n\n[Bewerk het dashboard]({edit}) en gebruik een attribuut dat de entiteit heeft.\n\nSpook Je homie.",
             "title": "{dashboard} leest attributen die ik niet kon vinden"
         },
         "lovelace_unknown_state_references": {
-            "description": "[{dashboard}]({edit}) controleert op statussen die ik nog nooit heb gezien.\n\n{states}\n\nEen zichtbaarheidsvoorwaarde die op een van deze statussen let, past misschien nooit. Een afbeelding die voor die status gekozen is, verschijnt misschien nooit.\n\n[Bewerk het dashboard]({edit}) en controleer de spelling tegen de werkelijke status van de entiteit. `On` en `on` zijn niet hetzelfde.\n\nSpook 👻 Je homie.",
+            "description": "[{dashboard}]({edit}) controleert op statussen die ik nog nooit heb gezien.\n\n{states}\n\nEen zichtbaarheidsvoorwaarde die op een van deze statussen let, past misschien nooit. Een afbeelding die voor die status gekozen is, verschijnt misschien nooit.\n\n[Bewerk het dashboard]({edit}) en controleer de spelling tegen de werkelijke status van de entiteit. `On` en `on` zijn niet hetzelfde.\n\nSpook Je homie.",
             "title": "{dashboard} controleert op statussen die ik nog nooit heb gezien"
         },
         "script_unknown_state_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) controleert op statussen die ik nog nooit heb gezien.\n\n{states}\n\nEen trigger die op een van deze statussen wacht, gaat misschien nooit af. Een voorwaarde die erop let, slaagt misschien nooit.\n\n[Bewerk het script]({edit}) en controleer de spelling tegen de werkelijke status van de entiteit. `On` en `on` zijn niet hetzelfde.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) controleert op statussen die ik nog nooit heb gezien.\n\n{states}\n\nEen trigger die op een van deze statussen wacht, gaat misschien nooit af. Een voorwaarde die erop let, slaagt misschien nooit.\n\n[Bewerk het script]({edit}) en controleer de spelling tegen de werkelijke status van de entiteit. `On` en `on` zijn niet hetzelfde.\n\nSpook Je homie.",
             "title": "{script} controleert op statussen die ik nog nooit heb gezien"
         },
         "template_unknown_attribute_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) leest attributen die ik niet kon vinden.\n\n{attributes}\n\nDe template krijgt geen waarde als hij een van deze attributen leest.\n\n[Bewerk de templatehelper]({edit}) en gebruik attributen die de entiteiten hebben.\n\nSpook 👻 Je homie.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) leest attributen die ik niet kon vinden.\n\n{attributes}\n\nDe template krijgt geen waarde als hij een van deze attributen leest.\n\n[Bewerk de templatehelper]({edit}) en gebruik attributen die de entiteiten hebben.\n\nSpook Je homie.",
             "title": "{helper} leest attributen die ik niet kon vinden"
         },
         "automation_never_true_templates": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) heeft templates die nooit kunnen slagen, wat er ook in je huis gebeurt.\n\n{templates}\n\nZoals ze geschreven zijn, komen ze nooit uit op `true`. Een voorwaarde met zo'n template slaagt nooit, een trigger gaat nooit af, en een wachtstap eindigt alleen op zijn time-out. In een `not_to` of `not_from` slaan ze niets over.\n\nMeestal zijn het aanhalingstekens rond de template, ontbrekende accolades, of `on` waar een voorwaarde `true` nodig heeft. Meer informatie noemt elke oorzaak.\n\n[Bewerk de automatisering]({edit}) en laat elke template `true` geven wanneer hij moet slagen. Een statustrigger of statusvoorwaarde rendert nooit een template in zijn `to`, `from`, `not_to`, `not_from` of `state`: gebruik daar in plaats daarvan een templatetrigger of -voorwaarde.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) heeft templates die nooit kunnen slagen, wat er ook in je huis gebeurt.\n\n{templates}\n\nZoals ze geschreven zijn, komen ze nooit uit op `true`. Een voorwaarde met zo'n template slaagt nooit, een trigger gaat nooit af, en een wachtstap eindigt alleen op zijn time-out. In een `not_to` of `not_from` slaan ze niets over.\n\nMeestal zijn het aanhalingstekens rond de template, ontbrekende accolades, of `on` waar een voorwaarde `true` nodig heeft. Meer informatie noemt elke oorzaak.\n\n[Bewerk de automatisering]({edit}) en laat elke template `true` geven wanneer hij moet slagen. Een statustrigger of statusvoorwaarde rendert nooit een template in zijn `to`, `from`, `not_to`, `not_from` of `state`: gebruik daar in plaats daarvan een templatetrigger of -voorwaarde.\n\nSpook Je homie.",
             "title": "{automation} heeft templates die nooit kunnen slagen"
         },
         "automation_unknown_config_entry_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) heeft acties die de integraties die ervoor gekozen zijn, niet kunnen gebruiken.\n\n{config_entries}\n\nIk vond een keuze die er niet meer is, of die bij een andere integratie hoort. Een stap die hem gebruikt, kan niet draaien.\n\n[Bewerk de automatisering]({edit}) en kies in elke betrokken actie de integratie opnieuw.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) heeft acties die de integraties die ervoor gekozen zijn, niet kunnen gebruiken.\n\n{config_entries}\n\nIk vond een keuze die er niet meer is, of die bij een andere integratie hoort. Een stap die hem gebruikt, kan niet draaien.\n\n[Bewerk de automatisering]({edit}) en kies in elke betrokken actie de integratie opnieuw.\n\nSpook Je homie.",
             "title": "{automation} heeft acties waarvoor je opnieuw een integratie moet kiezen"
         },
         "automation_unknown_icons": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt iconen die ik niet kon vinden.\n\n{icons}\n\nDeze iconen verschijnen als lege plekken.\n\n[Bewerk de automatisering]({edit}) en kies vervangers in de iconenkiezer.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt iconen die ik niet kon vinden.\n\n{icons}\n\nDeze iconen verschijnen als lege plekken.\n\n[Bewerk de automatisering]({edit}) en kies vervangers in de iconenkiezer.\n\nSpook Je homie.",
             "title": "{automation} gebruikt iconen die ik niet kon vinden"
         },
         "automation_unknown_user_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) noemt nog gebruikersaccounts die er niet meer zijn.\n\n{users}\n\nEen controle op een van deze gebruikers kan op niemand meer passen.\n\n[Bewerk de automatisering]({edit}) en kies de huidige gebruikers, of verwijder de controle.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) noemt nog gebruikersaccounts die er niet meer zijn.\n\n{users}\n\nEen controle op een van deze gebruikers kan op niemand meer passen.\n\n[Bewerk de automatisering]({edit}) en kies de huidige gebruikers, of verwijder de controle.\n\nSpook Je homie.",
             "title": "{automation} noemt gebruikersaccounts die er niet meer zijn"
         },
         "lovelace_unknown_icons": {
-            "description": "[{dashboard}]({edit}) gebruikt iconen die ik niet kon vinden.\n\n{icons}\n\nDeze iconen verschijnen als lege plekken. Ik heb gekeken in de Material Design Icons die bij Home Assistant zitten (versie {version}).\n\n[Bewerk het dashboard]({edit}) en kies vervangende iconen. Open voor het icoon in de zijbalk de dashboardinstellingen.\n\nSpook 👻 Je homie.",
+            "description": "[{dashboard}]({edit}) gebruikt iconen die ik niet kon vinden.\n\n{icons}\n\nDeze iconen verschijnen als lege plekken. Ik heb gekeken in de Material Design Icons die bij Home Assistant zitten (versie {version}).\n\n[Bewerk het dashboard]({edit}) en kies vervangende iconen. Open voor het icoon in de zijbalk de dashboardinstellingen.\n\nSpook Je homie.",
             "title": "{dashboard} gebruikt iconen die ik niet kon vinden"
         },
         "lovelace_unknown_user_references": {
-            "description": "[{dashboard}]({edit}) noemt nog gebruikersaccounts die er niet meer zijn.\n\n{users}\n\nAlles wat alleen voor deze gebruikers zichtbaar is, is voor iedereen verborgen. Een uitzondering op bevestigen voor hen geldt niet meer.\n\n[Bewerk het dashboard]({edit}) en werk de gebruikers bij in de betrokken instellingen, of verwijder de instellingen die je niet meer nodig hebt.\n\nSpook 👻 Je homie.",
+            "description": "[{dashboard}]({edit}) noemt nog gebruikersaccounts die er niet meer zijn.\n\n{users}\n\nAlles wat alleen voor deze gebruikers zichtbaar is, is voor iedereen verborgen. Een uitzondering op bevestigen voor hen geldt niet meer.\n\n[Bewerk het dashboard]({edit}) en werk de gebruikers bij in de betrokken instellingen, of verwijder de instellingen die je niet meer nodig hebt.\n\nSpook Je homie.",
             "title": "{dashboard} noemt gebruikersaccounts die er niet meer zijn"
         },
         "lovelace_unknown_theme_references": {
-            "description": "[{dashboard}]({edit}) vraagt om thema's die ik niet kon vinden.\n\n{themes}\n\nKaarten, secties en weergaven die deze thema's gebruiken, krijgen het standaarduiterlijk.\n\n[Bewerk het dashboard]({edit}) en kies een ander thema, of voeg het ontbrekende thema weer toe.\n\nSpook 👻 Je homie.",
+            "description": "[{dashboard}]({edit}) vraagt om thema's die ik niet kon vinden.\n\n{themes}\n\nKaarten, secties en weergaven die deze thema's gebruiken, krijgen het standaarduiterlijk.\n\n[Bewerk het dashboard]({edit}) en kies een ander thema, of voeg het ontbrekende thema weer toe.\n\nSpook Je homie.",
             "title": "{dashboard} gebruikt thema's die er niet meer zijn"
         },
         "script_never_true_templates": {
             "title": "{script} heeft templates die nooit kunnen slagen",
-            "description": "[{script}]({edit}) (`{entity_id}`) heeft templates die nooit kunnen slagen, wat er ook in je huis gebeurt.\n\n{templates}\n\nZoals ze geschreven zijn, komen ze nooit uit op `true`. Een voorwaarde met zo'n template slaagt nooit, en een wachtstap eindigt alleen op zijn time-out. In een `not_to` of `not_from` eindigt een wachtstap bij elke verandering.\n\nMeestal zijn het aanhalingstekens rond de template, ontbrekende accolades, of `on` waar een voorwaarde `true` nodig heeft. Meer informatie noemt elke oorzaak.\n\n[Bewerk het script]({edit}) en laat elke template `true` geven wanneer hij moet slagen. Een statustrigger of statusvoorwaarde rendert nooit een template in zijn `to`, `from`, `not_to`, `not_from` of `state`: gebruik daar in plaats daarvan een templatetrigger of -voorwaarde.\n\nSpook 👻 Je homie."
+            "description": "[{script}]({edit}) (`{entity_id}`) heeft templates die nooit kunnen slagen, wat er ook in je huis gebeurt.\n\n{templates}\n\nZoals ze geschreven zijn, komen ze nooit uit op `true`. Een voorwaarde met zo'n template slaagt nooit, en een wachtstap eindigt alleen op zijn time-out. In een `not_to` of `not_from` eindigt een wachtstap bij elke verandering.\n\nMeestal zijn het aanhalingstekens rond de template, ontbrekende accolades, of `on` waar een voorwaarde `true` nodig heeft. Meer informatie noemt elke oorzaak.\n\n[Bewerk het script]({edit}) en laat elke template `true` geven wanneer hij moet slagen. Een statustrigger of statusvoorwaarde rendert nooit een template in zijn `to`, `from`, `not_to`, `not_from` of `state`: gebruik daar in plaats daarvan een templatetrigger of -voorwaarde.\n\nSpook Je homie."
         },
         "script_unknown_config_entry_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) heeft acties die de integraties die ervoor gekozen zijn, niet kunnen gebruiken.\n\n{config_entries}\n\nIk vond een keuze die er niet meer is, of die bij een andere integratie hoort. Een stap die hem gebruikt, kan niet draaien.\n\n[Bewerk het script]({edit}) en kies in elke betrokken actie de integratie opnieuw.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) heeft acties die de integraties die ervoor gekozen zijn, niet kunnen gebruiken.\n\n{config_entries}\n\nIk vond een keuze die er niet meer is, of die bij een andere integratie hoort. Een stap die hem gebruikt, kan niet draaien.\n\n[Bewerk het script]({edit}) en kies in elke betrokken actie de integratie opnieuw.\n\nSpook Je homie.",
             "title": "{script} heeft acties waarvoor je opnieuw een integratie moet kiezen"
         },
         "script_unknown_icons": {
-            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt iconen die ik niet kon vinden.\n\n{icons}\n\nDeze iconen verschijnen als lege plekken.\n\n[Bewerk het script]({edit}) en kies vervangers in de iconenkiezer.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt iconen die ik niet kon vinden.\n\n{icons}\n\nDeze iconen verschijnen als lege plekken.\n\n[Bewerk het script]({edit}) en kies vervangers in de iconenkiezer.\n\nSpook Je homie.",
             "title": "{script} gebruikt iconen die ik niet kon vinden"
         },
         "script_unknown_user_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) noemt nog gebruikersaccounts die er niet meer zijn.\n\n{users}\n\nEen controle op een van deze gebruikers kan op niemand meer passen.\n\n[Bewerk het script]({edit}) en kies de huidige gebruikers, of verwijder de controle.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) noemt nog gebruikersaccounts die er niet meer zijn.\n\n{users}\n\nEen controle op een van deze gebruikers kan op niemand meer passen.\n\n[Bewerk het script]({edit}) en kies de huidige gebruikers, of verwijder de controle.\n\nSpook Je homie.",
             "title": "{script} noemt gebruikersaccounts die er niet meer zijn"
         },
         "template_unknown_attribute_references_yaml": {
-            "description": "{name} (`{entity_id}`) leest attributen die ik niet kon vinden.\n\n{attributes}\n\nDe template krijgt geen waarde als hij een van deze attributen leest.\n\nGebruik in de `template:`-sectie van je YAML-configuratie attributen die de entiteiten hebben. Herlaad daarna je template-entiteiten.\n\nSpook 👻 Je homie.",
+            "description": "{name} (`{entity_id}`) leest attributen die ik niet kon vinden.\n\n{attributes}\n\nDe template krijgt geen waarde als hij een van deze attributen leest.\n\nGebruik in de `template:`-sectie van je YAML-configuratie attributen die de entiteiten hebben. Herlaad daarna je template-entiteiten.\n\nSpook Je homie.",
             "title": "{name} leest attributen die ik niet kon vinden"
         },
         "template_unknown_entity_references_yaml": {
-            "description": "{name} (`{entity_id}`) gebruikt nog entiteitnamen die ik niet kon vinden in je huis.\n\n{entities}\n\nDe template kan van deze entiteiten geen actuele waarde lezen.\n\nGebruik in de `template:`-sectie van je YAML-configuratie de huidige entiteit-ID's, of verwijder de oude. Herlaad daarna je template-entiteiten.\n\nSpook 👻 Je homie.",
+            "description": "{name} (`{entity_id}`) gebruikt nog entiteitnamen die ik niet kon vinden in je huis.\n\n{entities}\n\nDe template kan van deze entiteiten geen actuele waarde lezen.\n\nGebruik in de `template:`-sectie van je YAML-configuratie de huidige entiteit-ID's, of verwijder de oude. Herlaad daarna je template-entiteiten.\n\nSpook Je homie.",
             "title": "{name} gebruikt dingen die er niet meer zijn"
         },
         "template_unknown_service_references_yaml": {
-            "description": "{name} (`{entity_id}`) roept acties aan die ik niet kon vinden in Home Assistant.\n\n{services}\n\nDe template kan deze acties niet uitvoeren.\n\nKies in de `template:`-sectie van je YAML-configuratie vervangende acties, of zet de integratie terug die ze leverde. Herlaad daarna je template-entiteiten.\n\nSpook 👻 Je homie.",
+            "description": "{name} (`{entity_id}`) roept acties aan die ik niet kon vinden in Home Assistant.\n\n{services}\n\nDe template kan deze acties niet uitvoeren.\n\nKies in de `template:`-sectie van je YAML-configuratie vervangende acties, of zet de integratie terug die ze leverde. Herlaad daarna je template-entiteiten.\n\nSpook Je homie.",
             "title": "{name} roept acties aan die er niet meer zijn"
         },
         "unknown_icons": {
-            "description": "Je instellingen gebruiken iconen die ik niet kon vinden in de Material Design Icons die bij Home Assistant horen (versie {version}).\n\n{icons}\n\nOp de plek van elk icoon verschijnt een lege plek.\n\nKies een vervanger waar het icoon is ingesteld. Voor een entiteit, helper, zone, ruimte, verdieping of label open je de instellingen ervan. Voor een categorie open je de lijst waar je die gebruikt. Voor een YAML-aanpassing bewerk je `customize:`.\n\nSpook 👻 Je homie.",
+            "description": "Je instellingen gebruiken iconen die ik niet kon vinden in de Material Design Icons die bij Home Assistant horen (versie {version}).\n\n{icons}\n\nOp de plek van elk icoon verschijnt een lege plek.\n\nKies een vervanger waar het icoon is ingesteld. Voor een entiteit, helper, zone, ruimte, verdieping of label open je de instellingen ervan. Voor een categorie open je de lijst waar je die gebruikt. Voor een YAML-aanpassing bewerk je `customize:`.\n\nSpook Je homie.",
             "title": "Je instellingen gebruiken iconen die niet verschijnen"
         },
         "lovelace_unknown_view_references": {
-            "description": "[{dashboard}]({edit}) linkt naar dashboardweergaven die ik niet kon vinden.\n\n{paths}\n\nDeze links openen in plaats daarvan de eerste weergave van het doeldashboard.\n\n[Bewerk het dashboard]({edit}) en laat elke link wijzen naar de weergave die hij moet openen.\n\nSpook 👻 Je homie.",
+            "description": "[{dashboard}]({edit}) linkt naar dashboardweergaven die ik niet kon vinden.\n\n{paths}\n\nDeze links openen in plaats daarvan de eerste weergave van het doeldashboard.\n\n[Bewerk het dashboard]({edit}) en laat elke link wijzen naar de weergave die hij moet openen.\n\nSpook Je homie.",
             "title": "{dashboard} linkt naar weergaven die er niet meer zijn"
         },
         "script_unknown_attribute_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) leest attributen die ik niet kon vinden.\n\n{attributes}\n\nEen controle op een van deze attributen kan een verandering missen. Een template die er een leest, krijgt geen waarde.\n\n[Bewerk het script]({edit}) en gebruik een attribuut dat de entiteit heeft.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) leest attributen die ik niet kon vinden.\n\n{attributes}\n\nEen controle op een van deze attributen kan een verandering missen. Een template die er een leest, krijgt geen waarde.\n\n[Bewerk het script]({edit}) en gebruik een attribuut dat de entiteit heeft.\n\nSpook Je homie.",
             "title": "{script} leest attributen die ik niet kon vinden"
         },
         "lovelace_public_www_files": {
             "title": "Iedereen kan de bestanden in {folder} downloaden",
-            "description": "De map `{folder}` bevat bestanden die geen dashboardcode zijn, en ik vond geen link ernaar. Bestanden: {count}\n\n{files}\n\nHome Assistant serveert de map `www` op `/local/` zonder login. Iedereen die je Home Assistant kan bereiken en een bestandsnaam kent of raadt, kan het bestand downloaden. Meestal slaat een integratie hier bestanden op voor een dashboard, zoals camerasnapshots.\n\nZoek uit welke integratie hier schrijft, en of die zijn bestanden ergens anders kan opslaan. Ergens in gebruik waar ik niet heb gekeken, of mag het openbaar zijn? Negeer deze reparatie, dan laat ik deze map met rust. Meer informatie vertelt waar ik heb gekeken.\n\nSpook 👻 Je homie."
+            "description": "De map `{folder}` bevat bestanden die geen dashboardcode zijn, en ik vond geen link ernaar. Bestanden: {count}\n\n{files}\n\nHome Assistant serveert de map `www` op `/local/` zonder login. Iedereen die je Home Assistant kan bereiken en een bestandsnaam kent of raadt, kan het bestand downloaden. Meestal slaat een integratie hier bestanden op voor een dashboard, zoals camerasnapshots.\n\nZoek uit welke integratie hier schrijft, en of die zijn bestanden ergens anders kan opslaan. Ergens in gebruik waar ik niet heb gekeken, of mag het openbaar zijn? Negeer deze reparatie, dan laat ik deze map met rust. Meer informatie vertelt waar ik heb gekeken.\n\nSpook Je homie."
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt templatefuncties op een plek waar templates ze niet kunnen gebruiken.\n\n{limited_functions}\n\nEen paar templates worden uitgewerkt waar niets in je huis kan worden opgezocht: de `trigger_variables`, delen van een trigger zoals de `at` van een tijdtrigger, een getemplatede `enabled`, en de triggers van een `wait_for_trigger`. Daar mislukken deze elke keer. In `trigger_variables` wordt de automatisering nooit uitgevoerd. In een trigger gaat die trigger nooit af.\n\n[Bewerk de automatisering]({edit}). Gebruik voor de `trigger_variables` en de triggers een vaste waarde, of trigger in plaats daarvan op wat verandert. Zet voor de `enabled` van een voorwaarde een templatevoorwaarde ernaast. Werk voor een `wait_for_trigger` de waarde uit in een `variables`-stap ervoor.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt templatefuncties op een plek waar templates ze niet kunnen gebruiken.\n\n{limited_functions}\n\nEen paar templates worden uitgewerkt waar niets in je huis kan worden opgezocht: de `trigger_variables`, delen van een trigger zoals de `at` van een tijdtrigger, een getemplatede `enabled`, en de triggers van een `wait_for_trigger`. Daar mislukken deze elke keer. In `trigger_variables` wordt de automatisering nooit uitgevoerd. In een trigger gaat die trigger nooit af.\n\n[Bewerk de automatisering]({edit}). Gebruik voor de `trigger_variables` en de triggers een vaste waarde, of trigger in plaats daarvan op wat verandert. Zet voor de `enabled` van een voorwaarde een templatevoorwaarde ernaast. Werk voor een `wait_for_trigger` de waarde uit in een `variables`-stap ervoor.\n\nSpook Je homie.",
             "title": "{automation} gebruikt templatefuncties waar ze niet kunnen werken"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) heeft gebeurtenistriggers die wachten op een apparaat dat Home Assistant heeft opgesplitst in één apparaat per integratie.\n\n{split_device_event_triggers}\n\nSinds Home Assistant 2026.8 heeft elk deel een eigen ID, en de gebeurtenissen komen met de nieuwe ID. Deze triggers gaan nooit af.\n\n[Bewerk de automatisering]({edit}) en vervang in de gebeurtenisdata van elke trigger de oude `device_id` door de nieuwe die hierboven staat. Doe hetzelfde voor elke `wait_for_trigger` in de acties.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) heeft gebeurtenistriggers die wachten op een apparaat dat Home Assistant heeft opgesplitst in één apparaat per integratie.\n\n{split_device_event_triggers}\n\nSinds Home Assistant 2026.8 heeft elk deel een eigen ID, en de gebeurtenissen komen met de nieuwe ID. Deze triggers gaan nooit af.\n\n[Bewerk de automatisering]({edit}) en vervang in de gebeurtenisdata van elke trigger de oude `device_id` door de nieuwe die hierboven staat. Doe hetzelfde voor elke `wait_for_trigger` in de acties.\n\nSpook Je homie.",
             "title": "{automation} wacht op gebeurtenissen van apparaten die zijn opgesplitst"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt apparaten die Home Assistant heeft opgesplitst in één apparaat per integratie.\n\n{split_devices}\n\nSinds Home Assistant 2026.8 is een apparaat dat bij meer dan één integratie hoorde, één apparaat per integratie, elk met een eigen ID. Voorlopig bereikt de oude ID de nieuwe apparaten nog, dus dit blijft werken tot Home Assistant 2027.8.\n\n[Bewerk de automatisering]({edit}) en kies het apparaat opnieuw: de editor biedt het apparaat aan dat zijn plaats heeft ingenomen.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) gebruikt apparaten die Home Assistant heeft opgesplitst in één apparaat per integratie.\n\n{split_devices}\n\nSinds Home Assistant 2026.8 is een apparaat dat bij meer dan één integratie hoorde, één apparaat per integratie, elk met een eigen ID. Voorlopig bereikt de oude ID de nieuwe apparaten nog, dus dit blijft werken tot Home Assistant 2027.8.\n\n[Bewerk de automatisering]({edit}) en kies het apparaat opnieuw: de editor biedt het apparaat aan dat zijn plaats heeft ingenomen.\n\nSpook Je homie.",
             "title": "{automation} gebruikt apparaten die zijn opgesplitst"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) heeft templates die een status vergelijken met een getal, of met `true` of `false`.\n\n{states_compared}\n\nEen status is altijd tekst, ook als hij eruitziet als een getal. Dus de controle komt altijd hetzelfde uit, en de trigger, voorwaarde of stap waarin hij staat, doet nooit wat je zou denken.\n\n[Bewerk de automatisering]({edit}) en vergelijk met tekst, zoals `is_state('switch.kitchen', 'on')`, of maak eerst een getal van de status: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) heeft templates die een status vergelijken met een getal, of met `true` of `false`.\n\n{states_compared}\n\nEen status is altijd tekst, ook als hij eruitziet als een getal. Dus de controle komt altijd hetzelfde uit, en de trigger, voorwaarde of stap waarin hij staat, doet nooit wat je zou denken.\n\n[Bewerk de automatisering]({edit}) en vergelijk met tekst, zoals `is_state('switch.kitchen', 'on')`, of maak eerst een getal van de status: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Je homie.",
             "title": "{automation} vergelijkt statussen met getallen"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) heeft templates die rekenen met een status zoals hij is.\n\n{states_as_numbers}\n\nEen status is altijd tekst, ook als hij eruitziet als een getal. De template stopt erop, dus de trigger, voorwaarde of stap waarin hij staat, mislukt elke keer.\n\n[Bewerk de automatisering]({edit}) en maak eerst een getal van de status, met een standaardwaarde voor als het er geen is: `states('sensor.temperature') | float(0) > 20`, of `| int(0)` voor hele getallen.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) heeft templates die rekenen met een status zoals hij is.\n\n{states_as_numbers}\n\nEen status is altijd tekst, ook als hij eruitziet als een getal. De template stopt erop, dus de trigger, voorwaarde of stap waarin hij staat, mislukt elke keer.\n\n[Bewerk de automatisering]({edit}) en maak eerst een getal van de status, met een standaardwaarde voor als het er geen is: `states('sensor.temperature') | float(0) > 20`, of `| int(0)` voor hele getallen.\n\nSpook Je homie.",
             "title": "{automation} gebruikt statussen als getallen"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) heeft templates die functies aanroepen die Home Assistant niet heeft.\n\n{functions}\n\nEen template stopt zodra hij bij een daarvan komt, dus de trigger, voorwaarde of stap waarin hij staat, mislukt elke keer.\n\nMeestal is het een typfout, zoals `state()` waar `states()` bedoeld was, of een functie van een integratie die niet meer geïnstalleerd is.\n\n[Bewerk de automatisering]({edit}) en gebruik een functie die Home Assistant heeft, of installeer de integratie die hem toevoegt opnieuw.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) heeft templates die functies aanroepen die Home Assistant niet heeft.\n\n{functions}\n\nEen template stopt zodra hij bij een daarvan komt, dus de trigger, voorwaarde of stap waarin hij staat, mislukt elke keer.\n\nMeestal is het een typfout, zoals `state()` waar `states()` bedoeld was, of een functie van een integratie die niet meer geïnstalleerd is.\n\n[Bewerk de automatisering]({edit}) en gebruik een functie die Home Assistant heeft, of installeer de integratie die hem toevoegt opnieuw.\n\nSpook Je homie.",
             "title": "{automation} roept templatefuncties aan die Home Assistant niet heeft"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) heeft templates die namen lezen waar niets een waarde aan geeft.\n\n{variables}\n\nZo'n naam komt leeg uit, dus een vergelijking ermee eindigt elke keer hetzelfde. Lees je een niveau dieper, zoals `sensor.temperature`, dan stopt de template.\n\nMeestal is het tekst zonder aanhalingstekens, zoals `off` waar `'off'` bedoeld was, of een variabele die de automatisering nooit instelt.\n\n[Bewerk de automatisering]({edit}) en zet aanhalingstekens rond de tekst, of geef de variabele een waarde onder `variables`.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) heeft templates die namen lezen waar niets een waarde aan geeft.\n\n{variables}\n\nZo'n naam komt leeg uit, dus een vergelijking ermee eindigt elke keer hetzelfde. Lees je een niveau dieper, zoals `sensor.temperature`, dan stopt de template.\n\nMeestal is het tekst zonder aanhalingstekens, zoals `off` waar `'off'` bedoeld was, of een variabele die de automatisering nooit instelt.\n\n[Bewerk de automatisering]({edit}) en zet aanhalingstekens rond de tekst, of geef de variabele een waarde onder `variables`.\n\nSpook Je homie.",
             "title": "{automation} leest templatevariabelen die nooit een waarde krijgen"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) geeft entiteiten aan acties die alleen werken op een ander soort entiteit.\n\n{targets}\n\nEen actie als `input_number.set_value` werkt alleen op `input_number`-entiteiten. Krijgt hij een `number`-entiteit, dan doet hij niets, en de automatisering gaat door alsof het gelukt is.\n\n[Bewerk de automatisering]({edit}) en gebruik de actie van het eigen soort van de entiteit, zoals `number.set_value` voor een `number`-entiteit, of kies de entiteit waarvoor de actie bedoeld was.\n\nSpook 👻 Je homie.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) geeft entiteiten aan acties die alleen werken op een ander soort entiteit.\n\n{targets}\n\nEen actie als `input_number.set_value` werkt alleen op `input_number`-entiteiten. Krijgt hij een `number`-entiteit, dan doet hij niets, en de automatisering gaat door alsof het gelukt is.\n\n[Bewerk de automatisering]({edit}) en gebruik de actie van het eigen soort van de entiteit, zoals `number.set_value` voor een `number`-entiteit, of kies de entiteit waarvoor de actie bedoeld was.\n\nSpook Je homie.",
             "title": "{automation} geeft acties het verkeerde soort entiteit"
         },
         "energy_unknown_solar_forecasts": {
@@ -1822,7 +1822,7 @@
                 "step": {
                     "init": {
                         "title": "Je energiedashboard gebruikt zonneprognoses die er niet meer zijn",
-                        "description": "Je zonnepanelen halen hun prognose uit integraties die er niet meer zijn.\n\n{config_entries}\n\nHet energiedashboard toont geen prognose voor ze. De energie-instellingen tonen alleen prognoses die bestaan, dus daar valt niets uit te vinken.\n\nDe integratie opnieuw toegevoegd? Kies hem in de [Energie-instellingen](/config/energy) onder je zonnepanelen. Of ik haal de oude voor je weg. Je zonnepanelen en hun geschiedenis blijven.\n\nSpook 👻 Je homie.",
+                        "description": "Je zonnepanelen halen hun prognose uit integraties die er niet meer zijn.\n\n{config_entries}\n\nHet energiedashboard toont geen prognose voor ze. De energie-instellingen tonen alleen prognoses die bestaan, dus daar valt niets uit te vinken.\n\nDe integratie opnieuw toegevoegd? Kies hem in de [Energie-instellingen](/config/energy) onder je zonnepanelen. Of ik haal de oude voor je weg. Je zonnepanelen en hun geschiedenis blijven.\n\nSpook Je homie.",
                         "menu_options": {
                             "remove": "Haal ze uit de energieconfiguratie",
                             "manage": "Laat mij het zelf doen",
@@ -1838,44 +1838,44 @@
             }
         },
         "lovelace_unknown_device_references": {
-            "description": "Het dashboard [{dashboard}]({edit}) gebruikt apparaten die ik niet kon vinden in je huis.\n\n{devices}\n\nEen actie hierop doet niets, en een kaart toont er niets van.\n\n[Bewerk het dashboard]({edit}) en kies het apparaat dat hun plaats heeft ingenomen, of haal ze eruit.\n\nSpook 👻 Je homie.",
+            "description": "Het dashboard [{dashboard}]({edit}) gebruikt apparaten die ik niet kon vinden in je huis.\n\n{devices}\n\nEen actie hierop doet niets, en een kaart toont er niets van.\n\n[Bewerk het dashboard]({edit}) en kies het apparaat dat hun plaats heeft ingenomen, of haal ze eruit.\n\nSpook Je homie.",
             "title": "{dashboard} gebruikt apparaten die er niet meer zijn"
         },
         "lovelace_unknown_floor_references": {
-            "description": "Het dashboard [{dashboard}]({edit}) gebruikt verdiepingen die ik niet kon vinden in je huis.\n\n{floors}\n\nEen actie hierop doet niets, en een kaart toont er niets van.\n\n[Bewerk het dashboard]({edit}) en kies de verdiepingen die je bedoelde, of haal ze eruit.\n\nSpook 👻 Je homie.",
+            "description": "Het dashboard [{dashboard}]({edit}) gebruikt verdiepingen die ik niet kon vinden in je huis.\n\n{floors}\n\nEen actie hierop doet niets, en een kaart toont er niets van.\n\n[Bewerk het dashboard]({edit}) en kies de verdiepingen die je bedoelde, of haal ze eruit.\n\nSpook Je homie.",
             "title": "{dashboard} gebruikt verdiepingen die er niet meer zijn"
         },
         "lovelace_unknown_label_references": {
-            "description": "Het dashboard [{dashboard}]({edit}) gebruikt labels die ik niet kon vinden in je huis.\n\n{labels}\n\nEen actie hierop doet niets, en een kaart toont er niets van.\n\n[Bewerk het dashboard]({edit}) en kies de labels die je bedoelde, of haal ze eruit.\n\nSpook 👻 Je homie.",
+            "description": "Het dashboard [{dashboard}]({edit}) gebruikt labels die ik niet kon vinden in je huis.\n\n{labels}\n\nEen actie hierop doet niets, en een kaart toont er niets van.\n\n[Bewerk het dashboard]({edit}) en kies de labels die je bedoelde, of haal ze eruit.\n\nSpook Je homie.",
             "title": "{dashboard} gebruikt labels die er niet meer zijn"
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt templatefuncties op een plek waar templates ze niet kunnen gebruiken.\n\n{limited_functions}\n\nEen getemplatede `enabled` van een voorwaarde en de triggers van een `wait_for_trigger` worden uitgewerkt voordat er iets in je huis kan worden opgezocht. Daar mislukken deze elke keer: de stap van de voorwaarde mislukt, of de trigger wordt nooit ingesteld.\n\n[Bewerk het script]({edit}). Zet voor de `enabled` van een voorwaarde in plaats daarvan een templatevoorwaarde ernaast. Werk voor een `wait_for_trigger` de waarde uit in een `variables`-stap ervoor.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt templatefuncties op een plek waar templates ze niet kunnen gebruiken.\n\n{limited_functions}\n\nEen getemplatede `enabled` van een voorwaarde en de triggers van een `wait_for_trigger` worden uitgewerkt voordat er iets in je huis kan worden opgezocht. Daar mislukken deze elke keer: de stap van de voorwaarde mislukt, of de trigger wordt nooit ingesteld.\n\n[Bewerk het script]({edit}). Zet voor de `enabled` van een voorwaarde in plaats daarvan een templatevoorwaarde ernaast. Werk voor een `wait_for_trigger` de waarde uit in een `variables`-stap ervoor.\n\nSpook Je homie.",
             "title": "{script} gebruikt templatefuncties waar ze niet kunnen werken"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt apparaten die Home Assistant heeft opgesplitst in één apparaat per integratie.\n\n{split_devices}\n\nSinds Home Assistant 2026.8 is een apparaat dat bij meer dan één integratie hoorde, één apparaat per integratie, elk met een eigen ID. Voorlopig bereikt de oude ID de nieuwe apparaten nog, dus dit blijft werken tot Home Assistant 2027.8.\n\n[Bewerk het script]({edit}) en kies het apparaat opnieuw: de editor biedt het apparaat aan dat zijn plaats heeft ingenomen.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) gebruikt apparaten die Home Assistant heeft opgesplitst in één apparaat per integratie.\n\n{split_devices}\n\nSinds Home Assistant 2026.8 is een apparaat dat bij meer dan één integratie hoorde, één apparaat per integratie, elk met een eigen ID. Voorlopig bereikt de oude ID de nieuwe apparaten nog, dus dit blijft werken tot Home Assistant 2027.8.\n\n[Bewerk het script]({edit}) en kies het apparaat opnieuw: de editor biedt het apparaat aan dat zijn plaats heeft ingenomen.\n\nSpook Je homie.",
             "title": "{script} gebruikt apparaten die zijn opgesplitst"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) heeft templates die een status vergelijken met een getal, of met `true` of `false`.\n\n{states_compared}\n\nEen status is altijd tekst, ook als hij eruitziet als een getal. Dus de controle komt altijd hetzelfde uit, en de stap waarin hij staat, doet nooit wat je zou denken.\n\n[Bewerk het script]({edit}) en vergelijk met tekst, zoals `is_state('switch.kitchen', 'on')`, of maak eerst een getal van de status: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) heeft templates die een status vergelijken met een getal, of met `true` of `false`.\n\n{states_compared}\n\nEen status is altijd tekst, ook als hij eruitziet als een getal. Dus de controle komt altijd hetzelfde uit, en de stap waarin hij staat, doet nooit wat je zou denken.\n\n[Bewerk het script]({edit}) en vergelijk met tekst, zoals `is_state('switch.kitchen', 'on')`, of maak eerst een getal van de status: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Je homie.",
             "title": "{script} vergelijkt statussen met getallen"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) heeft templates die rekenen met een status zoals hij is.\n\n{states_as_numbers}\n\nEen status is altijd tekst, ook als hij eruitziet als een getal. De template stopt erop, dus de stap waarin hij staat, mislukt elke keer.\n\n[Bewerk het script]({edit}) en maak eerst een getal van de status, met een standaardwaarde voor als het er geen is: `states('sensor.temperature') | float(0) > 20`, of `| int(0)` voor hele getallen.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) heeft templates die rekenen met een status zoals hij is.\n\n{states_as_numbers}\n\nEen status is altijd tekst, ook als hij eruitziet als een getal. De template stopt erop, dus de stap waarin hij staat, mislukt elke keer.\n\n[Bewerk het script]({edit}) en maak eerst een getal van de status, met een standaardwaarde voor als het er geen is: `states('sensor.temperature') | float(0) > 20`, of `| int(0)` voor hele getallen.\n\nSpook Je homie.",
             "title": "{script} gebruikt statussen als getallen"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) heeft templates die functies aanroepen die Home Assistant niet heeft.\n\n{functions}\n\nEen template stopt zodra hij bij een daarvan komt, dus de stap waarin hij staat, mislukt elke keer.\n\nMeestal is het een typfout, zoals `state()` waar `states()` bedoeld was, of een functie van een integratie die niet meer geïnstalleerd is.\n\n[Bewerk het script]({edit}) en gebruik een functie die Home Assistant heeft, of installeer de integratie die hem toevoegt opnieuw.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) heeft templates die functies aanroepen die Home Assistant niet heeft.\n\n{functions}\n\nEen template stopt zodra hij bij een daarvan komt, dus de stap waarin hij staat, mislukt elke keer.\n\nMeestal is het een typfout, zoals `state()` waar `states()` bedoeld was, of een functie van een integratie die niet meer geïnstalleerd is.\n\n[Bewerk het script]({edit}) en gebruik een functie die Home Assistant heeft, of installeer de integratie die hem toevoegt opnieuw.\n\nSpook Je homie.",
             "title": "{script} roept templatefuncties aan die Home Assistant niet heeft"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) geeft entiteiten aan acties die alleen werken op een ander soort entiteit.\n\n{targets}\n\nEen actie als `input_number.set_value` werkt alleen op `input_number`-entiteiten. Krijgt hij een `number`-entiteit, dan doet hij niets, en het script gaat door alsof het gelukt is.\n\n[Bewerk het script]({edit}) en gebruik de actie van het eigen soort van de entiteit, zoals `number.set_value` voor een `number`-entiteit, of kies de entiteit waarvoor de actie bedoeld was.\n\nSpook 👻 Je homie.",
+            "description": "[{script}]({edit}) (`{entity_id}`) geeft entiteiten aan acties die alleen werken op een ander soort entiteit.\n\n{targets}\n\nEen actie als `input_number.set_value` werkt alleen op `input_number`-entiteiten. Krijgt hij een `number`-entiteit, dan doet hij niets, en het script gaat door alsof het gelukt is.\n\n[Bewerk het script]({edit}) en gebruik de actie van het eigen soort van de entiteit, zoals `number.set_value` voor een `number`-entiteit, of kies de entiteit waarvoor de actie bedoeld was.\n\nSpook Je homie.",
             "title": "{script} geeft acties het verkeerde soort entiteit"
         },
         "spook_tools_not_selected": {
             "title": "{name} heeft assistenten zonder de tools van Spook",
-            "description": "In {name} hebben deze de **Home Assistant**-API geselecteerd, en niet de **Spook**-API.\n\n{assistants}\n\nMijn tools kwamen vroeger mee met de **Home Assistant**-API. Ze zijn nu een eigen API, **Spook**, en een assistent krijgt ze pas als die geselecteerd is.\n\n[Open {name}]({edit}) en selecteer in de instellingen van elke assistent de **Spook**-API, naast **Home Assistant**. Geen interesse in mijn tools daar? Negeer deze reparatie.\n\nSpook 👻 Je homie."
+            "description": "In {name} hebben deze de **Home Assistant**-API geselecteerd, en niet de **Spook**-API.\n\n{assistants}\n\nMijn tools kwamen vroeger mee met de **Home Assistant**-API. Ze zijn nu een eigen API, **Spook**, en een assistent krijgt ze pas als die geselecteerd is.\n\n[Open {name}]({edit}) en selecteer in de instellingen van elke assistent de **Spook**-API, naast **Home Assistant**. Geen interesse in mijn tools daar? Negeer deze reparatie.\n\nSpook Je homie."
         },
         "spook_unusable_icon_files": {
             "title": "Ik kan het iconenbestand {file} niet gebruiken",
@@ -1883,7 +1883,7 @@
                 "step": {
                     "init": {
                         "title": "Ik kan het iconenbestand {file} niet gebruiken",
-                        "description": "Elk SVG-bestand in de map `{folder}` van je configuratie is een icoon, `{icon}` voor dit bestand. Ik kan het niet gebruiken zoals het is.\n\n`{folder}/{file}`: {reason}.\n\nTot ik dat wel kan, verschijnt `{icon}` als lege plek, overal waar het gebruikt wordt.\n\nIk kan het opschonen in mijn paneel: vormen en lijnen worden gevulde paden, transformaties toegepast, kleuren weggehaald, geschaald naar het raster. Je ziet het resultaat voordat er iets wordt opgeslagen. Of wijzig het bestand zelf. Niet bedoeld als icoon? Haal het uit de map.\n\nSpook 👻 Je homie.",
+                        "description": "Elk SVG-bestand in de map `{folder}` van je configuratie is een icoon, `{icon}` voor dit bestand. Ik kan het niet gebruiken zoals het is.\n\n`{folder}/{file}`: {reason}.\n\nTot ik dat wel kan, verschijnt `{icon}` als lege plek, overal waar het gebruikt wordt.\n\nIk kan het opschonen in mijn paneel: vormen en lijnen worden gevulde paden, transformaties toegepast, kleuren weggehaald, geschaald naar het raster. Je ziet het resultaat voordat er iets wordt opgeslagen. Of wijzig het bestand zelf. Niet bedoeld als icoon? Haal het uit de map.\n\nSpook Je homie.",
                         "menu_options": {
                             "clean_up": "Schoon het op in het paneel van Spook",
                             "manage": "Ik pas het bestand zelf aan",
@@ -1900,64 +1900,64 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) heeft templates in zijn acties die nooit kunnen slagen, wat er ook in je huis gebeurt.\n\n{templates}\n\nZoals ze geschreven zijn, komen ze nooit uit op `true`. Een voorwaarde met zo'n template stopt de actie meteen daar, en een wachtstap eindigt alleen op zijn time-out. In een `not_to` of `not_from` eindigt een wachtstap bij elke verandering.\n\nMeestal zijn het aanhalingstekens rond de template, ontbrekende accolades, of `on` waar een voorwaarde `true` nodig heeft. Meer informatie noemt elke oorzaak.\n\n[Bewerk de templatehelper]({edit}) en laat elke template `true` geven wanneer hij moet slagen. Een statustrigger of statusvoorwaarde rendert nooit een template in zijn `to`, `from`, `not_to`, `not_from` of `state`: gebruik daar in plaats daarvan een templatetrigger of -voorwaarde.\n\nSpook 👻 Je homie.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) heeft templates in zijn acties die nooit kunnen slagen, wat er ook in je huis gebeurt.\n\n{templates}\n\nZoals ze geschreven zijn, komen ze nooit uit op `true`. Een voorwaarde met zo'n template stopt de actie meteen daar, en een wachtstap eindigt alleen op zijn time-out. In een `not_to` of `not_from` eindigt een wachtstap bij elke verandering.\n\nMeestal zijn het aanhalingstekens rond de template, ontbrekende accolades, of `on` waar een voorwaarde `true` nodig heeft. Meer informatie noemt elke oorzaak.\n\n[Bewerk de templatehelper]({edit}) en laat elke template `true` geven wanneer hij moet slagen. Een statustrigger of statusvoorwaarde rendert nooit een template in zijn `to`, `from`, `not_to`, `not_from` of `state`: gebruik daar in plaats daarvan een templatetrigger of -voorwaarde.\n\nSpook Je homie.",
             "title": "{helper} heeft templates die nooit kunnen slagen"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) heeft templates in zijn triggers, voorwaarden of acties die nooit kunnen slagen, wat er ook in je huis gebeurt.\n\n{templates}\n\nZoals ze geschreven zijn, komen ze nooit uit op `true`. Een trigger met zo'n template gaat nooit af, dus de entiteit wordt nooit bijgewerkt. Een voorwaarde slaagt nooit, en een wachtstap eindigt alleen op zijn time-out. In een `not_to` of `not_from` gaan ze bij elke verandering af.\n\nMeestal zijn het aanhalingstekens rond de template, ontbrekende accolades, of `on` waar een voorwaarde `true` nodig heeft. Meer informatie noemt elke oorzaak.\n\nDeze template-entiteit staat in je YAML-configuratie. Laat in haar `template:`-sectie elke template `true` geven wanneer hij moet slagen, en herlaad dan je template-entiteiten. Een statustrigger of statusvoorwaarde rendert nooit een template in zijn `to`, `from`, `not_to`, `not_from` of `state`: gebruik daar in plaats daarvan een templatetrigger of -voorwaarde.\n\nSpook 👻 Je homie.",
+            "description": "{name} (`{entity_id}`) heeft templates in zijn triggers, voorwaarden of acties die nooit kunnen slagen, wat er ook in je huis gebeurt.\n\n{templates}\n\nZoals ze geschreven zijn, komen ze nooit uit op `true`. Een trigger met zo'n template gaat nooit af, dus de entiteit wordt nooit bijgewerkt. Een voorwaarde slaagt nooit, en een wachtstap eindigt alleen op zijn time-out. In een `not_to` of `not_from` gaan ze bij elke verandering af.\n\nMeestal zijn het aanhalingstekens rond de template, ontbrekende accolades, of `on` waar een voorwaarde `true` nodig heeft. Meer informatie noemt elke oorzaak.\n\nDeze template-entiteit staat in je YAML-configuratie. Laat in haar `template:`-sectie elke template `true` geven wanneer hij moet slagen, en herlaad dan je template-entiteiten. Een statustrigger of statusvoorwaarde rendert nooit een template in zijn `to`, `from`, `not_to`, `not_from` of `state`: gebruik daar in plaats daarvan een templatetrigger of -voorwaarde.\n\nSpook Je homie.",
             "title": "{name} heeft templates die nooit kunnen slagen"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) gebruikt ruimtes die ik niet kon vinden in je huis.\n\n{areas}\n\nEen template die er een opzoekt, krijgt niets, en een actie die er een als doel heeft, slaat hem over.\n\n[Bewerk de templatehelper]({edit}) en kies de ruimtes die je bedoelde, of haal de oude eruit.\n\nSpook 👻 Je homie.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) gebruikt ruimtes die ik niet kon vinden in je huis.\n\n{areas}\n\nEen template die er een opzoekt, krijgt niets, en een actie die er een als doel heeft, slaat hem over.\n\n[Bewerk de templatehelper]({edit}) en kies de ruimtes die je bedoelde, of haal de oude eruit.\n\nSpook Je homie.",
             "title": "{helper} gebruikt ruimtes die er niet meer zijn"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) gebruikt ruimtes die ik niet kon vinden in je huis.\n\n{areas}\n\nEen template die er een opzoekt, krijgt niets, en een actie die er een als doel heeft, slaat hem over.\n\nDeze template-entiteit staat in je YAML-configuratie. Kies in haar `template:`-sectie de ruimtes die je bedoelde of haal de oude eruit, en herlaad dan je template-entiteiten.\n\nSpook 👻 Je homie.",
+            "description": "{name} (`{entity_id}`) gebruikt ruimtes die ik niet kon vinden in je huis.\n\n{areas}\n\nEen template die er een opzoekt, krijgt niets, en een actie die er een als doel heeft, slaat hem over.\n\nDeze template-entiteit staat in je YAML-configuratie. Kies in haar `template:`-sectie de ruimtes die je bedoelde of haal de oude eruit, en herlaad dan je template-entiteiten.\n\nSpook Je homie.",
             "title": "{name} gebruikt ruimtes die er niet meer zijn"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) gebruikt apparaten die ik niet kon vinden in je huis.\n\n{devices}\n\nEen template die er een opzoekt, krijgt niets, een actie die er een als doel heeft, slaat hem over, en een helper die eraan gekoppeld is, verliest die koppeling.\n\nMeestal is een apparaat vervangen. [Bewerk de templatehelper]({edit}) en kies het nieuwe, of haal de oude eruit.\n\nSpook 👻 Je homie.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) gebruikt apparaten die ik niet kon vinden in je huis.\n\n{devices}\n\nEen template die er een opzoekt, krijgt niets, een actie die er een als doel heeft, slaat hem over, en een helper die eraan gekoppeld is, verliest die koppeling.\n\nMeestal is een apparaat vervangen. [Bewerk de templatehelper]({edit}) en kies het nieuwe, of haal de oude eruit.\n\nSpook Je homie.",
             "title": "{helper} gebruikt apparaten die er niet meer zijn"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) gebruikt apparaten die ik niet kon vinden in je huis.\n\n{devices}\n\nEen template die er een opzoekt, krijgt niets, en een actie die er een als doel heeft, slaat hem over. Een apparaattrigger, -voorwaarde of -actie wordt gecontroleerd wanneer je template-entiteiten laden: na de volgende herlaadbeurt of herstart laadt deze entiteit misschien niet, of bij een trigger of voorwaarde al je template-entiteiten niet.\n\nDeze template-entiteit staat in je YAML-configuratie. Kies in haar `template:`-sectie het apparaat dat zijn plaats heeft ingenomen of haal de oude eruit, en herlaad dan je template-entiteiten.\n\nSpook 👻 Je homie.",
+            "description": "{name} (`{entity_id}`) gebruikt apparaten die ik niet kon vinden in je huis.\n\n{devices}\n\nEen template die er een opzoekt, krijgt niets, en een actie die er een als doel heeft, slaat hem over. Een apparaattrigger, -voorwaarde of -actie wordt gecontroleerd wanneer je template-entiteiten laden: na de volgende herlaadbeurt of herstart laadt deze entiteit misschien niet, of bij een trigger of voorwaarde al je template-entiteiten niet.\n\nDeze template-entiteit staat in je YAML-configuratie. Kies in haar `template:`-sectie het apparaat dat zijn plaats heeft ingenomen of haal de oude eruit, en herlaad dan je template-entiteiten.\n\nSpook Je homie.",
             "title": "{name} gebruikt apparaten die er niet meer zijn"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) gebruikt verdiepingen die ik niet kon vinden in je huis.\n\n{floors}\n\nEen template die er een opzoekt, krijgt niets, en een actie die er een als doel heeft, slaat hem over.\n\n[Bewerk de templatehelper]({edit}) en kies de verdiepingen die je bedoelde, of haal de oude eruit.\n\nSpook 👻 Je homie.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) gebruikt verdiepingen die ik niet kon vinden in je huis.\n\n{floors}\n\nEen template die er een opzoekt, krijgt niets, en een actie die er een als doel heeft, slaat hem over.\n\n[Bewerk de templatehelper]({edit}) en kies de verdiepingen die je bedoelde, of haal de oude eruit.\n\nSpook Je homie.",
             "title": "{helper} gebruikt verdiepingen die er niet meer zijn"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) gebruikt verdiepingen die ik niet kon vinden in je huis.\n\n{floors}\n\nEen template die er een opzoekt, krijgt niets, en een actie die er een als doel heeft, slaat hem over.\n\nDeze template-entiteit staat in je YAML-configuratie. Kies in haar `template:`-sectie de verdiepingen die je bedoelde of haal de oude eruit, en herlaad dan je template-entiteiten.\n\nSpook 👻 Je homie.",
+            "description": "{name} (`{entity_id}`) gebruikt verdiepingen die ik niet kon vinden in je huis.\n\n{floors}\n\nEen template die er een opzoekt, krijgt niets, en een actie die er een als doel heeft, slaat hem over.\n\nDeze template-entiteit staat in je YAML-configuratie. Kies in haar `template:`-sectie de verdiepingen die je bedoelde of haal de oude eruit, en herlaad dan je template-entiteiten.\n\nSpook Je homie.",
             "title": "{name} gebruikt verdiepingen die er niet meer zijn"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) gebruikt labels die ik niet kon vinden in je huis.\n\n{labels}\n\nEen template die er een opzoekt, krijgt niets, en een actie die er een als doel heeft, slaat hem over.\n\n[Bewerk de templatehelper]({edit}) en kies de labels die je bedoelde, of haal de oude eruit.\n\nSpook 👻 Je homie.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) gebruikt labels die ik niet kon vinden in je huis.\n\n{labels}\n\nEen template die er een opzoekt, krijgt niets, en een actie die er een als doel heeft, slaat hem over.\n\n[Bewerk de templatehelper]({edit}) en kies de labels die je bedoelde, of haal de oude eruit.\n\nSpook Je homie.",
             "title": "{helper} gebruikt labels die er niet meer zijn"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) gebruikt labels die ik niet kon vinden in je huis.\n\n{labels}\n\nEen template die er een opzoekt, krijgt niets, en een actie die er een als doel heeft, slaat hem over.\n\nDeze template-entiteit staat in je YAML-configuratie. Kies in haar `template:`-sectie de labels die je bedoelde of haal de oude eruit, en herlaad dan je template-entiteiten.\n\nSpook 👻 Je homie.",
+            "description": "{name} (`{entity_id}`) gebruikt labels die ik niet kon vinden in je huis.\n\n{labels}\n\nEen template die er een opzoekt, krijgt niets, en een actie die er een als doel heeft, slaat hem over.\n\nDeze template-entiteit staat in je YAML-configuratie. Kies in haar `template:`-sectie de labels die je bedoelde of haal de oude eruit, en herlaad dan je template-entiteiten.\n\nSpook Je homie.",
             "title": "{name} gebruikt labels die er niet meer zijn"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) controleert op statussen die ik nog nooit heb gezien.\n\n{states}\n\nEen template die een entiteit aan een van deze statussen toetst, is nooit waar, en een voorwaarde in zijn acties die erop let, slaagt nooit.\n\n[Bewerk de templatehelper]({edit}) en controleer de spelling tegen de werkelijke status van de entiteit. `On` en `on` zijn niet hetzelfde.\n\nSpook 👻 Je homie.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) controleert op statussen die ik nog nooit heb gezien.\n\n{states}\n\nEen template die een entiteit aan een van deze statussen toetst, is nooit waar, en een voorwaarde in zijn acties die erop let, slaagt nooit.\n\n[Bewerk de templatehelper]({edit}) en controleer de spelling tegen de werkelijke status van de entiteit. `On` en `on` zijn niet hetzelfde.\n\nSpook Je homie.",
             "title": "{helper} controleert op statussen die ik nog nooit heb gezien"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) controleert op statussen die ik nog nooit heb gezien.\n\n{states}\n\nEen template die een entiteit aan een van deze statussen toetst, is nooit waar, een trigger die op een ervan wacht, gaat nooit af, en een voorwaarde die erop let, slaagt nooit.\n\nDeze template-entiteit staat in je YAML-configuratie. Controleer in haar `template:`-sectie de spelling tegen de werkelijke status van de entiteit, en herlaad dan je template-entiteiten. `On` en `on` zijn niet hetzelfde.\n\nSpook 👻 Je homie.",
+            "description": "{name} (`{entity_id}`) controleert op statussen die ik nog nooit heb gezien.\n\n{states}\n\nEen template die een entiteit aan een van deze statussen toetst, is nooit waar, een trigger die op een ervan wacht, gaat nooit af, en een voorwaarde die erop let, slaagt nooit.\n\nDeze template-entiteit staat in je YAML-configuratie. Controleer in haar `template:`-sectie de spelling tegen de werkelijke status van de entiteit, en herlaad dan je template-entiteiten. `On` en `on` zijn niet hetzelfde.\n\nSpook Je homie.",
             "title": "{name} controleert op statussen die ik nog nooit heb gezien"
         },
         "unknown_integration_entities": {
             "title": "Entiteiten achtergelaten door {domain}",
-            "description": "Home Assistant kan de integratie `{domain}` niet vinden, en heeft er nog deze entiteiten van.\n\n{entities}\n\nNiets werkt ze nog bij. Meestal is de integratie verwijderd uit `custom_components`, is haar versie geblokkeerd, of kan haar manifest niet worden gelezen. Bij de laatste twee logt Home Assistant bij elke start een fout.\n\nGebruik je haar nog? Installeer haar opnieuw, of een versie die niet geblokkeerd is, en herstart Home Assistant. Klaar ermee? Verwijder elke entiteit op de [pagina Entiteiten](/config/entities): selecteer haar, open de instellingen, en selecteer **Verwijderen**.\n\nSpook 👻 Je homie."
+            "description": "Home Assistant kan de integratie `{domain}` niet vinden, en heeft er nog deze entiteiten van.\n\n{entities}\n\nNiets werkt ze nog bij. Meestal is de integratie verwijderd uit `custom_components`, is haar versie geblokkeerd, of kan haar manifest niet worden gelezen. Bij de laatste twee logt Home Assistant bij elke start een fout.\n\nGebruik je haar nog? Installeer haar opnieuw, of een versie die niet geblokkeerd is, en herstart Home Assistant. Klaar ermee? Verwijder elke entiteit op de [pagina Entiteiten](/config/entities): selecteer haar, open de instellingen, en selecteer **Verwijderen**.\n\nSpook Je homie."
         },
         "unknown_integration_option_references": {
             "title": "{title} gebruikt in zijn opties entiteiten die weg zijn",
-            "description": "De opties van {title} ({integration}) gebruiken entiteiten die weg zijn.\n\n{entities}\n\nEen integratie hoort niets over een verwijderde of hernoemde entiteit in haar opties. Ze blijft werken met een entiteit die er niet is.\n\nOpen de [integratie {integration}](/config/integrations/integration/{domain}), selecteer **Configureren** bij {title}, en kies de entiteiten die ze nu moet gebruiken. Ik verander de opties van een andere integratie niet.\n\nSpook 👻 Je homie."
+            "description": "De opties van {title} ({integration}) gebruiken entiteiten die weg zijn.\n\n{entities}\n\nEen integratie hoort niets over een verwijderde of hernoemde entiteit in haar opties. Ze blijft werken met een entiteit die er niet is.\n\nOpen de [integratie {integration}](/config/integrations/integration/{domain}), selecteer **Configureren** bij {title}, en kies de entiteiten die ze nu moet gebruiken. Ik verander de opties van een andere integratie niet.\n\nSpook Je homie."
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper} gebruikt bronentiteiten die ik niet kon vinden",
-            "description": "De helper {helper} (`{domain}`, `{entity_id}`) gebruikt bronentiteiten die ik niet kon vinden.\n\n{sources}\n\nZonder zijn bronnen werkt deze helper niet. Een bron van een integratie die nog aan het opstarten is, ziet er hetzelfde uit: dan verdwijnt deze reparatie vanzelf.\n\nLaat de helper in je YAML-configuratie verwijzen naar de entiteit die de plek heeft ingenomen, of verwijder de helper. Herstart daarna Home Assistant, of herlaad de helper als die kan worden herladen.\n\nSpook 👻 Je homie."
+            "description": "De helper {helper} (`{domain}`, `{entity_id}`) gebruikt bronentiteiten die ik niet kon vinden.\n\n{sources}\n\nZonder zijn bronnen werkt deze helper niet. Een bron van een integratie die nog aan het opstarten is, ziet er hetzelfde uit: dan verdwijnt deze reparatie vanzelf.\n\nLaat de helper in je YAML-configuratie verwijzen naar de entiteit die de plek heeft ingenomen, of verwijder de helper. Herstart daarna Home Assistant, of herlaad de helper als die kan worden herladen.\n\nSpook Je homie."
         },
         "unused_custom_integrations": {
             "title": "{integration} is geïnstalleerd, en niets gebruikt haar",
@@ -1965,7 +1965,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} is geïnstalleerd, en niets gebruikt haar",
-                        "description": "De aangepaste integratie {integration} (`{domain}`) is geïnstalleerd sinds {since}, of langer, en niets gebruikt haar. Ze is niet toegevoegd op de pagina Integraties, staat niet in je YAML-configuratie, en geen andere integratie heeft haar nodig.\n\nJe hebt haar uit de Marketplace geïnstalleerd. Niet meer nodig? Selecteer **Verwijderen via de Marketplace**. Ik controleer nog één keer dat niets haar gebruikt, en laat de Marketplace haar dan verwijderen, net als op [haar pagina in de Marketplace](/marketplace/repository/{repository_id}).\n\nBen je nog van plan haar te gebruiken? Houd haar, en ik laat haar met rust.\n\nSpook 👻 Je homie.",
+                        "description": "De aangepaste integratie {integration} (`{domain}`) is geïnstalleerd sinds {since}, of langer, en niets gebruikt haar. Ze is niet toegevoegd op de pagina Integraties, staat niet in je YAML-configuratie, en geen andere integratie heeft haar nodig.\n\nJe hebt haar uit de Marketplace geïnstalleerd. Niet meer nodig? Selecteer **Verwijderen via de Marketplace**. Ik controleer nog één keer dat niets haar gebruikt, en laat de Marketplace haar dan verwijderen, net als op [haar pagina in de Marketplace](/marketplace/repository/{repository_id}).\n\nBen je nog van plan haar te gebruiken? Houd haar, en ik laat haar met rust.\n\nSpook Je homie.",
                         "menu_options": {
                             "remove": "Verwijderen via de Marketplace",
                             "ignore": "Houden, zeg er niets meer over",
@@ -1982,7 +1982,7 @@
                     "ignored_entry": "{integration} heeft nog een genegeerde instantie op de [pagina Integraties](/config/integrations/dashboard), en de Marketplace houdt een integratie die een instantie van welke soort dan ook heeft. Verwijder eerst die genegeerde instantie en probeer het dan opnieuw."
                 },
                 "create_entry": {
-                    "removed": "De Marketplace heeft {integration} verwijderd. Als Home Assistant een herstart nodig heeft om af te ronden, vraagt de Marketplace daarom onder Reparaties.\n\nSpook 👻 Je homie."
+                    "removed": "De Marketplace heeft {integration} verwijderd. Als Home Assistant een herstart nodig heeft om af te ronden, vraagt de Marketplace daarom onder Reparaties.\n\nSpook Je homie."
                 }
             }
         },
@@ -1992,7 +1992,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} is geïnstalleerd, en niets gebruikt haar",
-                        "description": "De aangepaste integratie {integration} (`{domain}`) is geïnstalleerd sinds {since}, of langer, en niets gebruikt haar. Ze is niet toegevoegd op de pagina Integraties, staat niet in je YAML-configuratie, en geen andere integratie heeft haar nodig.\n\nZe staat in de map `{folder}` van je configuratie. Niet meer nodig? Selecteer **Deze map verwijderen**. Ik controleer nog één keer dat niets haar gebruikt, en verwijder dan de map. Een herstart van Home Assistant maakt het af.\n\nBen je nog van plan haar te gebruiken? Houd haar, en ik laat haar met rust.\n\nSpook 👻 Je homie.",
+                        "description": "De aangepaste integratie {integration} (`{domain}`) is geïnstalleerd sinds {since}, of langer, en niets gebruikt haar. Ze is niet toegevoegd op de pagina Integraties, staat niet in je YAML-configuratie, en geen andere integratie heeft haar nodig.\n\nZe staat in de map `{folder}` van je configuratie. Niet meer nodig? Selecteer **Deze map verwijderen**. Ik controleer nog één keer dat niets haar gebruikt, en verwijder dan de map. Een herstart van Home Assistant maakt het af.\n\nBen je nog van plan haar te gebruiken? Houd haar, en ik laat haar met rust.\n\nSpook Je homie.",
                         "menu_options": {
                             "remove": "Deze map verwijderen",
                             "ignore": "Houden, zeg er niets meer over",
@@ -2010,7 +2010,7 @@
                     "failed": "Ik kon de map `{folder}` niet verwijderen. Het logboek zegt waarom. Verwijder hem zelf, en herstart Home Assistant."
                 },
                 "create_entry": {
-                    "removed": "Ik heb de map `{folder}` verwijderd. Herstart Home Assistant om af te ronden: tot dan vermeldt het {integration} nog als geïnstalleerd.\n\nSpook 👻 Je homie."
+                    "removed": "Ik heb de map `{folder}` verwijderd. Herstart Home Assistant om af te ronden: tot dan vermeldt het {integration} nog als geïnstalleerd.\n\nSpook Je homie."
                 }
             }
         },
@@ -2018,13 +2018,13 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Ik kijk voor het eerst rond in je huis. Wat ik vind, verschijnt hier onder Reparaties, direct onder dit briefje.\n\nHet was er allemaal al voordat ik kwam. Vandaag is er niets kapotgegaan, en niets ervan is dringend. Neem je tijd.\n\nNu open: {count}\n\nDe makkelijkste weg erdoor is [mijn paneel](/spook/repairs): één lijst, met wat elk ervan betekent, en een manier om over te slaan wat je niet interesseert. Of pak ze een voor een, hier.\n\nSelecteer **Begrepen** om dit briefje op te bergen. Na een week gaat het vanzelf weg.\n\nSpook 👻 Je homie.",
+                        "description": "Ik kijk voor het eerst rond in je huis. Wat ik vind, verschijnt hier onder Reparaties, direct onder dit briefje.\n\nHet was er allemaal al voordat ik kwam. Vandaag is er niets kapotgegaan, en niets ervan is dringend. Neem je tijd.\n\nNu open: {count}\n\nDe makkelijkste weg erdoor is [mijn paneel](/spook/repairs): één lijst, met wat elk ervan betekent, en een manier om over te slaan wat je niet interesseert. Of pak ze een voor een, hier.\n\nSelecteer **Begrepen** om dit briefje op te bergen. Na een week gaat het vanzelf weg.\n\nSpook Je homie.",
                         "submit": "Begrepen",
-                        "title": "Spook is ingetrokken 👻"
+                        "title": "Spook is ingetrokken"
                     }
                 },
                 "create_entry": {
-                    "default": "Briefje opgeborgen. Wat ik vind, blijft hier gewoon onder Reparaties staan, en in [mijn paneel](/spook/repairs).\n\nSpook 👻 Je homie."
+                    "default": "Briefje opgeborgen. Wat ik vind, blijft hier gewoon onder Reparaties staan, en in [mijn paneel](/spook/repairs).\n\nSpook Je homie."
                 }
             },
             "title": "Spook is ingetrokken: begin hier"
@@ -8948,10 +8948,10 @@
                 "label": "Kies een kleur"
             },
             "format": {
-                "label": "👻 De template opmaken"
+                "label": "De template opmaken"
             },
             "problems": {
-                "label": "👻 Gevonden problemen tonen: {count}"
+                "label": "Gevonden problemen tonen: {count}"
             },
             "action_help": {
                 "required": "Verplicht",

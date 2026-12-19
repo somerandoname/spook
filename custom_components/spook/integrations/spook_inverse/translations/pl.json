@@ -7,7 +7,7 @@
                     "name": "Nazwa",
                     "hide_source": "Ukryj encję źródłową"
                 },
-                "title": "Odwróć 👻"
+                "title": "Odwróć"
             },
             "cover": {
                 "data": {
@@ -17,7 +17,7 @@
                     "inverse_tilt": "Odwróć pochylenie",
                     "name": "Nazwa"
                 },
-                "title": "Odwróć 👻"
+                "title": "Odwróć"
             },
             "switch": {
                 "data": {
@@ -25,7 +25,7 @@
                     "hide_source": "Ukryj encję źródłową",
                     "entity_id": "Encja źródłowa"
                 },
-                "title": "Odwróć 👻"
+                "title": "Odwróć"
             },
             "valve": {
                 "data": {
@@ -33,7 +33,7 @@
                     "hide_source": "Ukryj encję źródłową",
                     "name": "Nazwa"
                 },
-                "title": "Odwróć 👻"
+                "title": "Odwróć"
             },
             "user": {
                 "menu_options": {
@@ -42,7 +42,7 @@
                     "binary_sensor": "Odwróć czujnik binarny",
                     "cover": "Odwróć osłonę"
                 },
-                "title": "Odwróć 👻",
+                "title": "Odwróć",
                 "description": "Ten pomocnik pozwala odwrócić zachowanie encji. Na przykład zamienić otwarcie/zamknięcie lub włączenie/wyłączenie czujników binarnych, osłon, przełączników i zaworów."
             }
         }
@@ -55,7 +55,7 @@
                     "entity_id": "Encja źródłowa",
                     "hide_source": "Ukryj encję źródłową"
                 },
-                "title": "Odwróć 👻"
+                "title": "Odwróć"
             },
             "cover": {
                 "data": {
@@ -65,7 +65,7 @@
                     "inverse_tilt": "Odwróć pochylenie",
                     "name": "Nazwa"
                 },
-                "title": "Odwróć 👻"
+                "title": "Odwróć"
             },
             "switch": {
                 "data": {
@@ -73,7 +73,7 @@
                     "name": "Nazwa",
                     "hide_source": "Ukryj encję źródłową"
                 },
-                "title": "Odwróć 👻"
+                "title": "Odwróć"
             },
             "valve": {
                 "data": {
@@ -81,9 +81,9 @@
                     "hide_source": "Ukryj encję źródłową",
                     "name": "Nazwa"
                 },
-                "title": "Odwróć 👻"
+                "title": "Odwróć"
             }
         }
     },
-    "title": "Odwróć 👻"
+    "title": "Odwróć"
 }

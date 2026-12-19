@@ -99,7 +99,7 @@ export interface CodeEditorElement extends HTMLElement {
 
 // Under every message of Spook's, so people see where it came from. Always
 // with the ghost.
-export const SOURCE = "👻 Spook";
+export const SOURCE = "Spook";
 
 const LINT_DELAY_IN_MS = 300;
 

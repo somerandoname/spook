@@ -82,7 +82,7 @@
   },
   "footer": {
     "tagline": "Een eng krachtige gereedschapskist voor Home Assistant. Maar wees niet bang, Spook is je homie.",
-    "madeWith": "Gemaakt met ❤️ door",
+    "madeWith": "Gemaakt met door",
     "notAffiliated": "Niet verbonden met, goedgekeurd of ondersteund door het project Home Assistant.",
     "columns": {
       "tour": "Rondleiding",
@@ -126,9 +126,9 @@
       "condition": "{count} voorwaarde | {count} voorwaarden"
     },
     "none": {
-      "action": "Geen actie die daarop past. Nog niet, in elk geval. 👻",
-      "trigger": "Geen trigger die daarop past. Nog niet, in elk geval. 👻",
-      "condition": "Geen voorwaarde die daarop past. Nog niet, in elk geval. 👻"
+      "action": "Geen actie die daarop past. Nog niet, in elk geval.",
+      "trigger": "Geen trigger die daarop past. Nog niet, in elk geval.",
+      "condition": "Geen voorwaarde die daarop past. Nog niet, in elk geval."
     },
     "shown": "{shown} van {total}",
     "clear": "Wissen",
@@ -140,7 +140,7 @@
     "lookUp": "Zoek een woord op",
     "words": "{count} woord | {count} woorden",
     "letters": "Letters",
-    "noWord": "Dat woord kennen we niet. Nog niet. 👻"
+    "noWord": "Dat woord kennen we niet. Nog niet."
   },
   "hub": {
     "panel": "Het paneel van Spook",
@@ -242,7 +242,7 @@
   "agentTools": {
     "find": "Zoek een tool",
     "count": "{count} tool | {count} tools",
-    "none": "Geen tool die daarop past. Nog niet, in elk geval. 👻",
+    "none": "Geen tool die daarop past. Nog niet, in elk geval.",
     "asksFirst": "Vraagt eerst",
     "needs": "Vereist {integration}",
     "kinds": {
@@ -345,7 +345,7 @@
       "rainbow": "Regenboog"
     },
     "shown": "{shown} van {total} thema's",
-    "none": "Geen thema is dat allemaal. Nog niet, tenminste. 👻",
+    "none": "Geen thema is dat allemaal. Nog niet, tenminste.",
     "reset": "Alle thema's tonen"
   },
   "themeSwatches": {
@@ -378,13 +378,13 @@
   },
   "home": {
     "meta": {
-      "title": "Spook 👻 Een eng krachtige gereedschapskist voor Home Assistant",
-      "description": "Spook is een eng krachtige gereedschapskist voor Home Assistant 👻 Honderden extra's: acties, helpers, thema's, iconen, een dashboard en een score die vertelt hoe het met je huis gaat."
+      "title": "Spook Een eng krachtige gereedschapskist voor Home Assistant",
+      "description": "Spook is een eng krachtige gereedschapskist voor Home Assistant Honderden extra's: acties, helpers, thema's, iconen, een dashboard en een score die vertelt hoe het met je huis gaat."
     },
     "headline": "Een eng krachtige gereedschapskist{br}voor Home Assistant",
     "titleStart": "Eng krachtig.",
     "titleEnd": "Je homie.",
-    "description": "Hoi! Ik ben Spook 👻 Honderden extra's voor je Home Assistant: acties, helpers, thema's, iconen en meer. En ik vertel het je als er stilletjes iets stuk ging.",
+    "description": "Hoi! Ik ben Spook Honderden extra's voor je Home Assistant: acties, helpers, thema's, iconen en meer. En ik vertel het je als er stilletjes iets stuk ging.",
     "free": "Gratis en MIT-licentie",
     "requires": "Home Assistant 2026.12.1 of nieuwer",
     "noYaml": "Geen YAML nodig",
@@ -400,7 +400,7 @@
     "madeBy": "Gemaakt door {frenck}, die ook aan Home Assistant zelf werkt.",
     "estimate": "Geschat uit de vrijwillige analytics van Home Assistant: ongeveer een op de vier installaties deelt zijn gegevens, dus het aantal daar is maal vier gedaan.",
     "problem": {
-      "headline": "Komt dit je bekend voor? 🫣",
+      "headline": "Komt dit je bekend voor?",
       "title": "Huizen veranderen. Stilletjes.",
       "lamp": "Je hebt een lamp vervangen. Drie automatiseringen wijzen nog naar de oude.",
       "plug": "Je hebt vorig voorjaar een slimme stekker weggehaald. Je dashboard laat hem nog zien.",
@@ -414,7 +414,7 @@
       "repairs": "problemen die hij vindt"
     },
     "repairs": {
-      "headline": "Reparaties 🔦",
+      "headline": "Reparaties",
       "title": "Ik vind het. Soms repareer ik het ook.",
       "description": "Ik kijk in je automatiseringen, scripts en dashboards naar dingen die weg zijn, en zet wat ik vind waar je al kijkt: bij de reparaties van Home Assistant. {count} soorten problemen. Sommige komen met een knop die het oplost.",
       "alt": "Een reparatie van Spook in Home Assistant die meldt dat Spook een spook in je automatiseringen heeft gevonden: de automatisering Doorbell flash gebruikt nog een apparaat dat niet meer bestaat.",
@@ -424,7 +424,7 @@
       "discoveryLink": "Zo werkt ontdekken"
     },
     "happiness": {
-      "headline": "Geluk 💛",
+      "headline": "Geluk",
       "title": "Hoe gaat het met je huis?",
       "description": "Eén getal van 0 tot 100, en een spook met een humeur dat erbij past. Is Home Assistant bijgewerkt? Is er een back-up die werkt? Raken batterijen leeg? Zakt het getal, dan vertel ik je waarom, en wat je eerst oplost.",
       "alt": "De kaart met het geluk van Spook op een dashboard: het spook, blij, op 88 procent, en zes lenzen, waarvan twee met iets om naar te kijken.",
@@ -432,14 +432,14 @@
       "panel": "Het paneel van Spook"
     },
     "xray": {
-      "headline": "X-ray 🩻",
+      "headline": "X-ray",
       "title": "Ik kijk dwars door je muren.",
       "description": "X-ray tekent je thuis als een huis: elke verdieping, elke ruimte, en een vakje voor elk apparaat. Zie wat niet bereikbaar is, welke batterij leegraakt, en wat die ene lamp gebruikt voordat je hem vervangt. X-ray kijkt alleen, het verandert niets.",
       "alt": "X-ray in het paneel van Spook: een huis met drie verdiepingen, een vakje voor elk apparaat in elke ruimte, en de tuin onder het huis. Ernaast de aantallen van het huis en wat een blik waard is, zoals vier apparaten die niet bereikbaar zijn en twee bijna lege batterijen.",
       "more": "Zo werkt X-ray"
     },
     "automations": {
-      "headline": "Triggers, voorwaarden en acties ⚡",
+      "headline": "Triggers, voorwaarden en acties",
       "title": "Leer je automatiseringen nieuwe trucs.",
       "description": "Je kiest ze in de automatiseringseditor die je al kent, vult ze in en slaat op. Liever YAML? Kan ook.",
       "snooze": "Zet een automatisering twee uur uit. Daarna gaat hij vanzelf weer aan.",
@@ -455,14 +455,14 @@
       "alt": "De automatisering in de editor van Home Assistant, met de Cron-schema-trigger en de Afkoeltijd-voorwaarde van Spook."
     },
     "helpers": {
-      "headline": "Helpers 🧩",
+      "headline": "Helpers",
       "title": "Kleine helpers voor kleine ergernissen.",
       "description": "{count} helpers, ingesteld in de interface van Home Assistant. Draai een schakelaar om die precies verkeerd om werkt. Corrigeer een thermometer die een graad te hoog meet. Weet sinds wanneer de deur dicht is. Houd bij wanneer het filter vervangen moet.",
       "alt": "De dialoog van de kalibratiehelper, ingevuld om de temperatuur in de woonkamer met -1.5 graad te corrigeren.",
       "all": "Maak kennis met de helpers"
     },
     "looks": {
-      "headline": "Uiterlijk 🎨",
+      "headline": "Uiterlijk",
       "title": "Mooi helpt.",
       "description": "Thema's, iconen en kaarten voor je dashboards. Ze komen met mij mee: niets te kopiëren, geen YAML.",
       "themesTitle": "{count} thema's. Kies er een, klaar.",
@@ -478,34 +478,34 @@
       "cardsAll": "Bekijk de kaarten en badges"
     },
     "agents": {
-      "headline": "AI-agents 🤖",
+      "headline": "AI-agents",
       "title": "Hé, wat is er mis met mijn huis?",
       "description": "Gebruik je ChatGPT, Claude, Copilot of een andere AI-app? Koppel hem aan je huis, en ik geef hem wat ik weet. Hij kan mij vragen wat er stuk is, waar een lamp gebruikt wordt, en waarom een automatisering niet liep.",
       "admins": "Alleen voor beheerders, en niet voor Assist, je spraakassistent.",
       "wink": "Eng krachtig. Nog steeds je homie.",
       "more": "Koppel je AI-app",
       "question": "Wat is er mis met mijn huis?",
-      "answer": "Spook 👻 vond twee dingen. De integratie Garden hub startte niet op, en blijft het opnieuw proberen. En drie batterijen zijn bijna leeg: de sensoren van de veranda, de buitentemperatuur en de schuur.",
+      "answer": "Spook vond twee dingen. De integratie Garden hub startte niet op, en blijft het opnieuw proberen. En drie batterijen zijn bijna leeg: de sensoren van de veranda, de buitentemperatuur en de schuur.",
       "sketch": "Een schets van een gesprek, geen screenshot."
     },
     "steps": {
-      "headline": "Zo werkt het spoken 🕯️",
+      "headline": "Zo werkt het spoken",
       "title": "Drie stappen tot gespookt.",
       "install": "Installeren",
       "installText": "Zoek Spook in de Marketplace van je Home Assistant en selecteer Installeren.",
       "setUp": "Stel het in",
       "setUpText": "Voeg de Spook-integratie toe, lees waarmee hij je begroet, en selecteer Verzend.",
       "see": "Kijk wat hij vindt",
-      "seeText": "Problemen verschijnen op je reparatiedashboard, en de nieuwe acties, triggers en voorwaarden zijn klaar voor gebruik. 👻",
+      "seeText": "Problemen verschijnen op je reparatiedashboard, en de nieuwe acties, triggers en voorwaarden zijn klaar voor gebruik.",
       "guide": "De hele installatiehandleiding"
     },
     "quotes": {
-      "headline": "Wat mensen zeggen 💬",
+      "headline": "Wat mensen zeggen",
       "title": "Geloof me niet op mijn woord.",
       "description": "{count} mensen op het forum, GitHub, Mastodon en meer. Woord voor woord, typfouten inbegrepen, elk met een link naar waar ze het zeiden."
     },
     "answers": {
-      "headline": "Eerlijke antwoorden 🙋",
+      "headline": "Eerlijke antwoorden",
       "title": "Nog niet overtuigd? Terecht.",
       "description": "Spook wordt niet ondersteund door het Home Assistant-project, en hij buigt een paar regels om te doen wat hij doet. Dit is wat dat voor jou betekent.",
       "all": "Alle eerlijke antwoorden"
@@ -527,7 +527,7 @@
     "title": "De rondleiding",
     "seoTitle": "Zie wat Spook doet in Home Assistant, in screenshots",
     "description": "Zie wat Spook doet in je Home Assistant voordat je hem installeert: de problemen die hij vindt, de automatiseringen die hij mogelijk maakt, en de rest van de gereedschapskist.",
-    "headline": "De rondleiding 🕯️",
+    "headline": "De rondleiding",
     "titleStart": "Zie het",
     "titleEnd": "voordat je installeert.",
     "intro": "Elke screenshot hier is een echte Home Assistant met Spook erin. {repairs} soorten problemen gevonden, {actions} acties om te gebruiken, en zo ziet dat eruit.",
@@ -545,20 +545,20 @@
     },
     "card": "Volg dit deel van de rondleiding",
     "more": {
-      "headline": "De rondleiding gaat verder 🕯️",
+      "headline": "De rondleiding gaat verder",
       "title": "Dit deel gezien? Er is meer.",
       "questions": {
         "safe": "Is het veilig?",
         "cost": "Wat kost het?",
         "remove": "Kom ik er weer vanaf?"
       },
-      "answersHeadline": "Eerlijke antwoorden 🙋",
+      "answersHeadline": "Eerlijke antwoorden",
       "answersText": "Wat het is, wat er stuk kan gaan, en wat er gebeurt als je hem verwijdert. Geen marketing."
     },
     "end": "Gratis en MIT-gelicenseerd. Installeer hem vanuit de Marketplace in je Home Assistant."
   },
   "answers": {
-    "headline": "Eerlijke antwoorden 🙋",
+    "headline": "Eerlijke antwoorden",
     "titleStart": "Voordat je installeert:",
     "titleEnd": "de eerlijke dingen.",
     "description": "Wat het is, wat het kost, wat er mis kan gaan, en hoe je er weer vanaf komt. Gevraagd door mensen voordat ze hem installeerden, beantwoord zonder de marketing.",

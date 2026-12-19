@@ -346,9 +346,9 @@ Un'azione è una cosa che un'automazione fa per te, come accendere una luce. Spo
 | Installare tutti gli aggiornamenti in una volta, tranne Home Assistant stesso | [`update.install_all`](/update#install-all-updates)                    |
 | Far rientrare il tuo telefono dopo troppe password sbagliate                  | [`http.unban_ip`](/http#unban-ip-address)                              |
 
-Le trovi nell'editor di automazione, in mezzo a tutte le altre. Quelle con un 👻 dopo il nome sono di Spook.
+Le trovi nell'editor di automazione, in mezzo a tutte le altre. Quelle con un dopo il nome sono di Spook.
 
-::screenshot{name="action-light-fade" alt="Lo strumento Azioni con Sfuma 👻 scelta e compilata con un esempio."}
+::screenshot{name="action-light-fade" alt="Lo strumento Azioni con Sfuma scelta e compilata con un esempio."}
 Questa alza la luminosità della lampada in camera da letto, piano piano, per mezz'ora. Senza codice.
 
 ::

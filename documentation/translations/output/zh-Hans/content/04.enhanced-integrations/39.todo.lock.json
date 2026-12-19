@@ -44,7 +44,7 @@
       "source": "cd16107f5204fbd0",
       "glossary": {
         "Add action": "添加动作",
-        "To-do list: Add items 👻": "待办事项清单: 添加事项 👻",
+        "To-do list: Add items": "待办事项清单: 添加事项",
         "Targets": "目标",
         "Items": "事项",
         "Due date": "到期日期",
@@ -89,7 +89,7 @@
       "source": "d982ce02d15fe53c",
       "glossary": {
         "Add action": "添加动作",
-        "To-do list: Set items status 👻": "待办事项清单: 设置事项状态 👻",
+        "To-do list: Set items status": "待办事项清单: 设置事项状态",
         "Targets": "目标",
         "Status": "状态",
         "Completed": "已完成",
@@ -131,7 +131,7 @@
       "source": "f549b83b430657e0",
       "glossary": {
         "Add action": "添加动作",
-        "To-do list: Move item 👻": "待办事项清单: 移动项目 👻",
+        "To-do list: Move item": "待办事项清单: 移动项目",
         "Targets": "目标",
         "Item": "项目",
         "Position": "位置",
@@ -174,7 +174,7 @@
       "source": "ba6f8165eb61de15",
       "glossary": {
         "Add action": "添加动作",
-        "To-do list: Copy items 👻": "待办事项清单: 复制事项 👻",
+        "To-do list: Copy items": "待办事项清单: 复制事项",
         "Targets": "目标",
         "Destination list": "目标清单",
         "Items": "事项",
@@ -220,7 +220,7 @@
       "source": "644382de55692a7d",
       "glossary": {
         "Add action": "添加动作",
-        "To-do list: Move items 👻": "待办事项清单: 移动事项 👻",
+        "To-do list: Move items": "待办事项清单: 移动事项",
         "Targets": "目标",
         "Destination list": "目标清单",
         "Items": "事项",
@@ -263,7 +263,7 @@
       "source": "4c9fc5ca6b79541a",
       "glossary": {
         "Add action": "添加动作",
-        "To-do list: Shift due 👻": "待办事项清单: 调整到期时间 👻",
+        "To-do list: Shift due": "待办事项清单: 调整到期时间",
         "Targets": "目标",
         "Duration": "持续时间",
         "Items": "事项",

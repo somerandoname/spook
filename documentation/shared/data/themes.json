@@ -20,7 +20,7 @@
   ],
   "themes": [
     {
-      "theme": "Spook 👻",
+      "theme": "Spook",
       "shot": "theme-spook",
       "kind": "spook-and-accessibility",
       "modes": ["light", "dark"],
@@ -32,7 +32,7 @@
       }
     },
     {
-      "theme": "Spook High Contrast 👻",
+      "theme": "Spook High Contrast",
       "shot": "theme-spook-high-contrast",
       "kind": "spook-and-accessibility",
       "modes": ["light", "dark"],
@@ -44,7 +44,7 @@
       }
     },
     {
-      "theme": "Home Assistant High Contrast 👻",
+      "theme": "Home Assistant High Contrast",
       "shot": "theme-home-assistant-high-contrast",
       "kind": "spook-and-accessibility",
       "modes": ["light", "dark"],
@@ -56,7 +56,7 @@
       }
     },
     {
-      "theme": "Spook Colour Blind Red-Green 👻",
+      "theme": "Spook Colour Blind Red-Green",
       "shot": "theme-spook-colour-blind-red-green",
       "kind": "spook-and-accessibility",
       "modes": ["light", "dark"],
@@ -68,7 +68,7 @@
       }
     },
     {
-      "theme": "Home Assistant Colour Blind Red-Green 👻",
+      "theme": "Home Assistant Colour Blind Red-Green",
       "shot": "theme-home-assistant-colour-blind-red-green",
       "kind": "spook-and-accessibility",
       "modes": ["light", "dark"],
@@ -80,7 +80,7 @@
       }
     },
     {
-      "theme": "Spook Colour Blind Blue-Yellow 👻",
+      "theme": "Spook Colour Blind Blue-Yellow",
       "shot": "theme-spook-colour-blind-blue-yellow",
       "kind": "spook-and-accessibility",
       "modes": ["light", "dark"],
@@ -92,7 +92,7 @@
       }
     },
     {
-      "theme": "Home Assistant Colour Blind Blue-Yellow 👻",
+      "theme": "Home Assistant Colour Blind Blue-Yellow",
       "shot": "theme-home-assistant-colour-blind-blue-yellow",
       "kind": "spook-and-accessibility",
       "modes": ["light", "dark"],
@@ -104,7 +104,7 @@
       }
     },
     {
-      "theme": "Spook Dimmed 👻",
+      "theme": "Spook Dimmed",
       "shot": "theme-spook-dimmed",
       "kind": "spook-and-accessibility",
       "modes": ["light", "dark"],
@@ -116,7 +116,7 @@
       }
     },
     {
-      "theme": "Home Assistant Dimmed 👻",
+      "theme": "Home Assistant Dimmed",
       "shot": "theme-home-assistant-dimmed",
       "kind": "spook-and-accessibility",
       "modes": ["light", "dark"],
@@ -128,7 +128,7 @@
       }
     },
     {
-      "theme": "Spook Midnight 👻",
+      "theme": "Spook Midnight",
       "shot": "theme-spook-midnight",
       "kind": "spook-and-accessibility",
       "modes": ["light", "dark"],
@@ -140,7 +140,7 @@
       }
     },
     {
-      "theme": "Home Assistant Midnight 👻",
+      "theme": "Home Assistant Midnight",
       "shot": "theme-home-assistant-midnight",
       "kind": "spook-and-accessibility",
       "modes": ["light", "dark"],
@@ -152,7 +152,7 @@
       }
     },
     {
-      "theme": "Solarized 👻",
+      "theme": "Solarized",
       "shot": "theme-solarized",
       "kind": "classic-palettes",
       "modes": ["light", "dark"],
@@ -164,7 +164,7 @@
       }
     },
     {
-      "theme": "Gruvbox 👻",
+      "theme": "Gruvbox",
       "shot": "theme-gruvbox",
       "kind": "classic-palettes",
       "modes": ["light", "dark"],
@@ -176,7 +176,7 @@
       }
     },
     {
-      "theme": "Nord 👻",
+      "theme": "Nord",
       "shot": "theme-nord",
       "kind": "classic-palettes",
       "modes": ["light", "dark"],
@@ -188,7 +188,7 @@
       }
     },
     {
-      "theme": "Tokyo Night 👻",
+      "theme": "Tokyo Night",
       "shot": "theme-tokyo-night",
       "kind": "classic-palettes",
       "modes": ["light", "dark"],
@@ -200,7 +200,7 @@
       }
     },
     {
-      "theme": "Shades of Purple 👻",
+      "theme": "Shades of Purple",
       "shot": "theme-shades-of-purple",
       "kind": "classic-palettes",
       "modes": ["light", "dark"],
@@ -212,7 +212,7 @@
       }
     },
     {
-      "theme": "Kanagawa 👻",
+      "theme": "Kanagawa",
       "shot": "theme-kanagawa",
       "kind": "classic-palettes",
       "modes": ["light", "dark"],
@@ -224,7 +224,7 @@
       }
     },
     {
-      "theme": "Everforest 👻",
+      "theme": "Everforest",
       "shot": "theme-everforest",
       "kind": "classic-palettes",
       "modes": ["light", "dark"],
@@ -236,7 +236,7 @@
       }
     },
     {
-      "theme": "Ayu 👻",
+      "theme": "Ayu",
       "shot": "theme-ayu",
       "kind": "classic-palettes",
       "modes": ["light", "dark"],
@@ -248,7 +248,7 @@
       }
     },
     {
-      "theme": "Night Owl 👻",
+      "theme": "Night Owl",
       "shot": "theme-night-owl",
       "kind": "classic-palettes",
       "modes": ["light", "dark"],
@@ -260,7 +260,7 @@
       }
     },
     {
-      "theme": "Dracula 👻",
+      "theme": "Dracula",
       "shot": "theme-dracula",
       "kind": "classic-palettes",
       "modes": ["light", "dark"],
@@ -272,7 +272,7 @@
       }
     },
     {
-      "theme": "Rosé Pine 👻",
+      "theme": "Rosé Pine",
       "shot": "theme-rose-pine",
       "kind": "classic-palettes",
       "modes": ["light", "dark"],
@@ -284,7 +284,7 @@
       }
     },
     {
-      "theme": "One Dark 👻",
+      "theme": "One Dark",
       "shot": "theme-one-dark",
       "kind": "classic-palettes",
       "modes": ["light", "dark"],
@@ -296,7 +296,7 @@
       }
     },
     {
-      "theme": "Synthwave 👻",
+      "theme": "Synthwave",
       "shot": "theme-synthwave",
       "kind": "neon-retro-and-calm",
       "modes": ["light", "dark"],
@@ -308,7 +308,7 @@
       }
     },
     {
-      "theme": "Cyberpunk 👻",
+      "theme": "Cyberpunk",
       "shot": "theme-cyberpunk",
       "kind": "neon-retro-and-calm",
       "modes": ["dark"],
@@ -319,7 +319,7 @@
       }
     },
     {
-      "theme": "Phosphor 👻",
+      "theme": "Phosphor",
       "shot": "theme-phosphor",
       "kind": "neon-retro-and-calm",
       "modes": ["dark"],
@@ -330,7 +330,7 @@
       }
     },
     {
-      "theme": "Blueprint 👻",
+      "theme": "Blueprint",
       "shot": "theme-blueprint",
       "kind": "neon-retro-and-calm",
       "modes": ["light", "dark"],
@@ -342,7 +342,7 @@
       }
     },
     {
-      "theme": "Paper 👻",
+      "theme": "Paper",
       "shot": "theme-paper",
       "kind": "neon-retro-and-calm",
       "modes": ["light", "dark"],
@@ -354,7 +354,7 @@
       }
     },
     {
-      "theme": "Soft 👻",
+      "theme": "Soft",
       "shot": "theme-soft",
       "kind": "neon-retro-and-calm",
       "modes": ["light", "dark"],
@@ -366,7 +366,7 @@
       }
     },
     {
-      "theme": "Halloween 👻",
+      "theme": "Halloween",
       "shot": "theme-halloween",
       "kind": "holidays-and-celebrations",
       "modes": ["dark"],
@@ -377,7 +377,7 @@
       }
     },
     {
-      "theme": "Christmas 👻",
+      "theme": "Christmas",
       "shot": "theme-christmas",
       "kind": "holidays-and-celebrations",
       "modes": ["light", "dark"],
@@ -389,7 +389,7 @@
       }
     },
     {
-      "theme": "New Year's Eve 👻",
+      "theme": "New Year's Eve",
       "shot": "theme-new-years-eve",
       "kind": "holidays-and-celebrations",
       "modes": ["dark"],
@@ -400,7 +400,7 @@
       }
     },
     {
-      "theme": "Easter 👻",
+      "theme": "Easter",
       "shot": "theme-easter",
       "kind": "holidays-and-celebrations",
       "modes": ["light", "dark"],
@@ -412,7 +412,7 @@
       }
     },
     {
-      "theme": "King's Day 👻",
+      "theme": "King's Day",
       "shot": "theme-kings-day",
       "kind": "holidays-and-celebrations",
       "modes": ["light", "dark"],
@@ -424,7 +424,7 @@
       }
     },
     {
-      "theme": "Lunar New Year 👻",
+      "theme": "Lunar New Year",
       "shot": "theme-lunar-new-year",
       "kind": "holidays-and-celebrations",
       "modes": ["light", "dark"],
@@ -436,7 +436,7 @@
       }
     },
     {
-      "theme": "Diwali 👻",
+      "theme": "Diwali",
       "shot": "theme-diwali",
       "kind": "holidays-and-celebrations",
       "modes": ["light", "dark"],
@@ -448,7 +448,7 @@
       }
     },
     {
-      "theme": "Ramadan and Eid 👻",
+      "theme": "Ramadan and Eid",
       "shot": "theme-ramadan-and-eid",
       "kind": "holidays-and-celebrations",
       "modes": ["light", "dark"],
@@ -460,7 +460,7 @@
       }
     },
     {
-      "theme": "Hanukkah 👻",
+      "theme": "Hanukkah",
       "shot": "theme-hanukkah",
       "kind": "holidays-and-celebrations",
       "modes": ["light", "dark"],
@@ -472,7 +472,7 @@
       }
     },
     {
-      "theme": "Valentine's Day 👻",
+      "theme": "Valentine's Day",
       "shot": "theme-valentines-day",
       "kind": "holidays-and-celebrations",
       "modes": ["light", "dark"],
@@ -484,7 +484,7 @@
       }
     },
     {
-      "theme": "Pride 👻",
+      "theme": "Pride",
       "shot": "theme-pride",
       "kind": "holidays-and-celebrations",
       "modes": ["light", "dark"],
@@ -496,7 +496,7 @@
       }
     },
     {
-      "theme": "Wedding 👻",
+      "theme": "Wedding",
       "shot": "theme-wedding",
       "kind": "holidays-and-celebrations",
       "modes": ["light", "dark"],
@@ -508,7 +508,7 @@
       }
     },
     {
-      "theme": "Birthday 👻",
+      "theme": "Birthday",
       "shot": "theme-birthday",
       "kind": "holidays-and-celebrations",
       "modes": ["light", "dark"],

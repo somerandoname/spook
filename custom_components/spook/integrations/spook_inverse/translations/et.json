@@ -7,7 +7,7 @@
                     "hide_source": "Peida lähteolem",
                     "name": "Nimi"
                 },
-                "title": "Pööra ümber 👻"
+                "title": "Pööra ümber"
             },
             "cover": {
                 "data": {
@@ -17,7 +17,7 @@
                     "inverse_tilt": "Pööra ümber kalle",
                     "name": "Nimi"
                 },
-                "title": "Pööra ümber 👻"
+                "title": "Pööra ümber"
             },
             "switch": {
                 "data": {
@@ -25,7 +25,7 @@
                     "name": "Nimi",
                     "entity_id": "Lähteolem"
                 },
-                "title": "Pööra ümber 👻"
+                "title": "Pööra ümber"
             },
             "valve": {
                 "data": {
@@ -33,11 +33,11 @@
                     "hide_source": "Peida lähteolem",
                     "name": "Nimi"
                 },
-                "title": "Pööra ümber 👻"
+                "title": "Pööra ümber"
             },
             "user": {
                 "description": "See abiline võimaldab olemi käitumist ümber pöörata. Näiteks pööra binaarandurite, kardinate, lülitite ja ventiilide avatud/suletud või sees/väljas ümber.",
-                "title": "Pööra ümber 👻",
+                "title": "Pööra ümber",
                 "menu_options": {
                     "binary_sensor": "Binaaranduri ümberpööramine",
                     "cover": "Kardina ümberpööramine",
@@ -55,7 +55,7 @@
                     "hide_source": "Peida lähteolem",
                     "name": "Nimi"
                 },
-                "title": "Pööra ümber 👻"
+                "title": "Pööra ümber"
             },
             "cover": {
                 "data": {
@@ -65,7 +65,7 @@
                     "inverse_tilt": "Pööra ümber kalle",
                     "name": "Nimi"
                 },
-                "title": "Pööra ümber 👻"
+                "title": "Pööra ümber"
             },
             "switch": {
                 "data": {
@@ -73,7 +73,7 @@
                     "hide_source": "Peida lähteolem",
                     "name": "Nimi"
                 },
-                "title": "Pööra ümber 👻"
+                "title": "Pööra ümber"
             },
             "valve": {
                 "data": {
@@ -81,9 +81,9 @@
                     "hide_source": "Peida lähteolem",
                     "name": "Nimi"
                 },
-                "title": "Pööra ümber 👻"
+                "title": "Pööra ümber"
             }
         }
     },
-    "title": "Pööra ümber 👻"
+    "title": "Pööra ümber"
 }

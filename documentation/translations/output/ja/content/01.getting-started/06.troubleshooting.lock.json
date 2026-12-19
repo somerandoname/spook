@@ -67,7 +67,7 @@
       "glossary": {
         "Unignore all": "すべての無視を解除",
         "Repairs": "修復",
-        "Repairs: Unignore all issues 👻": "Repairs: すべての問題の無視を解除 👻",
+        "Repairs: Unignore all issues": "Repairs: すべての問題の無視を解除",
         "action": "アクション",
         "automation": "オートメーション",
         "device": "デバイス",

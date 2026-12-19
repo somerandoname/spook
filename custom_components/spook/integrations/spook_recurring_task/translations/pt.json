@@ -20,7 +20,7 @@
                     "source": "Um sensor que vai somando, como o total de horas que uma bomba de calor já trabalhou. Conta isso em vez dos dias do calendário. Opcional."
                 },
                 "description": "Uma tarefa que se repete, como mudar o filtro de ar a cada 90 dias. Ficas com um sensor que diz quando está na altura de a fazer, e um botão para premir quando estiver feita.",
-                "title": "Tarefa recorrente 👻"
+                "title": "Tarefa recorrente"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Recomeçar a contar quando estiver feita, ou manter um ritmo certo.",
                     "source": "Um sensor que vai somando, como o total de horas que uma bomba de calor já trabalhou. Conta isso em vez dos dias do calendário. Opcional."
                 },
-                "title": "Tarefa recorrente 👻"
+                "title": "Tarefa recorrente"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Tarefa recorrente 👻"
+    "title": "Tarefa recorrente"
 }

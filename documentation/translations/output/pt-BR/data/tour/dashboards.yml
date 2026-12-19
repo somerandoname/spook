@@ -13,7 +13,7 @@ menu:
   description: Cartões, temas e ícones. Nada de YAML.
 
 hero:
-  headline: Bem ali, no seu dashboard 👻
+  headline: Bem ali, no seu dashboard
   title: Tudo o que precisa de você, em uma página.
   description: Baterias fracas, dispositivos que caíram, uma integração que falhou, uma automação adiada. O dashboard do Spook junta tudo e se preenche sozinho. Adicione, e não há nada para configurar. Um cartão sem nada para dizer não aparece.
   screenshot: spook-dashboard
@@ -43,7 +43,7 @@ sections:
     alt: Um dashboard no Home Assistant com o tema Spook, com as luzes da sala, da cozinha e do andar de cima em cartões Bloco.
     features:
       - title: Fácil de achar
-        description: Todos terminam em 👻, então você os encontra no seletor de temas na hora.
+        description: Todos terminam em, então você os encontra no seletor de temas na hora.
         icon: i-mdi-palette-outline
       - title: Para os seus olhos
         description: Versões de alto contraste, para daltonismo, atenuadas e meia-noite, para os seus olhos e a sua tela.

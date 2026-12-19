@@ -49,7 +49,7 @@
         "Wait": "待機",
         "Dry run": "ドライラン",
         "Add action": "アクションを追加",
-        "MQTT: Clear retained messages 👻": "MQTT: 保持メッセージをクリア 👻",
+        "MQTT: Clear retained messages": "MQTT: 保持メッセージをクリア",
         "Topic filter": "トピックフィルター",
         "Save": "保存",
         "Attribute": "属性",

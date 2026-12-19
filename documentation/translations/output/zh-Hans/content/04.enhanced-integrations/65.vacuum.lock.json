@@ -48,8 +48,8 @@
       "source": "63cd3b99c097b573",
       "glossary": {
         "Add action": "添加动作",
-        "Vacuum: Next fan speed 👻": "扫地机: 下一个风速 👻",
-        "Vacuum: Previous fan speed 👻": "扫地机: 上一个风速 👻",
+        "Vacuum: Next fan speed": "扫地机: 下一个风速",
+        "Vacuum: Previous fan speed": "扫地机: 上一个风速",
         "Targets": "目标",
         "Cycle": "循环",
         "Options": "选项",
@@ -94,7 +94,7 @@
       "source": "121956c27a722513",
       "glossary": {
         "Add action": "添加动作",
-        "Vacuum: Get segments 👻": "扫地机: 获取分区 👻",
+        "Vacuum: Get segments": "扫地机: 获取分区",
         "Targets": "目标",
         "Response variable": "响应变量",
         "Save": "保存",

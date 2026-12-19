@@ -5,31 +5,31 @@ change-template: "- $CHANGE_TITLE @$CHANGE_AUTHOR ($CHANGE_REFERENCE)"
 sort-direction: ascending
 
 categories:
-  - title: "🚨 Breaking changes"
+  - title: "Breaking changes"
     labels:
       - "breaking-change"
-  - title: "✨ New features"
+  - title: "New features"
     labels:
       - "new-feature"
-  - title: "🐛 Bug fixes"
+  - title: "Bug fixes"
     labels:
       - "bugfix"
-  - title: "🚀 Enhancements"
+  - title: "Enhancements"
     labels:
       - "enhancement"
       - "refactor"
       - "performance"
-  - title: "🧰 Maintenance"
+  - title: "Maintenance"
     labels:
       - "maintenance"
       - "ci"
-  - title: "📚 Documentation"
+  - title: "Documentation"
     labels:
       - "documentation"
-  - title: "🌍 Translations"
+  - title: "Translations"
     labels:
       - "translations"
-  - title: "⬆️ Dependency updates"
+  - title: "Dependency updates"
     collapse-after: 5
     labels:
       - "dependencies"
@@ -57,9 +57,9 @@ version-resolver:
   default: patch
 
 template: |
-  Enjoying Spook? 👻 A ⭐ on [GitHub](https://github.com/frenck/spook) lets others know Spook is actually pretty great. [Sponsoring Frenck](https://github.com/sponsors/frenck) keeps this ghost well fed. And his free bi-weekly [newsletter](https://frenck.dev/newsletter/) keeps your inner ghost well fed.
+  Enjoying Spook? A on [GitHub](https://github.com/frenck/spook) lets others know Spook is actually pretty great. [Sponsoring Frenck](https://github.com/sponsors/frenck) keeps this ghost well fed. And his free bi-weekly [newsletter](https://frenck.dev/newsletter/) keeps your inner ghost well fed.
 
-  # 👻👻👻👻👻👻👻👻👻👻
+  #
 
   Release notes go here.
 
@@ -88,8 +88,8 @@ template: |
   Blogging my personal ramblings at <a href="https://frenck.dev">frenck.dev</a>
   Or subscribe to my bi-weekly newsletter: https://frenck.dev/newsletter
 
-  # 👻👻👻👻👻👻👻👻👻👻
+  #
 
   $CHANGES
 
-  # 👻👻👻👻👻👻👻👻👻👻
+  #

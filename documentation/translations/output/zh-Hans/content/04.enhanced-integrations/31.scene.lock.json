@@ -52,7 +52,7 @@
       "source": "b5ddaeb6339e11ac",
       "glossary": {
         "Add action": "添加动作",
-        "Scene: Snapshot 👻": "场景: 快照 👻",
+        "Scene: Snapshot": "场景: 快照",
         "Targets": "目标",
         "Snapshot ID": "快照 ID",
         "Save": "保存",
@@ -100,7 +100,7 @@
       "source": "2905ca2d40ff5838",
       "glossary": {
         "Add action": "添加动作",
-        "Scene: Restore 👻": "场景: 恢复 👻",
+        "Scene: Restore": "场景: 恢复",
         "Snapshot ID": "快照 ID",
         "Transition": "过渡",
         "Save": "保存",
@@ -144,7 +144,7 @@
       "source": "497cae403a4dc833",
       "glossary": {
         "Add action": "添加动作",
-        "Scene: Forget 👻": "场景: 遗忘 👻",
+        "Scene: Forget": "场景: 遗忘",
         "Snapshot ID": "快照 ID",
         "Save": "保存",
         "Attribute": "属性",

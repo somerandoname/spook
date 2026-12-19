@@ -53,7 +53,7 @@
       "source": "880e4c90402e1eb2",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Create a floor 👻": "Home Assistant Core Integration: 创建楼层 👻",
+        "Home Assistant Core Integration: Create a floor": "Home Assistant Core Integration: 创建楼层",
         "Name": "名称",
         "Icon": "图标",
         "Level": "层数",
@@ -99,7 +99,7 @@
       "source": "b1ad1f41d72a5747",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Update a floor 👻": "Home Assistant Core Integration: 更新楼层 👻",
+        "Home Assistant Core Integration: Update a floor": "Home Assistant Core Integration: 更新楼层",
         "Floor ID": "楼层 ID",
         "Name": "名称",
         "Aliases": "别名",
@@ -147,7 +147,7 @@
       "source": "7a87c0eda856715b",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Delete a floor 👻": "Home Assistant Core Integration: 删除楼层 👻",
+        "Home Assistant Core Integration: Delete a floor": "Home Assistant Core Integration: 删除楼层",
         "Floor ID": "楼层 ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -188,7 +188,7 @@
       "source": "7aebdc9968b31b09",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Add an alias to a floor 👻": "Home Assistant Core Integration: 为楼层添加别名 👻",
+        "Home Assistant Core Integration: Add an alias to a floor": "Home Assistant Core Integration: 为楼层添加别名",
         "Floor ID": "楼层 ID",
         "Alias": "别名",
         "Save": "保存",
@@ -230,7 +230,7 @@
       "source": "7a7df9e86d9f2a3e",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Remove an alias from a floor 👻": "Home Assistant Core Integration: 从楼层移除别名 👻",
+        "Home Assistant Core Integration: Remove an alias from a floor": "Home Assistant Core Integration: 从楼层移除别名",
         "Floor ID": "楼层 ID",
         "Alias": "别名",
         "Save": "保存",
@@ -272,7 +272,7 @@
       "source": "e312d902165c252d",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Sets aliases for a floor 👻": "Home Assistant Core Integration: 设置楼层别名 👻",
+        "Home Assistant Core Integration: Sets aliases for a floor": "Home Assistant Core Integration: 设置楼层别名",
         "Floor ID": "楼层 ID",
         "Aliases": "别名",
         "Save": "保存",
@@ -314,7 +314,7 @@
       "source": "c9088a655007aa1d",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Add an area to a floor 👻": "Home Assistant Core Integration: 将区域添加到楼层 👻",
+        "Home Assistant Core Integration: Add an area to a floor": "Home Assistant Core Integration: 将区域添加到楼层",
         "Floor ID": "楼层 ID",
         "Area ID": "区域 ID",
         "Save": "保存",
@@ -358,7 +358,7 @@
       "source": "7c67d4062ae900fd",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Remove an area from a floor 👻": "Home Assistant Core Integration: 从楼层移除区域 👻",
+        "Home Assistant Core Integration: Remove an area from a floor": "Home Assistant Core Integration: 从楼层移除区域",
         "Area ID": "区域 ID",
         "Save": "保存",
         "Attribute": "属性",

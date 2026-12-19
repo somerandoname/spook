@@ -24,7 +24,7 @@
                     "target": "Entity, zařízení, oblasti, patra nebo štítky. Skryté, konfigurační a diagnostické entity se počítají, jen když je vyberete ručně nebo když jsou členy vybrané skupiny. U skupiny se počítají její členové, nikdy ona sama."
                 },
                 "description": "Tento pomocník počítá entity, které odpovídají pravidlu: kolik světel svítí, kolik oken je otevřených nebo co všechno je nedostupné. Dostanete senzor s počtem a binární senzor, který je zapnutý, když se započítá aspoň jedna entita.",
-                "title": "Počet 👻"
+                "title": "Počet"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "Pro volbu „Je v jednom z těchto stavů“, například `on` nebo `open`.",
                     "target": "Entity, zařízení, oblasti, patra nebo štítky. Skryté, konfigurační a diagnostické entity se počítají, jen když je vyberete ručně nebo když jsou členy vybrané skupiny. U skupiny se počítají její členové, nikdy ona sama."
                 },
-                "title": "Počet 👻"
+                "title": "Počet"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Počet 👻"
+    "title": "Počet"
 }

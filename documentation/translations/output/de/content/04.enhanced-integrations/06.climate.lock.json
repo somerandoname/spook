@@ -43,7 +43,7 @@
       "source": "8c9dab759a4a116b",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Climate: Increase temperature 👻": "Klima: Temperatur erhöhen 👻",
+        "Climate: Increase temperature": "Klima: Temperatur erhöhen",
         "Targets": "Ziele",
         "Step": "Schritt",
         "Save": "Speichern",
@@ -71,7 +71,7 @@
       "source": "ff22daa4d903b465",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Climate: Decrease temperature 👻": "Klima: Temperatur verringern 👻",
+        "Climate: Decrease temperature": "Klima: Temperatur verringern",
         "Targets": "Ziele",
         "Step": "Schritt",
         "Save": "Speichern",
@@ -97,7 +97,7 @@
       "source": "a7f563c9e1fa5f6c",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Climate: Increase humidity 👻": "Klima: Luftfeuchtigkeit erhöhen 👻",
+        "Climate: Increase humidity": "Klima: Luftfeuchtigkeit erhöhen",
         "Targets": "Ziele",
         "Step": "Schritt",
         "Save": "Speichern",
@@ -121,7 +121,7 @@
       "source": "79c17d9ad14a42ca",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Climate: Decrease humidity 👻": "Klima: Luftfeuchtigkeit verringern 👻",
+        "Climate: Decrease humidity": "Klima: Luftfeuchtigkeit verringern",
         "Targets": "Ziele",
         "Step": "Schritt",
         "Save": "Speichern",
@@ -144,7 +144,7 @@
       "source": "0ad5a684076800ab",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Climate: Set HVAC mode for 👻": "Klima: HLK-Betriebsart setzen für 👻",
+        "Climate: Set HVAC mode for": "Klima: HLK-Betriebsart setzen für",
         "Targets": "Ziele",
         "HVAC mode": "HLK-Betriebsart",
         "Duration": "Dauer",
@@ -171,7 +171,7 @@
       "source": "0e648faa0240a236",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Climate: Turn on for 👻": "Klima: Einschalten für 👻",
+        "Climate: Turn on for": "Klima: Einschalten für",
         "Targets": "Ziele",
         "Duration": "Dauer",
         "Save": "Speichern",
@@ -197,7 +197,7 @@
       "source": "0afed51143398505",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Climate: Turn off for 👻": "Klima: Ausschalten für 👻",
+        "Climate: Turn off for": "Klima: Ausschalten für",
         "Targets": "Ziele",
         "Duration": "Dauer",
         "Save": "Speichern",
@@ -223,8 +223,8 @@
       "source": "4bf34660e2031292",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Climate: Next preset mode 👻": "Klima: Nächste Voreinstellung 👻",
-        "Climate: Previous preset mode 👻": "Klima: Vorherige Voreinstellung 👻",
+        "Climate: Next preset mode": "Klima: Nächste Voreinstellung",
+        "Climate: Previous preset mode": "Klima: Vorherige Voreinstellung",
         "Targets": "Ziele",
         "Cycle": "Umlaufend",
         "Options": "Optionen",
@@ -252,8 +252,8 @@
       "glossary": {
         "Options": "Optionen",
         "Add action": "Aktion hinzufügen",
-        "Climate: Next HVAC mode 👻": "Klima: Nächste HLK-Betriebsart 👻",
-        "Climate: Previous HVAC mode 👻": "Klima: Vorherige HLK-Betriebsart 👻",
+        "Climate: Next HVAC mode": "Klima: Nächste HLK-Betriebsart",
+        "Climate: Previous HVAC mode": "Klima: Vorherige HLK-Betriebsart",
         "Targets": "Ziele",
         "Cycle": "Umlaufend",
         "Save": "Speichern",
@@ -275,8 +275,8 @@
       "source": "9b912fb625f8f635",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Climate: Next fan mode 👻": "Klima: Nächster Lüftermodus 👻",
-        "Climate: Previous fan mode 👻": "Klima: Vorheriger Lüftermodus 👻",
+        "Climate: Next fan mode": "Klima: Nächster Lüftermodus",
+        "Climate: Previous fan mode": "Klima: Vorheriger Lüftermodus",
         "Targets": "Ziele",
         "Cycle": "Umlaufend",
         "Options": "Optionen",
@@ -303,8 +303,8 @@
       "source": "3a894c342a8cb2bc",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Climate: Next swing mode 👻": "Klima: Nächste Oszillationsart 👻",
-        "Climate: Previous swing mode 👻": "Klima: Vorherige Oszillationsart 👻",
+        "Climate: Next swing mode": "Klima: Nächste Oszillationsart",
+        "Climate: Previous swing mode": "Klima: Vorherige Oszillationsart",
         "Targets": "Ziele",
         "Cycle": "Umlaufend",
         "Options": "Optionen",
@@ -332,8 +332,8 @@
       "source": "13ca4031260fcbfe",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Climate: Next horizontal swing mode 👻": "Klima: Nächste horizontale Oszillationsart 👻",
-        "Climate: Previous horizontal swing mode 👻": "Klima: Vorherige horizontale Oszillationsart 👻",
+        "Climate: Next horizontal swing mode": "Klima: Nächste horizontale Oszillationsart",
+        "Climate: Previous horizontal swing mode": "Klima: Vorherige horizontale Oszillationsart",
         "Targets": "Ziele",
         "Cycle": "Umlaufend",
         "Options": "Optionen",

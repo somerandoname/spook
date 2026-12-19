@@ -579,10 +579,10 @@
   },
   "config": {
     "abort": {
-      "already_spooked": "Spook is already haunting this place 👻\n\nOne ghost per house is plenty. You can find Spook under [Devices & services](/config/integrations/integration/spook).",
-      "enabled_existing": "Spook is awake again 👻\n\nGive it a moment to look around. Anything it finds shows up under [Repairs](/config/repairs).",
-      "enable_failed": "Spook would not wake up 👻\n\nTry switching it back on yourself under [Devices & services](/config/integrations/integration/spook).",
-      "kept_sleeping": "Spook stays asleep 👻\n\nMiss it? You can wake it up any time under [Devices & services](/config/integrations/integration/spook).",
+      "already_spooked": "Spook is already haunting this place\n\nOne ghost per house is plenty. You can find Spook under [Devices & services](/config/integrations/integration/spook).",
+      "enabled_existing": "Spook is awake again\n\nGive it a moment to look around. Anything it finds shows up under [Repairs](/config/repairs).",
+      "enable_failed": "Spook would not wake up\n\nTry switching it back on yourself under [Devices & services](/config/integrations/integration/spook).",
+      "kept_sleeping": "Spook stays asleep\n\nMiss it? You can wake it up any time under [Devices & services](/config/integrations/integration/spook).",
       "not_needed": "Nothing to set up here anymore: something else has this device covered.",
       "handed_off": "The setup of {name} takes it from here.",
       "not_accepted": "{name} is installed, but it did not accept this device: {reason}\n\nSpook does not suggest it for this device again until Home Assistant restarts.",
@@ -598,7 +598,7 @@
       "no_infrared_emitter": "{name} sends its commands through an infrared emitter, and Home Assistant has none right now. Once it has one, find {name} under **Settings** > **Devices & services** to set it up."
     },
     "create_entry": {
-      "welcome": "I am in 👻\n\nGive me a few minutes to look around. I will probably find a few things. They were already there. Nothing broke today. You find them under [Repairs](/config/repairs).\n\nWant to see how your home is doing, with a number? [Open my panel](/spook). Later, you find it as **Spook** in the sidebar. Not there? Go to **Settings** > **Devices & services** > **Spook**, and select **Spook settings**.\n\nNew to me? [Your first ten minutes]({documentation_url}/usage) shows you around."
+      "welcome": "I am in\n\nGive me a few minutes to look around. I will probably find a few things. They were already there. Nothing broke today. You find them under [Repairs](/config/repairs).\n\nWant to see how your home is doing, with a number? [Open my panel](/spook). Later, you find it as **Spook** in the sidebar. Not there? Go to **Settings** > **Devices & services** > **Spook**, and select **Spook settings**.\n\nNew to me? [Your first ten minutes]({documentation_url}/usage) shows you around."
     },
     "error": {
       "not_installed": "{name} is not installed yet. Install it in the Marketplace first, then select Continue."
@@ -610,11 +610,11 @@
     },
     "step": {
       "user": {
-        "title": "Boo! I am Spook, your homie 👻",
+        "title": "Boo! I am Spook, your homie",
         "description": "I look through your Home Assistant for ghosts: things your automations, scripts and dashboards still use, but that are gone. And for leftovers nobody cleaned up. What I find, you find under Repairs.\n\nI also bring extra actions, triggers, conditions and helpers for your automations.\n\nOne honest thing: I am not part of Home Assistant itself. If something acts odd after you let me in, [tell me]({issue_tracker_url}).\n\nShall I float in?"
       },
       "already_configured": {
-        "title": "Spook is sleeping 👻",
+        "title": "Spook is sleeping",
         "description": "Spook is already set up, but someone switched it off. Wake it up?",
         "menu_options": {
           "enable_existing": "Wake Spook up",
@@ -1436,7 +1436,7 @@
       "message": "Give a minimum, a maximum or a step to change."
     },
     "spooked": {
-      "message": "Spooked! 👻"
+      "message": "Spooked!"
     },
     "time_zone_in_yaml": {
       "message": "Cannot change the time zone to {time_zone}: the general settings of this Home Assistant are set in configuration.yaml, under `homeassistant:`. Change it there, or take those settings out of configuration.yaml to change them in the settings and with this action."
@@ -1805,102 +1805,102 @@
   "issues": {
     "alert_unknown_entity_references": {
       "title": "{alert} watches an entity that is gone",
-      "description": "{alert} (`{entity_id}`) watches an entity I couldn't find.\n\n{entities}\n\nThe alert stays quiet even when you would expect it to fire.\n\nIn the `alert:` section of your configuration, point the alert at the entity you want it to watch.\n\nSpook 👻 Your homie."
+      "description": "{alert} (`{entity_id}`) watches an entity I couldn't find.\n\n{entities}\n\nThe alert stays quiet even when you would expect it to fire.\n\nIn the `alert:` section of your configuration, point the alert at the entity you want it to watch.\n\nSpook Your homie."
     },
     "alert_unknown_notifiers": {
       "title": "{alert} sends notifications through actions that are gone",
-      "description": "{alert} (`{entity_id}`) sends notifications through actions I couldn't find.\n\n{notifiers}\n\nThe alert still fires, but these notifications never arrive.\n\nIn the alert's `notifiers:` list, pick the replacement notification actions or take the old ones out.\n\nSpook 👻 Your homie."
+      "description": "{alert} (`{entity_id}`) sends notifications through actions I couldn't find.\n\n{notifiers}\n\nThe alert still fires, but these notifications never arrive.\n\nIn the alert's `notifiers:` list, pick the replacement notification actions or take the old ones out.\n\nSpook Your homie."
     },
     "automation_limited_template_functions": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) uses template functions in a place where templates cannot use them.\n\n{limited_functions}\n\nA few templates are worked out where nothing in your home can be looked up: the `trigger_variables`, parts of a trigger like the `at` of a time trigger, a templated `enabled`, and the triggers of a `wait_for_trigger`. There, these fail every time. In `trigger_variables`, the automation never runs. In a trigger, that trigger never fires.\n\n[Edit the automation]({edit}). For the `trigger_variables` and the triggers, use a fixed value, or trigger on what changes instead. For the `enabled` of a condition, put a template condition next to it. For a `wait_for_trigger`, work the value out in a `variables` step before it.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) uses template functions in a place where templates cannot use them.\n\n{limited_functions}\n\nA few templates are worked out where nothing in your home can be looked up: the `trigger_variables`, parts of a trigger like the `at` of a time trigger, a templated `enabled`, and the triggers of a `wait_for_trigger`. There, these fail every time. In `trigger_variables`, the automation never runs. In a trigger, that trigger never fires.\n\n[Edit the automation]({edit}). For the `trigger_variables` and the triggers, use a fixed value, or trigger on what changes instead. For the `enabled` of a condition, put a template condition next to it. For a `wait_for_trigger`, work the value out in a `variables` step before it.\n\nSpook Your homie.",
       "title": "{automation} uses template functions where they cannot work"
     },
     "automation_never_true_templates": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) has templates that can never pass, whatever happens in your home.\n\n{templates}\n\nThe way they are written, they never come out as `true`. A condition with one never passes, a trigger never fires, and a wait only ends on its timeout. In a `not_to` or `not_from`, they skip nothing.\n\nUsually it is quotes around the template, missing curly braces, or `on` where a condition needs `true`. Learn more lists every cause.\n\n[Edit the automation]({edit}) and make each template give `true` when it should pass. A state trigger or state condition never renders a template in its `to`, `from`, `not_to`, `not_from` or `state`: use a template trigger or condition there instead.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) has templates that can never pass, whatever happens in your home.\n\n{templates}\n\nThe way they are written, they never come out as `true`. A condition with one never passes, a trigger never fires, and a wait only ends on its timeout. In a `not_to` or `not_from`, they skip nothing.\n\nUsually it is quotes around the template, missing curly braces, or `on` where a condition needs `true`. Learn more lists every cause.\n\n[Edit the automation]({edit}) and make each template give `true` when it should pass. A state trigger or state condition never renders a template in its `to`, `from`, `not_to`, `not_from` or `state`: use a template trigger or condition there instead.\n\nSpook Your homie.",
       "title": "{automation} has templates that can never pass"
     },
     "automation_split_device_event_triggers": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) has event triggers that wait for a device Home Assistant split into one device per integration.\n\n{split_device_event_triggers}\n\nSince Home Assistant 2026.8, each part has an ID of its own, and the events come with the new ID. These triggers never fire.\n\n[Edit the automation]({edit}) and, in the event data of each trigger, replace the old `device_id` with the new one listed above. Do the same for any `wait_for_trigger` in the actions.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) has event triggers that wait for a device Home Assistant split into one device per integration.\n\n{split_device_event_triggers}\n\nSince Home Assistant 2026.8, each part has an ID of its own, and the events come with the new ID. These triggers never fire.\n\n[Edit the automation]({edit}) and, in the event data of each trigger, replace the old `device_id` with the new one listed above. Do the same for any `wait_for_trigger` in the actions.\n\nSpook Your homie.",
       "title": "{automation} waits for events from devices that were split"
     },
     "automation_split_device_references": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) uses devices Home Assistant split into one device per integration.\n\n{split_devices}\n\nSince Home Assistant 2026.8, a device that belonged to more than one integration is one device per integration, each with an ID of its own. For now the old ID still reaches the new devices, so this keeps working until Home Assistant 2027.8.\n\n[Edit the automation]({edit}) and pick the device again: the editor offers the one that took its place.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) uses devices Home Assistant split into one device per integration.\n\n{split_devices}\n\nSince Home Assistant 2026.8, a device that belonged to more than one integration is one device per integration, each with an ID of its own. For now the old ID still reaches the new devices, so this keeps working until Home Assistant 2027.8.\n\n[Edit the automation]({edit}) and pick the device again: the editor offers the one that took its place.\n\nSpook Your homie.",
       "title": "{automation} uses devices that were split"
     },
     "automation_state_compared_with_number": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) has templates that compare a state with a number, or with `true` or `false`.\n\n{states_compared}\n\nA state is always text, even when it looks like a number. So the check always comes out the same, and the trigger, condition or step it is in never does what it reads like.\n\n[Edit the automation]({edit}) and compare with text, like `is_state('switch.kitchen', 'on')`, or turn the state into a number first: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) has templates that compare a state with a number, or with `true` or `false`.\n\n{states_compared}\n\nA state is always text, even when it looks like a number. So the check always comes out the same, and the trigger, condition or step it is in never does what it reads like.\n\n[Edit the automation]({edit}) and compare with text, like `is_state('switch.kitchen', 'on')`, or turn the state into a number first: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Your homie.",
       "title": "{automation} compares states with numbers"
     },
     "automation_state_used_as_number": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) has templates that do math with a state as it is.\n\n{states_as_numbers}\n\nA state is always text, even when it looks like a number. The template stops on it, so the trigger, condition or step it is in fails every time.\n\n[Edit the automation]({edit}) and turn the state into a number first, with a default for when it is not one: `states('sensor.temperature') | float(0) > 20`, or `| int(0)` for whole numbers.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) has templates that do math with a state as it is.\n\n{states_as_numbers}\n\nA state is always text, even when it looks like a number. The template stops on it, so the trigger, condition or step it is in fails every time.\n\n[Edit the automation]({edit}) and turn the state into a number first, with a default for when it is not one: `states('sensor.temperature') | float(0) > 20`, or `| int(0)` for whole numbers.\n\nSpook Your homie.",
       "title": "{automation} uses states as numbers"
     },
     "automation_unknown_attribute_references": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) reads attributes I couldn't find.\n\n{attributes}\n\nA check for one of these attributes can miss a change. A template reading it gets no value.\n\n[Edit the automation]({edit}) and use an attribute the entity provides.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) reads attributes I couldn't find.\n\n{attributes}\n\nA check for one of these attributes can miss a change. A template reading it gets no value.\n\n[Edit the automation]({edit}) and use an attribute the entity provides.\n\nSpook Your homie.",
       "title": "{automation} reads attributes I couldn't find"
     },
     "automation_unknown_area_references": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) uses areas I couldn't find in your home.\n\n{areas}\n\nThese areas no longer tell a step which devices to use.\n\n[Edit the automation]({edit}) and pick the areas you meant, or remove the old ones.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) uses areas I couldn't find in your home.\n\n{areas}\n\nThese areas no longer tell a step which devices to use.\n\n[Edit the automation]({edit}) and pick the areas you meant, or remove the old ones.\n\nSpook Your homie.",
       "title": "{automation} uses areas that are gone"
     },
     "automation_unknown_condition_references": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) uses conditions I couldn't find.\n\n{conditions}\n\nHome Assistant cannot load this automation while a condition type is missing.\n\n[Edit the automation]({edit}) and choose another condition, or restore the integration that provided it.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) uses conditions I couldn't find.\n\n{conditions}\n\nHome Assistant cannot load this automation while a condition type is missing.\n\n[Edit the automation]({edit}) and choose another condition, or restore the integration that provided it.\n\nSpook Your homie.",
       "title": "{automation} uses conditions I couldn't find"
     },
     "automation_unknown_config_entry_references": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) has actions that cannot use the integrations picked for them.\n\n{config_entries}\n\nI found a choice that is gone or belongs to a different integration. A step using it cannot run.\n\n[Edit the automation]({edit}) and pick the integration again in each affected action.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) has actions that cannot use the integrations picked for them.\n\n{config_entries}\n\nI found a choice that is gone or belongs to a different integration. A step using it cannot run.\n\n[Edit the automation]({edit}) and pick the integration again in each affected action.\n\nSpook Your homie.",
       "title": "{automation} has actions that need you to pick an integration again"
     },
     "automation_unknown_device_references": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) uses devices I couldn't find in your home.\n\n{devices}\n\nSteps that use these devices can no longer reach them.\n\n[Edit the automation]({edit}) and pick the replacement devices, or remove the steps that no longer apply.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) uses devices I couldn't find in your home.\n\n{devices}\n\nSteps that use these devices can no longer reach them.\n\n[Edit the automation]({edit}) and pick the replacement devices, or remove the steps that no longer apply.\n\nSpook Your homie.",
       "title": "{automation} uses devices that are gone"
     },
     "automation_unknown_entity_references": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) still uses entity names I couldn't find in your home.\n\n{entities}\n\nSteps that use these names can no longer reach their targets.\n\n[Edit the automation]({edit}) and pick what took their place, or remove them from the steps that use them.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) still uses entity names I couldn't find in your home.\n\n{entities}\n\nSteps that use these names can no longer reach their targets.\n\n[Edit the automation]({edit}) and pick what took their place, or remove them from the steps that use them.\n\nSpook Your homie.",
       "title": "{automation} uses things that are gone"
     },
     "automation_unknown_floor_references": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) uses floors I couldn't find in your home.\n\n{floors}\n\nThese floors no longer tell a step which devices to use.\n\n[Edit the automation]({edit}) and pick the floors you meant, or remove the old ones.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) uses floors I couldn't find in your home.\n\n{floors}\n\nThese floors no longer tell a step which devices to use.\n\n[Edit the automation]({edit}) and pick the floors you meant, or remove the old ones.\n\nSpook Your homie.",
       "title": "{automation} uses floors that are gone"
     },
     "automation_unknown_icons": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) uses icons I couldn't find.\n\n{icons}\n\nThese icons show up as empty spots.\n\n[Edit the automation]({edit}) and pick replacements from the icon picker.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) uses icons I couldn't find.\n\n{icons}\n\nThese icons show up as empty spots.\n\n[Edit the automation]({edit}) and pick replacements from the icon picker.\n\nSpook Your homie.",
       "title": "{automation} uses icons I couldn't find"
     },
     "automation_unknown_label_references": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) uses labels I couldn't find in your home.\n\n{labels}\n\nSteps that use these labels can no longer find things by those labels.\n\n[Edit the automation]({edit}) and pick the labels you meant, or remove the old ones.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) uses labels I couldn't find in your home.\n\n{labels}\n\nSteps that use these labels can no longer find things by those labels.\n\n[Edit the automation]({edit}) and pick the labels you meant, or remove the old ones.\n\nSpook Your homie.",
       "title": "{automation} uses labels that are gone"
     },
     "automation_unknown_service_references": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) calls actions I couldn't find in Home Assistant.\n\n{services}\n\nA step that calls one of these actions cannot run it.\n\n[Edit the automation]({edit}) and pick the replacement actions, or restore the integration that provided them.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) calls actions I couldn't find in Home Assistant.\n\n{services}\n\nA step that calls one of these actions cannot run it.\n\n[Edit the automation]({edit}) and pick the replacement actions, or restore the integration that provided them.\n\nSpook Your homie.",
       "title": "{automation} calls actions that are gone"
     },
     "automation_unknown_state_references": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) checks for states I haven't seen.\n\n{states}\n\nA trigger waiting for one of these states may never fire. A condition looking for it may never pass.\n\n[Edit the automation]({edit}) and check the spelling against the entity's actual state. `On` and `on` are different.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) checks for states I haven't seen.\n\n{states}\n\nA trigger waiting for one of these states may never fire. A condition looking for it may never pass.\n\n[Edit the automation]({edit}) and check the spelling against the entity's actual state. `On` and `on` are different.\n\nSpook Your homie.",
       "title": "{automation} checks for states I haven't seen"
     },
     "automation_unknown_template_functions": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) has templates that call functions Home Assistant does not have.\n\n{functions}\n\nA template stops when it gets to one of these, so the trigger, condition or step it is in fails every time.\n\nUsually it is a typo, like `state()` where `states()` was meant, or a function of an integration that is no longer installed.\n\n[Edit the automation]({edit}) and use a function Home Assistant has, or install the integration that adds it again.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) has templates that call functions Home Assistant does not have.\n\n{functions}\n\nA template stops when it gets to one of these, so the trigger, condition or step it is in fails every time.\n\nUsually it is a typo, like `state()` where `states()` was meant, or a function of an integration that is no longer installed.\n\n[Edit the automation]({edit}) and use a function Home Assistant has, or install the integration that adds it again.\n\nSpook Your homie.",
       "title": "{automation} calls template functions Home Assistant does not have"
     },
     "automation_unknown_template_variables": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) has templates that read names nothing gives a value.\n\n{variables}\n\nSuch a name comes out empty, so a comparison with it ends the same way every time. Read one level deeper, like `sensor.temperature`, and the template stops.\n\nUsually it is text without quotes, like `off` where `'off'` was meant, or a variable the automation never sets.\n\n[Edit the automation]({edit}) and put quotes around the text, or give the variable a value under `variables`.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) has templates that read names nothing gives a value.\n\n{variables}\n\nSuch a name comes out empty, so a comparison with it ends the same way every time. Read one level deeper, like `sensor.temperature`, and the template stops.\n\nUsually it is text without quotes, like `off` where `'off'` was meant, or a variable the automation never sets.\n\n[Edit the automation]({edit}) and put quotes around the text, or give the variable a value under `variables`.\n\nSpook Your homie.",
       "title": "{automation} reads template variables that never get a value"
     },
     "automation_unknown_trigger_id_references": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) checks for IDs I couldn't find on any of its triggers.\n\n{trigger_ids}\n\nNone of its triggers has these IDs, so a condition waiting for one cannot match it.\n\n[Edit the automation]({edit}) and use the ID of an existing trigger, or give the intended trigger the matching ID.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) checks for IDs I couldn't find on any of its triggers.\n\n{trigger_ids}\n\nNone of its triggers has these IDs, so a condition waiting for one cannot match it.\n\n[Edit the automation]({edit}) and use the ID of an existing trigger, or give the intended trigger the matching ID.\n\nSpook Your homie.",
       "title": "{automation} checks for trigger IDs it never sends"
     },
     "automation_unknown_trigger_references": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) uses triggers I couldn't find.\n\n{triggers}\n\nHome Assistant cannot load this automation while a trigger type is missing.\n\n[Edit the automation]({edit}) and choose another trigger, or restore the integration that provided it.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) uses triggers I couldn't find.\n\n{triggers}\n\nHome Assistant cannot load this automation while a trigger type is missing.\n\n[Edit the automation]({edit}) and choose another trigger, or restore the integration that provided it.\n\nSpook Your homie.",
       "title": "{automation} uses triggers I couldn't find"
     },
     "automation_unknown_user_references": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) still names user accounts that are gone.\n\n{users}\n\nA check for one of these users can no longer match anyone.\n\n[Edit the automation]({edit}) and choose the current users, or remove the check.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) still names user accounts that are gone.\n\n{users}\n\nA check for one of these users can no longer match anyone.\n\n[Edit the automation]({edit}) and choose the current users, or remove the check.\n\nSpook Your homie.",
       "title": "{automation} names user accounts that are gone"
     },
     "automation_wrong_domain_targets": {
-      "description": "[{automation}]({edit}) (`{entity_id}`) hands entities to actions that only work on another kind of entity.\n\n{targets}\n\nAn action like `input_number.set_value` only works on `input_number` entities. Handed a `number` entity, it does nothing, and the automation carries on as if it worked.\n\n[Edit the automation]({edit}) and use the action of the entity's own kind, like `number.set_value` for a `number` entity, or pick the entity the action was meant for.\n\nSpook 👻 Your homie.",
+      "description": "[{automation}]({edit}) (`{entity_id}`) hands entities to actions that only work on another kind of entity.\n\n{targets}\n\nAn action like `input_number.set_value` only works on `input_number` entities. Handed a `number` entity, it does nothing, and the automation carries on as if it worked.\n\n[Edit the automation]({edit}) and use the action of the entity's own kind, like `number.set_value` for a `number` entity, or pick the entity the action was meant for.\n\nSpook Your homie.",
       "title": "{automation} hands actions the wrong kind of entity"
     },
     "empty_areas": {
@@ -1909,7 +1909,7 @@
         "step": {
           "init": {
             "title": "Empty area: {area}",
-            "description": "The area {area} has no devices, no entities, and nothing mentions it.\n\nRemove it, or keep it and Spook will stop pointing it out.\n\nSpook 👻 Your homie.",
+            "description": "The area {area} has no devices, no entities, and nothing mentions it.\n\nRemove it, or keep it and Spook will stop pointing it out.\n\nSpook Your homie.",
             "menu_options": {
               "remove": "Remove this empty area",
               "ignore": "Keep it, stop telling me",
@@ -1930,7 +1930,7 @@
         "step": {
           "init": {
             "title": "Empty floor: {floor}",
-            "description": "The floor {floor} has no areas, and nothing mentions it.\n\nRemove it, or keep it and Spook will stop pointing it out.\n\nSpook 👻 Your homie.",
+            "description": "The floor {floor} has no areas, and nothing mentions it.\n\nRemove it, or keep it and Spook will stop pointing it out.\n\nSpook Your homie.",
             "menu_options": {
               "remove": "Remove this empty floor",
               "ignore": "Keep it, stop telling me",
@@ -1951,7 +1951,7 @@
         "step": {
           "init": {
             "title": "Your energy dashboard uses entities I couldn't find",
-            "description": "Your energy dashboard uses entities I couldn't find.\n\n{entities}\n\nThe dashboard gets no new readings from them. If a sensor was renamed, pick it again in [Energy settings](/config/energy) to keep its history on the dashboard.\n\nI can take out entries marked as deleted. Removing a meter takes its source or device off the dashboard, including its history. Removing a price or cost only clears that setting. The statistics stay saved. Check the other entries yourself, or tell me to skip them.\n\nSpook 👻 Your homie.",
+            "description": "Your energy dashboard uses entities I couldn't find.\n\n{entities}\n\nThe dashboard gets no new readings from them. If a sensor was renamed, pick it again in [Energy settings](/config/energy) to keep its history on the dashboard.\n\nI can take out entries marked as deleted. Removing a meter takes its source or device off the dashboard, including its history. Removing a price or cost only clears that setting. The statistics stay saved. Check the other entries yourself, or tell me to skip them.\n\nSpook Your homie.",
             "menu_options": {
               "remove": "Take the deleted ones out of the energy configuration",
               "manage": "Let me do it myself",
@@ -1973,7 +1973,7 @@
         "step": {
           "init": {
             "title": "Your energy dashboard uses solar forecasts that are gone",
-            "description": "Your solar panels take their forecast from integrations that are gone.\n\n{config_entries}\n\nThe energy dashboard shows no forecast for them. The energy settings only list forecasts that exist, so there is nothing to untick there.\n\nAdded the integration again? Pick it in [Energy settings](/config/energy) under your solar panels. Or I take the old ones out for you. Your solar panels and their history stay.\n\nSpook 👻 Your homie.",
+            "description": "Your solar panels take their forecast from integrations that are gone.\n\n{config_entries}\n\nThe energy dashboard shows no forecast for them. The energy settings only list forecasts that exist, so there is nothing to untick there.\n\nAdded the integration again? Pick it in [Energy settings](/config/energy) under your solar panels. Or I take the old ones out for you. Your solar panels and their history stay.\n\nSpook Your homie.",
             "menu_options": {
               "remove": "Take them out of the energy configuration",
               "manage": "Let me do it myself",
@@ -1994,7 +1994,7 @@
         "step": {
           "init": {
             "title": "{group} has missing members",
-            "description": "{group} (`{entity_id}`) has members I couldn't find.\n\n{entities}\n\nMissing members cannot contribute their state to the group.\n\nFor a group made in the UI, I can swap a renamed member for its new entity ID. I remove a member only when Home Assistant marked it as deleted. Any other may just not be there yet, like an entity of an integration that is still starting up, so check those yourself. Or tell me to skip them.\n\nSpook 👻 Your homie.",
+            "description": "{group} (`{entity_id}`) has members I couldn't find.\n\n{entities}\n\nMissing members cannot contribute their state to the group.\n\nFor a group made in the UI, I can swap a renamed member for its new entity ID. I remove a member only when Home Assistant marked it as deleted. Any other may just not be there yet, like an entity of an integration that is still starting up, so check those yourself. Or tell me to skip them.\n\nSpook Your homie.",
             "menu_options": {
               "replace": "Replace the renamed members",
               "remove": "Remove the deleted members",
@@ -2013,24 +2013,24 @@
       }
     },
     "homekit_unknown_entity_references": {
-      "description": "{bridge} uses a filter with entity names I couldn't find.\n\n{entities}\n\nAn entity included under its old name disappears from the Home app. One hidden under its old name can show up again. A sensor linked to an accessory, like its battery or doorbell, takes that part of the accessory along when it goes.\n\nOpen [HomeKit Bridge](/config/integrations/integration/homekit), select **Configure** on this bridge and pick the entities again. HomeKit links sensors to an accessory by itself, and **Configure** does not show those links: give the sensor its old entity ID back, or remove this bridge and add it again.\n\nSpook 👻 Your homie.",
+      "description": "{bridge} uses a filter with entity names I couldn't find.\n\n{entities}\n\nAn entity included under its old name disappears from the Home app. One hidden under its old name can show up again. A sensor linked to an accessory, like its battery or doorbell, takes that part of the accessory along when it goes.\n\nOpen [HomeKit Bridge](/config/integrations/integration/homekit), select **Configure** on this bridge and pick the entities again. HomeKit links sensors to an accessory by itself, and **Configure** does not show those links: give the sensor its old entity ID back, or remove this bridge and add it again.\n\nSpook Your homie.",
       "title": "{bridge} names entities that are gone"
     },
     "homekit_unknown_entity_references_yaml": {
-      "description": "{bridge} uses a filter with entity names I couldn't find.\n\n{entities}\n\nAn entity included under its old name disappears from the Home app. One hidden under its old name can show up again. A sensor linked to an accessory, like its battery or doorbell, takes that part of the accessory along when it goes.\n\nEdit this bridge's `filter` under `homekit:` in your YAML configuration. Replace the old names or take them out. A linked sensor is in the `entity_config` of the accessory it is linked to.\n\nSpook 👻 Your homie.",
+      "description": "{bridge} uses a filter with entity names I couldn't find.\n\n{entities}\n\nAn entity included under its old name disappears from the Home app. One hidden under its old name can show up again. A sensor linked to an accessory, like its battery or doorbell, takes that part of the accessory along when it goes.\n\nEdit this bridge's `filter` under `homekit:` in your YAML configuration. Replace the old names or take them out. A linked sensor is in the `entity_config` of the accessory it is linked to.\n\nSpook Your homie.",
       "title": "{bridge} names entities that are gone"
     },
     "lovelace_missing_resources": {
-      "description": "These dashboard resources point at files I couldn't find.\n\n{resources}\n\nA card that needs one of them does not load. Usually the custom card was removed, and its resource stayed behind.\n\nOpen the [Resources page](/config/lovelace/resources) and correct or remove these resources. It is behind the three dots, top right, on the Dashboards page.\n\nSpook 👻 Your homie.",
+      "description": "These dashboard resources point at files I couldn't find.\n\n{resources}\n\nA card that needs one of them does not load. Usually the custom card was removed, and its resource stayed behind.\n\nOpen the [Resources page](/config/lovelace/resources) and correct or remove these resources. It is behind the three dots, top right, on the Dashboards page.\n\nSpook Your homie.",
       "title": "Dashboard resources point at files that are gone"
     },
     "lovelace_missing_resources_yaml": {
-      "description": "These dashboard resources point at files I couldn't find.\n\n{resources}\n\nA card that needs one of them does not load. Usually the custom card was removed, and its resource stayed behind.\n\nThese resources live in your YAML configuration. In the `resources:` section of your dashboard configuration, correct or remove them.\n\nSpook 👻 Your homie.",
+      "description": "These dashboard resources point at files I couldn't find.\n\n{resources}\n\nA card that needs one of them does not load. Usually the custom card was removed, and its resource stayed behind.\n\nThese resources live in your YAML configuration. In the `resources:` section of your dashboard configuration, correct or remove them.\n\nSpook Your homie.",
       "title": "Dashboard resources point at files that are gone"
     },
     "lovelace_public_www_files": {
       "title": "Anyone can download the files in {folder}",
-      "description": "The folder `{folder}` holds files that are not dashboard code, and I found no link to them. Files: {count}\n\n{files}\n\nHome Assistant serves the `www` folder at `/local/` without a login. Anyone who can reach your Home Assistant, and knows or guesses a file name, can download it. Usually an integration stores files here for a dashboard, like camera snapshots.\n\nFind out which integration writes here, and whether it can store its files elsewhere. In use somewhere I did not look, or fine to be public? Ignore this repair, and I leave this folder alone. Learn more says where I looked.\n\nSpook 👻 Your homie."
+      "description": "The folder `{folder}` holds files that are not dashboard code, and I found no link to them. Files: {count}\n\n{files}\n\nHome Assistant serves the `www` folder at `/local/` without a login. Anyone who can reach your Home Assistant, and knows or guesses a file name, can download it. Usually an integration stores files here for a dashboard, like camera snapshots.\n\nFind out which integration writes here, and whether it can store its files elsewhere. In use somewhere I did not look, or fine to be public? Ignore this repair, and I leave this folder alone. Learn more says where I looked.\n\nSpook Your homie."
     },
     "lovelace_duplicate_resources": {
       "title": "{resource} is a dashboard resource more than once",
@@ -2038,7 +2038,7 @@
         "step": {
           "init": {
             "title": "{resource} is a dashboard resource more than once",
-            "description": "This dashboard resource is listed more than once. Times listed: {count}\n\n{resources}\n\nThe browser loads every copy. The card registers itself on the first, and the next fails, which looks like a broken card. Usually a resource for a new version was added next to the old one.\n\nI can clear the extra copies. I keep the one the Marketplace keeps up to date, or else the one added last.\n\nSpook 👻 Your homie.",
+            "description": "This dashboard resource is listed more than once. Times listed: {count}\n\n{resources}\n\nThe browser loads every copy. The card registers itself on the first, and the next fails, which looks like a broken card. Usually a resource for a new version was added next to the old one.\n\nI can clear the extra copies. I keep the one the Marketplace keeps up to date, or else the one added last.\n\nSpook Your homie.",
             "menu_options": {
               "remove": "Clear the extra copies, keep one",
               "ignore": "Leave them, stop telling me",
@@ -2054,51 +2054,51 @@
       }
     },
     "lovelace_unknown_attribute_references": {
-      "description": "[{dashboard}]({edit}) reads attributes I couldn't find.\n\n{attributes}\n\nCards get no value from these attributes. Visibility checks that need those values cannot match them.\n\n[Edit the dashboard]({edit}) and use an attribute the entity provides.\n\nSpook 👻 Your homie.",
+      "description": "[{dashboard}]({edit}) reads attributes I couldn't find.\n\n{attributes}\n\nCards get no value from these attributes. Visibility checks that need those values cannot match them.\n\n[Edit the dashboard]({edit}) and use an attribute the entity provides.\n\nSpook Your homie.",
       "title": "{dashboard} reads attributes I couldn't find"
     },
     "lovelace_unknown_area_references": {
-      "description": "{dashboard} uses areas I couldn't find in your home.\n\n{areas}\n\nCards that use these areas cannot find the devices in them.\n\n[Edit the dashboard]({edit}) and pick the areas you meant, or remove the old ones.\n\nSpook 👻 Your homie.",
+      "description": "{dashboard} uses areas I couldn't find in your home.\n\n{areas}\n\nCards that use these areas cannot find the devices in them.\n\n[Edit the dashboard]({edit}) and pick the areas you meant, or remove the old ones.\n\nSpook Your homie.",
       "title": "{dashboard} uses areas that are gone"
     },
     "lovelace_unknown_device_references": {
-      "description": "The dashboard [{dashboard}]({edit}) uses devices I couldn't find in your home.\n\n{devices}\n\nAn action on these does nothing, and a card shows nothing of them.\n\n[Edit the dashboard]({edit}) and pick the device that took their place, or take them out.\n\nSpook 👻 Your homie.",
+      "description": "The dashboard [{dashboard}]({edit}) uses devices I couldn't find in your home.\n\n{devices}\n\nAn action on these does nothing, and a card shows nothing of them.\n\n[Edit the dashboard]({edit}) and pick the device that took their place, or take them out.\n\nSpook Your homie.",
       "title": "{dashboard} uses devices that are gone"
     },
     "lovelace_unknown_entity_references": {
-      "description": "[{dashboard}]({edit}) still uses entity names I couldn't find in your home.\n\n{entities}\n\nCards cannot show a current value or control anything using these names.\n\n[Edit the dashboard]({edit}) and pick the current entities, or remove the old ones from the cards that use them.\n\nSpook 👻 Your homie.",
+      "description": "[{dashboard}]({edit}) still uses entity names I couldn't find in your home.\n\n{entities}\n\nCards cannot show a current value or control anything using these names.\n\n[Edit the dashboard]({edit}) and pick the current entities, or remove the old ones from the cards that use them.\n\nSpook Your homie.",
       "title": "{dashboard} uses things that are gone"
     },
     "lovelace_unknown_floor_references": {
-      "description": "The dashboard [{dashboard}]({edit}) uses floors I couldn't find in your home.\n\n{floors}\n\nAn action on these does nothing, and a card shows nothing of them.\n\n[Edit the dashboard]({edit}) and pick the floors you meant, or take them out.\n\nSpook 👻 Your homie.",
+      "description": "The dashboard [{dashboard}]({edit}) uses floors I couldn't find in your home.\n\n{floors}\n\nAn action on these does nothing, and a card shows nothing of them.\n\n[Edit the dashboard]({edit}) and pick the floors you meant, or take them out.\n\nSpook Your homie.",
       "title": "{dashboard} uses floors that are gone"
     },
     "lovelace_unknown_icons": {
-      "description": "[{dashboard}]({edit}) uses icons I couldn't find.\n\n{icons}\n\nThese icons show up as empty spots. I checked the Material Design Icons included with Home Assistant (version {version}).\n\n[Edit the dashboard]({edit}) and pick replacement icons. For the sidebar icon, open the dashboard settings.\n\nSpook 👻 Your homie.",
+      "description": "[{dashboard}]({edit}) uses icons I couldn't find.\n\n{icons}\n\nThese icons show up as empty spots. I checked the Material Design Icons included with Home Assistant (version {version}).\n\n[Edit the dashboard]({edit}) and pick replacement icons. For the sidebar icon, open the dashboard settings.\n\nSpook Your homie.",
       "title": "{dashboard} uses icons I couldn't find"
     },
     "lovelace_unknown_label_references": {
-      "description": "The dashboard [{dashboard}]({edit}) uses labels I couldn't find in your home.\n\n{labels}\n\nAn action on these does nothing, and a card shows nothing of them.\n\n[Edit the dashboard]({edit}) and pick the labels you meant, or take them out.\n\nSpook 👻 Your homie.",
+      "description": "The dashboard [{dashboard}]({edit}) uses labels I couldn't find in your home.\n\n{labels}\n\nAn action on these does nothing, and a card shows nothing of them.\n\n[Edit the dashboard]({edit}) and pick the labels you meant, or take them out.\n\nSpook Your homie.",
       "title": "{dashboard} uses labels that are gone"
     },
     "lovelace_unknown_service_references": {
-      "description": "[{dashboard}]({edit}) calls actions I couldn't find in Home Assistant.\n\n{services}\n\nA button that calls one of these actions does nothing when you select it.\n\n[Edit the dashboard]({edit}) and pick the replacement actions, or restore the integration that provided them.\n\nSpook 👻 Your homie.",
+      "description": "[{dashboard}]({edit}) calls actions I couldn't find in Home Assistant.\n\n{services}\n\nA button that calls one of these actions does nothing when you select it.\n\n[Edit the dashboard]({edit}) and pick the replacement actions, or restore the integration that provided them.\n\nSpook Your homie.",
       "title": "{dashboard} calls actions that are gone"
     },
     "lovelace_unknown_state_references": {
-      "description": "[{dashboard}]({edit}) checks for states I haven't seen.\n\n{states}\n\nA visibility condition looking for one of these states may never match. A picture chosen for that state may never appear.\n\n[Edit the dashboard]({edit}) and check the spelling against the entity's actual state. `On` and `on` are different.\n\nSpook 👻 Your homie.",
+      "description": "[{dashboard}]({edit}) checks for states I haven't seen.\n\n{states}\n\nA visibility condition looking for one of these states may never match. A picture chosen for that state may never appear.\n\n[Edit the dashboard]({edit}) and check the spelling against the entity's actual state. `On` and `on` are different.\n\nSpook Your homie.",
       "title": "{dashboard} checks for states I haven't seen"
     },
     "lovelace_unknown_user_references": {
-      "description": "[{dashboard}]({edit}) still names user accounts that are gone.\n\n{users}\n\nAnything visible only to these users is hidden from everyone. A confirmation exemption for them no longer applies.\n\n[Edit the dashboard]({edit}) and update the users in the affected settings, or remove the settings you no longer need.\n\nSpook 👻 Your homie.",
+      "description": "[{dashboard}]({edit}) still names user accounts that are gone.\n\n{users}\n\nAnything visible only to these users is hidden from everyone. A confirmation exemption for them no longer applies.\n\n[Edit the dashboard]({edit}) and update the users in the affected settings, or remove the settings you no longer need.\n\nSpook Your homie.",
       "title": "{dashboard} names user accounts that are gone"
     },
     "lovelace_unknown_view_references": {
-      "description": "[{dashboard}]({edit}) links to dashboard views I couldn't find.\n\n{paths}\n\nThese links open the first view of the destination dashboard instead.\n\n[Edit the dashboard]({edit}) and point each link at the view you want it to open.\n\nSpook 👻 Your homie.",
+      "description": "[{dashboard}]({edit}) links to dashboard views I couldn't find.\n\n{paths}\n\nThese links open the first view of the destination dashboard instead.\n\n[Edit the dashboard]({edit}) and point each link at the view you want it to open.\n\nSpook Your homie.",
       "title": "{dashboard} links to views that are gone"
     },
     "lovelace_unknown_theme_references": {
-      "description": "[{dashboard}]({edit}) asks for themes I couldn't find.\n\n{themes}\n\nCards, sections and views that use these themes get the default look.\n\n[Edit the dashboard]({edit}) and pick a different theme, or add the missing theme back.\n\nSpook 👻 Your homie.",
+      "description": "[{dashboard}]({edit}) asks for themes I couldn't find.\n\n{themes}\n\nCards, sections and views that use these themes get the default look.\n\n[Edit the dashboard]({edit}) and pick a different theme, or add the missing theme back.\n\nSpook Your homie.",
       "title": "{dashboard} uses themes that are gone"
     },
     "min_max_unknown_sources": {
@@ -2107,7 +2107,7 @@
         "step": {
           "init": {
             "title": "{helper} uses sensors I couldn't find",
-            "description": "{helper} (`{entity_id}`) combines readings from sensors I couldn't find.\n\n{sources}\n\nThese sensors contribute no readings to the result.\n\nPick replacement sensors in the helper settings, let me remove the ones marked as deleted, or tell me to skip them.\n\nSpook 👻 Your homie.",
+            "description": "{helper} (`{entity_id}`) combines readings from sensors I couldn't find.\n\n{sources}\n\nThese sensors contribute no readings to the result.\n\nPick replacement sensors in the helper settings, let me remove the ones marked as deleted, or tell me to skip them.\n\nSpook Your homie.",
             "menu_options": {
               "remove": "Remove the deleted members",
               "manage": "Let me fix it myself",
@@ -2124,7 +2124,7 @@
       }
     },
     "notify_unknown_group_members": {
-      "description": "The notification group `{group}` sends messages through actions I couldn't find.\n\n{members}\n\nOther members still get their notifications. These recipients get nothing.\n\nIn the group's `services:` list, use the current notification actions or take the old ones out.\n\nSpook 👻 Your homie.",
+      "description": "The notification group `{group}` sends messages through actions I couldn't find.\n\n{members}\n\nOther members still get their notifications. These recipients get nothing.\n\nIn the group's `services:` list, use the current notification actions or take the old ones out.\n\nSpook Your homie.",
       "title": "{group} sends notifications through actions that are gone"
     },
     "orphaned_statistics": {
@@ -2133,7 +2133,7 @@
         "step": {
           "init": {
             "title": "Long-term statistics without an entity",
-            "description": "Home Assistant keeps long-term statistics for these, and no entity goes with them anymore.\n\n{statistics}\n\nUsually a sensor was removed and its history stayed. They take room in your database, and show up as choices in graphs and the energy dashboard.\n\nI can clear them. That throws the history away for good, so I look again first, and leave alone anything that came back in the meantime.\n\nSpook 👻 Your homie.",
+            "description": "Home Assistant keeps long-term statistics for these, and no entity goes with them anymore.\n\n{statistics}\n\nUsually a sensor was removed and its history stayed. They take room in your database, and show up as choices in graphs and the energy dashboard.\n\nI can clear them. That throws the history away for good, so I look again first, and leave alone anything that came back in the meantime.\n\nSpook Your homie.",
             "menu_options": {
               "remove": "Clear these statistics",
               "manage": "Let me do it myself",
@@ -2156,7 +2156,7 @@
         "step": {
           "init": {
             "title": "{person} uses trackers I couldn't find",
-            "description": "{person} uses device trackers I couldn't find.\n\n{device_trackers}\n\nThese trackers cannot update this person's location.\n\nUpdate the trackers yourself, let me remove the ones marked as deleted, or tell me to skip them.\n\nSpook 👻 Your homie.",
+            "description": "{person} uses device trackers I couldn't find.\n\n{device_trackers}\n\nThese trackers cannot update this person's location.\n\nUpdate the trackers yourself, let me remove the ones marked as deleted, or tell me to skip them.\n\nSpook Your homie.",
             "menu_options": {
               "remove": "Remove the deleted device trackers",
               "ignore": "Keep them, stop telling me",
@@ -2173,15 +2173,15 @@
       }
     },
     "proximity_unknown_ignored_zones": {
-      "description": "{name} is set to skip zones I couldn't find.\n\n{zones}\n\nThese names have no effect. If a zone was renamed, people in it are no longer skipped.\n\nEdit the proximity settings and select the zones you want to skip, or take the old names out.\n\nSpook 👻 Your homie.",
+      "description": "{name} is set to skip zones I couldn't find.\n\n{zones}\n\nThese names have no effect. If a zone was renamed, people in it are no longer skipped.\n\nEdit the proximity settings and select the zones you want to skip, or take the old names out.\n\nSpook Your homie.",
       "title": "{name} skips zones that are gone"
     },
     "proximity_unknown_tracked_entities": {
-      "description": "{name} tracks people or device trackers I couldn't find.\n\n{entities}\n\nProximity cannot update distances for them.\n\nEdit the proximity settings and pick the current people or trackers, or take the old ones out.\n\nSpook 👻 Your homie.",
+      "description": "{name} tracks people or device trackers I couldn't find.\n\n{entities}\n\nProximity cannot update distances for them.\n\nEdit the proximity settings and pick the current people or trackers, or take the old ones out.\n\nSpook Your homie.",
       "title": "{name} tracks people or devices that are gone"
     },
     "proximity_unknown_zone": {
-      "description": "{name} measures distance to a zone I couldn't find, `{zone}`.\n\nWithout that zone, Proximity cannot tell how far away anyone is.\n\nThe zone is fixed when you set up Proximity. Remove this Proximity setup and, if you still need it, set it up again with the current zone.\n\nSpook 👻 Your homie.",
+      "description": "{name} measures distance to a zone I couldn't find, `{zone}`.\n\nWithout that zone, Proximity cannot tell how far away anyone is.\n\nThe zone is fixed when you set up Proximity. Remove this Proximity setup and, if you still need it, set it up again with the current zone.\n\nSpook Your homie.",
       "title": "{zone} is gone"
     },
     "restart_required": {
@@ -2190,98 +2190,98 @@
         "step": {
           "confirm_restart": {
             "title": "Restart required",
-            "description": "In order for Spook 👻 to finish setting up, Home Assistant needs to be restarted.\n\nSelect submit to restart Home Assistant now.\n\nSpook 👻 Your homie."
+            "description": "In order for Spook to finish setting up, Home Assistant needs to be restarted.\n\nSelect submit to restart Home Assistant now.\n\nSpook Your homie."
           }
         }
       }
     },
     "scene_unknown_entity_references": {
-      "description": "[{scene}]({edit}) still uses entity names I couldn't find in your home.\n\n{entities}\n\nActivating the scene cannot change these entities.\n\n[Edit the scene]({edit}) and pick the entities that replaced them, or take them out of the scene.\n\nSpook 👻 Your homie.",
+      "description": "[{scene}]({edit}) still uses entity names I couldn't find in your home.\n\n{entities}\n\nActivating the scene cannot change these entities.\n\n[Edit the scene]({edit}) and pick the entities that replaced them, or take them out of the scene.\n\nSpook Your homie.",
       "title": "{scene} uses things that are gone"
     },
     "script_limited_template_functions": {
-      "description": "[{script}]({edit}) (`{entity_id}`) uses template functions in a place where templates cannot use them.\n\n{limited_functions}\n\nA templated `enabled` of a condition, and the triggers of a `wait_for_trigger`, are worked out before anything in your home can be looked up. There, these fail every time: the condition's step fails, or the trigger is never set up.\n\n[Edit the script]({edit}). For the `enabled` of a condition, put a template condition next to it instead. For a `wait_for_trigger`, work the value out in a `variables` step before it.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) uses template functions in a place where templates cannot use them.\n\n{limited_functions}\n\nA templated `enabled` of a condition, and the triggers of a `wait_for_trigger`, are worked out before anything in your home can be looked up. There, these fail every time: the condition's step fails, or the trigger is never set up.\n\n[Edit the script]({edit}). For the `enabled` of a condition, put a template condition next to it instead. For a `wait_for_trigger`, work the value out in a `variables` step before it.\n\nSpook Your homie.",
       "title": "{script} uses template functions where they cannot work"
     },
     "script_never_true_templates": {
-      "description": "[{script}]({edit}) (`{entity_id}`) has templates that can never pass, whatever happens in your home.\n\n{templates}\n\nThe way they are written, they never come out as `true`. A condition with one never passes, and a wait only ends on its timeout. In a `not_to` or `not_from`, a wait ends on any change.\n\nUsually it is quotes around the template, missing curly braces, or `on` where a condition needs `true`. Learn more lists every cause.\n\n[Edit the script]({edit}) and make each template give `true` when it should pass. A state trigger or state condition never renders a template in its `to`, `from`, `not_to`, `not_from` or `state`: use a template trigger or condition there instead.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) has templates that can never pass, whatever happens in your home.\n\n{templates}\n\nThe way they are written, they never come out as `true`. A condition with one never passes, and a wait only ends on its timeout. In a `not_to` or `not_from`, a wait ends on any change.\n\nUsually it is quotes around the template, missing curly braces, or `on` where a condition needs `true`. Learn more lists every cause.\n\n[Edit the script]({edit}) and make each template give `true` when it should pass. A state trigger or state condition never renders a template in its `to`, `from`, `not_to`, `not_from` or `state`: use a template trigger or condition there instead.\n\nSpook Your homie.",
       "title": "{script} has templates that can never pass"
     },
     "script_split_device_references": {
-      "description": "[{script}]({edit}) (`{entity_id}`) uses devices Home Assistant split into one device per integration.\n\n{split_devices}\n\nSince Home Assistant 2026.8, a device that belonged to more than one integration is one device per integration, each with an ID of its own. For now the old ID still reaches the new devices, so this keeps working until Home Assistant 2027.8.\n\n[Edit the script]({edit}) and pick the device again: the editor offers the one that took its place.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) uses devices Home Assistant split into one device per integration.\n\n{split_devices}\n\nSince Home Assistant 2026.8, a device that belonged to more than one integration is one device per integration, each with an ID of its own. For now the old ID still reaches the new devices, so this keeps working until Home Assistant 2027.8.\n\n[Edit the script]({edit}) and pick the device again: the editor offers the one that took its place.\n\nSpook Your homie.",
       "title": "{script} uses devices that were split"
     },
     "script_state_compared_with_number": {
-      "description": "[{script}]({edit}) (`{entity_id}`) has templates that compare a state with a number, or with `true` or `false`.\n\n{states_compared}\n\nA state is always text, even when it looks like a number. So the check always comes out the same, and the step it is in never does what it reads like.\n\n[Edit the script]({edit}) and compare with text, like `is_state('switch.kitchen', 'on')`, or turn the state into a number first: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) has templates that compare a state with a number, or with `true` or `false`.\n\n{states_compared}\n\nA state is always text, even when it looks like a number. So the check always comes out the same, and the step it is in never does what it reads like.\n\n[Edit the script]({edit}) and compare with text, like `is_state('switch.kitchen', 'on')`, or turn the state into a number first: `states('sensor.people_home') | int(0) == 2`.\n\nSpook Your homie.",
       "title": "{script} compares states with numbers"
     },
     "script_state_used_as_number": {
-      "description": "[{script}]({edit}) (`{entity_id}`) has templates that do math with a state as it is.\n\n{states_as_numbers}\n\nA state is always text, even when it looks like a number. The template stops on it, so the step it is in fails every time.\n\n[Edit the script]({edit}) and turn the state into a number first, with a default for when it is not one: `states('sensor.temperature') | float(0) > 20`, or `| int(0)` for whole numbers.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) has templates that do math with a state as it is.\n\n{states_as_numbers}\n\nA state is always text, even when it looks like a number. The template stops on it, so the step it is in fails every time.\n\n[Edit the script]({edit}) and turn the state into a number first, with a default for when it is not one: `states('sensor.temperature') | float(0) > 20`, or `| int(0)` for whole numbers.\n\nSpook Your homie.",
       "title": "{script} uses states as numbers"
     },
     "script_unknown_attribute_references": {
-      "description": "[{script}]({edit}) (`{entity_id}`) reads attributes I couldn't find.\n\n{attributes}\n\nA check for one of these attributes can miss a change. A template reading it gets no value.\n\n[Edit the script]({edit}) and use an attribute the entity provides.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) reads attributes I couldn't find.\n\n{attributes}\n\nA check for one of these attributes can miss a change. A template reading it gets no value.\n\n[Edit the script]({edit}) and use an attribute the entity provides.\n\nSpook Your homie.",
       "title": "{script} reads attributes I couldn't find"
     },
     "script_unknown_area_references": {
-      "description": "[{script}]({edit}) (`{entity_id}`) uses areas I couldn't find in your home.\n\n{areas}\n\nThese areas no longer tell a step which devices to use.\n\n[Edit the script]({edit}) and pick the areas you meant, or remove the old ones.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) uses areas I couldn't find in your home.\n\n{areas}\n\nThese areas no longer tell a step which devices to use.\n\n[Edit the script]({edit}) and pick the areas you meant, or remove the old ones.\n\nSpook Your homie.",
       "title": "{script} uses areas that are gone"
     },
     "script_unknown_condition_references": {
-      "description": "[{script}]({edit}) (`{entity_id}`) uses conditions I couldn't find.\n\n{conditions}\n\nHome Assistant cannot load this script while a condition type is missing.\n\n[Edit the script]({edit}) and choose another condition, or restore the integration that provided it.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) uses conditions I couldn't find.\n\n{conditions}\n\nHome Assistant cannot load this script while a condition type is missing.\n\n[Edit the script]({edit}) and choose another condition, or restore the integration that provided it.\n\nSpook Your homie.",
       "title": "{script} uses conditions I couldn't find"
     },
     "script_unknown_config_entry_references": {
-      "description": "[{script}]({edit}) (`{entity_id}`) has actions that cannot use the integrations picked for them.\n\n{config_entries}\n\nI found a choice that is gone or belongs to a different integration. A step using it cannot run.\n\n[Edit the script]({edit}) and pick the integration again in each affected action.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) has actions that cannot use the integrations picked for them.\n\n{config_entries}\n\nI found a choice that is gone or belongs to a different integration. A step using it cannot run.\n\n[Edit the script]({edit}) and pick the integration again in each affected action.\n\nSpook Your homie.",
       "title": "{script} has actions that need you to pick an integration again"
     },
     "script_unknown_device_references": {
-      "description": "[{script}]({edit}) (`{entity_id}`) uses devices I couldn't find in your home.\n\n{devices}\n\nSteps that use these devices can no longer reach them.\n\n[Edit the script]({edit}) and pick the replacement devices, or remove the steps that no longer apply.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) uses devices I couldn't find in your home.\n\n{devices}\n\nSteps that use these devices can no longer reach them.\n\n[Edit the script]({edit}) and pick the replacement devices, or remove the steps that no longer apply.\n\nSpook Your homie.",
       "title": "{script} uses devices that are gone"
     },
     "script_unknown_entity_references": {
-      "description": "[{script}]({edit}) (`{entity_id}`) still uses entity names I couldn't find in your home.\n\n{entities}\n\nSteps that use these names can no longer reach their targets.\n\n[Edit the script]({edit}) and pick what took their place, or remove them from the steps that use them.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) still uses entity names I couldn't find in your home.\n\n{entities}\n\nSteps that use these names can no longer reach their targets.\n\n[Edit the script]({edit}) and pick what took their place, or remove them from the steps that use them.\n\nSpook Your homie.",
       "title": "{script} uses things that are gone"
     },
     "script_unknown_floor_references": {
-      "description": "[{script}]({edit}) (`{entity_id}`) uses floors I couldn't find in your home.\n\n{floors}\n\nThese floors no longer tell a step which devices to use.\n\n[Edit the script]({edit}) and pick the floors you meant, or remove the old ones.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) uses floors I couldn't find in your home.\n\n{floors}\n\nThese floors no longer tell a step which devices to use.\n\n[Edit the script]({edit}) and pick the floors you meant, or remove the old ones.\n\nSpook Your homie.",
       "title": "{script} uses floors that are gone"
     },
     "script_unknown_icons": {
-      "description": "[{script}]({edit}) (`{entity_id}`) uses icons I couldn't find.\n\n{icons}\n\nThese icons show up as empty spots.\n\n[Edit the script]({edit}) and pick replacements from the icon picker.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) uses icons I couldn't find.\n\n{icons}\n\nThese icons show up as empty spots.\n\n[Edit the script]({edit}) and pick replacements from the icon picker.\n\nSpook Your homie.",
       "title": "{script} uses icons I couldn't find"
     },
     "script_unknown_label_references": {
-      "description": "[{script}]({edit}) (`{entity_id}`) uses labels I couldn't find in your home.\n\n{labels}\n\nSteps that use these labels can no longer find things by those labels.\n\n[Edit the script]({edit}) and pick the labels you meant, or remove the old ones.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) uses labels I couldn't find in your home.\n\n{labels}\n\nSteps that use these labels can no longer find things by those labels.\n\n[Edit the script]({edit}) and pick the labels you meant, or remove the old ones.\n\nSpook Your homie.",
       "title": "{script} uses labels that are gone"
     },
     "script_unknown_service_references": {
-      "description": "[{script}]({edit}) (`{entity_id}`) calls actions I couldn't find in Home Assistant.\n\n{services}\n\nA step that calls one of these actions cannot run it.\n\n[Edit the script]({edit}) and pick the replacement actions, or restore the integration that provided them.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) calls actions I couldn't find in Home Assistant.\n\n{services}\n\nA step that calls one of these actions cannot run it.\n\n[Edit the script]({edit}) and pick the replacement actions, or restore the integration that provided them.\n\nSpook Your homie.",
       "title": "{script} calls actions that are gone"
     },
     "script_unknown_state_references": {
-      "description": "[{script}]({edit}) (`{entity_id}`) checks for states I haven't seen.\n\n{states}\n\nA trigger waiting for one of these states may never fire. A condition looking for it may never pass.\n\n[Edit the script]({edit}) and check the spelling against the entity's actual state. `On` and `on` are different.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) checks for states I haven't seen.\n\n{states}\n\nA trigger waiting for one of these states may never fire. A condition looking for it may never pass.\n\n[Edit the script]({edit}) and check the spelling against the entity's actual state. `On` and `on` are different.\n\nSpook Your homie.",
       "title": "{script} checks for states I haven't seen"
     },
     "script_unknown_template_functions": {
-      "description": "[{script}]({edit}) (`{entity_id}`) has templates that call functions Home Assistant does not have.\n\n{functions}\n\nA template stops when it gets to one of these, so the step it is in fails every time.\n\nUsually it is a typo, like `state()` where `states()` was meant, or a function of an integration that is no longer installed.\n\n[Edit the script]({edit}) and use a function Home Assistant has, or install the integration that adds it again.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) has templates that call functions Home Assistant does not have.\n\n{functions}\n\nA template stops when it gets to one of these, so the step it is in fails every time.\n\nUsually it is a typo, like `state()` where `states()` was meant, or a function of an integration that is no longer installed.\n\n[Edit the script]({edit}) and use a function Home Assistant has, or install the integration that adds it again.\n\nSpook Your homie.",
       "title": "{script} calls template functions Home Assistant does not have"
     },
     "script_unknown_trigger_references": {
-      "description": "[{script}]({edit}) (`{entity_id}`) uses triggers I couldn't find.\n\n{triggers}\n\nHome Assistant cannot load this script while a trigger type is missing.\n\n[Edit the script]({edit}) and choose another trigger, or restore the integration that provided it.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) uses triggers I couldn't find.\n\n{triggers}\n\nHome Assistant cannot load this script while a trigger type is missing.\n\n[Edit the script]({edit}) and choose another trigger, or restore the integration that provided it.\n\nSpook Your homie.",
       "title": "{script} uses triggers I couldn't find"
     },
     "script_unknown_user_references": {
-      "description": "[{script}]({edit}) (`{entity_id}`) still names user accounts that are gone.\n\n{users}\n\nA check for one of these users can no longer match anyone.\n\n[Edit the script]({edit}) and choose the current users, or remove the check.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) still names user accounts that are gone.\n\n{users}\n\nA check for one of these users can no longer match anyone.\n\n[Edit the script]({edit}) and choose the current users, or remove the check.\n\nSpook Your homie.",
       "title": "{script} names user accounts that are gone"
     },
     "script_wrong_domain_targets": {
-      "description": "[{script}]({edit}) (`{entity_id}`) hands entities to actions that only work on another kind of entity.\n\n{targets}\n\nAn action like `input_number.set_value` only works on `input_number` entities. Handed a `number` entity, it does nothing, and the script carries on as if it worked.\n\n[Edit the script]({edit}) and use the action of the entity's own kind, like `number.set_value` for a `number` entity, or pick the entity the action was meant for.\n\nSpook 👻 Your homie.",
+      "description": "[{script}]({edit}) (`{entity_id}`) hands entities to actions that only work on another kind of entity.\n\n{targets}\n\nAn action like `input_number.set_value` only works on `input_number` entities. Handed a `number` entity, it does nothing, and the script carries on as if it worked.\n\n[Edit the script]({edit}) and use the action of the entity's own kind, like `number.set_value` for a `number` entity, or pick the entity the action was meant for.\n\nSpook Your homie.",
       "title": "{script} hands actions the wrong kind of entity"
     },
     "spook_tools_not_selected": {
       "title": "{name} has assistants without Spook's tools",
-      "description": "In {name}, these have the **Home Assistant** API selected, and not the **Spook** API.\n\n{assistants}\n\nMy tools used to come along with the **Home Assistant** API. They are an API of their own now, **Spook**, and an assistant only gets them once that is selected.\n\n[Open {name}]({edit}) and select the **Spook** API in the settings of each, next to **Home Assistant**. Not interested in my tools there? Ignore this repair.\n\nSpook 👻 Your homie."
+      "description": "In {name}, these have the **Home Assistant** API selected, and not the **Spook** API.\n\n{assistants}\n\nMy tools used to come along with the **Home Assistant** API. They are an API of their own now, **Spook**, and an assistant only gets them once that is selected.\n\n[Open {name}]({edit}) and select the **Spook** API in the settings of each, next to **Home Assistant**. Not interested in my tools there? Ignore this repair.\n\nSpook Your homie."
     },
     "spook_unusable_icon_files": {
       "title": "I can't use the icon file {file}",
@@ -2289,7 +2289,7 @@
         "step": {
           "init": {
             "title": "I can't use the icon file {file}",
-            "description": "Every SVG file in the `{folder}` folder of your configuration is an icon, `{icon}` for this one. I can't use it as it is.\n\n`{folder}/{file}`: {reason}.\n\nUntil I can, `{icon}` shows up as an empty spot, wherever it is used.\n\nI can clean it up in my panel: shapes and strokes into filled paths, transforms applied, colors dropped, scaled to the grid. You see the result before anything is saved. Or change the file yourself. Not meant to be an icon? Move it out of the folder.\n\nSpook 👻 Your homie.",
+            "description": "Every SVG file in the `{folder}` folder of your configuration is an icon, `{icon}` for this one. I can't use it as it is.\n\n`{folder}/{file}`: {reason}.\n\nUntil I can, `{icon}` shows up as an empty spot, wherever it is used.\n\nI can clean it up in my panel: shapes and strokes into filled paths, transforms applied, colors dropped, scaled to the grid. You see the result before anything is saved. Or change the file yourself. Not meant to be an icon? Move it out of the folder.\n\nSpook Your homie.",
             "menu_options": {
               "clean_up": "Clean it up in Spook's panel",
               "manage": "Let me change the file myself",
@@ -2306,75 +2306,75 @@
       }
     },
     "template_never_true_templates": {
-      "description": "[{helper}]({edit}) (`{entity_id}`) has templates in its actions that can never pass, whatever happens in your home.\n\n{templates}\n\nThe way they are written, they never come out as `true`. A condition with one stops the action right there, and a wait only ends on its timeout. In a `not_to` or `not_from`, a wait ends on any change.\n\nUsually it is quotes around the template, missing curly braces, or `on` where a condition needs `true`. Learn more lists every cause.\n\n[Edit the template helper]({edit}) and make each template give `true` when it should pass. A state trigger or state condition never renders a template in its `to`, `from`, `not_to`, `not_from` or `state`: use a template trigger or condition there instead.\n\nSpook 👻 Your homie.",
+      "description": "[{helper}]({edit}) (`{entity_id}`) has templates in its actions that can never pass, whatever happens in your home.\n\n{templates}\n\nThe way they are written, they never come out as `true`. A condition with one stops the action right there, and a wait only ends on its timeout. In a `not_to` or `not_from`, a wait ends on any change.\n\nUsually it is quotes around the template, missing curly braces, or `on` where a condition needs `true`. Learn more lists every cause.\n\n[Edit the template helper]({edit}) and make each template give `true` when it should pass. A state trigger or state condition never renders a template in its `to`, `from`, `not_to`, `not_from` or `state`: use a template trigger or condition there instead.\n\nSpook Your homie.",
       "title": "{helper} has templates that can never pass"
     },
     "template_never_true_templates_yaml": {
-      "description": "{name} (`{entity_id}`) has templates in its triggers, conditions or actions that can never pass, whatever happens in your home.\n\n{templates}\n\nThe way they are written, they never come out as `true`. A trigger with one never fires, so the entity never updates. A condition never passes, and a wait only ends on its timeout. In a `not_to` or `not_from`, they fire on every change.\n\nUsually it is quotes around the template, missing curly braces, or `on` where a condition needs `true`. Learn more lists every cause.\n\nThis template entity lives in your YAML configuration. In its `template:` section, make each template give `true` when it should pass, then reload your template entities. A state trigger or state condition never renders a template in its `to`, `from`, `not_to`, `not_from` or `state`: use a template trigger or condition there instead.\n\nSpook 👻 Your homie.",
+      "description": "{name} (`{entity_id}`) has templates in its triggers, conditions or actions that can never pass, whatever happens in your home.\n\n{templates}\n\nThe way they are written, they never come out as `true`. A trigger with one never fires, so the entity never updates. A condition never passes, and a wait only ends on its timeout. In a `not_to` or `not_from`, they fire on every change.\n\nUsually it is quotes around the template, missing curly braces, or `on` where a condition needs `true`. Learn more lists every cause.\n\nThis template entity lives in your YAML configuration. In its `template:` section, make each template give `true` when it should pass, then reload your template entities. A state trigger or state condition never renders a template in its `to`, `from`, `not_to`, `not_from` or `state`: use a template trigger or condition there instead.\n\nSpook Your homie.",
       "title": "{name} has templates that can never pass"
     },
     "template_unknown_area_references": {
-      "description": "[{helper}]({edit}) (`{entity_id}`) uses areas I couldn't find in your home.\n\n{areas}\n\nA template looking one up gets nothing, and an action targeting one skips it.\n\n[Edit the template helper]({edit}) and pick the areas you meant, or take the old ones out.\n\nSpook 👻 Your homie.",
+      "description": "[{helper}]({edit}) (`{entity_id}`) uses areas I couldn't find in your home.\n\n{areas}\n\nA template looking one up gets nothing, and an action targeting one skips it.\n\n[Edit the template helper]({edit}) and pick the areas you meant, or take the old ones out.\n\nSpook Your homie.",
       "title": "{helper} uses areas that are gone"
     },
     "template_unknown_area_references_yaml": {
-      "description": "{name} (`{entity_id}`) uses areas I couldn't find in your home.\n\n{areas}\n\nA template looking one up gets nothing, and an action targeting one skips it.\n\nThis template entity lives in your YAML configuration. In its `template:` section, pick the areas you meant or take the old ones out, then reload your template entities.\n\nSpook 👻 Your homie.",
+      "description": "{name} (`{entity_id}`) uses areas I couldn't find in your home.\n\n{areas}\n\nA template looking one up gets nothing, and an action targeting one skips it.\n\nThis template entity lives in your YAML configuration. In its `template:` section, pick the areas you meant or take the old ones out, then reload your template entities.\n\nSpook Your homie.",
       "title": "{name} uses areas that are gone"
     },
     "template_unknown_attribute_references": {
-      "description": "[{helper}]({edit}) (`{entity_id}`) reads attributes I couldn't find.\n\n{attributes}\n\nThe template gets no value when it reads one of these attributes.\n\n[Edit the template helper]({edit}) and use attributes the entities provide.\n\nSpook 👻 Your homie.",
+      "description": "[{helper}]({edit}) (`{entity_id}`) reads attributes I couldn't find.\n\n{attributes}\n\nThe template gets no value when it reads one of these attributes.\n\n[Edit the template helper]({edit}) and use attributes the entities provide.\n\nSpook Your homie.",
       "title": "{helper} reads attributes I couldn't find"
     },
     "template_unknown_attribute_references_yaml": {
-      "description": "{name} (`{entity_id}`) reads attributes I couldn't find.\n\n{attributes}\n\nThe template gets no value when it reads one of these attributes.\n\nIn the `template:` section of your YAML configuration, use attributes the entities provide. Then reload your template entities.\n\nSpook 👻 Your homie.",
+      "description": "{name} (`{entity_id}`) reads attributes I couldn't find.\n\n{attributes}\n\nThe template gets no value when it reads one of these attributes.\n\nIn the `template:` section of your YAML configuration, use attributes the entities provide. Then reload your template entities.\n\nSpook Your homie.",
       "title": "{name} reads attributes I couldn't find"
     },
     "template_unknown_device_references": {
-      "description": "[{helper}]({edit}) (`{entity_id}`) uses devices I couldn't find in your home.\n\n{devices}\n\nA template looking one up gets nothing, an action targeting one skips it, and a helper linked to one loses that link.\n\nMost of the time a device was replaced. [Edit the template helper]({edit}) and pick the new one, or take the old ones out.\n\nSpook 👻 Your homie.",
+      "description": "[{helper}]({edit}) (`{entity_id}`) uses devices I couldn't find in your home.\n\n{devices}\n\nA template looking one up gets nothing, an action targeting one skips it, and a helper linked to one loses that link.\n\nMost of the time a device was replaced. [Edit the template helper]({edit}) and pick the new one, or take the old ones out.\n\nSpook Your homie.",
       "title": "{helper} uses devices that are gone"
     },
     "template_unknown_device_references_yaml": {
-      "description": "{name} (`{entity_id}`) uses devices I couldn't find in your home.\n\n{devices}\n\nA template looking one up gets nothing, and an action targeting one skips it. A device trigger, condition or action is checked when your template entities load: after the next reload or restart, this entity, or for a trigger or condition all your template entities, may not load.\n\nThis template entity lives in your YAML configuration. In its `template:` section, pick the device that took its place or take the old ones out, then reload your template entities.\n\nSpook 👻 Your homie.",
+      "description": "{name} (`{entity_id}`) uses devices I couldn't find in your home.\n\n{devices}\n\nA template looking one up gets nothing, and an action targeting one skips it. A device trigger, condition or action is checked when your template entities load: after the next reload or restart, this entity, or for a trigger or condition all your template entities, may not load.\n\nThis template entity lives in your YAML configuration. In its `template:` section, pick the device that took its place or take the old ones out, then reload your template entities.\n\nSpook Your homie.",
       "title": "{name} uses devices that are gone"
     },
     "template_unknown_entity_references": {
-      "description": "[{helper}]({edit}) (`{entity_id}`) still uses entity names I couldn't find in your home.\n\n{entities}\n\nThe template cannot read a current value from these entities.\n\nEdit the template helper and use the current entity IDs, or remove the old ones.\n\nSpook 👻 Your homie.",
+      "description": "[{helper}]({edit}) (`{entity_id}`) still uses entity names I couldn't find in your home.\n\n{entities}\n\nThe template cannot read a current value from these entities.\n\nEdit the template helper and use the current entity IDs, or remove the old ones.\n\nSpook Your homie.",
       "title": "{helper} uses things that are gone"
     },
     "template_unknown_entity_references_yaml": {
-      "description": "{name} (`{entity_id}`) still uses entity names I couldn't find in your home.\n\n{entities}\n\nThe template cannot read a current value from these entities.\n\nIn the `template:` section of your YAML configuration, use the current entity IDs, or remove the old ones. Then reload your template entities.\n\nSpook 👻 Your homie.",
+      "description": "{name} (`{entity_id}`) still uses entity names I couldn't find in your home.\n\n{entities}\n\nThe template cannot read a current value from these entities.\n\nIn the `template:` section of your YAML configuration, use the current entity IDs, or remove the old ones. Then reload your template entities.\n\nSpook Your homie.",
       "title": "{name} uses things that are gone"
     },
     "template_unknown_floor_references": {
-      "description": "[{helper}]({edit}) (`{entity_id}`) uses floors I couldn't find in your home.\n\n{floors}\n\nA template looking one up gets nothing, and an action targeting one skips it.\n\n[Edit the template helper]({edit}) and pick the floors you meant, or take the old ones out.\n\nSpook 👻 Your homie.",
+      "description": "[{helper}]({edit}) (`{entity_id}`) uses floors I couldn't find in your home.\n\n{floors}\n\nA template looking one up gets nothing, and an action targeting one skips it.\n\n[Edit the template helper]({edit}) and pick the floors you meant, or take the old ones out.\n\nSpook Your homie.",
       "title": "{helper} uses floors that are gone"
     },
     "template_unknown_floor_references_yaml": {
-      "description": "{name} (`{entity_id}`) uses floors I couldn't find in your home.\n\n{floors}\n\nA template looking one up gets nothing, and an action targeting one skips it.\n\nThis template entity lives in your YAML configuration. In its `template:` section, pick the floors you meant or take the old ones out, then reload your template entities.\n\nSpook 👻 Your homie.",
+      "description": "{name} (`{entity_id}`) uses floors I couldn't find in your home.\n\n{floors}\n\nA template looking one up gets nothing, and an action targeting one skips it.\n\nThis template entity lives in your YAML configuration. In its `template:` section, pick the floors you meant or take the old ones out, then reload your template entities.\n\nSpook Your homie.",
       "title": "{name} uses floors that are gone"
     },
     "template_unknown_label_references": {
-      "description": "[{helper}]({edit}) (`{entity_id}`) uses labels I couldn't find in your home.\n\n{labels}\n\nA template looking one up gets nothing, and an action targeting one skips it.\n\n[Edit the template helper]({edit}) and pick the labels you meant, or take the old ones out.\n\nSpook 👻 Your homie.",
+      "description": "[{helper}]({edit}) (`{entity_id}`) uses labels I couldn't find in your home.\n\n{labels}\n\nA template looking one up gets nothing, and an action targeting one skips it.\n\n[Edit the template helper]({edit}) and pick the labels you meant, or take the old ones out.\n\nSpook Your homie.",
       "title": "{helper} uses labels that are gone"
     },
     "template_unknown_label_references_yaml": {
-      "description": "{name} (`{entity_id}`) uses labels I couldn't find in your home.\n\n{labels}\n\nA template looking one up gets nothing, and an action targeting one skips it.\n\nThis template entity lives in your YAML configuration. In its `template:` section, pick the labels you meant or take the old ones out, then reload your template entities.\n\nSpook 👻 Your homie.",
+      "description": "{name} (`{entity_id}`) uses labels I couldn't find in your home.\n\n{labels}\n\nA template looking one up gets nothing, and an action targeting one skips it.\n\nThis template entity lives in your YAML configuration. In its `template:` section, pick the labels you meant or take the old ones out, then reload your template entities.\n\nSpook Your homie.",
       "title": "{name} uses labels that are gone"
     },
     "template_unknown_service_references": {
-      "description": "[{helper}]({edit}) (`{entity_id}`) calls actions I couldn't find in Home Assistant.\n\n{services}\n\nThe template cannot run these actions.\n\nEdit the template helper and choose replacement actions, or restore the integration that provided them.\n\nSpook 👻 Your homie.",
+      "description": "[{helper}]({edit}) (`{entity_id}`) calls actions I couldn't find in Home Assistant.\n\n{services}\n\nThe template cannot run these actions.\n\nEdit the template helper and choose replacement actions, or restore the integration that provided them.\n\nSpook Your homie.",
       "title": "{helper} calls actions that are gone"
     },
     "template_unknown_service_references_yaml": {
-      "description": "{name} (`{entity_id}`) calls actions I couldn't find in Home Assistant.\n\n{services}\n\nThe template cannot run these actions.\n\nIn the `template:` section of your YAML configuration, choose replacement actions, or restore the integration that provided them. Then reload your template entities.\n\nSpook 👻 Your homie.",
+      "description": "{name} (`{entity_id}`) calls actions I couldn't find in Home Assistant.\n\n{services}\n\nThe template cannot run these actions.\n\nIn the `template:` section of your YAML configuration, choose replacement actions, or restore the integration that provided them. Then reload your template entities.\n\nSpook Your homie.",
       "title": "{name} calls actions that are gone"
     },
     "template_unknown_state_references": {
-      "description": "[{helper}]({edit}) (`{entity_id}`) checks for states I haven't seen.\n\n{states}\n\nA template holding an entity to one of these is never true, and a condition in its actions looking for one never passes.\n\n[Edit the template helper]({edit}) and check the spelling against the entity's actual state. `On` and `on` are different.\n\nSpook 👻 Your homie.",
+      "description": "[{helper}]({edit}) (`{entity_id}`) checks for states I haven't seen.\n\n{states}\n\nA template holding an entity to one of these is never true, and a condition in its actions looking for one never passes.\n\n[Edit the template helper]({edit}) and check the spelling against the entity's actual state. `On` and `on` are different.\n\nSpook Your homie.",
       "title": "{helper} checks for states I haven't seen"
     },
     "template_unknown_state_references_yaml": {
-      "description": "{name} (`{entity_id}`) checks for states I haven't seen.\n\n{states}\n\nA template holding an entity to one of these is never true, a trigger waiting for one never fires, and a condition looking for one never passes.\n\nThis template entity lives in your YAML configuration. In its `template:` section, check the spelling against the entity's actual state, then reload your template entities. `On` and `on` are different.\n\nSpook 👻 Your homie.",
+      "description": "{name} (`{entity_id}`) checks for states I haven't seen.\n\n{states}\n\nA template holding an entity to one of these is never true, a trigger waiting for one never fires, and a condition looking for one never passes.\n\nThis template entity lives in your YAML configuration. In its `template:` section, check the spelling against the entity's actual state, then reload your template entities. `On` and `on` are different.\n\nSpook Your homie.",
       "title": "{name} checks for states I haven't seen"
     },
     "unknown_area_sensors_temperature": {
@@ -2383,7 +2383,7 @@
         "step": {
           "init": {
             "title": "{area} has a missing temperature sensor",
-            "description": "{area} uses a temperature sensor I couldn't find.\n\n{entities}\n\nAssist and area cards cannot get a temperature reading from it.\n\nPick a replacement sensor in the area settings, or tell me to skip this. I can clear a setting if its sensor is marked as deleted.\n\nSpook 👻 Your homie.",
+            "description": "{area} uses a temperature sensor I couldn't find.\n\n{entities}\n\nAssist and area cards cannot get a temperature reading from it.\n\nPick a replacement sensor in the area settings, or tell me to skip this. I can clear a setting if its sensor is marked as deleted.\n\nSpook Your homie.",
             "menu_options": {
               "remove": "Clear the setting",
               "manage": "Let me fix it myself",
@@ -2404,7 +2404,7 @@
         "step": {
           "init": {
             "title": "{area} has a missing humidity sensor",
-            "description": "{area} uses a humidity sensor I couldn't find.\n\n{entities}\n\nAssist and area cards cannot get a humidity reading from it.\n\nPick a replacement sensor in the area settings, or tell me to skip this. I can clear a setting if its sensor is marked as deleted.\n\nSpook 👻 Your homie.",
+            "description": "{area} uses a humidity sensor I couldn't find.\n\n{entities}\n\nAssist and area cards cannot get a humidity reading from it.\n\nPick a replacement sensor in the area settings, or tell me to skip this. I can clear a setting if its sensor is marked as deleted.\n\nSpook Your homie.",
             "menu_options": {
               "remove": "Clear the setting",
               "manage": "Let me fix it myself",
@@ -2425,7 +2425,7 @@
         "step": {
           "init": {
             "title": "{area} has missing temperature and humidity sensors",
-            "description": "{area} uses temperature and humidity sensors I couldn't find.\n\n{entities}\n\nAssist and area cards cannot get these readings from them.\n\nPick replacement sensors in the area settings, or tell me to skip this. I can clear a setting if its sensor is marked as deleted.\n\nSpook 👻 Your homie.",
+            "description": "{area} uses temperature and humidity sensors I couldn't find.\n\n{entities}\n\nAssist and area cards cannot get these readings from them.\n\nPick replacement sensors in the area settings, or tell me to skip this. I can clear a setting if its sensor is marked as deleted.\n\nSpook Your homie.",
             "menu_options": {
               "remove": "Clear the settings of deleted sensors",
               "manage": "Let me fix it myself",
@@ -2441,12 +2441,12 @@
       }
     },
     "unknown_customized_entities": {
-      "description": "Your `customize:` settings name entities I couldn't find.\n\n{entities}\n\nThe names, icons or other settings you chose here no longer apply to anything.\n\nEdit `customize:` in your configuration. Move the settings to the current entity IDs or remove the entries you no longer need.\n\nSpook 👻 Your homie.",
+      "description": "Your `customize:` settings name entities I couldn't find.\n\n{entities}\n\nThe names, icons or other settings you chose here no longer apply to anything.\n\nEdit `customize:` in your configuration. Move the settings to the current entity IDs or remove the entries you no longer need.\n\nSpook Your homie.",
       "title": "Your customizations name entities that are gone"
     },
     "unknown_engines": {
       "title": "{pipeline} uses voice engines that are gone",
-      "description": "{pipeline} relies on voice engines I couldn't find.\n\n{engines}\n\nA voice request stops when it reaches a step that needs one of these engines.\n\nOpen this assistant under [Voice assistants](/config/voice-assistants/assistants) and pick a replacement for each missing engine.\n\nSpook 👻 Your homie."
+      "description": "{pipeline} relies on voice engines I couldn't find.\n\n{engines}\n\nA voice request stops when it reaches a step that needs one of these engines.\n\nOpen this assistant under [Voice assistants](/config/voice-assistants/assistants) and pick a replacement for each missing engine.\n\nSpook Your homie."
     },
     "unknown_helper_source_references": {
       "title": "{helper} uses sources I couldn't find",
@@ -2454,7 +2454,7 @@
         "step": {
           "init": {
             "title": "{helper} uses sources I couldn't find",
-            "description": "{helper} (`{domain}`, `{entity_id}`) uses sources I couldn't find.\n\n{sources}\n\nThe helper cannot get updates from these sources. {usage}\n\nCheck the source settings yourself, or tell me to skip this helper. If every missing source is marked as deleted, I can remove the whole helper.\n\nSpook 👻 Your homie.",
+            "description": "{helper} (`{domain}`, `{entity_id}`) uses sources I couldn't find.\n\n{sources}\n\nThe helper cannot get updates from these sources. {usage}\n\nCheck the source settings yourself, or tell me to skip this helper. If every missing source is marked as deleted, I can remove the whole helper.\n\nSpook Your homie.",
             "menu_options": {
               "remove": "Remove this helper",
               "manage": "Let me fix it myself",
@@ -2470,20 +2470,20 @@
       }
     },
     "unknown_icons": {
-      "description": "Your settings use icons I couldn't find in the Material Design Icons included with Home Assistant (version {version}).\n\n{icons}\n\nAn empty spot appears in place of each icon.\n\nPick a replacement where the icon was set. For an entity, helper, zone, area, floor or label, open its settings. For a category, open the list where you use it. For a YAML customization, edit `customize:`.\n\nSpook 👻 Your homie.",
+      "description": "Your settings use icons I couldn't find in the Material Design Icons included with Home Assistant (version {version}).\n\n{icons}\n\nAn empty spot appears in place of each icon.\n\nPick a replacement where the icon was set. For an entity, helper, zone, area, floor or label, open its settings. For a category, open the list where you use it. For a YAML customization, edit `customize:`.\n\nSpook Your homie.",
       "title": "Your settings use icons that won't appear"
     },
     "unknown_integration_entities": {
       "title": "Entities left behind by {domain}",
-      "description": "Home Assistant cannot find the integration `{domain}`, and still has these entities of it.\n\n{entities}\n\nNothing updates them anymore. Usually the integration was removed from `custom_components`, its version is blocked, or its manifest cannot be read. For the last two, Home Assistant logs an error at every start.\n\nStill using it? Install it again, or a version that is not blocked, and restart Home Assistant. Done with it? Delete each entity on the [Entities page](/config/entities): select it, open its settings, and select **Delete**.\n\nSpook 👻 Your homie."
+      "description": "Home Assistant cannot find the integration `{domain}`, and still has these entities of it.\n\n{entities}\n\nNothing updates them anymore. Usually the integration was removed from `custom_components`, its version is blocked, or its manifest cannot be read. For the last two, Home Assistant logs an error at every start.\n\nStill using it? Install it again, or a version that is not blocked, and restart Home Assistant. Done with it? Delete each entity on the [Entities page](/config/entities): select it, open its settings, and select **Delete**.\n\nSpook Your homie."
     },
     "unknown_integration_option_references": {
       "title": "{title} uses entities that are gone in its options",
-      "description": "The options of {title} ({integration}) use entities that are gone.\n\n{entities}\n\nAn integration does not hear about a deleted or renamed entity in its options. It keeps working with one that is not there.\n\nOpen the [{integration} integration](/config/integrations/integration/{domain}), select **Configure** on {title}, and pick the entities it should use now. I don't change another integration's options.\n\nSpook 👻 Your homie."
+      "description": "The options of {title} ({integration}) use entities that are gone.\n\n{entities}\n\nAn integration does not hear about a deleted or renamed entity in its options. It keeps working with one that is not there.\n\nOpen the [{integration} integration](/config/integrations/integration/{domain}), select **Configure** on {title}, and pick the entities it should use now. I don't change another integration's options.\n\nSpook Your homie."
     },
     "unknown_yaml_helper_sources": {
       "title": "{helper} uses source entities I couldn't find",
-      "description": "The helper {helper} (`{domain}`, `{entity_id}`) uses source entities I couldn't find.\n\n{sources}\n\nWithout its sources this helper does not work. A source of an integration that is still starting up looks the same: then this repair goes away by itself.\n\nIn your YAML configuration, point the helper at the entity that took its place, or remove the helper. Then restart Home Assistant, or reload the helper if it can be reloaded.\n\nSpook 👻 Your homie."
+      "description": "The helper {helper} (`{domain}`, `{entity_id}`) uses source entities I couldn't find.\n\n{sources}\n\nWithout its sources this helper does not work. A source of an integration that is still starting up looks the same: then this repair goes away by itself.\n\nIn your YAML configuration, point the helper at the entity that took its place, or remove the helper. Then restart Home Assistant, or reload the helper if it can be reloaded.\n\nSpook Your homie."
     },
     "unused_blueprints": {
       "title": "Unused blueprint: {blueprint}",
@@ -2491,7 +2491,7 @@
         "step": {
           "init": {
             "title": "Unused blueprint: {blueprint}",
-            "description": "The blueprint {blueprint} is not used by any {domain}.\n\nRemove it, or keep it and Spook will stop pointing it out.\n\nSpook 👻 Your homie.",
+            "description": "The blueprint {blueprint} is not used by any {domain}.\n\nRemove it, or keep it and Spook will stop pointing it out.\n\nSpook Your homie.",
             "menu_options": {
               "remove": "Remove this unused blueprint",
               "ignore": "Keep it, stop telling me",
@@ -2511,7 +2511,7 @@
         "step": {
           "init": {
             "title": "{integration} is installed, and nothing uses it",
-            "description": "The custom integration {integration} (`{domain}`) has been installed since {since}, or longer, and nothing uses it. It is not added on the Integrations page, not in your YAML configuration, and no other integration needs it.\n\nYou installed it from the Marketplace. No longer need it? Select **Remove it through the Marketplace**. I check once more that nothing uses it, then have the Marketplace uninstall it, the same as on [its page in the Marketplace](/marketplace/repository/{repository_id}).\n\nStill planning to use it? Keep it, and I leave it alone.\n\nSpook 👻 Your homie.",
+            "description": "The custom integration {integration} (`{domain}`) has been installed since {since}, or longer, and nothing uses it. It is not added on the Integrations page, not in your YAML configuration, and no other integration needs it.\n\nYou installed it from the Marketplace. No longer need it? Select **Remove it through the Marketplace**. I check once more that nothing uses it, then have the Marketplace uninstall it, the same as on [its page in the Marketplace](/marketplace/repository/{repository_id}).\n\nStill planning to use it? Keep it, and I leave it alone.\n\nSpook Your homie.",
             "menu_options": {
               "remove": "Remove it through the Marketplace",
               "ignore": "Keep it, stop telling me",
@@ -2528,7 +2528,7 @@
           "ignored_entry": "{integration} still has an ignored entry on the [Integrations page](/config/integrations/dashboard), and the Marketplace keeps an integration that has an entry of any kind. Delete that ignored entry first, then try again."
         },
         "create_entry": {
-          "removed": "The Marketplace uninstalled {integration}. When Home Assistant needs a restart to finish, the Marketplace asks for one under Repairs.\n\nSpook 👻 Your homie."
+          "removed": "The Marketplace uninstalled {integration}. When Home Assistant needs a restart to finish, the Marketplace asks for one under Repairs.\n\nSpook Your homie."
         }
       }
     },
@@ -2538,7 +2538,7 @@
         "step": {
           "init": {
             "title": "{integration} is installed, and nothing uses it",
-            "description": "The custom integration {integration} (`{domain}`) has been installed since {since}, or longer, and nothing uses it. It is not added on the Integrations page, not in your YAML configuration, and no other integration needs it.\n\nIt lives in the folder `{folder}` of your configuration. No longer need it? Select **Remove this folder**. I check once more that nothing uses it, then remove the folder. A restart of Home Assistant finishes the job.\n\nStill planning to use it? Keep it, and I leave it alone.\n\nSpook 👻 Your homie.",
+            "description": "The custom integration {integration} (`{domain}`) has been installed since {since}, or longer, and nothing uses it. It is not added on the Integrations page, not in your YAML configuration, and no other integration needs it.\n\nIt lives in the folder `{folder}` of your configuration. No longer need it? Select **Remove this folder**. I check once more that nothing uses it, then remove the folder. A restart of Home Assistant finishes the job.\n\nStill planning to use it? Keep it, and I leave it alone.\n\nSpook Your homie.",
             "menu_options": {
               "remove": "Remove this folder",
               "ignore": "Keep it, stop telling me",
@@ -2556,7 +2556,7 @@
           "failed": "I couldn't remove the folder `{folder}`. The log says why. Remove it yourself, and restart Home Assistant."
         },
         "create_entry": {
-          "removed": "I removed the folder `{folder}`. Restart Home Assistant to finish: until then, it still lists {integration} as installed.\n\nSpook 👻 Your homie."
+          "removed": "I removed the folder `{folder}`. Restart Home Assistant to finish: until then, it still lists {integration} as installed.\n\nSpook Your homie."
         }
       }
     },
@@ -2566,7 +2566,7 @@
         "step": {
           "init": {
             "title": "Unused label: {label}",
-            "description": "The label {label} is not applied to any entity, device, or area, and nothing mentions it.\n\nRemove it, or keep it and Spook will stop pointing it out.\n\nSpook 👻 Your homie.",
+            "description": "The label {label} is not applied to any entity, device, or area, and nothing mentions it.\n\nRemove it, or keep it and Spook will stop pointing it out.\n\nSpook Your homie.",
             "menu_options": {
               "remove": "Remove this unused label",
               "ignore": "Keep it, stop telling me",
@@ -2596,13 +2596,13 @@
       "fix_flow": {
         "step": {
           "confirm": {
-            "description": "I am taking my first look around your home. What I find shows up here in Repairs, right below this note.\n\nAll of it was there before I came. Nothing broke today, and none of it is urgent. Take your time.\n\nOpen right now: {count}\n\nThe easiest way through them is [my panel](/spook/repairs): one list, with what each one means, and a way to skip what you do not care about. Or pick them one by one, right here.\n\nSelect **Got it** to put this note away. After a week, it goes by itself.\n\nSpook 👻 Your homie.",
+            "description": "I am taking my first look around your home. What I find shows up here in Repairs, right below this note.\n\nAll of it was there before I came. Nothing broke today, and none of it is urgent. Take your time.\n\nOpen right now: {count}\n\nThe easiest way through them is [my panel](/spook/repairs): one list, with what each one means, and a way to skip what you do not care about. Or pick them one by one, right here.\n\nSelect **Got it** to put this note away. After a week, it goes by itself.\n\nSpook Your homie.",
             "submit": "Got it",
-            "title": "Spook moved in 👻"
+            "title": "Spook moved in"
           }
         },
         "create_entry": {
-          "default": "Note put away. Your findings stay right here in Repairs, and in [my panel](/spook/repairs).\n\nSpook 👻 Your homie."
+          "default": "Note put away. Your findings stay right here in Repairs, and in [my panel](/spook/repairs).\n\nSpook Your homie."
         }
       },
       "title": "Spook moved in: start here"
@@ -8877,10 +8877,10 @@
         "label": "Pick a color"
       },
       "format": {
-        "label": "👻 Format the template"
+        "label": "Format the template"
       },
       "problems": {
-        "label": "👻 Show {count} found problems"
+        "label": "Show {count} found problems"
       },
       "action_help": {
         "required": "Required",

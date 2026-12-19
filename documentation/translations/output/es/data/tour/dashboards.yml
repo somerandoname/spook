@@ -13,7 +13,7 @@ menu:
   description: Tarjetas, temas e iconos. Sin YAML.
 
 hero:
-  headline: Ahí mismo, en tu panel de control 👻
+  headline: Ahí mismo, en tu panel de control
   title: Todo lo que te necesita, en una página.
   description: Baterías bajas, dispositivos que se han desconectado, una integración que ha fallado, una automatización pospuesta. El panel de control de Spook lo junta todo y se rellena solo. Añádelo, y no hay nada que configurar. Una tarjeta que no tiene nada que decir no aparece.
   screenshot: spook-dashboard
@@ -43,7 +43,7 @@ sections:
     alt: Un panel de control de Home Assistant con el tema Spook, con las luces del salón, la cocina y la planta de arriba en mosaicos.
     features:
       - title: Fáciles de encontrar
-        description: Todos terminan en 👻, así que los encuentras en el selector de temas enseguida.
+        description: Todos terminan en, así que los encuentras en el selector de temas enseguida.
         icon: i-mdi-palette-outline
       - title: Para tus ojos
         description: Versiones de alto contraste, para el daltonismo, atenuadas y de medianoche, para tus ojos y tu pantalla.

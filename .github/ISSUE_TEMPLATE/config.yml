@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 💡 I have an idea for Spook
+  - name: I have an idea for Spook
     url: https://github.com/frenck/spook/discussions/categories/ideas
     about: Share it in the discussions, where others can chime in.
-  - name: 💬 I have a question or need a hand
+  - name: I have a question or need a hand
     url: https://github.com/frenck/spook/discussions
     about: The discussions are the place for help and questions.
-  - name: 📖 I am not sure where to go
+  - name: I am not sure where to go
     url: https://spook.boo/support
     about: The documentation helps you find the right place.

@@ -43,7 +43,7 @@
       "source": "05afba0fa32b33d9",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "HTTP: List IP bans 👻": "HTTP: IP-bans opsommen 👻",
+        "HTTP: List IP bans": "HTTP: IP-bans opsommen",
         "Response variable": "Antwoordvariabele",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -65,7 +65,7 @@
       "source": "0a378368b0aac8b0",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "HTTP: Unban IP address 👻": "HTTP: IP-adres unbannen 👻",
+        "HTTP: Unban IP address": "HTTP: IP-adres unbannen",
         "IP address": "IP-adres",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
