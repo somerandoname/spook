@@ -158,6 +158,16 @@ jobs:
             mkdir -p .github/workflows
             cp "$RUNNER_TEMP/sync-upstream.yml" .github/workflows/
 
+            # Only this workflow and the release workflow run in this fork.
+            # Every other upstream workflow, new ones too, stays out of the
+            # synced tree, so none of them ever runs on the push or the tag.
+            if [ ! -f .github/workflows/release.yaml ]; then
+              echo "::error::Upstream $TAG has no .github/workflows/release.yaml, so nothing would build spook.zip"
+              exit 1
+            fi
+            find .github/workflows -maxdepth 1 -type f \( -name '*.yml' -o -name '*.yaml' \) \
+              ! -name sync-upstream.yml ! -name release.yaml -delete
+
             # Every emoji out of every tracked text file, this workflow too.
             "${STRIP[@]}"
 
@@ -170,12 +180,10 @@ jobs:
 
             # The release workflow's website job starts the documentation
             # workflow, which is off in this fork, so it would always fail.
-            if [ -f .github/workflows/release.yaml ]; then
-              yq -i 'del(.jobs.website)' .github/workflows/release.yaml
-            fi
+            yq -i 'del(.jobs.website)' .github/workflows/release.yaml
 
             git add -A
-            git commit -q -m "Sync upstream $TAG, remove emoji and the minimum Home Assistant version from hacs.json"
+            git commit -q -m "Sync upstream $TAG, remove emoji, the other workflows and the minimum Home Assistant version from hacs.json"
             git tag "$TAG"
             git push -q origin "refs/tags/$TAG"
 
