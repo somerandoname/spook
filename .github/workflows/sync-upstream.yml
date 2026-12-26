@@ -118,6 +118,37 @@ jobs:
               main()
           PYTHON
 
+      - name: Set up the action marker
+        run: |
+          set -euo pipefail
+          cat > "$RUNNER_TEMP/mark_actions.py" <<'PYTHON'
+          """Mark Spook's actions with "(Spook)" where upstream uses a ghost emoji."""
+
+          import re
+
+          # Written as an escape: the emoji removal also runs over this workflow,
+          # and would take a literal ghost out of the copy the next sync runs.
+          GHOST = "\U0001F47B"
+          MARKER = "(Spook)"
+          ROOT = "custom_components/spook"
+          REPLACEMENTS = (
+              # The names of the actions.
+              (f"{ROOT}/services.yaml", rf"(?m)^(  name: .*?) *{GHOST}$", rf"\1 {MARKER}"),
+              # What Spook adds to the translated names at runtime.
+              (f"{ROOT}/services.py", rf'(?m)^GHOST = "{GHOST}"$', f'GHOST = "{MARKER}"'),
+          )
+
+          for name, pattern, replacement in REPLACEMENTS:
+              with open(name, encoding="utf-8", newline="") as handle:
+                  text = handle.read()
+              text, count = re.subn(pattern, replacement, text)
+              with open(name, "w", encoding="utf-8", newline="") as handle:
+                  handle.write(text)
+              print(f"Marked {count} place(s) in {name}")
+              if not count:
+                  print(f"::warning::No ghost found in {name}, its actions may be unmarked")
+          PYTHON
+
       - name: Sync new upstream tags
         run: |
           set -euo pipefail
@@ -167,6 +198,10 @@ jobs:
             fi
             find .github/workflows -maxdepth 1 -type f \( -name '*.yml' -o -name '*.yaml' \) \
               ! -name sync-upstream.yml ! -name release.yaml -delete
+
+            # The ghost that marks an action as Spook's becomes text, before
+            # the emoji removal takes it.
+            python3 "$RUNNER_TEMP/mark_actions.py"
 
             # Every emoji out of every tracked text file, this workflow too.
             "${STRIP[@]}"
