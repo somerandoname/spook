@@ -213,9 +213,21 @@ jobs:
             MIN=$(jq -r '.homeassistant // empty' hacs.json)
             jq --indent 2 'del(.homeassistant)' hacs.json > hacs.tmp && mv hacs.tmp hacs.json
 
-            # The release workflow's website job starts the documentation
-            # workflow, which is off in this fork, so it would always fail.
-            yq -i 'del(.jobs.website)' .github/workflows/release.yaml
+            # Release the integration alone. Upstream's stable and beta releases
+            # also build, test and publish its VS Code extension, which this
+            # fork does not ship, and attach spook.zip only when all of that
+            # works. Its job for other tags needs nothing but the frontends.
+            # Every other job goes, new ones too.
+            yq -i '.jobs |= pick(["frontends", "prerelease"])
+              | (.jobs.frontends.steps[] | select(.id == "tag") | .run) = "echo paired=false >> \"$GITHUB_OUTPUT\""' \
+              .github/workflows/release.yaml
+            # Stop before the tag when upstream's workflow no longer fits this.
+            if ! yq -e '([.jobs.frontends.steps[] | select(.id == "tag")] | length) == 1
+              and .jobs.prerelease.needs == "frontends"
+              and (explode(.) | .jobs | length) == 2' .github/workflows/release.yaml > /dev/null; then
+              echo "::error::The release workflow of $TAG changed, so nothing would build spook.zip"
+              exit 1
+            fi
 
             git add -A
             git commit -q -m "Sync upstream $TAG, remove emoji, the other workflows and the minimum Home Assistant version from hacs.json"
