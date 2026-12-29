@@ -39,7 +39,7 @@ test("complete the whole entity ID inside a Jinja argument without changing YAML
     `value: '{{ state_attr("light.⌖old", "color") }}'`,
     `value: '{{ is_state(''light.⌖old'', ''on'') }}'`,
     String.raw`value: "{{ is_state_attr(\"light.⌖old\", 'name', 'x') }}"`,
-    `value: >-\r\n  👻 {% if has_value(\r\n    'light.⌖old') %}ok{% endif %}`,
+    `value: >-\r\n  {% if has_value(\r\n    'light.⌖old') %}ok{% endif %}`,
     `value: |\n  {{ 'quoted }}' }} {{ states('light.⌖old') }}`,
     `value: "Status {{ states('light.⌖old`,
   ])
@@ -87,7 +87,7 @@ test("complete identifiers in expressions and statements, filters and tests", ()
     ["{{ a is sta⌖tes }}", "test"],
     ["{{ a is not sta⌖tes }}", "test"],
   ])
-    assert.deepEqual(inspect(`value: |\n  👻 ${source}`), {
+    assert.deepEqual(inspect(`value: |\n  ${source}`), {
       kind,
       replaced: "states",
     });
@@ -123,7 +123,7 @@ test("string arguments preserve original quote spans after decoding the YAML pre
   for (const source of [
     `value: '{{ state_attr(''light.a'', ''br⌖ightness'') }}'`,
     String.raw`value: "{{ state_attr(\"light.a\", \"br⌖ightness\") }}"`,
-    `value: |\r\n  👻 {{ state_attr("light.a", 'br⌖ightness') }}`,
+    `value: |\r\n  {{ state_attr("light.a", 'br⌖ightness') }}`,
   ]) {
     const value = inspect(source);
     assert.equal(value?.call?.firstArgument, "light.a");

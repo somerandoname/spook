@@ -52,7 +52,7 @@ const { missingIn } =
 const { registerTemplateChecks } =
   await import("../../../src/editor/templates/template-problems.ts");
 
-const text = `alias: 👻 On
+const text = `alias: On
 sequence:
   - wait_template: "{{ is_state('input_boolean.ghost', 'On') }}"
 `.replaceAll("\n", "\r\n");
@@ -352,7 +352,7 @@ const linkedYaml = `private:
   sequence:
     - delay: !secret delay
 ghost:
-  alias: 👻
+  alias:
   sequence:
     - wait_template: "{{ is_state('input_boolean.ghost', 'On') }}"
 `.replaceAll("\n", "\r\n");

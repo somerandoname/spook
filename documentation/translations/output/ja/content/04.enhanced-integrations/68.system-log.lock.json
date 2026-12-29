@@ -52,7 +52,7 @@
       "source": "ee785827005d9382",
       "glossary": {
         "Add action": "アクションを追加",
-        "System log: List errors and warnings 👻": "System log: エラーと警告を一覧表示 👻",
+        "System log: List errors and warnings": "System log: エラーと警告を一覧表示",
         "Log level": "ログレベル",
         "Integration": "統合",
         "Response variable": "応答変数",

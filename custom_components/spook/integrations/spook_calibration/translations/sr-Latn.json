@@ -1,9 +1,9 @@
 {
-    "title": "Kalibracija 👻",
+    "title": "Kalibracija",
     "options": {
         "step": {
             "init": {
-                "title": "Kalibracija 👻",
+                "title": "Kalibracija",
                 "data": {
                     "offset": "Pomeraj",
                     "factor": "Faktor",
@@ -19,7 +19,7 @@
     "config": {
         "step": {
             "user": {
-                "title": "Kalibracija 👻",
+                "title": "Kalibracija",
                 "data": {
                     "offset": "Pomeraj",
                     "name": "Naziv",

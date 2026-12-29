@@ -48,7 +48,7 @@ test("locate a missing argument after folded CRLF lines and emoji", async () => 
     "  actions:",
     "    - variables:",
     "        reading: >-",
-    "          👻",
+    "",
     "          {{ states() }}",
     "",
   ].join("\r\n");

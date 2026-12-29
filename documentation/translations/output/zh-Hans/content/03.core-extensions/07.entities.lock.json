@@ -51,7 +51,7 @@
       "glossary": {
         "Enabled": "已启用",
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Disable an entity 👻": "Home Assistant Core Integration: 禁用实体 👻",
+        "Home Assistant Core Integration: Disable an entity": "Home Assistant Core Integration: 禁用实体",
         "Entity": "实体",
         "Save": "保存",
         "Attribute": "属性",
@@ -95,7 +95,7 @@
       "source": "7833255fbf6321ae",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Enable an entity 👻": "Home Assistant Core Integration: 启用实体 👻",
+        "Home Assistant Core Integration: Enable an entity": "Home Assistant Core Integration: 启用实体",
         "Entity": "实体",
         "Save": "保存",
         "Attribute": "属性",
@@ -137,7 +137,7 @@
       "glossary": {
         "Visible": "可见",
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Hide an entity 👻": "Home Assistant Core Integration: 隐藏实体 👻",
+        "Home Assistant Core Integration: Hide an entity": "Home Assistant Core Integration: 隐藏实体",
         "Entity": "实体",
         "Save": "保存",
         "Attribute": "属性",
@@ -180,7 +180,7 @@
       "source": "c88856447bd25288",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Unhide an entity 👻": "Home Assistant Core Integration: 取消隐藏实体 👻",
+        "Home Assistant Core Integration: Unhide an entity": "Home Assistant Core Integration: 取消隐藏实体",
         "Entity": "实体",
         "Save": "保存",
         "Attribute": "属性",
@@ -224,7 +224,7 @@
         "Voice assistants": "语音助手",
         "Expose": "公开",
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Expose an entity to assistants 👻": "Home Assistant Core Integration: 向助手公开实体 👻",
+        "Home Assistant Core Integration: Expose an entity to assistants": "Home Assistant Core Integration: 向助手公开实体",
         "Entity": "实体",
         "Assistants": "助手",
         "Alexa": "Alexa",
@@ -269,7 +269,7 @@
       "source": "3f31553f6ff64f73",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Stop exposing an entity to assistants 👻": "Home Assistant Core Integration: 取消向助手公开实体 👻",
+        "Home Assistant Core Integration: Stop exposing an entity to assistants": "Home Assistant Core Integration: 取消向助手公开实体",
         "Entity": "实体",
         "Assistants": "助手",
         "Alexa": "Alexa",
@@ -315,7 +315,7 @@
       "glossary": {
         "Entity ID": "实体 ID",
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Update an entity's ID 👻": "Home Assistant Core Integration: 更新实体的 ID 👻",
+        "Home Assistant Core Integration: Update an entity's ID": "Home Assistant Core Integration: 更新实体的 ID",
         "Entity": "实体",
         "New Entity ID": "新实体 ID",
         "Save": "保存",
@@ -360,7 +360,7 @@
         "Settings": "设置",
         "Devices & services": "设备与服务",
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Delete all orphaned entities 👻": "Home Assistant Core Integration: 删除所有孤立实体 👻",
+        "Home Assistant Core Integration: Delete all orphaned entities": "Home Assistant Core Integration: 删除所有孤立实体",
         "Save": "保存",
         "action": "动作",
         "area": "区域",
@@ -394,7 +394,7 @@
       "source": "dff6b9720e1e54cd",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: List all orphaned database entities 👻": "Home Assistant Core Integration: 列出所有数据库中的孤立实体 👻",
+        "Home Assistant Core Integration: List all orphaned database entities": "Home Assistant Core Integration: 列出所有数据库中的孤立实体",
         "Response variable": "响应变量",
         "Save": "保存",
         "Attribute": "属性",
@@ -433,7 +433,7 @@
       "glossary": {
         "Name": "名称",
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Rename an entity 👻": "Home Assistant Core Integration: 重命名实体 👻",
+        "Home Assistant Core Integration: Rename an entity": "Home Assistant Core Integration: 重命名实体",
         "Entity": "实体",
         "Save": "保存",
         "Attribute": "属性",
@@ -477,7 +477,7 @@
       "glossary": {
         "Icon": "图标",
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Set the icon of an entity 👻": "Home Assistant Core Integration: 设置实体图标 👻",
+        "Home Assistant Core Integration: Set the icon of an entity": "Home Assistant Core Integration: 设置实体图标",
         "Entity": "实体",
         "Save": "保存",
         "Attribute": "属性",
@@ -520,7 +520,7 @@
       "glossary": {
         "Show as": "显示为",
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Set what an entity is shown as 👻": "Home Assistant Core Integration: 设置实体的显示类型 👻",
+        "Home Assistant Core Integration: Set what an entity is shown as": "Home Assistant Core Integration: 设置实体的显示类型",
         "Entity": "实体",
         "Outlet": "插座",
         "Save": "保存",
@@ -566,7 +566,7 @@
       "source": "ea4f9e08986d569e",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Add an alias to an entity 👻": "Home Assistant Core Integration: 为实体添加别名 👻",
+        "Home Assistant Core Integration: Add an alias to an entity": "Home Assistant Core Integration: 为实体添加别名",
         "Entity": "实体",
         "Alias": "别名",
         "Save": "保存",
@@ -607,7 +607,7 @@
       "source": "1a9d60924098ef35",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Remove an alias from an entity 👻": "Home Assistant Core Integration: 从实体移除别名 👻",
+        "Home Assistant Core Integration: Remove an alias from an entity": "Home Assistant Core Integration: 从实体移除别名",
         "Entity": "实体",
         "Alias": "别名",
         "Save": "保存",
@@ -650,7 +650,7 @@
       "source": "a6d90f8e7c778c65",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Set aliases for an entity 👻": "Home Assistant Core Integration: 设置实体别名 👻",
+        "Home Assistant Core Integration: Set aliases for an entity": "Home Assistant Core Integration: 设置实体别名",
         "Entity": "实体",
         "Aliases": "别名",
         "Save": "保存",
@@ -692,7 +692,7 @@
       "glossary": {
         "Add action": "添加动作",
         "search entities": "搜索实体",
-        "Home Assistant Core Integration: Search entities 👻": "Home Assistant Core Integration: 搜索实体 👻",
+        "Home Assistant Core Integration: Search entities": "Home Assistant Core Integration: 搜索实体",
         "Area": "区域",
         "Device class": "设备类别",
         "Response variable": "响应变量",
@@ -748,7 +748,7 @@
       "source": "1df13ac5e291206d",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Get an entity's settings 👻": "Home Assistant Core Integration: 获取实体的设置 👻",
+        "Home Assistant Core Integration: Get an entity's settings": "Home Assistant Core Integration: 获取实体的设置",
         "Entity": "实体",
         "Response variable": "响应变量",
         "Save": "保存",

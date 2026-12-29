@@ -6,7 +6,7 @@ import { cardProblems } from "../../../src/editor/dashboards/card-problems.ts";
 import { requiredFields } from "../../../src/editor/dashboards/card-requirements.ts";
 
 const card = (content: string) =>
-  "views: [{title: 👻, cards: [{" + content + "}]}]";
+  "views: [{title:, cards: [{" + content + "}]}]";
 test("card requirements match the fields offered to authors", () => {
   for (const type of [
     "tile",
@@ -72,7 +72,7 @@ test("support alternatives, explicit lists and opaque payloads without false war
 });
 test("card fields are checked in nested layout slots and fixes touch only the key", () => {
   const text = `views:
-  - title: 🌙
+  - title:
     sidebar:
       sections:
         - cards:

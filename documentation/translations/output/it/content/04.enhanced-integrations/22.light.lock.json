@@ -40,7 +40,7 @@
       "source": "879caff6232509b9",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Light: Set brightness 👻": "Luce: Imposta la luminosità 👻",
+        "Light: Set brightness": "Luce: Imposta la luminosità",
         "Targets": "Destinatari",
         "Brightness": "Luminosità",
         "Transition": "Transizione",
@@ -81,7 +81,7 @@
       "source": "0af1c8e49955b221",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Light: Increase brightness 👻": "Luce: Aumenta la luminosità 👻",
+        "Light: Increase brightness": "Luce: Aumenta la luminosità",
         "Targets": "Destinatari",
         "Step": "Passo",
         "Transition": "Transizione",
@@ -122,7 +122,7 @@
       "source": "ab49e59fae48ee7a",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Light: Decrease brightness 👻": "Luce: Riduci la luminosità 👻",
+        "Light: Decrease brightness": "Luce: Riduci la luminosità",
         "Targets": "Destinatari",
         "Step": "Passo",
         "Transition": "Transizione",
@@ -163,7 +163,7 @@
       "source": "c7a5a7e0482a133a",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Light: Set color 👻": "Luce: Imposta il colore 👻",
+        "Light: Set color": "Luce: Imposta il colore",
         "Targets": "Destinatari",
         "Color": "Colore",
         "Transition": "Transizione",
@@ -204,7 +204,7 @@
       "source": "ab3e80fd1fd9e2d0",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Light: Set color temperature 👻": "Luce: Imposta la temperatura di colore 👻",
+        "Light: Set color temperature": "Luce: Imposta la temperatura di colore",
         "Targets": "Destinatari",
         "Color temperature": "Temperatura di colore",
         "Transition": "Transizione",
@@ -244,7 +244,7 @@
       "source": "bd8042e4f5374c08",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Light: Increase color temperature 👻": "Luce: Aumenta la temperatura di colore 👻",
+        "Light: Increase color temperature": "Luce: Aumenta la temperatura di colore",
         "Targets": "Destinatari",
         "Step": "Passo",
         "Transition": "Transizione",
@@ -284,7 +284,7 @@
       "source": "309056dcf21a62ee",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Light: Decrease color temperature 👻": "Luce: Riduci la temperatura di colore 👻",
+        "Light: Decrease color temperature": "Luce: Riduci la temperatura di colore",
         "Targets": "Destinatari",
         "Step": "Passo",
         "Transition": "Transizione",
@@ -324,7 +324,7 @@
       "source": "b78e0693e297e3f3",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Light: Set effect 👻": "Luce: Imposta l'effetto 👻",
+        "Light: Set effect": "Luce: Imposta l'effetto",
         "Targets": "Destinatari",
         "Effect": "Effetto",
         "Save": "Salva",
@@ -364,8 +364,8 @@
       "glossary": {
         "Options": "Opzioni",
         "Add action": "Aggiungi azione",
-        "Light: Next effect 👻": "Luce: Effetto successivo 👻",
-        "Light: Previous effect 👻": "Luce: Effetto precedente 👻",
+        "Light: Next effect": "Luce: Effetto successivo",
+        "Light: Previous effect": "Luce: Effetto precedente",
         "Targets": "Destinatari",
         "Cycle": "Ciclico",
         "Save": "Salva",
@@ -406,7 +406,7 @@
       "source": "cb16387567d64cc0",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Light: Turn on for 👻": "Luce: Accendi per 👻",
+        "Light: Turn on for": "Luce: Accendi per",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Save": "Salva",
@@ -448,7 +448,7 @@
       "source": "08b6f7494fea7ece",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Light: Turn off for 👻": "Luce: Spegni per 👻",
+        "Light: Turn off for": "Luce: Spegni per",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Save": "Salva",
@@ -490,7 +490,7 @@
       "source": "da506e7b91e85003",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Light: Fade 👻": "Luce: Sfuma 👻",
+        "Light: Fade": "Luce: Sfuma",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Brightness": "Luminosità",
@@ -538,7 +538,7 @@
       "source": "911630daf3169c4a",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Light: Stop fade 👻": "Luce: Ferma la sfumatura 👻",
+        "Light: Stop fade": "Luce: Ferma la sfumatura",
         "Targets": "Destinatari",
         "Save": "Salva",
         "action": "azione",

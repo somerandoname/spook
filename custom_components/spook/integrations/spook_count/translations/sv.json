@@ -24,7 +24,7 @@
                     "target": "Entiteter, enheter, områden, våningar eller etiketter. Dolda entiteter och entiteter för konfiguration och diagnostik räknas bara när du själv väljer dem, eller när de är medlemmar i en grupp i urvalet. En grupp räknar sina medlemmar, aldrig sig själv."
                 },
                 "description": "Denna hjälpare räknar de entiteter som uppfyller en regel: hur många lampor som är tända, hur många fönster som är öppna eller hur mycket som är otillgängligt. Du får en sensor med antalet, och en binär sensor som är på när någon entitet räknas.",
-                "title": "Antal 👻"
+                "title": "Antal"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "För \"Är i ett av dessa tillstånd\", som `on` eller `open`.",
                     "target": "Entiteter, enheter, områden, våningar eller etiketter. Dolda entiteter och entiteter för konfiguration och diagnostik räknas bara när du själv väljer dem, eller när de är medlemmar i en grupp i urvalet. En grupp räknar sina medlemmar, aldrig sig själv."
                 },
-                "title": "Antal 👻"
+                "title": "Antal"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Antal 👻"
+    "title": "Antal"
 }

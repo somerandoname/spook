@@ -20,7 +20,7 @@
                     "source": "En sensor som räknar uppåt, som det totala antalet timmar en värmepump har gått. Då räknas det i stället för dagarna i kalendern. Valfritt."
                 },
                 "description": "En uppgift som kommer tillbaka, som att byta luftfiltret var 90:e dag. Du får en sensor som säger när det är dags, och en knapp att trycka på när det är gjort.",
-                "title": "Återkommande uppgift 👻"
+                "title": "Återkommande uppgift"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Börja räkna om när det är gjort, eller håll en jämn rytm.",
                     "source": "En sensor som räknar uppåt, som det totala antalet timmar en värmepump har gått. Då räknas det i stället för dagarna i kalendern. Valfritt."
                 },
-                "title": "Återkommande uppgift 👻"
+                "title": "Återkommande uppgift"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Återkommande uppgift 👻"
+    "title": "Återkommande uppgift"
 }

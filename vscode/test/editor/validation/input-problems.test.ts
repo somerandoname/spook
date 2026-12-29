@@ -14,7 +14,7 @@ const fields = new Map([
 const active = () => false;
 
 test("check nested calls once per action and highlight only the literal", async () => {
-  const text = `alias: 👻
+  const text = `alias:
 actions:
   - choose:
       - sequence:
@@ -230,7 +230,7 @@ test("do not offer a boundary from a different branch or rewrite shared aliases"
 
 test("linked packages share schemas and preserve absolute cursor and quoted edit ranges", async () => {
   const text = `automation:
-  - alias: 👻
+  - alias:
     triggers:
       - trigger: custom.level
         options: {mode: 'slwo'}

@@ -57,7 +57,7 @@ for (const [index, { home, language }] of runs.entries()) {
   const last = index === runs.length - 1;
   const started = Date.now();
   const what = `${language}, ${home.name}`;
-  console.log(`\n👻 ${what}: ${index + 1} of ${runs.length}\n`);
+  console.log(`\n ${what}: ${index + 1} of ${runs.length}\n`);
 
   const run = spawnSync("npx", playwright(home, ...asked), {
     stdio: "inherit",
@@ -69,7 +69,7 @@ for (const [index, { home, language }] of runs.entries()) {
   });
 
   const minutes = ((Date.now() - started) / 60_000).toFixed(1);
-  console.log(`\n👻 ${what}: done in ${minutes} minutes\n`);
+  console.log(`\n ${what}: done in ${minutes} minutes\n`);
   // One shot that fails in one language is no reason to skip the others.
   if (run.status !== 0) {
     failed.push(what);
@@ -82,6 +82,6 @@ for (const language of languages) {
 }
 
 if (failed.length) {
-  console.error(`👻 Shots failed in: ${failed.join("; ")}`);
+  console.error(`Shots failed in: ${failed.join("; ")}`);
   process.exit(1);
 }

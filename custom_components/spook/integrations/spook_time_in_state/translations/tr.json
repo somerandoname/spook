@@ -11,7 +11,7 @@
                     "states": "Kaynağın şu anki durumunda ne zamandan beri olduğunu görmek için boş bırakın. Örneğin `on` girerseniz o duruma en son ne zaman geçtiğini gösterir; bu, durum yeniden değiştikten sonra da yerinde kalır."
                 },
                 "description": "Bu yardımcı, bir varlığın ne zamandan beri mevcut durumunda olduğunu gösterir ve bunu yeniden başlatmalar boyunca korur. Varlığın kısa bir süre kullanım dışı kalması bir değişiklik sayılmaz.",
-                "title": "Durumdaki süre 👻"
+                "title": "Durumdaki süre"
             }
         }
     },
@@ -25,9 +25,9 @@
                 "data_description": {
                     "states": "Kaynağın şu anki durumunda ne zamandan beri olduğunu görmek için boş bırakın. Örneğin `on` girerseniz o duruma en son ne zaman geçtiğini gösterir; bu, durum yeniden değiştikten sonra da yerinde kalır."
                 },
-                "title": "Durumdaki süre 👻"
+                "title": "Durumdaki süre"
             }
         }
     },
-    "title": "Durumdaki süre 👻"
+    "title": "Durumdaki süre"
 }

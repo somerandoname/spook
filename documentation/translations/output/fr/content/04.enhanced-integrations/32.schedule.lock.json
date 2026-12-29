@@ -45,7 +45,7 @@
       "source": "856bc38b4f5c982a",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Schedule: Create a schedule 👻": "Planification: Créer une planification 👻",
+        "Schedule: Create a schedule": "Planification: Créer une planification",
         "Name": "Nom",
         "Monday": "Lundi",
         "Schedule entity ID": "ID d'entité de la planification",
@@ -91,7 +91,7 @@
       "source": "e267aac0b0416dda",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Schedule: Delete a schedule 👻": "Planification: Supprimer une planification 👻",
+        "Schedule: Delete a schedule": "Planification: Supprimer une planification",
         "Entity ID": "ID d'entité",
         "Save": "Enregistrer",
         "Attribute": "Attribut",
@@ -134,7 +134,7 @@
       "source": "8823ff37419864f7",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Schedule: Set the time blocks of a day 👻": "Planification: Définir les blocs horaires d'un jour 👻",
+        "Schedule: Set the time blocks of a day": "Planification: Définir les blocs horaires d'un jour",
         "Targets": "Cibles",
         "Day": "Jour",
         "Time blocks": "Blocs horaires",

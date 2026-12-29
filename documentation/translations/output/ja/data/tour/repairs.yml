@@ -13,7 +13,7 @@ menu:
   description: 静かに壊れたものを見つけます。
 
 hero:
-  headline: ゴーストを見つける 👻
+  headline: ゴーストを見つける
   title: 静かに壊れたものを見つけます。
   description: ランプの名前を変える、センサーを交換する、統合を削除する。するとどこかで、オートメーションが何も言わずに動かなくなります。Spookはそれに気づき、修復ページで知らせます。{repairs}種類の問題を、探し続けています。
   screenshot: repairs-list

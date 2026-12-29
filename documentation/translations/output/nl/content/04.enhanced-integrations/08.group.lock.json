@@ -49,7 +49,7 @@
       "source": "bd6fade11d6070cf",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Group: Add members to a group 👻": "Groep: Leden aan een groep toevoegen 👻",
+        "Group: Add members to a group": "Groep: Leden aan een groep toevoegen",
         "Group": "Groep",
         "Members": "Leden",
         "Save": "Opslaan",
@@ -76,7 +76,7 @@
       "source": "cc7095939cf6d22e",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Group: Remove members from a group 👻": "Groep: Leden uit een groep verwijderen 👻",
+        "Group: Remove members from a group": "Groep: Leden uit een groep verwijderen",
         "Group": "Groep",
         "Members": "Leden",
         "Save": "Opslaan",
@@ -103,7 +103,7 @@
       "source": "0850756682bdfdf8",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Group: Set the members of a group 👻": "Groep: De leden van een groep instellen 👻",
+        "Group: Set the members of a group": "Groep: De leden van een groep instellen",
         "Group": "Groep",
         "Members": "Leden",
         "Save": "Opslaan",

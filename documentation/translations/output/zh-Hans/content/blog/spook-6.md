@@ -346,9 +346,9 @@ Home Assistant 自带很多图标，但不是什么都有。Spook 补上了缺�
 | 一次装完所有更新，Home Assistant 自己除外 | [`update.install_all`](/update#install-all-updates)                    |
 | 密码输错太多次被封了，给自己的手机解封    | [`http.unban_ip`](/http#unban-ip-address)                              |
 
-它们就在自动化编辑器里，和其他动作放在一起。名称后面带 👻 的，就是 Spook 的。
+它们就在自动化编辑器里，和其他动作放在一起。名称后面带 的，就是 Spook 的。
 
-::screenshot{name="action-light-fade" alt="动作工具，选中了带 👻 的渐变动作，并填好了一个示例。"}
+::screenshot{name="action-light-fade" alt="动作工具，选中了带 的渐变动作，并填好了一个示例。"}
 这个动作让卧室的灯在半小时里慢慢变亮。不用写代码。
 
 ::

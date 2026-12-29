@@ -7,7 +7,7 @@
                     "hide_source": "Ezkutatu iturburu-entitatea",
                     "name": "Izena"
                 },
-                "title": "Alderantzikatzea 👻"
+                "title": "Alderantzikatzea"
             },
             "cover": {
                 "data": {
@@ -17,7 +17,7 @@
                     "inverse_tilt": "Alderantzikatu inklinazioa",
                     "name": "Izena"
                 },
-                "title": "Alderantzikatzea 👻"
+                "title": "Alderantzikatzea"
             },
             "switch": {
                 "data": {
@@ -25,7 +25,7 @@
                     "hide_source": "Ezkutatu iturburu-entitatea",
                     "name": "Izena"
                 },
-                "title": "Alderantzikatzea 👻"
+                "title": "Alderantzikatzea"
             },
             "valve": {
                 "data": {
@@ -33,7 +33,7 @@
                     "hide_source": "Ezkutatu iturburu-entitatea",
                     "name": "Izena"
                 },
-                "title": "Alderantzikatzea 👻"
+                "title": "Alderantzikatzea"
             },
             "user": {
                 "description": "Laguntzaile honek entitate baten portaera alderantzikatzeko aukera ematen dizu. Adibidez, sentsore bitar, estalki, etengailu eta balbulen irekita/itxita edo piztuta/itzalita trukatzeko.",
@@ -43,7 +43,7 @@
                     "switch": "Alderantzikatu etengailu bat",
                     "valve": "Alderantzikatu balbula bat"
                 },
-                "title": "Alderantzikatzea 👻"
+                "title": "Alderantzikatzea"
             }
         }
     },
@@ -55,7 +55,7 @@
                     "hide_source": "Ezkutatu iturburu-entitatea",
                     "name": "Izena"
                 },
-                "title": "Alderantzikatzea 👻"
+                "title": "Alderantzikatzea"
             },
             "cover": {
                 "data": {
@@ -65,7 +65,7 @@
                     "inverse_tilt": "Alderantzikatu inklinazioa",
                     "name": "Izena"
                 },
-                "title": "Alderantzikatzea 👻"
+                "title": "Alderantzikatzea"
             },
             "switch": {
                 "data": {
@@ -73,7 +73,7 @@
                     "hide_source": "Ezkutatu iturburu-entitatea",
                     "name": "Izena"
                 },
-                "title": "Alderantzikatzea 👻"
+                "title": "Alderantzikatzea"
             },
             "valve": {
                 "data": {
@@ -81,9 +81,9 @@
                     "hide_source": "Ezkutatu iturburu-entitatea",
                     "name": "Izena"
                 },
-                "title": "Alderantzikatzea 👻"
+                "title": "Alderantzikatzea"
             }
         }
     },
-    "title": "Alderantzikatzea 👻"
+    "title": "Alderantzikatzea"
 }

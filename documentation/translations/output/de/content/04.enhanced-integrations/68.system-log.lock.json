@@ -50,7 +50,7 @@
       "source": "ee785827005d9382",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "System log: List errors and warnings 👻": "System log: Fehler und Warnungen auflisten 👻",
+        "System log: List errors and warnings": "System log: Fehler und Warnungen auflisten",
         "Log level": "Protokollstufe",
         "Integration": "Integration",
         "Response variable": "Antwortvariable",

@@ -41,7 +41,7 @@
       "glossary": {
         "Force restart": "Forçar o reinício",
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Restart 👻": "Home Assistant Core Integration: Reiniciar 👻",
+        "Home Assistant Core Integration: Restart": "Home Assistant Core Integration: Reiniciar",
         "Safe mode": "Modo de segurança",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -68,7 +68,7 @@
       "source": "4fb093d0310cfa75",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Turn on for 👻": "Home Assistant Core Integration: Ligar por 👻",
+        "Home Assistant Core Integration: Turn on for": "Home Assistant Core Integration: Ligar por",
         "Targets": "Alvos",
         "Duration": "Duração",
         "Save": "Salvar",
@@ -99,7 +99,7 @@
       "source": "05298b3aca9c5144",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Turn off for 👻": "Home Assistant Core Integration: Desligar por 👻",
+        "Home Assistant Core Integration: Turn off for": "Home Assistant Core Integration: Desligar por",
         "Targets": "Alvos",
         "Duration": "Duração",
         "Save": "Salvar",
@@ -128,7 +128,7 @@
       "source": "79e8adea5b68c115",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Set time zone 👻": "Home Assistant Core Integration: Definir fuso horário 👻",
+        "Home Assistant Core Integration: Set time zone": "Home Assistant Core Integration: Definir fuso horário",
         "Time zone": "Fuso horário",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -160,7 +160,7 @@
       "source": "54f11df925ba249d",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: List devices and entities 👻": "Home Assistant Core Integration: Listar dispositivos e entidades 👻",
+        "Home Assistant Core Integration: List devices and entities": "Home Assistant Core Integration: Listar dispositivos e entidades",
         "Response variable": "Variável de resposta",
         "Save": "Salvar",
         "Attribute": "Atributo",

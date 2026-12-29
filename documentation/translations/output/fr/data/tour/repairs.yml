@@ -13,7 +13,7 @@ menu:
   description: Trouve ce qui a cassé en silence.
 
 hero:
-  headline: Trouve les fantômes 👻
+  headline: Trouve les fantômes
   title: Il trouve ce qui s'est cassé en silence.
   description: Renommez une lampe, remplacez un capteur, supprimez une intégration, et quelque part une automatisation cesse de marcher sans un mot. Spook le remarque, et vous le dit sur votre page des corrections. {repairs} sortes de problèmes, et il continue de chercher.
   screenshot: repairs-list

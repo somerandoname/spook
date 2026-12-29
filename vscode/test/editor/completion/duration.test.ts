@@ -18,7 +18,7 @@ function cursor(
 test("complete blank and partial keys in delays and both waits", () => {
   assert.deepEqual(
     cursor(
-      "sequence:\r\n  - alias: 🌙\r\n    delay:\r\n      minutes: 3\r\n      se⌖c # here",
+      "sequence:\r\n  - alias:\r\n    delay:\r\n      minutes: 3\r\n      se⌖c # here",
     ),
     {
       scope: "delay",

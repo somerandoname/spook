@@ -129,7 +129,7 @@ Esta noche va a helar. Es hora de tapar las plantas.
 
 **¿Cuándo se puede tender la ropa fuera?** Una acción nueva encuentra el primer tramo que sigue seco el tiempo suficiente, y sin demasiado viento.
 
-::screenshot{name="action-spook-find-weather-window" alt="La herramienta Acciones con Buscar una ventana de buen tiempo 👻 ejecutada para la previsión de casa, las próximas 12 horas, seco durante 3 horas con viento por debajo de 40 km/h, y su respuesta debajo: el inicio y el final del tramo."}
+::screenshot{name="action-spook-find-weather-window" alt="La herramienta Acciones con Buscar una ventana de buen tiempo ejecutada para la previsión de casa, las próximas 12 horas, seco durante 3 horas con viento por debajo de 40 km/h, y su respuesta debajo: el inicio y el final del tramo."}
 
 ::
 

@@ -17,10 +17,10 @@ function document(text: string) {
 
 test("project only the flow of a template block while retaining UTF-16 offsets across CRLF", () => {
   const text = [
-    "# 👻",
+    "#",
     "template:",
     "  - sensor:",
-    "      - name: 👻",
+    "      - name:",
     '        state: "{{ action_result }}"',
     "    triggers:",
     "      - trigger: state",

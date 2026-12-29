@@ -45,7 +45,7 @@
       "source": "856bc38b4f5c982a",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Schedule: Create a schedule 👻": "Schema: Een schema aanmaken 👻",
+        "Schedule: Create a schedule": "Schema: Een schema aanmaken",
         "Name": "Naam",
         "Monday": "Maandag",
         "Schedule entity ID": "Entiteits-ID van schema",
@@ -74,7 +74,7 @@
       "source": "e267aac0b0416dda",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Schedule: Delete a schedule 👻": "Schema: Een schema verwijderen 👻",
+        "Schedule: Delete a schedule": "Schema: Een schema verwijderen",
         "Entity ID": "Entiteit-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -98,7 +98,7 @@
       "source": "8823ff37419864f7",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Schedule: Set the time blocks of a day 👻": "Schema: De tijdsblokken van een dag instellen 👻",
+        "Schedule: Set the time blocks of a day": "Schema: De tijdsblokken van een dag instellen",
         "Targets": "Doelen",
         "Day": "Dag",
         "Time blocks": "Tijdsblokken",

@@ -64,7 +64,7 @@
       "source": "c4367716fd405a05",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Script: Run in 👻": "Skript: Ausführen in 👻",
+        "Script: Run in": "Skript: Ausführen in",
         "Targets": "Ziele",
         "Duration": "Dauer",
         "Variables": "Variablen",
@@ -92,7 +92,7 @@
       "source": "cd2bbd51419136f8",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Script: Run at 👻": "Skript: Ausführen um 👻",
+        "Script: Run at": "Skript: Ausführen um",
         "Targets": "Ziele",
         "At": "Um",
         "Save": "Speichern",
@@ -117,7 +117,7 @@
       "source": "726e82aeaa7f026a",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Script: Cancel scheduled run 👻": "Skript: Geplanten Lauf abbrechen 👻",
+        "Script: Cancel scheduled run": "Skript: Geplanten Lauf abbrechen",
         "Targets": "Ziele",
         "Save": "Speichern",
         "action": "Aktion",
@@ -134,7 +134,7 @@
       "source": "e6a05f5f7c760964",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Script: List scheduled runs 👻": "Skript: Geplante Läufe auflisten 👻",
+        "Script: List scheduled runs": "Skript: Geplante Läufe auflisten",
         "Response variable": "Antwortvariable",
         "Save": "Speichern",
         "action": "Aktion",
@@ -152,7 +152,7 @@
       "source": "868674630c4e397e",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Script: Get traces 👻": "Skript: Traces abrufen 👻",
+        "Script: Get traces": "Skript: Traces abrufen",
         "Targets": "Ziele",
         "Response variable": "Antwortvariable",
         "Save": "Speichern",

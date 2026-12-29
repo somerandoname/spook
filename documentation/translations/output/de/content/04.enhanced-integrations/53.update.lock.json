@@ -50,7 +50,7 @@
       "glossary": {
         "Backup": "Backup",
         "Add action": "Aktion hinzufügen",
-        "Update: Install all updates 👻": "Update: Alle Updates installieren 👻",
+        "Update: Install all updates": "Update: Alle Updates installieren",
         "Targets": "Ziele",
         "Save": "Speichern",
         "Attribute": "Attribut",
@@ -80,7 +80,7 @@
       "source": "b049f5b7877eaa33",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Update: Get release notes 👻": "Update: Versionshinweise abrufen 👻",
+        "Update: Get release notes": "Update: Versionshinweise abrufen",
         "Targets": "Ziele",
         "Response variable": "Antwortvariable",
         "Save": "Speichern",

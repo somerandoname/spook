@@ -22,7 +22,7 @@ test("hover distinguishes a legacy action list from the action in it", () => {
 });
 
 test("hover returns exact ranges for quoted keys, flow collections and CRLF", () => {
-  const text = "# 👻\r\n  sequence: [{ 'delay': 1 }]";
+  const text = "#\r\n  sequence: [{ 'delay': 1 }]";
   const result = structureHover(text, text.indexOf("delay") + 1, "script");
   assert.ok(result);
   assert.equal(text.slice(result.start, result.end), "'delay'");

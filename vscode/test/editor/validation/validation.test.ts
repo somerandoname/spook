@@ -15,7 +15,7 @@ const draft = {
   isNew: false,
 };
 const text =
-  "alias: 💡\r\nsequence:\r\n  - delay: {hours: bad}\r\n  - service: light.turn_on\r\n";
+  "alias:\r\nsequence:\r\n  - delay: {hours: bad}\r\n  - service: light.turn_on\r\n";
 const issue = {
   path: ["sequence", 0, "delay", "hours"],
   code: "invalid_config",
@@ -32,7 +32,7 @@ function home(result: unknown, key: string | undefined = draft.key) {
         kind: "script",
         ...(key && { key }),
         config: {
-          alias: "💡",
+          alias: "",
           sequence: [{ delay: { hours: "bad" } }, { service: "light.turn_on" }],
         },
       });

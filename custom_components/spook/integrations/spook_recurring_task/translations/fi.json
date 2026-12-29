@@ -20,7 +20,7 @@
                     "source": "Sensori, jonka lukema kasvaa, esimerkiksi lämpöpumpun käyttötunnit yhteensä. Laskee sen mukaan eikä kalenteripäivinä. Valinnainen."
                 },
                 "description": "Yksi tehtävä, joka palaa aina uudelleen, esimerkiksi ilmansuodattimen vaihto 90 päivän välein. Saat sensorin, joka kertoo, milloin on sen aika, ja painikkeen, jota painat, kun se on tehty.",
-                "title": "Toistuva tehtävä 👻"
+                "title": "Toistuva tehtävä"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Aloita laskeminen alusta, kun tehtävä on tehty, tai pidä tasainen rytmi.",
                     "source": "Sensori, jonka lukema kasvaa, esimerkiksi lämpöpumpun käyttötunnit yhteensä. Laskee sen mukaan eikä kalenteripäivinä. Valinnainen."
                 },
-                "title": "Toistuva tehtävä 👻"
+                "title": "Toistuva tehtävä"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Toistuva tehtävä 👻"
+    "title": "Toistuva tehtävä"
 }

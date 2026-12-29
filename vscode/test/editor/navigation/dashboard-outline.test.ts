@@ -14,7 +14,7 @@ function outline(text: string) {
 test("dashboard navigation follows views, badges, sections and cards in source order", () => {
   const text = `title: Ignored
 views:
-  - title: "🏡 Home"
+  - title: "Home"
     header:
       card: {type: markdown, content: Welcome}
     badges:
@@ -33,8 +33,8 @@ views:
     path: details
 `.replaceAll("\n", "\r\n");
   const [home, details] = outline(text);
-  assert.equal(home.name, "🏡 Home");
-  assert.equal(text.slice(home.selectionStart, home.selectionEnd), '"🏡 Home"');
+  assert.equal(home.name, "Home");
+  assert.equal(text.slice(home.selectionStart, home.selectionEnd), '"Home"');
   assert.equal(details.name, "details");
   assert.equal(details.detail, "Subview");
   assert.deepEqual(

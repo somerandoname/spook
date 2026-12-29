@@ -53,10 +53,10 @@ export async function palette(id, mode) {
   );
   const base = id.startsWith("home_assistant_")
     ? "home_assistant"
-    : parent === "Spook 👻"
+    : parent === "Spook"
       ? "spook"
       : undefined;
-  if (parent && parent !== "Spook 👻")
+  if (parent && parent !== "Spook")
     throw new Error("Unknown theme base in " + id);
   return {
     ...(base ? await palette(base, mode) : {}),

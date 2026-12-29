@@ -53,7 +53,7 @@
       "source": "880e4c90402e1eb2",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: Create a floor 👻": "Home Assistant Core Integration: Etage anlegen 👻",
+        "Home Assistant Core Integration: Create a floor": "Home Assistant Core Integration: Etage anlegen",
         "Name": "Name",
         "Icon": "Symbol",
         "Level": "Ebene",
@@ -80,7 +80,7 @@
       "source": "b1ad1f41d72a5747",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: Update a floor 👻": "Home Assistant Core Integration: Etage aktualisieren 👻",
+        "Home Assistant Core Integration: Update a floor": "Home Assistant Core Integration: Etage aktualisieren",
         "Floor ID": "Etagen-ID",
         "Name": "Name",
         "Aliases": "Aliase",
@@ -109,7 +109,7 @@
       "source": "7a87c0eda856715b",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: Delete a floor 👻": "Home Assistant Core Integration: Etage löschen 👻",
+        "Home Assistant Core Integration: Delete a floor": "Home Assistant Core Integration: Etage löschen",
         "Floor ID": "Etagen-ID",
         "Save": "Speichern",
         "Attribute": "Attribut",
@@ -134,7 +134,7 @@
       "source": "7aebdc9968b31b09",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: Add an alias to a floor 👻": "Home Assistant Core Integration: Einer Etage ein Alias hinzufügen 👻",
+        "Home Assistant Core Integration: Add an alias to a floor": "Home Assistant Core Integration: Einer Etage ein Alias hinzufügen",
         "Floor ID": "Etagen-ID",
         "Alias": "Alias",
         "Save": "Speichern",
@@ -159,7 +159,7 @@
       "source": "7a7df9e86d9f2a3e",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: Remove an alias from a floor 👻": "Home Assistant Core Integration: Ein Alias von einer Etage entfernen 👻",
+        "Home Assistant Core Integration: Remove an alias from a floor": "Home Assistant Core Integration: Ein Alias von einer Etage entfernen",
         "Floor ID": "Etagen-ID",
         "Alias": "Alias",
         "Save": "Speichern",
@@ -184,7 +184,7 @@
       "source": "e312d902165c252d",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: Sets aliases for a floor 👻": "Home Assistant Core Integration: Aliase für eine Etage festlegen 👻",
+        "Home Assistant Core Integration: Sets aliases for a floor": "Home Assistant Core Integration: Aliase für eine Etage festlegen",
         "Floor ID": "Etagen-ID",
         "Aliases": "Aliase",
         "Save": "Speichern",
@@ -209,7 +209,7 @@
       "source": "c9088a655007aa1d",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: Add an area to a floor 👻": "Home Assistant Core Integration: Einen Bereich einer Etage hinzufügen 👻",
+        "Home Assistant Core Integration: Add an area to a floor": "Home Assistant Core Integration: Einen Bereich einer Etage hinzufügen",
         "Floor ID": "Etagen-ID",
         "Area ID": "Bereichs-ID",
         "Save": "Speichern",
@@ -235,7 +235,7 @@
       "source": "7c67d4062ae900fd",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: Remove an area from a floor 👻": "Home Assistant Core Integration: Einen Bereich von einer Etage entfernen 👻",
+        "Home Assistant Core Integration: Remove an area from a floor": "Home Assistant Core Integration: Einen Bereich von einer Etage entfernen",
         "Area ID": "Bereichs-ID",
         "Save": "Speichern",
         "Attribute": "Attribut",

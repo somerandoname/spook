@@ -19,7 +19,7 @@ async function hover(source: string, data?: HomeData) {
 
 test("only total the hovered duration, preserving UTF-16 key positions", async () => {
   const source = `sequence:
-  - alias: 🌙
+  - alias:
     delay:
       days: 1
       hours: 2

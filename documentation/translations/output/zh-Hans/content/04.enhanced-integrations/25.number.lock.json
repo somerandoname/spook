@@ -43,7 +43,7 @@
       "source": "0ee74d4b1ec3afc1",
       "glossary": {
         "Add action": "添加动作",
-        "Number: Decrease value 👻": "数值输入器: 减少数值 👻",
+        "Number: Decrease value": "数值输入器: 减少数值",
         "Targets": "目标",
         "Amount": "量",
         "Save": "保存",
@@ -84,7 +84,7 @@
       "source": "6fe51e37f178c6bc",
       "glossary": {
         "Add action": "添加动作",
-        "Number: Increase value 👻": "数值输入器: 增加数值 👻",
+        "Number: Increase value": "数值输入器: 增加数值",
         "Targets": "目标",
         "Amount": "量",
         "Save": "保存",
@@ -124,7 +124,7 @@
       "source": "ae8c85f9bb68f620",
       "glossary": {
         "Add action": "添加动作",
-        "Number: Set maximum value 👻": "数值输入器: 设为最大值 👻",
+        "Number: Set maximum value": "数值输入器: 设为最大值",
         "Targets": "目标",
         "Save": "保存",
         "action": "动作",
@@ -154,7 +154,7 @@
       "source": "f701dde5d850c64d",
       "glossary": {
         "Add action": "添加动作",
-        "Number: Set minimum value 👻": "数值输入器: 设为最小值 👻",
+        "Number: Set minimum value": "数值输入器: 设为最小值",
         "Targets": "目标",
         "Save": "保存",
         "action": "动作",
@@ -185,7 +185,7 @@
       "glossary": {
         "Unit of measurement": "计量单位",
         "Add action": "添加动作",
-        "Number: Set unit of measurement 👻": "数值输入器: 设置计量单位 👻",
+        "Number: Set unit of measurement": "数值输入器: 设置计量单位",
         "Entity": "实体",
         "Save": "保存",
         "Attribute": "属性",

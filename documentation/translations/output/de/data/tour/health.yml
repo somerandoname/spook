@@ -13,7 +13,7 @@ menu:
   description: Eine Zahl dafür, wie es deinem Zuhause geht.
 
 hero:
-  headline: Wie geht es dem Haus? 👻
+  headline: Wie geht es dem Haus?
   title: Eine Zahl für dein ganzes Zuhause.
   description: Über 120 Prüfungen sehen sich an, was du gebaut hast, was läuft, Updates, Backups, Sicherheit und die Maschine darunter. Nur was falsch ist, kostet Punkte. Spook macht daraus eine Zahl von 0 bis 100, mit seiner Stimmung obendrauf, und sagt dir, was ihn am meisten aufheitern würde.
   screenshot: panel-guide-home

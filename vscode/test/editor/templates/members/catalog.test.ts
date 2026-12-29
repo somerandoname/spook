@@ -20,7 +20,7 @@ test("replace only a member inside nested calls and retain the enclosing signatu
     'message: "{{ helper(trigger.to_state.st⌖ate) }}"',
     "message: '{{ helper(''a'', trigger . to_state . st⌖ate) }}'",
     'message: "{{ helper(\\"a\\", trigger.to_state.st⌖ate) }}"',
-    "message: >-\r\n  👻 {{ helper(trigger.to_state.st⌖ate) }}",
+    "message: >-\r\n  {{ helper(trigger.to_state.st⌖ate) }}",
   ]) {
     const { position, text } = expression(raw);
     assert.ok(position);

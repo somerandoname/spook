@@ -20,7 +20,7 @@
                     "source": "Didėjančią reikšmę skaičiuojantis jutiklis, pavyzdžiui, bendras šilumos siurblio darbo valandų skaičius. Skaičiuojama pagal jį, o ne pagal kalendoriaus dienas. Neprivaloma."
                 },
                 "description": "Viena užduotis, kuri vis grįžta, pavyzdžiui, oro filtro keitimas kas 90 dienų. Gausite jutiklį, kuris pasako, kada laikas ją atlikti, ir mygtuką, kurį paspausite, kai ji bus atlikta.",
-                "title": "Pasikartojanti užduotis 👻"
+                "title": "Pasikartojanti užduotis"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Pradėti skaičiuoti iš naujo, kai atliekama, arba laikytis pastovaus ritmo.",
                     "source": "Didėjančią reikšmę skaičiuojantis jutiklis, pavyzdžiui, bendras šilumos siurblio darbo valandų skaičius. Skaičiuojama pagal jį, o ne pagal kalendoriaus dienas. Neprivaloma."
                 },
-                "title": "Pasikartojanti užduotis 👻"
+                "title": "Pasikartojanti užduotis"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Pasikartojanti užduotis 👻"
+    "title": "Pasikartojanti užduotis"
 }

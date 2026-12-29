@@ -43,7 +43,7 @@
       "source": "8c9dab759a4a116b",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Climate: Increase temperature 👻": "Climatisation: Augmenter la température 👻",
+        "Climate: Increase temperature": "Climatisation: Augmenter la température",
         "Targets": "Cibles",
         "Step": "Palier",
         "Save": "Enregistrer",
@@ -87,7 +87,7 @@
       "source": "ff22daa4d903b465",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Climate: Decrease temperature 👻": "Climatisation: Diminuer la température 👻",
+        "Climate: Decrease temperature": "Climatisation: Diminuer la température",
         "Targets": "Cibles",
         "Step": "Palier",
         "Save": "Enregistrer",
@@ -129,7 +129,7 @@
       "source": "a7f563c9e1fa5f6c",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Climate: Increase humidity 👻": "Climatisation: Augmenter l'humidité 👻",
+        "Climate: Increase humidity": "Climatisation: Augmenter l'humidité",
         "Targets": "Cibles",
         "Step": "Palier",
         "Save": "Enregistrer",
@@ -169,7 +169,7 @@
       "source": "79c17d9ad14a42ca",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Climate: Decrease humidity 👻": "Climatisation: Diminuer l'humidité 👻",
+        "Climate: Decrease humidity": "Climatisation: Diminuer l'humidité",
         "Targets": "Cibles",
         "Step": "Palier",
         "Save": "Enregistrer",
@@ -208,7 +208,7 @@
       "source": "0ad5a684076800ab",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Climate: Set HVAC mode for 👻": "Climatisation: Définir le mode CVC pendant 👻",
+        "Climate: Set HVAC mode for": "Climatisation: Définir le mode CVC pendant",
         "Targets": "Cibles",
         "HVAC mode": "Mode CVC",
         "Duration": "Durée",
@@ -251,7 +251,7 @@
       "source": "0e648faa0240a236",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Climate: Turn on for 👻": "Climatisation: Allumer pendant 👻",
+        "Climate: Turn on for": "Climatisation: Allumer pendant",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Save": "Enregistrer",
@@ -293,7 +293,7 @@
       "source": "0afed51143398505",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Climate: Turn off for 👻": "Climatisation: Éteindre pendant 👻",
+        "Climate: Turn off for": "Climatisation: Éteindre pendant",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Save": "Enregistrer",
@@ -335,8 +335,8 @@
       "source": "4bf34660e2031292",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Climate: Next preset mode 👻": "Climatisation: Mode préréglé suivant 👻",
-        "Climate: Previous preset mode 👻": "Climatisation: Mode préréglé précédent 👻",
+        "Climate: Next preset mode": "Climatisation: Mode préréglé suivant",
+        "Climate: Previous preset mode": "Climatisation: Mode préréglé précédent",
         "Targets": "Cibles",
         "Cycle": "Cyclique",
         "Options": "Options",
@@ -381,8 +381,8 @@
       "glossary": {
         "Options": "Options",
         "Add action": "Ajouter une action",
-        "Climate: Next HVAC mode 👻": "Climatisation: Mode CVC suivant 👻",
-        "Climate: Previous HVAC mode 👻": "Climatisation: Mode CVC précédent 👻",
+        "Climate: Next HVAC mode": "Climatisation: Mode CVC suivant",
+        "Climate: Previous HVAC mode": "Climatisation: Mode CVC précédent",
         "Targets": "Cibles",
         "Cycle": "Cyclique",
         "Save": "Enregistrer",
@@ -421,8 +421,8 @@
       "source": "9b912fb625f8f635",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Climate: Next fan mode 👻": "Climatisation: Mode de ventilation suivant 👻",
-        "Climate: Previous fan mode 👻": "Climatisation: Mode de ventilation précédent 👻",
+        "Climate: Next fan mode": "Climatisation: Mode de ventilation suivant",
+        "Climate: Previous fan mode": "Climatisation: Mode de ventilation précédent",
         "Targets": "Cibles",
         "Cycle": "Cyclique",
         "Options": "Options",
@@ -466,8 +466,8 @@
       "source": "3a894c342a8cb2bc",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Climate: Next swing mode 👻": "Climatisation: Mode d'oscillation suivant 👻",
-        "Climate: Previous swing mode 👻": "Climatisation: Mode d'oscillation précédent 👻",
+        "Climate: Next swing mode": "Climatisation: Mode d'oscillation suivant",
+        "Climate: Previous swing mode": "Climatisation: Mode d'oscillation précédent",
         "Targets": "Cibles",
         "Cycle": "Cyclique",
         "Options": "Options",
@@ -512,8 +512,8 @@
       "source": "13ca4031260fcbfe",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Climate: Next horizontal swing mode 👻": "Climatisation: Mode d'oscillation horizontale suivant 👻",
-        "Climate: Previous horizontal swing mode 👻": "Climatisation: Mode d'oscillation horizontale précédent 👻",
+        "Climate: Next horizontal swing mode": "Climatisation: Mode d'oscillation horizontale suivant",
+        "Climate: Previous horizontal swing mode": "Climatisation: Mode d'oscillation horizontale précédent",
         "Targets": "Cibles",
         "Cycle": "Cyclique",
         "Options": "Options",

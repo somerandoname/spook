@@ -9,7 +9,7 @@ function problemsIn(text: string, kind: ValidationSection["kind"]) {
 }
 
 test("select exact literal units through nested steps and keep quotes intact", () => {
-  const text = `alias: 🌙
+  const text = `alias:
 sequence:
   - choose:
       - conditions:

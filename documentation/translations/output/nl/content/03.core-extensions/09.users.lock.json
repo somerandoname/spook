@@ -52,7 +52,7 @@
       "source": "65c18505d8a11ceb",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Disable a user 👻": "Home Assistant Core Integration: Een gebruiker deactiveren 👻",
+        "Home Assistant Core Integration: Disable a user": "Home Assistant Core Integration: Een gebruiker deactiveren",
         "User ID": "Gebruiker-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -82,7 +82,7 @@
       "source": "768ff0b7c0c563a4",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Enable a user 👻": "Home Assistant Core Integration: Een gebruiker activeren 👻",
+        "Home Assistant Core Integration: Enable a user": "Home Assistant Core Integration: Een gebruiker activeren",
         "User ID": "Gebruiker-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -112,7 +112,7 @@
         "People": "Personen",
         "Include system users": "Systeemgebruikers opnemen",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: List users 👻": "Home Assistant Core Integration: Gebruikers opsommen 👻",
+        "Home Assistant Core Integration: List users": "Home Assistant Core Integration: Gebruikers opsommen",
         "Response variable": "Antwoordvariabele",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -136,7 +136,7 @@
       "source": "3bd8178c6ed843be",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: List sessions 👻": "Home Assistant Core Integration: Sessies opsommen 👻",
+        "Home Assistant Core Integration: List sessions": "Home Assistant Core Integration: Sessies opsommen",
         "User ID": "Gebruiker-ID",
         "Response variable": "Antwoordvariabele",
         "Save": "Opslaan",
@@ -162,7 +162,7 @@
       "source": "8d463054e4cac21a",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Sign out a session 👻": "Home Assistant Core Integration: Een sessie uitloggen 👻",
+        "Home Assistant Core Integration: Sign out a session": "Home Assistant Core Integration: Een sessie uitloggen",
         "Session ID": "Sessie-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -187,7 +187,7 @@
       "glossary": {
         "Include long-lived access tokens": "Langlevende toegangstokens opnemen",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Sign out a user 👻": "Home Assistant Core Integration: Een gebruiker uitloggen 👻",
+        "Home Assistant Core Integration: Sign out a user": "Home Assistant Core Integration: Een gebruiker uitloggen",
         "User ID": "Gebruiker-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -213,7 +213,7 @@
         "Settings": "Instellingen",
         "People": "Personen",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Update a user 👻": "Home Assistant Core Integration: Een gebruiker bijwerken 👻",
+        "Home Assistant Core Integration: Update a user": "Home Assistant Core Integration: Een gebruiker bijwerken",
         "User ID": "Gebruiker-ID",
         "Name": "Naam",
         "Administrator": "Beheerder",
@@ -240,7 +240,7 @@
       "source": "8127976050c01b8a",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Set a user's language 👻": "Home Assistant Core Integration: De taal van een gebruiker instellen 👻",
+        "Home Assistant Core Integration: Set a user's language": "Home Assistant Core Integration: De taal van een gebruiker instellen",
         "User ID": "Gebruiker-ID",
         "Language": "Taal",
         "Save": "Opslaan",

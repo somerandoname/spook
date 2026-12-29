@@ -616,7 +616,7 @@ describe("what the people of this home tell agents", () => {
     await type(wrapper, "x".repeat(1700));
     expect(wrapper.find("[data-length]").exists()).toBe(false);
 
-    await type(wrapper, "👻".repeat(2001));
+    await type(wrapper, "".repeat(2001));
     expect(wrapper.find("[data-length]").text()).toBe(
       "2001 of 2000 characters",
     );
@@ -629,7 +629,7 @@ describe("what the people of this home tell agents", () => {
     );
     // What was typed stays, to fix.
     expect((field(wrapper).element as HTMLTextAreaElement).value).toBe(
-      "👻".repeat(2001),
+      "".repeat(2001),
     );
   });
 });

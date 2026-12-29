@@ -31,7 +31,7 @@ test("replace only whitespace after the colon and align units beneath the key", 
     replaced: "",
   });
   assert.deepEqual(
-    cursor("sequence:\r\n  - alias: 🌙\r\n    delay:  ⌖  \r\n  - delay: 3"),
+    cursor("sequence:\r\n  - alias:\r\n    delay:  ⌖  \r\n  - delay: 3"),
     { indent: "      ", replaced: "    " },
   );
   assert.deepEqual(

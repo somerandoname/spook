@@ -1,6 +1,6 @@
 {
   "domain": "spook_read_only",
-  "name": "Read-only copy 👻",
+  "name": "Read-only copy",
   "codeowners": ["@frenck"],
   "config_flow": true,
   "documentation": "https://spook.boo/read-only-copy",

@@ -12,7 +12,7 @@
 # itself picks for a warning. Their comment gray is too faint for text, so
 # secondary text is that gray, lighter at night and darker by day.
 # Grayed-out text is exempt.
-Dracula 👻:
+Dracula:
   # Purple, Alucard's, at step 40, and the steps of the frontend around it,
   # for light mode. Dark mode has its own, below: Dracula's purple. Step 40
   # is links and small text in light mode.

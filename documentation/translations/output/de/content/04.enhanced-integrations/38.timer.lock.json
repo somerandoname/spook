@@ -45,7 +45,7 @@
       "source": "0f957052f3ffd48b",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Timer: Create a timer 👻": "Timer: Timer anlegen 👻",
+        "Timer: Create a timer": "Timer: Timer anlegen",
         "Name": "Name",
         "Duration": "Dauer",
         "Timer entity ID": "Timer-Entitäts-ID",
@@ -75,7 +75,7 @@
       "source": "d7e9e085425b10f6",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Timer: Delete a timer 👻": "Timer: Timer löschen 👻",
+        "Timer: Delete a timer": "Timer: Timer löschen",
         "Entity ID": "Entitäts-ID",
         "Save": "Speichern",
         "Attribute": "Attribut",
@@ -99,7 +99,7 @@
       "source": "503771ffd39f065c",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Timer: Update a timer 👻": "Timer: Timer aktualisieren 👻",
+        "Timer: Update a timer": "Timer: Timer aktualisieren",
         "Targets": "Ziele",
         "Name": "Name",
         "Duration": "Dauer",
@@ -130,7 +130,7 @@
       "source": "4ee0679030720850",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Timer: Set duration 👻": "Timer: Dauer setzen 👻",
+        "Timer: Set duration": "Timer: Dauer setzen",
         "Targets": "Ziele",
         "Duration": "Dauer",
         "Save": "Speichern",
@@ -153,7 +153,7 @@
       "source": "11d64153608d6c30",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Timer: Set remaining time 👻": "Timer: Verbleibende Zeit setzen 👻",
+        "Timer: Set remaining time": "Timer: Verbleibende Zeit setzen",
         "Targets": "Ziele",
         "Remaining time": "Verbleibende Zeit",
         "Mode": "Modus",

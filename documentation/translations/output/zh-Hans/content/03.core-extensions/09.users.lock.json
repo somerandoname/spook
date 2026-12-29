@@ -54,7 +54,7 @@
       "source": "65c18505d8a11ceb",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Disable a user 👻": "Home Assistant Core Integration: 禁用用户 👻",
+        "Home Assistant Core Integration: Disable a user": "Home Assistant Core Integration: 禁用用户",
         "User ID": "用户 ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -102,7 +102,7 @@
       "source": "768ff0b7c0c563a4",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Enable a user 👻": "Home Assistant Core Integration: 启用用户 👻",
+        "Home Assistant Core Integration: Enable a user": "Home Assistant Core Integration: 启用用户",
         "User ID": "用户 ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -150,7 +150,7 @@
         "People": "人员",
         "Include system users": "包括系统用户",
         "Add action": "添加动作",
-        "Home Assistant Core Integration: List users 👻": "Home Assistant Core Integration: 列出用户 👻",
+        "Home Assistant Core Integration: List users": "Home Assistant Core Integration: 列出用户",
         "Response variable": "响应变量",
         "Save": "保存",
         "Attribute": "属性",
@@ -191,7 +191,7 @@
       "source": "3bd8178c6ed843be",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: List sessions 👻": "Home Assistant Core Integration: 列出会话 👻",
+        "Home Assistant Core Integration: List sessions": "Home Assistant Core Integration: 列出会话",
         "User ID": "用户 ID",
         "Response variable": "响应变量",
         "Save": "保存",
@@ -234,7 +234,7 @@
       "source": "8d463054e4cac21a",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Sign out a session 👻": "Home Assistant Core Integration: 注销会话 👻",
+        "Home Assistant Core Integration: Sign out a session": "Home Assistant Core Integration: 注销会话",
         "Session ID": "会话 ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -277,7 +277,7 @@
       "glossary": {
         "Include long-lived access tokens": "包括长期访问令牌",
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Sign out a user 👻": "Home Assistant Core Integration: 注销用户 👻",
+        "Home Assistant Core Integration: Sign out a user": "Home Assistant Core Integration: 注销用户",
         "User ID": "用户 ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -322,7 +322,7 @@
         "Settings": "设置",
         "People": "人员",
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Update a user 👻": "Home Assistant Core Integration: 更新用户 👻",
+        "Home Assistant Core Integration: Update a user": "Home Assistant Core Integration: 更新用户",
         "User ID": "用户 ID",
         "Name": "名称",
         "Administrator": "管理员",
@@ -368,7 +368,7 @@
       "source": "8127976050c01b8a",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Set a user's language 👻": "Home Assistant Core Integration: 设置用户的语言 👻",
+        "Home Assistant Core Integration: Set a user's language": "Home Assistant Core Integration: 设置用户的语言",
         "User ID": "用户 ID",
         "Language": "语言",
         "Save": "保存",

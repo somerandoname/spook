@@ -14,7 +14,7 @@ function scriptLinks(text: string, domain?: string) {
 }
 
 test("package definitions and nested calls retain literal UTF-16 ranges", () => {
-  const text = `# 👻
+  const text = `#
 script living:
   'arrival':
     sequence:
@@ -113,7 +113,7 @@ test("line counter maps script keys and calls for other files", () => {
 
 test("local script suggestions preserve quotes and target the nested action only", () => {
   for (const key of ["action", "service"]) {
-    const text = `# 👻
+    const text = `#
 automation:
   - alias: Lights
     actions:

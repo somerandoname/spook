@@ -40,7 +40,7 @@
       "source": "f2941e63ad6b4927",
       "glossary": {
         "Add action": "添加动作",
-        "Media player: Increase volume 👻": "媒体播放器: 调高音量 👻",
+        "Media player: Increase volume": "媒体播放器: 调高音量",
         "Targets": "目标",
         "Step": "步长",
         "Save": "保存",
@@ -78,7 +78,7 @@
       "source": "eaeaf912f532d49a",
       "glossary": {
         "Add action": "添加动作",
-        "Media player: Decrease volume 👻": "媒体播放器: 调低音量 👻",
+        "Media player: Decrease volume": "媒体播放器: 调低音量",
         "Targets": "目标",
         "Step": "步长",
         "Save": "保存",
@@ -116,7 +116,7 @@
       "source": "980a47269cedf2e7",
       "glossary": {
         "Add action": "添加动作",
-        "Media player: Fade volume 👻": "媒体播放器: 音量渐变 👻",
+        "Media player: Fade volume": "媒体播放器: 音量渐变",
         "Targets": "目标",
         "Volume": "音量",
         "Duration": "持续时间",
@@ -163,7 +163,7 @@
       "source": "624708d72291c8a9",
       "glossary": {
         "Add action": "添加动作",
-        "Media player: Stop fade volume 👻": "媒体播放器: 停止音量渐变 👻",
+        "Media player: Stop fade volume": "媒体播放器: 停止音量渐变",
         "Targets": "目标",
         "Save": "保存",
         "action": "动作",
@@ -195,7 +195,7 @@
       "source": "655912901d08a498",
       "glossary": {
         "Add action": "添加动作",
-        "Media player: Announce 👻": "媒体播放器: 播报 👻",
+        "Media player: Announce": "媒体播放器: 播报",
         "Targets": "目标",
         "Media": "媒体",
         "Volume": "音量",
@@ -242,7 +242,7 @@
       "source": "a3e0caa6700f0361",
       "glossary": {
         "Add action": "添加动作",
-        "Media player: Turn on for 👻": "媒体播放器: 开启一段时间 👻",
+        "Media player: Turn on for": "媒体播放器: 开启一段时间",
         "Targets": "目标",
         "Duration": "持续时间",
         "Save": "保存",
@@ -284,7 +284,7 @@
       "source": "edc11bdfc68fd08f",
       "glossary": {
         "Add action": "添加动作",
-        "Media player: Turn off for 👻": "媒体播放器: 关闭一段时间 👻",
+        "Media player: Turn off for": "媒体播放器: 关闭一段时间",
         "Targets": "目标",
         "Duration": "持续时间",
         "Save": "保存",
@@ -326,8 +326,8 @@
       "source": "6b2642711c625d86",
       "glossary": {
         "Add action": "添加动作",
-        "Media player: Next source 👻": "媒体播放器: 下一个音源 👻",
-        "Media player: Previous source 👻": "媒体播放器: 上一个音源 👻",
+        "Media player: Next source": "媒体播放器: 下一个音源",
+        "Media player: Previous source": "媒体播放器: 上一个音源",
         "Targets": "目标",
         "Cycle": "循环",
         "Options": "选项",
@@ -371,8 +371,8 @@
       "source": "d3ffb253652b7371",
       "glossary": {
         "Add action": "添加动作",
-        "Media player: Next sound mode 👻": "媒体播放器: 下一个声音模式 👻",
-        "Media player: Previous sound mode 👻": "媒体播放器: 上一个声音模式 👻",
+        "Media player: Next sound mode": "媒体播放器: 下一个声音模式",
+        "Media player: Previous sound mode": "媒体播放器: 上一个声音模式",
         "Targets": "目标",
         "Cycle": "循环",
         "Options": "选项",
@@ -416,8 +416,8 @@
       "source": "be578a5897b99b6b",
       "glossary": {
         "Add action": "添加动作",
-        "Media player: Seek forward 👻": "媒体播放器: 向前快进 👻",
-        "Media player: Seek backward 👻": "媒体播放器: 向后快退 👻",
+        "Media player: Seek forward": "媒体播放器: 向前快进",
+        "Media player: Seek backward": "媒体播放器: 向后快退",
         "Targets": "目标",
         "Seconds": "秒数",
         "Save": "保存",

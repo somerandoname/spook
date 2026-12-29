@@ -65,7 +65,7 @@
       "source": "c4367716fd405a05",
       "glossary": {
         "Add action": "添加动作",
-        "Script: Run in 👻": "脚本: 延迟运行 👻",
+        "Script: Run in": "脚本: 延迟运行",
         "Targets": "目标",
         "Duration": "持续时间",
         "Variables": "变量",
@@ -112,7 +112,7 @@
       "source": "cd2bbd51419136f8",
       "glossary": {
         "Add action": "添加动作",
-        "Script: Run at 👻": "脚本: 定时运行 👻",
+        "Script: Run at": "脚本: 定时运行",
         "Targets": "目标",
         "At": "时间",
         "Save": "保存",
@@ -154,7 +154,7 @@
       "source": "726e82aeaa7f026a",
       "glossary": {
         "Add action": "添加动作",
-        "Script: Cancel scheduled run 👻": "脚本: 取消已计划的运行 👻",
+        "Script: Cancel scheduled run": "脚本: 取消已计划的运行",
         "Targets": "目标",
         "Save": "保存",
         "action": "动作",
@@ -184,7 +184,7 @@
       "source": "e6a05f5f7c760964",
       "glossary": {
         "Add action": "添加动作",
-        "Script: List scheduled runs 👻": "脚本: 列出已计划的运行 👻",
+        "Script: List scheduled runs": "脚本: 列出已计划的运行",
         "Response variable": "响应变量",
         "Save": "保存",
         "action": "动作",
@@ -214,7 +214,7 @@
       "source": "868674630c4e397e",
       "glossary": {
         "Add action": "添加动作",
-        "Script: Get traces 👻": "脚本: 获取跟踪记录 👻",
+        "Script: Get traces": "脚本: 获取跟踪记录",
         "Targets": "目标",
         "Response variable": "响应变量",
         "Save": "保存",

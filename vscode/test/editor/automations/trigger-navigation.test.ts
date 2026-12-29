@@ -21,7 +21,7 @@ actions:
   - variables:
       flag: '{{ trigger.id in [''door'', ''1''] }}'
       other: >-
-        😀 {% if trigger.id != "door" %}yes{% endif %}
+        {% if trigger.id != "door" %}yes{% endif %}
 `;
 
 test("F12 follows shared and implicit trigger IDs and references include each literal", () => {

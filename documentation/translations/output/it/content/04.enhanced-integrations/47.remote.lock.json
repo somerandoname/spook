@@ -43,7 +43,7 @@
       "source": "35511680723a71b4",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Remote: Turn on for 👻": "Telecomando: Accendi per 👻",
+        "Remote: Turn on for": "Telecomando: Accendi per",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Save": "Salva",
@@ -85,7 +85,7 @@
       "source": "64cbbfcffcdda537",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Remote: Turn off for 👻": "Telecomando: Spegni per 👻",
+        "Remote: Turn off for": "Telecomando: Spegni per",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Save": "Salva",
@@ -127,8 +127,8 @@
       "source": "12f050cf91e8d634",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Remote: Next activity 👻": "Telecomando: Attività successiva 👻",
-        "Remote: Previous activity 👻": "Telecomando: Attività precedente 👻",
+        "Remote: Next activity": "Telecomando: Attività successiva",
+        "Remote: Previous activity": "Telecomando: Attività precedente",
         "Targets": "Destinatari",
         "Cycle": "Ciclico",
         "Options": "Opzioni",

@@ -36,7 +36,7 @@ test("edit the exact literal in a direct state test or comparison", () => {
   check(
     `actions:
   - wait_template: >-
-      🎃 {% if states('light.hall')
+      {% if states('light.hall')
       == 'On' %}yes{% endif %}
 `.replaceAll("\n", "\r\n"),
     "automation",

@@ -52,7 +52,7 @@
       "source": "b5ddaeb6339e11ac",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Scene: Snapshot 👻": "Scena: Istantanea 👻",
+        "Scene: Snapshot": "Scena: Istantanea",
         "Targets": "Destinatari",
         "Snapshot ID": "ID istantanea",
         "Save": "Salva",
@@ -100,7 +100,7 @@
       "source": "2905ca2d40ff5838",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Scene: Restore 👻": "Scena: Ripristina 👻",
+        "Scene: Restore": "Scena: Ripristina",
         "Snapshot ID": "ID istantanea",
         "Transition": "Transizione",
         "Save": "Salva",
@@ -144,7 +144,7 @@
       "source": "497cae403a4dc833",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Scene: Forget 👻": "Scena: Dimentica 👻",
+        "Scene: Forget": "Scena: Dimentica",
         "Snapshot ID": "ID istantanea",
         "Save": "Salva",
         "Attribute": "Attributo",

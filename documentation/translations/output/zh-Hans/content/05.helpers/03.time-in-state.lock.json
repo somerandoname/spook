@@ -38,7 +38,7 @@
         "Devices & services": "设备与服务",
         "Helpers": "辅助元素",
         "+ Create helper": "+ 创建辅助元素",
-        "Time in state 👻": "状态时长 👻",
+        "Time in state": "状态时长",
         "Name": "名称",
         "Source entity": "源实体",
         "Only count becoming these states": "仅统计进入这些状态",

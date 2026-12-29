@@ -12,7 +12,7 @@ function analyze(domain: string, text: string, named?: string) {
 
 test("helper fields and names preserve offsets inside configuration.yaml", () => {
   const text =
-    "# 👻\ninput_number:\n  speed:\n    name: Speed\n    min: 5\n    max: 3\n    ";
+    "#\ninput_number:\n  speed:\n    name: Speed\n    min: 5\n    max: 3\n    ";
   const node = parseDocument(text).get("input_number", true);
   const result = helpers({ domain: "input_number", text, node });
   assert.equal(result.symbols[0].label, "input_number.speed");
@@ -63,7 +63,7 @@ test("compare literal bounds according to the helper type", () => {
     issues("input_number", "min: 1\nmax: 2\ninitial: !secret level"),
     0,
   );
-  assert.equal(issues("input_text", "min: 1\nmax: 1\ninitial: 👻"), 0);
+  assert.equal(issues("input_text", "min: 1\nmax: 1\ninitial:"), 0);
   assert.equal(issues("input_text", "max: 256"), 1);
   assert.equal(issues("counter", "minimum: 3\nmaximum: 2"), 1);
   assert.equal(

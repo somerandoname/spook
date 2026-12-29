@@ -7,7 +7,7 @@
                     "hide_source": "Skryť zdrojovú entitu",
                     "name": "Názov"
                 },
-                "title": "Invertovať 👻"
+                "title": "Invertovať"
             },
             "cover": {
                 "data": {
@@ -17,7 +17,7 @@
                     "inverse_tilt": "Invertovať sklon",
                     "name": "Názov"
                 },
-                "title": "Invertovať 👻"
+                "title": "Invertovať"
             },
             "switch": {
                 "data": {
@@ -25,7 +25,7 @@
                     "hide_source": "Skryť zdrojovú entitu",
                     "name": "Názov"
                 },
-                "title": "Invertovať 👻"
+                "title": "Invertovať"
             },
             "valve": {
                 "data": {
@@ -33,7 +33,7 @@
                     "hide_source": "Skryť zdrojovú entitu",
                     "name": "Názov"
                 },
-                "title": "Invertovať 👻"
+                "title": "Invertovať"
             },
             "user": {
                 "menu_options": {
@@ -43,14 +43,14 @@
                     "cover": "Invertovať tienenie"
                 },
                 "description": "Tento pomocník ti umožní invertovať správanie entity. Napríklad prehodiť otvorené/zatvorené alebo zap/vyp pri binárnych snímačoch, tienení, prepínačoch a ventiloch.",
-                "title": "Invertovať 👻"
+                "title": "Invertovať"
             }
         }
     },
     "options": {
         "step": {
             "switch": {
-                "title": "Invertovať 👻",
+                "title": "Invertovať",
                 "data": {
                     "name": "Názov",
                     "hide_source": "Skryť zdrojovú entitu",
@@ -63,7 +63,7 @@
                     "hide_source": "Skryť zdrojovú entitu",
                     "name": "Názov"
                 },
-                "title": "Invertovať 👻"
+                "title": "Invertovať"
             },
             "binary_sensor": {
                 "data": {
@@ -71,7 +71,7 @@
                     "hide_source": "Skryť zdrojovú entitu",
                     "name": "Názov"
                 },
-                "title": "Invertovať 👻"
+                "title": "Invertovať"
             },
             "cover": {
                 "data": {
@@ -81,9 +81,9 @@
                     "inverse_tilt": "Invertovať sklon",
                     "name": "Názov"
                 },
-                "title": "Invertovať 👻"
+                "title": "Invertovať"
             }
         }
     },
-    "title": "Invertovať 👻"
+    "title": "Invertovať"
 }

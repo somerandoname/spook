@@ -5,7 +5,7 @@ import { navigationProblems } from "../../../src/editor/dashboards/navigation-pr
 
 test("a local missing navigation path can be fixed without touching quotes, slash, query or fragment", () => {
   const text = `views:
-  - title: 🍳
+  - title:
     path: kitchen
     subview: true
     back_path: '/rooms/kitchne/?a=1#popup' # comment

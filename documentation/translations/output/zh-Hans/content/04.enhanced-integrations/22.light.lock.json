@@ -40,7 +40,7 @@
       "source": "879caff6232509b9",
       "glossary": {
         "Add action": "添加动作",
-        "Light: Set brightness 👻": "灯光: 设置亮度 👻",
+        "Light: Set brightness": "灯光: 设置亮度",
         "Targets": "目标",
         "Brightness": "亮度",
         "Transition": "过渡",
@@ -80,7 +80,7 @@
       "source": "0af1c8e49955b221",
       "glossary": {
         "Add action": "添加动作",
-        "Light: Increase brightness 👻": "灯光: 增加亮度 👻",
+        "Light: Increase brightness": "灯光: 增加亮度",
         "Targets": "目标",
         "Step": "步长",
         "Transition": "过渡",
@@ -120,7 +120,7 @@
       "source": "ab49e59fae48ee7a",
       "glossary": {
         "Add action": "添加动作",
-        "Light: Decrease brightness 👻": "灯光: 降低亮度 👻",
+        "Light: Decrease brightness": "灯光: 降低亮度",
         "Targets": "目标",
         "Step": "步长",
         "Transition": "过渡",
@@ -160,7 +160,7 @@
       "source": "c7a5a7e0482a133a",
       "glossary": {
         "Add action": "添加动作",
-        "Light: Set color 👻": "灯光: 设置颜色 👻",
+        "Light: Set color": "灯光: 设置颜色",
         "Targets": "目标",
         "Color": "颜色",
         "Transition": "过渡",
@@ -200,7 +200,7 @@
       "source": "ab3e80fd1fd9e2d0",
       "glossary": {
         "Add action": "添加动作",
-        "Light: Set color temperature 👻": "灯光: 设置色温 👻",
+        "Light: Set color temperature": "灯光: 设置色温",
         "Targets": "目标",
         "Color temperature": "色温",
         "Transition": "过渡",
@@ -239,7 +239,7 @@
       "source": "bd8042e4f5374c08",
       "glossary": {
         "Add action": "添加动作",
-        "Light: Increase color temperature 👻": "灯光: 提高色温 👻",
+        "Light: Increase color temperature": "灯光: 提高色温",
         "Targets": "目标",
         "Step": "步长",
         "Transition": "过渡",
@@ -278,7 +278,7 @@
       "source": "309056dcf21a62ee",
       "glossary": {
         "Add action": "添加动作",
-        "Light: Decrease color temperature 👻": "灯光: 降低色温 👻",
+        "Light: Decrease color temperature": "灯光: 降低色温",
         "Targets": "目标",
         "Step": "步长",
         "Transition": "过渡",
@@ -317,7 +317,7 @@
       "source": "b78e0693e297e3f3",
       "glossary": {
         "Add action": "添加动作",
-        "Light: Set effect 👻": "灯光: 设置效果 👻",
+        "Light: Set effect": "灯光: 设置效果",
         "Targets": "目标",
         "Effect": "效果",
         "Save": "保存",
@@ -357,8 +357,8 @@
       "glossary": {
         "Options": "选项",
         "Add action": "添加动作",
-        "Light: Next effect 👻": "灯光: 下一个效果 👻",
-        "Light: Previous effect 👻": "灯光: 上一个效果 👻",
+        "Light: Next effect": "灯光: 下一个效果",
+        "Light: Previous effect": "灯光: 上一个效果",
         "Targets": "目标",
         "Cycle": "循环",
         "Save": "保存",
@@ -399,7 +399,7 @@
       "source": "cb16387567d64cc0",
       "glossary": {
         "Add action": "添加动作",
-        "Light: Turn on for 👻": "灯光: 开启一段时间 👻",
+        "Light: Turn on for": "灯光: 开启一段时间",
         "Targets": "目标",
         "Duration": "持续时间",
         "Save": "保存",
@@ -441,7 +441,7 @@
       "source": "08b6f7494fea7ece",
       "glossary": {
         "Add action": "添加动作",
-        "Light: Turn off for 👻": "灯光: 关闭一段时间 👻",
+        "Light: Turn off for": "灯光: 关闭一段时间",
         "Targets": "目标",
         "Duration": "持续时间",
         "Save": "保存",
@@ -483,7 +483,7 @@
       "source": "da506e7b91e85003",
       "glossary": {
         "Add action": "添加动作",
-        "Light: Fade 👻": "灯光: 渐变 👻",
+        "Light: Fade": "灯光: 渐变",
         "Targets": "目标",
         "Duration": "持续时间",
         "Brightness": "亮度",
@@ -530,7 +530,7 @@
       "source": "911630daf3169c4a",
       "glossary": {
         "Add action": "添加动作",
-        "Light: Stop fade 👻": "灯光: 停止渐变 👻",
+        "Light: Stop fade": "灯光: 停止渐变",
         "Targets": "目标",
         "Save": "保存",
         "action": "动作",

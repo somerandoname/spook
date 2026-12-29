@@ -390,14 +390,14 @@ describe("renderedCard", () => {
     `${key}${values ? ` ${JSON.stringify(values)}` : ""}`;
   const stringKey = (key: string) => key;
   const card = (rendered: Parameters<typeof renderedCard>[0]) =>
-    renderedCard(rendered, translate, stringKey, "👻 Spook");
+    renderedCard(rendered, translate, stringKey, "Spook");
 
   it("shows the value as text, never as HTML", () => {
     const shown = card({ kind: "value", value: "<b>bold</b>" });
     expect(shown.querySelector("b")).toBeNull();
     expect(shown.textContent).toContain("<b>bold</b>");
     expect(shown.textContent).toContain("template_hover.now");
-    expect(shown.textContent).toContain("👻 Spook");
+    expect(shown.textContent).toContain("Spook");
   });
 
   it("shows anything but text the way JSON writes it", () => {
@@ -473,7 +473,7 @@ describe("installTemplateHover", () => {
         hass: () => hass as never,
         strings: () => Promise.resolve((key: string) => key),
         stringKey: (key) => key,
-        source: "👻 Spook",
+        source: "Spook",
       },
     );
 

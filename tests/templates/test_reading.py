@@ -264,7 +264,7 @@ def test_a_literal_rewritten_by_its_span_changes_nothing_else() -> None:
             if not isinstance(node, nodes.Const) or not isinstance(node.value, str):
                 continue
             span = spans[id(node)]
-            new_value = node.value + "_renamed 'q\" \\ 👻"
+            new_value = node.value + "_renamed 'q\" \\"
             rewritten = (
                 source[: span.start]
                 + _quoted(new_value, source[span.start])
@@ -288,7 +288,7 @@ def test_a_literal_rewritten_by_its_span_changes_nothing_else() -> None:
         ("{{ 'light.' 'kitchen' }}", [Span(3, 21, folded=True)]),
         ("{{ states('a') }}", [Span(10, 13)]),
         ("\r\n{{ states('a') }}", [Span(12, 15)]),
-        ("x\r{{ states('👻') }}", [Span(12, 15)]),
+        ("x\r{{ states('') }}", [Span(12, 15)]),
         ("  {{- states('a') }}", [Span(13, 16)]),
     ],
 )

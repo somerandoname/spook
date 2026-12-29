@@ -17,7 +17,7 @@ function names(items: OutlineItem[]): string[] {
 }
 
 test("automation sections use aliases and navigate to their actual YAML", () => {
-  const source = `alias: 🌙 lights
+  const source = `alias: lights
 trigger:
   platform: state
   entity_id: light.desk
@@ -27,7 +27,7 @@ condition:
       - condition: time
       - "{{ ready }}"
 action:
-  - alias: "🌙 Bedtime"
+  - alias: "Bedtime"
     service: light.turn_off
     data:
       sequence: [{action: hidden.example}]
@@ -41,14 +41,14 @@ action:
     "time",
     "Template",
     "Actions",
-    "🌙 Bedtime",
+    "Bedtime",
   ]);
   assert.equal(result[0].children[0].detail, "light.desk");
   const step = result[2].children[0];
   assert.equal(step.detail, "light.turn_off");
   assert.equal(
     source.slice(step.selectionStart, step.selectionEnd),
-    '"🌙 Bedtime"',
+    '"Bedtime"',
   );
   assert.match(source.slice(step.start, step.end), /hidden.example/);
 });

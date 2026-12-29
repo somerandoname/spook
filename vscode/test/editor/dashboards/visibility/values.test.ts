@@ -19,7 +19,7 @@ function check(text: string) {
 test("weekday corrections span individual names without touching quotes or comments", () => {
   assert.deepEqual(
     check(
-      "# 👻\r\ncondition: time\r\nweekdays: [mon, 'tue', \"wde\", fri, someday] # keep",
+      "#\r\ncondition: time\r\nweekdays: [mon, 'tue', \"wde\", fri, someday] # keep",
     ),
     [
       ["wde", "wed"],

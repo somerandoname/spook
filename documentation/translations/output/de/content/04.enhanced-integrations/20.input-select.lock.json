@@ -46,7 +46,7 @@
       "source": "7f141e7bfc34f6ec",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input select: Create an input select 👻": "Auswahl-Eingabe: Dropdown-Helfer anlegen 👻",
+        "Input select: Create an input select": "Auswahl-Eingabe: Dropdown-Helfer anlegen",
         "Name": "Name",
         "Options": "Optionen",
         "Input select entity ID": "Dropdown-Entitäts-ID",
@@ -75,7 +75,7 @@
       "source": "169753f42545fd32",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input select: Delete an input select 👻": "Auswahl-Eingabe: Dropdown-Helfer löschen 👻",
+        "Input select: Delete an input select": "Auswahl-Eingabe: Dropdown-Helfer löschen",
         "Entity ID": "Entitäts-ID",
         "Save": "Speichern",
         "Attribute": "Attribut",
@@ -99,7 +99,7 @@
       "source": "7d75bd37999108f3",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input select: Update an input select 👻": "Auswahl-Eingabe: Dropdown-Helfer aktualisieren 👻",
+        "Input select: Update an input select": "Auswahl-Eingabe: Dropdown-Helfer aktualisieren",
         "Targets": "Ziele",
         "Name": "Name",
         "Options": "Optionen",
@@ -129,7 +129,7 @@
       "source": "03e3cbcea4187e2a",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input select: Add options 👻": "Auswahl-Eingabe: Optionen hinzufügen 👻",
+        "Input select: Add options": "Auswahl-Eingabe: Optionen hinzufügen",
         "Targets": "Ziele",
         "Options": "Optionen",
         "Save": "Speichern",
@@ -153,7 +153,7 @@
       "source": "5d3cb6cf66830f21",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input select: Remove options 👻": "Auswahl-Eingabe: Optionen entfernen 👻",
+        "Input select: Remove options": "Auswahl-Eingabe: Optionen entfernen",
         "Targets": "Ziele",
         "Options": "Optionen",
         "Save": "Speichern",
@@ -177,7 +177,7 @@
       "source": "8dfb384bea4e7fef",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input select: Select random option 👻": "Auswahl-Eingabe: Zufällige Option auswählen 👻",
+        "Input select: Select random option": "Auswahl-Eingabe: Zufällige Option auswählen",
         "Targets": "Ziele",
         "Options": "Optionen",
         "Save": "Speichern",
@@ -200,7 +200,7 @@
       "source": "136aeba5514f924f",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input select: Reverse options 👻": "Auswahl-Eingabe: Optionen umkehren 👻",
+        "Input select: Reverse options": "Auswahl-Eingabe: Optionen umkehren",
         "Targets": "Ziele",
         "Save": "Speichern",
         "action": "Aktion",
@@ -218,7 +218,7 @@
       "source": "b3230d17d0e58575",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input select: Shuffle options 👻": "Auswahl-Eingabe: Optionen mischen 👻",
+        "Input select: Shuffle options": "Auswahl-Eingabe: Optionen mischen",
         "Targets": "Ziele",
         "Save": "Speichern",
         "action": "Aktion",
@@ -237,7 +237,7 @@
       "source": "1b288c4850489bb3",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input select: Sort options 👻": "Auswahl-Eingabe: Optionen sortieren 👻",
+        "Input select: Sort options": "Auswahl-Eingabe: Optionen sortieren",
         "Targets": "Ziele",
         "Save": "Speichern",
         "action": "Aktion",

@@ -46,7 +46,7 @@
       "source": "7633a8e63710e63a",
       "glossary": {
         "Add action": "Añadir acción",
-        "Counter: Increment counter 👻": "Contador: Incrementar el contador 👻",
+        "Counter: Increment counter": "Contador: Incrementar el contador",
         "Targets": "Objetivos",
         "Amount": "Cantidad",
         "Save": "Guardar",
@@ -84,7 +84,7 @@
       "source": "21df09c14d048f09",
       "glossary": {
         "Add action": "Añadir acción",
-        "Counter: Decrement counter 👻": "Contador: Disminuir el contador 👻",
+        "Counter: Decrement counter": "Contador: Disminuir el contador",
         "Targets": "Objetivos",
         "Amount": "Cantidad",
         "Save": "Guardar",
@@ -121,7 +121,7 @@
       "source": "80d456e2c7e0c6da",
       "glossary": {
         "Add action": "Añadir acción",
-        "Counter: Create a counter 👻": "Contador: Crear un contador 👻",
+        "Counter: Create a counter": "Contador: Crear un contador",
         "Name": "Nombre",
         "Initial value": "Valor inicial",
         "Minimum": "Mínimo",
@@ -171,7 +171,7 @@
       "source": "9639423e5733db0f",
       "glossary": {
         "Add action": "Añadir acción",
-        "Counter: Delete a counter 👻": "Contador: Eliminar un contador 👻",
+        "Counter: Delete a counter": "Contador: Eliminar un contador",
         "Entity ID": "ID de entidad",
         "Save": "Guardar",
         "Attribute": "Atributo",
@@ -213,7 +213,7 @@
       "source": "a793b851f77f7329",
       "glossary": {
         "Add action": "Añadir acción",
-        "Counter: Update a counter 👻": "Contador: Actualizar un contador 👻",
+        "Counter: Update a counter": "Contador: Actualizar un contador",
         "Targets": "Objetivos",
         "Name": "Nombre",
         "Initial value": "Valor inicial",

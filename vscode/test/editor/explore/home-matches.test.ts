@@ -12,7 +12,7 @@ import { targetRegistry } from "../../../src/editor/targets/target-registry.ts";
 const room: HomeMatch = {
   kind: "area",
   id: "cafe\u0301-２",
-  name: "Café ☕",
+  name: "Café",
   partial: false,
 };
 

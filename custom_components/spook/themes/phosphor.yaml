@@ -14,7 +14,7 @@
 #
 # Every bit of text reads at level AA, 4.5:1 or more, apart from
 # grayed-out text.
-Phosphor 👻:
+Phosphor:
   # The green of the phosphor, and the steps of the frontend around it.
   ha-color-primary-05: "#001702"
   ha-color-primary-10: "#002304"

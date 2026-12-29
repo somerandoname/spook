@@ -43,7 +43,7 @@
       "source": "05afba0fa32b33d9",
       "glossary": {
         "Add action": "Adicionar ação",
-        "HTTP: List IP bans 👻": "HTTP: Listar bloqueios de IP 👻",
+        "HTTP: List IP bans": "HTTP: Listar bloqueios de IP",
         "Response variable": "Variável de resposta",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -68,7 +68,7 @@
       "source": "0a378368b0aac8b0",
       "glossary": {
         "Add action": "Adicionar ação",
-        "HTTP: Unban IP address 👻": "HTTP: Desbloquear endereço IP 👻",
+        "HTTP: Unban IP address": "HTTP: Desbloquear endereço IP",
         "IP address": "Endereço IP",
         "Save": "Salvar",
         "Attribute": "Atributo",

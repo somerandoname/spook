@@ -20,7 +20,7 @@
                     "unit_of_measurement": "Jednostka, w której podawany jest atrybut. Opcjonalne."
                 },
                 "description": "Wybierz atrybut. Jeśli resztę zostawisz pustą, czujnik przejmie atrybut bez zmian, także tekst. Jeśli podasz jednostkę, klasę urządzenia lub klasę stanu, będzie zawierał liczbę.",
-                "title": "Atrybut jako czujnik 👻"
+                "title": "Atrybut jako czujnik"
             },
             "user": {
                 "data": {
@@ -31,7 +31,7 @@
                     "entity_id": "Encja, która ma ten atrybut. Sam atrybut wybierzesz w następnym kroku."
                 },
                 "description": "Ten pomocnik robi z jednego atrybutu encji osobny czujnik. Na przykład z temperatury ustawionej na termostacie albo z nastawy, której harmonogram chce w tej chwili. Jeśli chcesz, to z jednostką, klasą urządzenia i statystykami długoterminowymi.",
-                "title": "Atrybut jako czujnik 👻"
+                "title": "Atrybut jako czujnik"
             }
         }
     },
@@ -57,9 +57,9 @@
                     "state_class": "Ustaw, aby przechowywać statystyki długoterminowe. Czujnik przyjmuje wtedy tylko liczby. Opcjonalne.",
                     "unit_of_measurement": "Jednostka, w której podawany jest atrybut. Opcjonalne."
                 },
-                "title": "Atrybut jako czujnik 👻"
+                "title": "Atrybut jako czujnik"
             }
         }
     },
-    "title": "Atrybut jako czujnik 👻"
+    "title": "Atrybut jako czujnik"
 }

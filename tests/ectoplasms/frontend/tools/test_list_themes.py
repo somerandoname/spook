@@ -44,7 +44,7 @@ async def _async_setup_frontend(hass: HomeAssistant, tmp_path: Path) -> None:
                 "development_repo": str(tmp_path),
                 "themes": {
                     "Midnight": {"primary-color": "#000033"},
-                    "Dracula 👻": {
+                    "Dracula": {
                         "modes": {"dark": {"primary-color": "#bd93f9"}},
                     },
                 },
@@ -70,7 +70,7 @@ async def test_lists_the_themes_and_the_defaults(
         "frontend", "set_theme", {"name": "Midnight"}, blocking=True
     )
     await hass.services.async_call(
-        "frontend", "set_theme", {"name": "Nord 👻", "mode": "dark"}, blocking=True
+        "frontend", "set_theme", {"name": "Nord", "mode": "dark"}, blocking=True
     )
 
     result = await async_call_tool(hass, _NAME, hass_admin_user)
@@ -79,16 +79,16 @@ async def test_lists_the_themes_and_the_defaults(
     data = result.data
     assert data["default_theme"] == "Midnight"
     assert data["default_theme_is_home_assistants_own"] is False
-    assert data["default_dark_theme"] == "Nord 👻"
+    assert data["default_dark_theme"] == "Nord"
 
     rows = {row["name"]: row for row in data["themes"]}
     assert data["count"] == len(rows)
     assert rows["Midnight"] == {"name": "Midnight", "modes": ["light"], "spook": False}
-    assert rows["Nord 👻"]["spook"] is True
-    assert rows["Nord 👻"]["modes"] == ["light", "dark"]
-    assert rows["Cyberpunk 👻"]["modes"] == ["dark"]
+    assert rows["Nord"]["spook"] is True
+    assert rows["Nord"]["modes"] == ["light", "dark"]
+    assert rows["Cyberpunk"]["modes"] == ["dark"]
     # The person's own theme by the name of one of Spook's won, and is theirs.
-    assert rows["Dracula 👻"]["spook"] is False
+    assert rows["Dracula"]["spook"] is False
     assert data["spook_themes"] == len(rows) - 2
 
 
@@ -113,7 +113,7 @@ async def test_without_spook_themes(
 
     result = await async_call_tool(hass, _NAME, hass_admin_user)
 
-    assert [row["name"] for row in result.data["themes"]] == ["Dracula 👻", "Midnight"]
+    assert [row["name"] for row in result.data["themes"]] == ["Dracula", "Midnight"]
     assert result.data["spook_themes"] == 0
 
 

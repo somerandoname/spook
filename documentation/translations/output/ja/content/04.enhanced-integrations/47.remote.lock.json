@@ -43,7 +43,7 @@
       "source": "35511680723a71b4",
       "glossary": {
         "Add action": "アクションを追加",
-        "Remote: Turn on for 👻": "リモート: 一定時間オンにする 👻",
+        "Remote: Turn on for": "リモート: 一定時間オンにする",
         "Targets": "対象",
         "Duration": "期間",
         "Save": "保存",
@@ -85,7 +85,7 @@
       "source": "64cbbfcffcdda537",
       "glossary": {
         "Add action": "アクションを追加",
-        "Remote: Turn off for 👻": "リモート: 一定時間オフにする 👻",
+        "Remote: Turn off for": "リモート: 一定時間オフにする",
         "Targets": "対象",
         "Duration": "期間",
         "Save": "保存",
@@ -127,8 +127,8 @@
       "source": "12f050cf91e8d634",
       "glossary": {
         "Add action": "アクションを追加",
-        "Remote: Next activity 👻": "リモート: 次のアクティビティ 👻",
-        "Remote: Previous activity 👻": "リモート: 前のアクティビティ 👻",
+        "Remote: Next activity": "リモート: 次のアクティビティ",
+        "Remote: Previous activity": "リモート: 前のアクティビティ",
         "Targets": "対象",
         "Cycle": "循環",
         "Options": "オプション",

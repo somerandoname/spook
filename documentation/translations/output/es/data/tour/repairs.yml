@@ -13,7 +13,7 @@ menu:
   description: Encuentra lo que se rompió sin avisar.
 
 hero:
-  headline: Encuentra los fantasmas 👻
+  headline: Encuentra los fantasmas
   title: Encuentra lo que se rompió sin hacer ruido.
   description: Cambias el nombre de una lámpara, sustituyes un sensor, eliminas una integración, y en algún sitio una automatización deja de funcionar sin decir nada. Spook se da cuenta y te lo dice en tu página de reparaciones. {repairs} tipos de problemas, y sigue buscando.
   screenshot: repairs-list

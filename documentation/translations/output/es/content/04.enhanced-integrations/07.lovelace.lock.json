@@ -54,7 +54,7 @@
       "source": "0f6b5d48af152675",
       "glossary": {
         "Add action": "Añadir acción",
-        "Dashboards: Get configuration 👻": "Dashboards: Obtener la configuración 👻",
+        "Dashboards: Get configuration": "Dashboards: Obtener la configuración",
         "Dashboard": "Panel de control",
         "Response variable": "Variable de respuesta",
         "Save": "Guardar",
@@ -94,7 +94,7 @@
       "source": "5dc3a6f65db9866c",
       "glossary": {
         "Add action": "Añadir acción",
-        "Dashboards: Save configuration 👻": "Dashboards: Guardar la configuración 👻",
+        "Dashboards: Save configuration": "Dashboards: Guardar la configuración",
         "Dashboard": "Panel de control",
         "Configuration": "Configuración",
         "Save": "Guardar",
@@ -140,7 +140,7 @@
       "source": "0178302186971892",
       "glossary": {
         "Add action": "Añadir acción",
-        "Dashboards: Create a dashboard 👻": "Dashboards: Crear un panel de control 👻",
+        "Dashboards: Create a dashboard": "Dashboards: Crear un panel de control",
         "URL path": "Ruta URL",
         "Title": "Título",
         "Icon": "Icono",
@@ -188,7 +188,7 @@
       "source": "7b3b434b4f3bf8b3",
       "glossary": {
         "Add action": "Añadir acción",
-        "Dashboards: Delete a dashboard 👻": "Dashboards: Eliminar un panel de control 👻",
+        "Dashboards: Delete a dashboard": "Dashboards: Eliminar un panel de control",
         "Dashboard": "Panel de control",
         "Save": "Guardar",
         "Attribute": "Atributo",
@@ -233,7 +233,7 @@
         "Settings": "Configuración",
         "Dashboards": "Paneles de control",
         "Add action": "Añadir acción",
-        "Dashboards: Add a resource 👻": "Dashboards: Añadir un recurso 👻",
+        "Dashboards: Add a resource": "Dashboards: Añadir un recurso",
         "URL": "URL",
         "Type": "Tipo",
         "Save": "Guardar",
@@ -277,7 +277,7 @@
         "Settings": "Configuración",
         "Dashboards": "Paneles de control",
         "Add action": "Añadir acción",
-        "Dashboards: Remove a resource 👻": "Dashboards: Quitar un recurso 👻",
+        "Dashboards: Remove a resource": "Dashboards: Quitar un recurso",
         "URL": "URL",
         "Save": "Guardar",
         "Attribute": "Atributo",

@@ -7,7 +7,7 @@
                     "hide_source": "소스 엔티티 숨기기",
                     "name": "이름"
                 },
-                "title": "반전 👻"
+                "title": "반전"
             },
             "cover": {
                 "data": {
@@ -17,7 +17,7 @@
                     "inverse_tilt": "기울기 반전",
                     "name": "이름"
                 },
-                "title": "반전 👻"
+                "title": "반전"
             },
             "switch": {
                 "data": {
@@ -25,7 +25,7 @@
                     "entity_id": "소스 엔티티",
                     "hide_source": "소스 엔티티 숨기기"
                 },
-                "title": "반전 👻"
+                "title": "반전"
             },
             "valve": {
                 "data": {
@@ -33,7 +33,7 @@
                     "hide_source": "소스 엔티티 숨기기",
                     "name": "이름"
                 },
-                "title": "반전 👻"
+                "title": "반전"
             },
             "user": {
                 "description": "이 도우미는 엔티티의 동작을 반전시킵니다. 예를 들어 이진 센서, 여닫이, 스위치, 밸브의 열림/닫힘이나 켜짐/꺼짐을 뒤집습니다.",
@@ -43,7 +43,7 @@
                     "binary_sensor": "이진 센서 반전",
                     "cover": "여닫이 반전"
                 },
-                "title": "반전 👻"
+                "title": "반전"
             }
         }
     },
@@ -55,7 +55,7 @@
                     "entity_id": "소스 엔티티",
                     "name": "이름"
                 },
-                "title": "반전 👻"
+                "title": "반전"
             },
             "cover": {
                 "data": {
@@ -65,7 +65,7 @@
                     "inverse_tilt": "기울기 반전",
                     "name": "이름"
                 },
-                "title": "반전 👻"
+                "title": "반전"
             },
             "switch": {
                 "data": {
@@ -73,7 +73,7 @@
                     "entity_id": "소스 엔티티",
                     "hide_source": "소스 엔티티 숨기기"
                 },
-                "title": "반전 👻"
+                "title": "반전"
             },
             "valve": {
                 "data": {
@@ -81,9 +81,9 @@
                     "hide_source": "소스 엔티티 숨기기",
                     "name": "이름"
                 },
-                "title": "반전 👻"
+                "title": "반전"
             }
         }
     },
-    "title": "반전 👻"
+    "title": "반전"
 }

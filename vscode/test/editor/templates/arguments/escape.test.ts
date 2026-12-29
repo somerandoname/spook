@@ -6,12 +6,12 @@ import { parse } from "yaml";
 import { argumentText } from "../../../../src/editor/templates/arguments/escape.ts";
 
 test("escape the Jinja delimiter and literal backslashes before YAML quoting", () => {
-  const value = String.raw`L'été "room" 👻 C:\lights\new` + "\\";
+  const value = String.raw`L'été "room" C:\lights\new` + "\\";
   for (const quote of ["'", '"']) {
     const expected =
       quote === "'"
-        ? String.raw`L\'été "room" 👻 C:\\lights\\new\\`
-        : String.raw`L'été \"room\" 👻 C:\\lights\\new\\`;
+        ? String.raw`L\'été "room" C:\\lights\\new\\`
+        : String.raw`L'été \"room\" C:\\lights\\new\\`;
     for (const outer of [undefined, "'", '"']) {
       const delimiter =
         quote === outer ? (outer === "'" ? "''" : '\\"') : quote;

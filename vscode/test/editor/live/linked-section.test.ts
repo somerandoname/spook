@@ -17,7 +17,7 @@ function project(text: string, marker: string, domain?: string) {
 
 test("project one automation with original columns, UTF-16 offsets and CRLF lines", () => {
   const text = [
-    "# 👻",
+    "#",
     "script: !include scripts.yaml",
     "automation lights:",
     "  - alias: First",

@@ -50,7 +50,7 @@
       "source": "a3257f851520ece2",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input button: Create an input button 👻": "ボタン入力: ボタン入力を作成 👻",
+        "Input button: Create an input button": "ボタン入力: ボタン入力を作成",
         "Name": "名前",
         "Input button entity ID": "ボタン入力のエンティティ ID",
         "Icon": "アイコン",
@@ -93,7 +93,7 @@
       "source": "500ee89b17deec78",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input button: Delete an input button 👻": "ボタン入力: ボタン入力を削除 👻",
+        "Input button: Delete an input button": "ボタン入力: ボタン入力を削除",
         "Entity ID": "エンティティ ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -136,7 +136,7 @@
       "source": "8cccd3d124016bfe",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input button: Update an input button 👻": "ボタン入力: ボタン入力を更新 👻",
+        "Input button: Update an input button": "ボタン入力: ボタン入力を更新",
         "Targets": "対象",
         "Name": "名前",
         "Icon": "アイコン",

@@ -7,7 +7,7 @@ import {
   phraseOptions,
 } from "../../../../src/editor/configuration/authoring/phrases.ts";
 
-const source = `# 👻
+const source = `#
 lists:
   'room':
     values:
@@ -20,7 +20,7 @@ intents:
   Light:
     data:
       - sentences:
-          - 'Turn on 👻 {lamp:target} <please>'
+          - 'Turn on {lamp:target} <please>'
         lists:
           lamp:
             values:

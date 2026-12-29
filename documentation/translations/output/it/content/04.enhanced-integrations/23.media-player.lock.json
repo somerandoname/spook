@@ -41,7 +41,7 @@
       "source": "f2941e63ad6b4927",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Media player: Increase volume 👻": "Lettore multimediale: Alza il volume 👻",
+        "Media player: Increase volume": "Lettore multimediale: Alza il volume",
         "Targets": "Destinatari",
         "Step": "Passo",
         "Save": "Salva",
@@ -79,7 +79,7 @@
       "source": "eaeaf912f532d49a",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Media player: Decrease volume 👻": "Lettore multimediale: Abbassa il volume 👻",
+        "Media player: Decrease volume": "Lettore multimediale: Abbassa il volume",
         "Targets": "Destinatari",
         "Step": "Passo",
         "Save": "Salva",
@@ -117,7 +117,7 @@
       "source": "980a47269cedf2e7",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Media player: Fade volume 👻": "Lettore multimediale: Sfuma il volume 👻",
+        "Media player: Fade volume": "Lettore multimediale: Sfuma il volume",
         "Targets": "Destinatari",
         "Volume": "Volume",
         "Duration": "Durata",
@@ -165,7 +165,7 @@
       "source": "624708d72291c8a9",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Media player: Stop fade volume 👻": "Lettore multimediale: Ferma la sfumatura del volume 👻",
+        "Media player: Stop fade volume": "Lettore multimediale: Ferma la sfumatura del volume",
         "Targets": "Destinatari",
         "Save": "Salva",
         "action": "azione",
@@ -197,7 +197,7 @@
       "source": "655912901d08a498",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Media player: Announce 👻": "Lettore multimediale: Annuncia 👻",
+        "Media player: Announce": "Lettore multimediale: Annuncia",
         "Targets": "Destinatari",
         "Media": "Media",
         "Volume": "Volume",
@@ -245,7 +245,7 @@
       "source": "a3e0caa6700f0361",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Media player: Turn on for 👻": "Lettore multimediale: Accendi per 👻",
+        "Media player: Turn on for": "Lettore multimediale: Accendi per",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Save": "Salva",
@@ -287,7 +287,7 @@
       "source": "edc11bdfc68fd08f",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Media player: Turn off for 👻": "Lettore multimediale: Spegni per 👻",
+        "Media player: Turn off for": "Lettore multimediale: Spegni per",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Save": "Salva",
@@ -329,8 +329,8 @@
       "source": "6b2642711c625d86",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Media player: Next source 👻": "Lettore multimediale: Sorgente successiva 👻",
-        "Media player: Previous source 👻": "Lettore multimediale: Sorgente precedente 👻",
+        "Media player: Next source": "Lettore multimediale: Sorgente successiva",
+        "Media player: Previous source": "Lettore multimediale: Sorgente precedente",
         "Targets": "Destinatari",
         "Cycle": "Ciclico",
         "Options": "Opzioni",
@@ -374,8 +374,8 @@
       "source": "d3ffb253652b7371",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Media player: Next sound mode 👻": "Lettore multimediale: Modalità audio successiva 👻",
-        "Media player: Previous sound mode 👻": "Lettore multimediale: Modalità audio precedente 👻",
+        "Media player: Next sound mode": "Lettore multimediale: Modalità audio successiva",
+        "Media player: Previous sound mode": "Lettore multimediale: Modalità audio precedente",
         "Targets": "Destinatari",
         "Cycle": "Ciclico",
         "Options": "Opzioni",
@@ -419,8 +419,8 @@
       "source": "be578a5897b99b6b",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Media player: Seek forward 👻": "Lettore multimediale: Vai avanti 👻",
-        "Media player: Seek backward 👻": "Lettore multimediale: Torna indietro 👻",
+        "Media player: Seek forward": "Lettore multimediale: Vai avanti",
+        "Media player: Seek backward": "Lettore multimediale: Torna indietro",
         "Targets": "Destinatari",
         "Seconds": "Secondi",
         "Save": "Salva",

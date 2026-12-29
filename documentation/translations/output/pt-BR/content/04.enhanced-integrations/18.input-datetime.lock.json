@@ -51,7 +51,7 @@
       "source": "d26c66427a99fb90",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Input datetime: Create an input datetime 👻": "Entrada de data e hora: Criar uma entrada de data e hora 👻",
+        "Input datetime: Create an input datetime": "Entrada de data e hora: Criar uma entrada de data e hora",
         "Name": "Nome",
         "Has a date": "Tem data",
         "Has a time": "Tem horário",
@@ -84,7 +84,7 @@
       "source": "7db69b744f1fd53d",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Input datetime: Delete an input datetime 👻": "Entrada de data e hora: Excluir uma entrada de data e hora 👻",
+        "Input datetime: Delete an input datetime": "Entrada de data e hora: Excluir uma entrada de data e hora",
         "Entity ID": "ID da entidade",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -111,7 +111,7 @@
       "source": "62af925ffb230eaf",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Input datetime: Update an input datetime 👻": "Entrada de data e hora: Atualizar uma entrada de data e hora 👻",
+        "Input datetime: Update an input datetime": "Entrada de data e hora: Atualizar uma entrada de data e hora",
         "Targets": "Alvos",
         "Name": "Nome",
         "Has a date": "Tem data",

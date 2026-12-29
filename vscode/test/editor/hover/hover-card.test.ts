@@ -78,7 +78,7 @@ test("distinguish an inactive entity from a disabled device and a schema constra
   });
   assert.equal(field.title, "brightness_pct");
   assert.equal(field.value, "number 0–100");
-  assert.equal(compact(" A\n 🌙B C", 4), "A 🌙…");
+  assert.equal(compact(" A\nB C", 4), "A…");
 });
 
 function liveCard(

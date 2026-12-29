@@ -129,7 +129,7 @@ Vai gear esta noite. Hora de cobrir as plantas.
 
 **Quando dá para pendurar a roupa lá fora?** Uma nova ação encontra o primeiro período que fica seco por tempo suficiente, e sem vento demais.
 
-::screenshot{name="action-spook-find-weather-window" alt="A ferramenta Ações com Find a weather window 👻 executada para a previsão de casa, as próximas 12 horas, seco por 3 horas com vento abaixo de 40 km/h, e a resposta logo abaixo: o início e o fim do trecho."}
+::screenshot{name="action-spook-find-weather-window" alt="A ferramenta Ações com Find a weather window executada para a previsão de casa, as próximas 12 horas, seco por 3 horas com vento abaixo de 40 km/h, e a resposta logo abaixo: o início e o fim do trecho."}
 
 ::
 

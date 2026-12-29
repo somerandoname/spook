@@ -1,5 +1,5 @@
 {
-    "title": "Inverso 👻",
+    "title": "Inverso",
     "config": {
         "step": {
             "switch": {
@@ -8,7 +8,7 @@
                     "hide_source": "Ocultar entidade orixe",
                     "entity_id": "Entidade orixe"
                 },
-                "title": "Inverso 👻"
+                "title": "Inverso"
             },
             "user": {
                 "description": "Este axudante permíteche inverter o comportamento dunha entidade. Por exemplo, inverter abrir/pechar ou acender/apagar en sensores binarios, cubertas, interruptores e válvulas.",
@@ -18,7 +18,7 @@
                     "cover": "Inverter unha cuberta",
                     "valve": "Inverter unha válvula"
                 },
-                "title": "Inverso 👻"
+                "title": "Inverso"
             },
             "binary_sensor": {
                 "data": {
@@ -26,7 +26,7 @@
                     "name": "Nome",
                     "entity_id": "Entidade orixe"
                 },
-                "title": "Inverso 👻"
+                "title": "Inverso"
             },
             "cover": {
                 "data": {
@@ -36,7 +36,7 @@
                     "inverse_tilt": "Inverter a inclinación",
                     "name": "Nome"
                 },
-                "title": "Inverso 👻"
+                "title": "Inverso"
             },
             "valve": {
                 "data": {
@@ -44,7 +44,7 @@
                     "hide_source": "Ocultar entidade orixe",
                     "name": "Nome"
                 },
-                "title": "Inverso 👻"
+                "title": "Inverso"
             }
         }
     },
@@ -56,10 +56,10 @@
                     "entity_id": "Entidade orixe",
                     "name": "Nome"
                 },
-                "title": "Inverso 👻"
+                "title": "Inverso"
             },
             "binary_sensor": {
-                "title": "Inverso 👻",
+                "title": "Inverso",
                 "data": {
                     "name": "Nome",
                     "hide_source": "Ocultar entidade orixe",
@@ -74,7 +74,7 @@
                     "inverse_tilt": "Inverter a inclinación",
                     "name": "Nome"
                 },
-                "title": "Inverso 👻"
+                "title": "Inverso"
             },
             "valve": {
                 "data": {
@@ -82,7 +82,7 @@
                     "hide_source": "Ocultar entidade orixe",
                     "name": "Nome"
                 },
-                "title": "Inverso 👻"
+                "title": "Inverso"
             }
         }
     }

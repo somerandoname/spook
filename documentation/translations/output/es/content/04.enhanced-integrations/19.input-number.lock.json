@@ -49,7 +49,7 @@
       "source": "9b5e8a8c2c4cead0",
       "glossary": {
         "Add action": "Añadir acción",
-        "Input number: Create an input number 👻": "Entrada numérica: Crear una entrada numérica 👻",
+        "Input number: Create an input number": "Entrada numérica: Crear una entrada numérica",
         "Name": "Nombre",
         "Input number entity ID": "ID de entidad de la entrada numérica",
         "Minimum": "Mínimo",
@@ -101,7 +101,7 @@
       "source": "cbbe9f01203207c2",
       "glossary": {
         "Add action": "Añadir acción",
-        "Input number: Delete an input number 👻": "Entrada numérica: Eliminar una entrada numérica 👻",
+        "Input number: Delete an input number": "Entrada numérica: Eliminar una entrada numérica",
         "Entity ID": "ID de entidad",
         "Save": "Guardar",
         "Attribute": "Atributo",
@@ -144,7 +144,7 @@
       "source": "133094283e5a6a80",
       "glossary": {
         "Add action": "Añadir acción",
-        "Input number: Update an input number 👻": "Entrada numérica: Actualizar una entrada numérica 👻",
+        "Input number: Update an input number": "Entrada numérica: Actualizar una entrada numérica",
         "Targets": "Objetivos",
         "Name": "Nombre",
         "Minimum": "Mínimo",
@@ -197,7 +197,7 @@
         "Amount": "Cantidad",
         "Cycle": "Cíclico",
         "Add action": "Añadir acción",
-        "Input number: Decrease value 👻": "Entrada numérica: Reducir el valor 👻",
+        "Input number: Decrease value": "Entrada numérica: Reducir el valor",
         "Targets": "Objetivos",
         "Save": "Guardar",
         "Attribute": "Atributo",
@@ -236,7 +236,7 @@
       "glossary": {
         "Cycle": "Cíclico",
         "Add action": "Añadir acción",
-        "Input number: Increase value 👻": "Entrada numérica: Aumentar el valor 👻",
+        "Input number: Increase value": "Entrada numérica: Aumentar el valor",
         "Targets": "Objetivos",
         "Amount": "Cantidad",
         "Save": "Guardar",
@@ -274,7 +274,7 @@
       "source": "72a0388075d8021f",
       "glossary": {
         "Add action": "Añadir acción",
-        "Input number: Set maximum value 👻": "Entrada numérica: Establecer el valor máximo 👻",
+        "Input number: Set maximum value": "Entrada numérica: Establecer el valor máximo",
         "Targets": "Objetivos",
         "Save": "Guardar",
         "action": "acción",
@@ -304,7 +304,7 @@
       "source": "98115b72908bc14b",
       "glossary": {
         "Add action": "Añadir acción",
-        "Input number: Set minimum value 👻": "Entrada numérica: Establecer el valor mínimo 👻",
+        "Input number: Set minimum value": "Entrada numérica: Establecer el valor mínimo",
         "Targets": "Objetivos",
         "Save": "Guardar",
         "action": "acción",
@@ -333,7 +333,7 @@
       "source": "8f2c6fc5cef95621",
       "glossary": {
         "Add action": "Añadir acción",
-        "Input number: Set range 👻": "Entrada numérica: Establecer el rango 👻",
+        "Input number: Set range": "Entrada numérica: Establecer el rango",
         "Targets": "Objetivos",
         "Minimum": "Mínimo",
         "Maximum": "Máximo",

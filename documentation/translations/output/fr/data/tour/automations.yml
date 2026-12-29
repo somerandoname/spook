@@ -13,7 +13,7 @@ menu:
   description: Déclencheurs, conditions et actions pour l'éditeur d'automatisation.
 
 hero:
-  headline: Déclencheurs, conditions et actions 🧰
+  headline: Déclencheurs, conditions et actions
   title: Des automatisations, sans bricolage.
   description: Spook ajoute {triggers} déclencheurs, {conditions} conditions et {actions} actions pour tout ce que vous construisiez à coups d'entrées. Ils sont dans l'éditeur d'automatisation, juste à côté de ceux de Home Assistant.
   screenshot: automation-editor
@@ -43,7 +43,7 @@ sections:
     alt: La boîte de dialogue Ajouter une action dans l'éditeur d'automatisation, avec une recherche sur « veille », et l'action Mettre en veille de Spook encadrée.
     features:
       - title: Chercher, sélectionner, terminé
-        description: Les actions de Spook apparaissent quand vous ajoutez une action, chacune marquée d'un 👻.
+        description: Les actions de Spook apparaissent quand vous ajoutez une action, chacune marquée d'un.
         icon: i-mdi-magnify
       - title: Survit à un redémarrage
         description: En veille, c'est en veille. Un redémarrage de Home Assistant entre-temps ne la réveille pas plus tôt.

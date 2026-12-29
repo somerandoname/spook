@@ -8,7 +8,7 @@ menu:
   description: One number for how your home is doing.
 
 hero:
-  headline: How is the house doing? 👻
+  headline: How is the house doing?
   title: One number for your whole home.
   description: Over 120 checks look at what you built, what runs, updates, backups, safety and the machine under it. Only what is wrong costs points. Spook turns that into a number from 0 to 100, with his mood on top, and tells you what would cheer him up most.
   screenshot: panel-guide-home

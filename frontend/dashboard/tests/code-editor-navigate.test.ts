@@ -491,7 +491,7 @@ describe("navigateCard", () => {
       usage,
       translate as never,
       (key) => key,
-      "👻 Spook",
+      "Spook",
       "en",
     );
 
@@ -505,7 +505,7 @@ describe("navigateCard", () => {
       "/spook/xray/entity/light.kitchen",
     );
     expect(shown.textContent).toContain("navigate.open");
-    expect(shown.textContent).toContain("👻 Spook");
+    expect(shown.textContent).toContain("Spook");
   });
 
   it("has Home Assistant go to X-ray from an editor in a frame", () => {
@@ -625,7 +625,7 @@ describe("installNavigate", () => {
         hass: () => hass as never,
         strings: strings as never,
         stringKey: (key) => key,
-        source: "👻 Spook",
+        source: "Spook",
       },
     );
 

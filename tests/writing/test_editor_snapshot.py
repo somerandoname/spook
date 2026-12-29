@@ -19,7 +19,7 @@ async def test_byte_budget(hass: HomeAssistant) -> None:
     """An oversized document leaves room for later files, including Unicode text."""
     scripts = {
         "script.big": ("big", {"alias": "X" * 1000}),
-        "script.small": ("small", {"alias": "💡"}),
+        "script.small": ("small", {"alias": ""}),
     }
     with patch.object(ManagedEditor, "async_files", side_effect=[{}, scripts] * 3):
         result = await async_snapshot(hass, max_files=2, max_bytes=500)

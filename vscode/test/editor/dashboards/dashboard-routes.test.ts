@@ -13,7 +13,7 @@ const dashboardLinks = (text: string) => dashboardIndex(text)?.links ?? [];
 
 test("route declarations use explicit paths and original view indexes", () => {
   const source = `views:
-  - title: "🌙 Home"
+  - title: "Home"
     path: 'start'
   - title: Lights
     subview: true
@@ -27,7 +27,7 @@ test("route declarations use explicit paths and original view indexes", () => {
       source.slice(start, end),
     ]),
     [
-      ["/my-home/start", "🌙 Home", "'start'"],
+      ["/my-home/start", "Home", "'start'"],
       ["/my-home/1", "Lights", "Lights"],
       ["/my-home/café", "café", "café"],
       ["/my-home/3", "View 4", "cards"],
@@ -115,7 +115,7 @@ test("follow a subview's back path but skip unused back paths on ordinary views"
 
 test("open the enclosing saved view from a dash, indentation or nested card", () => {
   const saved = "views: [{path: café}, {path: home}]";
-  const text = `title: 🌙
+  const text = `title:
 views:
   - path: home
   -
@@ -198,7 +198,7 @@ test("only follow index routes for the same saved view at the same index", () =>
 
 test("the cursor identifies a navigation target even without a destination document", () => {
   const source = `views:
-  - title: 🌙
+  - title:
     subview: true
     back_path: /outside/
     cards:

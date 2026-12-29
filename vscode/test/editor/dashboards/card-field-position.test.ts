@@ -7,7 +7,7 @@ function slot(text: string) {
   return cardFieldPosition(text.replace("¦", ""), text.indexOf("¦"));
 }
 
-const cards = "views:\r\n  - title: 👻\r\n    cards:\r\n      - ";
+const cards = "views:\r\n  - title:\r\n    cards:\r\n      - ";
 
 test("recognize first and partial card keys and retain existing siblings", () => {
   for (const key of ["¦", "ty¦", "t¦y"]) {

@@ -49,7 +49,7 @@
       "source": "862eeb311a812d86",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Tag: Create a tag 👻": "Etichetta: Crea un tag 👻",
+        "Tag: Create a tag": "Etichetta: Crea un tag",
         "Name": "Nome",
         "Tag ID": "ID tag",
         "Description": "Descrizione",
@@ -93,7 +93,7 @@
       "source": "c6e5cd56c9738a5d",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Tag: Delete a tag 👻": "Etichetta: Elimina un tag 👻",
+        "Tag: Delete a tag": "Etichetta: Elimina un tag",
         "Entity ID": "ID entità",
         "Save": "Salva",
         "Attribute": "Attributo",
@@ -136,7 +136,7 @@
       "source": "7b15dbd84edfdcaa",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Tag: Update a tag 👻": "Etichetta: Aggiorna un tag 👻",
+        "Tag: Update a tag": "Etichetta: Aggiorna un tag",
         "Targets": "Destinatari",
         "Name": "Nome",
         "Description": "Descrizione",

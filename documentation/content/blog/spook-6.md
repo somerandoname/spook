@@ -342,9 +342,9 @@ An action is something an automation does for you, like turning on a light. Spoo
 | Install all updates in one go, except Home Assistant itself    | [`update.install_all`](/update#install-all-updates)                    |
 | Let your own phone back in after too many wrong passwords      | [`http.unban_ip`](/http#unban-ip-address)                              |
 
-You find them in the automation editor, between all the others. The ones with a 👻 behind their name are from Spook.
+You find them in the automation editor, between all the others. The ones with a behind their name are from Spook.
 
-::screenshot{name="action-light-fade" alt="The Actions tool with Fade 👻 picked and filled in with an example."}
+::screenshot{name="action-light-fade" alt="The Actions tool with Fade picked and filled in with an example."}
 This one makes the bedroom lamp brighter, slowly, for half an hour. No code needed.
 
 ::

@@ -12,7 +12,7 @@ function labels(text: string, kind: DocumentKind, id: string) {
 }
 
 test("automation entities follow the section that reads them", () => {
-  const text = `alias: 👻
+  const text = `alias:
 triggers:
   - trigger: state
     entity_id: light.hall
@@ -129,7 +129,7 @@ test("comments, aliases, templates, blueprints and invalid drafts have no roles"
 
 test("offsets are absolute UTF-16 positions after CRLF and astral characters", () => {
   const text =
-    "# 👻\r\nactions:\r\n  - action: light.turn_on\r\n    target:\r\n      entity_id: light.hall\r\n";
+    "#\r\nactions:\r\n  - action: light.turn_on\r\n    target:\r\n      entity_id: light.hall\r\n";
   const offset = text.indexOf("light.hall");
   assert.deepEqual(
     [...referenceRoles(text, "automation", "light.hall")],

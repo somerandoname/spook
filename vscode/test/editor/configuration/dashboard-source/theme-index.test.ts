@@ -5,8 +5,8 @@ import { project } from "../../../../src/editor/configuration/project.ts";
 import { inMemory } from "../files.ts";
 
 const dashboard = `views:
-  - title: 👻
-    theme: 'Hall 👻'
+  - title:
+    theme: 'Hall'
     cards:
       - type: button
         theme: Night
@@ -24,7 +24,7 @@ lovelace:
     entry-home: {mode: yaml, filename: entry.yaml}
 `;
 const hall =
-  "frontend:\r\n  themes:\r\n    'Hall 👻': {primary-color: '#abc'}\r\n";
+  "frontend:\r\n  themes:\r\n    'Hall': {primary-color: '#abc'}\r\n";
 const files: Record<string, string> = {
   "configuration.yaml": config,
   "packages/hall.yaml": hall,
@@ -39,16 +39,16 @@ function read(changes: Record<string, string> = {}) {
 test("package themes and merged files resolve view and card references independently", async () => {
   const data = await read();
   const { themes, locations } = data.dashboardThemes;
-  assert.deepEqual(themes.map((t) => t.name).sort(), ["Hall 👻", "Night"]);
+  assert.deepEqual(themes.map((t) => t.name).sort(), ["Hall", "Night"]);
   const [definition] = locations(
     "entry.yaml",
     dashboard.indexOf("Hall"),
     "definition",
   );
   assert.equal(definition.file, "packages/hall.yaml");
-  assert.equal(hall.slice(definition.start, definition.end), "'Hall 👻'");
+  assert.equal(hall.slice(definition.start, definition.end), "'Hall'");
   const [use] = locations(definition.file, definition.start + 1, "references");
-  assert.equal(dashboard.slice(use.start, use.end), "Hall 👻");
+  assert.equal(dashboard.slice(use.start, use.end), "Hall");
   assert.equal(locations("themes/a.yaml", 1, "all").length, 2);
   assert.equal(
     locations("entry.yaml", dashboard.lastIndexOf("Night"), "definition")
@@ -60,7 +60,7 @@ test("duplicate definitions disable only the ambiguous name", async () => {
   const { dashboardThemes } = await read({ "themes/b.yaml": "Night: {}" });
   assert.deepEqual(
     dashboardThemes.themes.map((item) => item.name),
-    ["Hall 👻"],
+    ["Hall"],
   );
   assert.deepEqual(
     dashboardThemes.locations(

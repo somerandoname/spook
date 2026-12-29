@@ -46,7 +46,7 @@
       "source": "e98086016572884f",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Zone: Create a zone 👻": "Zone: Crea una zona 👻",
+        "Zone: Create a zone": "Zone: Crea una zona",
         "Name": "Nome",
         "Latitude": "Latitudine",
         "Longitude": "Longitudine",
@@ -93,7 +93,7 @@
       "source": "745bc50f98baac46",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Zone: Update a zone 👻": "Zone: Aggiorna una zona 👻",
+        "Zone: Update a zone": "Zone: Aggiorna una zona",
         "Entity ID": "ID entità",
         "Latitude": "Latitudine",
         "Longitude": "Longitudine",
@@ -140,7 +140,7 @@
       "source": "612717d00ca0d26b",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Zone: Delete a zone 👻": "Zone: Elimina una zona 👻",
+        "Zone: Delete a zone": "Zone: Elimina una zona",
         "Entity ID": "ID entità",
         "Save": "Salva",
         "Attribute": "Attributo",

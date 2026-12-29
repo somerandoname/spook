@@ -11,7 +11,7 @@ import { scriptIdentities } from "../../../src/editor/scripts/identities.ts";
 import { inMemory } from "./files.ts";
 
 const caller = `automation:
-  - alias: 🌙
+  - alias:
     actions:
       - action: script.welcome
         data:

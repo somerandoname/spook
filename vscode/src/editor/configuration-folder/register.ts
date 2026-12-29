@@ -316,7 +316,7 @@ export function registerConfigurationFolders(
         // The words are what a screen reader gets. The signs are for the eye.
         if (entry?.closed)
           return new FileDecoration(
-            "🔒",
+            "",
             closedReason(entry.closed),
             new ThemeColor("disabledForeground"),
           );

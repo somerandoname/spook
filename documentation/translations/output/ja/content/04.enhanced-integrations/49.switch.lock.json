@@ -41,7 +41,7 @@
       "source": "1f89384a625fd76b",
       "glossary": {
         "Add action": "アクションを追加",
-        "Switch: Turn on for 👻": "スイッチ: 一定時間オンにする 👻",
+        "Switch: Turn on for": "スイッチ: 一定時間オンにする",
         "Targets": "対象",
         "Duration": "期間",
         "Save": "保存",
@@ -83,7 +83,7 @@
       "source": "f11ac086a20d87f5",
       "glossary": {
         "Add action": "アクションを追加",
-        "Switch: Turn off for 👻": "スイッチ: 一定時間オフにする 👻",
+        "Switch: Turn off for": "スイッチ: 一定時間オフにする",
         "Targets": "対象",
         "Duration": "期間",
         "Save": "保存",

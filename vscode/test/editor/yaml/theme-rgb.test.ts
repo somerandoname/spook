@@ -5,7 +5,7 @@ import { colorText } from "../../../src/editor/yaml/color-values.ts";
 import { themeRgb } from "../../../src/editor/yaml/theme-rgb.ts";
 
 test("edit only theme RGB channels, keeping quotes, spacing, comments and alpha", () => {
-  const prefix = "# 🌙\r\n  primary-color: ";
+  const prefix = "#\r\n  primary-color: ";
   for (const quote of ["", "'", '"']) {
     const source = quote + "rgba( 0,  255 ,\t0, .50 )" + quote;
     const text = prefix + source + " # theme";

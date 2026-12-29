@@ -24,7 +24,7 @@
                     "target": "Entity, zariadenia, oblasti, poschodia alebo štítky. Skryté, konfiguračné a diagnostické entity sa počítajú, len keď ich vyberieš ručne alebo keď sú členmi vybranej skupiny. Pri skupine sa počítajú jej členovia, nikdy ona sama."
                 },
                 "description": "Tento pomocník počíta entity, ktoré zodpovedajú pravidlu: koľko svetiel svieti, koľko okien je otvorených alebo čo všetko je nedostupné. Dostaneš snímač s počtom a binárny snímač, ktorý je zapnutý, keď sa započíta aspoň jedna entita.",
-                "title": "Počet 👻"
+                "title": "Počet"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "Pre voľbu „Je v jednom z týchto stavov“, napríklad `on` alebo `open`.",
                     "target": "Entity, zariadenia, oblasti, poschodia alebo štítky. Skryté, konfiguračné a diagnostické entity sa počítajú, len keď ich vyberieš ručne alebo keď sú členmi vybranej skupiny. Pri skupine sa počítajú jej členovia, nikdy ona sama."
                 },
-                "title": "Počet 👻"
+                "title": "Počet"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Počet 👻"
+    "title": "Počet"
 }

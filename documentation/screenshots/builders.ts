@@ -61,12 +61,12 @@ export async function searchForTheGhost(page: Page, button: string) {
     .click();
   await page.getByRole("dialog").waitFor();
   await page.waitForTimeout(300);
-  await page.keyboard.type("👻");
+  await page.keyboard.type("");
 }
 
 /** What a search for the ghost turns up in a picker. */
 export function spookOptions(page: Page): Locator {
-  return page.getByRole("option", { name: /👻/ });
+  return page.getByRole("option", { name: // });
 }
 
 /** One of Spook's helpers, being set up, at its first step. */
@@ -77,10 +77,10 @@ export async function startHelper(
 ) {
   await searchForTheGhost(page, "ui.panel.config.helpers.picker.create_helper");
 
-  // The helper is listed by its translated name, like "Omgekeerd 👻".
+  // The helper is listed by its translated name, like "Omgekeerd".
   const title: string = helperTranslations(helper, language).title;
   await spookOptions(page)
-    .filter({ hasText: title.replace("👻", "").trim() })
+    .filter({ hasText: title.replace("", "").trim() })
     .click();
   await page.locator("dialog-data-entry-flow").getByRole("dialog").waitFor();
   await page.waitForTimeout(500);

@@ -54,7 +54,7 @@
       "glossary": {
         "Disable": "Désactiver",
         "Add action": "Ajouter une action",
-        "Home Assistant Core Integration: Disable a device 👻": "Home Assistant Core Integration: Désactiver un appareil 👻",
+        "Home Assistant Core Integration: Disable a device": "Home Assistant Core Integration: Désactiver un appareil",
         "Device": "Appareil",
         "Save": "Enregistrer",
         "Attribute": "Attribut",
@@ -97,7 +97,7 @@
       "source": "d6ce118c9bd543fe",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Home Assistant Core Integration: Enable a device 👻": "Home Assistant Core Integration: Activer un appareil 👻",
+        "Home Assistant Core Integration: Enable a device": "Home Assistant Core Integration: Activer un appareil",
         "Device ID": "ID de l'appareil",
         "Save": "Enregistrer",
         "Attribute": "Attribut",
@@ -138,7 +138,7 @@
       "source": "07084dc8a4d86edc",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Home Assistant Core Integration: Update a device 👻": "Home Assistant Core Integration: Mettre à jour un appareil 👻",
+        "Home Assistant Core Integration: Update a device": "Home Assistant Core Integration: Mettre à jour un appareil",
         "Device ID": "ID de l'appareil",
         "Name": "Nom",
         "Area ID": "ID de la pièce",

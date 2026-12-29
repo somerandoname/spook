@@ -20,7 +20,7 @@
                     "source": "En sensor, der tæller op, for eksempel det samlede antal timer, en varmepumpe har kørt. Så er det den, der tæller, i stedet for dagene i kalenderen. Valgfrit."
                 },
                 "description": "Én opgave, der kommer igen, for eksempel at skifte luftfilteret hver 90. dag. Du får en sensor, der siger, hvornår det er tid, og en knap at trykke på, når det er gjort.",
-                "title": "Tilbagevendende opgave 👻"
+                "title": "Tilbagevendende opgave"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Begynd at tælle forfra, når det er gjort, eller hold en fast rytme.",
                     "source": "En sensor, der tæller op, for eksempel det samlede antal timer, en varmepumpe har kørt. Så er det den, der tæller, i stedet for dagene i kalenderen. Valgfrit."
                 },
-                "title": "Tilbagevendende opgave 👻"
+                "title": "Tilbagevendende opgave"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Tilbagevendende opgave 👻"
+    "title": "Tilbagevendende opgave"
 }

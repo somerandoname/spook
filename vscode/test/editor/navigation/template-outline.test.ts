@@ -17,7 +17,7 @@ test("keep absolute ranges and source order inside a labeled package template", 
         - trigger: state
           entity_id: light.kitchen
       sensor:
-        - name: Light 🌙
+        - name: Light
           default_entity_id: sensor.night
           state: "{{ 1 }}"
         - unique_id: counter
@@ -47,7 +47,7 @@ test("keep absolute ranges and source order inside a labeled package template", 
   assert.equal(items[0].children[0].kind, "trigger");
   assert.deepEqual(
     items[1].children.map((i) => i.name),
-    ["Light 🌙", "counter"],
+    ["Light", "counter"],
   );
   assert.equal(items[1].children[0].detail, "sensor.night");
   assert.equal(items[3].children[0].kind, "entity");

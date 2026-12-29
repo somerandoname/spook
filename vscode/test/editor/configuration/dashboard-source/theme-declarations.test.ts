@@ -14,7 +14,7 @@ function read(text: string, area?: string, path = "configuration.yaml") {
 test("theme declarations retain duplicate names and exact YAML key spans", () => {
   const source = `frontend:
   themes:
-    "Room 🌙":
+    "Room":
       primary-color: '#AbC'
       modes:
         dark: {primary-color: '#123456'}
@@ -25,17 +25,17 @@ homeassistant:
     cabin:
       frontend cabin:
         themes:
-          "Room 🌙": {}
-          "Room 🌙": {primary-color: var(--red)}
+          "Room": {}
+          "Room": {primary-color: var(--red)}
 `.replaceAll("\n", "\r\n");
   const entries = read(source, "root");
   assert.deepEqual(
     entries.map(({ start, end }) => [start, source.slice(start, end)]),
-    [...source.matchAll(/"Room 🌙"/g)].map((match) => [match.index, match[0]]),
+    [...source.matchAll(/"Room"/g)].map((match) => [match.index, match[0]]),
   );
   assert.deepEqual(
     entries.map(({ name }) => name),
-    Array(3).fill("Room 🌙"),
+    Array(3).fill("Room"),
   );
   assert.deepEqual(entries[0].modes, ["light", "dark"]);
   assert.deepEqual(entries[0].colors, [

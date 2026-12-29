@@ -7,7 +7,7 @@
                     "hide_source": "Dölj källentitet",
                     "name": "Namn"
                 },
-                "title": "Invertera 👻"
+                "title": "Invertera"
             },
             "cover": {
                 "data": {
@@ -17,7 +17,7 @@
                     "inverse_tilt": "Invertera lutning",
                     "name": "Namn"
                 },
-                "title": "Invertera 👻"
+                "title": "Invertera"
             },
             "switch": {
                 "data": {
@@ -25,7 +25,7 @@
                     "hide_source": "Dölj källentitet",
                     "name": "Namn"
                 },
-                "title": "Invertera 👻"
+                "title": "Invertera"
             },
             "valve": {
                 "data": {
@@ -33,7 +33,7 @@
                     "hide_source": "Dölj källentitet",
                     "name": "Namn"
                 },
-                "title": "Invertera 👻"
+                "title": "Invertera"
             },
             "user": {
                 "menu_options": {
@@ -42,7 +42,7 @@
                     "switch": "Invertera en brytare",
                     "valve": "Invertera en ventil"
                 },
-                "title": "Invertera 👻",
+                "title": "Invertera",
                 "description": "Denna hjälpare låter dig invertera beteendet hos en entitet. Till exempel genom att vända på öppen/stängd eller på/av för binära sensorer, skydd, brytare och ventiler."
             }
         }
@@ -55,7 +55,7 @@
                     "hide_source": "Dölj källentitet",
                     "name": "Namn"
                 },
-                "title": "Invertera 👻"
+                "title": "Invertera"
             },
             "cover": {
                 "data": {
@@ -65,7 +65,7 @@
                     "inverse_tilt": "Invertera lutning",
                     "name": "Namn"
                 },
-                "title": "Invertera 👻"
+                "title": "Invertera"
             },
             "switch": {
                 "data": {
@@ -73,7 +73,7 @@
                     "hide_source": "Dölj källentitet",
                     "name": "Namn"
                 },
-                "title": "Invertera 👻"
+                "title": "Invertera"
             },
             "valve": {
                 "data": {
@@ -81,9 +81,9 @@
                     "hide_source": "Dölj källentitet",
                     "name": "Namn"
                 },
-                "title": "Invertera 👻"
+                "title": "Invertera"
             }
         }
     },
-    "title": "Invertera 👻"
+    "title": "Invertera"
 }

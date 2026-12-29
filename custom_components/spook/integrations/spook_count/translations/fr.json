@@ -24,7 +24,7 @@
                     "target": "Des entités, des appareils, des pièces, des étages ou des étiquettes. Les entités masquées, de configuration et de diagnostic ne comptent que si vous les choisissez vous-même, ou si elles font partie d'un groupe de la sélection. Un groupe compte ses membres, jamais lui-même."
                 },
                 "description": "Cette entrée compte les entités qui répondent à une règle : combien de lumières sont allumées, de fenêtres sont ouvertes ou de choses sont indisponibles. Vous obtenez un capteur avec le total, et un capteur binaire qui est activé dès qu'une entité compte.",
-                "title": "Comptage 👻"
+                "title": "Comptage"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "Pour « Est dans l'un de ces états », comme `on` ou `open`.",
                     "target": "Des entités, des appareils, des pièces, des étages ou des étiquettes. Les entités masquées, de configuration et de diagnostic ne comptent que si vous les choisissez vous-même, ou si elles font partie d'un groupe de la sélection. Un groupe compte ses membres, jamais lui-même."
                 },
-                "title": "Comptage 👻"
+                "title": "Comptage"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Comptage 👻"
+    "title": "Comptage"
 }

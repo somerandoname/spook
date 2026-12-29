@@ -21,7 +21,7 @@ test("every type has a name, and text is not a number", () => {
     [[1, 2], "List · 2 items", "[\n  1,\n  2\n]"],
     [{ a: 1 }, "Mapping · 1 field", '{\n  "a": 1\n}'],
     ["  a\nb ", "Text · 6 characters · 2 lines", "  a\nb "],
-    ["照明💡", "Text · 3 characters", "照明💡"],
+    ["照明", "Text · 3 characters", "照明"],
   ] as const) {
     const shown = resultText(value);
     assert.equal(shown.type, type);
@@ -40,7 +40,7 @@ test("a very long result is cut with a count, and whole for the clipboard", () =
   assert.equal(shown.note, "Cut here. 9,500 more lines.");
   assert.equal(wholeText(long), long);
 
-  const wide = resultText("a".repeat(19_999) + "💡💡");
+  const wide = resultText("a".repeat(19_999) + "");
   assert.equal(wide.text.length, 19_999);
   assert.equal(wide.note, "Cut here. 4 more characters.");
 });

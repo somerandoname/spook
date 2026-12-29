@@ -40,7 +40,7 @@
       "source": "3f38d4fb956008c5",
       "glossary": {
         "Add action": "添加动作",
-        "Valve: Increase position 👻": "阀门: 增加位置 👻",
+        "Valve: Increase position": "阀门: 增加位置",
         "Targets": "目标",
         "Step": "步长",
         "Save": "保存",
@@ -79,7 +79,7 @@
       "source": "fc29e219a79712df",
       "glossary": {
         "Add action": "添加动作",
-        "Valve: Decrease position 👻": "阀门: 减少位置 👻",
+        "Valve: Decrease position": "阀门: 减少位置",
         "Targets": "目标",
         "Step": "步长",
         "Save": "保存",

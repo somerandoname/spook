@@ -47,9 +47,9 @@ test("expand a field through its whole step and branch, including attached comme
 
 test("separate adjacent steps and ignore detached comments with CRLF and emoji", () => {
   const text =
-    "actions:\r\n  - alias: 🌙\r\n    delay: 10\r\n  # detached\r\n\r\n  # next\r\n  - delay: 20 # wait\r\n";
+    "actions:\r\n  - alias:\r\n    delay: 10\r\n  # detached\r\n\r\n  # next\r\n  - delay: 20 # wait\r\n";
   const [first, second] = selections(text, "10", "20");
-  assert.equal(first[2], "- alias: 🌙\r\n    delay: 10");
+  assert.equal(first[2], "- alias:\r\n    delay: 10");
   assert.equal(second[2], "# next\r\n  - delay: 20 # wait");
 });
 

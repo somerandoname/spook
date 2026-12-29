@@ -46,7 +46,7 @@
       "source": "856bc38b4f5c982a",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Schedule: Create a schedule 👻": "Programação: Criar uma programação 👻",
+        "Schedule: Create a schedule": "Programação: Criar uma programação",
         "Name": "Nome",
         "Monday": "Segunda-feira",
         "Schedule entity ID": "ID de entidade da programação",
@@ -78,7 +78,7 @@
       "source": "e267aac0b0416dda",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Schedule: Delete a schedule 👻": "Programação: Excluir uma programação 👻",
+        "Schedule: Delete a schedule": "Programação: Excluir uma programação",
         "Entity ID": "ID da entidade",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -106,7 +106,7 @@
       "source": "8823ff37419864f7",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Schedule: Set the time blocks of a day 👻": "Programação: Definir os blocos de tempo de um dia 👻",
+        "Schedule: Set the time blocks of a day": "Programação: Definir os blocos de tempo de um dia",
         "Targets": "Alvos",
         "Day": "Dia",
         "Time blocks": "Blocos de tempo",

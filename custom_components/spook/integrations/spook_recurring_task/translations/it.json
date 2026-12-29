@@ -20,7 +20,7 @@
                     "source": "Un sensore che conta in avanti, come le ore totali di funzionamento di una pompa di calore. Conta quelle invece dei giorni sul calendario. Facoltativo."
                 },
                 "description": "Un'attività che si ripete, come cambiare il filtro dell'aria ogni 90 giorni. Ottieni un sensore che dice quando è ora di farla, e un pulsante da premere quando è fatta.",
-                "title": "Attività ricorrente 👻"
+                "title": "Attività ricorrente"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Ricomincia a contare quando è fatta, o mantieni un ritmo fisso.",
                     "source": "Un sensore che conta in avanti, come le ore totali di funzionamento di una pompa di calore. Conta quelle invece dei giorni sul calendario. Facoltativo."
                 },
-                "title": "Attività ricorrente 👻"
+                "title": "Attività ricorrente"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Attività ricorrente 👻"
+    "title": "Attività ricorrente"
 }

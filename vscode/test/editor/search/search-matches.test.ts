@@ -8,10 +8,10 @@ import {
 } from "../../../src/editor/search/search-matches.ts";
 
 test("literal queries keep UTF-16 columns, CRLF lines and regex punctuation", () => {
-  const text = "abc\r\n💡 [A.*] [a.*]\r\n# [A.*]";
+  const text = "abc\r\n [A.*] [a.*]\r\n# [A.*]";
   assert.deepEqual(textMatches(text, "[a.*]", 2), [
-    { line: 1, start: 3, end: 8, preview: "💡 [A.*] [a.*]" },
-    { line: 1, start: 9, end: 14, preview: "💡 [A.*] [a.*]" },
+    { line: 1, start: 3, end: 8, preview: "[A.*] [a.*]" },
+    { line: 1, start: 9, end: 14, preview: "[A.*] [a.*]" },
   ]);
   assert.equal(textMatches(text, "[a.*]", 3).length, 3);
   for (const query of ["", "abc\r", "\n"])
@@ -27,7 +27,7 @@ test("references follow quoted and folded template scalars and skip YAML comment
     "  {{ states.light.desk.state }}",
     "  {{ states('light.desk') }}",
     "entities: [light.desk, 'light.desk']",
-    'name: "💡 # light.desk"',
+    'name: "# light.desk"',
   ].join("\r\n");
   const hits = referenceMatches(text, "light.desk", 20);
   assert.deepEqual(

@@ -13,7 +13,7 @@ menu:
   description: カード、テーマ、アイコン。YAMLは要りません。
 
 hero:
-  headline: ダッシュボードのすぐそこに 👻
+  headline: ダッシュボードのすぐそこに
   title: 対応が必要なものを、すべて1ページに。
   description: 残量の少ないバッテリー、接続が切れたデバイス、失敗した統合、スヌーズ中のオートメーション。Spookダッシュボードはそれらをまとめ、中身を自分で埋めます。追加するだけで、設定することはありません。何も伝えることのないカードは表示されません。
   screenshot: spook-dashboard
@@ -43,7 +43,7 @@ sections:
     alt: Spookテーマを適用したHome Assistantのダッシュボード。リビング、キッチン、2階の照明がタイルで並んでいます。
     features:
       - title: すぐ見つかる
-        description: どれも名前が👻で終わるので、テーマの選択肢ですぐに見つかります。
+        description: どれも名前がで終わるので、テーマの選択肢ですぐに見つかります。
         icon: i-mdi-palette-outline
       - title: 目のために
         description: ハイコントラスト、色覚多様性向け、控えめ、真夜中の各バージョン。目と画面に合わせて選べます。

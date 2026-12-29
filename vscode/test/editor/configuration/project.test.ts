@@ -289,7 +289,7 @@ test("do not infer a blueprint domain across competing owners", async () => {
 
 test("script navigation follows loaded packages and script dictionaries with exact ranges", async () => {
   const text =
-    "- alias: Door 👻\r\n  actions:\r\n    - action: script.welcome\r\n";
+    "- alias: Door\r\n  actions:\r\n    - action: script.welcome\r\n";
   const scripts = "'welcome':\n  sequence: []\n";
   const data = await fixture({
     [configuration]:
@@ -734,7 +734,7 @@ test("cyclic package owners cannot leak cached blueprint domains to shared desce
 test("dashboard navigation indexes declared roots, view selections and real navigation fields", async () => {
   const panel = [
     "views:",
-    '  - title: "🌙 Home"',
+    '  - title: "Home"',
     "    path: 'start'",
     "    cards:",
     "      - type: button",
@@ -770,7 +770,7 @@ test("dashboard navigation indexes declared roots, view selections and real navi
       ]),
     [
       ["wall/home.yaml", "/wall-panel", "Wall", ""],
-      ["wall/home.yaml", "/wall-panel/start", "🌙 Home", "'start'"],
+      ["wall/home.yaml", "/wall-panel/start", "Home", "'start'"],
       ["wall/home.yaml", "/wall-panel/1", "Details", "Details"],
       ["other.yml", "/other-wall", "other-wall", ""],
       ["other.yml", "/other-wall/room", "room", "room"],

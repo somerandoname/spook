@@ -48,7 +48,7 @@
       "source": "a1b7bcd58f1a6fad",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Labs: Enable preview feature 👻": "Home Assistant Labs: Voorbeeldfunctie inschakelen 👻",
+        "Home Assistant Labs: Enable preview feature": "Home Assistant Labs: Voorbeeldfunctie inschakelen",
         "Preview feature": "Voorbeeldfunctie",
         "Create backup": "Maak back-up",
         "Save": "Opslaan",
@@ -75,7 +75,7 @@
       "source": "cae0a485fdd13f65",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Labs: Disable preview feature 👻": "Home Assistant Labs: Voorbeeldfunctie uitschakelen 👻",
+        "Home Assistant Labs: Disable preview feature": "Home Assistant Labs: Voorbeeldfunctie uitschakelen",
         "Preview feature": "Voorbeeldfunctie",
         "Save": "Opslaan",
         "Attribute": "Attribuut",

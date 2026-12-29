@@ -42,7 +42,7 @@
       "source": "76d2a23d92e009af",
       "glossary": {
         "Add action": "アクションを追加",
-        "Siren: Turn on for 👻": "サイレン: 一定時間オンにする 👻",
+        "Siren: Turn on for": "サイレン: 一定時間オンにする",
         "Targets": "対象",
         "Duration": "期間",
         "Save": "保存",
@@ -84,7 +84,7 @@
       "source": "d25326d6efa9bdde",
       "glossary": {
         "Add action": "アクションを追加",
-        "Siren: Turn off for 👻": "サイレン: 一定時間オフにする 👻",
+        "Siren: Turn off for": "サイレン: 一定時間オフにする",
         "Targets": "対象",
         "Duration": "期間",
         "Save": "保存",

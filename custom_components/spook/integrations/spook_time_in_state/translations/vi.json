@@ -11,7 +11,7 @@
                     "states": "Để trống để biết nguồn đã ở trạng thái hiện tại từ khi nào. Điền vào, ví dụ `on`, để biết lần cuối nó chuyển sang trạng thái đó là khi nào; giá trị này giữ nguyên sau khi trạng thái lại thay đổi."
                 },
                 "description": "Biến trợ giúp này cho biết một thực thể đã ở trạng thái hiện tại từ khi nào, và giữ thông tin đó qua các lần khởi động lại. Một lúc thực thể không khả dụng không được tính là một thay đổi.",
-                "title": "Thời gian ở trạng thái 👻"
+                "title": "Thời gian ở trạng thái"
             }
         }
     },
@@ -25,9 +25,9 @@
                 "data_description": {
                     "states": "Để trống để biết nguồn đã ở trạng thái hiện tại từ khi nào. Điền vào, ví dụ `on`, để biết lần cuối nó chuyển sang trạng thái đó là khi nào; giá trị này giữ nguyên sau khi trạng thái lại thay đổi."
                 },
-                "title": "Thời gian ở trạng thái 👻"
+                "title": "Thời gian ở trạng thái"
             }
         }
     },
-    "title": "Thời gian ở trạng thái 👻"
+    "title": "Thời gian ở trạng thái"
 }

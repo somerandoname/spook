@@ -24,7 +24,7 @@ test("card type edits preserve layout, quotes and trailing comments", () => {
     "cards: [{type: vertical-stack, cards: [{type: conditional, card: {type: 'ti|le'}}]}]",
     "cards: [{type: entity-filter, card: {type: 'ti|le'}}]",
   ]) {
-    const yaml = "views: [{title: 👻, " + layout + "}]";
+    const yaml = "views: [{title:, " + layout + "}]";
     assert.equal(inspect(yaml), yaml.replace("|", ""), layout);
   }
   const prefix = "views:\r\n  - cards:\r\n      - type:";

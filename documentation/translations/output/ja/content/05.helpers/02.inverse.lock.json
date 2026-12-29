@@ -40,7 +40,7 @@
         "Devices & services": "デバイスとサービス",
         "Helpers": "ヘルパー",
         "+ Create helper": "+ ヘルパーを作成",
-        "Inverse 👻": "反転 👻",
+        "Inverse": "反転",
         "Invert a binary sensor": "バイナリセンサーを反転",
         "Invert a cover": "カバーを反転",
         "Invert a switch": "スイッチを反転",

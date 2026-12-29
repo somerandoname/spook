@@ -50,7 +50,7 @@
       "glossary": {
         "Backup": "Back-up",
         "Add action": "Actie toevoegen",
-        "Update: Install all updates 👻": "Update: Alle updates installeren 👻",
+        "Update: Install all updates": "Update: Alle updates installeren",
         "Targets": "Doelen",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -80,7 +80,7 @@
       "source": "b049f5b7877eaa33",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Update: Get release notes 👻": "Update: Releasenotes ophalen 👻",
+        "Update: Get release notes": "Update: Releasenotes ophalen",
         "Targets": "Doelen",
         "Response variable": "Antwoordvariabele",
         "Save": "Opslaan",

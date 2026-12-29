@@ -1,6 +1,6 @@
 {
   "domain": "spook_time_in_state",
-  "name": "Time in state 👻",
+  "name": "Time in state",
   "codeowners": ["@frenck"],
   "config_flow": true,
   "documentation": "https://spook.boo/time-in-state",

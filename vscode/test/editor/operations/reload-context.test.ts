@@ -24,7 +24,7 @@ async function setup(root: string, extra: Record<string, string> = {}) {
 
 test("choose the containing integration even for labelled keys and nested action data", async () => {
   const { at } = await setup(
-    `# header 👻
+    `# header
 automation kitchen:
   - actions:
       - action: script.run
