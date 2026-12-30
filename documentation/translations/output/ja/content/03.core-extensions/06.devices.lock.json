@@ -54,7 +54,7 @@
       "glossary": {
         "Disable": "無効",
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Disable a device 👻": "Home Assistant Core Integration: デバイスを無効化 👻",
+        "Home Assistant Core Integration: Disable a device": "Home Assistant Core Integration: デバイスを無効化",
         "Device": "デバイス",
         "Save": "保存",
         "Attribute": "属性",
@@ -97,7 +97,7 @@
       "source": "d6ce118c9bd543fe",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Enable a device 👻": "Home Assistant Core Integration: デバイスを有効化 👻",
+        "Home Assistant Core Integration: Enable a device": "Home Assistant Core Integration: デバイスを有効化",
         "Device ID": "デバイス ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -138,7 +138,7 @@
       "source": "07084dc8a4d86edc",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Update a device 👻": "Home Assistant Core Integration: デバイスを更新 👻",
+        "Home Assistant Core Integration: Update a device": "Home Assistant Core Integration: デバイスを更新",
         "Device ID": "デバイス ID",
         "Name": "名前",
         "Area ID": "エリア ID",

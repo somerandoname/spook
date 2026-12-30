@@ -38,7 +38,7 @@ export const TIME_ZONE = "Europe/Amsterdam";
 
 // What Home Assistant wears in every shot, by its name in the theme picker.
 // A shot about another theme names that one itself, with `theme`.
-export const THEME = "Spook 👻";
+export const THEME = "Spook";
 
 // The person in the screenshots. Their GitHub avatar becomes the picture
 // of the Home Assistant user, so the sidebar shows a real face.
@@ -1086,7 +1086,7 @@ export function writeStorage(key: string, data: object, version = 1): void {
 }
 
 /**
- * Spook signs everything with a 👻. Without a color emoji font, Chrome on
+ * Spook signs everything with a. Without a color emoji font, Chrome on
  * Linux draws an empty box instead, in every screenshot.
  */
 export function checkEmojiFont(): void {

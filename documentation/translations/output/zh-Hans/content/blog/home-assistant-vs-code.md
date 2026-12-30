@@ -129,7 +129,7 @@ Spook 替你看天气预报。一共有八种，每一种都可以用作触发�
 
 **衣服什么时候可以晾到外面？** 一个新的动作会找出第一段不下雨的时间，要足够长，风也不能太大。
 
-::screenshot{name="action-spook-find-weather-window" alt="动作工具，对家里的预报执行了 Find a weather window 👻，未来 12 小时，3 小时不下雨且风速低于 40 km/h，下面是它的响应：这段时间的开始和结束。"}
+::screenshot{name="action-spook-find-weather-window" alt="动作工具，对家里的预报执行了 Find a weather window，未来 12 小时，3 小时不下雨且风速低于 40 km/h，下面是它的响应：这段时间的开始和结束。"}
 
 ::
 

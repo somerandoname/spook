@@ -43,7 +43,7 @@
       "source": "35511680723a71b4",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Remote: Turn on for 👻": "Controle remoto: Ligar por 👻",
+        "Remote: Turn on for": "Controle remoto: Ligar por",
         "Targets": "Alvos",
         "Duration": "Duração",
         "Save": "Salvar",
@@ -71,7 +71,7 @@
       "source": "64cbbfcffcdda537",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Remote: Turn off for 👻": "Controle remoto: Desligar por 👻",
+        "Remote: Turn off for": "Controle remoto: Desligar por",
         "Targets": "Alvos",
         "Duration": "Duração",
         "Save": "Salvar",
@@ -99,8 +99,8 @@
       "source": "12f050cf91e8d634",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Remote: Next activity 👻": "Controle remoto: Próxima atividade 👻",
-        "Remote: Previous activity 👻": "Controle remoto: Atividade anterior 👻",
+        "Remote: Next activity": "Controle remoto: Próxima atividade",
+        "Remote: Previous activity": "Controle remoto: Atividade anterior",
         "Targets": "Alvos",
         "Cycle": "Cíclico",
         "Options": "Opções",

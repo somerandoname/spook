@@ -55,7 +55,7 @@
       "source": "0f6b5d48af152675",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Dashboards: Get configuration 👻": "Dashboards: Obter configuração 👻",
+        "Dashboards: Get configuration": "Dashboards: Obter configuração",
         "Dashboard": "Dashboard",
         "Response variable": "Variável de resposta",
         "Save": "Salvar",
@@ -81,7 +81,7 @@
       "source": "5dc3a6f65db9866c",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Dashboards: Save configuration 👻": "Dashboards: Salvar configuração 👻",
+        "Dashboards: Save configuration": "Dashboards: Salvar configuração",
         "Dashboard": "Dashboard",
         "Configuration": "Configuração",
         "Save": "Salvar",
@@ -112,7 +112,7 @@
       "source": "0178302186971892",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Dashboards: Create a dashboard 👻": "Dashboards: Criar um dashboard 👻",
+        "Dashboards: Create a dashboard": "Dashboards: Criar um dashboard",
         "URL path": "Caminho da URL",
         "Title": "Título",
         "Icon": "Ícone",
@@ -145,7 +145,7 @@
       "source": "7b3b434b4f3bf8b3",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Dashboards: Delete a dashboard 👻": "Dashboards: Excluir um dashboard 👻",
+        "Dashboards: Delete a dashboard": "Dashboards: Excluir um dashboard",
         "Dashboard": "Dashboard",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -175,7 +175,7 @@
         "Settings": "Configurações",
         "Dashboards": "Dashboards",
         "Add action": "Adicionar ação",
-        "Dashboards: Add a resource 👻": "Dashboards: Adicionar um recurso 👻",
+        "Dashboards: Add a resource": "Dashboards: Adicionar um recurso",
         "URL": "URL",
         "Type": "Tipo",
         "Save": "Salvar",
@@ -204,7 +204,7 @@
         "Settings": "Configurações",
         "Dashboards": "Dashboards",
         "Add action": "Adicionar ação",
-        "Dashboards: Remove a resource 👻": "Dashboards: Remover um recurso 👻",
+        "Dashboards: Remove a resource": "Dashboards: Remover um recurso",
         "URL": "URL",
         "Save": "Salvar",
         "Attribute": "Atributo",

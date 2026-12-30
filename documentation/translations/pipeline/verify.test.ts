@@ -14,7 +14,7 @@ path: /snooze
 
 ## How to use it
 
-Spook adds this to :term[Home Assistant]. It is marked with a 👻.
+Spook adds this to :term[Home Assistant]. It is marked with a.
 
 1. Select **Add action**.
 2. Search for \`snooze\`, then read [the guide](/guide).
@@ -40,8 +40,8 @@ const frontMatter = page.sections[0]!;
 const GOOD = section.masked
   .replace("How to use it", "Zo gebruik je het")
   .replace(
-    "Spook adds this to :term[Home Assistant]⟦T1⟧. It is marked with a 👻.",
-    "Spook voegt dit toe aan :term[Home Assistant]⟦T1⟧. Het is gemarkeerd met een 👻.",
+    "Spook adds this to :term[Home Assistant]⟦T1⟧. It is marked with a.",
+    "Spook voegt dit toe aan :term[Home Assistant]⟦T1⟧. Het is gemarkeerd met een.",
   )
   .replace("Select **Add action**.", "Selecteer **Actie toevoegen**.")
   .replace(
@@ -131,7 +131,7 @@ const BROKEN: [string, (text: string) => string, RegExp][] = [
     (text) => text.replace("Selecteer", "Klik op"),
     /"Klik" is not allowed/,
   ],
-  ["a lost emoji", (text) => text.replace(" 👻", ""), /emoji differ/],
+  ["a lost emoji", (text) => text.replace("", ""), /emoji differ/],
   [
     "a translated hashtag",
     (text) => text.replace("#BobTheBuilder", "#BobDeBouwer"),

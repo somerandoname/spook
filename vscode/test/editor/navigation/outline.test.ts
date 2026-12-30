@@ -18,10 +18,10 @@ function checkRanges(items: OutlineItem[], start: number, end: number) {
 
 test("jump to a script alias in the draft with CRLF and emoji", () => {
   const text = [
-    "alias: 🌙",
+    "alias:",
     "sequence:",
     "  - action: light.turn_off",
-    "    alias: Kitchen 🌙",
+    "    alias: Kitchen",
     "  - delay: 2",
     "mode: single",
   ].join("\r\n");
@@ -30,7 +30,7 @@ test("jump to a script alias in the draft with CRLF and emoji", () => {
   const step = groups[0].children[0];
   assert.equal(
     text.slice(step.selectionStart, step.selectionEnd),
-    "Kitchen 🌙",
+    "Kitchen",
   );
   assert.equal(
     text.slice(groups[0].start, groups[0].end).split("\r\n").at(-1),
@@ -54,7 +54,7 @@ test("ignore non-mapping drafts and do not follow recursive aliases", () => {
 });
 
 test("script inputs select field IDs and metadata keys without showing their values", () => {
-  const text = `alias: 🌙
+  const text = `alias:
 fields:
   "room":
     name: Room

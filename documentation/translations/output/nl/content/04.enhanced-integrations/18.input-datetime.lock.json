@@ -50,7 +50,7 @@
       "source": "d26c66427a99fb90",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input datetime: Create an input datetime 👻": "Datum en tijd invoeren: Een invoerdatum/-tijd aanmaken 👻",
+        "Input datetime: Create an input datetime": "Datum en tijd invoeren: Een invoerdatum/-tijd aanmaken",
         "Name": "Naam",
         "Has a date": "Heeft een datum",
         "Has a time": "Heeft een tijd",
@@ -80,7 +80,7 @@
       "source": "7db69b744f1fd53d",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input datetime: Delete an input datetime 👻": "Datum en tijd invoeren: Een invoerdatum/-tijd verwijderen 👻",
+        "Input datetime: Delete an input datetime": "Datum en tijd invoeren: Een invoerdatum/-tijd verwijderen",
         "Entity ID": "Entiteit-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -104,7 +104,7 @@
       "source": "62af925ffb230eaf",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input datetime: Update an input datetime 👻": "Datum en tijd invoeren: Een invoerdatum/-tijd bijwerken 👻",
+        "Input datetime: Update an input datetime": "Datum en tijd invoeren: Een invoerdatum/-tijd bijwerken",
         "Targets": "Doelen",
         "Name": "Naam",
         "Has a date": "Heeft een datum",

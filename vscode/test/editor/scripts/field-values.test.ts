@@ -12,7 +12,7 @@ function suggest(marked: string) {
   return scriptFieldValues(marked.replace("¦", ""), marked.indexOf("¦"));
 }
 
-const script = "alias: 🌙\r\nfields:\r\n  room:\r\n    ";
+const script = "alias:\r\nfields:\r\n  room:\r\n    ";
 const flags = [
   { label: "true", insert: "true" },
   { label: "false", insert: "false" },

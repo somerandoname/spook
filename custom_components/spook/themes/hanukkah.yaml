@@ -12,7 +12,7 @@
 #
 # Every bit of text reads at level AA, 4.5:1 or more, apart from
 # grayed-out text, also over every colour of the scenes.
-Hanukkah 👻:
+Hanukkah:
   # Hanukkah blue, and the steps of the frontend around it. Step 40 is links
   # and small text in light mode.
   ha-color-primary-05: "#0a1530"

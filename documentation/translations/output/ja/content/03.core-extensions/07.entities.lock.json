@@ -51,7 +51,7 @@
       "glossary": {
         "Enabled": "有効",
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Disable an entity 👻": "Home Assistant Core Integration: エンティティを無効化 👻",
+        "Home Assistant Core Integration: Disable an entity": "Home Assistant Core Integration: エンティティを無効化",
         "Entity": "エンティティ",
         "Save": "保存",
         "Attribute": "属性",
@@ -95,7 +95,7 @@
       "source": "7833255fbf6321ae",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Enable an entity 👻": "Home Assistant Core Integration: エンティティを有効化 👻",
+        "Home Assistant Core Integration: Enable an entity": "Home Assistant Core Integration: エンティティを有効化",
         "Entity": "エンティティ",
         "Save": "保存",
         "Attribute": "属性",
@@ -137,7 +137,7 @@
       "glossary": {
         "Visible": "ダッシュボードに表示",
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Hide an entity 👻": "Home Assistant Core Integration: エンティティを非表示 👻",
+        "Home Assistant Core Integration: Hide an entity": "Home Assistant Core Integration: エンティティを非表示",
         "Entity": "エンティティ",
         "Save": "保存",
         "Attribute": "属性",
@@ -180,7 +180,7 @@
       "source": "c88856447bd25288",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Unhide an entity 👻": "Home Assistant Core Integration: エンティティを再表示 👻",
+        "Home Assistant Core Integration: Unhide an entity": "Home Assistant Core Integration: エンティティを再表示",
         "Entity": "エンティティ",
         "Save": "保存",
         "Attribute": "属性",
@@ -224,7 +224,7 @@
         "Voice assistants": "音声アシスタント",
         "Expose": "露出",
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Expose an entity to assistants 👻": "Home Assistant Core Integration: エンティティをアシスタントに露出 👻",
+        "Home Assistant Core Integration: Expose an entity to assistants": "Home Assistant Core Integration: エンティティをアシスタントに露出",
         "Entity": "エンティティ",
         "Assistants": "アシスタント",
         "Alexa": "Alexa",
@@ -269,7 +269,7 @@
       "source": "3f31553f6ff64f73",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Stop exposing an entity to assistants 👻": "Home Assistant Core Integration: エンティティのアシスタントへの露出を停止 👻",
+        "Home Assistant Core Integration: Stop exposing an entity to assistants": "Home Assistant Core Integration: エンティティのアシスタントへの露出を停止",
         "Entity": "エンティティ",
         "Assistants": "アシスタント",
         "Alexa": "Alexa",
@@ -315,7 +315,7 @@
       "glossary": {
         "Entity ID": "エンティティ ID",
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Update an entity's ID 👻": "Home Assistant Core Integration: エンティティ ID を更新 👻",
+        "Home Assistant Core Integration: Update an entity's ID": "Home Assistant Core Integration: エンティティ ID を更新",
         "Entity": "エンティティ",
         "New Entity ID": "新しいエンティティ ID",
         "Save": "保存",
@@ -361,7 +361,7 @@
         "Settings": "設定",
         "Devices & services": "デバイスとサービス",
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Delete all orphaned entities 👻": "Home Assistant Core Integration: 孤立したエンティティをすべて削除 👻",
+        "Home Assistant Core Integration: Delete all orphaned entities": "Home Assistant Core Integration: 孤立したエンティティをすべて削除",
         "Save": "保存",
         "action": "アクション",
         "area": "エリア",
@@ -395,7 +395,7 @@
       "source": "dff6b9720e1e54cd",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: List all orphaned database entities 👻": "Home Assistant Core Integration: データベースの孤立したエンティティをすべて一覧表示 👻",
+        "Home Assistant Core Integration: List all orphaned database entities": "Home Assistant Core Integration: データベースの孤立したエンティティをすべて一覧表示",
         "Response variable": "応答変数",
         "Save": "保存",
         "Attribute": "属性",
@@ -434,7 +434,7 @@
       "glossary": {
         "Name": "名前",
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Rename an entity 👻": "Home Assistant Core Integration: エンティティの名前を変更 👻",
+        "Home Assistant Core Integration: Rename an entity": "Home Assistant Core Integration: エンティティの名前を変更",
         "Entity": "エンティティ",
         "Save": "保存",
         "Attribute": "属性",
@@ -478,7 +478,7 @@
       "glossary": {
         "Icon": "アイコン",
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Set the icon of an entity 👻": "Home Assistant Core Integration: エンティティのアイコンを設定 👻",
+        "Home Assistant Core Integration: Set the icon of an entity": "Home Assistant Core Integration: エンティティのアイコンを設定",
         "Entity": "エンティティ",
         "Save": "保存",
         "Attribute": "属性",
@@ -521,7 +521,7 @@
       "glossary": {
         "Show as": "表示形式",
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Set what an entity is shown as 👻": "Home Assistant Core Integration: エンティティの表示形式を設定 👻",
+        "Home Assistant Core Integration: Set what an entity is shown as": "Home Assistant Core Integration: エンティティの表示形式を設定",
         "Entity": "エンティティ",
         "Outlet": "コンセント",
         "Save": "保存",
@@ -567,7 +567,7 @@
       "source": "ea4f9e08986d569e",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Add an alias to an entity 👻": "Home Assistant Core Integration: エンティティにエイリアスを追加 👻",
+        "Home Assistant Core Integration: Add an alias to an entity": "Home Assistant Core Integration: エンティティにエイリアスを追加",
         "Entity": "エンティティ",
         "Alias": "エイリアス",
         "Save": "保存",
@@ -608,7 +608,7 @@
       "source": "1a9d60924098ef35",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Remove an alias from an entity 👻": "Home Assistant Core Integration: エンティティからエイリアスを削除 👻",
+        "Home Assistant Core Integration: Remove an alias from an entity": "Home Assistant Core Integration: エンティティからエイリアスを削除",
         "Entity": "エンティティ",
         "Alias": "エイリアス",
         "Save": "保存",
@@ -651,7 +651,7 @@
       "source": "a6d90f8e7c778c65",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Set aliases for an entity 👻": "Home Assistant Core Integration: エンティティのエイリアスを設定 👻",
+        "Home Assistant Core Integration: Set aliases for an entity": "Home Assistant Core Integration: エンティティのエイリアスを設定",
         "Entity": "エンティティ",
         "Aliases": "エイリアス",
         "Save": "保存",
@@ -693,7 +693,7 @@
       "glossary": {
         "Add action": "アクションを追加",
         "search entities": "エンティティを検索",
-        "Home Assistant Core Integration: Search entities 👻": "Home Assistant Core Integration: エンティティを検索 👻",
+        "Home Assistant Core Integration: Search entities": "Home Assistant Core Integration: エンティティを検索",
         "Area": "エリア",
         "Device class": "デバイスクラス",
         "Response variable": "応答変数",
@@ -749,7 +749,7 @@
       "source": "1df13ac5e291206d",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Get an entity's settings 👻": "Home Assistant Core Integration: エンティティの設定を取得 👻",
+        "Home Assistant Core Integration: Get an entity's settings": "Home Assistant Core Integration: エンティティの設定を取得",
         "Entity": "エンティティ",
         "Response variable": "応答変数",
         "Save": "保存",

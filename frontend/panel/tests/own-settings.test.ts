@@ -1075,7 +1075,7 @@ describe("the browser tab", () => {
     const { hass, callWS, state } = homeAssistant();
     const { wrapper } = await mountPanel(hass, "/settings");
     // 64 characters to Spook, 65 to a browser.
-    const longest = `${"a".repeat(63)}👻`;
+    const longest = `${"a".repeat(63)}`;
 
     expect(title(wrapper).attributes("maxlength")).toBeUndefined();
     await enter(title(wrapper), longest);

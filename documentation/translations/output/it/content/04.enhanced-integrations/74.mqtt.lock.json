@@ -49,7 +49,7 @@
         "Wait": "Attesa",
         "Dry run": "Prova a vuoto",
         "Add action": "Aggiungi azione",
-        "MQTT: Clear retained messages 👻": "MQTT: Svuota i messaggi conservati 👻",
+        "MQTT: Clear retained messages": "MQTT: Svuota i messaggi conservati",
         "Topic filter": "Filtro di topic",
         "Save": "Salva",
         "Attribute": "Attributo",

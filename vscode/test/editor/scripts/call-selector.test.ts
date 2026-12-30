@@ -8,7 +8,7 @@ function inspect(yaml: string) {
 }
 
 test("direct calls keep the exact case of script inputs, quoted spans and existing list values", () => {
-  const text = `alias: 🌙
+  const text = `alias:
 triggers: !include triggers.yaml
 actions:
   - choose:

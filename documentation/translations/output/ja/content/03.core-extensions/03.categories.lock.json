@@ -52,7 +52,7 @@
       "source": "ae40da1aba6fd7c8",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Create a category 👻": "Home Assistant Core Integration: カテゴリーを作成 👻",
+        "Home Assistant Core Integration: Create a category": "Home Assistant Core Integration: カテゴリーを作成",
         "Scope": "スコープ",
         "Automations": "オートメーション",
         "Helpers": "ヘルパー",
@@ -99,7 +99,7 @@
       "source": "239ef7abd74a0437",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Update a category 👻": "Home Assistant Core Integration: カテゴリーを更新 👻",
+        "Home Assistant Core Integration: Update a category": "Home Assistant Core Integration: カテゴリーを更新",
         "Scope": "スコープ",
         "Category": "カテゴリー",
         "Name": "名前",
@@ -141,7 +141,7 @@
       "source": "917f63a01d78362e",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Delete a category 👻": "Home Assistant Core Integration: カテゴリーを削除 👻",
+        "Home Assistant Core Integration: Delete a category": "Home Assistant Core Integration: カテゴリーを削除",
         "Scope": "スコープ",
         "Category": "カテゴリー",
         "Save": "保存",
@@ -181,7 +181,7 @@
       "glossary": {
         "Scope": "スコープ",
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Add a category to an entity 👻": "Home Assistant Core Integration: エンティティにカテゴリーを追加 👻",
+        "Home Assistant Core Integration: Add a category to an entity": "Home Assistant Core Integration: エンティティにカテゴリーを追加",
         "Category": "カテゴリー",
         "Entity ID": "エンティティ ID",
         "Save": "保存",
@@ -226,7 +226,7 @@
       "source": "fe23ebb79e985109",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Remove a category from an entity 👻": "Home Assistant Core Integration: エンティティからカテゴリーを削除 👻",
+        "Home Assistant Core Integration: Remove a category from an entity": "Home Assistant Core Integration: エンティティからカテゴリーを削除",
         "Category": "カテゴリー",
         "Entity ID": "エンティティ ID",
         "Save": "保存",

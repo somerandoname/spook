@@ -19,7 +19,7 @@ test("theme cards use only literal primary colors supplied by the home", () => {
   assert.deepEqual(
     themes({
       themes: {
-        "Ayu 👻": {
+        "Ayu": {
           modes: {
             light: { "primary-color": "#995e09" },
             dark: { "primary-color": "#e6b450" },
@@ -33,7 +33,7 @@ test("theme cards use only literal primary colors supplied by the home", () => {
     }),
     [
       {
-        name: "Ayu 👻",
+        name: "Ayu",
         modes: ["light", "dark"],
         colors: [
           { label: "Light", color: "#995e09" },
@@ -56,14 +56,14 @@ test("theme suggestions preserve YAML quoting and cache only within a connection
     async request<T>(type: string) {
       assert.equal(type, "frontend/get_themes");
       calls++;
-      return { themes: { "Sam's 👻": {} } } as T;
+      return { themes: { "Sam's": {} } } as T;
     },
   });
   for (const quote of ["", "'", '"']) {
     const [item] = await suggestions(data, { kind: "theme" }, quote);
     assert.equal(
       parse("theme: " + quote + item.insertText + quote).theme,
-      "Sam's 👻",
+      "Sam's",
     );
   }
   assert.equal(calls, 1);

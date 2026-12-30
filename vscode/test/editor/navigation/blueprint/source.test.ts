@@ -3,7 +3,7 @@ import test from "node:test";
 
 import { blueprintSource } from "../../../../src/editor/navigation/blueprint/source.ts";
 
-const text = "# 👻\nuse_blueprint:\n  path: 'author/example.yaml' # source";
+const text = "#\nuse_blueprint:\n  path: 'author/example.yaml' # source";
 const load = async (folder: string) => ({
   current: () => folder !== "stale",
   data: {

@@ -129,7 +129,7 @@ CopilotがSpookから受け取るものすべてが、1つのリストに。
 
 **洗濯物はいつ外に干せる？** 新しいアクションが、十分に長く雨が降らず、風も強すぎない最初の時間帯を見つけます。
 
-::screenshot{name="action-spook-find-weather-window" alt="自宅の予報について、今後12時間、風速40 km/h未満で3時間雨が降らない条件でFind a weather window 👻を実行したアクションツールと、その下のレスポンス。時間帯の始まりと終わりが表示されています。"}
+::screenshot{name="action-spook-find-weather-window" alt="自宅の予報について、今後12時間、風速40 km/h未満で3時間雨が降らない条件でFind a weather windowを実行したアクションツールと、その下のレスポンス。時間帯の始まりと終わりが表示されています。"}
 
 ::
 

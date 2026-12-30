@@ -51,7 +51,7 @@
       "source": "ae40da1aba6fd7c8",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Create a category 👻": "Home Assistant Core Integration: Een categorie aanmaken 👻",
+        "Home Assistant Core Integration: Create a category": "Home Assistant Core Integration: Een categorie aanmaken",
         "Scope": "Bereik",
         "Automations": "Automatiseringen",
         "Helpers": "Helpers",
@@ -82,7 +82,7 @@
       "source": "239ef7abd74a0437",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Update a category 👻": "Home Assistant Core Integration: Een categorie bijwerken 👻",
+        "Home Assistant Core Integration: Update a category": "Home Assistant Core Integration: Een categorie bijwerken",
         "Scope": "Bereik",
         "Category": "Categorie",
         "Name": "Naam",
@@ -108,7 +108,7 @@
       "source": "917f63a01d78362e",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Delete a category 👻": "Home Assistant Core Integration: Een categorie verwijderen 👻",
+        "Home Assistant Core Integration: Delete a category": "Home Assistant Core Integration: Een categorie verwijderen",
         "Scope": "Bereik",
         "Category": "Categorie",
         "Save": "Opslaan",
@@ -132,7 +132,7 @@
       "glossary": {
         "Scope": "Bereik",
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Add a category to an entity 👻": "Home Assistant Core Integration: Een categorie aan een entiteit toevoegen 👻",
+        "Home Assistant Core Integration: Add a category to an entity": "Home Assistant Core Integration: Een categorie aan een entiteit toevoegen",
         "Category": "Categorie",
         "Entity ID": "Entiteit-ID",
         "Save": "Opslaan",
@@ -159,7 +159,7 @@
       "source": "fe23ebb79e985109",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Remove a category from an entity 👻": "Home Assistant Core Integration: Een categorie van een entiteit verwijderen 👻",
+        "Home Assistant Core Integration: Remove a category from an entity": "Home Assistant Core Integration: Een categorie van een entiteit verwijderen",
         "Category": "Categorie",
         "Entity ID": "Entiteit-ID",
         "Save": "Opslaan",

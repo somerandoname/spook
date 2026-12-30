@@ -284,7 +284,7 @@ test("repeat recipes have finite waits and bounded loops in script sequences", (
 });
 
 test("single-document recipes preserve headings and commented examples", () => {
-  const header = "# Hallway 🌙\r\n  # example: {}\r\n";
+  const header = "# Hallway\r\n  # example: {}\r\n";
   const footer = "\r\n# More notes";
   const text = header + "ne" + footer;
   for (const kind of ["automation", "script"] as const) {

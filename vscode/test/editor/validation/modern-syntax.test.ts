@@ -106,7 +106,7 @@ test("offline upgrades keep package boundaries, tags, comments, quotes and line 
     "  packages:",
     "    lighting:",
     "      automation hall:",
-    "        - alias: 🌞",
+    "        - alias:",
     "          'trigger': [{platform: state}]",
     "          condition: !include tests.yaml",
     "          action:",

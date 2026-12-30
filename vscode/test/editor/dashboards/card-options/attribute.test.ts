@@ -7,7 +7,7 @@ import { attributePosition } from "../../../../src/editor/dashboards/card-option
 
 function find(card: string) {
   const text =
-    "title: 👻\r\nviews:\r\n  - cards:\r\n      - " +
+    "title:\r\nviews:\r\n  - cards:\r\n      - " +
     card.replaceAll("\n", "\r\n        ");
   const raw = text.replace("¦", "");
   return { raw, slot: attributePosition(raw, text.indexOf("¦")) };

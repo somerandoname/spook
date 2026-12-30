@@ -25,7 +25,7 @@ test("complete only the selected blueprint in packages, lists and script diction
     ["", undefined],
   ] as const) {
     const { text, offset, hit } = lookup(
-      `# 👻
+      `#
 ${prefix}use_blueprint:
       path: author/morning.yaml
       input:
@@ -161,7 +161,7 @@ test("complete standalone included input keys, including empty and trailing line
   for (const raw of [
     "¦",
     "la¦",
-    "# 👻\r\nmode: day\r\nla¦ # key\r\n",
+    "#\r\nmode: day\r\nla¦ # key\r\n",
     "mode: day\n¦",
   ]) {
     const { position, text, offset } = included(raw);
@@ -179,7 +179,7 @@ test("complete standalone included input keys, including empty and trailing line
 test("translate included scalar and target field block positions to original offsets", () => {
   for (const [raw, indent] of [
     ["lamp:   li¦", 0],
-    ["# 👻\r\nlamps:\r\n  entity_id:   li¦ # room\r\n", 2],
+    ["#\r\nlamps:\r\n  entity_id:   li¦ # room\r\n", 2],
     ["    'lamps':\n        entity_id:   li¦", 8],
   ] as const) {
     const { position, text } = included(raw);

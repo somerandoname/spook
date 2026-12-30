@@ -467,8 +467,8 @@ export async function furnish({ url, token }) {
       value: { language: "en", number_format: "language", time_format: "24" },
     });
     await act("frontend", "set_theme", undefined, {
-      name: "Spook 👻",
-      name_dark: "Spook 👻",
+      name: "Spook",
+      name_dark: "Spook",
     });
     await command("lovelace/dashboards/create", {
       url_path: "dashboard-christmas",

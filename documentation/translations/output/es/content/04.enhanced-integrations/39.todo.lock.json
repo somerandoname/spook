@@ -44,7 +44,7 @@
       "source": "cd16107f5204fbd0",
       "glossary": {
         "Add action": "Añadir acción",
-        "To-do list: Add items 👻": "Lista de tareas pendientes: Añadir elementos 👻",
+        "To-do list: Add items": "Lista de tareas pendientes: Añadir elementos",
         "Targets": "Objetivos",
         "Items": "Elementos",
         "Due date": "Fecha de vencimiento",
@@ -88,7 +88,7 @@
       "source": "d982ce02d15fe53c",
       "glossary": {
         "Add action": "Añadir acción",
-        "To-do list: Set items status 👻": "Lista de tareas pendientes: Establecer el estado de los elementos 👻",
+        "To-do list: Set items status": "Lista de tareas pendientes: Establecer el estado de los elementos",
         "Targets": "Objetivos",
         "Status": "Estado",
         "Completed": "Completado",
@@ -129,7 +129,7 @@
       "source": "f549b83b430657e0",
       "glossary": {
         "Add action": "Añadir acción",
-        "To-do list: Move item 👻": "Lista de tareas pendientes: Mover elemento 👻",
+        "To-do list: Move item": "Lista de tareas pendientes: Mover elemento",
         "Targets": "Objetivos",
         "Item": "Elemento",
         "Position": "Posición",
@@ -171,7 +171,7 @@
       "source": "ba6f8165eb61de15",
       "glossary": {
         "Add action": "Añadir acción",
-        "To-do list: Copy items 👻": "Lista de tareas pendientes: Copiar elementos 👻",
+        "To-do list: Copy items": "Lista de tareas pendientes: Copiar elementos",
         "Targets": "Objetivos",
         "Destination list": "Lista de destino",
         "Items": "Elementos",
@@ -216,7 +216,7 @@
       "source": "644382de55692a7d",
       "glossary": {
         "Add action": "Añadir acción",
-        "To-do list: Move items 👻": "Lista de tareas pendientes: Mover elementos 👻",
+        "To-do list: Move items": "Lista de tareas pendientes: Mover elementos",
         "Targets": "Objetivos",
         "Destination list": "Lista de destino",
         "Items": "Elementos",
@@ -258,7 +258,7 @@
       "source": "4c9fc5ca6b79541a",
       "glossary": {
         "Add action": "Añadir acción",
-        "To-do list: Shift due 👻": "Lista de tareas pendientes: Desplazar el vencimiento 👻",
+        "To-do list: Shift due": "Lista de tareas pendientes: Desplazar el vencimiento",
         "Targets": "Objetivos",
         "Duration": "Duración",
         "Items": "Elementos",

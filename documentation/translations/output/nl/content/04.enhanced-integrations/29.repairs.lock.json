@@ -118,7 +118,7 @@
       "source": "ad56ee9e690b82f3",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Repairs: Create issue 👻": "Repairs: Een probleem aanmaken 👻",
+        "Repairs: Create issue": "Repairs: Een probleem aanmaken",
         "Title": "Titel",
         "Description": "Beschrijving",
         "Issue ID": "Probleem-ID",
@@ -154,7 +154,7 @@
       "source": "740384acc606b8ae",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Repairs: Ignore all issues 👻": "Repairs: Alle problemen negeren 👻",
+        "Repairs: Ignore all issues": "Repairs: Alle problemen negeren",
         "Domain": "Domein",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -182,7 +182,7 @@
       "source": "0a974569349f0ba3",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Repairs: List issues 👻": "Repairs: Problemen opsommen 👻",
+        "Repairs: List issues": "Repairs: Problemen opsommen",
         "Domain": "Domein",
         "Severity": "Ernst",
         "Include ignored": "Genegeerde meenemen",
@@ -209,7 +209,7 @@
       "source": "72fbb029d146fc56",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Repairs: Remove issue 👻": "Repairs: Probleem verwijderen 👻",
+        "Repairs: Remove issue": "Repairs: Probleem verwijderen",
         "Issue ID": "Probleem-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -234,9 +234,9 @@
       "hash": "df68b86ebef938f8",
       "source": "95794cf33780a0b7",
       "glossary": {
-        "Repairs: List issues 👻": "Repairs: Problemen opsommen 👻",
+        "Repairs: List issues": "Repairs: Problemen opsommen",
         "Add action": "Actie toevoegen",
-        "Repairs: Snooze issue 👻": "Repairs: Probleem snoozen 👻",
+        "Repairs: Snooze issue": "Repairs: Probleem snoozen",
         "Domain": "Domein",
         "Issue ID": "Probleem-ID",
         "Duration": "Duur",
@@ -269,7 +269,7 @@
       "source": "b7c2c0316c026170",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Repairs: Unignore all issues 👻": "Repairs: Geen problemen meer negeren 👻",
+        "Repairs: Unignore all issues": "Repairs: Geen problemen meer negeren",
         "Domain": "Domein",
         "Save": "Opslaan",
         "Attribute": "Attribuut",

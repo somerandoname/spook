@@ -24,7 +24,7 @@
                     "target": "Entitateak, gailuak, guneak, solairuak edo etiketak. Ezkutuko, konfigurazioko eta diagnostikoko entitateak eskuz aukeratuta soilik zenbatzen dira, edo hautatutako talde bateko kide direnean. Talde batek bere kideak zenbatzen ditu, inoiz ez bere burua."
                 },
                 "description": "Laguntzaile honek arau bat betetzen duten entitateak zenbatzen ditu: zenbat argi dauden piztuta, zenbat leiho irekita edo zenbat gauza ez dauden eskuragarri. Kopurua duen sentsore bat lortuko duzu, eta entitateren bat zenbatzen denean piztuta dagoen sentsore bitar bat.",
-                "title": "Zenbaketa 👻"
+                "title": "Zenbaketa"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "\"Egoera hauetako batean dagoenean\" aukerarako, adibidez `on` edo `open`.",
                     "target": "Entitateak, gailuak, guneak, solairuak edo etiketak. Ezkutuko, konfigurazioko eta diagnostikoko entitateak eskuz aukeratuta soilik zenbatzen dira, edo hautatutako talde bateko kide direnean. Talde batek bere kideak zenbatzen ditu, inoiz ez bere burua."
                 },
-                "title": "Zenbaketa 👻"
+                "title": "Zenbaketa"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Zenbaketa 👻"
+    "title": "Zenbaketa"
 }

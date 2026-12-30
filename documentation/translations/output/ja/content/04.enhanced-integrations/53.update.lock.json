@@ -50,7 +50,7 @@
       "glossary": {
         "Backup": "バックアップ",
         "Add action": "アクションを追加",
-        "Update: Install all updates 👻": "アップデート: すべてのアップデートをインストール 👻",
+        "Update: Install all updates": "アップデート: すべてのアップデートをインストール",
         "Targets": "対象",
         "Save": "保存",
         "Attribute": "属性",
@@ -98,7 +98,7 @@
       "source": "b049f5b7877eaa33",
       "glossary": {
         "Add action": "アクションを追加",
-        "Update: Get release notes 👻": "アップデート: リリースノートを取得 👻",
+        "Update: Get release notes": "アップデート: リリースノートを取得",
         "Targets": "対象",
         "Response variable": "応答変数",
         "Save": "保存",

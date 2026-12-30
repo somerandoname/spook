@@ -20,7 +20,7 @@
                     "unit_of_measurement": "Özniteliğin birimi. İsteğe bağlı."
                 },
                 "description": "Özniteliği seçin. Gerisini boş bırakırsanız sensör özniteliği olduğu gibi tutar, metin de olsa. Birim, cihaz sınıfı ya da durum sınıfı girerseniz bir sayı tutar.",
-                "title": "Sensör olarak öznitelik 👻"
+                "title": "Sensör olarak öznitelik"
             },
             "user": {
                 "data": {
@@ -31,7 +31,7 @@
                     "entity_id": "Özniteliğin ait olduğu varlık. Özniteliği bir sonraki adımda seçersiniz."
                 },
                 "description": "Bu yardımcı, bir varlığın tek bir özniteliğini başlı başına bir sensöre dönüştürür. Örneğin bir termostatın ayarlandığı sıcaklık ya da bir zamanlamanın şu anda istediği ayar noktası. İsterseniz birimi, cihaz sınıfı ve uzun vadeli istatistikleriyle birlikte.",
-                "title": "Sensör olarak öznitelik 👻"
+                "title": "Sensör olarak öznitelik"
             }
         }
     },
@@ -57,9 +57,9 @@
                     "state_class": "Uzun vadeli istatistik tutmak için bunu ayarlayın. O zaman sensör yalnızca sayı kabul eder. İsteğe bağlı.",
                     "unit_of_measurement": "Özniteliğin birimi. İsteğe bağlı."
                 },
-                "title": "Sensör olarak öznitelik 👻"
+                "title": "Sensör olarak öznitelik"
             }
         }
     },
-    "title": "Sensör olarak öznitelik 👻"
+    "title": "Sensör olarak öznitelik"
 }

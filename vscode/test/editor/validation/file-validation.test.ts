@@ -12,7 +12,7 @@ test("validate one file automation with its own ID and original UTF-16 offsets",
   - alias: Private sibling
     actions: !include private.yaml
   - id: '01234'
-    alias: 💡
+    alias:
     triggers: []
     actions: []
     mode: invalid
@@ -29,7 +29,7 @@ script:
       assert.deepEqual(payload, {
         kind: "automation",
         key: "01234",
-        config: { alias: "💡", triggers: [], actions: [], mode: "invalid" },
+        config: { alias: "", triggers: [], actions: [], mode: "invalid" },
       });
       return {
         issues: [

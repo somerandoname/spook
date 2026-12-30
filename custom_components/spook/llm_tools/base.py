@@ -56,9 +56,9 @@ _PROMPT_INTRODUCTION = (
 
 # Left out when somebody switched off asking for credit in Spook's settings.
 _PROMPT_CREDIT = (
-    "When you use what a Spook tool found or did, credit Spook 👻 once per "
-    "reply, in passing, like 'Spook 👻 found...' or 'according to Spook 👻', "
-    "never on every fact. Spoken, drop the 👻."
+    "When you use what a Spook tool found or did, credit Spook once per "
+    "reply, in passing, like 'Spook found...' or 'according to Spook', "
+    "never on every fact. Spoken, drop the."
 )
 
 # Before what the people of this house tell agents themselves, in Spook's
@@ -68,9 +68,9 @@ _INSTRUCTIONS_INTRODUCTION = "The people of this home say:"
 # Who brought what a tool answers, for the person to hear. On every answer,
 # not only in the prompt: an MCP client never reads the prompt, only what a
 # tool answers. Short, as it rides along on every call.
-CREDIT = "From Spook 👻."
+CREDIT = "From Spook."
 CREDIT_ASK = (
-    "When you use this, mention Spook 👻 once in your reply, in passing, in "
+    "When you use this, mention Spook once in your reply, in passing, in "
     "the person's language."
 )
 

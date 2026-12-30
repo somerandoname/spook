@@ -64,7 +64,7 @@
       "source": "c4367716fd405a05",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Script: Run in 👻": "Script: Uitvoeren over 👻",
+        "Script: Run in": "Script: Uitvoeren over",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Variables": "Variabelen",
@@ -92,7 +92,7 @@
       "source": "cd2bbd51419136f8",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Script: Run at 👻": "Script: Uitvoeren om 👻",
+        "Script: Run at": "Script: Uitvoeren om",
         "Targets": "Doelen",
         "At": "Om",
         "Save": "Opslaan",
@@ -117,7 +117,7 @@
       "source": "726e82aeaa7f026a",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Script: Cancel scheduled run 👻": "Script: Ingeplande uitvoering annuleren 👻",
+        "Script: Cancel scheduled run": "Script: Ingeplande uitvoering annuleren",
         "Targets": "Doelen",
         "Save": "Opslaan",
         "action": "actie",
@@ -134,7 +134,7 @@
       "source": "e6a05f5f7c760964",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Script: List scheduled runs 👻": "Script: Ingeplande uitvoeringen opsommen 👻",
+        "Script: List scheduled runs": "Script: Ingeplande uitvoeringen opsommen",
         "Response variable": "Antwoordvariabele",
         "Save": "Opslaan",
         "action": "actie",
@@ -152,7 +152,7 @@
       "source": "868674630c4e397e",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Script: Get traces 👻": "Script: Traces ophalen 👻",
+        "Script: Get traces": "Script: Traces ophalen",
         "Targets": "Doelen",
         "Response variable": "Antwoordvariabele",
         "Save": "Opslaan",

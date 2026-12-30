@@ -49,7 +49,7 @@
       "source": "9b5e8a8c2c4cead0",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Input number: Create an input number 👻": "Input numerico: Crea un input numerico 👻",
+        "Input number: Create an input number": "Input numerico: Crea un input numerico",
         "Name": "Nome",
         "Input number entity ID": "ID entità dell'input numerico",
         "Minimum": "Minimo",
@@ -102,7 +102,7 @@
       "source": "cbbe9f01203207c2",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Input number: Delete an input number 👻": "Input numerico: Elimina un input numerico 👻",
+        "Input number: Delete an input number": "Input numerico: Elimina un input numerico",
         "Entity ID": "ID entità",
         "Save": "Salva",
         "Attribute": "Attributo",
@@ -147,7 +147,7 @@
       "source": "133094283e5a6a80",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Input number: Update an input number 👻": "Input numerico: Aggiorna un input numerico 👻",
+        "Input number: Update an input number": "Input numerico: Aggiorna un input numerico",
         "Targets": "Destinatari",
         "Name": "Nome",
         "Minimum": "Minimo",
@@ -202,7 +202,7 @@
         "Amount": "Quantità",
         "Cycle": "Ciclico",
         "Add action": "Aggiungi azione",
-        "Input number: Decrease value 👻": "Input numerico: Riduci il valore 👻",
+        "Input number: Decrease value": "Input numerico: Riduci il valore",
         "Targets": "Destinatari",
         "Save": "Salva",
         "Attribute": "Attributo",
@@ -243,7 +243,7 @@
       "glossary": {
         "Cycle": "Ciclico",
         "Add action": "Aggiungi azione",
-        "Input number: Increase value 👻": "Input numerico: Aumenta il valore 👻",
+        "Input number: Increase value": "Input numerico: Aumenta il valore",
         "Targets": "Destinatari",
         "Amount": "Quantità",
         "Save": "Salva",
@@ -283,7 +283,7 @@
       "source": "72a0388075d8021f",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Input number: Set maximum value 👻": "Input numerico: Imposta il valore massimo 👻",
+        "Input number: Set maximum value": "Input numerico: Imposta il valore massimo",
         "Targets": "Destinatari",
         "Save": "Salva",
         "action": "azione",
@@ -314,7 +314,7 @@
       "source": "98115b72908bc14b",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Input number: Set minimum value 👻": "Input numerico: Imposta il valore minimo 👻",
+        "Input number: Set minimum value": "Input numerico: Imposta il valore minimo",
         "Targets": "Destinatari",
         "Save": "Salva",
         "action": "azione",
@@ -344,7 +344,7 @@
       "source": "8f2c6fc5cef95621",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Input number: Set range 👻": "Input numerico: Imposta l'intervallo 👻",
+        "Input number: Set range": "Input numerico: Imposta l'intervallo",
         "Targets": "Destinatari",
         "Minimum": "Minimo",
         "Maximum": "Massimo",

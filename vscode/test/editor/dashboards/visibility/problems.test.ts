@@ -4,7 +4,7 @@ import test from "node:test";
 import { visibilityProblems } from "../../../../src/editor/dashboards/visibility/problems.ts";
 
 const base =
-  "views:\r\n  - title: 🌙\r\n    sections:\r\n      - visibility:\r\n          - ";
+  "views:\r\n  - title:\r\n    sections:\r\n      - visibility:\r\n          - ";
 test("visibility typo fixes preserve quotes and comments in nested checks", () => {
   const text =
     base +

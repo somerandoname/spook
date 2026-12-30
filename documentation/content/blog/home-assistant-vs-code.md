@@ -125,7 +125,7 @@ It is going to freeze tonight. Time to cover the plants.
 
 **When can the laundry go outside?** A new action finds the first stretch that stays dry long enough, and without too much wind.
 
-::screenshot{name="action-spook-find-weather-window" alt="The Actions tool with Find a weather window 👻 performed for the home forecast, the next 12 hours, dry for 3 hours with wind below 40 km/h, and its response under it: the start and the end of the stretch."}
+::screenshot{name="action-spook-find-weather-window" alt="The Actions tool with Find a weather window performed for the home forecast, the next 12 hours, dry for 3 hours with wind below 40 km/h, and its response under it: the start and the end of the stretch."}
 
 ::
 

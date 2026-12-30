@@ -43,7 +43,7 @@
       "source": "8c9dab759a4a116b",
       "glossary": {
         "Add action": "Añadir acción",
-        "Climate: Increase temperature 👻": "Climatización: Subir la temperatura 👻",
+        "Climate: Increase temperature": "Climatización: Subir la temperatura",
         "Targets": "Objetivos",
         "Step": "Paso",
         "Save": "Guardar",
@@ -87,7 +87,7 @@
       "source": "ff22daa4d903b465",
       "glossary": {
         "Add action": "Añadir acción",
-        "Climate: Decrease temperature 👻": "Climatización: Bajar la temperatura 👻",
+        "Climate: Decrease temperature": "Climatización: Bajar la temperatura",
         "Targets": "Objetivos",
         "Step": "Paso",
         "Save": "Guardar",
@@ -129,7 +129,7 @@
       "source": "a7f563c9e1fa5f6c",
       "glossary": {
         "Add action": "Añadir acción",
-        "Climate: Increase humidity 👻": "Climatización: Subir la humedad 👻",
+        "Climate: Increase humidity": "Climatización: Subir la humedad",
         "Targets": "Objetivos",
         "Step": "Paso",
         "Save": "Guardar",
@@ -168,7 +168,7 @@
       "source": "79c17d9ad14a42ca",
       "glossary": {
         "Add action": "Añadir acción",
-        "Climate: Decrease humidity 👻": "Climatización: Bajar la humedad 👻",
+        "Climate: Decrease humidity": "Climatización: Bajar la humedad",
         "Targets": "Objetivos",
         "Step": "Paso",
         "Save": "Guardar",
@@ -206,7 +206,7 @@
       "source": "0ad5a684076800ab",
       "glossary": {
         "Add action": "Añadir acción",
-        "Climate: Set HVAC mode for 👻": "Climatización: Establecer modo HVAC durante 👻",
+        "Climate: Set HVAC mode for": "Climatización: Establecer modo HVAC durante",
         "Targets": "Objetivos",
         "HVAC mode": "Modo HVAC",
         "Duration": "Duración",
@@ -248,7 +248,7 @@
       "source": "0e648faa0240a236",
       "glossary": {
         "Add action": "Añadir acción",
-        "Climate: Turn on for 👻": "Climatización: Encender durante 👻",
+        "Climate: Turn on for": "Climatización: Encender durante",
         "Targets": "Objetivos",
         "Duration": "Duración",
         "Save": "Guardar",
@@ -289,7 +289,7 @@
       "source": "0afed51143398505",
       "glossary": {
         "Add action": "Añadir acción",
-        "Climate: Turn off for 👻": "Climatización: Apagar durante 👻",
+        "Climate: Turn off for": "Climatización: Apagar durante",
         "Targets": "Objetivos",
         "Duration": "Duración",
         "Save": "Guardar",
@@ -330,8 +330,8 @@
       "source": "4bf34660e2031292",
       "glossary": {
         "Add action": "Añadir acción",
-        "Climate: Next preset mode 👻": "Climatización: Siguiente modo preestablecido 👻",
-        "Climate: Previous preset mode 👻": "Climatización: Modo preestablecido anterior 👻",
+        "Climate: Next preset mode": "Climatización: Siguiente modo preestablecido",
+        "Climate: Previous preset mode": "Climatización: Modo preestablecido anterior",
         "Targets": "Objetivos",
         "Cycle": "Cíclico",
         "Options": "Opciones",
@@ -375,8 +375,8 @@
       "glossary": {
         "Options": "Opciones",
         "Add action": "Añadir acción",
-        "Climate: Next HVAC mode 👻": "Climatización: Siguiente modo HVAC 👻",
-        "Climate: Previous HVAC mode 👻": "Climatización: Modo HVAC anterior 👻",
+        "Climate: Next HVAC mode": "Climatización: Siguiente modo HVAC",
+        "Climate: Previous HVAC mode": "Climatización: Modo HVAC anterior",
         "Targets": "Objetivos",
         "Cycle": "Cíclico",
         "Save": "Guardar",
@@ -414,8 +414,8 @@
       "source": "9b912fb625f8f635",
       "glossary": {
         "Add action": "Añadir acción",
-        "Climate: Next fan mode 👻": "Climatización: Siguiente modo de ventilador 👻",
-        "Climate: Previous fan mode 👻": "Climatización: Modo de ventilador anterior 👻",
+        "Climate: Next fan mode": "Climatización: Siguiente modo de ventilador",
+        "Climate: Previous fan mode": "Climatización: Modo de ventilador anterior",
         "Targets": "Objetivos",
         "Cycle": "Cíclico",
         "Options": "Opciones",
@@ -458,8 +458,8 @@
       "source": "3a894c342a8cb2bc",
       "glossary": {
         "Add action": "Añadir acción",
-        "Climate: Next swing mode 👻": "Climatización: Siguiente modo de oscilación 👻",
-        "Climate: Previous swing mode 👻": "Climatización: Modo de oscilación anterior 👻",
+        "Climate: Next swing mode": "Climatización: Siguiente modo de oscilación",
+        "Climate: Previous swing mode": "Climatización: Modo de oscilación anterior",
         "Targets": "Objetivos",
         "Cycle": "Cíclico",
         "Options": "Opciones",
@@ -503,8 +503,8 @@
       "source": "13ca4031260fcbfe",
       "glossary": {
         "Add action": "Añadir acción",
-        "Climate: Next horizontal swing mode 👻": "Climatización: Siguiente modo de oscilación horizontal 👻",
-        "Climate: Previous horizontal swing mode 👻": "Climatización: Modo de oscilación horizontal anterior 👻",
+        "Climate: Next horizontal swing mode": "Climatización: Siguiente modo de oscilación horizontal",
+        "Climate: Previous horizontal swing mode": "Climatización: Modo de oscilación horizontal anterior",
         "Targets": "Objetivos",
         "Cycle": "Cíclico",
         "Options": "Opciones",

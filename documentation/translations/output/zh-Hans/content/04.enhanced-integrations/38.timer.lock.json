@@ -45,7 +45,7 @@
       "source": "0f957052f3ffd48b",
       "glossary": {
         "Add action": "添加动作",
-        "Timer: Create a timer 👻": "计时器: 创建计时器 👻",
+        "Timer: Create a timer": "计时器: 创建计时器",
         "Name": "名称",
         "Duration": "持续时间",
         "Timer entity ID": "计时器实体 ID",
@@ -92,7 +92,7 @@
       "source": "d7e9e085425b10f6",
       "glossary": {
         "Add action": "添加动作",
-        "Timer: Delete a timer 👻": "计时器: 删除计时器 👻",
+        "Timer: Delete a timer": "计时器: 删除计时器",
         "Entity ID": "实体 ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -135,7 +135,7 @@
       "source": "503771ffd39f065c",
       "glossary": {
         "Add action": "添加动作",
-        "Timer: Update a timer 👻": "计时器: 更新计时器 👻",
+        "Timer: Update a timer": "计时器: 更新计时器",
         "Targets": "目标",
         "Name": "名称",
         "Duration": "持续时间",
@@ -183,7 +183,7 @@
       "source": "4ee0679030720850",
       "glossary": {
         "Add action": "添加动作",
-        "Timer: Set duration 👻": "计时器: 设置时长 👻",
+        "Timer: Set duration": "计时器: 设置时长",
         "Targets": "目标",
         "Duration": "持续时间",
         "Save": "保存",
@@ -222,7 +222,7 @@
       "source": "11d64153608d6c30",
       "glossary": {
         "Add action": "添加动作",
-        "Timer: Set remaining time 👻": "计时器: 设置剩余时间 👻",
+        "Timer: Set remaining time": "计时器: 设置剩余时间",
         "Targets": "目标",
         "Remaining time": "剩余时间",
         "Mode": "模式",

@@ -79,7 +79,7 @@ homeassistant:
   packages:
     kitchen:
       automation evening:
-        - alias: 🌙
+        - alias:
           triggers:
             - triggers:
                 - trigger: sun

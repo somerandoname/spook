@@ -6,7 +6,7 @@ import {
   selectorValuePosition,
 } from "../../../../src/editor/configuration/blueprints/selector-position.ts";
 
-const header = `# 👻
+const header = `#
 blueprint:
   domain: automation
   input:

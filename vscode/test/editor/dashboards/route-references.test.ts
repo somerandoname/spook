@@ -35,7 +35,7 @@ const { draftRoutes } =
   await import("../../../src/editor/dashboards/dashboard-navigation.ts");
 
 const target =
-  'views:\r\n  - {title: "🌙", path: "night"}\r\n  - cards: []\r\n';
+  'views:\r\n  - {title: "", path: "night"}\r\n  - cards: []\r\n';
 const link = "'/my-home/night?test=1#more'";
 const source = `views:
   - subview: true

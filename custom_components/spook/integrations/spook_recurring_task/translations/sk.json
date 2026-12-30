@@ -20,7 +20,7 @@
                     "source": "Snímač, ktorý počíta nahor, napríklad celkový počet hodín prevádzky tepelného čerpadla. Počíta sa podľa neho namiesto dní v kalendári. Nepovinné."
                 },
                 "description": "Jedna úloha, ktorá sa vracia, napríklad výmena vzduchového filtra každých 90 dní. Dostaneš snímač, ktorý povie, kedy je na ňu čas, a tlačidlo, ktoré stlačíš, keď je hotovo.",
-                "title": "Opakovaná úloha 👻"
+                "title": "Opakovaná úloha"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Začať počítať znova od vykonania alebo držať pravidelný rytmus.",
                     "source": "Snímač, ktorý počíta nahor, napríklad celkový počet hodín prevádzky tepelného čerpadla. Počíta sa podľa neho namiesto dní v kalendári. Nepovinné."
                 },
-                "title": "Opakovaná úloha 👻"
+                "title": "Opakovaná úloha"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Opakovaná úloha 👻"
+    "title": "Opakovaná úloha"
 }

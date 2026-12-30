@@ -45,7 +45,7 @@
       "source": "6c33546ccc158b56",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Person: Add a device tracker 👻": "Persoon: Een apparaattracker toevoegen 👻",
+        "Person: Add a device tracker": "Persoon: Een apparaattracker toevoegen",
         "Person": "Persoon",
         "Device tracker": "Apparaattracker",
         "Save": "Opslaan",
@@ -68,7 +68,7 @@
       "source": "342086d54666d322",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Person: Remove a device tracker 👻": "Persoon: Een apparaattracker verwijderen 👻",
+        "Person: Remove a device tracker": "Persoon: Een apparaattracker verwijderen",
         "Person": "Persoon",
         "Device tracker": "Apparaattracker",
         "Save": "Opslaan",
@@ -91,7 +91,7 @@
       "source": "9ec13e02f9ce21eb",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Person: Create a person 👻": "Persoon: Een persoon aanmaken 👻",
+        "Person: Create a person": "Persoon: Een persoon aanmaken",
         "Name": "Naam",
         "User ID": "Gebruiker-ID",
         "Device trackers": "Apparaattrackers",
@@ -122,7 +122,7 @@
       "glossary": {
         "Users": "Gebruikers",
         "Add action": "Actie toevoegen",
-        "Person: Delete a person 👻": "Persoon: Een persoon verwijderen 👻",
+        "Person: Delete a person": "Persoon: Een persoon verwijderen",
         "Entity ID": "Entiteit-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -146,7 +146,7 @@
       "source": "985adbc05286b1f6",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Person: Update a person 👻": "Persoon: Een persoon bijwerken 👻",
+        "Person: Update a person": "Persoon: Een persoon bijwerken",
         "Targets": "Doelen",
         "Name": "Naam",
         "User ID": "Gebruiker-ID",

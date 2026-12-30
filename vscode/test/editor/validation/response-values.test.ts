@@ -9,7 +9,7 @@ function problemsIn(text: string, kind: ValidationSection["kind"]) {
 }
 
 test("locate invalid response names in nested actions and stops, including an omitted scalar", () => {
-  const text = `alias: 🌙
+  const text = `alias:
 actions:
   - choose:
       - conditions: []

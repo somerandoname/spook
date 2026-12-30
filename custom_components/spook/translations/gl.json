@@ -1,10 +1,10 @@
 {
     "config": {
         "abort": {
-            "already_spooked": "Spook xa está rondando por aquí 👻\n\nCunha pantasma por casa abonda. Podes atopar Spook en [Dispositivos e servizos](/config/integrations/integration/spook).",
-            "enabled_existing": "Spook volve estar esperto 👻\n\nDálle un momento para botar unha ollada. O que atope aparecerá en [Reparacións](/config/repairs).",
-            "enable_failed": "Spook non quixo espertar 👻\n\nProba a activalo ti en [Dispositivos e servizos](/config/integrations/integration/spook).",
-            "kept_sleeping": "Spook segue durmido 👻\n\nBótalo de menos? Podes espertalo cando queiras en [Dispositivos e servizos](/config/integrations/integration/spook).",
+            "already_spooked": "Spook xa está rondando por aquí\n\nCunha pantasma por casa abonda. Podes atopar Spook en [Dispositivos e servizos](/config/integrations/integration/spook).",
+            "enabled_existing": "Spook volve estar esperto\n\nDálle un momento para botar unha ollada. O que atope aparecerá en [Reparacións](/config/repairs).",
+            "enable_failed": "Spook non quixo espertar\n\nProba a activalo ti en [Dispositivos e servizos](/config/integrations/integration/spook).",
+            "kept_sleeping": "Spook segue durmido\n\nBótalo de menos? Podes espertalo cando queiras en [Dispositivos e servizos](/config/integrations/integration/spook).",
             "not_needed": "Aquí xa non hai nada que configurar: outra cousa xa se encarga deste dispositivo.",
             "handed_off": "A configuración de {name} segue a partir de aquí.",
             "not_accepted": "{name} está instalada, pero non aceptou este dispositivo: {reason}\n\nSpook non a volverá suxerir para este dispositivo ata que Home Assistant se reinicie.",
@@ -20,7 +20,7 @@
             "no_infrared_emitter": "{name} envía as súas ordes a través dun emisor de infravermellos, e Home Assistant non ten ningún agora mesmo. Cando teña un, busca {name} en **Axustes** > **Dispositivos e servizos** para configurala."
         },
         "create_entry": {
-            "welcome": "Xa estou dentro 👻\n\nDáme uns minutos para botar unha ollada. Seguramente atoparei unhas cantas cousas. Xa estaban aí. Hoxe non se estragou nada. Atoparalas en [Reparacións](/config/repairs).\n\nQueres ver como vai a túa casa, cun número? [Abre o meu panel](/spook). Máis adiante, atoparalo como **Spook** na barra lateral. Non está? Vai a **Axustes** > **Dispositivos e servizos** > **Spook**, e selecciona **Axustes de Spook**.\n\nÉ a primeira vez que me ves? [Os teus primeiros dez minutos]({documentation_url}/usage{referral}) ensínanche isto."
+            "welcome": "Xa estou dentro\n\nDáme uns minutos para botar unha ollada. Seguramente atoparei unhas cantas cousas. Xa estaban aí. Hoxe non se estragou nada. Atoparalas en [Reparacións](/config/repairs).\n\nQueres ver como vai a túa casa, cun número? [Abre o meu panel](/spook). Máis adiante, atoparalo como **Spook** na barra lateral. Non está? Vai a **Axustes** > **Dispositivos e servizos** > **Spook**, e selecciona **Axustes de Spook**.\n\nÉ a primeira vez que me ves? [Os teus primeiros dez minutos]({documentation_url}/usage{referral}) ensínanche isto."
         },
         "error": {
             "not_installed": "{name} aínda non está instalada. Instálaa primeiro no Marketplace e logo selecciona Continuar."
@@ -32,11 +32,11 @@
         },
         "step": {
             "user": {
-                "title": "Bu! Son Spook, o teu colega 👻",
+                "title": "Bu! Son Spook, o teu colega",
                 "description": "Percorro o teu Home Assistant na procura de pantasmas: cousas que as túas automatizacións, scripts e paneis de control aínda usan, pero que xa non existen. E restos que ninguén limpou. O que atopo, atópalo ti en Reparacións.\n\nTamén traio accións, disparadores, condicións e axudantes adicionais para as túas automatizacións.\n\nUnha cousa con sinceridade: non formo parte do propio Home Assistant. Se algo se comporta de forma estraña despois de deixarme entrar, [cóntamo]({issue_tracker_url}).\n\nEntro flotando?"
             },
             "already_configured": {
-                "title": "Spook está durmindo 👻",
+                "title": "Spook está durmindo",
                 "description": "Spook xa está configurado, pero alguén desactivouno. Espertámolo?",
                 "menu_options": {
                     "enable_existing": "Espertar a Spook",
@@ -315,27 +315,27 @@
     },
     "issues": {
         "automation_unknown_area_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa áreas que non atopei na túa casa.\n\n{areas}\n\nEstas áreas xa non lle din a un paso que dispositivos debe usar.\n\n[Edita a automatización]({edit}) e escolle as áreas que querías, ou quita as antigas.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa áreas que non atopei na túa casa.\n\n{areas}\n\nEstas áreas xa non lle din a un paso que dispositivos debe usar.\n\n[Edita a automatización]({edit}) e escolle as áreas que querías, ou quita as antigas.\n\nSpook O teu colega.",
             "title": "{automation} usa áreas que xa non existen"
         },
         "automation_unknown_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa dispositivos que non atopei na túa casa.\n\n{devices}\n\nOs pasos que usan estes dispositivos xa non poden chegar a eles.\n\n[Edita a automatización]({edit}) e escolle os dispositivos que os substitúen, ou quita os pasos que xa non teñan sentido.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa dispositivos que non atopei na túa casa.\n\n{devices}\n\nOs pasos que usan estes dispositivos xa non poden chegar a eles.\n\n[Edita a automatización]({edit}) e escolle os dispositivos que os substitúen, ou quita os pasos que xa non teñan sentido.\n\nSpook O teu colega.",
             "title": "{automation} usa dispositivos que xa non existen"
         },
         "automation_unknown_entity_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) segue usando nomes de entidade que non atopei na túa casa.\n\n{entities}\n\nOs pasos que usan estes nomes xa non poden chegar aos seus obxectivos.\n\n[Edita a automatización]({edit}) e escolle o que ocupou o seu lugar, ou quítaos dos pasos que os usan.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) segue usando nomes de entidade que non atopei na túa casa.\n\n{entities}\n\nOs pasos que usan estes nomes xa non poden chegar aos seus obxectivos.\n\n[Edita a automatización]({edit}) e escolle o que ocupou o seu lugar, ou quítaos dos pasos que os usan.\n\nSpook O teu colega.",
             "title": "{automation} usa cousas que xa non existen"
         },
         "automation_unknown_floor_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa andares que non atopei na túa casa.\n\n{floors}\n\nEstes andares xa non lle din a un paso que dispositivos debe usar.\n\n[Edita a automatización]({edit}) e escolle os andares que querías, ou quita os antigos.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa andares que non atopei na túa casa.\n\n{floors}\n\nEstes andares xa non lle din a un paso que dispositivos debe usar.\n\n[Edita a automatización]({edit}) e escolle os andares que querías, ou quita os antigos.\n\nSpook O teu colega.",
             "title": "{automation} usa andares que xa non existen"
         },
         "automation_unknown_label_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa etiquetas que non atopei na túa casa.\n\n{labels}\n\nOs pasos que usan estas etiquetas xa non poden atopar cousas por elas.\n\n[Edita a automatización]({edit}) e escolle as etiquetas que querías, ou quita as antigas.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa etiquetas que non atopei na túa casa.\n\n{labels}\n\nOs pasos que usan estas etiquetas xa non poden atopar cousas por elas.\n\n[Edita a automatización]({edit}) e escolle as etiquetas que querías, ou quita as antigas.\n\nSpook O teu colega.",
             "title": "{automation} usa etiquetas que xa non existen"
         },
         "automation_unknown_service_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) chama a accións que non atopei en Home Assistant.\n\n{services}\n\nUn paso que chama a unha destas accións non pode executala.\n\n[Edita a automatización]({edit}) e escolle as accións que as substitúen, ou recupera a integración que as proporcionaba.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) chama a accións que non atopei en Home Assistant.\n\n{services}\n\nUn paso que chama a unha destas accións non pode executala.\n\n[Edita a automatización]({edit}) e escolle as accións que as substitúen, ou recupera a integración que as proporcionaba.\n\nSpook O teu colega.",
             "title": "{automation} chama a accións que xa non existen"
         },
         "group_unknown_members": {
@@ -344,7 +344,7 @@
                 "step": {
                     "init": {
                         "title": "A {group} fáltanlle membros",
-                        "description": "{group} (`{entity_id}`) ten membros que non atopei.\n\n{entities}\n\nOs membros que faltan non poden achegarlle o seu estado ao grupo.\n\nNun grupo feito na interface, podo cambiar un membro renomeado polo seu novo ID de entidade. Só quito un membro cando Home Assistant o marcou como eliminado. Calquera outro pode que simplemente aínda non estea, como unha entidade dunha integración que segue arrancando, así que compróbaos ti. Ou dime que os omita.\n\nSpook 👻 O teu colega.",
+                        "description": "{group} (`{entity_id}`) ten membros que non atopei.\n\n{entities}\n\nOs membros que faltan non poden achegarlle o seu estado ao grupo.\n\nNun grupo feito na interface, podo cambiar un membro renomeado polo seu novo ID de entidade. Só quito un membro cando Home Assistant o marcou como eliminado. Calquera outro pode que simplemente aínda non estea, como unha entidade dunha integración que segue arrancando, así que compróbaos ti. Ou dime que os omita.\n\nSpook O teu colega.",
                         "menu_options": {
                             "replace": "Substituír os membros renomeados",
                             "remove": "Quitar os membros eliminados",
@@ -363,47 +363,47 @@
             }
         },
         "lovelace_unknown_entity_references": {
-            "description": "[{dashboard}]({edit}) segue usando nomes de entidade que non atopei na túa casa.\n\n{entities}\n\nAs tarxetas non poden amosar un valor actual nin controlar nada con estes nomes.\n\n[Edita o panel de control]({edit}) e escolle as entidades actuais, ou quita as antigas das tarxetas que as usan.\n\nSpook 👻 O teu colega.",
+            "description": "[{dashboard}]({edit}) segue usando nomes de entidade que non atopei na túa casa.\n\n{entities}\n\nAs tarxetas non poden amosar un valor actual nin controlar nada con estes nomes.\n\n[Edita o panel de control]({edit}) e escolle as entidades actuais, ou quita as antigas das tarxetas que as usan.\n\nSpook O teu colega.",
             "title": "{dashboard} usa cousas que xa non existen"
         },
         "proximity_unknown_ignored_zones": {
-            "description": "{name} está configurado para omitir zonas que non atopei.\n\n{zones}\n\nEstes nomes non teñen ningún efecto. Se se lle cambiou o nome a unha zona, as persoas que estean nela xa non se omiten.\n\nEdita os axustes de proximidade e selecciona as zonas que queres omitir, ou quita os nomes antigos.\n\nSpook 👻 O teu colega.",
+            "description": "{name} está configurado para omitir zonas que non atopei.\n\n{zones}\n\nEstes nomes non teñen ningún efecto. Se se lle cambiou o nome a unha zona, as persoas que estean nela xa non se omiten.\n\nEdita os axustes de proximidade e selecciona as zonas que queres omitir, ou quita os nomes antigos.\n\nSpook O teu colega.",
             "title": "{name} omite zonas que xa non existen"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "{name} segue persoas ou rastrexadores de dispositivos que non atopei.\n\n{entities}\n\nProximidade non pode actualizar as súas distancias.\n\nEdita os axustes de proximidade e escolle as persoas ou os rastrexadores actuais, ou quita os antigos.\n\nSpook 👻 O teu colega.",
+            "description": "{name} segue persoas ou rastrexadores de dispositivos que non atopei.\n\n{entities}\n\nProximidade non pode actualizar as súas distancias.\n\nEdita os axustes de proximidade e escolle as persoas ou os rastrexadores actuais, ou quita os antigos.\n\nSpook O teu colega.",
             "title": "{name} segue persoas ou dispositivos que xa non existen"
         },
         "proximity_unknown_zone": {
-            "description": "{name} mide a distancia a unha zona que non atopei, `{zone}`.\n\nSen esa zona, Proximidade non pode saber a que distancia está ninguén.\n\nA zona queda fixada cando configuras Proximidade. Quita esta configuración de Proximidade e, se aínda a precisas, volve configurala coa zona actual.\n\nSpook 👻 O teu colega.",
+            "description": "{name} mide a distancia a unha zona que non atopei, `{zone}`.\n\nSen esa zona, Proximidade non pode saber a que distancia está ninguén.\n\nA zona queda fixada cando configuras Proximidade. Quita esta configuración de Proximidade e, se aínda a precisas, volve configurala coa zona actual.\n\nSpook O teu colega.",
             "title": "{zone} xa non existe"
         },
         "scene_unknown_entity_references": {
-            "description": "[{scene}]({edit}) segue usando nomes de entidade que non atopei na túa casa.\n\n{entities}\n\nActivar a escena non pode cambiar estas entidades.\n\n[Edita a escena]({edit}) e escolle as entidades que as substituíron, ou quítaas da escena.\n\nSpook 👻 O teu colega.",
+            "description": "[{scene}]({edit}) segue usando nomes de entidade que non atopei na túa casa.\n\n{entities}\n\nActivar a escena non pode cambiar estas entidades.\n\n[Edita a escena]({edit}) e escolle as entidades que as substituíron, ou quítaas da escena.\n\nSpook O teu colega.",
             "title": "{scene} usa cousas que xa non existen"
         },
         "script_unknown_area_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa áreas que non atopei na túa casa.\n\n{areas}\n\nEstas áreas xa non lle din a un paso que dispositivos debe usar.\n\n[Edita o script]({edit}) e escolle as áreas que querías, ou quita as antigas.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa áreas que non atopei na túa casa.\n\n{areas}\n\nEstas áreas xa non lle din a un paso que dispositivos debe usar.\n\n[Edita o script]({edit}) e escolle as áreas que querías, ou quita as antigas.\n\nSpook O teu colega.",
             "title": "{script} usa áreas que xa non existen"
         },
         "script_unknown_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa dispositivos que non atopei na túa casa.\n\n{devices}\n\nOs pasos que usan estes dispositivos xa non poden chegar a eles.\n\n[Edita o script]({edit}) e escolle os dispositivos que os substitúen, ou quita os pasos que xa non teñan sentido.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa dispositivos que non atopei na túa casa.\n\n{devices}\n\nOs pasos que usan estes dispositivos xa non poden chegar a eles.\n\n[Edita o script]({edit}) e escolle os dispositivos que os substitúen, ou quita os pasos que xa non teñan sentido.\n\nSpook O teu colega.",
             "title": "{script} usa dispositivos que xa non existen"
         },
         "script_unknown_entity_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) segue usando nomes de entidade que non atopei na túa casa.\n\n{entities}\n\nOs pasos que usan estes nomes xa non poden chegar aos seus obxectivos.\n\n[Edita o script]({edit}) e escolle o que ocupou o seu lugar, ou quítaos dos pasos que os usan.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) segue usando nomes de entidade que non atopei na túa casa.\n\n{entities}\n\nOs pasos que usan estes nomes xa non poden chegar aos seus obxectivos.\n\n[Edita o script]({edit}) e escolle o que ocupou o seu lugar, ou quítaos dos pasos que os usan.\n\nSpook O teu colega.",
             "title": "{script} usa cousas que xa non existen"
         },
         "script_unknown_floor_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa andares que non atopei na túa casa.\n\n{floors}\n\nEstes andares xa non lle din a un paso que dispositivos debe usar.\n\n[Edita o script]({edit}) e escolle os andares que querías, ou quita os antigos.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa andares que non atopei na túa casa.\n\n{floors}\n\nEstes andares xa non lle din a un paso que dispositivos debe usar.\n\n[Edita o script]({edit}) e escolle os andares que querías, ou quita os antigos.\n\nSpook O teu colega.",
             "title": "{script} usa andares que xa non existen"
         },
         "script_unknown_label_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa etiquetas que non atopei na túa casa.\n\n{labels}\n\nOs pasos que usan estas etiquetas xa non poden atopar cousas por elas.\n\n[Edita o script]({edit}) e escolle as etiquetas que querías, ou quita as antigas.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa etiquetas que non atopei na túa casa.\n\n{labels}\n\nOs pasos que usan estas etiquetas xa non poden atopar cousas por elas.\n\n[Edita o script]({edit}) e escolle as etiquetas que querías, ou quita as antigas.\n\nSpook O teu colega.",
             "title": "{script} usa etiquetas que xa non existen"
         },
         "script_unknown_service_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) chama a accións que non atopei en Home Assistant.\n\n{services}\n\nUn paso que chama a unha destas accións non pode executala.\n\n[Edita o script]({edit}) e escolle as accións que as substitúen, ou recupera a integración que as proporcionaba.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) chama a accións que non atopei en Home Assistant.\n\n{services}\n\nUn paso que chama a unha destas accións non pode executala.\n\n[Edita o script]({edit}) e escolle as accións que as substitúen, ou recupera a integración que as proporcionaba.\n\nSpook O teu colega.",
             "title": "{script} chama a accións que xa non existen"
         },
         "user_issue": {
@@ -423,85 +423,85 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Reinicio requirido",
-                        "description": "Para que Spook 👻 remate de configurarse, cómpre reiniciar Home Assistant.\n\nSelecciona enviar para reiniciar Home Assistant agora.\n\nSpook 👻 O teu colega."
+                        "description": "Para que Spook remate de configurarse, cómpre reiniciar Home Assistant.\n\nSelecciona enviar para reiniciar Home Assistant agora.\n\nSpook O teu colega."
                     }
                 }
             }
         },
         "alert_unknown_entity_references": {
             "title": "{alert} vixía unha entidade que xa non existe",
-            "description": "{alert} (`{entity_id}`) vixía unha entidade que non atopei.\n\n{entities}\n\nA alerta queda en silencio mesmo cando agardarías que saltase.\n\nNa sección `alert:` da túa configuración, apunta a alerta á entidade que queres que vixíe.\n\nSpook 👻 O teu colega."
+            "description": "{alert} (`{entity_id}`) vixía unha entidade que non atopei.\n\n{entities}\n\nA alerta queda en silencio mesmo cando agardarías que saltase.\n\nNa sección `alert:` da túa configuración, apunta a alerta á entidade que queres que vixíe.\n\nSpook O teu colega."
         },
         "alert_unknown_notifiers": {
             "title": "{alert} envía notificacións a través de accións que xa non existen",
-            "description": "{alert} (`{entity_id}`) envía notificacións a través de accións que non atopei.\n\n{notifiers}\n\nA alerta aínda salta, pero estas notificacións nunca chegan.\n\nNa lista `notifiers:` da alerta, escolle as accións de notificación que as substitúen ou quita as antigas.\n\nSpook 👻 O teu colega."
+            "description": "{alert} (`{entity_id}`) envía notificacións a través de accións que non atopei.\n\n{notifiers}\n\nA alerta aínda salta, pero estas notificacións nunca chegan.\n\nNa lista `notifiers:` da alerta, escolle as accións de notificación que as substitúen ou quita as antigas.\n\nSpook O teu colega."
         },
         "automation_limited_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa funcións de modelo nun lugar onde os modelos non as poden usar.\n\n{limited_functions}\n\nUns poucos modelos calcúlanse onde non se pode consultar nada da túa casa: os `trigger_variables`, partes dun disparador como o `at` dun disparador de hora, un `enabled` cun modelo, e os disparadores dun `wait_for_trigger`. Alí, estas fallan sempre. En `trigger_variables`, a automatización nunca se executa. Nun disparador, ese disparador nunca se activa.\n\n[Edita a automatización]({edit}). Para os `trigger_variables` e os disparadores, usa un valor fixo, ou no seu lugar un disparador sobre o que cambia. Para o `enabled` dunha condición, pon unha condición de modelo a carón dela. Para un `wait_for_trigger`, calcula o valor nun paso `variables` antes del.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa funcións de modelo nun lugar onde os modelos non as poden usar.\n\n{limited_functions}\n\nUns poucos modelos calcúlanse onde non se pode consultar nada da túa casa: os `trigger_variables`, partes dun disparador como o `at` dun disparador de hora, un `enabled` cun modelo, e os disparadores dun `wait_for_trigger`. Alí, estas fallan sempre. En `trigger_variables`, a automatización nunca se executa. Nun disparador, ese disparador nunca se activa.\n\n[Edita a automatización]({edit}). Para os `trigger_variables` e os disparadores, usa un valor fixo, ou no seu lugar un disparador sobre o que cambia. Para o `enabled` dunha condición, pon unha condición de modelo a carón dela. Para un `wait_for_trigger`, calcula o valor nun paso `variables` antes del.\n\nSpook O teu colega.",
             "title": "{automation} usa funcións de modelo onde non poden funcionar"
         },
         "automation_never_true_templates": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ten modelos que nunca se poden cumprir, pase o que pase na túa casa.\n\n{templates}\n\nTal como están escritos, nunca dan `true`. Unha condición cun deles nunca se cumpre, un disparador nunca se activa, e unha espera só remata co seu tempo límite. Nun `not_to` ou `not_from`, non omiten nada.\n\nNormalmente son comiñas arredor do modelo, chaves que faltan, ou `on` onde unha condición precisa `true`. Máis información enumera todas as causas.\n\n[Edita a automatización]({edit}) e fai que cada modelo dea `true` cando deba cumprirse. Un disparador ou unha condición de estado nunca procesa un modelo no seu `to`, `from`, `not_to`, `not_from` ou `state`: usa alí no seu lugar un disparador ou unha condición de modelo.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ten modelos que nunca se poden cumprir, pase o que pase na túa casa.\n\n{templates}\n\nTal como están escritos, nunca dan `true`. Unha condición cun deles nunca se cumpre, un disparador nunca se activa, e unha espera só remata co seu tempo límite. Nun `not_to` ou `not_from`, non omiten nada.\n\nNormalmente son comiñas arredor do modelo, chaves que faltan, ou `on` onde unha condición precisa `true`. Máis información enumera todas as causas.\n\n[Edita a automatización]({edit}) e fai que cada modelo dea `true` cando deba cumprirse. Un disparador ou unha condición de estado nunca procesa un modelo no seu `to`, `from`, `not_to`, `not_from` ou `state`: usa alí no seu lugar un disparador ou unha condición de modelo.\n\nSpook O teu colega.",
             "title": "{automation} ten modelos que nunca se poden cumprir"
         },
         "automation_split_device_event_triggers": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ten disparadores de evento que agardan por un dispositivo que Home Assistant dividiu nun dispositivo por integración.\n\n{split_device_event_triggers}\n\nDesde Home Assistant 2026.8, cada parte ten o seu propio ID, e os eventos veñen co ID novo. Estes disparadores nunca se activan.\n\n[Edita a automatización]({edit}) e, nos datos de evento de cada disparador, substitúe o `device_id` antigo polo novo que aparece arriba. Fai o mesmo con calquera `wait_for_trigger` das accións.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ten disparadores de evento que agardan por un dispositivo que Home Assistant dividiu nun dispositivo por integración.\n\n{split_device_event_triggers}\n\nDesde Home Assistant 2026.8, cada parte ten o seu propio ID, e os eventos veñen co ID novo. Estes disparadores nunca se activan.\n\n[Edita a automatización]({edit}) e, nos datos de evento de cada disparador, substitúe o `device_id` antigo polo novo que aparece arriba. Fai o mesmo con calquera `wait_for_trigger` das accións.\n\nSpook O teu colega.",
             "title": "{automation} agarda por eventos de dispositivos que se dividiron"
         },
         "automation_split_device_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa dispositivos que Home Assistant dividiu nun dispositivo por integración.\n\n{split_devices}\n\nDesde Home Assistant 2026.8, un dispositivo que pertencía a máis dunha integración é un dispositivo por integración, cada un co seu propio ID. Polo de agora o ID antigo aínda chega aos dispositivos novos, así que isto segue funcionando ata Home Assistant 2027.8.\n\n[Edita a automatización]({edit}) e escolle o dispositivo de novo: o editor ofrece o que ocupou o seu lugar.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa dispositivos que Home Assistant dividiu nun dispositivo por integración.\n\n{split_devices}\n\nDesde Home Assistant 2026.8, un dispositivo que pertencía a máis dunha integración é un dispositivo por integración, cada un co seu propio ID. Polo de agora o ID antigo aínda chega aos dispositivos novos, así que isto segue funcionando ata Home Assistant 2027.8.\n\n[Edita a automatización]({edit}) e escolle o dispositivo de novo: o editor ofrece o que ocupou o seu lugar.\n\nSpook O teu colega.",
             "title": "{automation} usa dispositivos que se dividiron"
         },
         "automation_state_compared_with_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ten modelos que comparan un estado cun número, ou con `true` ou `false`.\n\n{states_compared}\n\nUn estado sempre é texto, mesmo cando parece un número. Así que a comprobación sempre dá o mesmo resultado, e o disparador, condición ou paso no que está nunca fai o que parece.\n\n[Edita a automatización]({edit}) e compara con texto, como `is_state('switch.kitchen', 'on')`, ou converte primeiro o estado nun número: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ten modelos que comparan un estado cun número, ou con `true` ou `false`.\n\n{states_compared}\n\nUn estado sempre é texto, mesmo cando parece un número. Así que a comprobación sempre dá o mesmo resultado, e o disparador, condición ou paso no que está nunca fai o que parece.\n\n[Edita a automatización]({edit}) e compara con texto, como `is_state('switch.kitchen', 'on')`, ou converte primeiro o estado nun número: `states('sensor.people_home') | int(0) == 2`.\n\nSpook O teu colega.",
             "title": "{automation} compara estados con números"
         },
         "automation_state_used_as_number": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ten modelos que fan contas cun estado tal como está.\n\n{states_as_numbers}\n\nUn estado sempre é texto, mesmo cando parece un número. O modelo detense aí, así que o disparador, condición ou paso no que está falla sempre.\n\n[Edita a automatización]({edit}) e converte primeiro o estado nun número, cun valor predeterminado para cando non o sexa: `states('sensor.temperature') | float(0) > 20`, ou `| int(0)` para números enteiros.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ten modelos que fan contas cun estado tal como está.\n\n{states_as_numbers}\n\nUn estado sempre é texto, mesmo cando parece un número. O modelo detense aí, así que o disparador, condición ou paso no que está falla sempre.\n\n[Edita a automatización]({edit}) e converte primeiro o estado nun número, cun valor predeterminado para cando non o sexa: `states('sensor.temperature') | float(0) > 20`, ou `| int(0)` para números enteiros.\n\nSpook O teu colega.",
             "title": "{automation} usa estados como números"
         },
         "automation_unknown_attribute_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) le atributos que non atopei.\n\n{attributes}\n\nUnha comprobación dun destes atributos pode perder un cambio. Un modelo que o lea non obtén ningún valor.\n\n[Edita a automatización]({edit}) e usa un atributo que proporcione a entidade.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) le atributos que non atopei.\n\n{attributes}\n\nUnha comprobación dun destes atributos pode perder un cambio. Un modelo que o lea non obtén ningún valor.\n\n[Edita a automatización]({edit}) e usa un atributo que proporcione a entidade.\n\nSpook O teu colega.",
             "title": "{automation} le atributos que non atopei"
         },
         "automation_unknown_condition_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa condicións que non atopei.\n\n{conditions}\n\nHome Assistant non pode cargar esta automatización mentres falte un tipo de condición.\n\n[Edita a automatización]({edit}) e escolle outra condición, ou recupera a integración que a proporcionaba.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa condicións que non atopei.\n\n{conditions}\n\nHome Assistant non pode cargar esta automatización mentres falte un tipo de condición.\n\n[Edita a automatización]({edit}) e escolle outra condición, ou recupera a integración que a proporcionaba.\n\nSpook O teu colega.",
             "title": "{automation} usa condicións que non atopei"
         },
         "automation_unknown_config_entry_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ten accións que non poden usar as integracións escollidas para elas.\n\n{config_entries}\n\nAtopei unha elección que xa non existe ou que pertence a outra integración. Un paso que a use non pode executarse.\n\n[Edita a automatización]({edit}) e escolle de novo a integración en cada acción afectada.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ten accións que non poden usar as integracións escollidas para elas.\n\n{config_entries}\n\nAtopei unha elección que xa non existe ou que pertence a outra integración. Un paso que a use non pode executarse.\n\n[Edita a automatización]({edit}) e escolle de novo a integración en cada acción afectada.\n\nSpook O teu colega.",
             "title": "{automation} ten accións nas que tes que escoller de novo unha integración"
         },
         "automation_unknown_icons": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa iconas que non atopei.\n\n{icons}\n\nEstas iconas aparecen como ocos baleiros.\n\n[Edita a automatización]({edit}) e escolle outras no selector de iconas.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa iconas que non atopei.\n\n{icons}\n\nEstas iconas aparecen como ocos baleiros.\n\n[Edita a automatización]({edit}) e escolle outras no selector de iconas.\n\nSpook O teu colega.",
             "title": "{automation} usa iconas que non atopei"
         },
         "automation_unknown_state_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) comproba estados que non vin.\n\n{states}\n\nPode que un disparador que agarda por un destes estados nunca se active. Pode que unha condición que o busca nunca se cumpra.\n\n[Edita a automatización]({edit}) e compara a ortografía co estado real da entidade. `On` e `on` son distintos.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) comproba estados que non vin.\n\n{states}\n\nPode que un disparador que agarda por un destes estados nunca se active. Pode que unha condición que o busca nunca se cumpra.\n\n[Edita a automatización]({edit}) e compara a ortografía co estado real da entidade. `On` e `on` son distintos.\n\nSpook O teu colega.",
             "title": "{automation} comproba estados que non vin"
         },
         "automation_unknown_template_functions": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ten modelos que chaman a funcións que Home Assistant non ten.\n\n{functions}\n\nUn modelo detense ao chegar a unha delas, así que o disparador, condición ou paso no que está falla sempre.\n\nNormalmente é unha errata, como `state()` onde se quería `states()`, ou unha función dunha integración que xa non está instalada.\n\n[Edita a automatización]({edit}) e usa unha función que Home Assistant teña, ou instala a integración que a engade de novo.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ten modelos que chaman a funcións que Home Assistant non ten.\n\n{functions}\n\nUn modelo detense ao chegar a unha delas, así que o disparador, condición ou paso no que está falla sempre.\n\nNormalmente é unha errata, como `state()` onde se quería `states()`, ou unha función dunha integración que xa non está instalada.\n\n[Edita a automatización]({edit}) e usa unha función que Home Assistant teña, ou instala a integración que a engade de novo.\n\nSpook O teu colega.",
             "title": "{automation} chama a funcións de modelo que Home Assistant non ten"
         },
         "automation_unknown_template_variables": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ten modelos que len nomes aos que nada lles dá valor.\n\n{variables}\n\nUn nome así queda baleiro, polo que unha comparación con el remata sempre igual. Se se le un nivel máis adentro, como `sensor.temperature`, o modelo detense.\n\nNormalmente é texto sen comiñas, como `off` onde se quería `'off'`, ou unha variable que a automatización nunca establece.\n\n[Edita a automatización]({edit}) e pon comiñas arredor do texto, ou dálle un valor á variable baixo `variables`.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ten modelos que len nomes aos que nada lles dá valor.\n\n{variables}\n\nUn nome así queda baleiro, polo que unha comparación con el remata sempre igual. Se se le un nivel máis adentro, como `sensor.temperature`, o modelo detense.\n\nNormalmente é texto sen comiñas, como `off` onde se quería `'off'`, ou unha variable que a automatización nunca establece.\n\n[Edita a automatización]({edit}) e pon comiñas arredor do texto, ou dálle un valor á variable baixo `variables`.\n\nSpook O teu colega.",
             "title": "{automation} le variables de modelo que nunca reciben un valor"
         },
         "automation_unknown_trigger_id_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) comproba ID que non atopei en ningún dos seus disparadores.\n\n{trigger_ids}\n\nNingún dos seus disparadores ten estes ID, así que unha condición que agarde un deles non pode coincidir.\n\n[Edita a automatización]({edit}) e usa o ID dun disparador existente, ou dálle o ID que corresponde ao disparador que querías.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) comproba ID que non atopei en ningún dos seus disparadores.\n\n{trigger_ids}\n\nNingún dos seus disparadores ten estes ID, así que unha condición que agarde un deles non pode coincidir.\n\n[Edita a automatización]({edit}) e usa o ID dun disparador existente, ou dálle o ID que corresponde ao disparador que querías.\n\nSpook O teu colega.",
             "title": "{automation} comproba ID de disparador que nunca envía"
         },
         "automation_unknown_trigger_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) usa disparadores que non atopei.\n\n{triggers}\n\nHome Assistant non pode cargar esta automatización mentres falte un tipo de disparador.\n\n[Edita a automatización]({edit}) e escolle outro disparador, ou recupera a integración que o proporcionaba.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) usa disparadores que non atopei.\n\n{triggers}\n\nHome Assistant non pode cargar esta automatización mentres falte un tipo de disparador.\n\n[Edita a automatización]({edit}) e escolle outro disparador, ou recupera a integración que o proporcionaba.\n\nSpook O teu colega.",
             "title": "{automation} usa disparadores que non atopei"
         },
         "automation_unknown_user_references": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) aínda nomea contas de usuario que xa non existen.\n\n{users}\n\nUnha comprobación dun destes usuarios xa non pode coincidir con ninguén.\n\n[Edita a automatización]({edit}) e escolle os usuarios actuais, ou quita a comprobación.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) aínda nomea contas de usuario que xa non existen.\n\n{users}\n\nUnha comprobación dun destes usuarios xa non pode coincidir con ninguén.\n\n[Edita a automatización]({edit}) e escolle os usuarios actuais, ou quita a comprobación.\n\nSpook O teu colega.",
             "title": "{automation} nomea contas de usuario que xa non existen"
         },
         "automation_wrong_domain_targets": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) pásalles entidades a accións que só funcionan con outro tipo de entidade.\n\n{targets}\n\nUnha acción como `input_number.set_value` só funciona con entidades `input_number`. Se recibe unha entidade `number`, non fai nada, e a automatización segue adiante coma se funcionase.\n\n[Edita a automatización]({edit}) e usa a acción do propio tipo da entidade, como `number.set_value` para unha entidade `number`, ou escolle a entidade para a que estaba pensada a acción.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) pásalles entidades a accións que só funcionan con outro tipo de entidade.\n\n{targets}\n\nUnha acción como `input_number.set_value` só funciona con entidades `input_number`. Se recibe unha entidade `number`, non fai nada, e a automatización segue adiante coma se funcionase.\n\n[Edita a automatización]({edit}) e usa a acción do propio tipo da entidade, como `number.set_value` para unha entidade `number`, ou escolle a entidade para a que estaba pensada a acción.\n\nSpook O teu colega.",
             "title": "{automation} pásalles ás accións un tipo de entidade incorrecto"
         },
         "empty_areas": {
@@ -510,7 +510,7 @@
                 "step": {
                     "init": {
                         "title": "Área baleira: {area}",
-                        "description": "A área {area} non ten dispositivos nin entidades, e nada a menciona.\n\nElimínaa, ou consérvaa e Spook deixará de sinalala.\n\nSpook 👻 O teu colega.",
+                        "description": "A área {area} non ten dispositivos nin entidades, e nada a menciona.\n\nElimínaa, ou consérvaa e Spook deixará de sinalala.\n\nSpook O teu colega.",
                         "menu_options": {
                             "remove": "Eliminar esta área baleira",
                             "ignore": "Conservala, non me avises máis",
@@ -531,7 +531,7 @@
                 "step": {
                     "init": {
                         "title": "Andar baleiro: {floor}",
-                        "description": "O andar {floor} non ten áreas, e nada o menciona.\n\nElimínao, ou consérvao e Spook deixará de sinalalo.\n\nSpook 👻 O teu colega.",
+                        "description": "O andar {floor} non ten áreas, e nada o menciona.\n\nElimínao, ou consérvao e Spook deixará de sinalalo.\n\nSpook O teu colega.",
                         "menu_options": {
                             "remove": "Eliminar este andar baleiro",
                             "ignore": "Conservalo, non me avises máis",
@@ -552,7 +552,7 @@
                 "step": {
                     "init": {
                         "title": "O teu panel de enerxía usa entidades que non atopei",
-                        "description": "O teu panel de enerxía usa entidades que non atopei.\n\n{entities}\n\nO panel non recibe novas lecturas delas. Se un sensor cambiou de nome, escólleo de novo nos [axustes de enerxía](/config/energy) para conservar o seu historial no panel.\n\nEu podo quitar as entradas marcadas como eliminadas. Quitar un medidor retira do panel a súa fonte ou o seu dispositivo, co seu historial. Quitar un prezo ou un custo só borra ese axuste. As estatísticas seguen gardadas. Comproba ti as outras entradas, ou dime que as omita.\n\nSpook 👻 O teu colega.",
+                        "description": "O teu panel de enerxía usa entidades que non atopei.\n\n{entities}\n\nO panel non recibe novas lecturas delas. Se un sensor cambiou de nome, escólleo de novo nos [axustes de enerxía](/config/energy) para conservar o seu historial no panel.\n\nEu podo quitar as entradas marcadas como eliminadas. Quitar un medidor retira do panel a súa fonte ou o seu dispositivo, co seu historial. Quitar un prezo ou un custo só borra ese axuste. As estatísticas seguen gardadas. Comproba ti as outras entradas, ou dime que as omita.\n\nSpook O teu colega.",
                         "menu_options": {
                             "remove": "Quitar as eliminadas da configuración de enerxía",
                             "manage": "Deixa que o faga eu",
@@ -574,7 +574,7 @@
                 "step": {
                     "init": {
                         "title": "O teu panel de enerxía usa previsións solares que xa non existen",
-                        "description": "Os teus paneis solares toman a súa previsión de integracións que xa non existen.\n\n{config_entries}\n\nO panel de enerxía non amosa ningunha previsión para eles. Os axustes de enerxía só enumeran as previsións que existen, así que alí non hai nada que desmarcar.\n\nEngadiches de novo a integración? Escóllea nos [axustes de enerxía](/config/energy), nos teus paneis solares. Ou quito eu as antigas por ti. Os teus paneis solares e o seu historial quedan.\n\nSpook 👻 O teu colega.",
+                        "description": "Os teus paneis solares toman a súa previsión de integracións que xa non existen.\n\n{config_entries}\n\nO panel de enerxía non amosa ningunha previsión para eles. Os axustes de enerxía só enumeran as previsións que existen, así que alí non hai nada que desmarcar.\n\nEngadiches de novo a integración? Escóllea nos [axustes de enerxía](/config/energy), nos teus paneis solares. Ou quito eu as antigas por ti. Os teus paneis solares e o seu historial quedan.\n\nSpook O teu colega.",
                         "menu_options": {
                             "remove": "Quitalas da configuración de enerxía",
                             "manage": "Deixa que o faga eu",
@@ -590,24 +590,24 @@
             }
         },
         "homekit_unknown_entity_references": {
-            "description": "{bridge} usa un filtro con nomes de entidade que non atopei.\n\n{entities}\n\nUnha entidade incluída co seu nome antigo desaparece da aplicación Casa. Unha agochada co seu nome antigo pode volver aparecer. Un sensor vinculado a un accesorio, como a súa batería ou o seu timbre, leva consigo esa parte do accesorio cando desaparece.\n\nAbre [HomeKit Bridge](/config/integrations/integration/homekit), selecciona **Configurar** nesta ponte e escolle de novo as entidades. HomeKit vincula el só os sensores a un accesorio, e **Configurar** non amosa eses vínculos: devólvelle ao sensor o seu ID de entidade antigo, ou elimina esta ponte e engádea de novo.\n\nSpook 👻 O teu colega.",
+            "description": "{bridge} usa un filtro con nomes de entidade que non atopei.\n\n{entities}\n\nUnha entidade incluída co seu nome antigo desaparece da aplicación Casa. Unha agochada co seu nome antigo pode volver aparecer. Un sensor vinculado a un accesorio, como a súa batería ou o seu timbre, leva consigo esa parte do accesorio cando desaparece.\n\nAbre [HomeKit Bridge](/config/integrations/integration/homekit), selecciona **Configurar** nesta ponte e escolle de novo as entidades. HomeKit vincula el só os sensores a un accesorio, e **Configurar** non amosa eses vínculos: devólvelle ao sensor o seu ID de entidade antigo, ou elimina esta ponte e engádea de novo.\n\nSpook O teu colega.",
             "title": "{bridge} nomea entidades que xa non existen"
         },
         "homekit_unknown_entity_references_yaml": {
-            "description": "{bridge} usa un filtro con nomes de entidade que non atopei.\n\n{entities}\n\nUnha entidade incluída co seu nome antigo desaparece da aplicación Casa. Unha agochada co seu nome antigo pode volver aparecer. Un sensor vinculado a un accesorio, como a súa batería ou o seu timbre, leva consigo esa parte do accesorio cando desaparece.\n\nEdita o `filter` desta ponte baixo `homekit:` na túa configuración YAML. Substitúe os nomes antigos ou quítaos. Un sensor vinculado está no `entity_config` do accesorio ao que está vinculado.\n\nSpook 👻 O teu colega.",
+            "description": "{bridge} usa un filtro con nomes de entidade que non atopei.\n\n{entities}\n\nUnha entidade incluída co seu nome antigo desaparece da aplicación Casa. Unha agochada co seu nome antigo pode volver aparecer. Un sensor vinculado a un accesorio, como a súa batería ou o seu timbre, leva consigo esa parte do accesorio cando desaparece.\n\nEdita o `filter` desta ponte baixo `homekit:` na túa configuración YAML. Substitúe os nomes antigos ou quítaos. Un sensor vinculado está no `entity_config` do accesorio ao que está vinculado.\n\nSpook O teu colega.",
             "title": "{bridge} nomea entidades que xa non existen"
         },
         "lovelace_missing_resources": {
-            "description": "Estes recursos de panel de control apuntan a ficheiros que non atopei.\n\n{resources}\n\nUnha tarxeta que precise un deles non se carga. Normalmente eliminouse a tarxeta personalizada, e o seu recurso quedou atrás.\n\nAbre a [páxina de Recursos](/config/lovelace/resources) e corrixe ou elimina estes recursos. Está detrás dos tres puntos, arriba á dereita, na páxina de Paneis de control.\n\nSpook 👻 O teu colega.",
+            "description": "Estes recursos de panel de control apuntan a ficheiros que non atopei.\n\n{resources}\n\nUnha tarxeta que precise un deles non se carga. Normalmente eliminouse a tarxeta personalizada, e o seu recurso quedou atrás.\n\nAbre a [páxina de Recursos](/config/lovelace/resources) e corrixe ou elimina estes recursos. Está detrás dos tres puntos, arriba á dereita, na páxina de Paneis de control.\n\nSpook O teu colega.",
             "title": "Hai recursos de panel de control que apuntan a ficheiros que xa non existen"
         },
         "lovelace_missing_resources_yaml": {
-            "description": "Estes recursos de panel de control apuntan a ficheiros que non atopei.\n\n{resources}\n\nUnha tarxeta que precise un deles non se carga. Normalmente eliminouse a tarxeta personalizada, e o seu recurso quedou atrás.\n\nEstes recursos están na túa configuración YAML. Na sección `resources:` da configuración dos teus paneis de control, corríxeos ou elimínaos.\n\nSpook 👻 O teu colega.",
+            "description": "Estes recursos de panel de control apuntan a ficheiros que non atopei.\n\n{resources}\n\nUnha tarxeta que precise un deles non se carga. Normalmente eliminouse a tarxeta personalizada, e o seu recurso quedou atrás.\n\nEstes recursos están na túa configuración YAML. Na sección `resources:` da configuración dos teus paneis de control, corríxeos ou elimínaos.\n\nSpook O teu colega.",
             "title": "Hai recursos de panel de control que apuntan a ficheiros que xa non existen"
         },
         "lovelace_public_www_files": {
             "title": "Calquera pode descargar os ficheiros de {folder}",
-            "description": "O cartafol `{folder}` contén ficheiros que non son código de panel de control, e non atopei ningunha ligazón a eles. Ficheiros: {count}\n\n{files}\n\nHome Assistant serve o cartafol `www` en `/local/` sen iniciar sesión. Calquera que poida acceder ao teu Home Assistant, e que saiba ou adiviñe o nome dun ficheiro, pode descargalo. Normalmente é unha integración que garda aquí ficheiros para un panel de control, como instantáneas de cámaras.\n\nAverigua que integración escribe aquí, e se pode gardar os seus ficheiros noutro sitio. Úsanse nalgún lugar onde non mirei, ou non importa que sexan públicos? Ignora esta reparación, e deixo este cartafol en paz. Máis información di onde mirei.\n\nSpook 👻 O teu colega."
+            "description": "O cartafol `{folder}` contén ficheiros que non son código de panel de control, e non atopei ningunha ligazón a eles. Ficheiros: {count}\n\n{files}\n\nHome Assistant serve o cartafol `www` en `/local/` sen iniciar sesión. Calquera que poida acceder ao teu Home Assistant, e que saiba ou adiviñe o nome dun ficheiro, pode descargalo. Normalmente é unha integración que garda aquí ficheiros para un panel de control, como instantáneas de cámaras.\n\nAverigua que integración escribe aquí, e se pode gardar os seus ficheiros noutro sitio. Úsanse nalgún lugar onde non mirei, ou non importa que sexan públicos? Ignora esta reparación, e deixo este cartafol en paz. Máis información di onde mirei.\n\nSpook O teu colega."
         },
         "lovelace_duplicate_resources": {
             "title": "{resource} é un recurso de panel de control máis dunha vez",
@@ -615,7 +615,7 @@
                 "step": {
                     "init": {
                         "title": "{resource} é un recurso de panel de control máis dunha vez",
-                        "description": "Este recurso de panel de control aparece máis dunha vez. Veces que aparece: {count}\n\n{resources}\n\nO navegador carga todas as copias. A tarxeta rexístrase coa primeira, e a seguinte falla, o que parece unha tarxeta estragada. Normalmente engadiuse un recurso para unha versión nova a carón do antigo.\n\nPodo quitar as copias que sobran. Quedo coa que o Marketplace mantén ao día ou, se non a hai, coa última que se engadiu.\n\nSpook 👻 O teu colega.",
+                        "description": "Este recurso de panel de control aparece máis dunha vez. Veces que aparece: {count}\n\n{resources}\n\nO navegador carga todas as copias. A tarxeta rexístrase coa primeira, e a seguinte falla, o que parece unha tarxeta estragada. Normalmente engadiuse un recurso para unha versión nova a carón do antigo.\n\nPodo quitar as copias que sobran. Quedo coa que o Marketplace mantén ao día ou, se non a hai, coa última que se engadiu.\n\nSpook O teu colega.",
                         "menu_options": {
                             "remove": "Quitar as copias que sobran e conservar unha",
                             "ignore": "Deixalas, non me avises máis",
@@ -631,47 +631,47 @@
             }
         },
         "lovelace_unknown_attribute_references": {
-            "description": "[{dashboard}]({edit}) le atributos que non atopei.\n\n{attributes}\n\nAs tarxetas non obteñen ningún valor destes atributos. As comprobacións de visibilidade que precisan eses valores non poden coincidir.\n\n[Edita o panel de control]({edit}) e usa un atributo que proporcione a entidade.\n\nSpook 👻 O teu colega.",
+            "description": "[{dashboard}]({edit}) le atributos que non atopei.\n\n{attributes}\n\nAs tarxetas non obteñen ningún valor destes atributos. As comprobacións de visibilidade que precisan eses valores non poden coincidir.\n\n[Edita o panel de control]({edit}) e usa un atributo que proporcione a entidade.\n\nSpook O teu colega.",
             "title": "{dashboard} le atributos que non atopei"
         },
         "lovelace_unknown_area_references": {
-            "description": "{dashboard} usa áreas que non atopei na túa casa.\n\n{areas}\n\nAs tarxetas que usan estas áreas non poden atopar os dispositivos que hai nelas.\n\n[Edita o panel de control]({edit}) e escolle as áreas que querías, ou quita as antigas.\n\nSpook 👻 O teu colega.",
+            "description": "{dashboard} usa áreas que non atopei na túa casa.\n\n{areas}\n\nAs tarxetas que usan estas áreas non poden atopar os dispositivos que hai nelas.\n\n[Edita o panel de control]({edit}) e escolle as áreas que querías, ou quita as antigas.\n\nSpook O teu colega.",
             "title": "{dashboard} usa áreas que xa non existen"
         },
         "lovelace_unknown_device_references": {
-            "description": "O panel de control [{dashboard}]({edit}) usa dispositivos que non atopei na túa casa.\n\n{devices}\n\nUnha acción sobre estes non fai nada, e unha tarxeta non amosa nada deles.\n\n[Edita o panel de control]({edit}) e escolle o dispositivo que ocupou o seu lugar, ou quítaos.\n\nSpook 👻 O teu colega.",
+            "description": "O panel de control [{dashboard}]({edit}) usa dispositivos que non atopei na túa casa.\n\n{devices}\n\nUnha acción sobre estes non fai nada, e unha tarxeta non amosa nada deles.\n\n[Edita o panel de control]({edit}) e escolle o dispositivo que ocupou o seu lugar, ou quítaos.\n\nSpook O teu colega.",
             "title": "{dashboard} usa dispositivos que xa non existen"
         },
         "lovelace_unknown_floor_references": {
-            "description": "O panel de control [{dashboard}]({edit}) usa andares que non atopei na túa casa.\n\n{floors}\n\nUnha acción sobre estes non fai nada, e unha tarxeta non amosa nada deles.\n\n[Edita o panel de control]({edit}) e escolle os andares que querías, ou quítaos.\n\nSpook 👻 O teu colega.",
+            "description": "O panel de control [{dashboard}]({edit}) usa andares que non atopei na túa casa.\n\n{floors}\n\nUnha acción sobre estes non fai nada, e unha tarxeta non amosa nada deles.\n\n[Edita o panel de control]({edit}) e escolle os andares que querías, ou quítaos.\n\nSpook O teu colega.",
             "title": "{dashboard} usa andares que xa non existen"
         },
         "lovelace_unknown_icons": {
-            "description": "[{dashboard}]({edit}) usa iconas que non atopei.\n\n{icons}\n\nEstas iconas aparecen como ocos baleiros. Comprobei as Material Design Icons incluídas en Home Assistant (versión {version}).\n\n[Edita o panel de control]({edit}) e escolle outras iconas. Para a icona da barra lateral, abre os axustes do panel de control.\n\nSpook 👻 O teu colega.",
+            "description": "[{dashboard}]({edit}) usa iconas que non atopei.\n\n{icons}\n\nEstas iconas aparecen como ocos baleiros. Comprobei as Material Design Icons incluídas en Home Assistant (versión {version}).\n\n[Edita o panel de control]({edit}) e escolle outras iconas. Para a icona da barra lateral, abre os axustes do panel de control.\n\nSpook O teu colega.",
             "title": "{dashboard} usa iconas que non atopei"
         },
         "lovelace_unknown_label_references": {
-            "description": "O panel de control [{dashboard}]({edit}) usa etiquetas que non atopei na túa casa.\n\n{labels}\n\nUnha acción sobre estas non fai nada, e unha tarxeta non amosa nada delas.\n\n[Edita o panel de control]({edit}) e escolle as etiquetas que querías, ou quítaas.\n\nSpook 👻 O teu colega.",
+            "description": "O panel de control [{dashboard}]({edit}) usa etiquetas que non atopei na túa casa.\n\n{labels}\n\nUnha acción sobre estas non fai nada, e unha tarxeta non amosa nada delas.\n\n[Edita o panel de control]({edit}) e escolle as etiquetas que querías, ou quítaas.\n\nSpook O teu colega.",
             "title": "{dashboard} usa etiquetas que xa non existen"
         },
         "lovelace_unknown_service_references": {
-            "description": "[{dashboard}]({edit}) chama a accións que non atopei en Home Assistant.\n\n{services}\n\nUn botón que chama a unha destas accións non fai nada cando o seleccionas.\n\n[Edita o panel de control]({edit}) e escolle as accións que as substitúen, ou recupera a integración que as proporcionaba.\n\nSpook 👻 O teu colega.",
+            "description": "[{dashboard}]({edit}) chama a accións que non atopei en Home Assistant.\n\n{services}\n\nUn botón que chama a unha destas accións non fai nada cando o seleccionas.\n\n[Edita o panel de control]({edit}) e escolle as accións que as substitúen, ou recupera a integración que as proporcionaba.\n\nSpook O teu colega.",
             "title": "{dashboard} chama a accións que xa non existen"
         },
         "lovelace_unknown_state_references": {
-            "description": "[{dashboard}]({edit}) comproba estados que non vin.\n\n{states}\n\nPode que unha condición de visibilidade que busca un destes estados nunca coincida. Pode que unha imaxe escollida para ese estado nunca apareza.\n\n[Edita o panel de control]({edit}) e compara a ortografía co estado real da entidade. `On` e `on` son distintos.\n\nSpook 👻 O teu colega.",
+            "description": "[{dashboard}]({edit}) comproba estados que non vin.\n\n{states}\n\nPode que unha condición de visibilidade que busca un destes estados nunca coincida. Pode que unha imaxe escollida para ese estado nunca apareza.\n\n[Edita o panel de control]({edit}) e compara a ortografía co estado real da entidade. `On` e `on` son distintos.\n\nSpook O teu colega.",
             "title": "{dashboard} comproba estados que non vin"
         },
         "lovelace_unknown_user_references": {
-            "description": "[{dashboard}]({edit}) aínda nomea contas de usuario que xa non existen.\n\n{users}\n\nO que só poidan ver estes usuarios queda agochado para todos. Unha exención de confirmación para eles xa non se aplica.\n\n[Edita o panel de control]({edit}) e actualiza os usuarios nos axustes afectados, ou quita os axustes que xa non precises.\n\nSpook 👻 O teu colega.",
+            "description": "[{dashboard}]({edit}) aínda nomea contas de usuario que xa non existen.\n\n{users}\n\nO que só poidan ver estes usuarios queda agochado para todos. Unha exención de confirmación para eles xa non se aplica.\n\n[Edita o panel de control]({edit}) e actualiza os usuarios nos axustes afectados, ou quita os axustes que xa non precises.\n\nSpook O teu colega.",
             "title": "{dashboard} nomea contas de usuario que xa non existen"
         },
         "lovelace_unknown_view_references": {
-            "description": "[{dashboard}]({edit}) ten ligazóns a vistas de panel de control que non atopei.\n\n{paths}\n\nEstas ligazóns abren no seu lugar a primeira vista do panel de destino.\n\n[Edita o panel de control]({edit}) e apunta cada ligazón á vista que queres que abra.\n\nSpook 👻 O teu colega.",
+            "description": "[{dashboard}]({edit}) ten ligazóns a vistas de panel de control que non atopei.\n\n{paths}\n\nEstas ligazóns abren no seu lugar a primeira vista do panel de destino.\n\n[Edita o panel de control]({edit}) e apunta cada ligazón á vista que queres que abra.\n\nSpook O teu colega.",
             "title": "{dashboard} ten ligazóns a vistas que xa non existen"
         },
         "lovelace_unknown_theme_references": {
-            "description": "[{dashboard}]({edit}) pide temas que non atopei.\n\n{themes}\n\nAs tarxetas, seccións e vistas que usan estes temas teñen o aspecto predeterminado.\n\n[Edita o panel de control]({edit}) e escolle outro tema, ou engade de novo o que falta.\n\nSpook 👻 O teu colega.",
+            "description": "[{dashboard}]({edit}) pide temas que non atopei.\n\n{themes}\n\nAs tarxetas, seccións e vistas que usan estes temas teñen o aspecto predeterminado.\n\n[Edita o panel de control]({edit}) e escolle outro tema, ou engade de novo o que falta.\n\nSpook O teu colega.",
             "title": "{dashboard} usa temas que xa non existen"
         },
         "min_max_unknown_sources": {
@@ -680,7 +680,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} usa sensores que non atopei",
-                        "description": "{helper} (`{entity_id}`) combina lecturas de sensores que non atopei.\n\n{sources}\n\nEstes sensores non achegan lecturas ao resultado.\n\nEscolle outros sensores nos axustes do axudante, deixa que eu quite os marcados como eliminados, ou dime que os omita.\n\nSpook 👻 O teu colega.",
+                        "description": "{helper} (`{entity_id}`) combina lecturas de sensores que non atopei.\n\n{sources}\n\nEstes sensores non achegan lecturas ao resultado.\n\nEscolle outros sensores nos axustes do axudante, deixa que eu quite os marcados como eliminados, ou dime que os omita.\n\nSpook O teu colega.",
                         "menu_options": {
                             "remove": "Quitar os membros eliminados",
                             "manage": "Deixa que o arranxe eu",
@@ -697,7 +697,7 @@
             }
         },
         "notify_unknown_group_members": {
-            "description": "O grupo de notificación `{group}` envía mensaxes a través de accións que non atopei.\n\n{members}\n\nOs outros membros seguen recibindo as súas notificacións. Estes destinatarios non reciben nada.\n\nNa lista `services:` do grupo, usa as accións de notificación actuais ou quita as antigas.\n\nSpook 👻 O teu colega.",
+            "description": "O grupo de notificación `{group}` envía mensaxes a través de accións que non atopei.\n\n{members}\n\nOs outros membros seguen recibindo as súas notificacións. Estes destinatarios non reciben nada.\n\nNa lista `services:` do grupo, usa as accións de notificación actuais ou quita as antigas.\n\nSpook O teu colega.",
             "title": "{group} envía notificacións a través de accións que xa non existen"
         },
         "orphaned_statistics": {
@@ -706,7 +706,7 @@
                 "step": {
                     "init": {
                         "title": "Estatísticas a longo prazo sen entidade",
-                        "description": "Home Assistant garda estatísticas a longo prazo destas, e xa non lles corresponde ningunha entidade.\n\n{statistics}\n\nNormalmente eliminouse un sensor e quedou o seu historial. Ocupan sitio na túa base de datos, e aparecen como opcións nas gráficas e no panel de enerxía.\n\nPodo borralas. Iso elimina o historial para sempre, así que miro outra vez antes, e deixo en paz o que volvese mentres tanto.\n\nSpook 👻 O teu colega.",
+                        "description": "Home Assistant garda estatísticas a longo prazo destas, e xa non lles corresponde ningunha entidade.\n\n{statistics}\n\nNormalmente eliminouse un sensor e quedou o seu historial. Ocupan sitio na túa base de datos, e aparecen como opcións nas gráficas e no panel de enerxía.\n\nPodo borralas. Iso elimina o historial para sempre, así que miro outra vez antes, e deixo en paz o que volvese mentres tanto.\n\nSpook O teu colega.",
                         "menu_options": {
                             "remove": "Borrar estas estatísticas",
                             "manage": "Deixa que o faga eu",
@@ -729,7 +729,7 @@
                 "step": {
                     "init": {
                         "title": "{person} usa rastrexadores que non atopei",
-                        "description": "{person} usa rastrexadores de dispositivos que non atopei.\n\n{device_trackers}\n\nEstes rastrexadores non poden actualizar a localización desta persoa.\n\nActualiza ti os rastrexadores, deixa que eu quite os marcados como eliminados, ou dime que os omita.\n\nSpook 👻 O teu colega.",
+                        "description": "{person} usa rastrexadores de dispositivos que non atopei.\n\n{device_trackers}\n\nEstes rastrexadores non poden actualizar a localización desta persoa.\n\nActualiza ti os rastrexadores, deixa que eu quite os marcados como eliminados, ou dime que os omita.\n\nSpook O teu colega.",
                         "menu_options": {
                             "remove": "Quitar os rastrexadores de dispositivos eliminados",
                             "ignore": "Conservalos, non me avises máis",
@@ -746,64 +746,64 @@
             }
         },
         "script_limited_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa funcións de modelo nun lugar onde os modelos non as poden usar.\n\n{limited_functions}\n\nO `enabled` cun modelo dunha condición, e os disparadores dun `wait_for_trigger`, calcúlanse antes de que se poida consultar nada da túa casa. Alí, estas fallan sempre: o paso da condición falla, ou o disparador nunca se configura.\n\n[Edita o script]({edit}). Para o `enabled` dunha condición, pon no seu lugar unha condición de modelo a carón dela. Para un `wait_for_trigger`, calcula o valor nun paso `variables` antes del.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa funcións de modelo nun lugar onde os modelos non as poden usar.\n\n{limited_functions}\n\nO `enabled` cun modelo dunha condición, e os disparadores dun `wait_for_trigger`, calcúlanse antes de que se poida consultar nada da túa casa. Alí, estas fallan sempre: o paso da condición falla, ou o disparador nunca se configura.\n\n[Edita o script]({edit}). Para o `enabled` dunha condición, pon no seu lugar unha condición de modelo a carón dela. Para un `wait_for_trigger`, calcula o valor nun paso `variables` antes del.\n\nSpook O teu colega.",
             "title": "{script} usa funcións de modelo onde non poden funcionar"
         },
         "script_never_true_templates": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ten modelos que nunca se poden cumprir, pase o que pase na túa casa.\n\n{templates}\n\nTal como están escritos, nunca dan `true`. Unha condición cun deles nunca se cumpre, e unha espera só remata co seu tempo límite. Nun `not_to` ou `not_from`, unha espera remata con calquera cambio.\n\nNormalmente son comiñas arredor do modelo, chaves que faltan, ou `on` onde unha condición precisa `true`. Máis información enumera todas as causas.\n\n[Edita o script]({edit}) e fai que cada modelo dea `true` cando deba cumprirse. Un disparador ou unha condición de estado nunca procesa un modelo no seu `to`, `from`, `not_to`, `not_from` ou `state`: usa alí no seu lugar un disparador ou unha condición de modelo.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ten modelos que nunca se poden cumprir, pase o que pase na túa casa.\n\n{templates}\n\nTal como están escritos, nunca dan `true`. Unha condición cun deles nunca se cumpre, e unha espera só remata co seu tempo límite. Nun `not_to` ou `not_from`, unha espera remata con calquera cambio.\n\nNormalmente son comiñas arredor do modelo, chaves que faltan, ou `on` onde unha condición precisa `true`. Máis información enumera todas as causas.\n\n[Edita o script]({edit}) e fai que cada modelo dea `true` cando deba cumprirse. Un disparador ou unha condición de estado nunca procesa un modelo no seu `to`, `from`, `not_to`, `not_from` ou `state`: usa alí no seu lugar un disparador ou unha condición de modelo.\n\nSpook O teu colega.",
             "title": "{script} ten modelos que nunca se poden cumprir"
         },
         "script_split_device_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa dispositivos que Home Assistant dividiu nun dispositivo por integración.\n\n{split_devices}\n\nDesde Home Assistant 2026.8, un dispositivo que pertencía a máis dunha integración é un dispositivo por integración, cada un co seu propio ID. Polo de agora o ID antigo aínda chega aos dispositivos novos, así que isto segue funcionando ata Home Assistant 2027.8.\n\n[Edita o script]({edit}) e escolle o dispositivo de novo: o editor ofrece o que ocupou o seu lugar.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa dispositivos que Home Assistant dividiu nun dispositivo por integración.\n\n{split_devices}\n\nDesde Home Assistant 2026.8, un dispositivo que pertencía a máis dunha integración é un dispositivo por integración, cada un co seu propio ID. Polo de agora o ID antigo aínda chega aos dispositivos novos, así que isto segue funcionando ata Home Assistant 2027.8.\n\n[Edita o script]({edit}) e escolle o dispositivo de novo: o editor ofrece o que ocupou o seu lugar.\n\nSpook O teu colega.",
             "title": "{script} usa dispositivos que se dividiron"
         },
         "script_state_compared_with_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ten modelos que comparan un estado cun número, ou con `true` ou `false`.\n\n{states_compared}\n\nUn estado sempre é texto, mesmo cando parece un número. Así que a comprobación sempre dá o mesmo resultado, e o paso no que está nunca fai o que parece.\n\n[Edita o script]({edit}) e compara con texto, como `is_state('switch.kitchen', 'on')`, ou converte primeiro o estado nun número: `states('sensor.people_home') | int(0) == 2`.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ten modelos que comparan un estado cun número, ou con `true` ou `false`.\n\n{states_compared}\n\nUn estado sempre é texto, mesmo cando parece un número. Así que a comprobación sempre dá o mesmo resultado, e o paso no que está nunca fai o que parece.\n\n[Edita o script]({edit}) e compara con texto, como `is_state('switch.kitchen', 'on')`, ou converte primeiro o estado nun número: `states('sensor.people_home') | int(0) == 2`.\n\nSpook O teu colega.",
             "title": "{script} compara estados con números"
         },
         "script_state_used_as_number": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ten modelos que fan contas cun estado tal como está.\n\n{states_as_numbers}\n\nUn estado sempre é texto, mesmo cando parece un número. O modelo detense aí, así que o paso no que está falla sempre.\n\n[Edita o script]({edit}) e converte primeiro o estado nun número, cun valor predeterminado para cando non o sexa: `states('sensor.temperature') | float(0) > 20`, ou `| int(0)` para números enteiros.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ten modelos que fan contas cun estado tal como está.\n\n{states_as_numbers}\n\nUn estado sempre é texto, mesmo cando parece un número. O modelo detense aí, así que o paso no que está falla sempre.\n\n[Edita o script]({edit}) e converte primeiro o estado nun número, cun valor predeterminado para cando non o sexa: `states('sensor.temperature') | float(0) > 20`, ou `| int(0)` para números enteiros.\n\nSpook O teu colega.",
             "title": "{script} usa estados como números"
         },
         "script_unknown_attribute_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) le atributos que non atopei.\n\n{attributes}\n\nUnha comprobación dun destes atributos pode perder un cambio. Un modelo que o lea non obtén ningún valor.\n\n[Edita o script]({edit}) e usa un atributo que proporcione a entidade.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) le atributos que non atopei.\n\n{attributes}\n\nUnha comprobación dun destes atributos pode perder un cambio. Un modelo que o lea non obtén ningún valor.\n\n[Edita o script]({edit}) e usa un atributo que proporcione a entidade.\n\nSpook O teu colega.",
             "title": "{script} le atributos que non atopei"
         },
         "script_unknown_condition_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa condicións que non atopei.\n\n{conditions}\n\nHome Assistant non pode cargar este script mentres falte un tipo de condición.\n\n[Edita o script]({edit}) e escolle outra condición, ou recupera a integración que a proporcionaba.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa condicións que non atopei.\n\n{conditions}\n\nHome Assistant non pode cargar este script mentres falte un tipo de condición.\n\n[Edita o script]({edit}) e escolle outra condición, ou recupera a integración que a proporcionaba.\n\nSpook O teu colega.",
             "title": "{script} usa condicións que non atopei"
         },
         "script_unknown_config_entry_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ten accións que non poden usar as integracións escollidas para elas.\n\n{config_entries}\n\nAtopei unha elección que xa non existe ou que pertence a outra integración. Un paso que a use non pode executarse.\n\n[Edita o script]({edit}) e escolle de novo a integración en cada acción afectada.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ten accións que non poden usar as integracións escollidas para elas.\n\n{config_entries}\n\nAtopei unha elección que xa non existe ou que pertence a outra integración. Un paso que a use non pode executarse.\n\n[Edita o script]({edit}) e escolle de novo a integración en cada acción afectada.\n\nSpook O teu colega.",
             "title": "{script} ten accións nas que tes que escoller de novo unha integración"
         },
         "script_unknown_icons": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa iconas que non atopei.\n\n{icons}\n\nEstas iconas aparecen como ocos baleiros.\n\n[Edita o script]({edit}) e escolle outras no selector de iconas.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa iconas que non atopei.\n\n{icons}\n\nEstas iconas aparecen como ocos baleiros.\n\n[Edita o script]({edit}) e escolle outras no selector de iconas.\n\nSpook O teu colega.",
             "title": "{script} usa iconas que non atopei"
         },
         "script_unknown_state_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) comproba estados que non vin.\n\n{states}\n\nPode que un disparador que agarda por un destes estados nunca se active. Pode que unha condición que o busca nunca se cumpra.\n\n[Edita o script]({edit}) e compara a ortografía co estado real da entidade. `On` e `on` son distintos.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) comproba estados que non vin.\n\n{states}\n\nPode que un disparador que agarda por un destes estados nunca se active. Pode que unha condición que o busca nunca se cumpra.\n\n[Edita o script]({edit}) e compara a ortografía co estado real da entidade. `On` e `on` son distintos.\n\nSpook O teu colega.",
             "title": "{script} comproba estados que non vin"
         },
         "script_unknown_template_functions": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ten modelos que chaman a funcións que Home Assistant non ten.\n\n{functions}\n\nUn modelo detense ao chegar a unha delas, así que o paso no que está falla sempre.\n\nNormalmente é unha errata, como `state()` onde se quería `states()`, ou unha función dunha integración que xa non está instalada.\n\n[Edita o script]({edit}) e usa unha función que Home Assistant teña, ou instala a integración que a engade de novo.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ten modelos que chaman a funcións que Home Assistant non ten.\n\n{functions}\n\nUn modelo detense ao chegar a unha delas, así que o paso no que está falla sempre.\n\nNormalmente é unha errata, como `state()` onde se quería `states()`, ou unha función dunha integración que xa non está instalada.\n\n[Edita o script]({edit}) e usa unha función que Home Assistant teña, ou instala a integración que a engade de novo.\n\nSpook O teu colega.",
             "title": "{script} chama a funcións de modelo que Home Assistant non ten"
         },
         "script_unknown_trigger_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) usa disparadores que non atopei.\n\n{triggers}\n\nHome Assistant non pode cargar este script mentres falte un tipo de disparador.\n\n[Edita o script]({edit}) e escolle outro disparador, ou recupera a integración que o proporcionaba.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) usa disparadores que non atopei.\n\n{triggers}\n\nHome Assistant non pode cargar este script mentres falte un tipo de disparador.\n\n[Edita o script]({edit}) e escolle outro disparador, ou recupera a integración que o proporcionaba.\n\nSpook O teu colega.",
             "title": "{script} usa disparadores que non atopei"
         },
         "script_unknown_user_references": {
-            "description": "[{script}]({edit}) (`{entity_id}`) aínda nomea contas de usuario que xa non existen.\n\n{users}\n\nUnha comprobación dun destes usuarios xa non pode coincidir con ninguén.\n\n[Edita o script]({edit}) e escolle os usuarios actuais, ou quita a comprobación.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) aínda nomea contas de usuario que xa non existen.\n\n{users}\n\nUnha comprobación dun destes usuarios xa non pode coincidir con ninguén.\n\n[Edita o script]({edit}) e escolle os usuarios actuais, ou quita a comprobación.\n\nSpook O teu colega.",
             "title": "{script} nomea contas de usuario que xa non existen"
         },
         "script_wrong_domain_targets": {
-            "description": "[{script}]({edit}) (`{entity_id}`) pásalles entidades a accións que só funcionan con outro tipo de entidade.\n\n{targets}\n\nUnha acción como `input_number.set_value` só funciona con entidades `input_number`. Se recibe unha entidade `number`, non fai nada, e o script segue adiante coma se funcionase.\n\n[Edita o script]({edit}) e usa a acción do propio tipo da entidade, como `number.set_value` para unha entidade `number`, ou escolle a entidade para a que estaba pensada a acción.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) pásalles entidades a accións que só funcionan con outro tipo de entidade.\n\n{targets}\n\nUnha acción como `input_number.set_value` só funciona con entidades `input_number`. Se recibe unha entidade `number`, non fai nada, e o script segue adiante coma se funcionase.\n\n[Edita o script]({edit}) e usa a acción do propio tipo da entidade, como `number.set_value` para unha entidade `number`, ou escolle a entidade para a que estaba pensada a acción.\n\nSpook O teu colega.",
             "title": "{script} pásalles ás accións un tipo de entidade incorrecto"
         },
         "spook_tools_not_selected": {
             "title": "{name} ten asistentes sen as ferramentas de Spook",
-            "description": "En {name}, estes teñen seleccionada a API de **Home Assistant**, e non a API de **Spook**.\n\n{assistants}\n\nAs miñas ferramentas viñan antes coa API de **Home Assistant**. Agora son unha API propia, **Spook**, e un asistente só as ten cando esa está seleccionada.\n\n[Abre {name}]({edit}) e selecciona a API de **Spook** nos axustes de cada un, a carón de **Home Assistant**. Non che interesan alí as miñas ferramentas? Ignora esta reparación.\n\nSpook 👻 O teu colega."
+            "description": "En {name}, estes teñen seleccionada a API de **Home Assistant**, e non a API de **Spook**.\n\n{assistants}\n\nAs miñas ferramentas viñan antes coa API de **Home Assistant**. Agora son unha API propia, **Spook**, e un asistente só as ten cando esa está seleccionada.\n\n[Abre {name}]({edit}) e selecciona a API de **Spook** nos axustes de cada un, a carón de **Home Assistant**. Non che interesan alí as miñas ferramentas? Ignora esta reparación.\n\nSpook O teu colega."
         },
         "spook_unusable_icon_files": {
             "title": "Non podo usar o ficheiro de icona {file}",
@@ -811,7 +811,7 @@
                 "step": {
                     "init": {
                         "title": "Non podo usar o ficheiro de icona {file}",
-                        "description": "Cada ficheiro SVG do cartafol `{folder}` da túa configuración é unha icona, `{icon}` neste caso. Non o podo usar tal como está.\n\n`{folder}/{file}`: {reason}.\n\nAta que poida, `{icon}` aparece como un oco baleiro, onde queira que se use.\n\nPodo limpalo no meu panel: formas e trazos convertidos en trazados cheos, transformacións aplicadas, cores fóra, axustado á grella. Ves o resultado antes de que se garde nada. Ou cambia ti o ficheiro. Non pretendías que fose unha icona? Sácao do cartafol.\n\nSpook 👻 O teu colega.",
+                        "description": "Cada ficheiro SVG do cartafol `{folder}` da túa configuración é unha icona, `{icon}` neste caso. Non o podo usar tal como está.\n\n`{folder}/{file}`: {reason}.\n\nAta que poida, `{icon}` aparece como un oco baleiro, onde queira que se use.\n\nPodo limpalo no meu panel: formas e trazos convertidos en trazados cheos, transformacións aplicadas, cores fóra, axustado á grella. Ves o resultado antes de que se garde nada. Ou cambia ti o ficheiro. Non pretendías que fose unha icona? Sácao do cartafol.\n\nSpook O teu colega.",
                         "menu_options": {
                             "clean_up": "Limpalo no panel de Spook",
                             "manage": "Deixa que cambie eu o ficheiro",
@@ -828,75 +828,75 @@
             }
         },
         "template_never_true_templates": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) ten nas súas accións modelos que nunca se poden cumprir, pase o que pase na túa casa.\n\n{templates}\n\nTal como están escritos, nunca dan `true`. Unha condición cun deles detén a acción aí mesmo, e unha espera só remata co seu tempo límite. Nun `not_to` ou `not_from`, unha espera remata con calquera cambio.\n\nNormalmente son comiñas arredor do modelo, chaves que faltan, ou `on` onde unha condición precisa `true`. Máis información enumera todas as causas.\n\n[Edita o axudante de modelo]({edit}) e fai que cada modelo dea `true` cando deba cumprirse. Un disparador ou unha condición de estado nunca procesa un modelo no seu `to`, `from`, `not_to`, `not_from` ou `state`: usa alí no seu lugar un disparador ou unha condición de modelo.\n\nSpook 👻 O teu colega.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) ten nas súas accións modelos que nunca se poden cumprir, pase o que pase na túa casa.\n\n{templates}\n\nTal como están escritos, nunca dan `true`. Unha condición cun deles detén a acción aí mesmo, e unha espera só remata co seu tempo límite. Nun `not_to` ou `not_from`, unha espera remata con calquera cambio.\n\nNormalmente son comiñas arredor do modelo, chaves que faltan, ou `on` onde unha condición precisa `true`. Máis información enumera todas as causas.\n\n[Edita o axudante de modelo]({edit}) e fai que cada modelo dea `true` cando deba cumprirse. Un disparador ou unha condición de estado nunca procesa un modelo no seu `to`, `from`, `not_to`, `not_from` ou `state`: usa alí no seu lugar un disparador ou unha condición de modelo.\n\nSpook O teu colega.",
             "title": "{helper} ten modelos que nunca se poden cumprir"
         },
         "template_never_true_templates_yaml": {
-            "description": "{name} (`{entity_id}`) ten nos seus disparadores, condicións ou accións modelos que nunca se poden cumprir, pase o que pase na túa casa.\n\n{templates}\n\nTal como están escritos, nunca dan `true`. Un disparador cun deles nunca se activa, así que a entidade nunca se actualiza. Unha condición nunca se cumpre, e unha espera só remata co seu tempo límite. Nun `not_to` ou `not_from`, actívanse con cada cambio.\n\nNormalmente son comiñas arredor do modelo, chaves que faltan, ou `on` onde unha condición precisa `true`. Máis información enumera todas as causas.\n\nEsta entidade de modelo está na túa configuración YAML. Na súa sección `template:`, fai que cada modelo dea `true` cando deba cumprirse, e logo recarga as túas entidades de modelo. Un disparador ou unha condición de estado nunca procesa un modelo no seu `to`, `from`, `not_to`, `not_from` ou `state`: usa alí no seu lugar un disparador ou unha condición de modelo.\n\nSpook 👻 O teu colega.",
+            "description": "{name} (`{entity_id}`) ten nos seus disparadores, condicións ou accións modelos que nunca se poden cumprir, pase o que pase na túa casa.\n\n{templates}\n\nTal como están escritos, nunca dan `true`. Un disparador cun deles nunca se activa, así que a entidade nunca se actualiza. Unha condición nunca se cumpre, e unha espera só remata co seu tempo límite. Nun `not_to` ou `not_from`, actívanse con cada cambio.\n\nNormalmente son comiñas arredor do modelo, chaves que faltan, ou `on` onde unha condición precisa `true`. Máis información enumera todas as causas.\n\nEsta entidade de modelo está na túa configuración YAML. Na súa sección `template:`, fai que cada modelo dea `true` cando deba cumprirse, e logo recarga as túas entidades de modelo. Un disparador ou unha condición de estado nunca procesa un modelo no seu `to`, `from`, `not_to`, `not_from` ou `state`: usa alí no seu lugar un disparador ou unha condición de modelo.\n\nSpook O teu colega.",
             "title": "{name} ten modelos que nunca se poden cumprir"
         },
         "template_unknown_area_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) usa áreas que non atopei na túa casa.\n\n{areas}\n\nUn modelo que busque unha non obtén nada, e unha acción que apunte a unha delas omítese.\n\n[Edita o axudante de modelo]({edit}) e escolle as áreas que querías, ou quita as antigas.\n\nSpook 👻 O teu colega.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) usa áreas que non atopei na túa casa.\n\n{areas}\n\nUn modelo que busque unha non obtén nada, e unha acción que apunte a unha delas omítese.\n\n[Edita o axudante de modelo]({edit}) e escolle as áreas que querías, ou quita as antigas.\n\nSpook O teu colega.",
             "title": "{helper} usa áreas que xa non existen"
         },
         "template_unknown_area_references_yaml": {
-            "description": "{name} (`{entity_id}`) usa áreas que non atopei na túa casa.\n\n{areas}\n\nUn modelo que busque unha non obtén nada, e unha acción que apunte a unha delas omítese.\n\nEsta entidade de modelo está na túa configuración YAML. Na súa sección `template:`, escolle as áreas que querías, ou quita as antigas, e logo recarga as túas entidades de modelo.\n\nSpook 👻 O teu colega.",
+            "description": "{name} (`{entity_id}`) usa áreas que non atopei na túa casa.\n\n{areas}\n\nUn modelo que busque unha non obtén nada, e unha acción que apunte a unha delas omítese.\n\nEsta entidade de modelo está na túa configuración YAML. Na súa sección `template:`, escolle as áreas que querías, ou quita as antigas, e logo recarga as túas entidades de modelo.\n\nSpook O teu colega.",
             "title": "{name} usa áreas que xa non existen"
         },
         "template_unknown_attribute_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) le atributos que non atopei.\n\n{attributes}\n\nO modelo non obtén ningún valor cando le un destes atributos.\n\n[Edita o axudante de modelo]({edit}) e usa atributos que proporcionen as entidades.\n\nSpook 👻 O teu colega.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) le atributos que non atopei.\n\n{attributes}\n\nO modelo non obtén ningún valor cando le un destes atributos.\n\n[Edita o axudante de modelo]({edit}) e usa atributos que proporcionen as entidades.\n\nSpook O teu colega.",
             "title": "{helper} le atributos que non atopei"
         },
         "template_unknown_attribute_references_yaml": {
-            "description": "{name} (`{entity_id}`) le atributos que non atopei.\n\n{attributes}\n\nO modelo non obtén ningún valor cando le un destes atributos.\n\nNa sección `template:` da túa configuración YAML, usa atributos que proporcionen as entidades. Logo recarga as túas entidades de modelo.\n\nSpook 👻 O teu colega.",
+            "description": "{name} (`{entity_id}`) le atributos que non atopei.\n\n{attributes}\n\nO modelo non obtén ningún valor cando le un destes atributos.\n\nNa sección `template:` da túa configuración YAML, usa atributos que proporcionen as entidades. Logo recarga as túas entidades de modelo.\n\nSpook O teu colega.",
             "title": "{name} le atributos que non atopei"
         },
         "template_unknown_device_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) usa dispositivos que non atopei na túa casa.\n\n{devices}\n\nUn modelo que busque un non obtén nada, unha acción que apunte a un deles omítese, e un axudante vinculado a un perde ese vínculo.\n\nA maioría das veces substituíuse un dispositivo. [Edita o axudante de modelo]({edit}) e escolle o novo, ou quita os antigos.\n\nSpook 👻 O teu colega.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) usa dispositivos que non atopei na túa casa.\n\n{devices}\n\nUn modelo que busque un non obtén nada, unha acción que apunte a un deles omítese, e un axudante vinculado a un perde ese vínculo.\n\nA maioría das veces substituíuse un dispositivo. [Edita o axudante de modelo]({edit}) e escolle o novo, ou quita os antigos.\n\nSpook O teu colega.",
             "title": "{helper} usa dispositivos que xa non existen"
         },
         "template_unknown_device_references_yaml": {
-            "description": "{name} (`{entity_id}`) usa dispositivos que non atopei na túa casa.\n\n{devices}\n\nUn modelo que busque un non obtén nada, e unha acción que apunte a un deles omítese. Un disparador, condición ou acción de dispositivo compróbase cando se cargan as túas entidades de modelo: despois da próxima recarga ou reinicio, pode que non se cargue esta entidade ou, no caso dun disparador ou condición, ningunha das túas entidades de modelo.\n\nEsta entidade de modelo está na túa configuración YAML. Na súa sección `template:`, escolle o dispositivo que ocupou o seu lugar ou quita os antigos, e logo recarga as túas entidades de modelo.\n\nSpook 👻 O teu colega.",
+            "description": "{name} (`{entity_id}`) usa dispositivos que non atopei na túa casa.\n\n{devices}\n\nUn modelo que busque un non obtén nada, e unha acción que apunte a un deles omítese. Un disparador, condición ou acción de dispositivo compróbase cando se cargan as túas entidades de modelo: despois da próxima recarga ou reinicio, pode que non se cargue esta entidade ou, no caso dun disparador ou condición, ningunha das túas entidades de modelo.\n\nEsta entidade de modelo está na túa configuración YAML. Na súa sección `template:`, escolle o dispositivo que ocupou o seu lugar ou quita os antigos, e logo recarga as túas entidades de modelo.\n\nSpook O teu colega.",
             "title": "{name} usa dispositivos que xa non existen"
         },
         "template_unknown_entity_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) segue usando nomes de entidade que non atopei na túa casa.\n\n{entities}\n\nO modelo non pode ler un valor actual destas entidades.\n\nEdita o axudante de modelo e usa os ID de entidade actuais, ou quita os antigos.\n\nSpook 👻 O teu colega.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) segue usando nomes de entidade que non atopei na túa casa.\n\n{entities}\n\nO modelo non pode ler un valor actual destas entidades.\n\nEdita o axudante de modelo e usa os ID de entidade actuais, ou quita os antigos.\n\nSpook O teu colega.",
             "title": "{helper} usa cousas que xa non existen"
         },
         "template_unknown_entity_references_yaml": {
-            "description": "{name} (`{entity_id}`) segue usando nomes de entidade que non atopei na túa casa.\n\n{entities}\n\nO modelo non pode ler un valor actual destas entidades.\n\nNa sección `template:` da túa configuración YAML, usa os ID de entidade actuais, ou quita os antigos. Logo recarga as túas entidades de modelo.\n\nSpook 👻 O teu colega.",
+            "description": "{name} (`{entity_id}`) segue usando nomes de entidade que non atopei na túa casa.\n\n{entities}\n\nO modelo non pode ler un valor actual destas entidades.\n\nNa sección `template:` da túa configuración YAML, usa os ID de entidade actuais, ou quita os antigos. Logo recarga as túas entidades de modelo.\n\nSpook O teu colega.",
             "title": "{name} usa cousas que xa non existen"
         },
         "template_unknown_floor_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) usa andares que non atopei na túa casa.\n\n{floors}\n\nUn modelo que busque un non obtén nada, e unha acción que apunte a un deles omítese.\n\n[Edita o axudante de modelo]({edit}) e escolle os andares que querías, ou quita os antigos.\n\nSpook 👻 O teu colega.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) usa andares que non atopei na túa casa.\n\n{floors}\n\nUn modelo que busque un non obtén nada, e unha acción que apunte a un deles omítese.\n\n[Edita o axudante de modelo]({edit}) e escolle os andares que querías, ou quita os antigos.\n\nSpook O teu colega.",
             "title": "{helper} usa andares que xa non existen"
         },
         "template_unknown_floor_references_yaml": {
-            "description": "{name} (`{entity_id}`) usa andares que non atopei na túa casa.\n\n{floors}\n\nUn modelo que busque un non obtén nada, e unha acción que apunte a un deles omítese.\n\nEsta entidade de modelo está na túa configuración YAML. Na súa sección `template:`, escolle os andares que querías, ou quita os antigos, e logo recarga as túas entidades de modelo.\n\nSpook 👻 O teu colega.",
+            "description": "{name} (`{entity_id}`) usa andares que non atopei na túa casa.\n\n{floors}\n\nUn modelo que busque un non obtén nada, e unha acción que apunte a un deles omítese.\n\nEsta entidade de modelo está na túa configuración YAML. Na súa sección `template:`, escolle os andares que querías, ou quita os antigos, e logo recarga as túas entidades de modelo.\n\nSpook O teu colega.",
             "title": "{name} usa andares que xa non existen"
         },
         "template_unknown_label_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) usa etiquetas que non atopei na túa casa.\n\n{labels}\n\nUn modelo que busque unha non obtén nada, e unha acción que apunte a unha delas omítese.\n\n[Edita o axudante de modelo]({edit}) e escolle as etiquetas que querías, ou quita as antigas.\n\nSpook 👻 O teu colega.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) usa etiquetas que non atopei na túa casa.\n\n{labels}\n\nUn modelo que busque unha non obtén nada, e unha acción que apunte a unha delas omítese.\n\n[Edita o axudante de modelo]({edit}) e escolle as etiquetas que querías, ou quita as antigas.\n\nSpook O teu colega.",
             "title": "{helper} usa etiquetas que xa non existen"
         },
         "template_unknown_label_references_yaml": {
-            "description": "{name} (`{entity_id}`) usa etiquetas que non atopei na túa casa.\n\n{labels}\n\nUn modelo que busque unha non obtén nada, e unha acción que apunte a unha delas omítese.\n\nEsta entidade de modelo está na túa configuración YAML. Na súa sección `template:`, escolle as etiquetas que querías, ou quita as antigas, e logo recarga as túas entidades de modelo.\n\nSpook 👻 O teu colega.",
+            "description": "{name} (`{entity_id}`) usa etiquetas que non atopei na túa casa.\n\n{labels}\n\nUn modelo que busque unha non obtén nada, e unha acción que apunte a unha delas omítese.\n\nEsta entidade de modelo está na túa configuración YAML. Na súa sección `template:`, escolle as etiquetas que querías, ou quita as antigas, e logo recarga as túas entidades de modelo.\n\nSpook O teu colega.",
             "title": "{name} usa etiquetas que xa non existen"
         },
         "template_unknown_service_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) chama a accións que non atopei en Home Assistant.\n\n{services}\n\nO modelo non pode executar estas accións.\n\nEdita o axudante de modelo e escolle outras accións, ou recupera a integración que as proporcionaba.\n\nSpook 👻 O teu colega.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) chama a accións que non atopei en Home Assistant.\n\n{services}\n\nO modelo non pode executar estas accións.\n\nEdita o axudante de modelo e escolle outras accións, ou recupera a integración que as proporcionaba.\n\nSpook O teu colega.",
             "title": "{helper} chama a accións que xa non existen"
         },
         "template_unknown_service_references_yaml": {
-            "description": "{name} (`{entity_id}`) chama a accións que non atopei en Home Assistant.\n\n{services}\n\nO modelo non pode executar estas accións.\n\nNa sección `template:` da túa configuración YAML, escolle outras accións, ou recupera a integración que as proporcionaba. Logo recarga as túas entidades de modelo.\n\nSpook 👻 O teu colega.",
+            "description": "{name} (`{entity_id}`) chama a accións que non atopei en Home Assistant.\n\n{services}\n\nO modelo non pode executar estas accións.\n\nNa sección `template:` da túa configuración YAML, escolle outras accións, ou recupera a integración que as proporcionaba. Logo recarga as túas entidades de modelo.\n\nSpook O teu colega.",
             "title": "{name} chama a accións que xa non existen"
         },
         "template_unknown_state_references": {
-            "description": "[{helper}]({edit}) (`{entity_id}`) comproba estados que non vin.\n\n{states}\n\nUn modelo que compare unha entidade cun destes nunca é verdadeiro, e unha condición das súas accións que o busque nunca se cumpre.\n\n[Edita o axudante de modelo]({edit}) e compara a ortografía co estado real da entidade. `On` e `on` son distintos.\n\nSpook 👻 O teu colega.",
+            "description": "[{helper}]({edit}) (`{entity_id}`) comproba estados que non vin.\n\n{states}\n\nUn modelo que compare unha entidade cun destes nunca é verdadeiro, e unha condición das súas accións que o busque nunca se cumpre.\n\n[Edita o axudante de modelo]({edit}) e compara a ortografía co estado real da entidade. `On` e `on` son distintos.\n\nSpook O teu colega.",
             "title": "{helper} comproba estados que non vin"
         },
         "template_unknown_state_references_yaml": {
-            "description": "{name} (`{entity_id}`) comproba estados que non vin.\n\n{states}\n\nUn modelo que compare unha entidade cun destes nunca é verdadeiro, un disparador que o agarde nunca se activa, e unha condición que o busque nunca se cumpre.\n\nEsta entidade de modelo está na túa configuración YAML. Na súa sección `template:`, compara a ortografía co estado real da entidade, e logo recarga as túas entidades de modelo. `On` e `on` son distintos.\n\nSpook 👻 O teu colega.",
+            "description": "{name} (`{entity_id}`) comproba estados que non vin.\n\n{states}\n\nUn modelo que compare unha entidade cun destes nunca é verdadeiro, un disparador que o agarde nunca se activa, e unha condición que o busque nunca se cumpre.\n\nEsta entidade de modelo está na túa configuración YAML. Na súa sección `template:`, compara a ortografía co estado real da entidade, e logo recarga as túas entidades de modelo. `On` e `on` son distintos.\n\nSpook O teu colega.",
             "title": "{name} comproba estados que non vin"
         },
         "unknown_area_sensors_temperature": {
@@ -905,7 +905,7 @@
                 "step": {
                     "init": {
                         "title": "A {area} fáltalle un sensor de temperatura",
-                        "description": "{area} usa un sensor de temperatura que non atopei.\n\n{entities}\n\nAssist e as tarxetas de área non poden obter del unha lectura de temperatura.\n\nEscolle outro sensor nos axustes da área, ou dime que omita isto. Podo borrar un axuste se o seu sensor está marcado como eliminado.\n\nSpook 👻 O teu colega.",
+                        "description": "{area} usa un sensor de temperatura que non atopei.\n\n{entities}\n\nAssist e as tarxetas de área non poden obter del unha lectura de temperatura.\n\nEscolle outro sensor nos axustes da área, ou dime que omita isto. Podo borrar un axuste se o seu sensor está marcado como eliminado.\n\nSpook O teu colega.",
                         "menu_options": {
                             "remove": "Borrar o axuste",
                             "manage": "Deixa que o arranxe eu",
@@ -926,7 +926,7 @@
                 "step": {
                     "init": {
                         "title": "A {area} fáltalle un sensor de humidade",
-                        "description": "{area} usa un sensor de humidade que non atopei.\n\n{entities}\n\nAssist e as tarxetas de área non poden obter del unha lectura de humidade.\n\nEscolle outro sensor nos axustes da área, ou dime que omita isto. Podo borrar un axuste se o seu sensor está marcado como eliminado.\n\nSpook 👻 O teu colega.",
+                        "description": "{area} usa un sensor de humidade que non atopei.\n\n{entities}\n\nAssist e as tarxetas de área non poden obter del unha lectura de humidade.\n\nEscolle outro sensor nos axustes da área, ou dime que omita isto. Podo borrar un axuste se o seu sensor está marcado como eliminado.\n\nSpook O teu colega.",
                         "menu_options": {
                             "remove": "Borrar o axuste",
                             "manage": "Deixa que o arranxe eu",
@@ -947,7 +947,7 @@
                 "step": {
                     "init": {
                         "title": "A {area} fáltanlle os sensores de temperatura e humidade",
-                        "description": "{area} usa sensores de temperatura e humidade que non atopei.\n\n{entities}\n\nAssist e as tarxetas de área non poden obter deles estas lecturas.\n\nEscolle outros sensores nos axustes da área, ou dime que omita isto. Podo borrar un axuste se o seu sensor está marcado como eliminado.\n\nSpook 👻 O teu colega.",
+                        "description": "{area} usa sensores de temperatura e humidade que non atopei.\n\n{entities}\n\nAssist e as tarxetas de área non poden obter deles estas lecturas.\n\nEscolle outros sensores nos axustes da área, ou dime que omita isto. Podo borrar un axuste se o seu sensor está marcado como eliminado.\n\nSpook O teu colega.",
                         "menu_options": {
                             "remove": "Borrar os axustes dos sensores eliminados",
                             "manage": "Deixa que o arranxe eu",
@@ -963,12 +963,12 @@
             }
         },
         "unknown_customized_entities": {
-            "description": "Os teus axustes de `customize:` nomean entidades que non atopei.\n\n{entities}\n\nOs nomes, iconas ou outros axustes que escolliches aquí xa non se aplican a nada.\n\nEdita `customize:` na túa configuración. Pasa os axustes aos ID de entidade actuais ou quita as entradas que xa non precises.\n\nSpook 👻 O teu colega.",
+            "description": "Os teus axustes de `customize:` nomean entidades que non atopei.\n\n{entities}\n\nOs nomes, iconas ou outros axustes que escolliches aquí xa non se aplican a nada.\n\nEdita `customize:` na túa configuración. Pasa os axustes aos ID de entidade actuais ou quita as entradas que xa non precises.\n\nSpook O teu colega.",
             "title": "As túas personalizacións nomean entidades que xa non existen"
         },
         "unknown_engines": {
             "title": "{pipeline} usa motores de voz que xa non existen",
-            "description": "{pipeline} depende de motores de voz que non atopei.\n\n{engines}\n\nUnha petición de voz detense cando chega a un paso que precisa un destes motores.\n\nAbre este asistente en [Asistentes de voz](/config/voice-assistants/assistants) e escolle un substituto para cada motor que falta.\n\nSpook 👻 O teu colega."
+            "description": "{pipeline} depende de motores de voz que non atopei.\n\n{engines}\n\nUnha petición de voz detense cando chega a un paso que precisa un destes motores.\n\nAbre este asistente en [Asistentes de voz](/config/voice-assistants/assistants) e escolle un substituto para cada motor que falta.\n\nSpook O teu colega."
         },
         "unknown_helper_source_references": {
             "title": "{helper} usa orixes que non atopei",
@@ -976,7 +976,7 @@
                 "step": {
                     "init": {
                         "title": "{helper} usa orixes que non atopei",
-                        "description": "{helper} (`{domain}`, `{entity_id}`) usa orixes que non atopei.\n\n{sources}\n\nO axudante non pode recibir actualizacións destas orixes. {usage}\n\nComproba ti os axustes da orixe, ou dime que omita este axudante. Se todas as orixes que faltan están marcadas como eliminadas, podo eliminar o axudante enteiro.\n\nSpook 👻 O teu colega.",
+                        "description": "{helper} (`{domain}`, `{entity_id}`) usa orixes que non atopei.\n\n{sources}\n\nO axudante non pode recibir actualizacións destas orixes. {usage}\n\nComproba ti os axustes da orixe, ou dime que omita este axudante. Se todas as orixes que faltan están marcadas como eliminadas, podo eliminar o axudante enteiro.\n\nSpook O teu colega.",
                         "menu_options": {
                             "remove": "Eliminar este axudante",
                             "manage": "Deixa que o arranxe eu",
@@ -992,20 +992,20 @@
             }
         },
         "unknown_icons": {
-            "description": "Os teus axustes usan iconas que non atopei nas Material Design Icons incluídas en Home Assistant (versión {version}).\n\n{icons}\n\nNo lugar de cada icona aparece un oco baleiro.\n\nEscolle outra onde se estableceu a icona. Para unha entidade, axudante, zona, área, andar ou etiqueta, abre os seus axustes. Para unha categoría, abre a lista onde a usas. Para unha personalización en YAML, edita `customize:`.\n\nSpook 👻 O teu colega.",
+            "description": "Os teus axustes usan iconas que non atopei nas Material Design Icons incluídas en Home Assistant (versión {version}).\n\n{icons}\n\nNo lugar de cada icona aparece un oco baleiro.\n\nEscolle outra onde se estableceu a icona. Para unha entidade, axudante, zona, área, andar ou etiqueta, abre os seus axustes. Para unha categoría, abre a lista onde a usas. Para unha personalización en YAML, edita `customize:`.\n\nSpook O teu colega.",
             "title": "Os teus axustes usan iconas que non se amosarán"
         },
         "unknown_integration_entities": {
             "title": "Entidades que deixou atrás {domain}",
-            "description": "Home Assistant non pode atopar a integración `{domain}`, e aínda ten estas entidades dela.\n\n{entities}\n\nXa nada as actualiza. Normalmente a integración eliminouse de `custom_components`, a súa versión está bloqueada, ou non se pode ler o seu manifesto. Nos dous últimos casos, Home Assistant rexistra un erro en cada arranque.\n\nSegues usándoa? Instálaa de novo, ou unha versión que non estea bloqueada, e reinicia Home Assistant. Xa non a queres? Elimina cada entidade na [páxina de Entidades](/config/entities): selecciónaa, abre os seus axustes e selecciona **Eliminar**.\n\nSpook 👻 O teu colega."
+            "description": "Home Assistant non pode atopar a integración `{domain}`, e aínda ten estas entidades dela.\n\n{entities}\n\nXa nada as actualiza. Normalmente a integración eliminouse de `custom_components`, a súa versión está bloqueada, ou non se pode ler o seu manifesto. Nos dous últimos casos, Home Assistant rexistra un erro en cada arranque.\n\nSegues usándoa? Instálaa de novo, ou unha versión que non estea bloqueada, e reinicia Home Assistant. Xa non a queres? Elimina cada entidade na [páxina de Entidades](/config/entities): selecciónaa, abre os seus axustes e selecciona **Eliminar**.\n\nSpook O teu colega."
         },
         "unknown_integration_option_references": {
             "title": "{title} usa nas súas opcións entidades que xa non existen",
-            "description": "As opcións de {title} ({integration}) usan entidades que xa non existen.\n\n{entities}\n\nUnha integración non se decata de que se eliminou ou se renomeou unha entidade das súas opcións. Segue traballando cunha que non está.\n\nAbre a [integración {integration}](/config/integrations/integration/{domain}), selecciona **Configurar** en {title}, e escolle as entidades que debe usar agora. Eu non cambio as opcións doutra integración.\n\nSpook 👻 O teu colega."
+            "description": "As opcións de {title} ({integration}) usan entidades que xa non existen.\n\n{entities}\n\nUnha integración non se decata de que se eliminou ou se renomeou unha entidade das súas opcións. Segue traballando cunha que non está.\n\nAbre a [integración {integration}](/config/integrations/integration/{domain}), selecciona **Configurar** en {title}, e escolle as entidades que debe usar agora. Eu non cambio as opcións doutra integración.\n\nSpook O teu colega."
         },
         "unknown_yaml_helper_sources": {
             "title": "{helper} usa entidades de orixe que non atopei",
-            "description": "O axudante {helper} (`{domain}`, `{entity_id}`) usa entidades de orixe que non atopei.\n\n{sources}\n\nSen as súas orixes, este axudante non funciona. Unha orixe dunha integración que aínda está arrancando vese igual: nese caso esta reparación desaparece soa.\n\nNa túa configuración YAML, apunta o axudante á entidade que ocupou o seu lugar, ou elimina o axudante. Logo reinicia Home Assistant, ou recarga o axudante se se pode recargar.\n\nSpook 👻 O teu colega."
+            "description": "O axudante {helper} (`{domain}`, `{entity_id}`) usa entidades de orixe que non atopei.\n\n{sources}\n\nSen as súas orixes, este axudante non funciona. Unha orixe dunha integración que aínda está arrancando vese igual: nese caso esta reparación desaparece soa.\n\nNa túa configuración YAML, apunta o axudante á entidade que ocupou o seu lugar, ou elimina o axudante. Logo reinicia Home Assistant, ou recarga o axudante se se pode recargar.\n\nSpook O teu colega."
         },
         "unused_blueprints": {
             "title": "Blueprint sen usar: {blueprint}",
@@ -1013,7 +1013,7 @@
                 "step": {
                     "init": {
                         "title": "Blueprint sen usar: {blueprint}",
-                        "description": "O blueprint {blueprint} non o usa ningún elemento de {domain}.\n\nElimínao, ou consérvao e Spook deixará de sinalalo.\n\nSpook 👻 O teu colega.",
+                        "description": "O blueprint {blueprint} non o usa ningún elemento de {domain}.\n\nElimínao, ou consérvao e Spook deixará de sinalalo.\n\nSpook O teu colega.",
                         "menu_options": {
                             "remove": "Eliminar este blueprint sen usar",
                             "ignore": "Conservalo, non me avises máis",
@@ -1033,7 +1033,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} está instalada, e nada a usa",
-                        "description": "A integración personalizada {integration} (`{domain}`) está instalada desde {since}, ou desde antes, e nada a usa. Non está engadida na páxina de Integracións, non está na túa configuración YAML, e ningunha outra integración a precisa.\n\nInstaláchela desde o Marketplace. Xa non a precisas? Selecciona **Eliminala a través do Marketplace**. Comprobo unha vez máis que nada a usa, e logo fago que o Marketplace a desinstale, igual ca na [súa páxina do Marketplace](/marketplace/repository/{repository_id}).\n\nAínda pensas usala? Consérvaa, e déixoa en paz.\n\nSpook 👻 O teu colega.",
+                        "description": "A integración personalizada {integration} (`{domain}`) está instalada desde {since}, ou desde antes, e nada a usa. Non está engadida na páxina de Integracións, non está na túa configuración YAML, e ningunha outra integración a precisa.\n\nInstaláchela desde o Marketplace. Xa non a precisas? Selecciona **Eliminala a través do Marketplace**. Comprobo unha vez máis que nada a usa, e logo fago que o Marketplace a desinstale, igual ca na [súa páxina do Marketplace](/marketplace/repository/{repository_id}).\n\nAínda pensas usala? Consérvaa, e déixoa en paz.\n\nSpook O teu colega.",
                         "menu_options": {
                             "remove": "Eliminala a través do Marketplace",
                             "ignore": "Conservala, non me avises máis",
@@ -1050,7 +1050,7 @@
                     "ignored_entry": "{integration} aínda ten unha entrada ignorada na [páxina de Integracións](/config/integrations/dashboard), e o Marketplace conserva unha integración que teña unha entrada de calquera tipo. Elimina primeiro esa entrada ignorada, e téntao de novo."
                 },
                 "create_entry": {
-                    "removed": "O Marketplace desinstalou {integration}. Cando Home Assistant precise un reinicio para rematar, o Marketplace pedirao en Reparacións.\n\nSpook 👻 O teu colega."
+                    "removed": "O Marketplace desinstalou {integration}. Cando Home Assistant precise un reinicio para rematar, o Marketplace pedirao en Reparacións.\n\nSpook O teu colega."
                 }
             }
         },
@@ -1060,7 +1060,7 @@
                 "step": {
                     "init": {
                         "title": "{integration} está instalada, e nada a usa",
-                        "description": "A integración personalizada {integration} (`{domain}`) está instalada desde {since}, ou desde antes, e nada a usa. Non está engadida na páxina de Integracións, non está na túa configuración YAML, e ningunha outra integración a precisa.\n\nEstá no cartafol `{folder}` da túa configuración. Xa non a precisas? Selecciona **Eliminar este cartafol**. Comprobo unha vez máis que nada a usa, e logo elimino o cartafol. Un reinicio de Home Assistant remata o traballo.\n\nAínda pensas usala? Consérvaa, e déixoa en paz.\n\nSpook 👻 O teu colega.",
+                        "description": "A integración personalizada {integration} (`{domain}`) está instalada desde {since}, ou desde antes, e nada a usa. Non está engadida na páxina de Integracións, non está na túa configuración YAML, e ningunha outra integración a precisa.\n\nEstá no cartafol `{folder}` da túa configuración. Xa non a precisas? Selecciona **Eliminar este cartafol**. Comprobo unha vez máis que nada a usa, e logo elimino o cartafol. Un reinicio de Home Assistant remata o traballo.\n\nAínda pensas usala? Consérvaa, e déixoa en paz.\n\nSpook O teu colega.",
                         "menu_options": {
                             "remove": "Eliminar este cartafol",
                             "ignore": "Conservala, non me avises máis",
@@ -1078,7 +1078,7 @@
                     "failed": "Non puiden eliminar o cartafol `{folder}`. O rexistro di por que. Elimínao ti, e reinicia Home Assistant."
                 },
                 "create_entry": {
-                    "removed": "Eliminei o cartafol `{folder}`. Reinicia Home Assistant para rematar: ata entón, aínda amosa {integration} como instalada.\n\nSpook 👻 O teu colega."
+                    "removed": "Eliminei o cartafol `{folder}`. Reinicia Home Assistant para rematar: ata entón, aínda amosa {integration} como instalada.\n\nSpook O teu colega."
                 }
             }
         },
@@ -1088,7 +1088,7 @@
                 "step": {
                     "init": {
                         "title": "Etiqueta sen usar: {label}",
-                        "description": "A etiqueta {label} non está posta en ningunha entidade, dispositivo nin área, e nada a menciona.\n\nElimínaa, ou consérvaa e Spook deixará de sinalala.\n\nSpook 👻 O teu colega.",
+                        "description": "A etiqueta {label} non está posta en ningunha entidade, dispositivo nin área, e nada a menciona.\n\nElimínaa, ou consérvaa e Spook deixará de sinalala.\n\nSpook O teu colega.",
                         "menu_options": {
                             "remove": "Eliminar esta etiqueta sen usar",
                             "ignore": "Conservala, non me avises máis",
@@ -1107,59 +1107,59 @@
             "fix_flow": {
                 "step": {
                     "confirm": {
-                        "description": "Estou botando a miña primeira ollada pola túa casa. O que atope aparecerá aquí en Reparacións, xusto debaixo desta nota.\n\nTodo iso xa estaba aí antes de que eu chegase. Hoxe non se estragou nada, e nada é urxente. Tómao con calma.\n\nAbertas agora mesmo: {count}\n\nO xeito máis doado de repasalas é [o meu panel](/spook/repairs): unha soa lista, co que significa cada unha, e unha maneira de omitir o que non che importe. Ou vai collendo unha a unha, aquí mesmo.\n\nSelecciona **Entendido** para gardar esta nota. Despois dunha semana, desaparece soa.\n\nSpook 👻 O teu colega.",
+                        "description": "Estou botando a miña primeira ollada pola túa casa. O que atope aparecerá aquí en Reparacións, xusto debaixo desta nota.\n\nTodo iso xa estaba aí antes de que eu chegase. Hoxe non se estragou nada, e nada é urxente. Tómao con calma.\n\nAbertas agora mesmo: {count}\n\nO xeito máis doado de repasalas é [o meu panel](/spook/repairs): unha soa lista, co que significa cada unha, e unha maneira de omitir o que non che importe. Ou vai collendo unha a unha, aquí mesmo.\n\nSelecciona **Entendido** para gardar esta nota. Despois dunha semana, desaparece soa.\n\nSpook O teu colega.",
                         "submit": "Entendido",
-                        "title": "Spook mudouse aquí 👻"
+                        "title": "Spook mudouse aquí"
                     }
                 },
                 "create_entry": {
-                    "default": "Nota gardada. Os teus achados quedan aquí mesmo en Reparacións, e no [meu panel](/spook/repairs).\n\nSpook 👻 O teu colega."
+                    "default": "Nota gardada. Os teus achados quedan aquí mesmo en Reparacións, e no [meu panel](/spook/repairs).\n\nSpook O teu colega."
                 }
             },
             "title": "Spook mudouse aquí: comeza por isto"
         },
         "automation_parts_that_cannot_work": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ten partes que nunca poden funcionar, por moitas veces que se execute.\n\n{found}\n\nQue significa cada liña:\n\n- Unha acción que aparece con `response_variable` non dá ningunha resposta, así que pedirlla fai fallar o paso sempre. Quita `response_variable`.\n- Unha acción que aparece sen el só serve para dar unha resposta, así que chamala sen recollela fai fallar o paso sempre. Engade `response_variable: result` e usa o que contén.\n- `above` igual ou maior ca `below`: ningún valor cumpre nunca as dúas cousas, así que o disparador nunca se activa e a condición nunca se cumpre. Para un rango, fai que `above` sexa menor ca `below`. Se buscas por debaixo dun valor ou por riba doutro, usa dous disparadores, ou unha condición `or`.\n- `color_temp` ou `kelvin`: as luces xa non aceptan ningún dos dous, así que a acción de luz falla. Usa `color_temp_kelvin`, en kelvin.\n\n[Edita a automatización]({edit}) e cambia o que aparece na lista.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ten partes que nunca poden funcionar, por moitas veces que se execute.\n\n{found}\n\nQue significa cada liña:\n\n- Unha acción que aparece con `response_variable` non dá ningunha resposta, así que pedirlla fai fallar o paso sempre. Quita `response_variable`.\n- Unha acción que aparece sen el só serve para dar unha resposta, así que chamala sen recollela fai fallar o paso sempre. Engade `response_variable: result` e usa o que contén.\n- `above` igual ou maior ca `below`: ningún valor cumpre nunca as dúas cousas, así que o disparador nunca se activa e a condición nunca se cumpre. Para un rango, fai que `above` sexa menor ca `below`. Se buscas por debaixo dun valor ou por riba doutro, usa dous disparadores, ou unha condición `or`.\n- `color_temp` ou `kelvin`: as luces xa non aceptan ningún dos dous, así que a acción de luz falla. Usa `color_temp_kelvin`, en kelvin.\n\n[Edita a automatización]({edit}) e cambia o que aparece na lista.\n\nSpook O teu colega.",
             "title": "{automation} ten partes que nunca poden funcionar"
         },
         "automation_parts_that_cannot_work_blueprint": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) está feita co blueprint `{blueprint}`. O blueprint ten partes que nunca poden funcionar, enchas o que enchas.\n\n{found}\n\nQue significa cada liña:\n\n- Unha acción que aparece con `response_variable` non dá ningunha resposta, así que pedirlla fai fallar o paso sempre. Quita `response_variable`.\n- Unha acción que aparece sen el só serve para dar unha resposta, así que chamala sen recollela fai fallar o paso sempre. Engade `response_variable: result` e usa o que contén.\n- `above` igual ou maior ca `below`: ningún valor cumpre nunca as dúas cousas, así que o disparador nunca se activa e a condición nunca se cumpre. Para un rango, fai que `above` sexa menor ca `below`. Se buscas por debaixo dun valor ou por riba doutro, usa dous disparadores, ou unha condición `or`.\n- `color_temp` ou `kelvin`: as luces xa non aceptan ningún dos dous, así que a acción de luz falla. Usa `color_temp_kelvin`, en kelvin.\n\nIsto non é algo que cambiar na propia automatización. Busca unha versión máis recente do blueprint, ou avisa o seu autor. Se te manexas con YAML, tamén podes [cambiar o blueprint](/config/blueprint/dashboard) pola túa conta.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) está feita co blueprint `{blueprint}`. O blueprint ten partes que nunca poden funcionar, enchas o que enchas.\n\n{found}\n\nQue significa cada liña:\n\n- Unha acción que aparece con `response_variable` non dá ningunha resposta, así que pedirlla fai fallar o paso sempre. Quita `response_variable`.\n- Unha acción que aparece sen el só serve para dar unha resposta, así que chamala sen recollela fai fallar o paso sempre. Engade `response_variable: result` e usa o que contén.\n- `above` igual ou maior ca `below`: ningún valor cumpre nunca as dúas cousas, así que o disparador nunca se activa e a condición nunca se cumpre. Para un rango, fai que `above` sexa menor ca `below`. Se buscas por debaixo dun valor ou por riba doutro, usa dous disparadores, ou unha condición `or`.\n- `color_temp` ou `kelvin`: as luces xa non aceptan ningún dos dous, así que a acción de luz falla. Usa `color_temp_kelvin`, en kelvin.\n\nIsto non é algo que cambiar na propia automatización. Busca unha versión máis recente do blueprint, ou avisa o seu autor. Se te manexas con YAML, tamén podes [cambiar o blueprint](/config/blueprint/dashboard) pola túa conta.\n\nSpook O teu colega.",
             "title": "O blueprint de {automation} ten partes que nunca poden funcionar"
         },
         "automation_settings_that_do_nothing": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) ten axustes que non fan nada. Non se estraga nada, pero non fan o que din.\n\n{found}\n\nQue significa cada liña:\n\n- `max` só conta con `mode: queued` ou `mode: parallel`.\n- `continue_on_timeout` só conta cando a espera ten un `timeout`. Sen el, a espera nunca se esgota.\n\n[Edita a automatización]({edit}) e escolle o modo que querías, ponlle un tempo límite á espera, ou quita o axuste.\n\nEstá ben así? Desactiva esta comprobación na páxina de Comprobacións. A comprobación de partes que nunca poden funcionar segue activada.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) ten axustes que non fan nada. Non se estraga nada, pero non fan o que din.\n\n{found}\n\nQue significa cada liña:\n\n- `max` só conta con `mode: queued` ou `mode: parallel`.\n- `continue_on_timeout` só conta cando a espera ten un `timeout`. Sen el, a espera nunca se esgota.\n\n[Edita a automatización]({edit}) e escolle o modo que querías, ponlle un tempo límite á espera, ou quita o axuste.\n\nEstá ben así? Desactiva esta comprobación na páxina de Comprobacións. A comprobación de partes que nunca poden funcionar segue activada.\n\nSpook O teu colega.",
             "title": "{automation} ten axustes que non fan nada"
         },
         "automation_settings_that_do_nothing_blueprint": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) está feita co blueprint `{blueprint}`. O blueprint ten axustes que non fan nada, enchas o que enchas. Non se estraga nada, pero non fan o que din.\n\n{found}\n\nQue significa cada liña:\n\n- `max` só conta con `mode: queued` ou `mode: parallel`.\n- `continue_on_timeout` só conta cando a espera ten un `timeout`. Sen el, a espera nunca se esgota.\n\nIsto non é algo que cambiar na propia automatización. Busca unha versión máis recente do blueprint, ou avisa o seu autor. Se te manexas con YAML, tamén podes [cambiar o blueprint](/config/blueprint/dashboard) pola túa conta.\n\nEstá ben así? Desactiva esta comprobación na páxina de Comprobacións. A comprobación de partes que nunca poden funcionar segue activada.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) está feita co blueprint `{blueprint}`. O blueprint ten axustes que non fan nada, enchas o que enchas. Non se estraga nada, pero non fan o que din.\n\n{found}\n\nQue significa cada liña:\n\n- `max` só conta con `mode: queued` ou `mode: parallel`.\n- `continue_on_timeout` só conta cando a espera ten un `timeout`. Sen el, a espera nunca se esgota.\n\nIsto non é algo que cambiar na propia automatización. Busca unha versión máis recente do blueprint, ou avisa o seu autor. Se te manexas con YAML, tamén podes [cambiar o blueprint](/config/blueprint/dashboard) pola túa conta.\n\nEstá ben así? Desactiva esta comprobación na páxina de Comprobacións. A comprobación de partes que nunca poden funcionar segue activada.\n\nSpook O teu colega.",
             "title": "O blueprint de {automation} ten axustes que non fan nada"
         },
         "automation_unknown_entity_references_renamed": {
-            "description": "[{automation}]({edit}) (`{entity_id}`) segue usando os nomes antigos de entidades que se renomearon.\n\n{entities}\n\nOs seus pasos están ben, pero Home Assistant só busca os nomes cando carga a automatización. Ata que o faga, estes pasos xa non poden chegar aos seus obxectivos.\n\n[Edita a automatización]({edit}), cambia algo pequeno, como a súa descrición, e garda. Reiniciar Home Assistant tamén funciona. Recargar non: iso omite unha automatización que non cambiou.\n\nSpook 👻 O teu colega.",
+            "description": "[{automation}]({edit}) (`{entity_id}`) segue usando os nomes antigos de entidades que se renomearon.\n\n{entities}\n\nOs seus pasos están ben, pero Home Assistant só busca os nomes cando carga a automatización. Ata que o faga, estes pasos xa non poden chegar aos seus obxectivos.\n\n[Edita a automatización]({edit}), cambia algo pequeno, como a súa descrición, e garda. Reiniciar Home Assistant tamén funciona. Recargar non: iso omite unha automatización que non cambiou.\n\nSpook O teu colega.",
             "title": "{automation} segue usando nomes de antes dun cambio de nome"
         },
         "scene_parts_that_cannot_work": {
-            "description": "[{scene}]({edit}) axusta luces só con `color_temp`, que as luces xa non aceptan.\n\n{found}\n\nActivar a escena axusta o resto destas luces, e deixa a súa temperatura de cor como estaba.\n\n[Edita a escena]({edit}): volve axustar a temperatura de cor de cada luz, e garda. Ou, en YAML, escríbea como `color_temp_kelvin`, en kelvin.\n\nSpook 👻 O teu colega.",
+            "description": "[{scene}]({edit}) axusta luces só con `color_temp`, que as luces xa non aceptan.\n\n{found}\n\nActivar a escena axusta o resto destas luces, e deixa a súa temperatura de cor como estaba.\n\n[Edita a escena]({edit}): volve axustar a temperatura de cor de cada luz, e garda. Ou, en YAML, escríbea como `color_temp_kelvin`, en kelvin.\n\nSpook O teu colega.",
             "title": "{scene} ten luces que non pode axustar"
         },
         "script_parts_that_cannot_work": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ten partes que nunca poden funcionar, por moitas veces que se execute.\n\n{found}\n\nQue significa cada liña:\n\n- Unha acción que aparece con `response_variable` non dá ningunha resposta, así que pedirlla fai fallar o paso sempre. Quita `response_variable`.\n- Unha acción que aparece sen el só serve para dar unha resposta, así que chamala sen recollela fai fallar o paso sempre. Engade `response_variable: result` e usa o que contén.\n- `above` igual ou maior ca `below`: ningún valor cumpre nunca as dúas cousas, así que o disparador nunca se activa e a condición nunca se cumpre. Para un rango, fai que `above` sexa menor ca `below`. Se buscas por debaixo dun valor ou por riba doutro, usa dous disparadores, ou unha condición `or`.\n- `color_temp` ou `kelvin`: as luces xa non aceptan ningún dos dous, así que a acción de luz falla. Usa `color_temp_kelvin`, en kelvin.\n\n[Edita o script]({edit}) e cambia o que aparece na lista.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ten partes que nunca poden funcionar, por moitas veces que se execute.\n\n{found}\n\nQue significa cada liña:\n\n- Unha acción que aparece con `response_variable` non dá ningunha resposta, así que pedirlla fai fallar o paso sempre. Quita `response_variable`.\n- Unha acción que aparece sen el só serve para dar unha resposta, así que chamala sen recollela fai fallar o paso sempre. Engade `response_variable: result` e usa o que contén.\n- `above` igual ou maior ca `below`: ningún valor cumpre nunca as dúas cousas, así que o disparador nunca se activa e a condición nunca se cumpre. Para un rango, fai que `above` sexa menor ca `below`. Se buscas por debaixo dun valor ou por riba doutro, usa dous disparadores, ou unha condición `or`.\n- `color_temp` ou `kelvin`: as luces xa non aceptan ningún dos dous, así que a acción de luz falla. Usa `color_temp_kelvin`, en kelvin.\n\n[Edita o script]({edit}) e cambia o que aparece na lista.\n\nSpook O teu colega.",
             "title": "{script} ten partes que nunca poden funcionar"
         },
         "script_parts_that_cannot_work_blueprint": {
-            "description": "[{script}]({edit}) (`{entity_id}`) está feito co blueprint `{blueprint}`. O blueprint ten partes que nunca poden funcionar, enchas o que enchas.\n\n{found}\n\nQue significa cada liña:\n\n- Unha acción que aparece con `response_variable` non dá ningunha resposta, así que pedirlla fai fallar o paso sempre. Quita `response_variable`.\n- Unha acción que aparece sen el só serve para dar unha resposta, así que chamala sen recollela fai fallar o paso sempre. Engade `response_variable: result` e usa o que contén.\n- `above` igual ou maior ca `below`: ningún valor cumpre nunca as dúas cousas, así que o disparador nunca se activa e a condición nunca se cumpre. Para un rango, fai que `above` sexa menor ca `below`. Se buscas por debaixo dun valor ou por riba doutro, usa dous disparadores, ou unha condición `or`.\n- `color_temp` ou `kelvin`: as luces xa non aceptan ningún dos dous, así que a acción de luz falla. Usa `color_temp_kelvin`, en kelvin.\n\nIsto non é algo que cambiar no propio script. Busca unha versión máis recente do blueprint, ou avisa o seu autor. Se te manexas con YAML, tamén podes [cambiar o blueprint](/config/blueprint/dashboard) pola túa conta.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) está feito co blueprint `{blueprint}`. O blueprint ten partes que nunca poden funcionar, enchas o que enchas.\n\n{found}\n\nQue significa cada liña:\n\n- Unha acción que aparece con `response_variable` non dá ningunha resposta, así que pedirlla fai fallar o paso sempre. Quita `response_variable`.\n- Unha acción que aparece sen el só serve para dar unha resposta, así que chamala sen recollela fai fallar o paso sempre. Engade `response_variable: result` e usa o que contén.\n- `above` igual ou maior ca `below`: ningún valor cumpre nunca as dúas cousas, así que o disparador nunca se activa e a condición nunca se cumpre. Para un rango, fai que `above` sexa menor ca `below`. Se buscas por debaixo dun valor ou por riba doutro, usa dous disparadores, ou unha condición `or`.\n- `color_temp` ou `kelvin`: as luces xa non aceptan ningún dos dous, así que a acción de luz falla. Usa `color_temp_kelvin`, en kelvin.\n\nIsto non é algo que cambiar no propio script. Busca unha versión máis recente do blueprint, ou avisa o seu autor. Se te manexas con YAML, tamén podes [cambiar o blueprint](/config/blueprint/dashboard) pola túa conta.\n\nSpook O teu colega.",
             "title": "O blueprint de {script} ten partes que nunca poden funcionar"
         },
         "script_settings_that_do_nothing": {
-            "description": "[{script}]({edit}) (`{entity_id}`) ten axustes que non fan nada. Non se estraga nada, pero non fan o que din.\n\n{found}\n\nQue significa cada liña:\n\n- `max` só conta con `mode: queued` ou `mode: parallel`.\n- `continue_on_timeout` só conta cando a espera ten un `timeout`. Sen el, a espera nunca se esgota.\n\n[Edita o script]({edit}) e escolle o modo que querías, ponlle un tempo límite á espera, ou quita o axuste.\n\nEstá ben así? Desactiva esta comprobación na páxina de Comprobacións. A comprobación de partes que nunca poden funcionar segue activada.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) ten axustes que non fan nada. Non se estraga nada, pero non fan o que din.\n\n{found}\n\nQue significa cada liña:\n\n- `max` só conta con `mode: queued` ou `mode: parallel`.\n- `continue_on_timeout` só conta cando a espera ten un `timeout`. Sen el, a espera nunca se esgota.\n\n[Edita o script]({edit}) e escolle o modo que querías, ponlle un tempo límite á espera, ou quita o axuste.\n\nEstá ben así? Desactiva esta comprobación na páxina de Comprobacións. A comprobación de partes que nunca poden funcionar segue activada.\n\nSpook O teu colega.",
             "title": "{script} ten axustes que non fan nada"
         },
         "script_settings_that_do_nothing_blueprint": {
-            "description": "[{script}]({edit}) (`{entity_id}`) está feito co blueprint `{blueprint}`. O blueprint ten axustes que non fan nada, enchas o que enchas. Non se estraga nada, pero non fan o que din.\n\n{found}\n\nQue significa cada liña:\n\n- `max` só conta con `mode: queued` ou `mode: parallel`.\n- `continue_on_timeout` só conta cando a espera ten un `timeout`. Sen el, a espera nunca se esgota.\n\nIsto non é algo que cambiar no propio script. Busca unha versión máis recente do blueprint, ou avisa o seu autor. Se te manexas con YAML, tamén podes [cambiar o blueprint](/config/blueprint/dashboard) pola túa conta.\n\nEstá ben así? Desactiva esta comprobación na páxina de Comprobacións. A comprobación de partes que nunca poden funcionar segue activada.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) está feito co blueprint `{blueprint}`. O blueprint ten axustes que non fan nada, enchas o que enchas. Non se estraga nada, pero non fan o que din.\n\n{found}\n\nQue significa cada liña:\n\n- `max` só conta con `mode: queued` ou `mode: parallel`.\n- `continue_on_timeout` só conta cando a espera ten un `timeout`. Sen el, a espera nunca se esgota.\n\nIsto non é algo que cambiar no propio script. Busca unha versión máis recente do blueprint, ou avisa o seu autor. Se te manexas con YAML, tamén podes [cambiar o blueprint](/config/blueprint/dashboard) pola túa conta.\n\nEstá ben así? Desactiva esta comprobación na páxina de Comprobacións. A comprobación de partes que nunca poden funcionar segue activada.\n\nSpook O teu colega.",
             "title": "O blueprint de {script} ten axustes que non fan nada"
         },
         "script_unknown_entity_references_renamed": {
-            "description": "[{script}]({edit}) (`{entity_id}`) segue usando os nomes antigos de entidades que se renomearon.\n\n{entities}\n\nOs seus pasos están ben, pero Home Assistant só busca os nomes cando carga o script. Ata que o faga, estes pasos xa non poden chegar aos seus obxectivos.\n\n[Edita o script]({edit}), cambia algo pequeno, como a súa descrición, e garda. Reiniciar Home Assistant tamén funciona. Recargar non: iso omite un script que non cambiou.\n\nSpook 👻 O teu colega.",
+            "description": "[{script}]({edit}) (`{entity_id}`) segue usando os nomes antigos de entidades que se renomearon.\n\n{entities}\n\nOs seus pasos están ben, pero Home Assistant só busca os nomes cando carga o script. Ata que o faga, estes pasos xa non poden chegar aos seus obxectivos.\n\n[Edita o script]({edit}), cambia algo pequeno, como a súa descrición, e garda. Reiniciar Home Assistant tamén funciona. Recargar non: iso omite un script que non cambiou.\n\nSpook O teu colega.",
             "title": "{script} segue usando nomes de antes dun cambio de nome"
         },
         "user_issue_not_fixable": {
@@ -2445,10 +2445,10 @@
                 "label": "Escolle unha cor"
             },
             "format": {
-                "label": "👻 Dar formato ao modelo"
+                "label": "Dar formato ao modelo"
             },
             "problems": {
-                "label": "👻 Amosar {count} problemas atopados"
+                "label": "Amosar {count} problemas atopados"
             },
             "action_help": {
                 "required": "Obrigatorio",
@@ -11247,7 +11247,7 @@
             "message": "Indica un mínimo, un máximo ou un paso que cambiar."
         },
         "spooked": {
-            "message": "Bu! 👻"
+            "message": "Bu!"
         },
         "time_zone_in_yaml": {
             "message": "Non se pode cambiar o fuso horario a {time_zone}: os axustes xerais deste Home Assistant están definidos en configuration.yaml, baixo `homeassistant:`. Cámbiao alí, ou quita eses axustes de configuration.yaml para cambialos nos axustes e con esta acción."

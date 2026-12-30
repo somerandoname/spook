@@ -53,7 +53,7 @@
       "source": "65c18505d8a11ceb",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Disable a user 👻": "Home Assistant Core Integration: Desativar um usuário 👻",
+        "Home Assistant Core Integration: Disable a user": "Home Assistant Core Integration: Desativar um usuário",
         "User ID": "ID do usuário",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -86,7 +86,7 @@
       "source": "768ff0b7c0c563a4",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Enable a user 👻": "Home Assistant Core Integration: Ativar um usuário 👻",
+        "Home Assistant Core Integration: Enable a user": "Home Assistant Core Integration: Ativar um usuário",
         "User ID": "ID do usuário",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -119,7 +119,7 @@
         "People": "Pessoas",
         "Include system users": "Incluir usuários do sistema",
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: List users 👻": "Home Assistant Core Integration: Listar usuários 👻",
+        "Home Assistant Core Integration: List users": "Home Assistant Core Integration: Listar usuários",
         "Response variable": "Variável de resposta",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -146,7 +146,7 @@
       "source": "3bd8178c6ed843be",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: List sessions 👻": "Home Assistant Core Integration: Listar sessões 👻",
+        "Home Assistant Core Integration: List sessions": "Home Assistant Core Integration: Listar sessões",
         "User ID": "ID do usuário",
         "Response variable": "Variável de resposta",
         "Save": "Salvar",
@@ -176,7 +176,7 @@
       "source": "8d463054e4cac21a",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Sign out a session 👻": "Home Assistant Core Integration: Encerrar uma sessão 👻",
+        "Home Assistant Core Integration: Sign out a session": "Home Assistant Core Integration: Encerrar uma sessão",
         "Session ID": "ID da sessão",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -204,7 +204,7 @@
       "glossary": {
         "Include long-lived access tokens": "Incluir tokens de acesso de longa duração",
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Sign out a user 👻": "Home Assistant Core Integration: Fazer logout de um usuário 👻",
+        "Home Assistant Core Integration: Sign out a user": "Home Assistant Core Integration: Fazer logout de um usuário",
         "User ID": "ID do usuário",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -233,7 +233,7 @@
         "Settings": "Configurações",
         "People": "Pessoas",
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Update a user 👻": "Home Assistant Core Integration: Atualizar um usuário 👻",
+        "Home Assistant Core Integration: Update a user": "Home Assistant Core Integration: Atualizar um usuário",
         "User ID": "ID do usuário",
         "Name": "Nome",
         "Administrator": "Administrador",
@@ -264,7 +264,7 @@
       "source": "8127976050c01b8a",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Set a user's language 👻": "Home Assistant Core Integration: Definir o idioma de um usuário 👻",
+        "Home Assistant Core Integration: Set a user's language": "Home Assistant Core Integration: Definir o idioma de um usuário",
         "User ID": "ID do usuário",
         "Language": "Idioma",
         "Save": "Salvar",

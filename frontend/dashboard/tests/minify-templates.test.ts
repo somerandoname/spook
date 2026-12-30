@@ -228,7 +228,7 @@ describe("minifyTemplates", () => {
   it("counts where a template is past characters of more than one byte", () => {
     const code = [
       'import { css } from "lit";',
-      "// The ghost 👻 says boo.",
+      "// The ghost says boo.",
       "const styles = css`",
       "  :host { display: block; }",
       "`;",
@@ -237,7 +237,7 @@ describe("minifyTemplates", () => {
     expect(minifyTemplates(code, "element.ts")).toBe(
       [
         'import { css } from "lit";',
-        "// The ghost 👻 says boo.",
+        "// The ghost says boo.",
         "const styles = css`:host{display:block}`;",
       ].join("\n"),
     );

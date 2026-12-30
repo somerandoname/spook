@@ -25,7 +25,7 @@ test("package and root groups retain script IDs and exact alias and action offse
     lighting:
       script:
         evening:
-          alias: Night 🌙
+          alias: Night
           sequence:
             - action: light.turn_off
 automation kitchen:
@@ -45,7 +45,7 @@ script: !include scripts.yaml
   assert.equal(script.detail, "evening");
   assert.equal(
     text.slice(script.selectionStart, script.selectionEnd),
-    "Night 🌙",
+    "Night",
   );
   assert.ok(text.slice(script.start, script.end).startsWith("evening:"));
   const action = script.children[0].children[0];

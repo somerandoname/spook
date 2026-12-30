@@ -43,7 +43,7 @@
       "source": "0ee74d4b1ec3afc1",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Number: Decrease value 👻": "Nummer: Waarde verminderen 👻",
+        "Number: Decrease value": "Nummer: Waarde verminderen",
         "Targets": "Doelen",
         "Amount": "Hoeveelheid",
         "Save": "Opslaan",
@@ -67,7 +67,7 @@
       "source": "6fe51e37f178c6bc",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Number: Increase value 👻": "Nummer: Waarde verhogen 👻",
+        "Number: Increase value": "Nummer: Waarde verhogen",
         "Targets": "Doelen",
         "Amount": "Hoeveelheid",
         "Save": "Opslaan",
@@ -90,7 +90,7 @@
       "source": "ae8c85f9bb68f620",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Number: Set maximum value 👻": "Nummer: Maximumwaarde instellen 👻",
+        "Number: Set maximum value": "Nummer: Maximumwaarde instellen",
         "Targets": "Doelen",
         "Save": "Opslaan",
         "action": "actie",
@@ -108,7 +108,7 @@
       "source": "f701dde5d850c64d",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Number: Set minimum value 👻": "Nummer: Minimumwaarde instellen 👻",
+        "Number: Set minimum value": "Nummer: Minimumwaarde instellen",
         "Targets": "Doelen",
         "Save": "Opslaan",
         "action": "actie",
@@ -127,7 +127,7 @@
       "glossary": {
         "Unit of measurement": "Meeteenheid",
         "Add action": "Actie toevoegen",
-        "Number: Set unit of measurement 👻": "Nummer: Meeteenheid instellen 👻",
+        "Number: Set unit of measurement": "Nummer: Meeteenheid instellen",
         "Entity": "Entiteit",
         "Save": "Opslaan",
         "Attribute": "Attribuut",

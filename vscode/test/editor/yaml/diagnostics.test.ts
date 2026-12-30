@@ -7,7 +7,7 @@ import {
 } from "../../../src/editor/yaml/diagnostics.ts";
 
 test("parser errors have editor offsets and suppress unrelated structural errors", () => {
-  const text = "alias: 👻\r\nalias: duplicate";
+  const text = "alias:\r\nalias: duplicate";
   const issues = diagnostics(text, "automation");
   assert.equal(issues.length, 1);
   assert.equal(issues[0].start, text.lastIndexOf("alias"));

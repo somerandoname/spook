@@ -54,7 +54,7 @@
       "source": "0f6b5d48af152675",
       "glossary": {
         "Add action": "アクションを追加",
-        "Dashboards: Get configuration 👻": "Dashboards: 設定を取得 👻",
+        "Dashboards: Get configuration": "Dashboards: 設定を取得",
         "Dashboard": "ダッシュボード",
         "Response variable": "応答変数",
         "Save": "保存",
@@ -95,7 +95,7 @@
       "source": "5dc3a6f65db9866c",
       "glossary": {
         "Add action": "アクションを追加",
-        "Dashboards: Save configuration 👻": "Dashboards: 設定を保存 👻",
+        "Dashboards: Save configuration": "Dashboards: 設定を保存",
         "Dashboard": "ダッシュボード",
         "Configuration": "設定",
         "Save": "保存",
@@ -142,7 +142,7 @@
       "source": "0178302186971892",
       "glossary": {
         "Add action": "アクションを追加",
-        "Dashboards: Create a dashboard 👻": "Dashboards: ダッシュボードを作成 👻",
+        "Dashboards: Create a dashboard": "Dashboards: ダッシュボードを作成",
         "URL path": "URL パス",
         "Title": "タイトル",
         "Icon": "アイコン",
@@ -191,7 +191,7 @@
       "source": "7b3b434b4f3bf8b3",
       "glossary": {
         "Add action": "アクションを追加",
-        "Dashboards: Delete a dashboard 👻": "Dashboards: ダッシュボードを削除 👻",
+        "Dashboards: Delete a dashboard": "Dashboards: ダッシュボードを削除",
         "Dashboard": "ダッシュボード",
         "Save": "保存",
         "Attribute": "属性",
@@ -237,7 +237,7 @@
         "Settings": "設定",
         "Dashboards": "ダッシュボード",
         "Add action": "アクションを追加",
-        "Dashboards: Add a resource 👻": "Dashboards: リソースを追加 👻",
+        "Dashboards: Add a resource": "Dashboards: リソースを追加",
         "URL": "URL",
         "Type": "タイプ",
         "Save": "保存",
@@ -282,7 +282,7 @@
         "Settings": "設定",
         "Dashboards": "ダッシュボード",
         "Add action": "アクションを追加",
-        "Dashboards: Remove a resource 👻": "Dashboards: リソースを削除 👻",
+        "Dashboards: Remove a resource": "Dashboards: リソースを削除",
         "URL": "URL",
         "Save": "保存",
         "Attribute": "属性",

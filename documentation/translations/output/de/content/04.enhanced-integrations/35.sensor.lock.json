@@ -41,7 +41,7 @@
       "glossary": {
         "Display precision": "Anzeigegenauigkeit",
         "Add action": "Aktion hinzufügen",
-        "Sensor: Set display precision 👻": "Sensor: Anzeigegenauigkeit festlegen 👻",
+        "Sensor: Set display precision": "Sensor: Anzeigegenauigkeit festlegen",
         "Entity": "Entität",
         "Save": "Speichern",
         "Attribute": "Attribut",
@@ -67,7 +67,7 @@
       "glossary": {
         "Unit of measurement": "Maßeinheit",
         "Add action": "Aktion hinzufügen",
-        "Sensor: Set unit of measurement 👻": "Sensor: Maßeinheit festlegen 👻",
+        "Sensor: Set unit of measurement": "Sensor: Maßeinheit festlegen",
         "Entity": "Entität",
         "Save": "Speichern",
         "Attribute": "Attribut",

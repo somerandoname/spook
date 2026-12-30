@@ -5,7 +5,7 @@ import { partLinks } from "../../../src/editor/dashboards/part-links.ts";
 
 test("related links preserve source order and literal ranges across nested dashboard slots", () => {
   const text = `views:
-  - title: 🏡
+  - title:
     theme: "Quiet night"
     subview: true
     back_path: '/main/entrée/?private=yes#fragment'

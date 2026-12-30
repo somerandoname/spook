@@ -55,7 +55,7 @@
       "source": "880e4c90402e1eb2",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Create a floor 👻": "Home Assistant Core Integration: Criar um andar 👻",
+        "Home Assistant Core Integration: Create a floor": "Home Assistant Core Integration: Criar um andar",
         "Name": "Nome",
         "Icon": "Ícone",
         "Level": "Nível",
@@ -85,7 +85,7 @@
       "source": "b1ad1f41d72a5747",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Update a floor 👻": "Home Assistant Core Integration: Atualizar um andar 👻",
+        "Home Assistant Core Integration: Update a floor": "Home Assistant Core Integration: Atualizar um andar",
         "Floor ID": "ID do andar",
         "Name": "Nome",
         "Aliases": "Aliases",
@@ -117,7 +117,7 @@
       "source": "7a87c0eda856715b",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Delete a floor 👻": "Home Assistant Core Integration: Excluir um andar 👻",
+        "Home Assistant Core Integration: Delete a floor": "Home Assistant Core Integration: Excluir um andar",
         "Floor ID": "ID do andar",
         "Save": "Salvar",
         "Attribute": "Atributo",
@@ -144,7 +144,7 @@
       "source": "7aebdc9968b31b09",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Add an alias to a floor 👻": "Home Assistant Core Integration: Adicionar um alias a um andar 👻",
+        "Home Assistant Core Integration: Add an alias to a floor": "Home Assistant Core Integration: Adicionar um alias a um andar",
         "Floor ID": "ID do andar",
         "Alias": "Alias",
         "Save": "Salvar",
@@ -172,7 +172,7 @@
       "source": "7a7df9e86d9f2a3e",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Remove an alias from a floor 👻": "Home Assistant Core Integration: Remover um alias de um andar 👻",
+        "Home Assistant Core Integration: Remove an alias from a floor": "Home Assistant Core Integration: Remover um alias de um andar",
         "Floor ID": "ID do andar",
         "Alias": "Alias",
         "Save": "Salvar",
@@ -200,7 +200,7 @@
       "source": "e312d902165c252d",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Sets aliases for a floor 👻": "Home Assistant Core Integration: Definir os aliases de um andar 👻",
+        "Home Assistant Core Integration: Sets aliases for a floor": "Home Assistant Core Integration: Definir os aliases de um andar",
         "Floor ID": "ID do andar",
         "Aliases": "Aliases",
         "Save": "Salvar",
@@ -228,7 +228,7 @@
       "source": "c9088a655007aa1d",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Add an area to a floor 👻": "Home Assistant Core Integration: Adicionar uma área a um andar 👻",
+        "Home Assistant Core Integration: Add an area to a floor": "Home Assistant Core Integration: Adicionar uma área a um andar",
         "Floor ID": "ID do andar",
         "Area ID": "ID da área",
         "Save": "Salvar",
@@ -257,7 +257,7 @@
       "source": "7c67d4062ae900fd",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Core Integration: Remove an area from a floor 👻": "Home Assistant Core Integration: Remover uma área de um andar 👻",
+        "Home Assistant Core Integration: Remove an area from a floor": "Home Assistant Core Integration: Remover uma área de um andar",
         "Area ID": "ID da área",
         "Save": "Salvar",
         "Attribute": "Atributo",

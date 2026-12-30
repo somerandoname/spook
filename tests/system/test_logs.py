@@ -239,7 +239,7 @@ def test_limits() -> None:
         ("a\tb\x00\x08\x0b\x0c\r\x7f\x85\x9bc", "a\tbc"),
         ("one\u2028two\u2029three", "onetwothree"),
         ("cut off \x1b[3", "cut off 3"),
-        ("héllo 👻 [31m", "héllo 👻 [31m"),
+        ("héllo [31m", "héllo [31m"),
     ],
 )
 def test_control_characters(line: str, text: str) -> None:

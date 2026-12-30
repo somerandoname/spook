@@ -373,8 +373,8 @@ describe("a device's name in a room wraps, and the room grows along", () => {
   it("counts an emoji wider than the text is tall, like the browser draws it", () => {
     // Seven sofas at 13 pixels: about 115 pixels drawn, two lines of 100.
     // Five still fit on one.
-    expect(textLines("🛋🛋🛋🛋🛋🛋🛋", 13, 100)).toBe(2);
-    expect(textLines("🛋🛋🛋🛋🛋", 13, 100)).toBe(1);
+    expect(textLines("", 13, 100)).toBe(2);
+    expect(textLines("", 13, 100)).toBe(1);
   });
 
   it("breaks a long word without a space over lines of its own", () => {

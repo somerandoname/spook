@@ -15,7 +15,7 @@
 # its second orange: yellow at night, orange by day. Their comment gray is
 # too faint for text, so secondary text is their lighter gray, a touch
 # lighter at night and darker by day. Grayed-out text is exempt.
-One Dark 👻:
+One Dark:
   # Blue, One Light's, at step 40, and the steps of the frontend around
   # it, for light mode. Dark mode has its own, below: One Dark's blue. Step
   # 40 is links and small text in light mode.

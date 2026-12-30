@@ -13,7 +13,7 @@ function calls(text: string, kind: ValidationSection["kind"] = "script") {
 
 test("direct and background calls use absolute UTF-16 ranges inside quotes", () => {
   const text = `automation:
-  - alias: 🌙
+  - alias:
     triggers: !include triggers.yaml
     actions:
       - choose:

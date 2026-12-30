@@ -63,7 +63,7 @@
       "glossary": {
         "Add device": "Apparaat toevoegen",
         "Add action": "Actie toevoegen",
-        "Energy: Add an individual device 👻": "Energie: Een individueel apparaat toevoegen 👻",
+        "Energy: Add an individual device": "Energie: Een individueel apparaat toevoegen",
         "Device energy consumption": "Energieverbruik van het apparaat",
         "Display name": "Weergavenaam",
         "Device power consumption": "Stroomverbruik van het apparaat",
@@ -94,7 +94,7 @@
       "source": "cebe445f669b0856",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Energy: Remove an individual device 👻": "Energie: Een individueel apparaat verwijderen 👻",
+        "Energy: Remove an individual device": "Energie: Een individueel apparaat verwijderen",
         "Device energy consumption": "Energieverbruik van het apparaat",
         "Save": "Opslaan",
         "Attribute": "Attribuut",

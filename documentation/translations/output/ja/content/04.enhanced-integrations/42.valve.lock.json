@@ -40,7 +40,7 @@
       "source": "3f38d4fb956008c5",
       "glossary": {
         "Add action": "アクションを追加",
-        "Valve: Increase position 👻": "バルブ: 位置を上げる 👻",
+        "Valve: Increase position": "バルブ: 位置を上げる",
         "Targets": "対象",
         "Step": "ステップ",
         "Save": "保存",
@@ -79,7 +79,7 @@
       "source": "fc29e219a79712df",
       "glossary": {
         "Add action": "アクションを追加",
-        "Valve: Decrease position 👻": "バルブ: 位置を下げる 👻",
+        "Valve: Decrease position": "バルブ: 位置を下げる",
         "Targets": "対象",
         "Step": "ステップ",
         "Save": "保存",

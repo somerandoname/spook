@@ -192,7 +192,7 @@ test("what the home keeps closed has a lock and the reason, and is asked for nev
   const entries = await provider.readDirectory(root);
   assert.ok(entries.some(([name]: [string]) => name === ".storage"));
   const shown = state.decorations.provideFileDecoration(at(".storage"));
-  assert.equal(shown.badge, "🔒");
+  assert.equal(shown.badge, "");
   assert.match(shown.tooltip, /^Closed: Home Assistant keeps its own settings/);
   assert.equal(
     state.decorations.provideFileDecoration(at("configuration.yaml")),
@@ -1712,7 +1712,7 @@ test("unsaved text that VS Code drops before a delete is still unsaved after it"
 
   await t.test("somebody types on at that moment", async () => {
     const { server, view, doc, work } = await open();
-    view.show(doc, "\n\n😀: mine\n");
+    view.show(doc, "\n\n: mine\n");
     const { edit } = view.state;
     const seen: string[] = [];
     view.state.edit = (edits: unknown) => {
@@ -1723,8 +1723,8 @@ test("unsaved text that VS Code drops before a delete is still unsaved after it"
     };
     await assert.rejects(view.over("www/a.yaml", work.deleting), refused);
     assert.equal(server.text("www/a.yaml"), "a: 1\n");
-    assert.deepEqual(seen, ["\n\n😀: mine\nmore"]);
-    assert.deepEqual([doc.text, doc.isDirty], ["\n\n😀: mine\nmore", true]);
+    assert.deepEqual(seen, ["\n\n: mine\nmore"]);
+    assert.deepEqual([doc.text, doc.isDirty], ["\n\n: mine\nmore", true]);
   });
 
   await t.test("the folder it is in", async () => {

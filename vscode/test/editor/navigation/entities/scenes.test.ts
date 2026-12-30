@@ -10,7 +10,7 @@ function definitions(text: string, area = "scene", path = "scenes.yaml") {
 
 test("preserve literal IDs, duplicates and UTF-16 ranges for included scenes", () => {
   const text = [
-    "# 👻",
+    "#",
     "- id: '0003'",
     "  name: Film",
     "  entities: {light.room: off}",

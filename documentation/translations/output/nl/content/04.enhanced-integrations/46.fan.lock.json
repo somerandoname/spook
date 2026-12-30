@@ -42,7 +42,7 @@
       "source": "8103c0345986d5cd",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Fan: Turn on for 👻": "Ventilator: Aanzetten voor 👻",
+        "Fan: Turn on for": "Ventilator: Aanzetten voor",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Save": "Opslaan",
@@ -68,7 +68,7 @@
       "source": "ac7e126eb5d509b3",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Fan: Turn off for 👻": "Ventilator: Uitzetten voor 👻",
+        "Fan: Turn off for": "Ventilator: Uitzetten voor",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Save": "Opslaan",
@@ -94,8 +94,8 @@
       "source": "fd0558c7eb4fa33c",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Fan: Next preset mode 👻": "Ventilator: Volgende voorinstelling 👻",
-        "Fan: Previous preset mode 👻": "Ventilator: Vorige voorinstelling 👻",
+        "Fan: Next preset mode": "Ventilator: Volgende voorinstelling",
+        "Fan: Previous preset mode": "Ventilator: Vorige voorinstelling",
         "Targets": "Doelen",
         "Cycle": "Cyclisch",
         "Options": "Opties",

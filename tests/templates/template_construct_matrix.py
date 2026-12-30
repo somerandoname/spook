@@ -5205,7 +5205,7 @@ ROBUSTNESS_ROWS: tuple[Construct, ...] = (
     Construct(
         "unicode_around_a_lookup",
         Family.ROBUSTNESS,
-        "🌡️ {{ states('sensor.outdoor_temperature') }} °C",
+        "{{ states('sensor.outdoor_temperature') }} °C",
         entities=right("sensor.outdoor_temperature"),
     ),
     Construct(

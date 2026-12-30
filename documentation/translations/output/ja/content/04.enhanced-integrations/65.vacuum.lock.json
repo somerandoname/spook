@@ -48,8 +48,8 @@
       "source": "63cd3b99c097b573",
       "glossary": {
         "Add action": "アクションを追加",
-        "Vacuum: Next fan speed 👻": "掃除機: 次のファン速度 👻",
-        "Vacuum: Previous fan speed 👻": "掃除機: 前のファン速度 👻",
+        "Vacuum: Next fan speed": "掃除機: 次のファン速度",
+        "Vacuum: Previous fan speed": "掃除機: 前のファン速度",
         "Targets": "対象",
         "Cycle": "循環",
         "Options": "オプション",
@@ -94,7 +94,7 @@
       "source": "121956c27a722513",
       "glossary": {
         "Add action": "アクションを追加",
-        "Vacuum: Get segments 👻": "掃除機: セグメントを取得 👻",
+        "Vacuum: Get segments": "掃除機: セグメントを取得",
         "Targets": "対象",
         "Response variable": "応答変数",
         "Save": "保存",

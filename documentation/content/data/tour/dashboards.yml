@@ -8,7 +8,7 @@ menu:
   description: Cards, themes and icons. No YAML.
 
 hero:
-  headline: Right there, on your dashboard 👻
+  headline: Right there, on your dashboard
   title: Everything that needs you, on one page.
   description: Low batteries, devices that dropped off, an integration that failed, an automation on snooze. The Spook dashboard puts them together and fills itself. Add it, and there is nothing to set up. A card with nothing to say is not there.
   screenshot: spook-dashboard
@@ -38,7 +38,7 @@ sections:
     alt: A dashboard in Home Assistant wearing the Spook theme, with the lights of the living room, the kitchen and upstairs in tiles.
     features:
       - title: Easy to spot
-        description: Every one of them ends in 👻, so you find them in the theme picker straight away.
+        description: Every one of them ends in, so you find them in the theme picker straight away.
         icon: i-mdi-palette-outline
       - title: For your eyes
         description: High contrast, colour blind, dimmed and midnight versions, for your eyes and your screen.

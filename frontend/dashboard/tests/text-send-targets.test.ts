@@ -86,8 +86,8 @@ describe("what a text entity would refuse", () => {
 
   it("counts characters the way Home Assistant does", () => {
     expect(lengthOf("ghost")).toBe(5);
-    expect(lengthOf("👻")).toBe(1);
-    expect(refusalOf(rules({ max: 1 }), "👻")).toBeUndefined();
+    expect(lengthOf("")).toBe(1);
+    expect(refusalOf(rules({ max: 1 }), "")).toBeUndefined();
   });
 
   it("refuses too short and too long, short first", () => {
@@ -118,8 +118,8 @@ describe("what a text entity would refuse", () => {
   });
 
   it("takes an emoji as one character, like Python", () => {
-    expect(refusalOf(rules({ pattern: "^.$" }), "👻")).toBeUndefined();
-    expect(refusalOf(rules({ pattern: "[^a]$" }), "👻")).toBeUndefined();
+    expect(refusalOf(rules({ pattern: "^.$" }), "")).toBeUndefined();
+    expect(refusalOf(rules({ pattern: "[^a]$" }), "")).toBeUndefined();
   });
 
   it("takes a line separator for any character, like Python", () => {

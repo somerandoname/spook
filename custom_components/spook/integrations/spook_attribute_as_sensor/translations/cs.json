@@ -20,7 +20,7 @@
                     "unit_of_measurement": "Jednotka, ve které atribut je. Nepovinné."
                 },
                 "description": "Vyberte atribut. Když necháte zbytek prázdný, senzor převezme atribut tak, jak je, včetně textu. Když vyplníte jednotku, třídu zařízení nebo třídu stavu, bude obsahovat číslo.",
-                "title": "Atribut jako senzor 👻"
+                "title": "Atribut jako senzor"
             },
             "user": {
                 "data": {
@@ -31,7 +31,7 @@
                     "entity_id": "Entita, která má daný atribut. Atribut vyberete v dalším kroku."
                 },
                 "description": "Tento pomocník udělá z jednoho atributu entity samostatný senzor. Třeba z teploty, na kterou je nastavený termostat, nebo z cílové hodnoty, kterou právě teď chce plán. Pokud chcete, i s jednotkou, třídou zařízení a dlouhodobými statistikami.",
-                "title": "Atribut jako senzor 👻"
+                "title": "Atribut jako senzor"
             }
         }
     },
@@ -57,9 +57,9 @@
                     "state_class": "Nastavte, pokud chcete uchovávat dlouhodobé statistiky. Senzor pak přijímá jen čísla. Nepovinné.",
                     "unit_of_measurement": "Jednotka, ve které atribut je. Nepovinné."
                 },
-                "title": "Atribut jako senzor 👻"
+                "title": "Atribut jako senzor"
             }
         }
     },
-    "title": "Atribut jako senzor 👻"
+    "title": "Atribut jako senzor"
 }

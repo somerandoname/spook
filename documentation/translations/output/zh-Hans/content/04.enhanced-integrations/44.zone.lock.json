@@ -46,7 +46,7 @@
       "source": "e98086016572884f",
       "glossary": {
         "Add action": "添加动作",
-        "Zone: Create a zone 👻": "Zone: 创建地点 👻",
+        "Zone: Create a zone": "Zone: 创建地点",
         "Name": "名称",
         "Latitude": "纬度",
         "Longitude": "经度",
@@ -93,7 +93,7 @@
       "source": "745bc50f98baac46",
       "glossary": {
         "Add action": "添加动作",
-        "Zone: Update a zone 👻": "Zone: 更新地点 👻",
+        "Zone: Update a zone": "Zone: 更新地点",
         "Entity ID": "实体 ID",
         "Latitude": "纬度",
         "Longitude": "经度",
@@ -139,7 +139,7 @@
       "source": "612717d00ca0d26b",
       "glossary": {
         "Add action": "添加动作",
-        "Zone: Delete a zone 👻": "Zone: 删除地点 👻",
+        "Zone: Delete a zone": "Zone: 删除地点",
         "Entity ID": "实体 ID",
         "Save": "保存",
         "Attribute": "属性",

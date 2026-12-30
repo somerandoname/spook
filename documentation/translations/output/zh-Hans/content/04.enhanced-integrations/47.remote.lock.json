@@ -43,7 +43,7 @@
       "source": "35511680723a71b4",
       "glossary": {
         "Add action": "添加动作",
-        "Remote: Turn on for 👻": "遥控: 开启一段时间 👻",
+        "Remote: Turn on for": "遥控: 开启一段时间",
         "Targets": "目标",
         "Duration": "持续时间",
         "Save": "保存",
@@ -85,7 +85,7 @@
       "source": "64cbbfcffcdda537",
       "glossary": {
         "Add action": "添加动作",
-        "Remote: Turn off for 👻": "遥控: 关闭一段时间 👻",
+        "Remote: Turn off for": "遥控: 关闭一段时间",
         "Targets": "目标",
         "Duration": "持续时间",
         "Save": "保存",
@@ -127,8 +127,8 @@
       "source": "12f050cf91e8d634",
       "glossary": {
         "Add action": "添加动作",
-        "Remote: Next activity 👻": "遥控: 下一个活动 👻",
-        "Remote: Previous activity 👻": "遥控: 上一个活动 👻",
+        "Remote: Next activity": "遥控: 下一个活动",
+        "Remote: Previous activity": "遥控: 上一个活动",
         "Targets": "目标",
         "Cycle": "循环",
         "Options": "选项",

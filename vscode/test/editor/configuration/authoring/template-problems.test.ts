@@ -21,7 +21,7 @@ function problems(text: string) {
 }
 
 test("suggest fixes on the original keys without exposing values or repeating missing state warnings", () => {
-  const text = `# 👻
+  const text = `#
 - sensors:
     - state: 42
 - sensor:
@@ -154,7 +154,7 @@ test("route template errors to their file offsets across includes and packages",
     ["package", "template kitchen: "],
     ["template", "- "],
   ]) {
-    const source = "# 👻\r\n" + prefix + block;
+    const source = "#\r\n" + prefix + block;
     const issues = configurationTemplateProblems(
       parseDocument(source).contents,
       area,

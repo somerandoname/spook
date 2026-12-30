@@ -20,7 +20,7 @@
                     "source": "Un capteur dont la valeur ne fait que monter, comme le nombre total d'heures de marche d'une pompe à chaleur. C'est lui qui compte, à la place des jours du calendrier. Facultatif."
                 },
                 "description": "Une tâche qui revient, comme changer le filtre à air tous les 90 jours. Vous obtenez un capteur qui dit quand il faut la faire, et un bouton sur lequel appuyer quand c'est fait.",
-                "title": "Tâche récurrente 👻"
+                "title": "Tâche récurrente"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Recommencer à compter une fois la tâche faite, ou garder un rythme régulier.",
                     "source": "Un capteur dont la valeur ne fait que monter, comme le nombre total d'heures de marche d'une pompe à chaleur. C'est lui qui compte, à la place des jours du calendrier. Facultatif."
                 },
-                "title": "Tâche récurrente 👻"
+                "title": "Tâche récurrente"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Tâche récurrente 👻"
+    "title": "Tâche récurrente"
 }

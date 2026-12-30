@@ -346,9 +346,9 @@ Una acción es algo que una automatización hace por ti, como encender una luz. 
 | Instalar todas las actualizaciones de una vez, menos la del propio Home Assistant     | [`update.install_all`](/update#install-all-updates)                    |
 | Dejar entrar otra vez a tu propio móvil después de demasiadas contraseñas mal puestas | [`http.unban_ip`](/http#unban-ip-address)                              |
 
-Las encuentras en el editor de automatización, entre todas las demás. Las que llevan un 👻 detrás del nombre son de Spook.
+Las encuentras en el editor de automatización, entre todas las demás. Las que llevan un detrás del nombre son de Spook.
 
-::screenshot{name="action-light-fade" alt="La herramienta Acciones con Transición gradual 👻 elegida y rellenada con un ejemplo."}
+::screenshot{name="action-light-fade" alt="La herramienta Acciones con Transición gradual elegida y rellenada con un ejemplo."}
 Esta sube el brillo de la lámpara del dormitorio, despacio, durante media hora. Sin nada de código.
 
 ::

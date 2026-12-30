@@ -20,7 +20,7 @@
                     "source": "Ein Sensor, der hochzählt, zum Beispiel die gesamten Betriebsstunden einer Wärmepumpe. Dann zählt er statt der Tage im Kalender. Optional."
                 },
                 "description": "Eine Aufgabe, die immer wiederkommt, zum Beispiel alle 90 Tage den Luftfilter wechseln. Du bekommst einen Sensor, der sagt, wann sie fällig ist, und einen Button zum Drücken, wenn sie erledigt ist.",
-                "title": "Wiederkehrende Aufgabe 👻"
+                "title": "Wiederkehrende Aufgabe"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Neu zu zählen beginnen, wenn es erledigt ist, oder einen festen Rhythmus einhalten.",
                     "source": "Ein Sensor, der hochzählt, zum Beispiel die gesamten Betriebsstunden einer Wärmepumpe. Dann zählt er statt der Tage im Kalender. Optional."
                 },
-                "title": "Wiederkehrende Aufgabe 👻"
+                "title": "Wiederkehrende Aufgabe"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Wiederkehrende Aufgabe 👻"
+    "title": "Wiederkehrende Aufgabe"
 }

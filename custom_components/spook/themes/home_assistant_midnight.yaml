@@ -7,7 +7,7 @@
 # Assistant's own dark mode. Black is darker than every background it
 # replaces, so no text reads worse than in Home Assistant's own dark mode.
 # Light mode is Home Assistant's own: midnight is for the dark.
-Home Assistant Midnight 👻:
+Home Assistant Midnight:
   modes:
     light: {}
     dark:

@@ -3,14 +3,14 @@ repos:
   - repo: local
     hooks:
       - id: ruff-check
-        name: 🐶 Ruff Linter
+        name: Ruff Linter
         language: system
         types: [python]
         entry: uv run ruff check --fix
         require_serial: true
         stages: [pre-commit, pre-push, manual]
       - id: ruff-format
-        name: 🐶 Ruff Formatter
+        name: Ruff Formatter
         language: system
         types: [python]
         entry: uv run ruff format
@@ -22,12 +22,12 @@ repos:
         types: [json]
         entry: uv run check-json
       - id: check-toml
-        name: ✅ Check TOML files
+        name: Check TOML files
         language: system
         types: [toml]
         entry: uv run check-toml
       - id: check-yaml
-        name: ✅ Check YAML files
+        name: Check YAML files
         language: system
         types: [yaml]
         # A corpus case is two documents with Home Assistant's own tags in
@@ -38,18 +38,18 @@ repos:
         exclude: ^(tests/corpus/|documentation/screenshots/seed(-broken)?/)
         entry: uv run check-yaml
       - id: zizmor
-        name: 🌈 Check GitHub Actions workflows with zizmor
+        name: Check GitHub Actions workflows with zizmor
         language: system
         types: [yaml]
         files: ^\.github/workflows/
         entry: uv run zizmor
       - id: check-merge-conflict
-        name: 💥 Check for merge conflicts
+        name: Check for merge conflicts
         language: system
         types: [text]
         entry: uv run check-merge-conflict
       - id: check-symlinks
-        name: 🔗 Check for broken symlinks
+        name: Check for broken symlinks
         language: system
         types: [symlink]
         entry: uv run check-symlinks
@@ -60,7 +60,7 @@ repos:
         entry: uv run end-of-file-fixer
         stages: [pre-commit, pre-push, manual]
       - id: no-commit-to-branch
-        name: 🛑 Don't commit to main branch
+        name: Don't commit to main branch
         language: system
         entry: uv run no-commit-to-branch
         pass_filenames: false
@@ -68,7 +68,7 @@ repos:
         args:
           - --branch=main
       - id: pylint
-        name: 🌟 Starring code with pylint
+        name: Starring code with pylint
         language: system
         types: [python]
         entry: uv run --frozen pylint
@@ -76,7 +76,7 @@ repos:
     rev: v3.1.0
     hooks:
       - id: prettier
-        name: 🎨 Format using prettier
+        name: Format using prettier
         # The website is written in Prettier 3, so the hook runs that too:
         # two versions disagree on trailing commas and keep undoing each other.
         additional_dependencies:

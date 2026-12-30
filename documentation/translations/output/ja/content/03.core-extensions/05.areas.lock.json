@@ -54,7 +54,7 @@
       "source": "0e6d096c026c92ad",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Create an area 👻": "Home Assistant Core Integration: エリアを作成 👻",
+        "Home Assistant Core Integration: Create an area": "Home Assistant Core Integration: エリアを作成",
         "Name": "名前",
         "Icon": "アイコン",
         "Aliases": "エイリアス",
@@ -98,7 +98,7 @@
       "source": "55dc1d0adc6ba019",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Update an area 👻": "Home Assistant Core Integration: エリアを更新 👻",
+        "Home Assistant Core Integration: Update an area": "Home Assistant Core Integration: エリアを更新",
         "Area ID": "エリア ID",
         "Name": "名前",
         "Floor ID": "フロア ID",
@@ -149,7 +149,7 @@
       "source": "4fb3f56057b5cf88",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Delete an area 👻": "Home Assistant Core Integration: エリアを削除 👻",
+        "Home Assistant Core Integration: Delete an area": "Home Assistant Core Integration: エリアを削除",
         "Area ID": "エリア ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -189,7 +189,7 @@
       "source": "b4fec45c5617a00a",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Add an alias to an area 👻": "Home Assistant Core Integration: エリアにエイリアスを追加 👻",
+        "Home Assistant Core Integration: Add an alias to an area": "Home Assistant Core Integration: エリアにエイリアスを追加",
         "Area ID": "エリア ID",
         "Alias": "エイリアス",
         "Save": "保存",
@@ -231,7 +231,7 @@
       "source": "e69c935c22c9ada4",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Remove an alias from an area 👻": "Home Assistant Core Integration: エリアからエイリアスを削除 👻",
+        "Home Assistant Core Integration: Remove an alias from an area": "Home Assistant Core Integration: エリアからエイリアスを削除",
         "Area ID": "エリア ID",
         "Alias": "エイリアス",
         "Save": "保存",
@@ -273,7 +273,7 @@
       "source": "f7796ad3bed8072b",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Sets aliases for an area 👻": "Home Assistant Core Integration: エリアのエイリアスを設定 👻",
+        "Home Assistant Core Integration: Sets aliases for an area": "Home Assistant Core Integration: エリアのエイリアスを設定",
         "Area ID": "エリア ID",
         "Aliases": "エイリアス",
         "Save": "保存",
@@ -315,7 +315,7 @@
       "source": "09a058c2355cfdc5",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Add a device to an area 👻": "Home Assistant Core Integration: エリアにデバイスを追加 👻",
+        "Home Assistant Core Integration: Add a device to an area": "Home Assistant Core Integration: エリアにデバイスを追加",
         "Area ID": "エリア ID",
         "Device ID": "デバイス ID",
         "Save": "保存",
@@ -359,7 +359,7 @@
       "source": "232c180e75f31485",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Remove a device from an area 👻": "Home Assistant Core Integration: エリアからデバイスを削除 👻",
+        "Home Assistant Core Integration: Remove a device from an area": "Home Assistant Core Integration: エリアからデバイスを削除",
         "Device ID": "デバイス ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -401,7 +401,7 @@
       "source": "04b6c5764362cd2d",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Add an entity to an area 👻": "Home Assistant Core Integration: エリアにエンティティを追加 👻",
+        "Home Assistant Core Integration: Add an entity to an area": "Home Assistant Core Integration: エリアにエンティティを追加",
         "Area ID": "エリア ID",
         "Entity ID": "エンティティ ID",
         "Save": "保存",
@@ -447,7 +447,7 @@
       "source": "7b22cccac71c5b80",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Remove an entity from an area 👻": "Home Assistant Core Integration: エリアからエンティティを削除 👻",
+        "Home Assistant Core Integration: Remove an entity from an area": "Home Assistant Core Integration: エリアからエンティティを削除",
         "Entity ID": "エンティティ ID",
         "Save": "保存",
         "Attribute": "属性",

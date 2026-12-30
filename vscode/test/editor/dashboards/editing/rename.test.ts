@@ -16,7 +16,7 @@ function apply(text: string, changes: Edit[]) {
 }
 
 const dashboard = `views:
-  - title: 🌙
+  - title:
     subview: true
     back_path: '/main/old/?tab=1#popup'
   - path: "old" # old
@@ -45,7 +45,7 @@ test("rename only explicit view path declarations and their literal navigation l
     start: at,
     end: at + 3,
   });
-  for (const token of ["🌙", "title: old", "/main/old", "path:", "old-room"])
+  for (const token of ["", "title: old", "/main/old", "path:", "old-room"])
     assert.equal(
       viewNameAt(dashboard, "main", dashboard.indexOf(token)),
       undefined,

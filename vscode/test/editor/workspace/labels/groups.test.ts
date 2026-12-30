@@ -83,7 +83,7 @@ test("flatten category membership, deduplicate names and keep a distinct file pe
 });
 
 test("stable label IDs distinguish scopes, preserve unavailable folders and leave dashboards alone", () => {
-  const label = "Outside / Patio 🌿";
+  const label = "Outside / Patio";
   const entry = file("garden", "Garden", [label]);
   const automation = folder([entry]);
   const script: ExplorerFolder = {

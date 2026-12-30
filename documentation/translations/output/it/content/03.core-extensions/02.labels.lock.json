@@ -55,7 +55,7 @@
       "source": "f435cbbc8bc759b7",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Create a label 👻": "Home Assistant Core Integration: Crea un'etichetta 👻",
+        "Home Assistant Core Integration: Create a label": "Home Assistant Core Integration: Crea un'etichetta",
         "Name": "Nome",
         "Description": "Descrizione",
         "Icon": "Icona",
@@ -99,7 +99,7 @@
       "source": "ee8ab1258e6c30fc",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Update a label 👻": "Home Assistant Core Integration: Aggiorna un'etichetta 👻",
+        "Home Assistant Core Integration: Update a label": "Home Assistant Core Integration: Aggiorna un'etichetta",
         "Label ID": "ID etichetta",
         "Name": "Nome",
         "Description": "Descrizione",
@@ -142,7 +142,7 @@
       "source": "c53365876706a179",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Delete a label 👻": "Home Assistant Core Integration: Elimina un'etichetta 👻",
+        "Home Assistant Core Integration: Delete a label": "Home Assistant Core Integration: Elimina un'etichetta",
         "Label ID": "ID etichetta",
         "Save": "Salva",
         "Attribute": "Attributo",
@@ -184,7 +184,7 @@
       "source": "5c4daeff957e674c",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Add a label to an area 👻": "Home Assistant Core Integration: Aggiungi un'etichetta a un'area 👻",
+        "Home Assistant Core Integration: Add a label to an area": "Home Assistant Core Integration: Aggiungi un'etichetta a un'area",
         "Label ID": "ID etichetta",
         "Area ID": "ID area",
         "Save": "Salva",
@@ -226,7 +226,7 @@
       "source": "05ab5e159c9fffee",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Remove a label from an area 👻": "Home Assistant Core Integration: Rimuovi un'etichetta da un'area 👻",
+        "Home Assistant Core Integration: Remove a label from an area": "Home Assistant Core Integration: Rimuovi un'etichetta da un'area",
         "Label ID": "ID etichetta",
         "Area ID": "ID area",
         "Save": "Salva",
@@ -268,7 +268,7 @@
       "source": "bc28de4ab87b2d1a",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Add a label to a device 👻": "Home Assistant Core Integration: Aggiungi un'etichetta a un dispositivo 👻",
+        "Home Assistant Core Integration: Add a label to a device": "Home Assistant Core Integration: Aggiungi un'etichetta a un dispositivo",
         "Label ID": "ID etichetta",
         "Device ID": "ID dispositivo",
         "Save": "Salva",
@@ -310,7 +310,7 @@
       "source": "3077adf0f1e6e2ac",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Remove a label from a device 👻": "Home Assistant Core Integration: Rimuovi un'etichetta da un dispositivo 👻",
+        "Home Assistant Core Integration: Remove a label from a device": "Home Assistant Core Integration: Rimuovi un'etichetta da un dispositivo",
         "Label ID": "ID etichetta",
         "Device ID": "ID dispositivo",
         "Save": "Salva",
@@ -352,7 +352,7 @@
       "source": "2f6eb1241ffd385c",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Add a label to an entity 👻": "Home Assistant Core Integration: Aggiungi un'etichetta a un'entità 👻",
+        "Home Assistant Core Integration: Add a label to an entity": "Home Assistant Core Integration: Aggiungi un'etichetta a un'entità",
         "Label ID": "ID etichetta",
         "Entity ID": "ID entità",
         "Save": "Salva",
@@ -398,7 +398,7 @@
       "source": "db7fd197edfab7c3",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Remove a label from an entity 👻": "Home Assistant Core Integration: Rimuovi un'etichetta da un'entità 👻",
+        "Home Assistant Core Integration: Remove a label from an entity": "Home Assistant Core Integration: Rimuovi un'etichetta da un'entità",
         "Label ID": "ID etichetta",
         "Entity ID": "ID entità",
         "Save": "Salva",

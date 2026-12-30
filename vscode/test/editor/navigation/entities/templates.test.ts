@@ -9,7 +9,7 @@ function definitions(text: string, area = "template") {
 }
 
 test("prefix explicit state and trigger entity unique IDs and preserve scalar ranges", () => {
-  const text = `# 🏠
+  const text = `#
 template kitchen:
   - unique_id: Kitchen
     switch:

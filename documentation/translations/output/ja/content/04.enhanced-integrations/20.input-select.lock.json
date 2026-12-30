@@ -48,7 +48,7 @@
       "source": "7f141e7bfc34f6ec",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input select: Create an input select 👻": "選択肢入力: 選択肢入力を作成 👻",
+        "Input select: Create an input select": "選択肢入力: 選択肢入力を作成",
         "Name": "名前",
         "Options": "オプション",
         "Input select entity ID": "選択肢入力のエンティティ ID",
@@ -95,7 +95,7 @@
       "source": "169753f42545fd32",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input select: Delete an input select 👻": "選択肢入力: 選択肢入力を削除 👻",
+        "Input select: Delete an input select": "選択肢入力: 選択肢入力を削除",
         "Entity ID": "エンティティ ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -138,7 +138,7 @@
       "source": "7d75bd37999108f3",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input select: Update an input select 👻": "選択肢入力: 選択肢入力を更新 👻",
+        "Input select: Update an input select": "選択肢入力: 選択肢入力を更新",
         "Targets": "対象",
         "Name": "名前",
         "Options": "オプション",
@@ -186,7 +186,7 @@
       "source": "03e3cbcea4187e2a",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input select: Add options 👻": "選択肢入力: オプションを追加 👻",
+        "Input select: Add options": "選択肢入力: オプションを追加",
         "Targets": "対象",
         "Options": "オプション",
         "Save": "保存",
@@ -228,7 +228,7 @@
       "source": "5d3cb6cf66830f21",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input select: Remove options 👻": "選択肢入力: オプションを削除 👻",
+        "Input select: Remove options": "選択肢入力: オプションを削除",
         "Targets": "対象",
         "Options": "オプション",
         "Save": "保存",
@@ -270,7 +270,7 @@
       "source": "8dfb384bea4e7fef",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input select: Select random option 👻": "選択肢入力: ランダムなオプションを選択 👻",
+        "Input select: Select random option": "選択肢入力: ランダムなオプションを選択",
         "Targets": "対象",
         "Options": "オプション",
         "Save": "保存",
@@ -312,7 +312,7 @@
       "source": "136aeba5514f924f",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input select: Reverse options 👻": "選択肢入力: オプションを逆順にする 👻",
+        "Input select: Reverse options": "選択肢入力: オプションを逆順にする",
         "Targets": "対象",
         "Save": "保存",
         "action": "アクション",
@@ -344,7 +344,7 @@
       "source": "b3230d17d0e58575",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input select: Shuffle options 👻": "選択肢入力: オプションをシャッフル 👻",
+        "Input select: Shuffle options": "選択肢入力: オプションをシャッフル",
         "Targets": "対象",
         "Save": "保存",
         "action": "アクション",
@@ -377,7 +377,7 @@
       "source": "1b288c4850489bb3",
       "glossary": {
         "Add action": "アクションを追加",
-        "Input select: Sort options 👻": "選択肢入力: オプションを並べ替え 👻",
+        "Input select: Sort options": "選択肢入力: オプションを並べ替え",
         "Targets": "対象",
         "Save": "保存",
         "action": "アクション",

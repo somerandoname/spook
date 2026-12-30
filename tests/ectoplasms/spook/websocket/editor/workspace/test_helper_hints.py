@@ -42,7 +42,7 @@ async def _hints(
 
 def _condition(template: str, more: str = "") -> str:
     """Return an automation with one template condition."""
-    return f"""alias: Hallway 💡
+    return f"""alias: Hallway
 {more}conditions:
   - condition: template
     value_template: "{template}"

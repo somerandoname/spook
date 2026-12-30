@@ -54,7 +54,7 @@
       "source": "0f6b5d48af152675",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Dashboards: Get configuration 👻": "Dashboards: Obtenir la configuration 👻",
+        "Dashboards: Get configuration": "Dashboards: Obtenir la configuration",
         "Dashboard": "Tableau de bord",
         "Response variable": "Variable de réponse",
         "Save": "Enregistrer",
@@ -95,7 +95,7 @@
       "source": "5dc3a6f65db9866c",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Dashboards: Save configuration 👻": "Dashboards: Enregistrer la configuration 👻",
+        "Dashboards: Save configuration": "Dashboards: Enregistrer la configuration",
         "Dashboard": "Tableau de bord",
         "Configuration": "Configuration",
         "Save": "Enregistrer",
@@ -141,7 +141,7 @@
       "source": "0178302186971892",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Dashboards: Create a dashboard 👻": "Dashboards: Créer un tableau de bord 👻",
+        "Dashboards: Create a dashboard": "Dashboards: Créer un tableau de bord",
         "URL path": "Chemin d'URL",
         "Title": "Titre",
         "Icon": "Icône",
@@ -189,7 +189,7 @@
       "source": "7b3b434b4f3bf8b3",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Dashboards: Delete a dashboard 👻": "Dashboards: Supprimer un tableau de bord 👻",
+        "Dashboards: Delete a dashboard": "Dashboards: Supprimer un tableau de bord",
         "Dashboard": "Tableau de bord",
         "Save": "Enregistrer",
         "Attribute": "Attribut",
@@ -234,7 +234,7 @@
         "Settings": "Paramètres",
         "Dashboards": "Tableaux de bord",
         "Add action": "Ajouter une action",
-        "Dashboards: Add a resource 👻": "Dashboards: Ajouter une ressource 👻",
+        "Dashboards: Add a resource": "Dashboards: Ajouter une ressource",
         "URL": "URL",
         "Type": "Type",
         "Save": "Enregistrer",
@@ -279,7 +279,7 @@
         "Settings": "Paramètres",
         "Dashboards": "Tableaux de bord",
         "Add action": "Ajouter une action",
-        "Dashboards: Remove a resource 👻": "Dashboards: Retirer une ressource 👻",
+        "Dashboards: Remove a resource": "Dashboards: Retirer une ressource",
         "URL": "URL",
         "Save": "Enregistrer",
         "Attribute": "Attribut",

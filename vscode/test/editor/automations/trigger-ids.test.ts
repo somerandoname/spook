@@ -11,7 +11,7 @@ import {
 test("count flattened trigger positions including disabled and named triggers", () => {
   const text = `triggers:
   - trigger: state
-    alias: 🌙 Outside
+    alias: Outside
     enabled: false
   - triggers:
       - platform: event
@@ -34,7 +34,7 @@ conditions:
     ["state", '"shared"', "'shared'", "time", "'shared'", "3"],
   );
   assert.equal(items[0].disabled, true);
-  assert.equal(items[0].title, "🌙 Outside");
+  assert.equal(items[0].title, "Outside");
   assert.equal(items[3].implicit, true);
   const root = parseDocument(text).contents;
   assert.ok(isMap(root));

@@ -14,7 +14,7 @@ function inspect(source: string) {
 }
 
 const card =
-  "views:\r\n  - title: 🌙\r\n    cards:\r\n      - type: button\r\n        ";
+  "views:\r\n  - title:\r\n    cards:\r\n      - type: button\r\n        ";
 const row = card + "visibility:\r\n          - ";
 const next = "\r\n            ";
 
@@ -176,7 +176,7 @@ test("skip comments, tagged rows, opaque layouts and arbitrary lookalike keys", 
     card + "content: |\n          visibility:\n            - condition: st¦",
     card + "conditions: [{condition: st¦}]",
     row.replace("button", "custom:panel") + "con¦",
-    row.replace("title: 🌙", "strategy: {}") + "con¦",
+    row.replace("title:", "strategy: {}") + "con¦",
     "strategy: {}\n" + row + "con¦",
     "conditions:\n  - condition: st¦",
   ])

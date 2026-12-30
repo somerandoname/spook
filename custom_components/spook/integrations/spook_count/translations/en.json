@@ -24,7 +24,7 @@
           "target": "Entities, devices, areas, floors or labels. Hidden, config and diagnostic entities only count when picked by hand, or as a member of a group in the selection. A group counts its members, never itself."
         },
         "description": "This helper counts the entities that match a rule: how many lights are on, windows are open, or things are unavailable. You get a sensor with the count, and a binary sensor that is on when any entity counts.",
-        "title": "Count 👻"
+        "title": "Count"
       }
     }
   },
@@ -51,7 +51,7 @@
           "states": "For is one of these states, like `on` or `open`.",
           "target": "Entities, devices, areas, floors or labels. Hidden, config and diagnostic entities only count when picked by hand, or as a member of a group in the selection. A group counts its members, never itself."
         },
-        "title": "Count 👻"
+        "title": "Count"
       }
     }
   },
@@ -65,5 +65,5 @@
       }
     }
   },
-  "title": "Count 👻"
+  "title": "Count"
 }

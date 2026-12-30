@@ -52,7 +52,7 @@
       "source": "b5ddaeb6339e11ac",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Scene: Snapshot 👻": "Szene: Schnappschuss 👻",
+        "Scene: Snapshot": "Szene: Schnappschuss",
         "Targets": "Ziele",
         "Snapshot ID": "Schnappschuss-ID",
         "Save": "Speichern",
@@ -83,7 +83,7 @@
       "source": "2905ca2d40ff5838",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Scene: Restore 👻": "Szene: Wiederherstellen 👻",
+        "Scene: Restore": "Szene: Wiederherstellen",
         "Snapshot ID": "Schnappschuss-ID",
         "Transition": "Übergang",
         "Save": "Speichern",
@@ -109,7 +109,7 @@
       "source": "497cae403a4dc833",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Scene: Forget 👻": "Szene: Vergessen 👻",
+        "Scene: Forget": "Szene: Vergessen",
         "Snapshot ID": "Schnappschuss-ID",
         "Save": "Speichern",
         "Attribute": "Attribut",

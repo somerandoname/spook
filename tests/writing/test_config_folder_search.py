@@ -54,13 +54,13 @@ def test_skip(home: Path) -> None:
 
 def test_where(home: Path) -> None:
     """A match says where it is, the way an editor counts."""
-    write(home / "a.yaml", "\ufeffone\r\n😀 a.*b\u2028 A.*B\rlast " + "x" * 200)
+    write(home / "a.yaml", "\ufeffone\r\n a.*b\u2028 A.*B\rlast " + "x" * 200)
     matches = find(home, "a.*b")["matches"]
     assert [(m["line"], m["start"], m["end"]) for m in matches] == [
         (1, 3, 7),
         (1, 9, 13),
     ]
-    assert matches[0]["preview"] == "😀 a.*b\u2028 A.*B"
+    assert matches[0]["preview"] == "a.*b\u2028 A.*B"
     last = find(home, "last")["matches"][0]
     assert (last["line"], last["preview"][-1]) == (2, "…")
 

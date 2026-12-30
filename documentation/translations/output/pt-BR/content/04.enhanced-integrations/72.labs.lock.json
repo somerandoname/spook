@@ -49,7 +49,7 @@
       "source": "a1b7bcd58f1a6fad",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Labs: Enable preview feature 👻": "Home Assistant Labs: Ativar recurso de prévia 👻",
+        "Home Assistant Labs: Enable preview feature": "Home Assistant Labs: Ativar recurso de prévia",
         "Preview feature": "Recurso de prévia",
         "Create backup": "Criar backup",
         "Save": "Salvar",
@@ -78,7 +78,7 @@
       "source": "cae0a485fdd13f65",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Home Assistant Labs: Disable preview feature 👻": "Home Assistant Labs: Desativar recurso de prévia 👻",
+        "Home Assistant Labs: Disable preview feature": "Home Assistant Labs: Desativar recurso de prévia",
         "Preview feature": "Recurso de prévia",
         "Save": "Salvar",
         "Attribute": "Atributo",

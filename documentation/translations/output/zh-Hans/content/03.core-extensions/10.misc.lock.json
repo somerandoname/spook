@@ -42,7 +42,7 @@
       "glossary": {
         "Force restart": "强制重启",
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Restart 👻": "Home Assistant Core Integration: 重启 👻",
+        "Home Assistant Core Integration: Restart": "Home Assistant Core Integration: 重启",
         "Safe mode": "安全模式",
         "Save": "保存",
         "Attribute": "属性",
@@ -126,7 +126,7 @@
       "source": "05298b3aca9c5144",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Turn off for 👻": "Home Assistant Core Integration: 关闭一段时间 👻",
+        "Home Assistant Core Integration: Turn off for": "Home Assistant Core Integration: 关闭一段时间",
         "Targets": "目标",
         "Duration": "持续时间",
         "Save": "保存",
@@ -168,7 +168,7 @@
       "source": "79e8adea5b68c115",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Set time zone 👻": "Home Assistant Core Integration: 设置时区 👻",
+        "Home Assistant Core Integration: Set time zone": "Home Assistant Core Integration: 设置时区",
         "Time zone": "时区",
         "Save": "保存",
         "Attribute": "属性",
@@ -214,7 +214,7 @@
       "source": "54f11df925ba249d",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: List devices and entities 👻": "Home Assistant Core Integration: 列出设备和实体 👻",
+        "Home Assistant Core Integration: List devices and entities": "Home Assistant Core Integration: 列出设备和实体",
         "Response variable": "响应变量",
         "Save": "保存",
         "Attribute": "属性",

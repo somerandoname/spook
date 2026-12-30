@@ -52,7 +52,7 @@
       "source": "ae40da1aba6fd7c8",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Create a category 👻": "Home Assistant Core Integration: Crea una categoria 👻",
+        "Home Assistant Core Integration: Create a category": "Home Assistant Core Integration: Crea una categoria",
         "Scope": "Ambito",
         "Automations": "Automazioni",
         "Helpers": "Aiutanti",
@@ -99,7 +99,7 @@
       "source": "239ef7abd74a0437",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Update a category 👻": "Home Assistant Core Integration: Aggiorna una categoria 👻",
+        "Home Assistant Core Integration: Update a category": "Home Assistant Core Integration: Aggiorna una categoria",
         "Scope": "Ambito",
         "Category": "Categoria",
         "Name": "Nome",
@@ -141,7 +141,7 @@
       "source": "917f63a01d78362e",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Delete a category 👻": "Home Assistant Core Integration: Elimina una categoria 👻",
+        "Home Assistant Core Integration: Delete a category": "Home Assistant Core Integration: Elimina una categoria",
         "Scope": "Ambito",
         "Category": "Categoria",
         "Save": "Salva",
@@ -181,7 +181,7 @@
       "glossary": {
         "Scope": "Ambito",
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Add a category to an entity 👻": "Home Assistant Core Integration: Aggiungi una categoria a un'entità 👻",
+        "Home Assistant Core Integration: Add a category to an entity": "Home Assistant Core Integration: Aggiungi una categoria a un'entità",
         "Category": "Categoria",
         "Entity ID": "ID entità",
         "Save": "Salva",
@@ -226,7 +226,7 @@
       "source": "fe23ebb79e985109",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Home Assistant Core Integration: Remove a category from an entity 👻": "Home Assistant Core Integration: Rimuovi una categoria da un'entità 👻",
+        "Home Assistant Core Integration: Remove a category from an entity": "Home Assistant Core Integration: Rimuovi una categoria da un'entità",
         "Category": "Categoria",
         "Entity ID": "ID entità",
         "Save": "Salva",

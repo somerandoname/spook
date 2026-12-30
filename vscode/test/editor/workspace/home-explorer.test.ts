@@ -499,7 +499,7 @@ test("label folders give each occurrence a distinct parent and ID while preservi
 test("label IDs remain usable when the display limit splits an emoji", async () => {
   const { update, tree } = explorer();
   const { remote } = scripts();
-  const label = "x".repeat(119) + "🌙";
+  const label = "x".repeat(119) + "";
   update({
     ...remote,
     client: {

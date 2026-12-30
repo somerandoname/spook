@@ -50,7 +50,7 @@
       "source": "a3257f851520ece2",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input button: Create an input button 👻": "Bouton d'entrée: Créer un bouton 👻",
+        "Input button: Create an input button": "Bouton d'entrée: Créer un bouton",
         "Name": "Nom",
         "Input button entity ID": "ID d'entité du bouton",
         "Icon": "Icône",
@@ -93,7 +93,7 @@
       "source": "500ee89b17deec78",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input button: Delete an input button 👻": "Bouton d'entrée: Supprimer un bouton 👻",
+        "Input button: Delete an input button": "Bouton d'entrée: Supprimer un bouton",
         "Entity ID": "ID d'entité",
         "Save": "Enregistrer",
         "Attribute": "Attribut",
@@ -136,7 +136,7 @@
       "source": "8cccd3d124016bfe",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input button: Update an input button 👻": "Bouton d'entrée: Mettre à jour un bouton 👻",
+        "Input button: Update an input button": "Bouton d'entrée: Mettre à jour un bouton",
         "Targets": "Cibles",
         "Name": "Nom",
         "Icon": "Icône",

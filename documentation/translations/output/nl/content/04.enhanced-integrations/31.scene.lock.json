@@ -52,7 +52,7 @@
       "source": "b5ddaeb6339e11ac",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Scene: Snapshot 👻": "Scène: Snapshot 👻",
+        "Scene: Snapshot": "Scène: Snapshot",
         "Targets": "Doelen",
         "Snapshot ID": "Snapshot-ID",
         "Save": "Opslaan",
@@ -83,7 +83,7 @@
       "source": "2905ca2d40ff5838",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Scene: Restore 👻": "Scène: Herstellen 👻",
+        "Scene: Restore": "Scène: Herstellen",
         "Snapshot ID": "Snapshot-ID",
         "Transition": "Overgang",
         "Save": "Opslaan",
@@ -109,7 +109,7 @@
       "source": "497cae403a4dc833",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Scene: Forget 👻": "Scène: Vergeten 👻",
+        "Scene: Forget": "Scène: Vergeten",
         "Snapshot ID": "Snapshot-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",

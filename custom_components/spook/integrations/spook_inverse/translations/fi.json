@@ -7,7 +7,7 @@
                     "name": "Nimi",
                     "hide_source": "Piilota lähde-entiteetti"
                 },
-                "title": "Käännä 👻"
+                "title": "Käännä"
             },
             "cover": {
                 "data": {
@@ -17,7 +17,7 @@
                     "inverse_tilt": "Käännä kallistus",
                     "name": "Nimi"
                 },
-                "title": "Käännä 👻"
+                "title": "Käännä"
             },
             "user": {
                 "description": "Tämän apurin avulla voit vaihtaa entiteetin toiminnan päinvastaiseksi. Voit esimerkiksi vaihtaa binäärisensoreiden, kaihtimien, kytkimien ja venttiilien auki/kiinni- tai päällä/pois-tilan käänteiseksi.",
@@ -27,7 +27,7 @@
                     "switch": "Käännä kytkin",
                     "valve": "Käännä venttiili"
                 },
-                "title": "Käännä 👻"
+                "title": "Käännä"
             },
             "switch": {
                 "data": {
@@ -35,7 +35,7 @@
                     "hide_source": "Piilota lähde-entiteetti",
                     "name": "Nimi"
                 },
-                "title": "Käännä 👻"
+                "title": "Käännä"
             },
             "valve": {
                 "data": {
@@ -43,7 +43,7 @@
                     "hide_source": "Piilota lähde-entiteetti",
                     "name": "Nimi"
                 },
-                "title": "Käännä 👻"
+                "title": "Käännä"
             }
         }
     },
@@ -55,7 +55,7 @@
                     "name": "Nimi",
                     "entity_id": "Lähde-entiteetti"
                 },
-                "title": "Käännä 👻"
+                "title": "Käännä"
             },
             "valve": {
                 "data": {
@@ -63,7 +63,7 @@
                     "hide_source": "Piilota lähde-entiteetti",
                     "name": "Nimi"
                 },
-                "title": "Käännä 👻"
+                "title": "Käännä"
             },
             "binary_sensor": {
                 "data": {
@@ -71,7 +71,7 @@
                     "hide_source": "Piilota lähde-entiteetti",
                     "name": "Nimi"
                 },
-                "title": "Käännä 👻"
+                "title": "Käännä"
             },
             "cover": {
                 "data": {
@@ -81,9 +81,9 @@
                     "inverse_tilt": "Käännä kallistus",
                     "name": "Nimi"
                 },
-                "title": "Käännä 👻"
+                "title": "Käännä"
             }
         }
     },
-    "title": "Käännä 👻"
+    "title": "Käännä"
 }

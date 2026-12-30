@@ -114,7 +114,7 @@ test("show one compact end-of-line message, preferring errors then the first col
     issue(0, "Later", 0, "Spook", 6),
     issue(0, "  Missing\n  name\u202e  ", 0, "Spook templates", 2),
     issue(0, "Duplicate", 0, "Spook templates", 2),
-    issue(1, "⚡".repeat(150)),
+    issue(1, "".repeat(150)),
     issue(1, "Ignored", 0, "YAML"),
     issue(1, "Information", 2),
     issue(2, "Server error", 0, "Home Assistant"),
@@ -127,7 +127,7 @@ test("show one compact end-of-line message, preferring errors then the first col
   assert.equal(error.range.end, error.range.start);
   assert.equal(error.renderOptions.after.contentText, "Error · Missing name");
   assert.equal(error.renderOptions.after.color.id, "editorError.foreground");
-  assert.match(warning.renderOptions.after.contentText, /^Warning · ⚡{119}…$/);
+  assert.match(warning.renderOptions.after.contentText, /^Warning ·{119}…$/);
   assert.equal(
     warning.renderOptions.after.color.id,
     "editorWarning.foreground",

@@ -24,7 +24,7 @@
                     "target": "Entiteettejä, laitteita, alueita, kerroksia tai tunnisteita. Piilotetut sekä asetus- ja diagnostiikkaentiteetit lasketaan vain, jos valitset ne käsin tai ne kuuluvat valittuun ryhmään. Ryhmästä lasketaan sen jäsenet, ei koskaan ryhmää itseään."
                 },
                 "description": "Tämä apuri laskee entiteetit, jotka täyttävät säännön: montako valoa on päällä, montako ikkunaa on auki tai montako kohdetta ei ole käytettävissä. Saat sensorin, joka näyttää lukumäärän, ja binäärisensorin, joka on päällä, kun yksikin entiteetti lasketaan mukaan.",
-                "title": "Lukumäärä 👻"
+                "title": "Lukumäärä"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "Valinnalle ”On jossakin näistä tiloista”, esimerkiksi `on` tai `open`.",
                     "target": "Entiteettejä, laitteita, alueita, kerroksia tai tunnisteita. Piilotetut sekä asetus- ja diagnostiikkaentiteetit lasketaan vain, jos valitset ne käsin tai ne kuuluvat valittuun ryhmään. Ryhmästä lasketaan sen jäsenet, ei koskaan ryhmää itseään."
                 },
-                "title": "Lukumäärä 👻"
+                "title": "Lukumäärä"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Lukumäärä 👻"
+    "title": "Lukumäärä"
 }

@@ -16,8 +16,8 @@ import type { Glossary } from "./glossary.ts";
 const GLOSSARY: Glossary = {
   labels: {
     Settings: { translation: "Instellingen", source: "frontend" },
-    "Automation: Snooze 👻": {
-      translation: "Automatisering: Snoozen 👻",
+    "Automation: Snooze": {
+      translation: "Automatisering: Snoozen",
       source: "composite",
     },
   },
@@ -32,20 +32,20 @@ test("bold strings are found, but not inside inline code", () => {
 test("bold that ends a thought is emphasis, not a label", () => {
   assert.ok(isEmphasis("How to fix it:"));
   assert.ok(isEmphasis("New actions."));
-  assert.ok(isEmphasis("🎉 Spook is here 🎉"));
+  assert.ok(isEmphasis("Spook is here"));
   assert.ok(!isEmphasis("Add action"));
   assert.ok(!isEmphasis("+ Add integration"));
 });
 
 test("a section uses the labels and terms that are in it", () => {
   const found = used(
-    "Open **Settings**, pick an Automation and select **Automation: Snooze 👻** or **Something else**. **Mind this:** no `entity ID` here.",
+    "Open **Settings**, pick an Automation and select **Automation: Snooze** or **Something else**. **Mind this:** no `entity ID` here.",
     GLOSSARY,
   );
 
   assert.deepEqual(found.labels, {
     Settings: "Instellingen",
-    "Automation: Snooze 👻": "Automatisering: Snoozen 👻",
+    "Automation: Snooze": "Automatisering: Snoozen",
   });
   assert.deepEqual(found.unknown, ["Something else"]);
   assert.deepEqual(found.terms, { automation: "automatisering" });

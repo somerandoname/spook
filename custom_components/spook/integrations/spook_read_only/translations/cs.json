@@ -10,7 +10,7 @@
                     "entity_id": "Zámek, kryt, ventil, přepínač, světlo nebo něco podobného, co se má ukazovat. Kopie se řídí podle originálu, ale nemůže ho ovládat."
                 },
                 "description": "Tento pomocník ukazuje stav zámku, garážových vrat nebo přepínače, ale nedokáže ho změnit. Dejte kopii na ovládací panel nebo ji vystavte hlasovému asistentovi a originál zůstane mimo dosah.",
-                "title": "Kopie jen pro čtení 👻"
+                "title": "Kopie jen pro čtení"
             }
         }
     },
@@ -23,9 +23,9 @@
                 "data_description": {
                     "entity_id": "Zámek, kryt, ventil, přepínač, světlo nebo něco podobného, co se má ukazovat. Kopie se řídí podle originálu, ale nemůže ho ovládat."
                 },
-                "title": "Kopie jen pro čtení 👻"
+                "title": "Kopie jen pro čtení"
             }
         }
     },
-    "title": "Kopie jen pro čtení 👻"
+    "title": "Kopie jen pro čtení"
 }

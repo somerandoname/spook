@@ -32,7 +32,7 @@ test("offer only unused target keys and replace the old colon and spaces", () =>
 test("complete scalar IDs or block list items without replacing quotes or comments", () => {
   for (const field of targetFields) {
     for (const quote of ["", "'", '"']) {
-      const text = action + field + ": " + quote + "ol⌖d" + quote + " # 👻";
+      const text = action + field + ": " + quote + "ol⌖d" + quote + " #";
       assert.deepEqual(cursor(text), {
         scope: "action",
         name: "light.turn_on",

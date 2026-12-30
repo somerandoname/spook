@@ -64,7 +64,7 @@ test("nested forwarding maps locate duplicate keys in the defining files and ref
     [configuration]: "script: !include_dir_merge_named scripts",
     "scripts/a.yaml": "!include ../shared/forward.yaml",
     "shared/forward.yaml": "!include actual.yaml",
-    [leaf]: "# 👻\r\n# private\r\nwake: {sequence: []}",
+    [leaf]: "#\r\n# private\r\nwake: {sequence: []}",
     "scripts/b.yaml": "# local\nwake: {sequence: []}",
   });
   const first = await home.load();

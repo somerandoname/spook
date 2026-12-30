@@ -20,7 +20,7 @@ function file(key: string): SearchFile {
   return {
     key,
     ref: { kind: "script", id: "script." + key },
-    text: "alias: 👻\nentity_id: light.hall",
+    text: "alias:\nentity_id: light.hall",
   };
 }
 function hit(file: SearchFile) {

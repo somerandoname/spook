@@ -20,7 +20,7 @@
                     "source": "Một cảm biến đếm tăng dần, như tổng số giờ máy bơm nhiệt đã chạy. Đếm theo nó thay vì theo ngày trên lịch. Không bắt buộc."
                 },
                 "description": "Một việc cứ lặp lại, như thay bộ lọc không khí mỗi 90 ngày. Bạn có một cảm biến cho biết khi nào đến hạn, và một nút để nhấn khi đã xong.",
-                "title": "Việc định kỳ 👻"
+                "title": "Việc định kỳ"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Đếm lại từ đầu khi làm xong, hoặc giữ một nhịp đều đặn.",
                     "source": "Một cảm biến đếm tăng dần, như tổng số giờ máy bơm nhiệt đã chạy. Đếm theo nó thay vì theo ngày trên lịch. Không bắt buộc."
                 },
-                "title": "Việc định kỳ 👻"
+                "title": "Việc định kỳ"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Việc định kỳ 👻"
+    "title": "Việc định kỳ"
 }

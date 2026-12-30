@@ -24,7 +24,7 @@
                     "target": "Entiteti, uređaji, prostorije, spratovi ili oznake. Skriveni, konfiguracioni i dijagnostički entiteti računaju se samo kada su izabrani ručno ili kada su članovi izabrane grupe. Kod grupe se broje njeni članovi, nikada ona sama."
                 },
                 "description": "Ovaj pomoćnik broji entitete koji odgovaraju pravilu: koliko je svetala uključeno, koliko je prozora otvoreno ili koliko je stvari nedostupno. Dobijate senzor sa brojem i binarni senzor koji je uključen kada se računa bar jedan entitet.",
-                "title": "Brojanje 👻"
+                "title": "Brojanje"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "Za opciju „U jednom od ovih stanja“, na primer `on` ili `open`.",
                     "target": "Entiteti, uređaji, prostorije, spratovi ili oznake. Skriveni, konfiguracioni i dijagnostički entiteti računaju se samo kada su izabrani ručno ili kada su članovi izabrane grupe. Kod grupe se broje njeni članovi, nikada ona sama."
                 },
-                "title": "Brojanje 👻"
+                "title": "Brojanje"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Brojanje 👻"
+    "title": "Brojanje"
 }

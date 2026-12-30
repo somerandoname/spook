@@ -117,7 +117,7 @@ test("compareTarget refuses a dynamic selection without sending a request", asyn
 
 test("selecting a dynamic exclusion reveals only the expression in the draft", async () => {
   const { remote } = session();
-  const text = "# 🌙\r\n" + mixed.replaceAll("\n", "\r\n");
+  const text = "#\r\n" + mixed.replaceAll("\n", "\r\n");
   window.showQuickPick = async (rows: { label: string }[]) =>
     rows.find((row) => row.label === "Exclude entity");
   const selections: string[] = [];

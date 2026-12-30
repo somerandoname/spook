@@ -29,7 +29,7 @@ const files: Record<string, string> = {
   [configuration]:
     "# Home\nscript: !include_dir_merge_named scripts\nother: !include missing.yaml",
   [first]: "# Original\nwake: {sequence: []}",
-  [second]: "# 👻\r\n# Second\r\n'wake': {alias: private_value}",
+  [second]: "#\r\n# Second\r\n'wake': {alias: private_value}",
   [ignored]: "- alias: private_value",
 };
 

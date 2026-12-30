@@ -17,12 +17,12 @@ const card = view + "cards:\n      - type: button\n        ";
 const tap = card + "tap_action:\n          action: perform-action\n          ";
 
 test("dashboard navigation and theme values span slashes, emoji and spaces", () => {
-  for (const value of ["Ayu 👻", "'Ayu 👻'", '"Ayu 👻"']) {
+  for (const value of ["Ayu", "'Ayu'", '"Ayu"']) {
     assert.deepEqual(
       inspect(
         view + "theme: " + value.replace("Ayu", "Ay|u") + " # comment\r\n",
       ),
-      { kind: "theme", replaced: "Ayu 👻" },
+      { kind: "theme", replaced: "Ayu" },
     );
   }
   for (const key of [

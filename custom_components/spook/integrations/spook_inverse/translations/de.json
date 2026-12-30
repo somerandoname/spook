@@ -1,5 +1,5 @@
 {
-    "title": "Umkehren 👻",
+    "title": "Umkehren",
     "config": {
         "step": {
             "switch": {
@@ -8,7 +8,7 @@
                     "hide_source": "Quell-Entität verbergen",
                     "entity_id": "Quell-Entität"
                 },
-                "title": "Umkehren 👻"
+                "title": "Umkehren"
             },
             "user": {
                 "description": "Dieser Helfer ermöglicht es, das Verhalten einer Entität zu invertieren. So lassen sich beispielsweise die Zustände „offen/geschlossen“ oder „ein/aus“ von binären Sensoren, Abdeckungen, Schaltern und Ventilen invertieren.",
@@ -18,7 +18,7 @@
                     "cover": "Eine Abdeckung umkehren",
                     "valve": "Ein Ventil umkehren"
                 },
-                "title": "Umkehren 👻"
+                "title": "Umkehren"
             },
             "binary_sensor": {
                 "data": {
@@ -26,7 +26,7 @@
                     "name": "Name",
                     "entity_id": "Quell-Entität"
                 },
-                "title": "Umkehren 👻"
+                "title": "Umkehren"
             },
             "cover": {
                 "data": {
@@ -36,7 +36,7 @@
                     "name": "Name",
                     "inverse_position": "Öffnen, Schließen und Position umkehren"
                 },
-                "title": "Umkehren 👻"
+                "title": "Umkehren"
             },
             "valve": {
                 "data": {
@@ -44,7 +44,7 @@
                     "hide_source": "Quell-Entität verbergen",
                     "name": "Name"
                 },
-                "title": "Umkehren 👻"
+                "title": "Umkehren"
             }
         }
     },
@@ -56,10 +56,10 @@
                     "entity_id": "Quell-Entität",
                     "name": "Name"
                 },
-                "title": "Umkehren 👻"
+                "title": "Umkehren"
             },
             "binary_sensor": {
-                "title": "Umkehren 👻",
+                "title": "Umkehren",
                 "data": {
                     "name": "Name",
                     "hide_source": "Quell-Entität verbergen",
@@ -74,7 +74,7 @@
                     "inverse_tilt": "Kippstellung umkehren",
                     "inverse_position": "Öffnen, Schließen und Position umkehren"
                 },
-                "title": "Umkehren 👻"
+                "title": "Umkehren"
             },
             "valve": {
                 "data": {
@@ -82,7 +82,7 @@
                     "name": "Name",
                     "entity_id": "Quell-Entität"
                 },
-                "title": "Umkehren 👻"
+                "title": "Umkehren"
             }
         }
     }

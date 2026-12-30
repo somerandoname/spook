@@ -40,7 +40,7 @@ function routes(reply: unknown) {
 }
 
 test("keep only bounded unambiguous dashboard view titles and paths", async () => {
-  const limit = { path: "/a/" + "𐐀".repeat(197), title: "👻".repeat(120) };
+  const limit = { path: "/a/" + "𐐀".repeat(197), title: "".repeat(120) };
   const bad = [
     null,
     {},

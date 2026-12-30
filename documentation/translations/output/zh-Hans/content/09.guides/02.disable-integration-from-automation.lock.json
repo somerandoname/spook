@@ -56,7 +56,7 @@
       "source": "7d464e1da0c84743",
       "glossary": {
         "Add action": "添加动作",
-        "Home Assistant Core Integration: Disable an integration 👻": "Home Assistant Core Integration: 禁用集成 👻",
+        "Home Assistant Core Integration: Disable an integration": "Home Assistant Core Integration: 禁用集成",
         "Integration entry": "集成条目",
         "Save": "保存",
         "Copy entry ID": "复制条目标识符",

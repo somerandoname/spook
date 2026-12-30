@@ -346,9 +346,9 @@ Une action, c'est quelque chose qu'une automatisation fait pour vous, comme allu
 | Installer toutes les mises à jour d'un coup, sauf Home Assistant lui-même        | [`update.install_all`](/update#install-all-updates)                    |
 | Laisser revenir votre propre téléphone après trop de mauvais mots de passe       | [`http.unban_ip`](/http#unban-ip-address)                              |
 
-Vous les trouvez dans l'éditeur d'automatisation, parmi toutes les autres. Celles avec un 👻 derrière leur nom viennent de Spook.
+Vous les trouvez dans l'éditeur d'automatisation, parmi toutes les autres. Celles avec un derrière leur nom viennent de Spook.
 
-::screenshot{name="action-light-fade" alt="L'outil Actions avec Variation progressive 👻 choisi et rempli avec un exemple."}
+::screenshot{name="action-light-fade" alt="L'outil Actions avec Variation progressive choisi et rempli avec un exemple."}
 Celle-ci augmente la lumière de la lampe de la chambre, doucement, pendant une demi-heure. Pas besoin de code.
 
 ::

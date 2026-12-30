@@ -7,7 +7,7 @@
                     "hide_source": "Boarne-entiteit ferstopje",
                     "name": "Namme"
                 },
-                "title": "Omkeare 👻"
+                "title": "Omkeare"
             },
             "cover": {
                 "data": {
@@ -17,7 +17,7 @@
                     "inverse_tilt": "Kanteljen omkeare",
                     "name": "Namme"
                 },
-                "title": "Omkeare 👻"
+                "title": "Omkeare"
             },
             "switch": {
                 "data": {
@@ -25,7 +25,7 @@
                     "hide_source": "Boarne-entiteit ferstopje",
                     "name": "Namme"
                 },
-                "title": "Omkeare 👻"
+                "title": "Omkeare"
             },
             "valve": {
                 "data": {
@@ -33,7 +33,7 @@
                     "hide_source": "Boarne-entiteit ferstopje",
                     "name": "Namme"
                 },
-                "title": "Omkeare 👻"
+                "title": "Omkeare"
             },
             "user": {
                 "description": "Mei dizze helper kinst do it gedrach fan in entiteit omkeare. Bygelyks iepen/ticht of oan/út omdraaie by binêre sensoren, bedekkingen, skeakelers en kleppen.",
@@ -43,7 +43,7 @@
                     "switch": "In skeakeler omkeare",
                     "valve": "In klep omkeare"
                 },
-                "title": "Omkeare 👻"
+                "title": "Omkeare"
             }
         }
     },
@@ -55,7 +55,7 @@
                     "hide_source": "Boarne-entiteit ferstopje",
                     "name": "Namme"
                 },
-                "title": "Omkeare 👻"
+                "title": "Omkeare"
             },
             "cover": {
                 "data": {
@@ -65,7 +65,7 @@
                     "inverse_tilt": "Kanteljen omkeare",
                     "name": "Namme"
                 },
-                "title": "Omkeare 👻"
+                "title": "Omkeare"
             },
             "switch": {
                 "data": {
@@ -73,7 +73,7 @@
                     "hide_source": "Boarne-entiteit ferstopje",
                     "name": "Namme"
                 },
-                "title": "Omkeare 👻"
+                "title": "Omkeare"
             },
             "valve": {
                 "data": {
@@ -81,9 +81,9 @@
                     "hide_source": "Boarne-entiteit ferstopje",
                     "name": "Namme"
                 },
-                "title": "Omkeare 👻"
+                "title": "Omkeare"
             }
         }
     },
-    "title": "Omkeare 👻"
+    "title": "Omkeare"
 }

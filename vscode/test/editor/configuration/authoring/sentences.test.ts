@@ -15,7 +15,7 @@ function analyze(text: string) {
 }
 
 test("sentence outlines and hover ranges include local vocabulary and skip arbitrary slot data", () => {
-  const text = `# 👻
+  const text = `#
 intents:
   SetLevel:
     data:

@@ -48,7 +48,7 @@
       "source": "862eeb311a812d86",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Tag: Create a tag 👻": "Tag: Een tag aanmaken 👻",
+        "Tag: Create a tag": "Tag: Een tag aanmaken",
         "Name": "Naam",
         "Tag ID": "Tag-ID",
         "Description": "Beschrijving",
@@ -74,7 +74,7 @@
       "source": "c6e5cd56c9738a5d",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Tag: Delete a tag 👻": "Tag: Een tag verwijderen 👻",
+        "Tag: Delete a tag": "Tag: Een tag verwijderen",
         "Entity ID": "Entiteit-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -98,7 +98,7 @@
       "source": "7b15dbd84edfdcaa",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Tag: Update a tag 👻": "Tag: Een tag bijwerken 👻",
+        "Tag: Update a tag": "Tag: Een tag bijwerken",
         "Targets": "Doelen",
         "Name": "Naam",
         "Description": "Beschrijving",

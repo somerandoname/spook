@@ -40,7 +40,7 @@
       "source": "f2941e63ad6b4927",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Media player: Increase volume 👻": "Reprodutor de mídia: Aumentar o volume 👻",
+        "Media player: Increase volume": "Reprodutor de mídia: Aumentar o volume",
         "Targets": "Alvos",
         "Step": "Passo",
         "Save": "Salvar",
@@ -64,7 +64,7 @@
       "source": "eaeaf912f532d49a",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Media player: Decrease volume 👻": "Reprodutor de mídia: Diminuir o volume 👻",
+        "Media player: Decrease volume": "Reprodutor de mídia: Diminuir o volume",
         "Targets": "Alvos",
         "Step": "Passo",
         "Save": "Salvar",
@@ -87,7 +87,7 @@
       "source": "980a47269cedf2e7",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Media player: Fade volume 👻": "Reprodutor de mídia: Transição lenta de volume 👻",
+        "Media player: Fade volume": "Reprodutor de mídia: Transição lenta de volume",
         "Targets": "Alvos",
         "Volume": "Volume",
         "Duration": "Duração",
@@ -118,7 +118,7 @@
       "source": "624708d72291c8a9",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Media player: Stop fade volume 👻": "Reprodutor de mídia: Parar transição lenta de volume 👻",
+        "Media player: Stop fade volume": "Reprodutor de mídia: Parar transição lenta de volume",
         "Targets": "Alvos",
         "Save": "Salvar",
         "action": "ação",
@@ -138,7 +138,7 @@
       "source": "655912901d08a498",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Media player: Announce 👻": "Reprodutor de mídia: Anunciar 👻",
+        "Media player: Announce": "Reprodutor de mídia: Anunciar",
         "Targets": "Alvos",
         "Media": "Mídia",
         "Volume": "Volume",
@@ -170,7 +170,7 @@
       "source": "a3e0caa6700f0361",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Media player: Turn on for 👻": "Reprodutor de mídia: Ligar por 👻",
+        "Media player: Turn on for": "Reprodutor de mídia: Ligar por",
         "Targets": "Alvos",
         "Duration": "Duração",
         "Save": "Salvar",
@@ -198,7 +198,7 @@
       "source": "edc11bdfc68fd08f",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Media player: Turn off for 👻": "Reprodutor de mídia: Desligar por 👻",
+        "Media player: Turn off for": "Reprodutor de mídia: Desligar por",
         "Targets": "Alvos",
         "Duration": "Duração",
         "Save": "Salvar",
@@ -226,8 +226,8 @@
       "source": "6b2642711c625d86",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Media player: Next source 👻": "Reprodutor de mídia: Próxima fonte 👻",
-        "Media player: Previous source 👻": "Reprodutor de mídia: Fonte anterior 👻",
+        "Media player: Next source": "Reprodutor de mídia: Próxima fonte",
+        "Media player: Previous source": "Reprodutor de mídia: Fonte anterior",
         "Targets": "Alvos",
         "Cycle": "Cíclico",
         "Options": "Opções",
@@ -255,8 +255,8 @@
       "source": "d3ffb253652b7371",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Media player: Next sound mode 👻": "Reprodutor de mídia: Próximo modo de som 👻",
-        "Media player: Previous sound mode 👻": "Reprodutor de mídia: Modo de som anterior 👻",
+        "Media player: Next sound mode": "Reprodutor de mídia: Próximo modo de som",
+        "Media player: Previous sound mode": "Reprodutor de mídia: Modo de som anterior",
         "Targets": "Alvos",
         "Cycle": "Cíclico",
         "Options": "Opções",
@@ -284,8 +284,8 @@
       "source": "be578a5897b99b6b",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Media player: Seek forward 👻": "Reprodutor de mídia: Avançar 👻",
-        "Media player: Seek backward 👻": "Reprodutor de mídia: Voltar 👻",
+        "Media player: Seek forward": "Reprodutor de mídia: Avançar",
+        "Media player: Seek backward": "Reprodutor de mídia: Voltar",
         "Targets": "Alvos",
         "Seconds": "Segundos",
         "Save": "Salvar",

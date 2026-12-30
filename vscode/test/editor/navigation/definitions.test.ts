@@ -21,7 +21,7 @@ const background = `sequence:
     data:
       variables:
         person: Ada`;
-const targetText = `alias: 👋
+const targetText = `alias:
 fields:
   other: {}
   'person':

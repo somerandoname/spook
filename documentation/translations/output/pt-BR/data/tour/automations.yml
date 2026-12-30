@@ -13,7 +13,7 @@ menu:
   description: Gatilhos, condições e ações para o editor de automação.
 
 hero:
-  headline: Gatilhos, condições e ações 🧰
+  headline: Gatilhos, condições e ações
   title: Automações, sem gambiarras.
   description: O Spook adiciona {triggers} gatilhos, {conditions} condições e {actions} ações para as coisas para as quais você vivia criando helpers. Eles ficam no editor de automação, bem ao lado dos que o Home Assistant traz.
   screenshot: automation-editor
@@ -43,7 +43,7 @@ sections:
     alt: A caixa de diálogo Adicionar ação no editor de automação, com a pesquisa adiar e a ação Adiar do Spook destacada.
     features:
       - title: Pesquise, selecione, pronto
-        description: As ações do Spook aparecem quando você adiciona uma ação, cada uma marcada com um 👻.
+        description: As ações do Spook aparecem quando você adiciona uma ação, cada uma marcada com um.
         icon: i-mdi-magnify
       - title: Sobrevive a uma reinicialização
         description: Adiado é adiado. Se o Home Assistant reiniciar no meio do caminho, ela não acorda antes da hora.

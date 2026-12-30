@@ -55,7 +55,7 @@ test("flag unknown literal calls, including nested branches and legacy services"
 
 test("package offsets, CRLF and quote styles survive corrections", () => {
   const text = [
-    "# 👻",
+    "#",
     "automation lights:",
     "  - actions:",
     "      - action: 'ligth.turn_off'",

@@ -7,7 +7,7 @@
                     "hide_source": "Skjul kildeentitet",
                     "entity_id": "Kildeentitet"
                 },
-                "title": "Invertér 👻"
+                "title": "Invertér"
             },
             "valve": {
                 "data": {
@@ -15,7 +15,7 @@
                     "hide_source": "Skjul kildeentitet",
                     "name": "Navn"
                 },
-                "title": "Invertér 👻"
+                "title": "Invertér"
             },
             "binary_sensor": {
                 "data": {
@@ -23,7 +23,7 @@
                     "name": "Navn",
                     "entity_id": "Kildeentitet"
                 },
-                "title": "Invertér 👻"
+                "title": "Invertér"
             },
             "cover": {
                 "data": {
@@ -33,7 +33,7 @@
                     "inverse_tilt": "Invertér vippeposition",
                     "name": "Navn"
                 },
-                "title": "Invertér 👻"
+                "title": "Invertér"
             },
             "user": {
                 "description": "Denne hjælper lader dig invertere en entitets adfærd. For eksempel vende åben/lukket eller tændt/slukket om for binære sensorer, gardiner/porte, kontakter og ventiler.",
@@ -43,7 +43,7 @@
                     "switch": "Invertér en kontakt",
                     "valve": "Invertér en ventil"
                 },
-                "title": "Invertér 👻"
+                "title": "Invertér"
             }
         }
     },
@@ -55,7 +55,7 @@
                     "name": "Navn",
                     "hide_source": "Skjul kildeentitet"
                 },
-                "title": "Invertér 👻"
+                "title": "Invertér"
             },
             "cover": {
                 "data": {
@@ -65,7 +65,7 @@
                     "inverse_tilt": "Invertér vippeposition",
                     "name": "Navn"
                 },
-                "title": "Invertér 👻"
+                "title": "Invertér"
             },
             "switch": {
                 "data": {
@@ -73,7 +73,7 @@
                     "name": "Navn",
                     "hide_source": "Skjul kildeentitet"
                 },
-                "title": "Invertér 👻"
+                "title": "Invertér"
             },
             "valve": {
                 "data": {
@@ -81,9 +81,9 @@
                     "hide_source": "Skjul kildeentitet",
                     "name": "Navn"
                 },
-                "title": "Invertér 👻"
+                "title": "Invertér"
             }
         }
     },
-    "title": "Invertér 👻"
+    "title": "Invertér"
 }

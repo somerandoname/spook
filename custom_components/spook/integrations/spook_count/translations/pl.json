@@ -24,7 +24,7 @@
                     "target": "Encje, urządzenia, obszary, piętra lub etykiety. Encje ukryte, konfiguracyjne i diagnostyczne liczą się tylko wtedy, gdy wybierzesz je ręcznie albo gdy należą do wybranej grupy. W grupie liczą się jej członkowie, nigdy ona sama."
                 },
                 "description": "Ten pomocnik liczy encje, które spełniają regułę: ile świateł jest włączonych, ile okien jest otwartych albo ile rzeczy jest niedostępnych. Dostajesz czujnik z wynikiem i czujnik binarny, który jest włączony, gdy liczy się choć jedna encja.",
-                "title": "Zliczanie 👻"
+                "title": "Zliczanie"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "Dla opcji „Jest w jednym z tych stanów”, na przykład `on` lub `open`.",
                     "target": "Encje, urządzenia, obszary, piętra lub etykiety. Encje ukryte, konfiguracyjne i diagnostyczne liczą się tylko wtedy, gdy wybierzesz je ręcznie albo gdy należą do wybranej grupy. W grupie liczą się jej członkowie, nigdy ona sama."
                 },
-                "title": "Zliczanie 👻"
+                "title": "Zliczanie"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Zliczanie 👻"
+    "title": "Zliczanie"
 }

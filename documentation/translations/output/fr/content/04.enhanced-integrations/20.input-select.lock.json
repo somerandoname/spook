@@ -48,7 +48,7 @@
       "source": "7f141e7bfc34f6ec",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input select: Create an input select 👻": "Liste déroulante: Créer une liste déroulante 👻",
+        "Input select: Create an input select": "Liste déroulante: Créer une liste déroulante",
         "Name": "Nom",
         "Options": "Options",
         "Input select entity ID": "ID d'entité de la liste déroulante",
@@ -95,7 +95,7 @@
       "source": "169753f42545fd32",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input select: Delete an input select 👻": "Liste déroulante: Supprimer une liste déroulante 👻",
+        "Input select: Delete an input select": "Liste déroulante: Supprimer une liste déroulante",
         "Entity ID": "ID d'entité",
         "Save": "Enregistrer",
         "Attribute": "Attribut",
@@ -138,7 +138,7 @@
       "source": "7d75bd37999108f3",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input select: Update an input select 👻": "Liste déroulante: Mettre à jour une liste déroulante 👻",
+        "Input select: Update an input select": "Liste déroulante: Mettre à jour une liste déroulante",
         "Targets": "Cibles",
         "Name": "Nom",
         "Options": "Options",
@@ -186,7 +186,7 @@
       "source": "03e3cbcea4187e2a",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input select: Add options 👻": "Liste déroulante: Ajouter des options 👻",
+        "Input select: Add options": "Liste déroulante: Ajouter des options",
         "Targets": "Cibles",
         "Options": "Options",
         "Save": "Enregistrer",
@@ -228,7 +228,7 @@
       "source": "5d3cb6cf66830f21",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input select: Remove options 👻": "Liste déroulante: Retirer des options 👻",
+        "Input select: Remove options": "Liste déroulante: Retirer des options",
         "Targets": "Cibles",
         "Options": "Options",
         "Save": "Enregistrer",
@@ -270,7 +270,7 @@
       "source": "8dfb384bea4e7fef",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input select: Select random option 👻": "Liste déroulante: Choisir une option au hasard 👻",
+        "Input select: Select random option": "Liste déroulante: Choisir une option au hasard",
         "Targets": "Cibles",
         "Options": "Options",
         "Save": "Enregistrer",
@@ -311,7 +311,7 @@
       "source": "136aeba5514f924f",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input select: Reverse options 👻": "Liste déroulante: Inverser les options 👻",
+        "Input select: Reverse options": "Liste déroulante: Inverser les options",
         "Targets": "Cibles",
         "Save": "Enregistrer",
         "action": "action",
@@ -343,7 +343,7 @@
       "source": "b3230d17d0e58575",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input select: Shuffle options 👻": "Liste déroulante: Mélanger les options 👻",
+        "Input select: Shuffle options": "Liste déroulante: Mélanger les options",
         "Targets": "Cibles",
         "Save": "Enregistrer",
         "action": "action",
@@ -375,7 +375,7 @@
       "source": "1b288c4850489bb3",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Input select: Sort options 👻": "Liste déroulante: Trier les options 👻",
+        "Input select: Sort options": "Liste déroulante: Trier les options",
         "Targets": "Cibles",
         "Save": "Enregistrer",
         "action": "action",

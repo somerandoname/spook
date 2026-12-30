@@ -51,7 +51,7 @@
       "glossary": {
         "Settings": "Einstellungen",
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: Disable an integration 👻": "Home Assistant Core Integration: Eine Integration deaktivieren 👻",
+        "Home Assistant Core Integration: Disable an integration": "Home Assistant Core Integration: Eine Integration deaktivieren",
         "Integration entry": "Integrationseintrag",
         "Integration": "Integration",
         "Save": "Speichern",
@@ -77,7 +77,7 @@
       "glossary": {
         "Settings": "Einstellungen",
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: Enable an integration 👻": "Home Assistant Core Integration: Integration aktivieren 👻",
+        "Home Assistant Core Integration: Enable an integration": "Home Assistant Core Integration: Integration aktivieren",
         "Integration entry": "Integrationseintrag",
         "Integration": "Integration",
         "Save": "Speichern",
@@ -101,7 +101,7 @@
       "source": "e585a8522e1696a7",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: Disable polling for updates 👻": "Home Assistant Core Integration: Polling für Updates deaktivieren 👻",
+        "Home Assistant Core Integration: Disable polling for updates": "Home Assistant Core Integration: Polling für Updates deaktivieren",
         "Integration entry": "Integrationseintrag",
         "Save": "Speichern",
         "Attribute": "Attribut",
@@ -125,7 +125,7 @@
       "source": "939a806224e2ecd9",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: Enable polling for updates 👻": "Home Assistant Core Integration: Polling für Updates aktivieren 👻",
+        "Home Assistant Core Integration: Enable polling for updates": "Home Assistant Core Integration: Polling für Updates aktivieren",
         "Integration entry": "Integrationseintrag",
         "Save": "Speichern",
         "Attribute": "Attribut",
@@ -151,7 +151,7 @@
         "Settings": "Einstellungen",
         "Devices & services": "Geräte & Dienste",
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: Ignore all currently discovered devices 👻": "Home Assistant Core Integration: Alle derzeit erkannten Geräte ignorieren 👻",
+        "Home Assistant Core Integration: Ignore all currently discovered devices": "Home Assistant Core Integration: Alle derzeit erkannten Geräte ignorieren",
         "Integration domain": "Integrationsdomäne",
         "Save": "Speichern",
         "Attribute": "Attribut",
@@ -176,7 +176,7 @@
         "Settings": "Einstellungen",
         "Devices & services": "Geräte & Dienste",
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: List integrations 👻": "Home Assistant Core Integration: Integrationen auflisten 👻",
+        "Home Assistant Core Integration: List integrations": "Home Assistant Core Integration: Integrationen auflisten",
         "State": "Zustand",
         "Waiting to retry": "Wartet auf neuen Versuch",
         "Integration": "Integration",
@@ -210,7 +210,7 @@
       "glossary": {
         "Enable newly added entities": "Neu hinzugefügte Entitäten aktivieren",
         "Add action": "Aktion hinzufügen",
-        "Home Assistant Core Integration: Update an integration 👻": "Home Assistant Core Integration: Integration aktualisieren 👻",
+        "Home Assistant Core Integration: Update an integration": "Home Assistant Core Integration: Integration aktualisieren",
         "Integration entry": "Integrationseintrag",
         "Name": "Name",
         "Disable new entities": "Neue Entitäten deaktivieren",

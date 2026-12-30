@@ -58,7 +58,7 @@
       "source": "f3f8dbaebeb5bf7f",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Disable an entity 👻": "Home Assistant Core Integration: エンティティを無効化 👻",
+        "Home Assistant Core Integration: Disable an entity": "Home Assistant Core Integration: エンティティを無効化",
         "Entity": "エンティティ",
         "Save": "保存",
         "Disable an entity": "エンティティを無効化",

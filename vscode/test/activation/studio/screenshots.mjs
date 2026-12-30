@@ -219,7 +219,7 @@ async function screenshots(language) {
       await command("call_service", {
         domain: "frontend",
         service: "set_theme",
-        service_data: { name: "Spook 👻", name_dark: "Spook 👻" },
+        service_data: { name: "Spook", name_dark: "Spook" },
       });
       await command("frontend/set_user_data", {
         key: "language",

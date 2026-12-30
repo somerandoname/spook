@@ -22,7 +22,7 @@ A [link](/somewhere#anchor) and \`code: true\`.
 
 | Name          | Value |
 | ------------- | ----- |
-| :term[Action] | 👻    |
+| :term[Action] | |
 
 ## Again
 

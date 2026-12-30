@@ -40,7 +40,7 @@
       "source": "879caff6232509b9",
       "glossary": {
         "Add action": "アクションを追加",
-        "Light: Set brightness 👻": "照明: 明るさを設定 👻",
+        "Light: Set brightness": "照明: 明るさを設定",
         "Targets": "対象",
         "Brightness": "明るさ",
         "Transition": "トランジション",
@@ -80,7 +80,7 @@
       "source": "0af1c8e49955b221",
       "glossary": {
         "Add action": "アクションを追加",
-        "Light: Increase brightness 👻": "照明: 明るさを上げる 👻",
+        "Light: Increase brightness": "照明: 明るさを上げる",
         "Targets": "対象",
         "Step": "ステップ",
         "Transition": "トランジション",
@@ -120,7 +120,7 @@
       "source": "ab49e59fae48ee7a",
       "glossary": {
         "Add action": "アクションを追加",
-        "Light: Decrease brightness 👻": "照明: 明るさを下げる 👻",
+        "Light: Decrease brightness": "照明: 明るさを下げる",
         "Targets": "対象",
         "Step": "ステップ",
         "Transition": "トランジション",
@@ -160,7 +160,7 @@
       "source": "c7a5a7e0482a133a",
       "glossary": {
         "Add action": "アクションを追加",
-        "Light: Set color 👻": "照明: 色を設定 👻",
+        "Light: Set color": "照明: 色を設定",
         "Targets": "対象",
         "Color": "色",
         "Transition": "トランジション",
@@ -200,7 +200,7 @@
       "source": "ab3e80fd1fd9e2d0",
       "glossary": {
         "Add action": "アクションを追加",
-        "Light: Set color temperature 👻": "照明: 色温度を設定 👻",
+        "Light: Set color temperature": "照明: 色温度を設定",
         "Targets": "対象",
         "Color temperature": "色温度",
         "Transition": "トランジション",
@@ -239,7 +239,7 @@
       "source": "bd8042e4f5374c08",
       "glossary": {
         "Add action": "アクションを追加",
-        "Light: Increase color temperature 👻": "照明: 色温度を上げる 👻",
+        "Light: Increase color temperature": "照明: 色温度を上げる",
         "Targets": "対象",
         "Step": "ステップ",
         "Transition": "トランジション",
@@ -278,7 +278,7 @@
       "source": "309056dcf21a62ee",
       "glossary": {
         "Add action": "アクションを追加",
-        "Light: Decrease color temperature 👻": "照明: 色温度を下げる 👻",
+        "Light: Decrease color temperature": "照明: 色温度を下げる",
         "Targets": "対象",
         "Step": "ステップ",
         "Transition": "トランジション",
@@ -317,7 +317,7 @@
       "source": "b78e0693e297e3f3",
       "glossary": {
         "Add action": "アクションを追加",
-        "Light: Set effect 👻": "照明: エフェクトを設定 👻",
+        "Light: Set effect": "照明: エフェクトを設定",
         "Targets": "対象",
         "Effect": "エフェクト",
         "Save": "保存",
@@ -357,8 +357,8 @@
       "glossary": {
         "Options": "オプション",
         "Add action": "アクションを追加",
-        "Light: Next effect 👻": "照明: 次のエフェクト 👻",
-        "Light: Previous effect 👻": "照明: 前のエフェクト 👻",
+        "Light: Next effect": "照明: 次のエフェクト",
+        "Light: Previous effect": "照明: 前のエフェクト",
         "Targets": "対象",
         "Cycle": "循環",
         "Save": "保存",
@@ -399,7 +399,7 @@
       "source": "cb16387567d64cc0",
       "glossary": {
         "Add action": "アクションを追加",
-        "Light: Turn on for 👻": "照明: 一定時間オンにする 👻",
+        "Light: Turn on for": "照明: 一定時間オンにする",
         "Targets": "対象",
         "Duration": "期間",
         "Save": "保存",
@@ -441,7 +441,7 @@
       "source": "08b6f7494fea7ece",
       "glossary": {
         "Add action": "アクションを追加",
-        "Light: Turn off for 👻": "照明: 一定時間オフにする 👻",
+        "Light: Turn off for": "照明: 一定時間オフにする",
         "Targets": "対象",
         "Duration": "期間",
         "Save": "保存",
@@ -483,7 +483,7 @@
       "source": "da506e7b91e85003",
       "glossary": {
         "Add action": "アクションを追加",
-        "Light: Fade 👻": "照明: フェード 👻",
+        "Light: Fade": "照明: フェード",
         "Targets": "対象",
         "Duration": "期間",
         "Brightness": "明るさ",
@@ -530,7 +530,7 @@
       "source": "911630daf3169c4a",
       "glossary": {
         "Add action": "アクションを追加",
-        "Light: Stop fade 👻": "照明: フェードを停止 👻",
+        "Light: Stop fade": "照明: フェードを停止",
         "Targets": "対象",
         "Save": "保存",
         "action": "アクション",

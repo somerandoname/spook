@@ -23,7 +23,7 @@ function rename(
 }
 
 test("rename from a nested reference preserves the quoted key and YAML layout", () => {
-  const text = `alias: Hallway 🌙
+  const text = `alias: Hallway
 variables:
   'timeout': 30 # seconds
   extra: "{{ timeout + 1 }}"
@@ -133,7 +133,7 @@ function source(text: string) {
 }
 
 test("configuration rename keeps CRLF, quoted keys and sibling automations intact", () => {
-  const section = `- alias: Night 🌙
+  const section = `- alias: Night
   variables:
     'room': kitchen # room
   actions:

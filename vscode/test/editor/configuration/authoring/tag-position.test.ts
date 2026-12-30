@@ -30,7 +30,7 @@ test("complete a tag without an argument at root, list and mapping values", () =
 
 test("replace the whole tag while preserving existing arguments", () => {
   for (const example of [
-    "# 👻\r\nfoo: !inc¦lude file.yaml",
+    "#\r\nfoo: !inc¦lude file.yaml",
     "- !¦include 'other file.yaml' # comment",
     "!include¦ ''",
     "foo: !incl¦ude\n  another.yaml",

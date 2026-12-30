@@ -22,7 +22,7 @@ test("rename only changes the top-level alias, preserving the rest of the text",
     "alias: >-\n  Old\nsequence:\n  - alias: Light\n",
     "---\n# Living room\nsequence:\n  - alias: Light\n",
   ]) {
-    const name = 'New: "lights" # 💡';
+    const name = 'New: "lights" #';
     const { start, end, text: value } = renameAlias(text, name);
     const changed = text.slice(0, start) + value + text.slice(end);
     assert.deepEqual(parseDraft(changed), { ...parseDraft(text), alias: name });

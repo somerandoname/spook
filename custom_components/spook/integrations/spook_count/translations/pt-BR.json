@@ -24,7 +24,7 @@
                     "target": "Entidades, dispositivos, áreas, andares ou etiquetas. Entidades ocultas, de configuração e de diagnóstico só contam quando você mesmo as escolhe, ou quando são membros de um grupo da seleção. Um grupo conta seus membros, nunca a si mesmo."
                 },
                 "description": "Este helper conta as entidades que atendem a uma regra: quantas luzes estão acesas, quantas janelas estão abertas ou quantas coisas estão indisponíveis. Você recebe um sensor com o total, e um sensor binário que fica ligado quando alguma entidade conta.",
-                "title": "Contagem 👻"
+                "title": "Contagem"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "Para \"Está em um destes estados\", como `on` ou `open`.",
                     "target": "Entidades, dispositivos, áreas, andares ou etiquetas. Entidades ocultas, de configuração e de diagnóstico só contam quando você mesmo as escolhe, ou quando são membros de um grupo da seleção. Um grupo conta seus membros, nunca a si mesmo."
                 },
-                "title": "Contagem 👻"
+                "title": "Contagem"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Contagem 👻"
+    "title": "Contagem"
 }

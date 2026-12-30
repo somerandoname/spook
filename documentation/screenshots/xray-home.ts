@@ -156,7 +156,7 @@ async function waitForAFreshHour(): Promise<void> {
   const until = new Date(nextHour + 30_000);
   const minutes = Math.ceil((until.getTime() - Date.now()) / 60_000);
   console.log(
-    `👻 X-ray: the recorder compiles the hour at ${until.toISOString().slice(11, 16)} UTC, ` +
+    `X-ray: the recorder compiles the hour at ${until.toISOString().slice(11, 16)} UTC, ` +
       `right next to the statistics this run imports. Waiting until then, ${minutes} minutes, ` +
       "so the pictures are not taken while it does.",
   );

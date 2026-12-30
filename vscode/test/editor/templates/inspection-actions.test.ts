@@ -17,7 +17,7 @@ const { registerInspectionActions } =
   await import("../../../src/editor/templates/inspection-actions.ts");
 
 const text =
-  "alias: 🌙\nmessage: 'Hello {{ private }}!'\nother: '{{ second }}'";
+  "alias:\nmessage: 'Hello {{ private }}!'\nother: '{{ second }}'";
 const base = 41;
 const start = base + text.indexOf("{{");
 const end = base + text.indexOf("}}") + 2;

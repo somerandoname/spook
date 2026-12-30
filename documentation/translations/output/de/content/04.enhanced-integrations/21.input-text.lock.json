@@ -49,7 +49,7 @@
       "source": "2e4faea01618d551",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input text: Create an input text 👻": "Text-Eingabe: Text-Helfer anlegen 👻",
+        "Input text: Create an input text": "Text-Eingabe: Text-Helfer anlegen",
         "Name": "Name",
         "Input text entity ID": "Text-Helfer-Entitäts-ID",
         "Initial value": "Startwert",
@@ -82,7 +82,7 @@
       "source": "69b372866504c916",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input text: Delete an input text 👻": "Text-Eingabe: Text-Helfer löschen 👻",
+        "Input text: Delete an input text": "Text-Eingabe: Text-Helfer löschen",
         "Entity ID": "Entitäts-ID",
         "Save": "Speichern",
         "Attribute": "Attribut",
@@ -106,7 +106,7 @@
       "source": "f8047386e78bc004",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input text: Update an input text 👻": "Text-Eingabe: Text-Helfer aktualisieren 👻",
+        "Input text: Update an input text": "Text-Eingabe: Text-Helfer aktualisieren",
         "Targets": "Ziele",
         "Name": "Name",
         "Initial value": "Startwert",
