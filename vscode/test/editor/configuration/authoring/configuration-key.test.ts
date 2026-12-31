@@ -50,7 +50,7 @@ test("explain root sections with links to the relevant documentation", () => {
 });
 
 test("use the whole labeled or quoted YAML key without reflecting user data", () => {
-  const text = `# 👻\r\nautomation private: !include private.yaml\r\n"automation upstairs": []\r\n`;
+  const text = `#\r\nautomation private: !include private.yaml\r\n"automation upstairs": []\r\n`;
   for (const key of ["automation private", '"automation upstairs"']) {
     const card = hover(text, key, "/docs/automation/yaml/");
     assert.equal(card.title, "Automations");

@@ -40,7 +40,7 @@ test("template cleanup changes only flow keys at original offsets across include
     ["homeassistant", "packages:\n  outside:\n    template:\n", 6],
   ] as const) {
     const text = (
-      "# 👻\n" +
+      "#\n" +
       prefix +
       block.replace(/^/gm, " ".repeat(indent))
     ).replaceAll("\n", "\r\n");

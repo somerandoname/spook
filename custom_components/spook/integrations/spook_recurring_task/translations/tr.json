@@ -20,7 +20,7 @@
                     "source": "Sürekli artan bir sensör, örneğin bir ısı pompasının toplam çalışma saati. Takvimdeki günler yerine onu sayar. İsteğe bağlı."
                 },
                 "description": "Tekrar tekrar gelen tek bir görev, örneğin 90 günde bir hava filtresini değiştirmek. Vaktinin ne zaman geldiğini söyleyen bir sensörünüz ve yapınca basacağınız bir düğmeniz olur.",
-                "title": "Tekrarlayan görev 👻"
+                "title": "Tekrarlayan görev"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Yapılınca saymaya baştan başla ya da sabit bir ritim tut.",
                     "source": "Sürekli artan bir sensör, örneğin bir ısı pompasının toplam çalışma saati. Takvimdeki günler yerine onu sayar. İsteğe bağlı."
                 },
-                "title": "Tekrarlayan görev 👻"
+                "title": "Tekrarlayan görev"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Tekrarlayan görev 👻"
+    "title": "Tekrarlayan görev"
 }

@@ -11,7 +11,7 @@
                     "states": "Jätä tyhjäksi, niin näet, mistä lähtien lähde on ollut nykyisessä tilassaan. Kirjoita esimerkiksi `on`, niin näet, milloin se viimeksi siirtyi siihen tilaan. Tämä hetki säilyy, vaikka tila muuttuisi taas."
                 },
                 "description": "Tämä apuri kertoo, mistä lähtien entiteetti on ollut tilassaan, ja muistaa sen myös uudelleenkäynnistyksen jälkeen. Jos entiteetti ei ole hetkeen käytettävissä, sitä ei lasketa muutokseksi.",
-                "title": "Aika tilassa 👻"
+                "title": "Aika tilassa"
             }
         }
     },
@@ -25,9 +25,9 @@
                 "data_description": {
                     "states": "Jätä tyhjäksi, niin näet, mistä lähtien lähde on ollut nykyisessä tilassaan. Kirjoita esimerkiksi `on`, niin näet, milloin se viimeksi siirtyi siihen tilaan. Tämä hetki säilyy, vaikka tila muuttuisi taas."
                 },
-                "title": "Aika tilassa 👻"
+                "title": "Aika tilassa"
             }
         }
     },
-    "title": "Aika tilassa 👻"
+    "title": "Aika tilassa"
 }

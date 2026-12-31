@@ -129,7 +129,7 @@ Stanotte gela. È ora di coprire le piante.
 
 **Quando si può stendere il bucato fuori?** Una nuova azione trova il primo periodo che resta asciutto abbastanza a lungo, e senza troppo vento.
 
-::screenshot{name="action-spook-find-weather-window" alt="Lo strumento Azioni con Find a weather window 👻 eseguita per la previsione di casa, le prossime 12 ore, asciutto per 3 ore con vento sotto i 40 km/h, e sotto la sua risposta: l'inizio e la fine del tratto."}
+::screenshot{name="action-spook-find-weather-window" alt="Lo strumento Azioni con Find a weather window eseguita per la previsione di casa, le prossime 12 ore, asciutto per 3 ore con vento sotto i 40 km/h, e sotto la sua risposta: l'inizio e la fine del tratto."}
 
 ::
 

@@ -42,7 +42,7 @@
       "source": "3e2807ab41af6586",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Calendar: Find events 👻": "Calendario: Trova eventi 👻",
+        "Calendar: Find events": "Calendario: Trova eventi",
         "Targets": "Destinatari",
         "Search": "Cerca",
         "Duration": "Durata",
@@ -91,7 +91,7 @@
       "source": "ea2914a84fc7ff2a",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Calendar: Delete event 👻": "Calendario: Elimina evento 👻",
+        "Calendar: Delete event": "Calendario: Elimina evento",
         "Targets": "Destinatari",
         "Summary": "Titolo",
         "Duration": "Durata",
@@ -135,7 +135,7 @@
       "source": "3bfca617ca19a4fa",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Calendar: Update event 👻": "Calendario: Aggiorna evento 👻",
+        "Calendar: Update event": "Calendario: Aggiorna evento",
         "Targets": "Destinatari",
         "Summary": "Titolo",
         "Duration": "Durata",

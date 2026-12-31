@@ -13,7 +13,7 @@ menu:
   description: Cartes, thèmes et icônes. Pas de YAML.
 
 hero:
-  headline: Juste là, sur votre tableau de bord 👻
+  headline: Juste là, sur votre tableau de bord
   title: Tout ce qui a besoin de vous, sur une seule page.
   description: Des batteries faibles, des appareils qui ont décroché, une intégration en échec, une automatisation en veille. Le tableau de bord Spook les rassemble et se remplit tout seul. Ajoutez-le, et il n'y a rien à configurer. Une carte qui n'a rien à dire n'est pas là.
   screenshot: spook-dashboard
@@ -43,7 +43,7 @@ sections:
     alt: Un tableau de bord de Home Assistant avec le thème Spook, et les lumières du salon, de la cuisine et de l'étage en tuiles.
     features:
       - title: Faciles à repérer
-        description: Chacun se termine par 👻, pour que vous les trouviez tout de suite dans le choix des thèmes.
+        description: Chacun se termine par, pour que vous les trouviez tout de suite dans le choix des thèmes.
         icon: i-mdi-palette-outline
       - title: Pour vos yeux
         description: Des versions à contraste élevé, pour le daltonisme, atténuées et de minuit, pour vos yeux et votre écran.

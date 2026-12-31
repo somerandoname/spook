@@ -50,7 +50,7 @@
       "source": "a1b7bcd58f1a6fad",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Labs: Enable preview feature 👻": "Home Assistant ラボ: プレビュー機能を有効にする 👻",
+        "Home Assistant Labs: Enable preview feature": "Home Assistant ラボ: プレビュー機能を有効にする",
         "Preview feature": "プレビュー機能",
         "Create backup": "バックアップを作成",
         "Save": "保存",
@@ -96,7 +96,7 @@
       "source": "cae0a485fdd13f65",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Labs: Disable preview feature 👻": "Home Assistant ラボ: プレビュー機能を無効にする 👻",
+        "Home Assistant Labs: Disable preview feature": "Home Assistant ラボ: プレビュー機能を無効にする",
         "Preview feature": "プレビュー機能",
         "Save": "保存",
         "Attribute": "属性",

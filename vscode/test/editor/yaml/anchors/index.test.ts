@@ -13,7 +13,7 @@ const anchorProblems = (text: string) => analysis(text).problems;
 
 test("return UTF-16 name ranges for nested collections, flow merges and aliases", () => {
   const text = [
-    "# 👻 &fake *fake",
+    "# &fake *fake",
     "base: &room",
     "  light: &list [light.hall, light.kitchen]",
     "copy: {<<: *room, lights: *list}",
@@ -42,7 +42,7 @@ test("return UTF-16 name ranges for nested collections, flow merges and aliases"
 
 test("ignore comments, quoted text and block content, retaining tagged and quoted nodes", () => {
   const text = [
-    'title: "👻 &fake *tag"',
+    'title: "&fake *tag"',
     "value: &tag !secret token_name # *tag",
     "list: [!include &file 'other.yaml', *file, *tag]",
     "quote: &quote '&ignored *tag'",

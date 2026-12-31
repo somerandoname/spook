@@ -37,7 +37,7 @@ export interface ThemeSwatch {
 }
 
 export interface ThemeFacets {
-  // The theme by its name in Home Assistant, like "Nord 👻".
+  // The theme by its name in Home Assistant, like "Nord".
   theme: string;
   // Its shots by their name in the screenshot tool, without `-dashboard`.
   shot: string;

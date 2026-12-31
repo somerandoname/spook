@@ -75,13 +75,13 @@ test("one Latin letter is no prefix, one Chinese character is", () => {
 
 test("a Japanese action name finds its action", () => {
   const index = indexOf("ja", [
-    "オートメーション: スヌーズ 👻",
-    "エリア: エリアを作成 👻",
-    "エンティティ: エンティティを非表示 👻",
+    "オートメーション: スヌーズ",
+    "エリア: エリアを作成",
+    "エンティティ: エンティティを非表示",
   ]);
 
-  assert.deepEqual(found(index, "スヌーズ"), ["オートメーション: スヌーズ 👻"]);
+  assert.deepEqual(found(index, "スヌーズ"), ["オートメーション: スヌーズ"]);
   assert.deepEqual(found(index, "非表示"), [
-    "エンティティ: エンティティを非表示 👻",
+    "エンティティ: エンティティを非表示",
   ]);
 });

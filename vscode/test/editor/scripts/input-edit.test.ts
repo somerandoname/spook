@@ -14,7 +14,7 @@ function plan(text: string, missing = ["room"], pos = text.indexOf("script.")) {
 
 test("insert direct inputs at the exact linked action with comments and CRLF", () => {
   const text = `automation:
-  - alias: 🌙
+  - alias:
     actions:
       - action: script.wake
       - action: 'script.wake' # here

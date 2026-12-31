@@ -49,7 +49,7 @@
       "source": "648e055e0b28a9b9",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input boolean: Create an input boolean 👻": "Boolean invoer: Een invoerboolean aanmaken 👻",
+        "Input boolean: Create an input boolean": "Boolean invoer: Een invoerboolean aanmaken",
         "Name": "Naam",
         "Input boolean entity ID": "Entiteits-ID van invoerboolean",
         "Initial value": "Beginwaarde",
@@ -77,7 +77,7 @@
       "source": "2da9edc5f18393c5",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input boolean: Delete an input boolean 👻": "Boolean invoer: Een invoerboolean verwijderen 👻",
+        "Input boolean: Delete an input boolean": "Boolean invoer: Een invoerboolean verwijderen",
         "Entity ID": "Entiteit-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -101,7 +101,7 @@
       "source": "a634e3de880b83e5",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input boolean: Update an input boolean 👻": "Boolean invoer: Een invoerboolean bijwerken 👻",
+        "Input boolean: Update an input boolean": "Boolean invoer: Een invoerboolean bijwerken",
         "Targets": "Doelen",
         "Name": "Naam",
         "Initial value": "Beginwaarde",
@@ -130,7 +130,7 @@
       "source": "fe7bce3b726f79f9",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input boolean: Turn on for 👻": "Boolean invoer: Aanzetten voor 👻",
+        "Input boolean: Turn on for": "Boolean invoer: Aanzetten voor",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Save": "Opslaan",
@@ -156,7 +156,7 @@
       "source": "948a23896d9891ba",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input boolean: Turn off for 👻": "Boolean invoer: Uitzetten voor 👻",
+        "Input boolean: Turn off for": "Boolean invoer: Uitzetten voor",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Save": "Opslaan",

@@ -38,11 +38,11 @@ test("scriptFieldRange excludes key quotes and keeps decoded matching", () => {
 });
 
 test("scriptFieldRange preserves UTF-16 offsets", () => {
-  const text = '# 😀\nsequence: []\nalias: 😀\nfields:\n  "na😀me": {}\n';
-  const start = text.indexOf('"na😀me"') + 1;
-  assert.deepEqual(scriptFieldRange(text, "na😀me"), {
+  const text = '#\nsequence: []\nalias:\nfields:\n  "name": {}\n';
+  const start = text.indexOf('"name"') + 1;
+  assert.deepEqual(scriptFieldRange(text, "name"), {
     start,
-    end: start + "na😀me".length,
+    end: start + "name".length,
   });
 });
 

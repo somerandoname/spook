@@ -55,7 +55,7 @@
         "Also through the next restart": "次の再起動の後も",
         "Until you change it": "変更するまで",
         "Add action": "アクションを追加",
-        "Logger: Set integration log level 👻": "Logger: 統合のログレベルを設定 👻",
+        "Logger: Set integration log level": "Logger: 統合のログレベルを設定",
         "Integration": "統合",
         "Log level": "ログレベル",
         "Keep": "残す数",

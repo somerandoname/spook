@@ -1,6 +1,6 @@
 ![一个友好的青色幽灵，旁边写着：你家闹鬼了。是好的那种。认识一下 Spook，你的好兄弟。](https://raw.githubusercontent.com/frenck/spook/main/design/readme/zh-Hans/header.png)
 
-# 强大到吓人的 Home Assistant 工具箱 👻
+# 强大到吓人的 Home Assistant 工具箱
 
 **你的家在变。你的自动化没有察觉。Spook 察觉了。**
 
@@ -134,7 +134,7 @@ Spook 在侧边栏里有自己的位置，供管理员使用。不确定先看�
 
 ## 喜欢 Spook 吗？
 
-在 [GitHub](https://github.com/frenck/spook) 上点一颗 ⭐，能帮别人找到 Spook。[赞助 Frenck](https://github.com/sponsors/frenck) 能让这个幽灵吃得饱饱的。他免费的双周[通讯](https://frenck.dev/newsletter/)（英文）能让你心里的幽灵也吃得饱饱的。
+在 [GitHub](https://github.com/frenck/spook) 上点一颗，能帮别人找到 Spook。[赞助 Frenck](https://github.com/sponsors/frenck) 能让这个幽灵吃得饱饱的。他免费的双周[通讯](https://frenck.dev/newsletter/)（英文）能让你心里的幽灵也吃得饱饱的。
 
 - **帮助：** 问题、bug 和想法，[支持页面](https://spook.boo/zh-Hans/support)会告诉你该去哪里。
 - **文档：** Spook 能做的一切，都在 [spook.boo](https://spook.boo/zh-Hans)。
@@ -145,7 +145,7 @@ Spook 在侧边栏里有自己的位置，供管理员使用。不确定先看�
 
 <!-- ha-marketplace:exclude-start -->
 
-感谢每一位已经做出贡献的人！❤️
+感谢每一位已经做出贡献的人！
 
 [![Spook 的贡献者](https://contrib.rocks/image?repo=frenck/spook)](https://github.com/frenck/spook/graphs/contributors)
 

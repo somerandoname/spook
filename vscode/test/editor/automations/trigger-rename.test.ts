@@ -13,7 +13,7 @@ import {
 } from "../../../src/editor/automations/trigger-rename.ts";
 import { sections } from "../../../src/editor/configuration/sections.ts";
 
-const source = `alias: motion 🌙
+const source = `alias: motion
 triggers:
   - trigger: state
     id: motion # first
@@ -62,7 +62,7 @@ test("preserve quotes and keep YAML-sensitive IDs as strings", () => {
       "it's dark",
       'room "A"',
       "a: #b",
-      "🌙",
+      "",
     ]) {
       const value = triggerIdText(original, name);
       assert.equal(parse("id: " + value).id, name);

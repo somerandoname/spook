@@ -20,7 +20,7 @@
                     "unit_of_measurement": "L'unité dans laquelle l'attribut est exprimé. Facultatif."
                 },
                 "description": "Choisissez l'attribut. Si vous laissez le reste vide, le capteur reprend l'attribut tel quel, même si c'est du texte. Si vous indiquez une unité, une classe d'appareil ou une classe d'état, il contient un nombre.",
-                "title": "Attribut en capteur 👻"
+                "title": "Attribut en capteur"
             },
             "user": {
                 "data": {
@@ -31,7 +31,7 @@
                     "entity_id": "L'entité qui possède l'attribut. Vous choisirez l'attribut à l'étape suivante."
                 },
                 "description": "Cette entrée transforme un attribut d'une entité en un capteur à part entière. Par exemple la température réglée sur un thermostat, ou la consigne qu'une planification demande en ce moment. Avec une unité, une classe d'appareil et des statistiques à long terme, si vous le souhaitez.",
-                "title": "Attribut en capteur 👻"
+                "title": "Attribut en capteur"
             }
         }
     },
@@ -57,9 +57,9 @@
                     "state_class": "À définir pour conserver des statistiques à long terme. Le capteur n'accepte alors que des nombres. Facultatif.",
                     "unit_of_measurement": "L'unité dans laquelle l'attribut est exprimé. Facultatif."
                 },
-                "title": "Attribut en capteur 👻"
+                "title": "Attribut en capteur"
             }
         }
     },
-    "title": "Attribut en capteur 👻"
+    "title": "Attribut en capteur"
 }

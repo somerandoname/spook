@@ -127,7 +127,7 @@ test("repair dashboard references without changing literal card text", () => {
 
 test("repair a package without changing references in comments, secret keys or templates", () => {
   const text = `automation:
-  - alias: Light 👻
+  - alias: Light
     triggers:
       - trigger: state
         entity_id: light.hal # light.hal

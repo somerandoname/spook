@@ -34,7 +34,7 @@ class HappinessSpookEntity(SpookEntity):
         version = async_get_loaded_integration(self.hass, DOMAIN).version
         return DeviceInfo(
             identifiers={(DOMAIN, HAPPINESS)},
-            manufacturer="Spook 👻",
+            manufacturer="Spook",
             name="Happiness",
             sw_version=str(version) if version else None,
             configuration_url=help_link("https://spook.boo/happiness"),

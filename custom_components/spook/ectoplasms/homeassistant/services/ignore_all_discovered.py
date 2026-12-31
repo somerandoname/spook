@@ -61,7 +61,7 @@ class SpookService(AbstractSpookAdminService):
                 self.hass.config_entries.flow.async_init(
                     flow["handler"],
                     context={"source": SOURCE_IGNORE},
-                    data={"unique_id": unique_id, "title": f"{title} 👻"},
+                    data={"unique_id": unique_id, "title": f"{title}"},
                 ),
             )
 

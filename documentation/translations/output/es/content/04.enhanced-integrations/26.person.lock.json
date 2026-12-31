@@ -45,7 +45,7 @@
       "source": "6c33546ccc158b56",
       "glossary": {
         "Add action": "Añadir acción",
-        "Person: Add a device tracker 👻": "Persona: Añadir un rastreador de dispositivo 👻",
+        "Person: Add a device tracker": "Persona: Añadir un rastreador de dispositivo",
         "Person": "Persona",
         "Device tracker": "Rastreador de dispositivo",
         "Save": "Guardar",
@@ -85,7 +85,7 @@
       "source": "342086d54666d322",
       "glossary": {
         "Add action": "Añadir acción",
-        "Person: Remove a device tracker 👻": "Persona: Quitar un rastreador de dispositivo 👻",
+        "Person: Remove a device tracker": "Persona: Quitar un rastreador de dispositivo",
         "Person": "Persona",
         "Device tracker": "Rastreador de dispositivo",
         "Save": "Guardar",
@@ -125,7 +125,7 @@
       "source": "9ec13e02f9ce21eb",
       "glossary": {
         "Add action": "Añadir acción",
-        "Person: Create a person 👻": "Persona: Crear una persona 👻",
+        "Person: Create a person": "Persona: Crear una persona",
         "Name": "Nombre",
         "User ID": "ID de usuario",
         "Device trackers": "Rastreadores de dispositivo",
@@ -175,7 +175,7 @@
       "glossary": {
         "Users": "Usuarios",
         "Add action": "Añadir acción",
-        "Person: Delete a person 👻": "Persona: Eliminar una persona 👻",
+        "Person: Delete a person": "Persona: Eliminar una persona",
         "Entity ID": "ID de entidad",
         "Save": "Guardar",
         "Attribute": "Atributo",
@@ -217,7 +217,7 @@
       "source": "985adbc05286b1f6",
       "glossary": {
         "Add action": "Añadir acción",
-        "Person: Update a person 👻": "Persona: Actualizar una persona 👻",
+        "Person: Update a person": "Persona: Actualizar una persona",
         "Targets": "Objetivos",
         "Name": "Nombre",
         "User ID": "ID de usuario",

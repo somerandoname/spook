@@ -45,7 +45,7 @@
       "source": "4aff45032b4b25a0",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Logbook: Get logbook entries 👻": "Logbook: Logbucheinträge abrufen 👻",
+        "Logbook: Get logbook entries": "Logbook: Logbucheinträge abrufen",
         "Entities": "Entitäten",
         "Duration": "Dauer",
         "Response variable": "Antwortvariable",

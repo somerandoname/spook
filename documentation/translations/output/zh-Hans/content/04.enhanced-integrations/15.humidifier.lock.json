@@ -39,7 +39,7 @@
       "source": "310fc99dc1ae3365",
       "glossary": {
         "Add action": "添加动作",
-        "Humidifier: Increase humidity 👻": "加湿器: 提高湿度 👻",
+        "Humidifier: Increase humidity": "加湿器: 提高湿度",
         "Targets": "目标",
         "Step": "步长",
         "Save": "保存",
@@ -77,7 +77,7 @@
       "source": "0d02bd1420b969a9",
       "glossary": {
         "Add action": "添加动作",
-        "Humidifier: Decrease humidity 👻": "加湿器: 降低湿度 👻",
+        "Humidifier: Decrease humidity": "加湿器: 降低湿度",
         "Targets": "目标",
         "Step": "步长",
         "Save": "保存",
@@ -116,7 +116,7 @@
       "source": "319cd5155855a236",
       "glossary": {
         "Add action": "添加动作",
-        "Humidifier: Turn on for 👻": "加湿器: 开启一段时间 👻",
+        "Humidifier: Turn on for": "加湿器: 开启一段时间",
         "Targets": "目标",
         "Duration": "持续时间",
         "Save": "保存",
@@ -158,7 +158,7 @@
       "source": "1653d854c86f979e",
       "glossary": {
         "Add action": "添加动作",
-        "Humidifier: Turn off for 👻": "加湿器: 关闭一段时间 👻",
+        "Humidifier: Turn off for": "加湿器: 关闭一段时间",
         "Targets": "目标",
         "Duration": "持续时间",
         "Save": "保存",
@@ -200,8 +200,8 @@
       "source": "5dfbcf026b9620f9",
       "glossary": {
         "Add action": "添加动作",
-        "Humidifier: Next mode 👻": "加湿器: 下一个模式 👻",
-        "Humidifier: Previous mode 👻": "加湿器: 上一个模式 👻",
+        "Humidifier: Next mode": "加湿器: 下一个模式",
+        "Humidifier: Previous mode": "加湿器: 上一个模式",
         "Targets": "目标",
         "Cycle": "循环",
         "Options": "选项",

@@ -56,7 +56,7 @@
       "source": "7d464e1da0c84743",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Disable an integration 👻": "Home Assistant Core Integration: 統合を無効化 👻",
+        "Home Assistant Core Integration: Disable an integration": "Home Assistant Core Integration: 統合を無効化",
         "Integration entry": "統合エントリ",
         "Save": "保存",
         "Copy entry ID": "エントリIDをコピー",

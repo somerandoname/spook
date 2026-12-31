@@ -1,18 +1,18 @@
 {
     "config": {
         "abort": {
-            "already_spooked": "Spook spøker allerede her 👻\n\nEtt spøkelse per hus er nok. Du finner Spook under [Enheter og tjenester](/config/integrations/integration/spook).",
-            "enabled_existing": "Spook er våken igjen 👻\n\nGi den et øyeblikk til å se seg rundt. Alt den finner vises under [Reparasjoner](/config/repairs).",
-            "enable_failed": "Spook ville ikke våkne 👻\n\nPrøv å slå den på igjen selv under [Enheter og tjenester](/config/integrations/integration/spook).",
-            "kept_sleeping": "Spook fortsetter å sove 👻\n\nSavner du den? Du kan vekke den når som helst under [Enheter og tjenester](/config/integrations/integration/spook)."
+            "already_spooked": "Spook spøker allerede her\n\nEtt spøkelse per hus er nok. Du finner Spook under [Enheter og tjenester](/config/integrations/integration/spook).",
+            "enabled_existing": "Spook er våken igjen\n\nGi den et øyeblikk til å se seg rundt. Alt den finner vises under [Reparasjoner](/config/repairs).",
+            "enable_failed": "Spook ville ikke våkne\n\nPrøv å slå den på igjen selv under [Enheter og tjenester](/config/integrations/integration/spook).",
+            "kept_sleeping": "Spook fortsetter å sove\n\nSavner du den? Du kan vekke den når som helst under [Enheter og tjenester](/config/integrations/integration/spook)."
         },
         "step": {
             "user": {
-                "title": "Bø! Møt Spook, kompisen din 👻",
+                "title": "Bø! Møt Spook, kompisen din",
                 "description": "Spook svever rundt i Home Assistant på jakt etter spøkelser: referanser til ting som ikke finnes lenger, og rester ingen har ryddet opp etter. Alt den finner rapporteres under Reparasjoner.\n\nDen utvider også hva automasjonene og skriptene dine kan gjøre, med ekstra handlinger, utløsere, betingelser og hjelpere, for enda kraftigere automasjoner.\n\nVarsel: Spook er ikke en del av Home Assistant. Det er en egendefinert integrasjon som rekker inn på steder den aldri ble invitert til. Hvis noe rart skjer, mistenk Spook først, og [si fra til oss]({issue_tracker_url}).\n\nKlar for å bli hjemsøkt?"
             },
             "already_configured": {
-                "title": "Spook sover 👻",
+                "title": "Spook sover",
                 "description": "Spook er allerede satt opp, men noen har slått den av. Vil du vekke den?",
                 "menu_options": {
                     "enable_existing": "Vekk Spook",
@@ -239,27 +239,27 @@
     },
     "issues": {
         "automation_unknown_area_references": {
-            "description": "Spook har funnet et spøkelse i automatiseringene dine 👻\n\nMens han fløt rundt, krysset Spook veien med følgende automatisering:\n\n[{automation}]({edit}) (`{entity_id}`)\n\nDenne automatiseringen refererer til følgende områder, som er ukjent for Home Assistant:\n\n{areas}\n\n\n\nFor å fikse denne feilen, [rediger automatiseringen]({edit}) og fjern bruken av disse ikke-eksisterende områdene.\n\nSpook 👻 Ikke din homie.",
+            "description": "Spook har funnet et spøkelse i automatiseringene dine\n\nMens han fløt rundt, krysset Spook veien med følgende automatisering:\n\n[{automation}]({edit}) (`{entity_id}`)\n\nDenne automatiseringen refererer til følgende områder, som er ukjent for Home Assistant:\n\n{areas}\n\n\n\nFor å fikse denne feilen, [rediger automatiseringen]({edit}) og fjern bruken av disse ikke-eksisterende områdene.\n\nSpook Ikke din homie.",
             "title": "Ukjent område brukt i: {automation}"
         },
         "automation_unknown_device_references": {
-            "description": "Spook har funnet et spøkelse i automatiseringene dine 👻\n\nMens han fløt rundt, krysset Spook veien med følgende automatisering:\n\n[{automation}]({edit}) (`{entity_id}`)\n\nDenne automatiseringen refererer til følgende enheter, som er ukjent for Home Assistant:\n\n{devices}\n\n\n\nFor å fikse denne feilen, [rediger automatiseringen]({edit}) og fjern bruken av disse ikke-eksisterende enhetene.\n\nSpook 👻 Ikke din homie.",
+            "description": "Spook har funnet et spøkelse i automatiseringene dine\n\nMens han fløt rundt, krysset Spook veien med følgende automatisering:\n\n[{automation}]({edit}) (`{entity_id}`)\n\nDenne automatiseringen refererer til følgende enheter, som er ukjent for Home Assistant:\n\n{devices}\n\n\n\nFor å fikse denne feilen, [rediger automatiseringen]({edit}) og fjern bruken av disse ikke-eksisterende enhetene.\n\nSpook Ikke din homie.",
             "title": "Ukjent enhet brukt i: {automation}"
         },
         "automation_unknown_entity_references": {
-            "description": "Spook har funnet et spøkelse i automatiseringene dine 👻\n\nMens han fløt rundt, krysset Spook veien med følgende automatisering:\n\n[{automation}]({edit}) (`{entity_id}`)\n\nDenne automatiseringen refererer til følgende entiteter, som er ukjent for Home Assistant:\n\n{entities}\n\n\n\nFor å fikse denne feilen, [rediger automatiseringen]({edit}) og fjern bruken av disse ikke-eksisterende entitetene.\n\nSpook 👻 Ikke din homie.",
+            "description": "Spook har funnet et spøkelse i automatiseringene dine\n\nMens han fløt rundt, krysset Spook veien med følgende automatisering:\n\n[{automation}]({edit}) (`{entity_id}`)\n\nDenne automatiseringen refererer til følgende entiteter, som er ukjent for Home Assistant:\n\n{entities}\n\n\n\nFor å fikse denne feilen, [rediger automatiseringen]({edit}) og fjern bruken av disse ikke-eksisterende entitetene.\n\nSpook Ikke din homie.",
             "title": "Ukjent entitet brukt i: {automation}"
         },
         "automation_unknown_floor_references": {
-            "description": "Spook has found a ghost in your automations 👻\n\nWhile floating around, Spook crossed path with the following automation:\n\n[{automation}]({edit}) (`{entity_id}`)\n\nThis automation references the following floors, which are unknown to Home Assistant:\n\n{floors}\n\n\n\nTo fix this error, [edit the automation]({edit}) and remove the use of these non-existing floors.\n\nSpook 👻 Your homie.",
+            "description": "Spook has found a ghost in your automations\n\nWhile floating around, Spook crossed path with the following automation:\n\n[{automation}]({edit}) (`{entity_id}`)\n\nThis automation references the following floors, which are unknown to Home Assistant:\n\n{floors}\n\n\n\nTo fix this error, [edit the automation]({edit}) and remove the use of these non-existing floors.\n\nSpook Your homie.",
             "title": "Unknown floors used in: {automation}"
         },
         "automation_unknown_label_references": {
-            "description": "Spook has found a ghost in your automations 👻\n\nWhile floating around, Spook crossed path with the following automation:\n\n[{automation}]({edit}) (`{entity_id}`)\n\nThis automation references the following labels, which are unknown to Home Assistant:\n\n{labels}\n\n\n\nTo fix this error, [edit the automation]({edit}) and remove the use of these non-existing labels.\n\nSpook 👻 Your homie.",
+            "description": "Spook has found a ghost in your automations\n\nWhile floating around, Spook crossed path with the following automation:\n\n[{automation}]({edit}) (`{entity_id}`)\n\nThis automation references the following labels, which are unknown to Home Assistant:\n\n{labels}\n\n\n\nTo fix this error, [edit the automation]({edit}) and remove the use of these non-existing labels.\n\nSpook Your homie.",
             "title": "Unknown labels used in: {automation}"
         },
         "automation_unknown_service_references": {
-            "description": "Spook har funnet et spøkelse i automatiseringene dine 👻\n\nMens han svevde rundt, krysset Spook veien til følgende automatisering:\n\n[{automation}]({edit}) (`{entity_id}`)\n\nDenne automatiseringen refererer til følgende tjenester, som er ukjente for Home Assistant:\n\n{services}\n\nFor å fikse denne feilen, [rediger automatiseringen]({edit}) og fjern bruken av disse ikke-eksisterende tjenestene.\n\nSpook 👻 Ikke din homie.",
+            "description": "Spook har funnet et spøkelse i automatiseringene dine\n\nMens han svevde rundt, krysset Spook veien til følgende automatisering:\n\n[{automation}]({edit}) (`{entity_id}`)\n\nDenne automatiseringen refererer til følgende tjenester, som er ukjente for Home Assistant:\n\n{services}\n\nFor å fikse denne feilen, [rediger automatiseringen]({edit}) og fjern bruken av disse ikke-eksisterende tjenestene.\n\nSpook Ikke din homie.",
             "title": "Ukjente tjenester brukt i: {automation}"
         },
         "group_unknown_members": {
@@ -268,7 +268,7 @@
                 "step": {
                     "init": {
                         "title": "Ukjente gruppemedlemmer i: {group}",
-                        "description": "Spook har funnet et spøkelse i gruppene dine 👻\n\nGruppen {group} (`{entity_id}`) har medlemmer som er ukjente for Home Assistant:\n\n{entities}\n\nFjern dem fra gruppen, eller behold dem, så slutter Spook å påpeke dem.\n\nSpook 👻 Kompisen din.",
+                        "description": "Spook har funnet et spøkelse i gruppene dine\n\nGruppen {group} (`{entity_id}`) har medlemmer som er ukjente for Home Assistant:\n\n{entities}\n\nFjern dem fra gruppen, eller behold dem, så slutter Spook å påpeke dem.\n\nSpook Kompisen din.",
                         "menu_options": {
                             "remove": "Fjern disse medlemmene",
                             "manage": "La meg fikse det selv",
@@ -284,47 +284,47 @@
             }
         },
         "lovelace_unknown_entity_references": {
-            "description": "Spook har funnet et spøkelse i automatiseringene dine 👻\n\nMens han fløt rundt, krysset Spook veien med følgende dashbord:\n\n[{dashboard}]({edit})\n\nDenne automatiseringen refererer til følgende entiteter, som er ukjent for Home Assistant:\n\n{entities}\n\n\n\nFor å fikse denne feilen, [endre dashbordet]({edit}) og fjern bruken av disse ikke-eksisterende entitetene.\n\nSpook 👻 Ikke din homie.",
+            "description": "Spook har funnet et spøkelse i automatiseringene dine\n\nMens han fløt rundt, krysset Spook veien med følgende dashbord:\n\n[{dashboard}]({edit})\n\nDenne automatiseringen refererer til følgende entiteter, som er ukjent for Home Assistant:\n\n{entities}\n\n\n\nFor å fikse denne feilen, [endre dashbordet]({edit}) og fjern bruken av disse ikke-eksisterende entitetene.\n\nSpook Ikke din homie.",
             "title": "Ukjent entitet brukt i: {dashboard}"
         },
         "proximity_unknown_ignored_zones": {
-            "description": "Spook har funnet et spøkelse i nærhetskonfigurasjonen din 👻\n\nMens han svevde rundt, krysset Spook veien til følgende nærhetskonfigurasjon:\n\n{name}\n\nDenne konfigurasjonen ignorerer soner som er ukjente for Home Assistant:\n\n{zones}\n\nFor å fikse denne feilen, rediger konfigurasjonen og fjern denne/disse sonene.\n\nSpook 👻 Ikke din homie.",
+            "description": "Spook har funnet et spøkelse i nærhetskonfigurasjonen din\n\nMens han svevde rundt, krysset Spook veien til følgende nærhetskonfigurasjon:\n\n{name}\n\nDenne konfigurasjonen ignorerer soner som er ukjente for Home Assistant:\n\n{zones}\n\nFor å fikse denne feilen, rediger konfigurasjonen og fjern denne/disse sonene.\n\nSpook Ikke din homie.",
             "title": "Ukjente ignorerte soner: {name}"
         },
         "proximity_unknown_tracked_entities": {
-            "description": "Spook har funnet et spøkelse i nærhetskonfigurasjonen din 👻\n\nMens han svevde rundt, krysset Spook veien til følgende nærhetskonfigurasjon:\n\n{name}\n\nDenne konfigurasjonen sporer personer eller enheter som er ukjente for Home Assistant:\n\n{entities}\n\nFor å fikse denne feilen, rediger konfigurasjonen og fjern denne/disse enhetene.\n\nSpook 👻 Ikke din homie.",
+            "description": "Spook har funnet et spøkelse i nærhetskonfigurasjonen din\n\nMens han svevde rundt, krysset Spook veien til følgende nærhetskonfigurasjon:\n\n{name}\n\nDenne konfigurasjonen sporer personer eller enheter som er ukjente for Home Assistant:\n\n{entities}\n\nFor å fikse denne feilen, rediger konfigurasjonen og fjern denne/disse enhetene.\n\nSpook Ikke din homie.",
             "title": "Ukjente sporede enheter: {name}"
         },
         "proximity_unknown_zone": {
-            "description": "Spook har funnet et spøkelse i nærhetskonfigurasjonen din 👻\n\nMens han svevde rundt, krysset Spook veien til følgende nærhetskonfigurasjon:\n\n{name}\n\nDenne konfigurasjonen er basert på en sone som er ukjent for Home Assistant:\n\n`{zone}`\n\nFor å fikse denne feilen, siden du ikke kan endre sonen til en nærhetskonfigurasjon, er det eneste alternativet å fjerne denne spesifikke nærhetsintegreringsinstansen.\n\nSpook 👻 Ikke din homie.",
+            "description": "Spook har funnet et spøkelse i nærhetskonfigurasjonen din\n\nMens han svevde rundt, krysset Spook veien til følgende nærhetskonfigurasjon:\n\n{name}\n\nDenne konfigurasjonen er basert på en sone som er ukjent for Home Assistant:\n\n`{zone}`\n\nFor å fikse denne feilen, siden du ikke kan endre sonen til en nærhetskonfigurasjon, er det eneste alternativet å fjerne denne spesifikke nærhetsintegreringsinstansen.\n\nSpook Ikke din homie.",
             "title": "Ukjent sone: {zone}"
         },
         "scene_unknown_entity_references": {
-            "description": "Spook har funnet et spøkelse i dine scener 👻\n\nMens han fløt rundt, krysset Spook veien med følgende scene:\n\n[{scene}]({edit})\n\nDenne scenen har entiteter som er ukjent for Home Assistant:\n\n{entities}\n\n\n\nFor å fikse denne feilen, [endre scenen]({edit}) og fjern bruken av ikke-eksisterende entiteter.\n\nSpook 👻 Ikke din homie.",
+            "description": "Spook har funnet et spøkelse i dine scener\n\nMens han fløt rundt, krysset Spook veien med følgende scene:\n\n[{scene}]({edit})\n\nDenne scenen har entiteter som er ukjent for Home Assistant:\n\n{entities}\n\n\n\nFor å fikse denne feilen, [endre scenen]({edit}) og fjern bruken av ikke-eksisterende entiteter.\n\nSpook Ikke din homie.",
             "title": "Ukjent entitet brukt i: {scene}"
         },
         "script_unknown_area_references": {
-            "description": "Spook har funnet et spøkelse i dine skript 👻\n\nMens han fløt rundt, krysset Spook veien med følgende scene:\n\n[{script}]({edit}) (`{entity_id}`)\n\nDette skriptet har entiteter som er ukjent for Home Assistant:\n\n{areas}\n\n\n\nFor å fikse denne feilen, [endre skriptet]({edit}) og fjern bruken av ikke-eksisterende entiteter.\n\nSpook 👻 Ikke din homie.",
+            "description": "Spook har funnet et spøkelse i dine skript\n\nMens han fløt rundt, krysset Spook veien med følgende scene:\n\n[{script}]({edit}) (`{entity_id}`)\n\nDette skriptet har entiteter som er ukjent for Home Assistant:\n\n{areas}\n\n\n\nFor å fikse denne feilen, [endre skriptet]({edit}) og fjern bruken av ikke-eksisterende entiteter.\n\nSpook Ikke din homie.",
             "title": "Ukjent område brukt i: {script}"
         },
         "script_unknown_device_references": {
-            "description": "Spook har funnet et spøkelse i dine skript 👻\n\nMens han fløt rundt, krysset Spook veien med følgende scene:\n\n[{script}]({edit}) (`{entity_id}`)\n\nDette skriptet har enheter som er ukjent for Home Assistant:\n\n{devices}\n\n\n\nFor å fikse denne feilen, [endre skriptet]({edit}) og fjern bruken av ikke-eksisterende enheter.\n\nSpook 👻 Ikke din homie.",
+            "description": "Spook har funnet et spøkelse i dine skript\n\nMens han fløt rundt, krysset Spook veien med følgende scene:\n\n[{script}]({edit}) (`{entity_id}`)\n\nDette skriptet har enheter som er ukjent for Home Assistant:\n\n{devices}\n\n\n\nFor å fikse denne feilen, [endre skriptet]({edit}) og fjern bruken av ikke-eksisterende enheter.\n\nSpook Ikke din homie.",
             "title": "Ukjent enhet brukt i: {script}"
         },
         "script_unknown_entity_references": {
-            "description": "Spook har funnet et spøkelse i dine skript 👻\n\nMens han fløt rundt, krysset Spook veien med følgende scene:\n\n[{script}]({edit}) (`{entity_id}`)\n\nDette skriptet har entiteter som er ukjent for Home Assistant:\n\n{entities}\n\n\n\nFor å fikse denne feilen, [endre skriptet]({edit}) og fjern bruken av ikke-eksisterende entiteter.\n\nSpook 👻 Ikke din homie.",
+            "description": "Spook har funnet et spøkelse i dine skript\n\nMens han fløt rundt, krysset Spook veien med følgende scene:\n\n[{script}]({edit}) (`{entity_id}`)\n\nDette skriptet har entiteter som er ukjent for Home Assistant:\n\n{entities}\n\n\n\nFor å fikse denne feilen, [endre skriptet]({edit}) og fjern bruken av ikke-eksisterende entiteter.\n\nSpook Ikke din homie.",
             "title": "Ukjent entitet brukt i: {script}"
         },
         "script_unknown_floor_references": {
-            "description": "Spook has found a ghost in your scripts 👻\n\nWhile floating around, Spook crossed path with the following script:\n\n[{script}]({edit}) (`{entity_id}`)\n\nThis script references the following floors, which are unknown to Home Assistant:\n\n{floors}\n\n\n\nTo fix this error, [edit the script]({edit}) and remove the use of these non-existing floors.\n\nSpook 👻 Your homie.",
+            "description": "Spook has found a ghost in your scripts\n\nWhile floating around, Spook crossed path with the following script:\n\n[{script}]({edit}) (`{entity_id}`)\n\nThis script references the following floors, which are unknown to Home Assistant:\n\n{floors}\n\n\n\nTo fix this error, [edit the script]({edit}) and remove the use of these non-existing floors.\n\nSpook Your homie.",
             "title": "Unknown floors used in: {script}"
         },
         "script_unknown_label_references": {
-            "description": "Spook has found a ghost in your scripts 👻\n\nWhile floating around, Spook crossed path with the following script:\n\n[{script}]({edit}) (`{entity_id}`)\n\nThis script references the following labels, which are unknown to Home Assistant:\n\n{labels}\n\n\n\nTo fix this error, [edit the script]({edit}) and remove the use of these non-existing labels.\n\nSpook 👻 Your homie.",
+            "description": "Spook has found a ghost in your scripts\n\nWhile floating around, Spook crossed path with the following script:\n\n[{script}]({edit}) (`{entity_id}`)\n\nThis script references the following labels, which are unknown to Home Assistant:\n\n{labels}\n\n\n\nTo fix this error, [edit the script]({edit}) and remove the use of these non-existing labels.\n\nSpook Your homie.",
             "title": "Unknown labels used in: {script}"
         },
         "script_unknown_service_references": {
-            "description": "Spook har funnet et spøkelse i dine skript 👻\n\nMens han fløt rundt, krysset Spook veien med følgende scene:\n\n[{script}]({edit}) (`{entity_id}`)\n\nDenne skriptet refererer til følgende tjenester, som er ukjente for Home Assistant:\n\n{services}\n\nFor å fikse denne feilen, [endre skriptet]({edit}) og fjern bruken av disse ikke-eksisterende tjenestene.\n\nSpook 👻 Ikke din homie.",
+            "description": "Spook har funnet et spøkelse i dine skript\n\nMens han fløt rundt, krysset Spook veien med følgende scene:\n\n[{script}]({edit}) (`{entity_id}`)\n\nDenne skriptet refererer til følgende tjenester, som er ukjente for Home Assistant:\n\n{services}\n\nFor å fikse denne feilen, [endre skriptet]({edit}) og fjern bruken av disse ikke-eksisterende tjenestene.\n\nSpook Ikke din homie.",
             "title": "Ukjente tjenester brukt i: {script}"
         },
         "user_issue": {
@@ -344,25 +344,25 @@
                 "step": {
                     "confirm_restart": {
                         "title": "Omstart påkrevd",
-                        "description": "For at Spook 👻 skal fullføre oppsett, må Home Assistant startes om.\n\nBruk send inn om du starte om Home Assistant nå?"
+                        "description": "For at Spook skal fullføre oppsett, må Home Assistant startes om.\n\nBruk send inn om du starte om Home Assistant nå?"
                     }
                 }
             }
         },
         "alert_unknown_entity_references": {
             "title": "Ukjent entitet overvåket av varsel: {alert}",
-            "description": "Spook har funnet et spøkelse i varslene dine 👻\n\nVarselet {alert} (`{entity_id}`) overvåker en entitet som er ukjent for Home Assistant:\n\n{entities}\n\nEt varsel kan bare fyre på entiteten det overvåker, så dette kan aldri fyre igjen. Det ser likedan ut som et varsel som ikke har noe å melde.\n\nFor å rette denne feilen, rediger `alert:`-seksjonen i konfigurasjonen din og pek dette varselet mot en entitet som finnes.\n\nSpook 👻 Kompisen din."
+            "description": "Spook har funnet et spøkelse i varslene dine\n\nVarselet {alert} (`{entity_id}`) overvåker en entitet som er ukjent for Home Assistant:\n\n{entities}\n\nEt varsel kan bare fyre på entiteten det overvåker, så dette kan aldri fyre igjen. Det ser likedan ut som et varsel som ikke har noe å melde.\n\nFor å rette denne feilen, rediger `alert:`-seksjonen i konfigurasjonen din og pek dette varselet mot en entitet som finnes.\n\nSpook Kompisen din."
         },
         "alert_unknown_notifiers": {
             "title": "Ukjente varslere brukt av varsel: {alert}",
-            "description": "Spook har funnet et spøkelse i varslene dine 👻\n\nVarselet {alert} (`{entity_id}`) varsler gjennom følgende handlinger, som er ukjente for Home Assistant:\n\n{notifiers}\n\nVarselet fyrer fortsatt og går fortsatt sine runder, men disse varslene går ingensteds. Home Assistant logger det bare i det øyeblikket varselet fyrer, som er et dårlig øyeblikk å oppdage at ingen lytter.\n\nFor å rette denne feilen, rediger `notifiers:`-listen for dette varselet i konfigurasjonen din og fjern eller korriger disse oppføringene.\n\nSpook 👻 Kompisen din."
+            "description": "Spook har funnet et spøkelse i varslene dine\n\nVarselet {alert} (`{entity_id}`) varsler gjennom følgende handlinger, som er ukjente for Home Assistant:\n\n{notifiers}\n\nVarselet fyrer fortsatt og går fortsatt sine runder, men disse varslene går ingensteds. Home Assistant logger det bare i det øyeblikket varselet fyrer, som er et dårlig øyeblikk å oppdage at ingen lytter.\n\nFor å rette denne feilen, rediger `notifiers:`-listen for dette varselet i konfigurasjonen din og fjern eller korriger disse oppføringene.\n\nSpook Kompisen din."
         },
         "automation_unknown_condition_references": {
-            "description": "Spook har funnet et spøkelse i automasjonene dine 👻\n\nMens Spook svevde rundt, krysset den vei med følgende automasjon:\n\n[{automation}]({edit}) (`{entity_id}`)\n\nDenne automasjonen bruker følgende betingelser, som ikke kan leveres av noen integrasjon tilgjengelig for Home Assistant:\n\n{conditions}\n\n\n\nDette skjer ofte når integrasjonen som leverte en betingelse ble fjernet. For å rette denne feilen, [rediger automasjonen]({edit}) og fjern bruken av disse utilgjengelige betingelsene, eller gjenopprett integrasjonen som leverer dem.\n\nSpook 👻 Kompisen din.",
+            "description": "Spook har funnet et spøkelse i automasjonene dine\n\nMens Spook svevde rundt, krysset den vei med følgende automasjon:\n\n[{automation}]({edit}) (`{entity_id}`)\n\nDenne automasjonen bruker følgende betingelser, som ikke kan leveres av noen integrasjon tilgjengelig for Home Assistant:\n\n{conditions}\n\n\n\nDette skjer ofte når integrasjonen som leverte en betingelse ble fjernet. For å rette denne feilen, [rediger automasjonen]({edit}) og fjern bruken av disse utilgjengelige betingelsene, eller gjenopprett integrasjonen som leverer dem.\n\nSpook Kompisen din.",
             "title": "Ukjente betingelser brukt i: {automation}"
         },
         "automation_unknown_trigger_references": {
-            "description": "Spook har funnet et spøkelse i automasjonene dine 👻\n\nMens Spook svevde rundt, krysset den vei med følgende automasjon:\n\n[{automation}]({edit}) (`{entity_id}`)\n\nDenne automasjonen bruker følgende utløsere, som ikke kan leveres av noen integrasjon tilgjengelig for Home Assistant:\n\n{triggers}\n\n\n\nDette skjer ofte når integrasjonen som leverte en utløser ble fjernet. For å rette denne feilen, [rediger automasjonen]({edit}) og fjern bruken av disse utilgjengelige utløserne, eller gjenopprett integrasjonen som leverer dem.\n\nSpook 👻 Kompisen din.",
+            "description": "Spook har funnet et spøkelse i automasjonene dine\n\nMens Spook svevde rundt, krysset den vei med følgende automasjon:\n\n[{automation}]({edit}) (`{entity_id}`)\n\nDenne automasjonen bruker følgende utløsere, som ikke kan leveres av noen integrasjon tilgjengelig for Home Assistant:\n\n{triggers}\n\n\n\nDette skjer ofte når integrasjonen som leverte en utløser ble fjernet. For å rette denne feilen, [rediger automasjonen]({edit}) og fjern bruken av disse utilgjengelige utløserne, eller gjenopprett integrasjonen som leverer dem.\n\nSpook Kompisen din.",
             "title": "Ukjente utløsere brukt i: {automation}"
         },
         "empty_areas": {
@@ -371,7 +371,7 @@
                 "step": {
                     "init": {
                         "title": "Tomt område: {area}",
-                        "description": "Området {area} har ingen enheter, ingen entiteter, og ingen automasjon eller skript som retter seg mot det.\n\nFjern det, eller behold det, så slutter Spook å påpeke det.\n\nSpook 👻 Kompisen din.",
+                        "description": "Området {area} har ingen enheter, ingen entiteter, og ingen automasjon eller skript som retter seg mot det.\n\nFjern det, eller behold det, så slutter Spook å påpeke det.\n\nSpook Kompisen din.",
                         "menu_options": {
                             "remove": "Fjern dette tomme området",
                             "ignore": "Behold den, slutt å si ifra",
@@ -391,7 +391,7 @@
                 "step": {
                     "init": {
                         "title": "Tom etasje: {floor}",
-                        "description": "Etasjen {floor} har ingen områder, og ingen automasjon eller skript som retter seg mot den.\n\nFjern den, eller behold den, så slutter Spook å påpeke den.\n\nSpook 👻 Kompisen din.",
+                        "description": "Etasjen {floor} har ingen områder, og ingen automasjon eller skript som retter seg mot den.\n\nFjern den, eller behold den, så slutter Spook å påpeke den.\n\nSpook Kompisen din.",
                         "menu_options": {
                             "remove": "Fjern denne tomme etasjen",
                             "ignore": "Behold den, slutt å si ifra",
@@ -409,11 +409,11 @@
             "title": "Ukjente entiteter brukt i energidashbordet"
         },
         "lovelace_missing_resources": {
-            "description": "Spook har funnet et spøkelse i dashbordene dine 👻\n\nFølgende dashbordressurser peker på filer som ikke finnes:\n\n{resources}\n\n\n\nDette skjer vanligvis når et egendefinert kort eller filene dets ble fjernet, men ressursen ble stående igjen. For å rette denne feilen, åpne [Ressurser-siden](/config/lovelace/resources) og fjern eller korriger disse ressursene. Den har ingen egen fane: på Dashboard-siden ligger den bak de tre prikkene øverst til høyre.\n\nSpook 👻 Kompisen din.",
+            "description": "Spook har funnet et spøkelse i dashbordene dine\n\nFølgende dashbordressurser peker på filer som ikke finnes:\n\n{resources}\n\n\n\nDette skjer vanligvis når et egendefinert kort eller filene dets ble fjernet, men ressursen ble stående igjen. For å rette denne feilen, åpne [Ressurser-siden](/config/lovelace/resources) og fjern eller korriger disse ressursene. Den har ingen egen fane: på Dashboard-siden ligger den bak de tre prikkene øverst til høyre.\n\nSpook Kompisen din.",
             "title": "Dashbordressurser peker på manglende filer"
         },
         "lovelace_missing_resources_yaml": {
-            "description": "Spook har funnet et spøkelse i dashbordene dine 👻\n\nFølgende dashbordressurser peker på filer som ikke finnes:\n\n{resources}\n\n\n\nDette skjer vanligvis når et egendefinert kort eller filene dets ble fjernet, men ressursen ble stående igjen.\n\nDisse ressursene er oppført i YAML-konfigurasjonen din, så Ressurser-siden kan ikke endre dem. Rediger `resources:`-seksjonen i Lovelace-konfigurasjonen din og fjern eller korriger disse oppføringene.\n\nSpook 👻 Kompisen din.",
+            "description": "Spook har funnet et spøkelse i dashbordene dine\n\nFølgende dashbordressurser peker på filer som ikke finnes:\n\n{resources}\n\n\n\nDette skjer vanligvis når et egendefinert kort eller filene dets ble fjernet, men ressursen ble stående igjen.\n\nDisse ressursene er oppført i YAML-konfigurasjonen din, så Ressurser-siden kan ikke endre dem. Rediger `resources:`-seksjonen i Lovelace-konfigurasjonen din og fjern eller korriger disse oppføringene.\n\nSpook Kompisen din.",
             "title": "Dashbordressurser peker på manglende filer"
         },
         "lovelace_duplicate_resources": {
@@ -422,7 +422,7 @@
                 "step": {
                     "init": {
                         "title": "Dashbordressurs oppført mer enn én gang: {resource}",
-                        "description": "Spook har funnet et spøkelse i dashbordene dine 👻\n\nDenne dashbordressursen er oppført {count} ganger:\n\n{resources}\n\nDette skjer vanligvis når et egendefinert kort ble oppdatert ved å legge til en ressurs for den nye versjonen i stedet for å redigere den som allerede var der. Nettleseren laster begge, kortet prøver å registrere seg selv to ganger, og det andre forsøket mislykkes, noe som ser ut som et ødelagt kort snarere enn en duplisert ressurs.\n\nSpook kan fjerne de ekstra kopiene og beholde den sist tilføyde.\n\nSpook 👻 Kompisen din.",
+                        "description": "Spook har funnet et spøkelse i dashbordene dine\n\nDenne dashbordressursen er oppført {count} ganger:\n\n{resources}\n\nDette skjer vanligvis når et egendefinert kort ble oppdatert ved å legge til en ressurs for den nye versjonen i stedet for å redigere den som allerede var der. Nettleseren laster begge, kortet prøver å registrere seg selv to ganger, og det andre forsøket mislykkes, noe som ser ut som et ødelagt kort snarere enn en duplisert ressurs.\n\nSpook kan fjerne de ekstra kopiene og beholde den sist tilføyde.\n\nSpook Kompisen din.",
                         "menu_options": {
                             "remove": "Fjern de ekstra kopiene, behold den nyeste",
                             "ignore": "La dem være, slutt å si ifra",
@@ -438,7 +438,7 @@
             }
         },
         "lovelace_unknown_area_references": {
-            "description": "Spook har funnet et spøkelse i dashbordene dine 👻\n\nMens Spook svevde rundt, krysset den vei med følgende dashbord:\n\n{dashboard}\n\nDette dashbordet refererer til følgende områder, som er ukjente for Home Assistant:\n\n{areas}\n\n\n\nDette skjer ofte når et område ble omdøpt eller fjernet. For å rette denne feilen, [rediger dashbordet]({edit}) og fjern bruken av disse ikke-eksisterende områdene.\n\nSpook 👻 Kompisen din.",
+            "description": "Spook har funnet et spøkelse i dashbordene dine\n\nMens Spook svevde rundt, krysset den vei med følgende dashbord:\n\n{dashboard}\n\nDette dashbordet refererer til følgende områder, som er ukjente for Home Assistant:\n\n{areas}\n\n\n\nDette skjer ofte når et område ble omdøpt eller fjernet. For å rette denne feilen, [rediger dashbordet]({edit}) og fjern bruken av disse ikke-eksisterende områdene.\n\nSpook Kompisen din.",
             "title": "Ukjente områder brukt i dashbord: {dashboard}"
         },
         "min_max_unknown_sources": {
@@ -447,7 +447,7 @@
                 "step": {
                     "init": {
                         "title": "Ukjente medlemmer brukt i min/maks-hjelper: {helper}",
-                        "description": "Spook har funnet et spøkelse i hjelperne dine 👻\n\nMin/maks-hjelperen {helper} (`{entity_id}`) kombinerer følgende medlemmer, som er ukjente for Home Assistant:\n\n{sources}\n\nFjern dem så hjelperen fortsetter med medlemmene som er igjen, eller behold dem, så slutter Spook å påpeke dem.\n\nSpook 👻 Kompisen din.",
+                        "description": "Spook har funnet et spøkelse i hjelperne dine\n\nMin/maks-hjelperen {helper} (`{entity_id}`) kombinerer følgende medlemmer, som er ukjente for Home Assistant:\n\n{sources}\n\nFjern dem så hjelperen fortsetter med medlemmene som er igjen, eller behold dem, så slutter Spook å påpeke dem.\n\nSpook Kompisen din.",
                         "menu_options": {
                             "remove": "Fjern disse medlemmene",
                             "manage": "La meg fikse det selv",
@@ -463,7 +463,7 @@
             }
         },
         "notify_unknown_group_members": {
-            "description": "Spook har funnet et spøkelse i varslingsgruppene dine 👻\n\nVarslingsgruppen `{group}` videresender til følgende handlinger, som er ukjente for Home Assistant:\n\n{members}\n\nGruppen leverer fortsatt til resten av medlemmene sine, og den rapporterer fortsatt suksess til det som kalte den, så ingenting oppstrøms merker det. Feilen dukker bare opp som en løsrevet «Task exception was never retrieved» i loggen, som ikke navngir noen gruppe og leses som en feil. Den som sto bak det medlemmet, slutter rett og slett å bli varslet.\n\nFor å rette denne feilen, rediger `services:`-listen for denne gruppen i konfigurasjonen din og fjern eller korriger disse oppføringene.\n\nSpook 👻 Kompisen din.",
+            "description": "Spook har funnet et spøkelse i varslingsgruppene dine\n\nVarslingsgruppen `{group}` videresender til følgende handlinger, som er ukjente for Home Assistant:\n\n{members}\n\nGruppen leverer fortsatt til resten av medlemmene sine, og den rapporterer fortsatt suksess til det som kalte den, så ingenting oppstrøms merker det. Feilen dukker bare opp som en løsrevet «Task exception was never retrieved» i loggen, som ikke navngir noen gruppe og leses som en feil. Den som sto bak det medlemmet, slutter rett og slett å bli varslet.\n\nFor å rette denne feilen, rediger `services:`-listen for denne gruppen i konfigurasjonen din og fjern eller korriger disse oppføringene.\n\nSpook Kompisen din.",
             "title": "Ukjente medlemmer i varslingsgruppe: {group}"
         },
         "orphaned_statistics": {
@@ -472,7 +472,7 @@
                 "step": {
                     "init": {
                         "title": "Foreldreløs langtidsstatistikk funnet",
-                        "description": "Spook har funnet et spøkelse i opptakeren din 👻\n\nHome Assistant tar vare på langtidsstatistikk for følgende, men det finnes ikke lenger en tilsvarende entitet for dem:\n\n{statistics}\n\nDette skjer vanligvis når en sensor ble fjernet mens statistikken ble beholdt. Å fjerne den kaster den historikken bort for godt, så Spook ser etter igjen før den gjør det, og lar være å røre alt som har kommet tilbake i mellomtiden.\n\nSpook 👻 Kompisen din.",
+                        "description": "Spook har funnet et spøkelse i opptakeren din\n\nHome Assistant tar vare på langtidsstatistikk for følgende, men det finnes ikke lenger en tilsvarende entitet for dem:\n\n{statistics}\n\nDette skjer vanligvis når en sensor ble fjernet mens statistikken ble beholdt. Å fjerne den kaster den historikken bort for godt, så Spook ser etter igjen før den gjør det, og lar være å røre alt som har kommet tilbake i mellomtiden.\n\nSpook Kompisen din.",
                         "menu_options": {
                             "remove": "Fjern denne statistikken",
                             "manage": "La meg gjøre det selv",
@@ -494,7 +494,7 @@
                 "step": {
                     "init": {
                         "title": "Ukjente enhetssporere sporet av: {person}",
-                        "description": "Spook har funnet et spøkelse blant personene dine 👻\n\n{person} sporer følgende enhetssporere, som er ukjente for Home Assistant:\n\n{device_trackers}\n\nDette skjer ofte når en enhetssporer ble omdøpt eller integrasjonen dens ble fjernet.\n\nFjern dem fra {person}, eller behold dem, så slutter Spook å påpeke dem.\n\nSpook 👻 Kompisen din.",
+                        "description": "Spook har funnet et spøkelse blant personene dine\n\n{person} sporer følgende enhetssporere, som er ukjente for Home Assistant:\n\n{device_trackers}\n\nDette skjer ofte når en enhetssporer ble omdøpt eller integrasjonen dens ble fjernet.\n\nFjern dem fra {person}, eller behold dem, så slutter Spook å påpeke dem.\n\nSpook Kompisen din.",
                         "menu_options": {
                             "remove": "Fjern disse enhetssporerne",
                             "ignore": "Behold dem, slutt å si ifra",
@@ -510,23 +510,23 @@
             }
         },
         "script_unknown_condition_references": {
-            "description": "Spook har funnet et spøkelse i skriptene dine 👻\n\nMens Spook svevde rundt, krysset den vei med følgende skript:\n\n[{script}]({edit}) (`{entity_id}`)\n\nDette skriptet bruker følgende betingelser, som ikke kan leveres av noen integrasjon tilgjengelig for Home Assistant:\n\n{conditions}\n\n\n\nDette skjer ofte når integrasjonen som leverte en betingelse ble fjernet. For å rette denne feilen, [rediger skriptet]({edit}) og fjern bruken av disse utilgjengelige betingelsene, eller gjenopprett integrasjonen som leverer dem.\n\nSpook 👻 Kompisen din.",
+            "description": "Spook har funnet et spøkelse i skriptene dine\n\nMens Spook svevde rundt, krysset den vei med følgende skript:\n\n[{script}]({edit}) (`{entity_id}`)\n\nDette skriptet bruker følgende betingelser, som ikke kan leveres av noen integrasjon tilgjengelig for Home Assistant:\n\n{conditions}\n\n\n\nDette skjer ofte når integrasjonen som leverte en betingelse ble fjernet. For å rette denne feilen, [rediger skriptet]({edit}) og fjern bruken av disse utilgjengelige betingelsene, eller gjenopprett integrasjonen som leverer dem.\n\nSpook Kompisen din.",
             "title": "Ukjente betingelser brukt i: {script}"
         },
         "script_unknown_trigger_references": {
-            "description": "Spook har funnet et spøkelse i skriptene dine 👻\n\nMens Spook svevde rundt, krysset den vei med følgende skript:\n\n[{script}]({edit}) (`{entity_id}`)\n\nDette skriptet bruker følgende utløsere, som ikke kan leveres av noen integrasjon tilgjengelig for Home Assistant:\n\n{triggers}\n\n\n\nDette skjer ofte når integrasjonen som leverte en utløser ble fjernet. For å rette denne feilen, [rediger skriptet]({edit}) og fjern bruken av disse utilgjengelige utløserne, eller gjenopprett integrasjonen som leverer dem.\n\nSpook 👻 Kompisen din.",
+            "description": "Spook har funnet et spøkelse i skriptene dine\n\nMens Spook svevde rundt, krysset den vei med følgende skript:\n\n[{script}]({edit}) (`{entity_id}`)\n\nDette skriptet bruker følgende utløsere, som ikke kan leveres av noen integrasjon tilgjengelig for Home Assistant:\n\n{triggers}\n\n\n\nDette skjer ofte når integrasjonen som leverte en utløser ble fjernet. For å rette denne feilen, [rediger skriptet]({edit}) og fjern bruken av disse utilgjengelige utløserne, eller gjenopprett integrasjonen som leverer dem.\n\nSpook Kompisen din.",
             "title": "Ukjente utløsere brukt i: {script}"
         },
         "template_unknown_entity_references": {
-            "description": "Spook har funnet et spøkelse i mal-hjelperne dine 👻\n\nMens Spook svevde rundt, krysset den vei med følgende mal-hjelper:\n\n[{helper}]({edit}) (`{entity_id}`)\n\nKonfigurasjonen dens refererer til følgende entiteter, som er ukjente for Home Assistant:\n\n{entities}\n\n\n\nDette skjer ofte når en entitet ble omdøpt eller fjernet. For å rette denne feilen, konfigurer mal-hjelperen på nytt til å referere til eksisterende entiteter.\n\nSpook 👻 Kompisen din.",
+            "description": "Spook har funnet et spøkelse i mal-hjelperne dine\n\nMens Spook svevde rundt, krysset den vei med følgende mal-hjelper:\n\n[{helper}]({edit}) (`{entity_id}`)\n\nKonfigurasjonen dens refererer til følgende entiteter, som er ukjente for Home Assistant:\n\n{entities}\n\n\n\nDette skjer ofte når en entitet ble omdøpt eller fjernet. For å rette denne feilen, konfigurer mal-hjelperen på nytt til å referere til eksisterende entiteter.\n\nSpook Kompisen din.",
             "title": "Ukjente entiteter brukt i mal-hjelper: {helper}"
         },
         "template_unknown_service_references": {
-            "description": "Spook har funnet et spøkelse i mal-hjelperne dine 👻\n\nMens Spook svevde rundt, krysset den vei med følgende mal-hjelper:\n\n[{helper}]({edit}) (`{entity_id}`)\n\nDen refererer til følgende handlinger, som er ukjente for Home Assistant:\n\n{services}\n\n\n\nDette skjer ofte når en handlingsleverandør ble fjernet, eller et skript ble omdøpt eller slettet. For å rette denne feilen, konfigurer mal-hjelperen på nytt til å bruke eksisterende handlinger.\n\nSpook 👻 Kompisen din.",
+            "description": "Spook har funnet et spøkelse i mal-hjelperne dine\n\nMens Spook svevde rundt, krysset den vei med følgende mal-hjelper:\n\n[{helper}]({edit}) (`{entity_id}`)\n\nDen refererer til følgende handlinger, som er ukjente for Home Assistant:\n\n{services}\n\n\n\nDette skjer ofte når en handlingsleverandør ble fjernet, eller et skript ble omdøpt eller slettet. For å rette denne feilen, konfigurer mal-hjelperen på nytt til å bruke eksisterende handlinger.\n\nSpook Kompisen din.",
             "title": "Ukjente handlinger brukt i mal-hjelper: {helper}"
         },
         "unknown_customized_entities": {
-            "description": "Spook har funnet et spøkelse i tilpasningene dine 👻\n\n`customize:`-seksjonen fester attributter på følgende entiteter, som er ukjente for Home Assistant:\n\n{entities}\n\n\n\nDette skjer ofte når en entitet ble omdøpt eller fjernet mens tilpasningen ble stående igjen. For å rette denne feilen, rediger `customize:`-seksjonen i konfigurasjonen din og fjern disse entitetene.\n\nSpook 👻 Kompisen din.",
+            "description": "Spook har funnet et spøkelse i tilpasningene dine\n\n`customize:`-seksjonen fester attributter på følgende entiteter, som er ukjente for Home Assistant:\n\n{entities}\n\n\n\nDette skjer ofte når en entitet ble omdøpt eller fjernet mens tilpasningen ble stående igjen. For å rette denne feilen, rediger `customize:`-seksjonen i konfigurasjonen din og fjern disse entitetene.\n\nSpook Kompisen din.",
             "title": "Ukjente entiteter i tilpasningene dine"
         },
         "unknown_helper_source_references": {
@@ -535,7 +535,7 @@
                 "step": {
                     "init": {
                         "title": "Ukjente kildeentiteter brukt i hjelper: {helper}",
-                        "description": "Spook har funnet et spøkelse i hjelperne dine 👻\n\nHjelperen {helper} (`{domain}`, `{entity_id}`) refererer til følgende kildeentiteter, som er ukjente for Home Assistant:\n\n{sources}\n\nUten kildene sine kan ikke denne hjelperen fungere. {usage}\n\nFjern hjelperen, eller behold den, så slutter Spook å påpeke den.\n\nSpook 👻 Kompisen din.",
+                        "description": "Spook har funnet et spøkelse i hjelperne dine\n\nHjelperen {helper} (`{domain}`, `{entity_id}`) refererer til følgende kildeentiteter, som er ukjente for Home Assistant:\n\n{sources}\n\nUten kildene sine kan ikke denne hjelperen fungere. {usage}\n\nFjern hjelperen, eller behold den, så slutter Spook å påpeke den.\n\nSpook Kompisen din.",
                         "menu_options": {
                             "remove": "Fjern denne hjelperen",
                             "manage": "La meg fikse det selv",
@@ -555,7 +555,7 @@
                 "step": {
                     "init": {
                         "title": "Ubrukt blueprint: {blueprint}",
-                        "description": "Blueprinten {blueprint} brukes ikke av noen {domain}.\n\nFjern den, eller behold den, så slutter Spook å påpeke den.\n\nSpook 👻 Kompisen din.",
+                        "description": "Blueprinten {blueprint} brukes ikke av noen {domain}.\n\nFjern den, eller behold den, så slutter Spook å påpeke den.\n\nSpook Kompisen din.",
                         "menu_options": {
                             "remove": "Fjern denne ubrukte blueprinten",
                             "ignore": "Behold den, slutt å si ifra",
@@ -575,7 +575,7 @@
                 "step": {
                     "init": {
                         "title": "Ubrukt etikett: {label}",
-                        "description": "Etiketten {label} er ikke brukt på noen entitet, enhet eller område, og ingen automasjon eller skript retter seg mot den.\n\nFjern den, eller behold den, så slutter Spook å påpeke den.\n\nSpook 👻 Kompisen din.",
+                        "description": "Etiketten {label} er ikke brukt på noen entitet, enhet eller område, og ingen automasjon eller skript retter seg mot den.\n\nFjern den, eller behold den, så slutter Spook å påpeke den.\n\nSpook Kompisen din.",
                         "menu_options": {
                             "remove": "Fjern denne ubrukte etiketten",
                             "ignore": "Behold den, slutt å si ifra",

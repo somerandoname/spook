@@ -12,7 +12,7 @@ c: >-
   {{ state_attr('sensor.four', 'light.no') }}
   {% endif %}
 d: | # {{ states('sensor.no') }}
-  🌇 {{ expand('light.five', states('input_text.six'), 'light.seven') }}
+  {{ expand('light.five', states('input_text.six'), 'light.seven') }}
 `.replaceAll("\n", "\r\n");
   assert.deepEqual(
     templateEntityReferences(text),

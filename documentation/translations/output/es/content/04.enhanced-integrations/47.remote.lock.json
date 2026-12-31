@@ -43,7 +43,7 @@
       "source": "35511680723a71b4",
       "glossary": {
         "Add action": "Añadir acción",
-        "Remote: Turn on for 👻": "Mando a distancia: Encender durante 👻",
+        "Remote: Turn on for": "Mando a distancia: Encender durante",
         "Targets": "Objetivos",
         "Duration": "Duración",
         "Save": "Guardar",
@@ -84,7 +84,7 @@
       "source": "64cbbfcffcdda537",
       "glossary": {
         "Add action": "Añadir acción",
-        "Remote: Turn off for 👻": "Mando a distancia: Apagar durante 👻",
+        "Remote: Turn off for": "Mando a distancia: Apagar durante",
         "Targets": "Objetivos",
         "Duration": "Duración",
         "Save": "Guardar",
@@ -125,8 +125,8 @@
       "source": "12f050cf91e8d634",
       "glossary": {
         "Add action": "Añadir acción",
-        "Remote: Next activity 👻": "Mando a distancia: Siguiente actividad 👻",
-        "Remote: Previous activity 👻": "Mando a distancia: Actividad anterior 👻",
+        "Remote: Next activity": "Mando a distancia: Siguiente actividad",
+        "Remote: Previous activity": "Mando a distancia: Actividad anterior",
         "Targets": "Objetivos",
         "Cycle": "Cíclico",
         "Options": "Opciones",

@@ -45,7 +45,7 @@
       "source": "856bc38b4f5c982a",
       "glossary": {
         "Add action": "アクションを追加",
-        "Schedule: Create a schedule 👻": "スケジュール: スケジュールを作成 👻",
+        "Schedule: Create a schedule": "スケジュール: スケジュールを作成",
         "Name": "名前",
         "Monday": "月曜日",
         "Schedule entity ID": "スケジュールのエンティティ ID",
@@ -91,7 +91,7 @@
       "source": "e267aac0b0416dda",
       "glossary": {
         "Add action": "アクションを追加",
-        "Schedule: Delete a schedule 👻": "スケジュール: スケジュールを削除 👻",
+        "Schedule: Delete a schedule": "スケジュール: スケジュールを削除",
         "Entity ID": "エンティティ ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -134,7 +134,7 @@
       "source": "8823ff37419864f7",
       "glossary": {
         "Add action": "アクションを追加",
-        "Schedule: Set the time blocks of a day 👻": "スケジュール: 曜日の時間帯を設定 👻",
+        "Schedule: Set the time blocks of a day": "スケジュール: 曜日の時間帯を設定",
         "Targets": "対象",
         "Day": "曜日",
         "Time blocks": "時間帯",

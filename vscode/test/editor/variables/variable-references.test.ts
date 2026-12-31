@@ -89,7 +89,7 @@ test("only real response uses count, not earlier steps, strings or attributes", 
 });
 
 test("package variable references stay within their automation or script", () => {
-  const text = `# 👻
+  const text = `#
 automation:
   - variables:
       room: kitchen

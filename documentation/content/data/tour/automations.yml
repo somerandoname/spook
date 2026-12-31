@@ -8,7 +8,7 @@ menu:
   description: Triggers, conditions and actions for the editor.
 
 hero:
-  headline: Triggers, conditions and actions 🧰
+  headline: Triggers, conditions and actions
   title: Automations, without the workarounds.
   description: Spook brings {triggers} triggers, {conditions} conditions and {actions} actions for the things you kept building helpers for. They live in the automation editor, right next to the ones Home Assistant ships.
   screenshot: automation-editor
@@ -38,7 +38,7 @@ sections:
     alt: The Add action dialog in the automation editor, searched for snooze, with Spook's Automation Snooze action outlined.
     features:
       - title: Search, select, done
-        description: Spook's actions show up when you add an action, each marked with a 👻.
+        description: Spook's actions show up when you add an action, each marked with a.
         icon: i-mdi-magnify
       - title: Survives a restart
         description: Snoozed is snoozed. Home Assistant restarting in between does not wake it early.

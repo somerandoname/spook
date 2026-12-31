@@ -17,7 +17,7 @@ function targets(text: string, kind: DocumentKind = "automation") {
 }
 
 test("reference ranges include just the literal ID across nested steps", () => {
-  const text = `alias: 👻
+  const text = `alias:
 triggers:
   - triggers:
       - trigger: state

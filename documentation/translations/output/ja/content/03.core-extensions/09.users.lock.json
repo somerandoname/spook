@@ -54,7 +54,7 @@
       "source": "65c18505d8a11ceb",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Disable a user 👻": "Home Assistant Core Integration: ユーザーを無効化 👻",
+        "Home Assistant Core Integration: Disable a user": "Home Assistant Core Integration: ユーザーを無効化",
         "User ID": "ユーザー ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -103,7 +103,7 @@
       "source": "768ff0b7c0c563a4",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Enable a user 👻": "Home Assistant Core Integration: ユーザーを有効化 👻",
+        "Home Assistant Core Integration: Enable a user": "Home Assistant Core Integration: ユーザーを有効化",
         "User ID": "ユーザー ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -151,7 +151,7 @@
         "People": "人",
         "Include system users": "システムユーザーを含める",
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: List users 👻": "Home Assistant Core Integration: ユーザーを一覧表示 👻",
+        "Home Assistant Core Integration: List users": "Home Assistant Core Integration: ユーザーを一覧表示",
         "Response variable": "応答変数",
         "Save": "保存",
         "Attribute": "属性",
@@ -192,7 +192,7 @@
       "source": "3bd8178c6ed843be",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: List sessions 👻": "Home Assistant Core Integration: セッションを一覧表示 👻",
+        "Home Assistant Core Integration: List sessions": "Home Assistant Core Integration: セッションを一覧表示",
         "User ID": "ユーザー ID",
         "Response variable": "応答変数",
         "Save": "保存",
@@ -235,7 +235,7 @@
       "source": "8d463054e4cac21a",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Sign out a session 👻": "Home Assistant Core Integration: セッションをサインアウト 👻",
+        "Home Assistant Core Integration: Sign out a session": "Home Assistant Core Integration: セッションをサインアウト",
         "Session ID": "セッション ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -278,7 +278,7 @@
       "glossary": {
         "Include long-lived access tokens": "長期間有効なアクセストークンを含める",
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Sign out a user 👻": "Home Assistant Core Integration: ユーザーをサインアウト 👻",
+        "Home Assistant Core Integration: Sign out a user": "Home Assistant Core Integration: ユーザーをサインアウト",
         "User ID": "ユーザー ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -323,7 +323,7 @@
         "Settings": "設定",
         "People": "人",
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Update a user 👻": "Home Assistant Core Integration: ユーザーを更新 👻",
+        "Home Assistant Core Integration: Update a user": "Home Assistant Core Integration: ユーザーを更新",
         "User ID": "ユーザー ID",
         "Name": "名前",
         "Administrator": "管理者",
@@ -370,7 +370,7 @@
       "source": "8127976050c01b8a",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Set a user's language 👻": "Home Assistant Core Integration: ユーザーの言語を設定 👻",
+        "Home Assistant Core Integration: Set a user's language": "Home Assistant Core Integration: ユーザーの言語を設定",
         "User ID": "ユーザー ID",
         "Language": "言語",
         "Save": "保存",

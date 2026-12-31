@@ -50,7 +50,7 @@
       "source": "a1b7bcd58f1a6fad",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Home Assistant Labs: Enable preview feature 👻": "Home Assistant Labs: Activer une fonctionnalité en aperçu 👻",
+        "Home Assistant Labs: Enable preview feature": "Home Assistant Labs: Activer une fonctionnalité en aperçu",
         "Preview feature": "Fonctionnalité en aperçu",
         "Create backup": "Créer une sauvegarde",
         "Save": "Enregistrer",
@@ -96,7 +96,7 @@
       "source": "cae0a485fdd13f65",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Home Assistant Labs: Disable preview feature 👻": "Home Assistant Labs: Désactiver une fonctionnalité en aperçu 👻",
+        "Home Assistant Labs: Disable preview feature": "Home Assistant Labs: Désactiver une fonctionnalité en aperçu",
         "Preview feature": "Fonctionnalité en aperçu",
         "Save": "Enregistrer",
         "Attribute": "Attribut",

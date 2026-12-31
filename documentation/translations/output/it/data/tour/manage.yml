@@ -10,11 +10,11 @@ description: Spook aggiunge azioni, aiutanti e sensori nei posti di Home Assista
 # Its card in the Tour menu of the header: a name, and one short line.
 menu:
   title: Cassetta degli attrezzi
-  description: Scrivi 👻 e vedi tutto ciò che aggiunge Spook.
+  description: Scrivi e vedi tutto ciò che aggiunge Spook.
 
 hero:
-  headline: Il resto della cassetta degli attrezzi 🧰
-  title: Scrivi 👻. Vedi tutto.
+  headline: Il resto della cassetta degli attrezzi
+  title: Scrivi. Vedi tutto.
   description: Spook ha {actions} azioni, sette aiutanti e un sensore per ogni cosa in casa tua. Nessun elenco da imparare a memoria. Cerca il fantasma quando aggiungi un'azione o un aiutante, e trovi esattamente quello che porta Spook. E funziona in ogni lingua.
   screenshot: actions-ghost-search
   alt: La finestra Aggiungi azione di Home Assistant, con la ricerca dell'emoji del fantasma, che elenca azioni di Spook come Rimanda, Aumenta la temperatura e Aumenta la posizione.

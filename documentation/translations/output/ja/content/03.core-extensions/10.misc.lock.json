@@ -43,7 +43,7 @@
       "glossary": {
         "Force restart": "強制再起動",
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Restart 👻": "Home Assistant Core Integration: 再起動 👻",
+        "Home Assistant Core Integration: Restart": "Home Assistant Core Integration: 再起動",
         "Safe mode": "セーフモード",
         "Save": "保存",
         "Attribute": "属性",
@@ -83,7 +83,7 @@
       "source": "4fb093d0310cfa75",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Turn on for 👻": "Home Assistant Core Integration: 一定時間オンにする 👻",
+        "Home Assistant Core Integration: Turn on for": "Home Assistant Core Integration: 一定時間オンにする",
         "Targets": "対象",
         "Duration": "期間",
         "Save": "保存",
@@ -128,7 +128,7 @@
       "source": "05298b3aca9c5144",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Turn off for 👻": "Home Assistant Core Integration: 一定時間オフにする 👻",
+        "Home Assistant Core Integration: Turn off for": "Home Assistant Core Integration: 一定時間オフにする",
         "Targets": "対象",
         "Duration": "期間",
         "Save": "保存",
@@ -170,7 +170,7 @@
       "source": "79e8adea5b68c115",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: Set time zone 👻": "Home Assistant Core Integration: タイムゾーンを設定 👻",
+        "Home Assistant Core Integration: Set time zone": "Home Assistant Core Integration: タイムゾーンを設定",
         "Time zone": "タイムゾーン",
         "Save": "保存",
         "Attribute": "属性",
@@ -217,7 +217,7 @@
       "source": "54f11df925ba249d",
       "glossary": {
         "Add action": "アクションを追加",
-        "Home Assistant Core Integration: List devices and entities 👻": "Home Assistant Core Integration: デバイスとエンティティを一覧表示 👻",
+        "Home Assistant Core Integration: List devices and entities": "Home Assistant Core Integration: デバイスとエンティティを一覧表示",
         "Response variable": "応答変数",
         "Save": "保存",
         "Attribute": "属性",

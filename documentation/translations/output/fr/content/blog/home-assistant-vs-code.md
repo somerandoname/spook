@@ -129,7 +129,7 @@ Il va geler cette nuit. C'est le moment de couvrir les plantes.
 
 **Quand peut-on étendre le linge dehors ?** Une nouvelle action trouve la première période qui reste sèche assez longtemps, et sans trop de vent.
 
-::screenshot{name="action-spook-find-weather-window" alt="L'outil Actions avec Find a weather window 👻 exécuté pour les prévisions de la maison, les 12 prochaines heures, sec pendant 3 heures avec un vent sous 40 km/h, et sa réponse en dessous : le début et la fin de la plage."}
+::screenshot{name="action-spook-find-weather-window" alt="L'outil Actions avec Find a weather window exécuté pour les prévisions de la maison, les 12 prochaines heures, sec pendant 3 heures avec un vent sous 40 km/h, et sa réponse en dessous : le début et la fin de la plage."}
 
 ::
 

@@ -8,7 +8,7 @@ const multiple = { entity: { multiple: true } };
 const target = { target: {} };
 
 test("resolve literal references by input key offset across instances and unrelated tags", () => {
-  const text = `# 👻
+  const text = `#
 automation:
   - use_blueprint:
       path: a.yaml

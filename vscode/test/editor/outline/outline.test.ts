@@ -1625,7 +1625,7 @@ async function pinnedFile(t: TestContext) {
 test("a pinned linked section tracks batched edits and removed siblings above it", async (t) => {
   const { h, doc, second, edit } = await pinnedFile(t);
   edit(
-    { rangeOffset: 0, rangeLength: 0, text: "# 👻\n" },
+    { rangeOffset: 0, rangeLength: 0, text: "#\n" },
     {
       rangeOffset: second,
       rangeLength: 0,

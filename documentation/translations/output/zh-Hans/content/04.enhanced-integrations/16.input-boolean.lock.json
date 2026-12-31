@@ -52,7 +52,7 @@
       "source": "648e055e0b28a9b9",
       "glossary": {
         "Add action": "添加动作",
-        "Input boolean: Create an input boolean 👻": "输入布尔值: 创建开关辅助元素 👻",
+        "Input boolean: Create an input boolean": "输入布尔值: 创建开关辅助元素",
         "Name": "名称",
         "Input boolean entity ID": "开关辅助元素实体 ID",
         "Initial value": "初始值",
@@ -97,7 +97,7 @@
       "source": "2da9edc5f18393c5",
       "glossary": {
         "Add action": "添加动作",
-        "Input boolean: Delete an input boolean 👻": "输入布尔值: 删除开关辅助元素 👻",
+        "Input boolean: Delete an input boolean": "输入布尔值: 删除开关辅助元素",
         "Entity ID": "实体 ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -141,7 +141,7 @@
       "source": "a634e3de880b83e5",
       "glossary": {
         "Add action": "添加动作",
-        "Input boolean: Update an input boolean 👻": "输入布尔值: 更新输入布尔值 👻",
+        "Input boolean: Update an input boolean": "输入布尔值: 更新输入布尔值",
         "Targets": "目标",
         "Name": "名称",
         "Initial value": "初始值",
@@ -187,7 +187,7 @@
       "source": "fe7bce3b726f79f9",
       "glossary": {
         "Add action": "添加动作",
-        "Input boolean: Turn on for 👻": "输入布尔值: 开启一段时间 👻",
+        "Input boolean: Turn on for": "输入布尔值: 开启一段时间",
         "Targets": "目标",
         "Duration": "持续时间",
         "Save": "保存",
@@ -230,7 +230,7 @@
       "source": "948a23896d9891ba",
       "glossary": {
         "Add action": "添加动作",
-        "Input boolean: Turn off for 👻": "输入布尔值: 关闭一段时间 👻",
+        "Input boolean: Turn off for": "输入布尔值: 关闭一段时间",
         "Targets": "目标",
         "Duration": "持续时间",
         "Save": "保存",

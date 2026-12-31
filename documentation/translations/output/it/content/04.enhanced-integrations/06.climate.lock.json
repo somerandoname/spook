@@ -43,7 +43,7 @@
       "source": "8c9dab759a4a116b",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Climate: Increase temperature 👻": "Climatizzatore: Aumenta la temperatura 👻",
+        "Climate: Increase temperature": "Climatizzatore: Aumenta la temperatura",
         "Targets": "Destinatari",
         "Step": "Passo",
         "Save": "Salva",
@@ -87,7 +87,7 @@
       "source": "ff22daa4d903b465",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Climate: Decrease temperature 👻": "Climatizzatore: Riduci la temperatura 👻",
+        "Climate: Decrease temperature": "Climatizzatore: Riduci la temperatura",
         "Targets": "Destinatari",
         "Step": "Passo",
         "Save": "Salva",
@@ -129,7 +129,7 @@
       "source": "a7f563c9e1fa5f6c",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Climate: Increase humidity 👻": "Climatizzatore: Aumenta l'umidità 👻",
+        "Climate: Increase humidity": "Climatizzatore: Aumenta l'umidità",
         "Targets": "Destinatari",
         "Step": "Passo",
         "Save": "Salva",
@@ -169,7 +169,7 @@
       "source": "79c17d9ad14a42ca",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Climate: Decrease humidity 👻": "Climatizzatore: Diminuisci l'umidità 👻",
+        "Climate: Decrease humidity": "Climatizzatore: Diminuisci l'umidità",
         "Targets": "Destinatari",
         "Step": "Passo",
         "Save": "Salva",
@@ -208,7 +208,7 @@
       "source": "0ad5a684076800ab",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Climate: Set HVAC mode for 👻": "Climatizzatore: Imposta la modalità HVAC per 👻",
+        "Climate: Set HVAC mode for": "Climatizzatore: Imposta la modalità HVAC per",
         "Targets": "Destinatari",
         "HVAC mode": "Modalità HVAC",
         "Duration": "Durata",
@@ -251,7 +251,7 @@
       "source": "0e648faa0240a236",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Climate: Turn on for 👻": "Climatizzatore: Accendi per 👻",
+        "Climate: Turn on for": "Climatizzatore: Accendi per",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Save": "Salva",
@@ -293,7 +293,7 @@
       "source": "0afed51143398505",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Climate: Turn off for 👻": "Climatizzatore: Spegni per 👻",
+        "Climate: Turn off for": "Climatizzatore: Spegni per",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Save": "Salva",
@@ -335,8 +335,8 @@
       "source": "4bf34660e2031292",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Climate: Next preset mode 👻": "Climatizzatore: Modalità preimpostata successiva 👻",
-        "Climate: Previous preset mode 👻": "Climatizzatore: Modalità preimpostata precedente 👻",
+        "Climate: Next preset mode": "Climatizzatore: Modalità preimpostata successiva",
+        "Climate: Previous preset mode": "Climatizzatore: Modalità preimpostata precedente",
         "Targets": "Destinatari",
         "Cycle": "Ciclico",
         "Options": "Opzioni",
@@ -381,8 +381,8 @@
       "glossary": {
         "Options": "Opzioni",
         "Add action": "Aggiungi azione",
-        "Climate: Next HVAC mode 👻": "Climatizzatore: Modalità HVAC successiva 👻",
-        "Climate: Previous HVAC mode 👻": "Climatizzatore: Modalità HVAC precedente 👻",
+        "Climate: Next HVAC mode": "Climatizzatore: Modalità HVAC successiva",
+        "Climate: Previous HVAC mode": "Climatizzatore: Modalità HVAC precedente",
         "Targets": "Destinatari",
         "Cycle": "Ciclico",
         "Save": "Salva",
@@ -421,8 +421,8 @@
       "source": "9b912fb625f8f635",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Climate: Next fan mode 👻": "Climatizzatore: Modalità ventilazione successiva 👻",
-        "Climate: Previous fan mode 👻": "Climatizzatore: Modalità ventilazione precedente 👻",
+        "Climate: Next fan mode": "Climatizzatore: Modalità ventilazione successiva",
+        "Climate: Previous fan mode": "Climatizzatore: Modalità ventilazione precedente",
         "Targets": "Destinatari",
         "Cycle": "Ciclico",
         "Options": "Opzioni",
@@ -466,8 +466,8 @@
       "source": "3a894c342a8cb2bc",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Climate: Next swing mode 👻": "Climatizzatore: Modalità di oscillazione successiva 👻",
-        "Climate: Previous swing mode 👻": "Climatizzatore: Modalità di oscillazione precedente 👻",
+        "Climate: Next swing mode": "Climatizzatore: Modalità di oscillazione successiva",
+        "Climate: Previous swing mode": "Climatizzatore: Modalità di oscillazione precedente",
         "Targets": "Destinatari",
         "Cycle": "Ciclico",
         "Options": "Opzioni",
@@ -512,8 +512,8 @@
       "source": "13ca4031260fcbfe",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Climate: Next horizontal swing mode 👻": "Climatizzatore: Modalità di oscillazione orizzontale successiva 👻",
-        "Climate: Previous horizontal swing mode 👻": "Climatizzatore: Modalità di oscillazione orizzontale precedente 👻",
+        "Climate: Next horizontal swing mode": "Climatizzatore: Modalità di oscillazione orizzontale successiva",
+        "Climate: Previous horizontal swing mode": "Climatizzatore: Modalità di oscillazione orizzontale precedente",
         "Targets": "Destinatari",
         "Cycle": "Ciclico",
         "Options": "Opzioni",

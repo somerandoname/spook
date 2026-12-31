@@ -49,7 +49,7 @@
       "source": "2e4faea01618d551",
       "glossary": {
         "Add action": "Añadir acción",
-        "Input text: Create an input text 👻": "Entrada de texto: Crear una entrada de texto 👻",
+        "Input text: Create an input text": "Entrada de texto: Crear una entrada de texto",
         "Name": "Nombre",
         "Input text entity ID": "ID de entidad de la entrada de texto",
         "Initial value": "Valor inicial",
@@ -99,7 +99,7 @@
       "source": "69b372866504c916",
       "glossary": {
         "Add action": "Añadir acción",
-        "Input text: Delete an input text 👻": "Entrada de texto: Eliminar una entrada de texto 👻",
+        "Input text: Delete an input text": "Entrada de texto: Eliminar una entrada de texto",
         "Entity ID": "ID de entidad",
         "Save": "Guardar",
         "Attribute": "Atributo",
@@ -141,7 +141,7 @@
       "source": "f8047386e78bc004",
       "glossary": {
         "Add action": "Añadir acción",
-        "Input text: Update an input text 👻": "Entrada de texto: Actualizar una entrada de texto 👻",
+        "Input text: Update an input text": "Entrada de texto: Actualizar una entrada de texto",
         "Targets": "Objetivos",
         "Name": "Nombre",
         "Initial value": "Valor inicial",

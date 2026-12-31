@@ -13,7 +13,7 @@ function tokens(text: string, domain?: string) {
 
 test("Jinja tokens retain YAML escapes and UTF-16 offsets", () => {
   assert.deepEqual(
-    tokens(String.raw`a: '👻 {{ states(''sensor.room'') | int(0) }}'
+    tokens(String.raw`a: '{{ states(''sensor.room'') | int(0) }}'
 b: "{{ \"}}\" }}"`),
     [
       ["{{", "operator"],
@@ -77,7 +77,7 @@ test("dashboard Markdown uses the actual card slot and stops before adjacent YAM
           - type: markdown
             content: |-
               ## Hallway lighting
-              👻 **Motion** and *light* [Help](/help) \`code\`
+              **Motion** and *light* [Help](/help) \`code\`
               \`\`\`yaml
               ## still code
       - type: entities

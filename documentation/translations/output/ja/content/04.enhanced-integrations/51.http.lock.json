@@ -45,7 +45,7 @@
       "source": "05afba0fa32b33d9",
       "glossary": {
         "Add action": "アクションを追加",
-        "HTTP: List IP bans 👻": "HTTP: IP の禁止を一覧表示 👻",
+        "HTTP: List IP bans": "HTTP: IP の禁止を一覧表示",
         "Response variable": "応答変数",
         "Save": "保存",
         "Attribute": "属性",
@@ -81,7 +81,7 @@
       "source": "0a378368b0aac8b0",
       "glossary": {
         "Add action": "アクションを追加",
-        "HTTP: Unban IP address 👻": "HTTP: IP アドレスの禁止を解除 👻",
+        "HTTP: Unban IP address": "HTTP: IP アドレスの禁止を解除",
         "IP address": "IP アドレス",
         "Save": "保存",
         "Attribute": "属性",

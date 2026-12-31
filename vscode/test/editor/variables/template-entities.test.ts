@@ -17,7 +17,7 @@ function names(text: string, mark: string, area = "template") {
 }
 
 test("root template entities use only their own variables and the enclosing block", () => {
-  const text = `# 🏠
+  const text = `#
 template kitchen:
   - variables:
       common: private_string

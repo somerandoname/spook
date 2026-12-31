@@ -5,7 +5,7 @@ import { shape } from "../../../../src/editor/configuration/includes/shape.ts";
 
 test("return direct mapping keys with file offsets and no value or nested key data", () => {
   const text = [
-    "# 👻 Home",
+    "# Home",
     "---",
     "'First room':",
     "  private_name: private_value",
@@ -124,7 +124,7 @@ test("ambiguous roots, keys, aliases, merges and invalid YAML expose no partial 
 });
 
 test("cache bounded syntax spans without source values or parser details", () => {
-  const prefix = "# 🌙\r\nprivate_key: first\r\n";
+  const prefix = "#\r\nprivate_key: first\r\n";
   const text = prefix + "private_key: private_value\r\n".repeat(12);
   const result = shape(text);
   assert.equal(result.kind, "unknown");

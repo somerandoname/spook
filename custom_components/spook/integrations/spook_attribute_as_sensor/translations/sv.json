@@ -20,7 +20,7 @@
                     "unit_of_measurement": "Måttenheten som attributet är i. Valfritt."
                 },
                 "description": "Välj attributet. Lämnar du resten tomt visar sensorn attributet som det är, även om det är text. Fyller du i en måttenhet, enhetsklass eller tillståndsklass innehåller den ett tal.",
-                "title": "Attribut som sensor 👻"
+                "title": "Attribut som sensor"
             },
             "user": {
                 "data": {
@@ -31,7 +31,7 @@
                     "entity_id": "Entiteten som har attributet. Du väljer attributet i nästa steg."
                 },
                 "description": "Denna hjälpare gör ett attribut hos en entitet till en egen sensor. Som temperaturen en termostat är inställd på, eller börvärdet ett schema vill ha just nu. Med en måttenhet, en enhetsklass och långtidsstatistik, om du vill.",
-                "title": "Attribut som sensor 👻"
+                "title": "Attribut som sensor"
             }
         }
     },
@@ -57,9 +57,9 @@
                     "state_class": "Ange detta för att spara långtidsstatistik. Sensorn tar då bara emot tal. Valfritt.",
                     "unit_of_measurement": "Måttenheten som attributet är i. Valfritt."
                 },
-                "title": "Attribut som sensor 👻"
+                "title": "Attribut som sensor"
             }
         }
     },
-    "title": "Attribut som sensor 👻"
+    "title": "Attribut som sensor"
 }

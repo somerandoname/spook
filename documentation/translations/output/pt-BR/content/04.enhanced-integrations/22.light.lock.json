@@ -40,7 +40,7 @@
       "source": "879caff6232509b9",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Light: Set brightness 👻": "Luz: Definir o brilho 👻",
+        "Light: Set brightness": "Luz: Definir o brilho",
         "Targets": "Alvos",
         "Brightness": "Brilho",
         "Transition": "Transição",
@@ -65,7 +65,7 @@
       "source": "0af1c8e49955b221",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Light: Increase brightness 👻": "Luz: Aumentar o brilho 👻",
+        "Light: Increase brightness": "Luz: Aumentar o brilho",
         "Targets": "Alvos",
         "Step": "Passo",
         "Transition": "Transição",
@@ -90,7 +90,7 @@
       "source": "ab49e59fae48ee7a",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Light: Decrease brightness 👻": "Luz: Reduzir o brilho 👻",
+        "Light: Decrease brightness": "Luz: Reduzir o brilho",
         "Targets": "Alvos",
         "Step": "Passo",
         "Transition": "Transição",
@@ -115,7 +115,7 @@
       "source": "c7a5a7e0482a133a",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Light: Set color 👻": "Luz: Definir a cor 👻",
+        "Light: Set color": "Luz: Definir a cor",
         "Targets": "Alvos",
         "Color": "Cor",
         "Transition": "Transição",
@@ -140,7 +140,7 @@
       "source": "ab3e80fd1fd9e2d0",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Light: Set color temperature 👻": "Luz: Definir a temperatura da cor 👻",
+        "Light: Set color temperature": "Luz: Definir a temperatura da cor",
         "Targets": "Alvos",
         "Color temperature": "Temperatura de cor",
         "Transition": "Transição",
@@ -165,7 +165,7 @@
       "source": "bd8042e4f5374c08",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Light: Increase color temperature 👻": "Luz: Aumentar a temperatura de cor 👻",
+        "Light: Increase color temperature": "Luz: Aumentar a temperatura de cor",
         "Targets": "Alvos",
         "Step": "Passo",
         "Transition": "Transição",
@@ -190,7 +190,7 @@
       "source": "309056dcf21a62ee",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Light: Decrease color temperature 👻": "Luz: Diminuir a temperatura de cor 👻",
+        "Light: Decrease color temperature": "Luz: Diminuir a temperatura de cor",
         "Targets": "Alvos",
         "Step": "Passo",
         "Transition": "Transição",
@@ -215,7 +215,7 @@
       "source": "b78e0693e297e3f3",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Light: Set effect 👻": "Luz: Definir o efeito 👻",
+        "Light: Set effect": "Luz: Definir o efeito",
         "Targets": "Alvos",
         "Effect": "Efeito",
         "Save": "Salvar",
@@ -241,8 +241,8 @@
       "glossary": {
         "Options": "Opções",
         "Add action": "Adicionar ação",
-        "Light: Next effect 👻": "Luz: Próximo efeito 👻",
-        "Light: Previous effect 👻": "Luz: Efeito anterior 👻",
+        "Light: Next effect": "Luz: Próximo efeito",
+        "Light: Previous effect": "Luz: Efeito anterior",
         "Targets": "Alvos",
         "Cycle": "Cíclico",
         "Save": "Salvar",
@@ -267,7 +267,7 @@
       "source": "cb16387567d64cc0",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Light: Turn on for 👻": "Luz: Ligar por 👻",
+        "Light: Turn on for": "Luz: Ligar por",
         "Targets": "Alvos",
         "Duration": "Duração",
         "Save": "Salvar",
@@ -295,7 +295,7 @@
       "source": "08b6f7494fea7ece",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Light: Turn off for 👻": "Luz: Desligar por 👻",
+        "Light: Turn off for": "Luz: Desligar por",
         "Targets": "Alvos",
         "Duration": "Duração",
         "Save": "Salvar",
@@ -323,7 +323,7 @@
       "source": "da506e7b91e85003",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Light: Fade 👻": "Luz: Transição lenta 👻",
+        "Light: Fade": "Luz: Transição lenta",
         "Targets": "Alvos",
         "Duration": "Duração",
         "Brightness": "Brilho",
@@ -355,7 +355,7 @@
       "source": "911630daf3169c4a",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Light: Stop fade 👻": "Luz: Parar transição lenta 👻",
+        "Light: Stop fade": "Luz: Parar transição lenta",
         "Targets": "Alvos",
         "Save": "Salvar",
         "action": "ação",

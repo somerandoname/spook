@@ -129,7 +129,7 @@ Het gaat vannacht vriezen. Tijd om de planten af te dekken.
 
 **Wanneer kan de was naar buiten?** Een nieuwe actie zoekt het eerste stuk dat lang genoeg droog blijft, zonder te veel wind.
 
-::screenshot{name="action-spook-find-weather-window" alt="Het hulpmiddel Acties met Find a weather window 👻 uitgevoerd voor de weersverwachting van thuis, de komende 12 uur, 3 uur droog met wind onder 40 km/h, met het antwoord eronder: het begin en het einde van het stuk."}
+::screenshot{name="action-spook-find-weather-window" alt="Het hulpmiddel Acties met Find a weather window uitgevoerd voor de weersverwachting van thuis, de komende 12 uur, 3 uur droog met wind onder 40 km/h, met het antwoord eronder: het begin en het einde van het stuk."}
 
 ::
 

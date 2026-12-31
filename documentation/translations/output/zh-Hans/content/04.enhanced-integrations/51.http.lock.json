@@ -45,7 +45,7 @@
       "source": "05afba0fa32b33d9",
       "glossary": {
         "Add action": "添加动作",
-        "HTTP: List IP bans 👻": "HTTP: 列出 IP 封禁 👻",
+        "HTTP: List IP bans": "HTTP: 列出 IP 封禁",
         "Response variable": "响应变量",
         "Save": "保存",
         "Attribute": "属性",
@@ -81,7 +81,7 @@
       "source": "0a378368b0aac8b0",
       "glossary": {
         "Add action": "添加动作",
-        "HTTP: Unban IP address 👻": "HTTP: 解除 IP 地址封禁 👻",
+        "HTTP: Unban IP address": "HTTP: 解除 IP 地址封禁",
         "IP address": "IP 地址",
         "Save": "保存",
         "Attribute": "属性",

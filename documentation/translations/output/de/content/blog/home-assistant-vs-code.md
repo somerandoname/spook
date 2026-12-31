@@ -129,7 +129,7 @@ Heute Nacht gibt es Frost. Zeit, die Pflanzen abzudecken.
 
 **Wann kann die Wäsche nach draußen?** Eine neue Aktion findet die erste Strecke, die lange genug trocken bleibt, ohne zu viel Wind.
 
-::screenshot{name="action-spook-find-weather-window" alt="Das Werkzeug Aktionen mit Find a weather window 👻, ausgeführt für die Vorhersage für zu Hause, die nächsten 12 Stunden, 3 Stunden trocken mit Wind unter 40 km/h, und darunter seine Antwort: der Beginn und das Ende der Strecke."}
+::screenshot{name="action-spook-find-weather-window" alt="Das Werkzeug Aktionen mit Find a weather window, ausgeführt für die Vorhersage für zu Hause, die nächsten 12 Stunden, 3 Stunden trocken mit Wind unter 40 km/h, und darunter seine Antwort: der Beginn und das Ende der Strecke."}
 
 ::
 

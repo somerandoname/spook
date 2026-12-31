@@ -54,7 +54,7 @@
       "source": "0f6b5d48af152675",
       "glossary": {
         "Add action": "添加动作",
-        "Dashboards: Get configuration 👻": "Dashboards: 获取配置 👻",
+        "Dashboards: Get configuration": "Dashboards: 获取配置",
         "Dashboard": "仪表盘",
         "Response variable": "响应变量",
         "Save": "保存",
@@ -95,7 +95,7 @@
       "source": "5dc3a6f65db9866c",
       "glossary": {
         "Add action": "添加动作",
-        "Dashboards: Save configuration 👻": "Dashboards: 保存配置 👻",
+        "Dashboards: Save configuration": "Dashboards: 保存配置",
         "Dashboard": "仪表盘",
         "Configuration": "配置",
         "Save": "保存",
@@ -142,7 +142,7 @@
       "source": "0178302186971892",
       "glossary": {
         "Add action": "添加动作",
-        "Dashboards: Create a dashboard 👻": "Dashboards: 创建仪表盘 👻",
+        "Dashboards: Create a dashboard": "Dashboards: 创建仪表盘",
         "URL path": "URL 路径",
         "Title": "标题",
         "Icon": "图标",
@@ -191,7 +191,7 @@
       "source": "7b3b434b4f3bf8b3",
       "glossary": {
         "Add action": "添加动作",
-        "Dashboards: Delete a dashboard 👻": "Dashboards: 删除仪表盘 👻",
+        "Dashboards: Delete a dashboard": "Dashboards: 删除仪表盘",
         "Dashboard": "仪表盘",
         "Save": "保存",
         "Attribute": "属性",
@@ -237,7 +237,7 @@
         "Settings": "设置",
         "Dashboards": "仪表盘",
         "Add action": "添加动作",
-        "Dashboards: Add a resource 👻": "Dashboards: 添加资源 👻",
+        "Dashboards: Add a resource": "Dashboards: 添加资源",
         "URL": "URL",
         "Type": "类型",
         "Save": "保存",
@@ -282,7 +282,7 @@
         "Settings": "设置",
         "Dashboards": "仪表盘",
         "Add action": "添加动作",
-        "Dashboards: Remove a resource 👻": "Dashboards: 移除资源 👻",
+        "Dashboards: Remove a resource": "Dashboards: 移除资源",
         "URL": "URL",
         "Save": "保存",
         "Attribute": "属性",

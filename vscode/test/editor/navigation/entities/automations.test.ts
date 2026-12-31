@@ -19,7 +19,7 @@ function definitions(
 }
 
 test("only top-level automation IDs define entities with exact UTF-16 scalar ranges", () => {
-  const text = `# 🌙
+  const text = `#
 - id: '0003'
   triggers: [{trigger: event, event_type: start, id: nested}]
   actions: [{action: demo.test, data: {id: ignored}}]

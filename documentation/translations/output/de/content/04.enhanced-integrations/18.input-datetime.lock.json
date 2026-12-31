@@ -50,7 +50,7 @@
       "source": "d26c66427a99fb90",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input datetime: Create an input datetime 👻": "Zeitpunkt-Eingabe: Datum/Uhrzeit-Helfer anlegen 👻",
+        "Input datetime: Create an input datetime": "Zeitpunkt-Eingabe: Datum/Uhrzeit-Helfer anlegen",
         "Name": "Name",
         "Has a date": "Hat ein Datum",
         "Has a time": "Hat eine Uhrzeit",
@@ -80,7 +80,7 @@
       "source": "7db69b744f1fd53d",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input datetime: Delete an input datetime 👻": "Zeitpunkt-Eingabe: Datum/Uhrzeit-Helfer löschen 👻",
+        "Input datetime: Delete an input datetime": "Zeitpunkt-Eingabe: Datum/Uhrzeit-Helfer löschen",
         "Entity ID": "Entitäts-ID",
         "Save": "Speichern",
         "Attribute": "Attribut",
@@ -104,7 +104,7 @@
       "source": "62af925ffb230eaf",
       "glossary": {
         "Add action": "Aktion hinzufügen",
-        "Input datetime: Update an input datetime 👻": "Zeitpunkt-Eingabe: Datum/Uhrzeit-Helfer aktualisieren 👻",
+        "Input datetime: Update an input datetime": "Zeitpunkt-Eingabe: Datum/Uhrzeit-Helfer aktualisieren",
         "Targets": "Ziele",
         "Name": "Name",
         "Has a date": "Hat ein Datum",

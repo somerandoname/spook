@@ -7,7 +7,7 @@
                     "hide_source": "Ocultar entidad de origen",
                     "name": "Nombre"
                 },
-                "title": "Invertir 👻"
+                "title": "Invertir"
             },
             "cover": {
                 "data": {
@@ -17,7 +17,7 @@
                     "inverse_tilt": "Invertir inclinación",
                     "name": "Nombre"
                 },
-                "title": "Invertir 👻"
+                "title": "Invertir"
             },
             "switch": {
                 "data": {
@@ -25,7 +25,7 @@
                     "hide_source": "Ocultar entidad de origen",
                     "name": "Nombre"
                 },
-                "title": "Invertir 👻"
+                "title": "Invertir"
             },
             "valve": {
                 "data": {
@@ -33,7 +33,7 @@
                     "hide_source": "Ocultar entidad de origen",
                     "name": "Nombre"
                 },
-                "title": "Invertir 👻"
+                "title": "Invertir"
             },
             "user": {
                 "description": "Este ayudante te permite invertir el comportamiento de una entidad. Por ejemplo, invertir abrir/cerrar o encender/apagar de sensores binarios, persianas, interruptores y válvulas.",
@@ -43,7 +43,7 @@
                     "switch": "Invertir un interruptor",
                     "valve": "Invertir una válvula"
                 },
-                "title": "Invertir 👻"
+                "title": "Invertir"
             }
         }
     },
@@ -55,7 +55,7 @@
                     "hide_source": "Ocultar entidad de origen",
                     "name": "Nombre"
                 },
-                "title": "Invertir 👻"
+                "title": "Invertir"
             },
             "cover": {
                 "data": {
@@ -65,7 +65,7 @@
                     "inverse_tilt": "Invertir inclinación",
                     "name": "Nombre"
                 },
-                "title": "Invertir 👻"
+                "title": "Invertir"
             },
             "switch": {
                 "data": {
@@ -73,7 +73,7 @@
                     "hide_source": "Ocultar entidad de origen",
                     "name": "Nombre"
                 },
-                "title": "Invertir 👻"
+                "title": "Invertir"
             },
             "valve": {
                 "data": {
@@ -81,9 +81,9 @@
                     "hide_source": "Ocultar entidad de origen",
                     "name": "Nombre"
                 },
-                "title": "Invertir 👻"
+                "title": "Invertir"
             }
         }
     },
-    "title": "Invertir 👻"
+    "title": "Invertir"
 }

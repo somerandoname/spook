@@ -20,7 +20,7 @@
                     "source": "Czujnik, który liczy w górę, na przykład łączną liczbę godzin pracy pompy ciepła. Liczy się według niego zamiast dni w kalendarzu. Opcjonalne."
                 },
                 "description": "Jedno zadanie, które wraca, na przykład wymiana filtra powietrza co 90 dni. Dostajesz czujnik, który mówi, kiedy na nie pora, i przycisk do naciśnięcia, gdy będzie zrobione.",
-                "title": "Zadanie cykliczne 👻"
+                "title": "Zadanie cykliczne"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Zacznij liczyć od nowa po wykonaniu albo trzymaj stały rytm.",
                     "source": "Czujnik, który liczy w górę, na przykład łączną liczbę godzin pracy pompy ciepła. Liczy się według niego zamiast dni w kalendarzu. Opcjonalne."
                 },
-                "title": "Zadanie cykliczne 👻"
+                "title": "Zadanie cykliczne"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Zadanie cykliczne 👻"
+    "title": "Zadanie cykliczne"
 }

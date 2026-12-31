@@ -21,7 +21,7 @@ function problems(text: string, area = "root") {
 
 test("recorder problems point at the literal without copying its contents", () => {
   const issues = problems(
-    "# 👻\r\nrecorder:\r\n  auto_purge: nope\r\n  purge_keep_days: 'private' # data\r\n",
+    "#\r\nrecorder:\r\n  auto_purge: nope\r\n  purge_keep_days: 'private' # data\r\n",
   );
   assert.deepEqual(
     issues.map((i) => i.at),

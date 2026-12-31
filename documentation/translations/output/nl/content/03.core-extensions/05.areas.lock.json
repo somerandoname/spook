@@ -53,7 +53,7 @@
       "source": "0e6d096c026c92ad",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Create an area 👻": "Home Assistant Core Integration: Een ruimte aanmaken 👻",
+        "Home Assistant Core Integration: Create an area": "Home Assistant Core Integration: Een ruimte aanmaken",
         "Name": "Naam",
         "Icon": "Icoon",
         "Aliases": "Aliassen",
@@ -79,7 +79,7 @@
       "source": "55dc1d0adc6ba019",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Update an area 👻": "Home Assistant Core Integration: Een ruimte bijwerken 👻",
+        "Home Assistant Core Integration: Update an area": "Home Assistant Core Integration: Een ruimte bijwerken",
         "Area ID": "Ruimte-ID",
         "Name": "Naam",
         "Floor ID": "Verdieping-ID",
@@ -112,7 +112,7 @@
       "source": "4fb3f56057b5cf88",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Delete an area 👻": "Home Assistant Core Integration: Een ruimte verwijderen 👻",
+        "Home Assistant Core Integration: Delete an area": "Home Assistant Core Integration: Een ruimte verwijderen",
         "Area ID": "Ruimte-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -137,7 +137,7 @@
       "source": "b4fec45c5617a00a",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Add an alias to an area 👻": "Home Assistant Core Integration: Een alias aan een ruimte toevoegen 👻",
+        "Home Assistant Core Integration: Add an alias to an area": "Home Assistant Core Integration: Een alias aan een ruimte toevoegen",
         "Area ID": "Ruimte-ID",
         "Alias": "Alias",
         "Save": "Opslaan",
@@ -162,7 +162,7 @@
       "source": "e69c935c22c9ada4",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Remove an alias from an area 👻": "Home Assistant Core Integration: Een alias van een ruimte verwijderen 👻",
+        "Home Assistant Core Integration: Remove an alias from an area": "Home Assistant Core Integration: Een alias van een ruimte verwijderen",
         "Area ID": "Ruimte-ID",
         "Alias": "Alias",
         "Save": "Opslaan",
@@ -187,7 +187,7 @@
       "source": "f7796ad3bed8072b",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Sets aliases for an area 👻": "Home Assistant Core Integration: Aliassen voor een ruimte instellen 👻",
+        "Home Assistant Core Integration: Sets aliases for an area": "Home Assistant Core Integration: Aliassen voor een ruimte instellen",
         "Area ID": "Ruimte-ID",
         "Aliases": "Aliassen",
         "Save": "Opslaan",
@@ -212,7 +212,7 @@
       "source": "09a058c2355cfdc5",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Add a device to an area 👻": "Home Assistant Core Integration: Een apparaat aan een ruimte toevoegen 👻",
+        "Home Assistant Core Integration: Add a device to an area": "Home Assistant Core Integration: Een apparaat aan een ruimte toevoegen",
         "Area ID": "Ruimte-ID",
         "Device ID": "Apparaat-ID",
         "Save": "Opslaan",
@@ -238,7 +238,7 @@
       "source": "232c180e75f31485",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Remove a device from an area 👻": "Home Assistant Core Integration: Een apparaat uit een ruimte verwijderen 👻",
+        "Home Assistant Core Integration: Remove a device from an area": "Home Assistant Core Integration: Een apparaat uit een ruimte verwijderen",
         "Device ID": "Apparaat-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -262,7 +262,7 @@
       "source": "04b6c5764362cd2d",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Add an entity to an area 👻": "Home Assistant Core Integration: Een entiteit aan een ruimte toevoegen 👻",
+        "Home Assistant Core Integration: Add an entity to an area": "Home Assistant Core Integration: Een entiteit aan een ruimte toevoegen",
         "Area ID": "Ruimte-ID",
         "Entity ID": "Entiteit-ID",
         "Save": "Opslaan",
@@ -290,7 +290,7 @@
       "source": "7b22cccac71c5b80",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Home Assistant Core Integration: Remove an entity from an area 👻": "Home Assistant Core Integration: Een entiteit uit een ruimte verwijderen 👻",
+        "Home Assistant Core Integration: Remove an entity from an area": "Home Assistant Core Integration: Een entiteit uit een ruimte verwijderen",
         "Entity ID": "Entiteit-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",

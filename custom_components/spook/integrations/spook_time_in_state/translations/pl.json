@@ -11,7 +11,7 @@
                     "states": "Zostaw puste, aby pokazać, od kiedy źródło jest w swoim obecnym stanie. Wpisz na przykład `on`, aby pokazać, kiedy ostatnio przeszło w ten stan; ta wartość zostaje, nawet gdy stan znów się zmieni."
                 },
                 "description": "Ten pomocnik pokazuje, od kiedy encja jest w swoim stanie, i zachowuje to po ponownym uruchomieniu. Chwilowa niedostępność encji nie liczy się jako zmiana.",
-                "title": "Czas w stanie 👻"
+                "title": "Czas w stanie"
             }
         }
     },
@@ -25,9 +25,9 @@
                 "data_description": {
                     "states": "Zostaw puste, aby pokazać, od kiedy źródło jest w swoim obecnym stanie. Wpisz na przykład `on`, aby pokazać, kiedy ostatnio przeszło w ten stan; ta wartość zostaje, nawet gdy stan znów się zmieni."
                 },
-                "title": "Czas w stanie 👻"
+                "title": "Czas w stanie"
             }
         }
     },
-    "title": "Czas w stanie 👻"
+    "title": "Czas w stanie"
 }

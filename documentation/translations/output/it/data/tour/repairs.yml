@@ -13,7 +13,7 @@ menu:
   description: Trova ciò che si è rotto in silenzio.
 
 hero:
-  headline: Trova i fantasmi 👻
+  headline: Trova i fantasmi
   title: Trova quello che si è rotto in silenzio.
   description: Rinomini una lampada, sostituisci un sensore, rimuovi un'integrazione, e da qualche parte un'automazione smette di funzionare senza dire niente. Spook se ne accorge, e te lo dice nella tua pagina delle riparazioni. {repairs} tipi di problemi, e continua a cercare.
   screenshot: repairs-list

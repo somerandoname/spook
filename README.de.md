@@ -1,6 +1,6 @@
 ![Ein freundlicher Geist in Cyan neben den Worten: Bei dir spukt es. Auf die gute Art. Das ist Spook, dein Kumpel.](https://raw.githubusercontent.com/frenck/spook/main/design/readme/de/header.png)
 
-# Ein unheimlich mächtiger Werkzeugkasten für Home Assistant 👻
+# Ein unheimlich mächtiger Werkzeugkasten für Home Assistant
 
 **Dein Zuhause verändert sich. Deine Automationen merken das nicht. Spook schon.**
 
@@ -134,7 +134,7 @@ Spook hat einen eigenen Platz in der Seitenleiste, für Administratoren. Keine A
 
 ## Gefällt dir Spook?
 
-Ein ⭐ auf [GitHub](https://github.com/frenck/spook) hilft anderen, Spook zu finden. [Frenck zu sponsern](https://github.com/sponsors/frenck) hält diesen Geist gut gefüttert. Und sein kostenloser [Newsletter](https://frenck.dev/newsletter/), alle zwei Wochen auf Englisch, hält deinen inneren Geist gut gefüttert.
+Ein auf [GitHub](https://github.com/frenck/spook) hilft anderen, Spook zu finden. [Frenck zu sponsern](https://github.com/sponsors/frenck) hält diesen Geist gut gefüttert. Und sein kostenloser [Newsletter](https://frenck.dev/newsletter/), alle zwei Wochen auf Englisch, hält deinen inneren Geist gut gefüttert.
 
 - **Hilfe:** Fragen, Bugs und Ideen: Die [Support-Seite](https://spook.boo/de/support) sagt dir, wohin damit.
 - **Dokumentation:** alles, was Spook kann, auf [spook.boo](https://spook.boo/de).
@@ -145,7 +145,7 @@ Ein ⭐ auf [GitHub](https://github.com/frenck/spook) hilft anderen, Spook zu fi
 
 <!-- ha-marketplace:exclude-start -->
 
-Danke an alle, die schon beigetragen haben! ❤️
+Danke an alle, die schon beigetragen haben!
 
 [![Alle, die zu Spook beigetragen haben](https://contrib.rocks/image?repo=frenck/spook)](https://github.com/frenck/spook/graphs/contributors)
 

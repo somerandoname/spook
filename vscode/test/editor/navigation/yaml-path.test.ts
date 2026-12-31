@@ -7,7 +7,7 @@ import {
 } from "../../../src/editor/navigation/yaml-path.ts";
 
 const text = [
-  "alias: 🌙",
+  "alias:",
   "actions:",
   "  - action: light.turn_on",
   "    data:",
@@ -120,7 +120,7 @@ test("never follow aliases or guess across duplicate keys and broken syntax", ()
 
 test("copy full paths from Home Assistant tags without following references", () => {
   const source =
-    "- alias: 👻\r\n  actions:\r\n    - !include actions.yaml\r\n  variables:\r\n    name: !secret name_key\r\n";
+    "- alias:\r\n  actions:\r\n    - !include actions.yaml\r\n  variables:\r\n    name: !secret name_key\r\n";
   const actions = "data[0]['actions'][0]";
   const name = "data[0]['variables']['name']";
   for (const token of ["!include", "actions.yaml"])
@@ -135,7 +135,7 @@ test("validation errors can be relative to the automation or script under the cu
   for (const [domain, source, path] of [
     [
       "automation",
-      "- alias: 👻\r\n  actions: [one]\r\n- alias: Evening\r\n  actions: [two]\r\n",
+      "- alias:\r\n  actions: [one]\r\n- alias: Evening\r\n  actions: [two]\r\n",
       "data['actions'][0]",
     ],
     [

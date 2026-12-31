@@ -49,7 +49,7 @@
       "source": "862eeb311a812d86",
       "glossary": {
         "Add action": "アクションを追加",
-        "Tag: Create a tag 👻": "タグ: タグを作成 👻",
+        "Tag: Create a tag": "タグ: タグを作成",
         "Name": "名前",
         "Tag ID": "タグ ID",
         "Description": "説明",
@@ -92,7 +92,7 @@
       "source": "c6e5cd56c9738a5d",
       "glossary": {
         "Add action": "アクションを追加",
-        "Tag: Delete a tag 👻": "タグ: タグを削除 👻",
+        "Tag: Delete a tag": "タグ: タグを削除",
         "Entity ID": "エンティティ ID",
         "Save": "保存",
         "Attribute": "属性",
@@ -135,7 +135,7 @@
       "source": "7b15dbd84edfdcaa",
       "glossary": {
         "Add action": "アクションを追加",
-        "Tag: Update a tag 👻": "タグ: タグを更新 👻",
+        "Tag: Update a tag": "タグ: タグを更新",
         "Targets": "対象",
         "Name": "名前",
         "Description": "説明",

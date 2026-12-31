@@ -9,7 +9,7 @@ function definitions(text: string, area = "root", path = "configuration.yaml") {
 }
 
 test("select the registry key for each YAML helper without using the display name", () => {
-  const text = `# 👻
+  const text = `#
 input_boolean:
   'on': {name: Lamp}
 input_button:
@@ -80,7 +80,7 @@ test("named directory includes use the filename stem, including empty files", ()
   assert.deepEqual(definitions("", "timer:named", "nested/kitchen.yaml"), [
     { domain: "timer", uniqueId: "kitchen", start: 0, end: 0 },
   ]);
-  const text = "# 👻\nname: Lamp";
+  const text = "#\nname: Lamp";
   assert.deepEqual(definitions(text, "input_boolean:named", "folder/on.yaml"), [
     {
       domain: "input_boolean",

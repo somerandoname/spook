@@ -122,7 +122,7 @@ export const manifests = [
   builtIn("sonos", "Sonos", { loggers: ["zeep"] }),
   custom("foo", "Foo", "https://github.com/someone/foo/issues"),
   custom("bar", "Bar"),
-  custom("spook", "Spook 👻", "https://github.com/frenck/spook/issues"),
+  custom("spook", "Spook", "https://github.com/frenck/spook/issues"),
   {
     ...custom("eufy", "Eufy", "https://github.com/someone/eufy/issues"),
     overwrites_built_in: true,

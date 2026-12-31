@@ -11,7 +11,7 @@ function remove(source: string, key = "obsolete") {
 }
 
 test("remove only the selected labeled section and preserve sibling comments", () => {
-  const before = "# 👻\r\nrecorder: {} # keep\r\n";
+  const before = "#\r\nrecorder: {} # keep\r\n";
   const obsolete =
     "'obsolete upstairs':\r\n  token: !secret old\r\n  list: [one, two] # remove\r\n";
   const after = "  # retained\r\n# Next\r\nscript: !include scripts.yaml\r\n";

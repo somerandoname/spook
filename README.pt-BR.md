@@ -1,6 +1,6 @@
 ![Um fantasma ciano e simpático ao lado das palavras: Sua casa é assombrada. No bom sentido. Conheça o Spook, seu mano.](https://raw.githubusercontent.com/frenck/spook/main/design/readme/pt-BR/header.png)
 
-# Uma caixa de ferramentas assustadoramente poderosa para o Home Assistant 👻
+# Uma caixa de ferramentas assustadoramente poderosa para o Home Assistant
 
 **Sua casa muda. Suas automações não percebem. O Spook percebe.**
 
@@ -134,7 +134,7 @@ O Spook tem um lugar próprio na barra lateral, para administradores. Não sabe 
 
 ## Gostou do Spook?
 
-Uma ⭐ no [GitHub](https://github.com/frenck/spook) ajuda outras pessoas a encontrar o Spook. [Patrocinar o Frenck](https://github.com/sponsors/frenck) mantém este fantasma bem alimentado. E a [newsletter](https://frenck.dev/newsletter/) gratuita dele, quinzenal e em inglês, mantém bem alimentado o seu fantasma interior.
+Uma no [GitHub](https://github.com/frenck/spook) ajuda outras pessoas a encontrar o Spook. [Patrocinar o Frenck](https://github.com/sponsors/frenck) mantém este fantasma bem alimentado. E a [newsletter](https://frenck.dev/newsletter/) gratuita dele, quinzenal e em inglês, mantém bem alimentado o seu fantasma interior.
 
 - **Ajuda:** para perguntas, bugs e ideias, a [página de suporte](https://spook.boo/pt-BR/support) diz aonde ir.
 - **Documentação:** tudo o que o Spook faz, em [spook.boo](https://spook.boo/pt-BR).
@@ -145,7 +145,7 @@ Uma ⭐ no [GitHub](https://github.com/frenck/spook) ajuda outras pessoas a enco
 
 <!-- ha-marketplace:exclude-start -->
 
-Obrigado a todas as pessoas que já contribuíram! ❤️
+Obrigado a todas as pessoas que já contribuíram!
 
 [![As pessoas que contribuíram com o Spook](https://contrib.rocks/image?repo=frenck/spook)](https://github.com/frenck/spook/graphs/contributors)
 

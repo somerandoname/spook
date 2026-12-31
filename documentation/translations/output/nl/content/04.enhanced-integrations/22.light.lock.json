@@ -40,7 +40,7 @@
       "source": "879caff6232509b9",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Light: Set brightness 👻": "Lamp: Helderheid instellen 👻",
+        "Light: Set brightness": "Lamp: Helderheid instellen",
         "Targets": "Doelen",
         "Brightness": "Helderheid",
         "Transition": "Overgang",
@@ -64,7 +64,7 @@
       "source": "0af1c8e49955b221",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Light: Increase brightness 👻": "Lamp: Helderheid verhogen 👻",
+        "Light: Increase brightness": "Lamp: Helderheid verhogen",
         "Targets": "Doelen",
         "Step": "Stap",
         "Transition": "Overgang",
@@ -88,7 +88,7 @@
       "source": "ab49e59fae48ee7a",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Light: Decrease brightness 👻": "Lamp: Helderheid verlagen 👻",
+        "Light: Decrease brightness": "Lamp: Helderheid verlagen",
         "Targets": "Doelen",
         "Step": "Stap",
         "Transition": "Overgang",
@@ -112,7 +112,7 @@
       "source": "c7a5a7e0482a133a",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Light: Set color 👻": "Lamp: Kleur instellen 👻",
+        "Light: Set color": "Lamp: Kleur instellen",
         "Targets": "Doelen",
         "Color": "Kleur",
         "Transition": "Overgang",
@@ -136,7 +136,7 @@
       "source": "ab3e80fd1fd9e2d0",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Light: Set color temperature 👻": "Lamp: Kleurtemperatuur instellen 👻",
+        "Light: Set color temperature": "Lamp: Kleurtemperatuur instellen",
         "Targets": "Doelen",
         "Color temperature": "Kleurtemperatuur",
         "Transition": "Overgang",
@@ -160,7 +160,7 @@
       "source": "bd8042e4f5374c08",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Light: Increase color temperature 👻": "Lamp: Kleurtemperatuur verhogen 👻",
+        "Light: Increase color temperature": "Lamp: Kleurtemperatuur verhogen",
         "Targets": "Doelen",
         "Step": "Stap",
         "Transition": "Overgang",
@@ -184,7 +184,7 @@
       "source": "309056dcf21a62ee",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Light: Decrease color temperature 👻": "Lamp: Kleurtemperatuur verlagen 👻",
+        "Light: Decrease color temperature": "Lamp: Kleurtemperatuur verlagen",
         "Targets": "Doelen",
         "Step": "Stap",
         "Transition": "Overgang",
@@ -208,7 +208,7 @@
       "source": "b78e0693e297e3f3",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Light: Set effect 👻": "Lamp: Effect instellen 👻",
+        "Light: Set effect": "Lamp: Effect instellen",
         "Targets": "Doelen",
         "Effect": "Effect",
         "Save": "Opslaan",
@@ -232,8 +232,8 @@
       "glossary": {
         "Options": "Opties",
         "Add action": "Actie toevoegen",
-        "Light: Next effect 👻": "Lamp: Volgend effect 👻",
-        "Light: Previous effect 👻": "Lamp: Vorig effect 👻",
+        "Light: Next effect": "Lamp: Volgend effect",
+        "Light: Previous effect": "Lamp: Vorig effect",
         "Targets": "Doelen",
         "Cycle": "Cyclisch",
         "Save": "Opslaan",
@@ -257,7 +257,7 @@
       "source": "cb16387567d64cc0",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Light: Turn on for 👻": "Lamp: Aanzetten voor 👻",
+        "Light: Turn on for": "Lamp: Aanzetten voor",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Save": "Opslaan",
@@ -283,7 +283,7 @@
       "source": "08b6f7494fea7ece",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Light: Turn off for 👻": "Lamp: Uitzetten voor 👻",
+        "Light: Turn off for": "Lamp: Uitzetten voor",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Save": "Opslaan",
@@ -309,7 +309,7 @@
       "source": "da506e7b91e85003",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Light: Fade 👻": "Lamp: Faden 👻",
+        "Light: Fade": "Lamp: Faden",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Brightness": "Helderheid",
@@ -339,7 +339,7 @@
       "source": "911630daf3169c4a",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Light: Stop fade 👻": "Lamp: Fade stoppen 👻",
+        "Light: Stop fade": "Lamp: Fade stoppen",
         "Targets": "Doelen",
         "Save": "Opslaan",
         "action": "actie",

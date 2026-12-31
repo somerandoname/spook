@@ -12,7 +12,7 @@ function inspect(source: string) {
   return { ...context, replaced: text.slice(start, end) };
 }
 const card =
-  "views:\r\n  - title: 🌙\r\n    cards:\r\n      - type: button\r\n        ";
+  "views:\r\n  - title:\r\n    cards:\r\n      - type: button\r\n        ";
 const gesture = card + "tap_action:\r\n          ";
 
 test("recognize all six gestures, empty lines and unfinished sibling names", () => {
@@ -132,7 +132,7 @@ test("limit positions to direct built-in gesture fields and action values", () =
     card + "options:\n          tap_action:\n            action: |",
     card + "content: >\n          tap_action:\n            action: |",
     gesture.replace("type: button", "type: custom:widget") + "action: |",
-    gesture.replace("title: 🌙", "strategy: {}") + "action: |",
+    gesture.replace("title:", "strategy: {}") + "action: |",
     "strategy: {}\n" + gesture + "action: |",
   ])
     assert.equal(inspect(source), undefined, source);

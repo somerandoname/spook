@@ -45,8 +45,8 @@
       "source": "63cd3b99c097b573",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Vacuum: Next fan speed 👻": "Stofzuiger: Volgende ventilatorsnelheid 👻",
-        "Vacuum: Previous fan speed 👻": "Stofzuiger: Vorige ventilatorsnelheid 👻",
+        "Vacuum: Next fan speed": "Stofzuiger: Volgende ventilatorsnelheid",
+        "Vacuum: Previous fan speed": "Stofzuiger: Vorige ventilatorsnelheid",
         "Targets": "Doelen",
         "Cycle": "Cyclisch",
         "Options": "Opties",
@@ -74,7 +74,7 @@
       "source": "121956c27a722513",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Vacuum: Get segments 👻": "Stofzuiger: Segmenten ophalen 👻",
+        "Vacuum: Get segments": "Stofzuiger: Segmenten ophalen",
         "Targets": "Doelen",
         "Response variable": "Antwoordvariabele",
         "Save": "Opslaan",

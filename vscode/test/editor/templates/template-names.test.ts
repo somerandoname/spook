@@ -30,7 +30,7 @@ test("find reads in expressions, excluding helpers, labels, attributes and tests
 });
 
 test("return original offsets across YAML escapes, Unicode and literal text", () => {
-  check(`'👻 {{ ''quoted }}'' ~ café }} {{ café }}'`, ["café", "café"]);
+  check(`'{{ ''quoted }}'' ~ café }} {{ café }}'`, ["café", "café"]);
   check(String.raw`"{{ \"quoted\" ~ foo }}"`, ["foo"]);
   check(
     `>- # {{ ignored }}\r\n  {% if ready %}{{ value }}{% elif other %}{{ item }}{% endif %}`,

@@ -20,7 +20,7 @@
                     "source": "In sensor dy't optelt, lykas it totale tal oeren dat in waarmtepomp draaid hat. Dan telt dy, yn stee fan de dagen op de kalinder. Opsjoneel."
                 },
                 "description": "Ien taak dy't hieltyd weromkomt, lykas alle 90 dagen it loftfilter ferfange. Do krijst in sensor dy't seit wannear't de taak oan bar is, en in knop om op te drukken as it dien is.",
-                "title": "Weromkommende taak 👻"
+                "title": "Weromkommende taak"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Opnij begjinne te tellen as it dien is, of in fêst ritme oanhâlde.",
                     "source": "In sensor dy't optelt, lykas it totale tal oeren dat in waarmtepomp draaid hat. Dan telt dy, yn stee fan de dagen op de kalinder. Opsjoneel."
                 },
-                "title": "Weromkommende taak 👻"
+                "title": "Weromkommende taak"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Weromkommende taak 👻"
+    "title": "Weromkommende taak"
 }

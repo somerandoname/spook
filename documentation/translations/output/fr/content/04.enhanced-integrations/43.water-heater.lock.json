@@ -42,7 +42,7 @@
       "source": "0c1d2e452496c1fa",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Water heater: Increase temperature 👻": "Chauffe-eau: Augmenter la température 👻",
+        "Water heater: Increase temperature": "Chauffe-eau: Augmenter la température",
         "Targets": "Cibles",
         "Step": "Palier",
         "Save": "Enregistrer",
@@ -79,7 +79,7 @@
       "source": "9fb131c3f2b57fec",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Water heater: Decrease temperature 👻": "Chauffe-eau: Diminuer la température 👻",
+        "Water heater: Decrease temperature": "Chauffe-eau: Diminuer la température",
         "Targets": "Cibles",
         "Step": "Palier",
         "Save": "Enregistrer",
@@ -119,8 +119,8 @@
       "glossary": {
         "Options": "Options",
         "Add action": "Ajouter une action",
-        "Water heater: Next operation mode 👻": "Chauffe-eau: Mode de fonctionnement suivant 👻",
-        "Water heater: Previous operation mode 👻": "Chauffe-eau: Mode de fonctionnement précédent 👻",
+        "Water heater: Next operation mode": "Chauffe-eau: Mode de fonctionnement suivant",
+        "Water heater: Previous operation mode": "Chauffe-eau: Mode de fonctionnement précédent",
         "Targets": "Cibles",
         "Cycle": "Cyclique",
         "Save": "Enregistrer",

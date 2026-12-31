@@ -42,7 +42,7 @@
       "source": "944e6a0d0b661cc7",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Cover: Increase position 👻": "Ouverture: Augmenter la position 👻",
+        "Cover: Increase position": "Ouverture: Augmenter la position",
         "Targets": "Cibles",
         "Step": "Palier",
         "Save": "Enregistrer",
@@ -82,7 +82,7 @@
       "source": "3ba67e97f52b4154",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Cover: Decrease position 👻": "Ouverture: Diminuer la position 👻",
+        "Cover: Decrease position": "Ouverture: Diminuer la position",
         "Targets": "Cibles",
         "Step": "Palier",
         "Save": "Enregistrer",
@@ -121,7 +121,7 @@
       "source": "f4afa446fddda0ef",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Cover: Increase tilt position 👻": "Ouverture: Augmenter l'inclinaison 👻",
+        "Cover: Increase tilt position": "Ouverture: Augmenter l'inclinaison",
         "Targets": "Cibles",
         "Step": "Palier",
         "Save": "Enregistrer",
@@ -161,7 +161,7 @@
       "source": "b5b2f641e745386c",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Cover: Decrease tilt position 👻": "Ouverture: Diminuer l'inclinaison 👻",
+        "Cover: Decrease tilt position": "Ouverture: Diminuer l'inclinaison",
         "Targets": "Cibles",
         "Step": "Palier",
         "Save": "Enregistrer",

@@ -4,7 +4,7 @@
 
 Each helper is an integration of its own, made under Settings > Devices & services > Helpers, or by starting its config flow by the domain below. Most read a source entity and make a new entity out of it. A recurring task needs no source: it counts days on its own, unless you give it a sensor to count with.
 
-### `spook_attribute_as_sensor`: Attribute as sensor 👻
+### `spook_attribute_as_sensor`: Attribute as sensor
 
 This helper turns one attribute of an entity into a sensor of its own. Like the temperature a thermostat is set to, or the setpoint a schedule wants right now. With a unit, a device class and long-term statistics, if you like.
 
@@ -19,7 +19,7 @@ Options:
 
 Documentation: https://spook.boo/attribute-as-sensor
 
-### `spook_calibration`: Calibration 👻
+### `spook_calibration`: Calibration
 
 This helper corrects a sensor that reads off: a temperature a degree too high, a humidity a few percent too low. It shows the source's value times the factor, plus the offset.
 
@@ -32,7 +32,7 @@ Options:
 
 Documentation: https://spook.boo/calibration
 
-### `spook_count`: Count 👻
+### `spook_count`: Count
 
 This helper counts the entities that match a rule: how many lights are on, windows are open, or things are unavailable. You get a sensor with the count, and a binary sensor that is on when any entity counts.
 
@@ -48,7 +48,7 @@ Options:
 
 Documentation: https://spook.boo/count
 
-### `spook_inverse`: Inverse 👻
+### `spook_inverse`: Inverse
 
 This helper allows you to invert the behavior of an entity. For example, reverse the open/close or on/off of binary sensors, covers, switches, and valves.
 
@@ -64,7 +64,7 @@ Options:
 
 Documentation: https://spook.boo/inverse
 
-### `spook_read_only`: Read-only copy 👻
+### `spook_read_only`: Read-only copy
 
 This helper shows the state of a lock, a garage door or a switch, without the power to change it. Put the copy on a dashboard, or expose it to a voice assistant, and the original stays out of reach.
 
@@ -75,7 +75,7 @@ Options:
 
 Documentation: https://spook.boo/read-only-copy
 
-### `spook_recurring_task`: Recurring task 👻
+### `spook_recurring_task`: Recurring task
 
 One task that comes back, like changing the air filter every 90 days. You get a sensor that says when it is due, and a button to press when it is done.
 
@@ -89,7 +89,7 @@ Options:
 
 Documentation: https://spook.boo/recurring-task
 
-### `spook_time_in_state`: Time in state 👻
+### `spook_time_in_state`: Time in state
 
 This helper tells since when an entity has been in its state, and keeps that across restarts. A moment of the entity being unavailable does not count as a change.
 

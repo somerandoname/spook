@@ -5,7 +5,7 @@ import { selectorProblems } from "../../../../src/editor/configuration/blueprint
 
 function blueprint(selector: string) {
   return `blueprint:
-  name: Hall 👻
+  name: Hall
   domain: automation
   input:
     lamp:
@@ -31,7 +31,7 @@ function issue(text: string) {
 
 test("suggest the corrected option at its exact range inside a blueprint input section", () => {
   const text = `blueprint:
-  name: Hall 👻
+  name: Hall
   domain: script
   input:
     settings:

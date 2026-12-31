@@ -9,7 +9,7 @@
 # lilac to peach, deep purple text, the neon darkened until it reads.
 # Every bit of text reads at level AA, 4.5:1 or more, apart from
 # grayed-out text.
-Synthwave 👻:
+Synthwave:
   # Hot pink, and the steps of the frontend around it. Step 40 is links
   # and small text in light mode.
   ha-color-primary-05: "#33011b"

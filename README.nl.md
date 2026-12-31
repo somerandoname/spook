@@ -1,6 +1,6 @@
 ![Een vriendelijke cyaan geest naast de woorden: Het spookt bij jou thuis. Op een goede manier. Maak kennis met Spook, je homie.](https://raw.githubusercontent.com/frenck/spook/main/design/readme/nl/header.png)
 
-# Een eng krachtige gereedschapskist voor Home Assistant 👻
+# Een eng krachtige gereedschapskist voor Home Assistant
 
 **Je huis verandert. Je automatiseringen merken dat niet. Spook wel.**
 
@@ -134,7 +134,7 @@ Spook heeft een eigen plek in de zijbalk, voor beheerders. Geen idee waar je eer
 
 ## Vind je Spook leuk?
 
-Een ⭐ op [GitHub](https://github.com/frenck/spook) helpt anderen om Spook te vinden. [Frenck sponsoren](https://github.com/sponsors/frenck) houdt dit spook goed gevoed. En zijn gratis tweewekelijkse [nieuwsbrief](https://frenck.dev/newsletter/) (in het Engels) houdt je innerlijke spook goed gevoed.
+Een op [GitHub](https://github.com/frenck/spook) helpt anderen om Spook te vinden. [Frenck sponsoren](https://github.com/sponsors/frenck) houdt dit spook goed gevoed. En zijn gratis tweewekelijkse [nieuwsbrief](https://frenck.dev/newsletter/) (in het Engels) houdt je innerlijke spook goed gevoed.
 
 - **Hulp:** vragen, bugs en ideeën: de [supportpagina](https://spook.boo/nl/support) vertelt je waar je moet zijn.
 - **Documentatie:** alles wat Spook doet, op [spook.boo](https://spook.boo/nl).
@@ -145,7 +145,7 @@ Een ⭐ op [GitHub](https://github.com/frenck/spook) helpt anderen om Spook te v
 
 <!-- ha-marketplace:exclude-start -->
 
-Bedankt aan iedereen die al heeft bijgedragen! ❤️
+Bedankt aan iedereen die al heeft bijgedragen!
 
 [![De bijdragers van Spook](https://contrib.rocks/image?repo=frenck/spook)](https://github.com/frenck/spook/graphs/contributors)
 

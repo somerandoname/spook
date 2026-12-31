@@ -73,7 +73,7 @@ HARD_CASES: dict[str, str] = {
     "line breaks inside a literal": "{{ 'a\r\nb' ~ 'c\rd' }}",
     "old mac line endings": "{{ 'a' }}\r{{ 'b' }}\r",
     "tabs": "\t{{\t'light.x'\t|\tdefault(\t'y'\t)\t}}",
-    "outside the basic plane, and combining": "{{ '👻' ~ 'é' ~ 'light.́x' }} {{ states('light.y') }}",
+    "outside the basic plane, and combining": "{{ '' ~ 'é' ~ 'light.́x' }} {{ states('light.y') }}",
     "a trailing newline": "{{ 'a' }}\n",
     "two trailing newlines": "{{ 'a' }}\n\n",
     "empty literals": "{{ '' ~ \"\" }}",

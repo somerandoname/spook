@@ -50,7 +50,7 @@
       "glossary": {
         "Backup": "Backup",
         "Add action": "Aggiungi azione",
-        "Update: Install all updates 👻": "Aggiornamento: Installa tutti gli aggiornamenti 👻",
+        "Update: Install all updates": "Aggiornamento: Installa tutti gli aggiornamenti",
         "Targets": "Destinatari",
         "Save": "Salva",
         "Attribute": "Attributo",
@@ -98,7 +98,7 @@
       "source": "b049f5b7877eaa33",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Update: Get release notes 👻": "Aggiornamento: Leggi le note sulla versione 👻",
+        "Update: Get release notes": "Aggiornamento: Leggi le note sulla versione",
         "Targets": "Destinatari",
         "Response variable": "Variabile di risposta",
         "Save": "Salva",

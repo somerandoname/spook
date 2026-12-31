@@ -360,11 +360,11 @@ test("skip unsafe, oversized and unsupported configurations without discarding i
 
 test("local input includes retain the blueprint path and absolute file range without missing fields", () => {
   const body =
-    "use_blueprint:\n  path: demo/hallway.yaml\n  input: !include 'values.yaml' # 👻";
+    "use_blueprint:\n  path: demo/hallway.yaml\n  input: !include 'values.yaml' #";
   assert.equal(instance(body), undefined);
   for (const [area, text] of [
     ["script:named", body],
-    ["automation", "# 👻\r\n- " + body.replaceAll("\n", "\r\n  ")],
+    ["automation", "#\r\n- " + body.replaceAll("\n", "\r\n  ")],
     ["package", "script:\n  run:\n    " + body.replaceAll("\n", "\n    ")],
     ["template", body.replace("'values.yaml'", "values.yaml")],
   ]) {
@@ -392,7 +392,7 @@ test("local input includes retain the blueprint path and absolute file range wit
 
 test("standalone input mappings retain raw top-level keys without traversing values", () => {
   const text =
-    "# 👻\r\nlamp: !secret light\r\n'message': {nested: value}\r\n\"delay\": 0";
+    "#\r\nlamp: !secret light\r\n'message': {nested: value}\r\n\"delay\": 0";
   const inputs = includedInputs(text)!;
   assert.deepEqual(
     [...inputs].map(([name, { start, end }]) => [name, text.slice(start, end)]),

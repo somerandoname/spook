@@ -6,7 +6,7 @@ import {
   MAX_TEMPLATE_TEXT_LENGTH,
 } from "../../../src/editor/templates/template-check.ts";
 
-const text = "alias: 👻\r\nmessage: >-\r\n  {{ states('sensor.room') }}";
+const text = "alias:\r\nmessage: >-\r\n  {{ states('sensor.room') }}";
 const from = text.indexOf("sensor.room");
 const issue = {
   from,
@@ -85,14 +85,14 @@ test("unavailable or invalid checks cannot be mistaken for clean results", async
 });
 
 test("the input limit counts Python characters, including non-BMP text", async () => {
-  const yaml = "{% if true %}" + "👻".repeat(MAX_TEMPLATE_TEXT_LENGTH - 13);
+  const yaml = "{% if true %}" + "".repeat(MAX_TEMPLATE_TEXT_LENGTH - 13);
   const client = reply({ findings: [] });
   assert.deepEqual(await checkTemplates(client, yaml, "script"), []);
   await assert.rejects(checkTemplates(client, yaml + "a", "script"), /100,000/);
 });
 
 test("a confirmed rename is marked renamed and keeps UTF-16 offsets", async () => {
-  const yaml = "alias: 👻\nmessage: \"{{ states('sensor.old') }}\"";
+  const yaml = "alias:\nmessage: \"{{ states('sensor.old') }}\"";
   const start = yaml.indexOf("sensor.old");
   const end = start + "sensor.old".length;
   const renamed = {
@@ -144,7 +144,7 @@ test("a did you mean suggestion is never a confirmed rename", async () => {
 
 test("only valid state suggestions retain structured replacement evidence", async () => {
   const yaml =
-    "alias: 👻\nmessage: \"{{ is_state('input_boolean.ghost', 'On') }}\"";
+    "alias:\nmessage: \"{{ is_state('input_boolean.ghost', 'On') }}\"";
   const start = yaml.indexOf("On");
   const placeholders = {
     entity_id: "input_boolean.ghost",

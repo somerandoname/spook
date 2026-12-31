@@ -75,7 +75,7 @@ function fixture(text: string, area = "root", version = "2024.9.0") {
 }
 
 test("only removed integration keys in root and package scopes use import evidence", async () => {
-  const text = `# 👻
+  const text = `#
 ecovacs personal:
   password: !secret private_key
 homeassistant:

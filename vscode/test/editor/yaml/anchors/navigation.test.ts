@@ -18,7 +18,7 @@ const { registerAnchorNavigation } =
   await import("../../../../src/editor/yaml/anchors/navigation.ts");
 
 const text =
-  "# 👻\r\nshared: &base {name: private_value}\r\na: *base\r\nb: *base\r\nc: '*base'\r\nother: &other example\r\n";
+  "#\r\nshared: &base {name: private_value}\r\na: *base\r\nb: *base\r\nc: '*base'\r\nother: &other example\r\n";
 const token = { isCancellationRequested: false };
 function host() {
   const state = {

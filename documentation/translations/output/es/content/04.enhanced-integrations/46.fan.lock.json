@@ -42,7 +42,7 @@
       "source": "8103c0345986d5cd",
       "glossary": {
         "Add action": "Añadir acción",
-        "Fan: Turn on for 👻": "Ventilador: Encender durante 👻",
+        "Fan: Turn on for": "Ventilador: Encender durante",
         "Targets": "Objetivos",
         "Duration": "Duración",
         "Save": "Guardar",
@@ -83,7 +83,7 @@
       "source": "ac7e126eb5d509b3",
       "glossary": {
         "Add action": "Añadir acción",
-        "Fan: Turn off for 👻": "Ventilador: Apagar durante 👻",
+        "Fan: Turn off for": "Ventilador: Apagar durante",
         "Targets": "Objetivos",
         "Duration": "Duración",
         "Save": "Guardar",
@@ -124,8 +124,8 @@
       "source": "fd0558c7eb4fa33c",
       "glossary": {
         "Add action": "Añadir acción",
-        "Fan: Next preset mode 👻": "Ventilador: Siguiente modo preestablecido 👻",
-        "Fan: Previous preset mode 👻": "Ventilador: Modo preestablecido anterior 👻",
+        "Fan: Next preset mode": "Ventilador: Siguiente modo preestablecido",
+        "Fan: Previous preset mode": "Ventilador: Modo preestablecido anterior",
         "Targets": "Objetivos",
         "Cycle": "Cíclico",
         "Options": "Opciones",

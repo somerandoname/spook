@@ -549,7 +549,7 @@ test("managed blueprint fixes replace the empty map and preserve its comment", a
 });
 
 test("script selector fixes check the diagnostic and edit only its setting", async () => {
-  for (const prefix of ["", "# script 👻\r\n"]) {
+  for (const prefix of ["", "# script\r\n"]) {
     const fix = (message: string) =>
       fixesAt(
         undefined,
@@ -580,7 +580,7 @@ test("offline script fixes use local fields and preserve caller offsets, quotes 
       return { room: { required: true } };
     },
   };
-  const prefix = "# Hall 👻\r\n";
+  const prefix = "# Hall\r\n";
   const text = "actions:\r\n  - action: script.welcome # keep\r\n";
   const missing = await fixesAt(
     undefined,
@@ -666,7 +666,7 @@ test("linked template fixes show the keyword at the document offset", async () =
     data,
     "script",
     `sequence:\n  - variables:\n      reading: "{{ states('sensor.room', roundde = true) }}"`,
-    "# Report 👻\r\n",
+    "# Report\r\n",
     "roundde",
     "template.call.keyword",
   );

@@ -128,7 +128,7 @@ test("empty secret keys mark only the tag and never become catalog lookups", () 
     "!secret",
     "password: !secret # choose a key",
     "password: !secret ''",
-    '# 👻\r\n- !secret ""',
+    '#\r\n- !secret ""',
     "keys: [!secret '', '!secret']",
   ]) {
     const start = text.indexOf("!secret");
@@ -209,7 +209,7 @@ test("package directories require mappings and retain their container when forwa
 });
 
 test("mark just the include tag for absent and quoted empty paths", () => {
-  const text = `# 👻
+  const text = `#
 automation: !include # add a path
 script: !include_dir_merge_named ''
 other:

@@ -66,7 +66,7 @@ actions:
 });
 
 test("sequence variables shadow root names and definitions point at declarations", () => {
-  const text = `alias: 👻
+  const text = `alias:
 variables:
   room: downstairs
 sequence:

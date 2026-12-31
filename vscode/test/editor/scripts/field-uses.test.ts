@@ -5,7 +5,7 @@ import { scriptFieldUses } from "../../../src/editor/scripts/field-uses.ts";
 
 test("field keys and scoped Jinja reads resolve to the same exact script ranges", () => {
   for (const quote of ["", "'", '"']) {
-    const text = `# 🌙
+    const text = `#
 fields:
   ${quote}room${quote}: {description: 'Private description'}
 variables:

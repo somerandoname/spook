@@ -7,7 +7,7 @@
           "hide_source": "Hide source entity",
           "name": "Name"
         },
-        "title": "Inverse 👻"
+        "title": "Inverse"
       },
       "cover": {
         "data": {
@@ -17,7 +17,7 @@
           "inverse_tilt": "Invert tilt",
           "name": "Name"
         },
-        "title": "Inverse 👻"
+        "title": "Inverse"
       },
       "switch": {
         "data": {
@@ -25,7 +25,7 @@
           "hide_source": "Hide source entity",
           "name": "Name"
         },
-        "title": "Inverse 👻"
+        "title": "Inverse"
       },
       "valve": {
         "data": {
@@ -33,7 +33,7 @@
           "hide_source": "Hide source entity",
           "name": "Name"
         },
-        "title": "Inverse 👻"
+        "title": "Inverse"
       },
       "user": {
         "description": "This helper allows you to invert the behavior of an entity. For example, reverse the open/close or on/off of binary sensors, covers, switches, and valves.",
@@ -43,7 +43,7 @@
           "switch": "Invert a switch",
           "valve": "Invert a valve"
         },
-        "title": "Inverse 👻"
+        "title": "Inverse"
       }
     }
   },
@@ -55,7 +55,7 @@
           "hide_source": "Hide source entity",
           "name": "Name"
         },
-        "title": "Inverse 👻"
+        "title": "Inverse"
       },
       "cover": {
         "data": {
@@ -65,7 +65,7 @@
           "inverse_tilt": "Invert tilt",
           "name": "Name"
         },
-        "title": "Inverse 👻"
+        "title": "Inverse"
       },
       "switch": {
         "data": {
@@ -73,7 +73,7 @@
           "hide_source": "Hide source entity",
           "name": "Name"
         },
-        "title": "Inverse 👻"
+        "title": "Inverse"
       },
       "valve": {
         "data": {
@@ -81,9 +81,9 @@
           "hide_source": "Hide source entity",
           "name": "Name"
         },
-        "title": "Inverse 👻"
+        "title": "Inverse"
       }
     }
   },
-  "title": "Inverse 👻"
+  "title": "Inverse"
 }

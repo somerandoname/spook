@@ -53,7 +53,7 @@
       "source": "0e6d096c026c92ad",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Home Assistant Core Integration: Create an area 👻": "Home Assistant Core Integration: Créer une pièce 👻",
+        "Home Assistant Core Integration: Create an area": "Home Assistant Core Integration: Créer une pièce",
         "Name": "Nom",
         "Icon": "Icône",
         "Aliases": "Alias",
@@ -97,7 +97,7 @@
       "source": "55dc1d0adc6ba019",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Home Assistant Core Integration: Update an area 👻": "Home Assistant Core Integration: Mettre à jour une pièce 👻",
+        "Home Assistant Core Integration: Update an area": "Home Assistant Core Integration: Mettre à jour une pièce",
         "Area ID": "ID de la pièce",
         "Name": "Nom",
         "Floor ID": "ID d'étage",
@@ -148,7 +148,7 @@
       "source": "4fb3f56057b5cf88",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Home Assistant Core Integration: Delete an area 👻": "Home Assistant Core Integration: Supprimer une pièce 👻",
+        "Home Assistant Core Integration: Delete an area": "Home Assistant Core Integration: Supprimer une pièce",
         "Area ID": "ID de la pièce",
         "Save": "Enregistrer",
         "Attribute": "Attribut",
@@ -188,7 +188,7 @@
       "source": "b4fec45c5617a00a",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Home Assistant Core Integration: Add an alias to an area 👻": "Home Assistant Core Integration: Ajouter un alias à une pièce 👻",
+        "Home Assistant Core Integration: Add an alias to an area": "Home Assistant Core Integration: Ajouter un alias à une pièce",
         "Area ID": "ID de la pièce",
         "Alias": "Alias",
         "Save": "Enregistrer",
@@ -230,7 +230,7 @@
       "source": "e69c935c22c9ada4",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Home Assistant Core Integration: Remove an alias from an area 👻": "Home Assistant Core Integration: Supprimer l'alias d'une pièce 👻",
+        "Home Assistant Core Integration: Remove an alias from an area": "Home Assistant Core Integration: Supprimer l'alias d'une pièce",
         "Area ID": "ID de la pièce",
         "Alias": "Alias",
         "Save": "Enregistrer",
@@ -272,7 +272,7 @@
       "source": "f7796ad3bed8072b",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Home Assistant Core Integration: Sets aliases for an area 👻": "Home Assistant Core Integration: Définir les alias d'une pièce 👻",
+        "Home Assistant Core Integration: Sets aliases for an area": "Home Assistant Core Integration: Définir les alias d'une pièce",
         "Area ID": "ID de la pièce",
         "Aliases": "Alias",
         "Save": "Enregistrer",
@@ -314,7 +314,7 @@
       "source": "09a058c2355cfdc5",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Home Assistant Core Integration: Add a device to an area 👻": "Home Assistant Core Integration: Ajouter un appareil à une pièce 👻",
+        "Home Assistant Core Integration: Add a device to an area": "Home Assistant Core Integration: Ajouter un appareil à une pièce",
         "Area ID": "ID de la pièce",
         "Device ID": "ID de l'appareil",
         "Save": "Enregistrer",
@@ -358,7 +358,7 @@
       "source": "232c180e75f31485",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Home Assistant Core Integration: Remove a device from an area 👻": "Home Assistant Core Integration: Retirer un appareil d'une pièce 👻",
+        "Home Assistant Core Integration: Remove a device from an area": "Home Assistant Core Integration: Retirer un appareil d'une pièce",
         "Device ID": "ID de l'appareil",
         "Save": "Enregistrer",
         "Attribute": "Attribut",
@@ -400,7 +400,7 @@
       "source": "04b6c5764362cd2d",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Home Assistant Core Integration: Add an entity to an area 👻": "Home Assistant Core Integration: Ajouter une entité à une pièce 👻",
+        "Home Assistant Core Integration: Add an entity to an area": "Home Assistant Core Integration: Ajouter une entité à une pièce",
         "Area ID": "ID de la pièce",
         "Entity ID": "ID d'entité",
         "Save": "Enregistrer",
@@ -446,7 +446,7 @@
       "source": "7b22cccac71c5b80",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Home Assistant Core Integration: Remove an entity from an area 👻": "Home Assistant Core Integration: Retirer une entité d'une pièce 👻",
+        "Home Assistant Core Integration: Remove an entity from an area": "Home Assistant Core Integration: Retirer une entité d'une pièce",
         "Entity ID": "ID d'entité",
         "Save": "Enregistrer",
         "Attribute": "Attribut",

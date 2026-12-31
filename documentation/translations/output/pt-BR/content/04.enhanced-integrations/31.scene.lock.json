@@ -52,7 +52,7 @@
       "source": "b5ddaeb6339e11ac",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Scene: Snapshot 👻": "Cena: Instantâneo 👻",
+        "Scene: Snapshot": "Cena: Instantâneo",
         "Targets": "Alvos",
         "Snapshot ID": "ID do instantâneo",
         "Save": "Salvar",
@@ -85,7 +85,7 @@
       "source": "2905ca2d40ff5838",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Scene: Restore 👻": "Cena: Restaurar 👻",
+        "Scene: Restore": "Cena: Restaurar",
         "Snapshot ID": "ID do instantâneo",
         "Transition": "Transição",
         "Save": "Salvar",
@@ -113,7 +113,7 @@
       "source": "497cae403a4dc833",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Scene: Forget 👻": "Cena: Esquecer 👻",
+        "Scene: Forget": "Cena: Esquecer",
         "Snapshot ID": "ID do instantâneo",
         "Save": "Salvar",
         "Attribute": "Atributo",

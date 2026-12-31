@@ -20,7 +20,7 @@
                     "unit_of_measurement": "Đơn vị của thuộc tính. Không bắt buộc."
                 },
                 "description": "Chọn thuộc tính. Để trống phần còn lại thì cảm biến giữ nguyên giá trị của thuộc tính, kể cả văn bản. Điền đơn vị, lớp thiết bị hoặc lớp trạng thái thì cảm biến giữ một con số.",
-                "title": "Thuộc tính thành cảm biến 👻"
+                "title": "Thuộc tính thành cảm biến"
             },
             "user": {
                 "data": {
@@ -31,7 +31,7 @@
                     "entity_id": "Thực thể có thuộc tính đó. Bạn chọn thuộc tính ở bước tiếp theo."
                 },
                 "description": "Biến trợ giúp này biến một thuộc tính của thực thể thành một cảm biến riêng. Như nhiệt độ đang đặt trên bộ điều nhiệt, hoặc điểm đặt mà lịch trình muốn ngay lúc này. Kèm đơn vị, lớp thiết bị và thống kê dài hạn, nếu bạn thích.",
-                "title": "Thuộc tính thành cảm biến 👻"
+                "title": "Thuộc tính thành cảm biến"
             }
         }
     },
@@ -57,9 +57,9 @@
                     "state_class": "Đặt mục này để lưu thống kê dài hạn. Khi đó cảm biến chỉ nhận số. Không bắt buộc.",
                     "unit_of_measurement": "Đơn vị của thuộc tính. Không bắt buộc."
                 },
-                "title": "Thuộc tính thành cảm biến 👻"
+                "title": "Thuộc tính thành cảm biến"
             }
         }
     },
-    "title": "Thuộc tính thành cảm biến 👻"
+    "title": "Thuộc tính thành cảm biến"
 }

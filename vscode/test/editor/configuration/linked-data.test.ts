@@ -43,7 +43,7 @@ test("unadvertised local identifiers never become detail requests", async () => 
 
 test("completion edits only the selected script in a package", async () => {
   const text =
-    "script:\n  first:\n    sequence: []\n  evening:\n    alias: Evening 👻\n    sequence:\n      - action: light.tu\n";
+    "script:\n  first:\n    sequence: []\n  evening:\n    alias: Evening\n    sequence:\n      - action: light.tu\n";
   const { data, calls } = fixture();
   const [, section] = sections(text, undefined);
   const position = automationPosition(

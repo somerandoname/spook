@@ -20,7 +20,7 @@
                     "source": "Een sensor die optelt, zoals het totale aantal uren dat een warmtepomp heeft gedraaid. Dan telt die, in plaats van de dagen op de kalender. Optioneel."
                 },
                 "description": "Eén taak die steeds terugkomt, zoals elke 90 dagen het luchtfilter vervangen. Je krijgt een sensor die zegt wanneer de taak aan de beurt is, en een knop om op te drukken als je klaar bent.",
-                "title": "Terugkerende taak 👻"
+                "title": "Terugkerende taak"
             }
         }
     },
@@ -79,7 +79,7 @@
                     "repeat": "Opnieuw beginnen met tellen als het gedaan is, of een vast ritme aanhouden.",
                     "source": "Een sensor die optelt, zoals het totale aantal uren dat een warmtepomp heeft gedraaid. Dan telt die, in plaats van de dagen op de kalender. Optioneel."
                 },
-                "title": "Terugkerende taak 👻"
+                "title": "Terugkerende taak"
             }
         }
     },
@@ -91,5 +91,5 @@
             }
         }
     },
-    "title": "Terugkerende taak 👻"
+    "title": "Terugkerende taak"
 }

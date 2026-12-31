@@ -50,7 +50,7 @@
       "source": "bd6fade11d6070cf",
       "glossary": {
         "Add action": "添加动作",
-        "Group: Add members to a group 👻": "群组: 向群组添加成员 👻",
+        "Group: Add members to a group": "群组: 向群组添加成员",
         "Group": "群组",
         "Members": "成员",
         "Save": "保存",
@@ -95,7 +95,7 @@
       "source": "cc7095939cf6d22e",
       "glossary": {
         "Add action": "添加动作",
-        "Group: Remove members from a group 👻": "群组: 从群组移除成员 👻",
+        "Group: Remove members from a group": "群组: 从群组移除成员",
         "Group": "群组",
         "Members": "成员",
         "Save": "保存",
@@ -140,7 +140,7 @@
       "source": "0850756682bdfdf8",
       "glossary": {
         "Add action": "添加动作",
-        "Group: Set the members of a group 👻": "群组: 设置群组的成员 👻",
+        "Group: Set the members of a group": "群组: 设置群组的成员",
         "Group": "群组",
         "Members": "成员",
         "Save": "保存",

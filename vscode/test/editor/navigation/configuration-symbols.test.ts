@@ -12,7 +12,7 @@ function configurationSymbols(...args: Parameters<typeof configurationIndex>) {
 
 test("automation list positions use UTF-16 columns and preserve numeric-looking IDs", () => {
   const text =
-    '# 👻\r\n- {id: 0012, description: 👻, alias: "Dusk", actions: []}\r\n- id: 0004\r\n  use_blueprint: {path: demo.yaml}';
+    '#\r\n- {id: 0012, description:, alias: "Dusk", actions: []}\r\n- id: 0004\r\n  use_blueprint: {path: demo.yaml}';
   assert.deepEqual(configurationSymbols(text, "automation", "a.yaml", false), [
     {
       kind: "automation",

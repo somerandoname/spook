@@ -1,6 +1,6 @@
 ![シアン色のやさしいおばけと、次の言葉：この家、出ます。いい意味で。相棒のSpookです。](https://raw.githubusercontent.com/frenck/spook/main/design/readme/ja/header.png)
 
-# Home Assistantのための、怖いほど強力な道具箱 👻
+# Home Assistantのための、怖いほど強力な道具箱
 
 **家は変わります。オートメーションは気づきません。Spookは気づきます。**
 
@@ -134,7 +134,7 @@ Home Assistant 2026.12.1以降が必要です。
 
 ## Spookを気に入りましたか？
 
-[GitHub](https://github.com/frenck/spook)の⭐は、ほかの人がSpookを見つける助けになります。[Frenckを支援する](https://github.com/sponsors/frenck)と、このおばけのお腹が満たされます。隔週の無料[ニュースレター](https://frenck.dev/newsletter/)（英語）は、心の中のおばけのお腹を満たします。
+[GitHub](https://github.com/frenck/spook)のは、ほかの人がSpookを見つける助けになります。[Frenckを支援する](https://github.com/sponsors/frenck)と、このおばけのお腹が満たされます。隔週の無料[ニュースレター](https://frenck.dev/newsletter/)（英語）は、心の中のおばけのお腹を満たします。
 
 - **ヘルプ：** 質問、バグ、アイデアの行き先は、[サポートページ](https://spook.boo/ja/support)にあります。
 - **ドキュメント：** Spookのすべてを[spook.boo](https://spook.boo/ja)で。
@@ -145,7 +145,7 @@ Home Assistant 2026.12.1以降が必要です。
 
 <!-- ha-marketplace:exclude-start -->
 
-これまで貢献してくれたみなさん、ありがとうございます！❤️
+これまで貢献してくれたみなさん、ありがとうございます！
 
 [![Spookに貢献した人たち](https://contrib.rocks/image?repo=frenck/spook)](https://github.com/frenck/spook/graphs/contributors)
 

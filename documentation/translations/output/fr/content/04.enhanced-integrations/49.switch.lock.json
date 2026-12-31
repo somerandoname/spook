@@ -41,7 +41,7 @@
       "source": "1f89384a625fd76b",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Switch: Turn on for 👻": "Interrupteur: Allumer pendant 👻",
+        "Switch: Turn on for": "Interrupteur: Allumer pendant",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Save": "Enregistrer",
@@ -83,7 +83,7 @@
       "source": "f11ac086a20d87f5",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Switch: Turn off for 👻": "Interrupteur: Éteindre pendant 👻",
+        "Switch: Turn off for": "Interrupteur: Éteindre pendant",
         "Targets": "Cibles",
         "Duration": "Durée",
         "Save": "Enregistrer",

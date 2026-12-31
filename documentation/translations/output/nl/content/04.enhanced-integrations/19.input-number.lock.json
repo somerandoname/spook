@@ -46,7 +46,7 @@
       "source": "9b5e8a8c2c4cead0",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input number: Create an input number 👻": "Numerieke invoer: Een numerieke invoer aanmaken 👻",
+        "Input number: Create an input number": "Numerieke invoer: Een numerieke invoer aanmaken",
         "Name": "Naam",
         "Input number entity ID": "Entiteit-ID van de numerieke invoer",
         "Minimum": "Minimum",
@@ -81,7 +81,7 @@
       "source": "cbbe9f01203207c2",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input number: Delete an input number 👻": "Numerieke invoer: Een numerieke invoer verwijderen 👻",
+        "Input number: Delete an input number": "Numerieke invoer: Een numerieke invoer verwijderen",
         "Entity ID": "Entiteit-ID",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -105,7 +105,7 @@
       "source": "133094283e5a6a80",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input number: Update an input number 👻": "Numerieke invoer: Een numerieke invoer bijwerken 👻",
+        "Input number: Update an input number": "Numerieke invoer: Een numerieke invoer bijwerken",
         "Targets": "Doelen",
         "Name": "Naam",
         "Minimum": "Minimum",
@@ -141,7 +141,7 @@
         "Amount": "Hoeveelheid",
         "Cycle": "Cyclisch",
         "Add action": "Actie toevoegen",
-        "Input number: Decrease value 👻": "Numerieke invoer: Waarde verminderen 👻",
+        "Input number: Decrease value": "Numerieke invoer: Waarde verminderen",
         "Targets": "Doelen",
         "Save": "Opslaan",
         "Attribute": "Attribuut",
@@ -164,7 +164,7 @@
       "glossary": {
         "Cycle": "Cyclisch",
         "Add action": "Actie toevoegen",
-        "Input number: Increase value 👻": "Numerieke invoer: Waarde verhogen 👻",
+        "Input number: Increase value": "Numerieke invoer: Waarde verhogen",
         "Targets": "Doelen",
         "Amount": "Hoeveelheid",
         "Save": "Opslaan",
@@ -186,7 +186,7 @@
       "source": "72a0388075d8021f",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input number: Set maximum value 👻": "Numerieke invoer: Maximumwaarde instellen 👻",
+        "Input number: Set maximum value": "Numerieke invoer: Maximumwaarde instellen",
         "Targets": "Doelen",
         "Save": "Opslaan",
         "action": "actie",
@@ -204,7 +204,7 @@
       "source": "98115b72908bc14b",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input number: Set minimum value 👻": "Numerieke invoer: Minimumwaarde instellen 👻",
+        "Input number: Set minimum value": "Numerieke invoer: Minimumwaarde instellen",
         "Targets": "Doelen",
         "Save": "Opslaan",
         "action": "actie",
@@ -221,7 +221,7 @@
       "source": "8f2c6fc5cef95621",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "Input number: Set range 👻": "Numerieke invoer: Bereik instellen 👻",
+        "Input number: Set range": "Numerieke invoer: Bereik instellen",
         "Targets": "Doelen",
         "Minimum": "Minimum",
         "Maximum": "Maximum",

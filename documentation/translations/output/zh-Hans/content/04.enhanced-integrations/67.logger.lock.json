@@ -55,7 +55,7 @@
         "Also through the next restart": "也保留到下一次重启之后",
         "Until you change it": "直到你更改它",
         "Add action": "添加动作",
-        "Logger: Set integration log level 👻": "Logger: 设置集成日志级别 👻",
+        "Logger: Set integration log level": "Logger: 设置集成日志级别",
         "Integration": "集成",
         "Log level": "日志级别",
         "Keep": "保留数量",

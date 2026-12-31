@@ -9,7 +9,7 @@ function card(fields: string) {
 
 test("fix only the literal action name, preserving YAML quotes and comments", () => {
   const text = `views:
-  - title: 🌙
+  - title:
     sidebar:
       sections:
         - cards:

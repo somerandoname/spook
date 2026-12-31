@@ -45,7 +45,7 @@
       "source": "05afba0fa32b33d9",
       "glossary": {
         "Add action": "Añadir acción",
-        "HTTP: List IP bans 👻": "HTTP: Enumerar bloqueos de IP 👻",
+        "HTTP: List IP bans": "HTTP: Enumerar bloqueos de IP",
         "Response variable": "Variable de respuesta",
         "Save": "Guardar",
         "Attribute": "Atributo",
@@ -80,7 +80,7 @@
       "source": "0a378368b0aac8b0",
       "glossary": {
         "Add action": "Añadir acción",
-        "HTTP: Unban IP address 👻": "HTTP: Desbloquear dirección IP 👻",
+        "HTTP: Unban IP address": "HTTP: Desbloquear dirección IP",
         "IP address": "Dirección IP",
         "Save": "Guardar",
         "Attribute": "Atributo",

@@ -4,7 +4,7 @@ import test from "node:test";
 import { entityReferenceAt } from "../../../../src/editor/navigation/entities/reference.ts";
 
 test("follow literal reads and YAML targets in included files and packages", () => {
-  const text = String.raw`# 👻
+  const text = String.raw`#
 template lights:
   - triggers:
       - trigger: state

@@ -50,7 +50,7 @@
       "glossary": {
         "Backup": "Copia de seguridad",
         "Add action": "Añadir acción",
-        "Update: Install all updates 👻": "Actualizar: Instalar todas las actualizaciones 👻",
+        "Update: Install all updates": "Actualizar: Instalar todas las actualizaciones",
         "Targets": "Objetivos",
         "Save": "Guardar",
         "Attribute": "Atributo",
@@ -96,7 +96,7 @@
       "source": "b049f5b7877eaa33",
       "glossary": {
         "Add action": "Añadir acción",
-        "Update: Get release notes 👻": "Actualizar: Obtener notas de la versión 👻",
+        "Update: Get release notes": "Actualizar: Obtener notas de la versión",
         "Targets": "Objetivos",
         "Response variable": "Variable de respuesta",
         "Save": "Guardar",

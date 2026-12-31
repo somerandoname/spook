@@ -13,7 +13,7 @@ function inspect(yaml: string) {
 
 test("collection choices share safe keys across views and keep the quoted range", () => {
   const yaml = `views:
-  - title: 👻
+  - title:
     cards:
       - type: energy-date-selection
         collection_key: energy_1

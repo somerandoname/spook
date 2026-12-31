@@ -40,7 +40,7 @@ test("completion shares hover descriptions and reserves !input for blueprints", 
 
 test("hover only the tag, with static Home Assistant documentation and no argument text", () => {
   for (const tag of names) {
-    const text = `# 👻\r\nvalue: ${tag} "private_name private_value" # private_comment\r\n`;
+    const text = `#\r\nvalue: ${tag} "private_name private_value" # private_comment\r\n`;
     const start = text.indexOf(tag);
     const end = start + tag.length;
     const hover = configurationTag(text, start);

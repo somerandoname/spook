@@ -5,7 +5,7 @@ import { partEntities } from "../../../src/editor/dashboards/part-entities.ts";
 
 test("part references retain source order, repeated IDs and exact unquoted spans", () => {
   const text = `views:
-  - title: 🌘
+  - title:
     badges: ['light.a', {entity: "sensor.room"}]
     header:
       card:

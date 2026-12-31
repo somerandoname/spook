@@ -52,7 +52,7 @@
       "source": "648e055e0b28a9b9",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Input boolean: Create an input boolean 👻": "Input booleano: Crea un input booleano 👻",
+        "Input boolean: Create an input boolean": "Input booleano: Crea un input booleano",
         "Name": "Nome",
         "Input boolean entity ID": "ID entità dell'input booleano",
         "Initial value": "Valore iniziale",
@@ -98,7 +98,7 @@
       "source": "2da9edc5f18393c5",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Input boolean: Delete an input boolean 👻": "Input booleano: Elimina un input booleano 👻",
+        "Input boolean: Delete an input boolean": "Input booleano: Elimina un input booleano",
         "Entity ID": "ID entità",
         "Save": "Salva",
         "Attribute": "Attributo",
@@ -143,7 +143,7 @@
       "source": "a634e3de880b83e5",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Input boolean: Update an input boolean 👻": "Input booleano: Aggiorna un input booleano 👻",
+        "Input boolean: Update an input boolean": "Input booleano: Aggiorna un input booleano",
         "Targets": "Destinatari",
         "Name": "Nome",
         "Initial value": "Valore iniziale",
@@ -190,7 +190,7 @@
       "source": "fe7bce3b726f79f9",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Input boolean: Turn on for 👻": "Input booleano: Accendi per 👻",
+        "Input boolean: Turn on for": "Input booleano: Accendi per",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Save": "Salva",
@@ -233,7 +233,7 @@
       "source": "948a23896d9891ba",
       "glossary": {
         "Add action": "Aggiungi azione",
-        "Input boolean: Turn off for 👻": "Input booleano: Spegni per 👻",
+        "Input boolean: Turn off for": "Input booleano: Spegni per",
         "Targets": "Destinatari",
         "Duration": "Durata",
         "Save": "Salva",

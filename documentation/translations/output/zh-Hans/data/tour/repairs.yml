@@ -13,7 +13,7 @@ menu:
   description: 找出悄悄坏掉的东西。
 
 hero:
-  headline: 找出幽灵 👻
+  headline: 找出幽灵
   title: 它会找出悄悄坏掉的东西。
   description: 给灯改个名、换个传感器、删掉一个集成，某个地方的自动化就一声不吭地停止工作了。Spook 会注意到，并在修复页面上告诉你。能发现 {repairs} 种问题，而且它一直在找。
   screenshot: repairs-list

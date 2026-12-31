@@ -42,7 +42,7 @@
       "source": "8103c0345986d5cd",
       "glossary": {
         "Add action": "アクションを追加",
-        "Fan: Turn on for 👻": "ファン: 一定時間オンにする 👻",
+        "Fan: Turn on for": "ファン: 一定時間オンにする",
         "Targets": "対象",
         "Duration": "期間",
         "Save": "保存",
@@ -84,7 +84,7 @@
       "source": "ac7e126eb5d509b3",
       "glossary": {
         "Add action": "アクションを追加",
-        "Fan: Turn off for 👻": "ファン: 一定時間オフにする 👻",
+        "Fan: Turn off for": "ファン: 一定時間オフにする",
         "Targets": "対象",
         "Duration": "期間",
         "Save": "保存",
@@ -126,8 +126,8 @@
       "source": "fd0558c7eb4fa33c",
       "glossary": {
         "Add action": "アクションを追加",
-        "Fan: Next preset mode 👻": "ファン: 次のプリセットモード 👻",
-        "Fan: Previous preset mode 👻": "ファン: 前のプリセットモード 👻",
+        "Fan: Next preset mode": "ファン: 次のプリセットモード",
+        "Fan: Previous preset mode": "ファン: 前のプリセットモード",
         "Targets": "対象",
         "Cycle": "循環",
         "Options": "オプション",

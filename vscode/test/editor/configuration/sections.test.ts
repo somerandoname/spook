@@ -14,7 +14,7 @@ import { fakeDocument } from "../../document.ts";
 
 test("automation list sections preserve columns and UTF-16 offsets across CRLF", () => {
   const text = [
-    "# 👻",
+    "#",
     "- alias: Upstairs",
     "  actions:",
     "    - action: light.turn_on",
@@ -114,7 +114,7 @@ test("do not project a script root shared with other sections", () => {
 });
 
 test("one syntax tree follows open edits and changing include domains", () => {
-  let text = "# 👻\r\n- alias: Welcome\r\n  actions: []";
+  let text = "#\r\n- alias: Welcome\r\n  actions: []";
   const doc = fakeDocument(() => text);
   const items = documentSections(doc, "automation");
   assert.equal(documentSections(doc, "automation"), items);

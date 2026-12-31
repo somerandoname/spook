@@ -47,7 +47,7 @@
       "source": "4aff45032b4b25a0",
       "glossary": {
         "Add action": "アクションを追加",
-        "Logbook: Get logbook entries 👻": "Logbook: ログブックのエントリを取得 👻",
+        "Logbook: Get logbook entries": "Logbook: ログブックのエントリを取得",
         "Entities": "エンティティ",
         "Duration": "期間",
         "Response variable": "応答変数",

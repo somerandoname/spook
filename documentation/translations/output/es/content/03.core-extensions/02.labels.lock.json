@@ -55,7 +55,7 @@
       "source": "f435cbbc8bc759b7",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Create a label 👻": "Home Assistant Core Integration: Crear una etiqueta 👻",
+        "Home Assistant Core Integration: Create a label": "Home Assistant Core Integration: Crear una etiqueta",
         "Name": "Nombre",
         "Description": "Descripción",
         "Icon": "Icono",
@@ -98,7 +98,7 @@
       "source": "ee8ab1258e6c30fc",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Update a label 👻": "Home Assistant Core Integration: Actualizar una etiqueta 👻",
+        "Home Assistant Core Integration: Update a label": "Home Assistant Core Integration: Actualizar una etiqueta",
         "Label ID": "ID de etiqueta",
         "Name": "Nombre",
         "Description": "Descripción",
@@ -140,7 +140,7 @@
       "source": "c53365876706a179",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Delete a label 👻": "Home Assistant Core Integration: Eliminar una etiqueta 👻",
+        "Home Assistant Core Integration: Delete a label": "Home Assistant Core Integration: Eliminar una etiqueta",
         "Label ID": "ID de etiqueta",
         "Save": "Guardar",
         "Attribute": "Atributo",
@@ -181,7 +181,7 @@
       "source": "5c4daeff957e674c",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Add a label to an area 👻": "Home Assistant Core Integration: Añadir una etiqueta a un área 👻",
+        "Home Assistant Core Integration: Add a label to an area": "Home Assistant Core Integration: Añadir una etiqueta a un área",
         "Label ID": "ID de etiqueta",
         "Area ID": "ID de área",
         "Save": "Guardar",
@@ -222,7 +222,7 @@
       "source": "05ab5e159c9fffee",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Remove a label from an area 👻": "Home Assistant Core Integration: Quitar una etiqueta de un área 👻",
+        "Home Assistant Core Integration: Remove a label from an area": "Home Assistant Core Integration: Quitar una etiqueta de un área",
         "Label ID": "ID de etiqueta",
         "Area ID": "ID de área",
         "Save": "Guardar",
@@ -263,7 +263,7 @@
       "source": "bc28de4ab87b2d1a",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Add a label to a device 👻": "Home Assistant Core Integration: Añadir una etiqueta a un dispositivo 👻",
+        "Home Assistant Core Integration: Add a label to a device": "Home Assistant Core Integration: Añadir una etiqueta a un dispositivo",
         "Label ID": "ID de etiqueta",
         "Device ID": "ID de dispositivo",
         "Save": "Guardar",
@@ -304,7 +304,7 @@
       "source": "3077adf0f1e6e2ac",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Remove a label from a device 👻": "Home Assistant Core Integration: Quitar una etiqueta de un dispositivo 👻",
+        "Home Assistant Core Integration: Remove a label from a device": "Home Assistant Core Integration: Quitar una etiqueta de un dispositivo",
         "Label ID": "ID de etiqueta",
         "Device ID": "ID de dispositivo",
         "Save": "Guardar",
@@ -345,7 +345,7 @@
       "source": "2f6eb1241ffd385c",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Add a label to an entity 👻": "Home Assistant Core Integration: Añadir una etiqueta a una entidad 👻",
+        "Home Assistant Core Integration: Add a label to an entity": "Home Assistant Core Integration: Añadir una etiqueta a una entidad",
         "Label ID": "ID de etiqueta",
         "Entity ID": "ID de entidad",
         "Save": "Guardar",
@@ -390,7 +390,7 @@
       "source": "db7fd197edfab7c3",
       "glossary": {
         "Add action": "Añadir acción",
-        "Home Assistant Core Integration: Remove a label from an entity 👻": "Home Assistant Core Integration: Quitar una etiqueta de una entidad 👻",
+        "Home Assistant Core Integration: Remove a label from an entity": "Home Assistant Core Integration: Quitar una etiqueta de una entidad",
         "Label ID": "ID de etiqueta",
         "Entity ID": "ID de entidad",
         "Save": "Guardar",

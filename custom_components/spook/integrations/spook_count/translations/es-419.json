@@ -24,7 +24,7 @@
                     "target": "Entidades, dispositivos, áreas, plantas o etiquetas. Las entidades ocultas, de configuración y de diagnóstico solo cuentan si las eliges tú, o si son miembros de un grupo de la selección. Un grupo cuenta sus miembros, nunca a sí mismo."
                 },
                 "description": "Este ayudante cuenta las entidades que cumplen una regla: cuántas luces están encendidas, cuántas ventanas están abiertas o cuántas cosas no están disponibles. Obtienes un sensor con el total, y un sensor binario que está encendido cuando alguna entidad cuenta.",
-                "title": "Recuento 👻"
+                "title": "Recuento"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "Para \"Está en uno de estos estados\", como `on` u `open`.",
                     "target": "Entidades, dispositivos, áreas, plantas o etiquetas. Las entidades ocultas, de configuración y de diagnóstico solo cuentan si las eliges tú, o si son miembros de un grupo de la selección. Un grupo cuenta sus miembros, nunca a sí mismo."
                 },
-                "title": "Recuento 👻"
+                "title": "Recuento"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Recuento 👻"
+    "title": "Recuento"
 }

@@ -96,8 +96,8 @@ test("a dashboard title that needs no help does not ask for it", async () => {
   for (const [title, path] of [
     ["Café & kitchen", "cafe-kitchen"],
     ["Wall 2", "wall-2"],
-    ["🎉", "new-dashboard"],
-    ["🎉 Party", "dashboard-party"],
+    ["", "new-dashboard"],
+    ["Party", "dashboard-party"],
   ]) {
     const { remote, asked } = spells("nothing-asked");
     assert.equal(await suggestedPath(remote, title), path);

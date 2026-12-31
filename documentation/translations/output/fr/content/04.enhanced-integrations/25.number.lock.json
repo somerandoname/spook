@@ -46,7 +46,7 @@
       "source": "0ee74d4b1ec3afc1",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Number: Decrease value 👻": "Nombre: Diminuer la valeur 👻",
+        "Number: Decrease value": "Nombre: Diminuer la valeur",
         "Targets": "Cibles",
         "Amount": "Montant",
         "Save": "Enregistrer",
@@ -87,7 +87,7 @@
       "source": "6fe51e37f178c6bc",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Number: Increase value 👻": "Nombre: Augmenter la valeur 👻",
+        "Number: Increase value": "Nombre: Augmenter la valeur",
         "Targets": "Cibles",
         "Amount": "Montant",
         "Save": "Enregistrer",
@@ -127,7 +127,7 @@
       "source": "ae8c85f9bb68f620",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Number: Set maximum value 👻": "Nombre: Définir la valeur maximale 👻",
+        "Number: Set maximum value": "Nombre: Définir la valeur maximale",
         "Targets": "Cibles",
         "Save": "Enregistrer",
         "action": "action",
@@ -158,7 +158,7 @@
       "source": "f701dde5d850c64d",
       "glossary": {
         "Add action": "Ajouter une action",
-        "Number: Set minimum value 👻": "Nombre: Définir la valeur minimale 👻",
+        "Number: Set minimum value": "Nombre: Définir la valeur minimale",
         "Targets": "Cibles",
         "Save": "Enregistrer",
         "action": "action",
@@ -190,7 +190,7 @@
       "glossary": {
         "Unit of measurement": "Unité de mesure",
         "Add action": "Ajouter une action",
-        "Number: Set unit of measurement 👻": "Nombre: Définir l'unité de mesure 👻",
+        "Number: Set unit of measurement": "Nombre: Définir l'unité de mesure",
         "Entity": "Entité",
         "Save": "Enregistrer",
         "Attribute": "Attribut",

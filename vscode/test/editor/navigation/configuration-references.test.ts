@@ -41,7 +41,7 @@ test("references follow the active include graph and use original UTF-16 columns
       "test:",
       "  sequence:",
       "    - stop: >- # {{ states.light.desk }}",
-      "        👻 {{ states.light.desk.state }} {{ is_state('light.desk', 'on') }}",
+      "        {{ states.light.desk.state }} {{ is_state('light.desk', 'on') }}",
       '    - stop: "{{ states(\\"light.desk\\") }}"',
     ].join("\r\n"),
     "groups.yaml": "room:\n  entities: ['light.desk']",
@@ -304,7 +304,7 @@ test("linked references return sorted locations without opening documents or sho
     "configuration.yaml":
       "script: !include scripts.yaml\nentity_id: light.desk # private",
     "scripts.yaml":
-      "test:\n  sequence:\n    - stop: \"👻 {{ states('light.desk') }}\"",
+      "test:\n  sequence:\n    - stop: \"{{ states('light.desk') }}\"",
   }).load();
   let active = true;
   let fresh = true;
@@ -426,7 +426,7 @@ script: !include scripts.yaml
 lovelace:
   dashboards:
     my-wall: {mode: yaml, filename: wall.yaml, title: Wall}`,
-    "automations.yaml": `- alias: 🌙
+    "automations.yaml": `- alias:
   triggers:
     - trigger: state
       entity_id: light.desk

@@ -8,7 +8,7 @@ import { formatTemplates } from "../../../src/editor/templates/template-format.t
 const tidy = async (value: string) => value.replaceAll("{{x}}", "{{ x }}");
 
 test("format only decoded templates and preserve surrounding syntax", async () => {
-  const yaml = `# 🌙
+  const yaml = `#
 actions:
   - choose:
       - conditions:
@@ -115,7 +115,7 @@ test("script launches format whole input expressions in nested automation and sc
     ["actions", "action"],
     ["sequence", "service"],
   ]) {
-    const yaml = `# 🌙
+    const yaml = `#
 ${section}:
   - choose:
       - conditions: []

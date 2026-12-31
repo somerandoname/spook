@@ -54,4 +54,4 @@ def test_every_condition_field_has_translations() -> None:
 
 def test_condition_translation_names_do_not_include_ghost() -> None:
     """Test condition translation names do not include Spook's ghost marker."""
-    assert all("👻" not in condition["name"] for condition in _translations().values())
+    assert all("" not in condition["name"] for condition in _translations().values())

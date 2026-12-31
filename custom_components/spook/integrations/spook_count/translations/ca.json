@@ -24,7 +24,7 @@
                     "target": "Entitats, dispositius, àrees, plantes o etiquetes. Les entitats amagades, de configuració i de diagnòstic només compten si les tries tu, o si són membres d'un grup de la selecció. Un grup compta els seus membres, mai a si mateix."
                 },
                 "description": "Aquest ajudant compta les entitats que compleixen una regla: quants llums hi ha encesos, quantes finestres hi ha obertes o quantes coses no estan disponibles. Obtens un sensor amb el total, i un sensor binari que està encès quan alguna entitat compta.",
-                "title": "Recompte 👻"
+                "title": "Recompte"
             }
         }
     },
@@ -51,7 +51,7 @@
                     "states": "Per a \"És en un d'aquests estats\", com `on` o `open`.",
                     "target": "Entitats, dispositius, àrees, plantes o etiquetes. Les entitats amagades, de configuració i de diagnòstic només compten si les tries tu, o si són membres d'un grup de la selecció. Un grup compta els seus membres, mai a si mateix."
                 },
-                "title": "Recompte 👻"
+                "title": "Recompte"
             }
         }
     },
@@ -65,5 +65,5 @@
             }
         }
     },
-    "title": "Recompte 👻"
+    "title": "Recompte"
 }

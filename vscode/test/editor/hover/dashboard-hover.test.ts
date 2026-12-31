@@ -7,7 +7,7 @@ import { dashboardHover } from "../../../src/editor/hover/dashboard-hover.ts";
 
 test("dashboard, view, section and nested card keys retain exact offsets", () => {
   const text = [
-    "title: 👻",
+    "title:",
     "views:",
     "  - title: Hall",
     "    path: hall",
@@ -81,7 +81,7 @@ test("dashboard gestures use the selected action and stay out of custom options"
 test("explain saved dashboard and view strategy settings only at the strategy key", () => {
   for (const [prefix, key, title] of [
     ["", "strategy", "Dashboard strategy"],
-    ["views:\r\n  - title: 👻\r\n    ", "'strategy'", "View strategy"],
+    ["views:\r\n  - title:\r\n    ", "'strategy'", "View strategy"],
   ]) {
     const text =
       prefix + key + ": {type: custom:demo, cards: [{entity: light.test}]}";

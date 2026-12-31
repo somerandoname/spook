@@ -13,7 +13,7 @@ menu:
   description: オートメーションエディタのためのトリガー、条件、アクション。
 
 hero:
-  headline: トリガー、条件、アクション 🧰
+  headline: トリガー、条件、アクション
   title: 回り道のいらないオートメーション。
   description: Spookは、これまでヘルパーを作ってしのいできたことのために、{triggers}個のトリガー、{conditions}個の条件、{actions}個のアクションを追加します。どれもオートメーションエディタの中、Home Assistantに最初からあるもののすぐ隣にあります。
   screenshot: automation-editor
@@ -43,7 +43,7 @@ sections:
     alt: オートメーションエディタの「アクションを追加」ダイアログ。スヌーズで検索し、Spookのスヌーズのアクションが囲まれています。
     features:
       - title: 検索して、選んで、完了
-        description: アクションを追加するとSpookのアクションが表示され、どれにも👻の印が付いています。
+        description: アクションを追加するとSpookのアクションが表示され、どれにもの印が付いています。
         icon: i-mdi-magnify
       - title: 再起動しても続く
         description: スヌーズはスヌーズです。途中でHome Assistantが再起動しても、早く目を覚ますことはありません。

@@ -155,8 +155,8 @@ labels:
     translation: Agents IA
     source: spook
     key: spook.config_panel.shell.tabs.agents
-  "Alarm control panel: Set default code 👻":
-    translation: "Centrale d'alarme: Définir le code par défaut 👻"
+  "Alarm control panel: Set default code":
+    translation: "Centrale d'alarme: Définir le code par défaut"
     source: composite
     key: component.alarm_control_panel.title + spook.services.alarm_control_panel_set_default_code.name
   Alexa:
@@ -274,8 +274,8 @@ labels:
     translation: Assist
     source: spook
     key: spook.config_panel.rules_page.groups.assist_pipeline
-  "Assist pipeline: Set preferred pipeline 👻":
-    translation: "Assist pipeline: Définir le pipeline préféré 👻"
+  "Assist pipeline: Set preferred pipeline":
+    translation: "Assist pipeline: Définir le pipeline préféré"
     source: composite
     key: spook.services.assist_pipeline_set_preferred.name
   Assistant:
@@ -304,8 +304,8 @@ labels:
     translation: Attribut
     source: spook
     key: spook_attribute_as_sensor.config.step.attribute.data.attribute
-  Attribute as sensor 👻:
-    translation: Attribut en capteur 👻
+  Attribute as sensor:
+    translation: Attribut en capteur
     source: spook
     key: spook_attribute_as_sensor.config.step.attribute.title
   Authenticate:
@@ -336,20 +336,20 @@ labels:
     translation: Automatisation désactivée
     source: spook
     key: spook.triggers.automation_turned_off.name
-  "Automation: Get traces 👻":
-    translation: "Automatisation: Obtenir les traces 👻"
+  "Automation: Get traces":
+    translation: "Automatisation: Obtenir les traces"
     source: composite
     key: component.automation.title + spook.services.automation_get_traces.name
-  "Automation: Run 👻":
-    translation: "Automatisation: Lancer 👻"
+  "Automation: Run":
+    translation: "Automatisation: Lancer"
     source: composite
     key: component.automation.title + spook.services.automation_run.name
-  "Automation: Snooze 👻":
-    translation: "Automatisation: Mettre en veille 👻"
+  "Automation: Snooze":
+    translation: "Automatisation: Mettre en veille"
     source: composite
     key: component.automation.title + spook.services.automation_snooze.name
-  "Automation: Turn on for 👻":
-    translation: "Automatisation: Activer pendant 👻"
+  "Automation: Turn on for":
+    translation: "Automatisation: Activer pendant"
     source: composite
     key: component.automation.title + spook.services.automation_turn_on_for.name
   Automations:
@@ -392,20 +392,20 @@ labels:
     translation: ID de sauvegarde
     source: spook
     key: spook.services.backup_delete.fields.backup_id.name
-  "Backup: Create manual backup 👻":
-    translation: "Backup: Créer une sauvegarde manuelle 👻"
+  "Backup: Create manual backup":
+    translation: "Backup: Créer une sauvegarde manuelle"
     source: composite
     key: spook.services.backup_create_manual.name
-  "Backup: Delete backups 👻":
-    translation: "Backup: Supprimer des sauvegardes 👻"
+  "Backup: Delete backups":
+    translation: "Backup: Supprimer des sauvegardes"
     source: composite
     key: spook.services.backup_delete.name
-  "Backup: List backups 👻":
-    translation: "Backup: Lister les sauvegardes 👻"
+  "Backup: List backups":
+    translation: "Backup: Lister les sauvegardes"
     source: composite
     key: spook.services.backup_list.name
-  "Backup: Purge backups 👻":
-    translation: "Backup: Purger les sauvegardes 👻"
+  "Backup: Purge backups":
+    translation: "Backup: Purger les sauvegardes"
     source: composite
     key: spook.services.backup_purge.name
   backups:
@@ -440,8 +440,8 @@ labels:
     translation: En dessous de
     source: spook
     key: spook.config_panel.state_badge.editor.below.name
-  "Blueprint: Import blueprint 👻":
-    translation: "Blueprint: Importer un blueprint 👻"
+  "Blueprint: Import blueprint":
+    translation: "Blueprint: Importer un blueprint"
     source: composite
     key: spook.services.blueprint_import.name
   Bluetooth:
@@ -484,20 +484,20 @@ labels:
     translation: Par chose
     source: spook
     key: spook.config_panel.repairs.view.thing
-  "Calendar: Delete event 👻":
-    translation: "Calendrier: Supprimer un événement 👻"
+  "Calendar: Delete event":
+    translation: "Calendrier: Supprimer un événement"
     source: composite
     key: component.calendar.title + spook.services.calendar_delete_event.name
-  "Calendar: Find events 👻":
-    translation: "Calendrier: Trouver des événements 👻"
+  "Calendar: Find events":
+    translation: "Calendrier: Trouver des événements"
     source: composite
     key: component.calendar.title + spook.services.calendar_find_events.name
-  "Calendar: Update event 👻":
-    translation: "Calendrier: Modifier un événement 👻"
+  "Calendar: Update event":
+    translation: "Calendrier: Modifier un événement"
     source: composite
     key: component.calendar.title + spook.services.calendar_update_event.name
-  Calibration 👻:
-    translation: Étalonnage 👻
+  Calibration:
+    translation: Étalonnage
     source: spook
     key: spook_calibration.config.step.user.title
   Camera wall:
@@ -576,72 +576,72 @@ labels:
     key: spook.config_panel.xray.room.groups.climate
     alternatives:
       - Thermostat
-  "Climate: Decrease humidity 👻":
-    translation: "Climatisation: Diminuer l'humidité 👻"
+  "Climate: Decrease humidity":
+    translation: "Climatisation: Diminuer l'humidité"
     source: composite
     key: component.climate.title + spook.services.climate_decrease_humidity.name
-  "Climate: Decrease temperature 👻":
-    translation: "Climatisation: Diminuer la température 👻"
+  "Climate: Decrease temperature":
+    translation: "Climatisation: Diminuer la température"
     source: composite
     key: component.climate.title + spook.services.climate_decrease_temperature.name
-  "Climate: Increase humidity 👻":
-    translation: "Climatisation: Augmenter l'humidité 👻"
+  "Climate: Increase humidity":
+    translation: "Climatisation: Augmenter l'humidité"
     source: composite
     key: component.climate.title + spook.services.climate_increase_humidity.name
-  "Climate: Increase temperature 👻":
-    translation: "Climatisation: Augmenter la température 👻"
+  "Climate: Increase temperature":
+    translation: "Climatisation: Augmenter la température"
     source: composite
     key: component.climate.title + spook.services.climate_increase_temperature.name
-  "Climate: Next fan mode 👻":
-    translation: "Climatisation: Mode de ventilation suivant 👻"
+  "Climate: Next fan mode":
+    translation: "Climatisation: Mode de ventilation suivant"
     source: composite
     key: component.climate.title + spook.services.climate_next_fan_mode.name
-  "Climate: Next horizontal swing mode 👻":
-    translation: "Climatisation: Mode d'oscillation horizontale suivant 👻"
+  "Climate: Next horizontal swing mode":
+    translation: "Climatisation: Mode d'oscillation horizontale suivant"
     source: composite
     key: component.climate.title + spook.services.climate_next_swing_horizontal_mode.name
-  "Climate: Next HVAC mode 👻":
-    translation: "Climatisation: Mode CVC suivant 👻"
+  "Climate: Next HVAC mode":
+    translation: "Climatisation: Mode CVC suivant"
     source: composite
     key: component.climate.title + spook.services.climate_next_hvac_mode.name
-  "Climate: Next preset mode 👻":
-    translation: "Climatisation: Mode préréglé suivant 👻"
+  "Climate: Next preset mode":
+    translation: "Climatisation: Mode préréglé suivant"
     source: composite
     key: component.climate.title + spook.services.climate_next_preset_mode.name
-  "Climate: Next swing mode 👻":
-    translation: "Climatisation: Mode d'oscillation suivant 👻"
+  "Climate: Next swing mode":
+    translation: "Climatisation: Mode d'oscillation suivant"
     source: composite
     key: component.climate.title + spook.services.climate_next_swing_mode.name
-  "Climate: Previous fan mode 👻":
-    translation: "Climatisation: Mode de ventilation précédent 👻"
+  "Climate: Previous fan mode":
+    translation: "Climatisation: Mode de ventilation précédent"
     source: composite
     key: component.climate.title + spook.services.climate_previous_fan_mode.name
-  "Climate: Previous horizontal swing mode 👻":
-    translation: "Climatisation: Mode d'oscillation horizontale précédent 👻"
+  "Climate: Previous horizontal swing mode":
+    translation: "Climatisation: Mode d'oscillation horizontale précédent"
     source: composite
     key: component.climate.title + spook.services.climate_previous_swing_horizontal_mode.name
-  "Climate: Previous HVAC mode 👻":
-    translation: "Climatisation: Mode CVC précédent 👻"
+  "Climate: Previous HVAC mode":
+    translation: "Climatisation: Mode CVC précédent"
     source: composite
     key: component.climate.title + spook.services.climate_previous_hvac_mode.name
-  "Climate: Previous preset mode 👻":
-    translation: "Climatisation: Mode préréglé précédent 👻"
+  "Climate: Previous preset mode":
+    translation: "Climatisation: Mode préréglé précédent"
     source: composite
     key: component.climate.title + spook.services.climate_previous_preset_mode.name
-  "Climate: Previous swing mode 👻":
-    translation: "Climatisation: Mode d'oscillation précédent 👻"
+  "Climate: Previous swing mode":
+    translation: "Climatisation: Mode d'oscillation précédent"
     source: composite
     key: component.climate.title + spook.services.climate_previous_swing_mode.name
-  "Climate: Set HVAC mode for 👻":
-    translation: "Climatisation: Définir le mode CVC pendant 👻"
+  "Climate: Set HVAC mode for":
+    translation: "Climatisation: Définir le mode CVC pendant"
     source: composite
     key: component.climate.title + spook.services.climate_set_hvac_mode_for.name
-  "Climate: Turn off for 👻":
-    translation: "Climatisation: Éteindre pendant 👻"
+  "Climate: Turn off for":
+    translation: "Climatisation: Éteindre pendant"
     source: composite
     key: component.climate.title + spook.services.climate_turn_off_for.name
-  "Climate: Turn on for 👻":
-    translation: "Climatisation: Allumer pendant 👻"
+  "Climate: Turn on for":
+    translation: "Climatisation: Allumer pendant"
     source: composite
     key: component.climate.title + spook.services.climate_turn_on_for.name
   Code editor:
@@ -756,8 +756,8 @@ labels:
     translation: Impossible de migrer sa configuration
     source: spook
     key: spook.config_panel.failed_integrations_card.state.migration_error
-  Count 👻:
-    translation: Comptage 👻
+  Count:
+    translation: Comptage
     source: spook
     key: spook_count.config.step.user.title
   Count with:
@@ -768,24 +768,24 @@ labels:
     translation: ID d'entité du compteur
     source: spook
     key: spook.services.counter_create.fields.counter_id.name
-  "Counter: Create a counter 👻":
-    translation: "Compteur: Créer un compteur 👻"
+  "Counter: Create a counter":
+    translation: "Compteur: Créer un compteur"
     source: composite
     key: component.counter.title + spook.services.counter_create.name
-  "Counter: Decrement counter 👻":
-    translation: "Compteur: Décrémenter le compteur 👻"
+  "Counter: Decrement counter":
+    translation: "Compteur: Décrémenter le compteur"
     source: composite
     key: component.counter.title + spook.services.counter_decrement.name
-  "Counter: Delete a counter 👻":
-    translation: "Compteur: Supprimer un compteur 👻"
+  "Counter: Delete a counter":
+    translation: "Compteur: Supprimer un compteur"
     source: composite
     key: component.counter.title + spook.services.counter_delete.name
-  "Counter: Increment counter 👻":
-    translation: "Compteur: Incrémenter le compteur 👻"
+  "Counter: Increment counter":
+    translation: "Compteur: Incrémenter le compteur"
     source: composite
     key: component.counter.title + spook.services.counter_increment.name
-  "Counter: Update a counter 👻":
-    translation: "Compteur: Mettre à jour un compteur 👻"
+  "Counter: Update a counter":
+    translation: "Compteur: Mettre à jour un compteur"
     source: composite
     key: component.counter.title + spook.services.counter_update.name
   Counts after:
@@ -796,20 +796,20 @@ labels:
     translation: Compte quand l'entité
     source: spook
     key: spook_count.config.step.user.data.rule
-  "Cover: Decrease position 👻":
-    translation: "Ouverture: Diminuer la position 👻"
+  "Cover: Decrease position":
+    translation: "Ouverture: Diminuer la position"
     source: composite
     key: component.cover.title + spook.services.cover_decrease_position.name
-  "Cover: Decrease tilt position 👻":
-    translation: "Ouverture: Diminuer l'inclinaison 👻"
+  "Cover: Decrease tilt position":
+    translation: "Ouverture: Diminuer l'inclinaison"
     source: composite
     key: component.cover.title + spook.services.cover_decrease_tilt_position.name
-  "Cover: Increase position 👻":
-    translation: "Ouverture: Augmenter la position 👻"
+  "Cover: Increase position":
+    translation: "Ouverture: Augmenter la position"
     source: composite
     key: component.cover.title + spook.services.cover_increase_position.name
-  "Cover: Increase tilt position 👻":
-    translation: "Ouverture: Augmenter l'inclinaison 👻"
+  "Cover: Increase tilt position":
+    translation: "Ouverture: Augmenter l'inclinaison"
     source: composite
     key: component.cover.title + spook.services.cover_increase_tilt_position.name
   Covers and valves:
@@ -871,28 +871,28 @@ labels:
     translation: Tableaux de bord et apparence
     source: spook
     key: spook.config_panel.agents_page.groups.dashboards.name
-  "Dashboards: Add a resource 👻":
-    translation: "Dashboards: Ajouter une ressource 👻"
+  "Dashboards: Add a resource":
+    translation: "Dashboards: Ajouter une ressource"
     source: composite
     key: spook.services.lovelace_add_resource.name
-  "Dashboards: Create a dashboard 👻":
-    translation: "Dashboards: Créer un tableau de bord 👻"
+  "Dashboards: Create a dashboard":
+    translation: "Dashboards: Créer un tableau de bord"
     source: composite
     key: spook.services.lovelace_create_dashboard.name
-  "Dashboards: Delete a dashboard 👻":
-    translation: "Dashboards: Supprimer un tableau de bord 👻"
+  "Dashboards: Delete a dashboard":
+    translation: "Dashboards: Supprimer un tableau de bord"
     source: composite
     key: spook.services.lovelace_delete_dashboard.name
-  "Dashboards: Get configuration 👻":
-    translation: "Dashboards: Obtenir la configuration 👻"
+  "Dashboards: Get configuration":
+    translation: "Dashboards: Obtenir la configuration"
     source: composite
     key: spook.services.lovelace_get_config.name
-  "Dashboards: Remove a resource 👻":
-    translation: "Dashboards: Retirer une ressource 👻"
+  "Dashboards: Remove a resource":
+    translation: "Dashboards: Retirer une ressource"
     source: composite
     key: spook.services.lovelace_remove_resource.name
-  "Dashboards: Save configuration 👻":
-    translation: "Dashboards: Enregistrer la configuration 👻"
+  "Dashboards: Save configuration":
+    translation: "Dashboards: Enregistrer la configuration"
     source: composite
     key: spook.services.lovelace_save_config.name
   Day:
@@ -919,8 +919,8 @@ labels:
     translation: Supprimer la sélection
     source: frontend
     key: ui.panel.config.application_credentials.picker.remove_selected.button
-  "Derivative: Set time window 👻":
-    translation: "Derivative: Définir la fenêtre de temps 👻"
+  "Derivative: Set time window":
+    translation: "Derivative: Définir la fenêtre de temps"
     source: composite
     key: spook.services.derivative_set_time_window.name
   Description:
@@ -1166,12 +1166,12 @@ labels:
     translation: Énergie
     source: spook
     key: spook.config_panel.agents_page.groups.energy.name
-  "Energy: Add an individual device 👻":
-    translation: "Énergie: Ajouter un appareil individuel 👻"
+  "Energy: Add an individual device":
+    translation: "Énergie: Ajouter un appareil individuel"
     source: composite
     key: component.energy.title + spook.services.energy_add_device.name
-  "Energy: Remove an individual device 👻":
-    translation: "Énergie: Retirer un appareil individuel 👻"
+  "Energy: Remove an individual device":
+    translation: "Énergie: Retirer un appareil individuel"
     source: composite
     key: component.energy.title + spook.services.energy_remove_device.name
   Enter:
@@ -1304,20 +1304,20 @@ labels:
     translation: Échec du déchargement
     source: spook
     key: spook.selector.config_entry_state.options.failed_unload
-  "Fan: Next preset mode 👻":
-    translation: "Ventilateur: Mode préréglé suivant 👻"
+  "Fan: Next preset mode":
+    translation: "Ventilateur: Mode préréglé suivant"
     source: composite
     key: component.fan.title + spook.services.fan_next_preset_mode.name
-  "Fan: Previous preset mode 👻":
-    translation: "Ventilateur: Mode préréglé précédent 👻"
+  "Fan: Previous preset mode":
+    translation: "Ventilateur: Mode préréglé précédent"
     source: composite
     key: component.fan.title + spook.services.fan_previous_preset_mode.name
-  "Fan: Turn off for 👻":
-    translation: "Ventilateur: Éteindre pendant 👻"
+  "Fan: Turn off for":
+    translation: "Ventilateur: Éteindre pendant"
     source: composite
     key: component.fan.title + spook.services.fan_turn_off_for.name
-  "Fan: Turn on for 👻":
-    translation: "Ventilateur: Allumer pendant 👻"
+  "Fan: Turn on for":
+    translation: "Ventilateur: Allumer pendant"
     source: composite
     key: component.fan.title + spook.services.fan_turn_on_for.name
   Features:
@@ -1328,16 +1328,16 @@ labels:
     translation: Fichier
     source: spook
     key: spook.services.file_delete.fields.path.name
-  "File: Delete files 👻":
-    translation: "File: Supprimer des fichiers 👻"
+  "File: Delete files":
+    translation: "File: Supprimer des fichiers"
     source: composite
     key: spook.services.file_delete.name
-  "File: List files 👻":
-    translation: "File: Lister les fichiers 👻"
+  "File: List files":
+    translation: "File: Lister les fichiers"
     source: composite
     key: spook.services.file_list.name
-  "Filter: Set options 👻":
-    translation: "Filtre: Définir les options 👻"
+  "Filter: Set options":
+    translation: "Filtre: Définir les options"
     source: composite
     key: component.filter.title + spook.services.filter_set_options.name
   Filters:
@@ -1403,8 +1403,8 @@ labels:
     translation: De
     source: spook
     key: spook.triggers.state_changed.fields.from.name
-  "Frontend: Update panel 👻":
-    translation: "Frontend: Mettre à jour un panneau 👻"
+  "Frontend: Update panel":
+    translation: "Frontend: Mettre à jour un panneau"
     source: composite
     key: spook.services.frontend_update_panel.name
   Full access:
@@ -1415,12 +1415,12 @@ labels:
     translation: Général
     source: frontend
     key: ui.panel.config.zwave_js.credentials.users.user_types.general.label
-  "Generic hygrostat: Set tolerances 👻":
-    translation: "Hygrostat générique: Définir les tolérances 👻"
+  "Generic hygrostat: Set tolerances":
+    translation: "Hygrostat générique: Définir les tolérances"
     source: composite
     key: component.generic_hygrostat.title + spook.services.generic_hygrostat_set_tolerances.name
-  "Generic thermostat: Set preset temperature 👻":
-    translation: "Thermostat générique: Définir la température d'un préréglage 👻"
+  "Generic thermostat: Set preset temperature":
+    translation: "Thermostat générique: Définir la température d'un préréglage"
     source: composite
     key: component.generic_thermostat.title + spook.services.generic_thermostat_set_preset_temperature.name
   Give it a room:
@@ -1451,16 +1451,16 @@ labels:
     translation: Grouper par
     source: spook
     key: spook.config_panel.camera_wall.editor.group_by.name
-  "Group: Add members to a group 👻":
-    translation: "Groupe: Ajouter des membres à un groupe 👻"
+  "Group: Add members to a group":
+    translation: "Groupe: Ajouter des membres à un groupe"
     source: composite
     key: component.group.title + spook.services.group_add_members.name
-  "Group: Remove members from a group 👻":
-    translation: "Groupe: Retirer des membres d'un groupe 👻"
+  "Group: Remove members from a group":
+    translation: "Groupe: Retirer des membres d'un groupe"
     source: composite
     key: component.group.title + spook.services.group_remove_members.name
-  "Group: Set the members of a group 👻":
-    translation: "Groupe: Définir les membres d'un groupe 👻"
+  "Group: Set the members of a group":
+    translation: "Groupe: Définir les membres d'un groupe"
     source: composite
     key: component.group.title + spook.services.group_set_members.name
   Groups, group entities, and notify services:
@@ -1523,8 +1523,8 @@ labels:
     translation: Historique
     source: frontend
     key: panel.history
-  "History stats: Set period 👻":
-    translation: "History stats: Définir la période 👻"
+  "History stats: Set period":
+    translation: "History stats: Définir la période"
     source: composite
     key: spook.services.history_stats_set_period.name
   Hold behavior:
@@ -1541,292 +1541,292 @@ labels:
     translation: Home Assistant
     source: spook
     key: spook.config_panel.rules_page.groups.homeassistant
-  "Home Assistant Core Integration: Add a category to an entity 👻":
-    translation: "Home Assistant Core Integration: Ajouter une catégorie à une entité 👻"
+  "Home Assistant Core Integration: Add a category to an entity":
+    translation: "Home Assistant Core Integration: Ajouter une catégorie à une entité"
     source: composite
     key: spook.services.homeassistant_add_category_to_entity.name
-  "Home Assistant Core Integration: Add a device to an area 👻":
-    translation: "Home Assistant Core Integration: Ajouter un appareil à une pièce 👻"
+  "Home Assistant Core Integration: Add a device to an area":
+    translation: "Home Assistant Core Integration: Ajouter un appareil à une pièce"
     source: composite
     key: spook.services.homeassistant_add_device_to_area.name
-  "Home Assistant Core Integration: Add a label to a device 👻":
-    translation: "Home Assistant Core Integration: Ajouter une étiquette à un appareil 👻"
+  "Home Assistant Core Integration: Add a label to a device":
+    translation: "Home Assistant Core Integration: Ajouter une étiquette à un appareil"
     source: composite
     key: spook.services.homeassistant_add_label_to_device.name
-  "Home Assistant Core Integration: Add a label to an area 👻":
-    translation: "Home Assistant Core Integration: Ajouter une étiquette à une pièce 👻"
+  "Home Assistant Core Integration: Add a label to an area":
+    translation: "Home Assistant Core Integration: Ajouter une étiquette à une pièce"
     source: composite
     key: spook.services.homeassistant_add_label_to_area.name
-  "Home Assistant Core Integration: Add a label to an entity 👻":
-    translation: "Home Assistant Core Integration: Ajouter une étiquette à une entité 👻"
+  "Home Assistant Core Integration: Add a label to an entity":
+    translation: "Home Assistant Core Integration: Ajouter une étiquette à une entité"
     source: composite
     key: spook.services.homeassistant_add_label_to_entity.name
-  "Home Assistant Core Integration: Add an alias to a floor 👻":
-    translation: "Home Assistant Core Integration: Ajouter un alias à un étage 👻"
+  "Home Assistant Core Integration: Add an alias to a floor":
+    translation: "Home Assistant Core Integration: Ajouter un alias à un étage"
     source: composite
     key: spook.services.homeassistant_add_alias_to_floor.name
-  "Home Assistant Core Integration: Add an alias to an area 👻":
-    translation: "Home Assistant Core Integration: Ajouter un alias à une pièce 👻"
+  "Home Assistant Core Integration: Add an alias to an area":
+    translation: "Home Assistant Core Integration: Ajouter un alias à une pièce"
     source: composite
     key: spook.services.homeassistant_add_alias_to_area.name
-  "Home Assistant Core Integration: Add an alias to an entity 👻":
-    translation: "Home Assistant Core Integration: Ajouter un alias à une entité 👻"
+  "Home Assistant Core Integration: Add an alias to an entity":
+    translation: "Home Assistant Core Integration: Ajouter un alias à une entité"
     source: composite
     key: spook.services.homeassistant_add_alias_to_entity.name
-  "Home Assistant Core Integration: Add an area to a floor 👻":
-    translation: "Home Assistant Core Integration: Ajouter une pièce à un étage 👻"
+  "Home Assistant Core Integration: Add an area to a floor":
+    translation: "Home Assistant Core Integration: Ajouter une pièce à un étage"
     source: composite
     key: spook.services.homeassistant_add_area_to_floor.name
-  "Home Assistant Core Integration: Add an entity to an area 👻":
-    translation: "Home Assistant Core Integration: Ajouter une entité à une pièce 👻"
+  "Home Assistant Core Integration: Add an entity to an area":
+    translation: "Home Assistant Core Integration: Ajouter une entité à une pièce"
     source: composite
     key: spook.services.homeassistant_add_entity_to_area.name
-  "Home Assistant Core Integration: Create a category 👻":
-    translation: "Home Assistant Core Integration: Créer une catégorie 👻"
+  "Home Assistant Core Integration: Create a category":
+    translation: "Home Assistant Core Integration: Créer une catégorie"
     source: composite
     key: spook.services.homeassistant_create_category.name
-  "Home Assistant Core Integration: Create a floor 👻":
-    translation: "Home Assistant Core Integration: Créer un étage 👻"
+  "Home Assistant Core Integration: Create a floor":
+    translation: "Home Assistant Core Integration: Créer un étage"
     source: composite
     key: spook.services.homeassistant_create_floor.name
-  "Home Assistant Core Integration: Create a label 👻":
-    translation: "Home Assistant Core Integration: Créer une étiquette 👻"
+  "Home Assistant Core Integration: Create a label":
+    translation: "Home Assistant Core Integration: Créer une étiquette"
     source: composite
     key: spook.services.homeassistant_create_label.name
-  "Home Assistant Core Integration: Create an area 👻":
-    translation: "Home Assistant Core Integration: Créer une pièce 👻"
+  "Home Assistant Core Integration: Create an area":
+    translation: "Home Assistant Core Integration: Créer une pièce"
     source: composite
     key: spook.services.homeassistant_create_area.name
-  "Home Assistant Core Integration: Delete a category 👻":
-    translation: "Home Assistant Core Integration: Supprimer une catégorie 👻"
+  "Home Assistant Core Integration: Delete a category":
+    translation: "Home Assistant Core Integration: Supprimer une catégorie"
     source: composite
     key: spook.services.homeassistant_delete_category.name
-  "Home Assistant Core Integration: Delete a floor 👻":
-    translation: "Home Assistant Core Integration: Supprimer l'étage 👻"
+  "Home Assistant Core Integration: Delete a floor":
+    translation: "Home Assistant Core Integration: Supprimer l'étage"
     source: composite
     key: spook.services.homeassistant_delete_floor.name
-  "Home Assistant Core Integration: Delete a label 👻":
-    translation: "Home Assistant Core Integration: Supprimer une étiquette 👻"
+  "Home Assistant Core Integration: Delete a label":
+    translation: "Home Assistant Core Integration: Supprimer une étiquette"
     source: composite
     key: spook.services.homeassistant_delete_label.name
-  "Home Assistant Core Integration: Delete all orphaned entities 👻":
-    translation: "Home Assistant Core Integration: Supprimer toutes les entités orphelines 👻"
+  "Home Assistant Core Integration: Delete all orphaned entities":
+    translation: "Home Assistant Core Integration: Supprimer toutes les entités orphelines"
     source: composite
     key: spook.services.homeassistant_delete_all_orphaned_entities.name
-  "Home Assistant Core Integration: Delete an area 👻":
-    translation: "Home Assistant Core Integration: Supprimer une pièce 👻"
+  "Home Assistant Core Integration: Delete an area":
+    translation: "Home Assistant Core Integration: Supprimer une pièce"
     source: composite
     key: spook.services.homeassistant_delete_area.name
-  "Home Assistant Core Integration: Disable a device 👻":
-    translation: "Home Assistant Core Integration: Désactiver un appareil 👻"
+  "Home Assistant Core Integration: Disable a device":
+    translation: "Home Assistant Core Integration: Désactiver un appareil"
     source: composite
     key: spook.services.homeassistant_disable_device.name
-  "Home Assistant Core Integration: Disable a user 👻":
-    translation: "Home Assistant Core Integration: Désactiver un utilisateur 👻"
+  "Home Assistant Core Integration: Disable a user":
+    translation: "Home Assistant Core Integration: Désactiver un utilisateur"
     source: composite
     key: spook.services.homeassistant_disable_user.name
-  "Home Assistant Core Integration: Disable an entity 👻":
-    translation: "Home Assistant Core Integration: Désactiver une entité 👻"
+  "Home Assistant Core Integration: Disable an entity":
+    translation: "Home Assistant Core Integration: Désactiver une entité"
     source: composite
     key: spook.services.homeassistant_disable_entity.name
-  "Home Assistant Core Integration: Disable an integration 👻":
-    translation: "Home Assistant Core Integration: Désactiver une intégration 👻"
+  "Home Assistant Core Integration: Disable an integration":
+    translation: "Home Assistant Core Integration: Désactiver une intégration"
     source: composite
     key: spook.services.homeassistant_disable_config_entry.name
-  "Home Assistant Core Integration: Disable polling for updates 👻":
-    translation: "Home Assistant Core Integration: Désactiver la vérification périodique des mises à jour 👻"
+  "Home Assistant Core Integration: Disable polling for updates":
+    translation: "Home Assistant Core Integration: Désactiver la vérification périodique des mises à jour"
     source: composite
     key: spook.services.homeassistant_disable_polling.name
-  "Home Assistant Core Integration: Enable a device 👻":
-    translation: "Home Assistant Core Integration: Activer un appareil 👻"
+  "Home Assistant Core Integration: Enable a device":
+    translation: "Home Assistant Core Integration: Activer un appareil"
     source: composite
     key: spook.services.homeassistant_enable_device.name
-  "Home Assistant Core Integration: Enable a user 👻":
-    translation: "Home Assistant Core Integration: Activer un utilisateur 👻"
+  "Home Assistant Core Integration: Enable a user":
+    translation: "Home Assistant Core Integration: Activer un utilisateur"
     source: composite
     key: spook.services.homeassistant_enable_user.name
-  "Home Assistant Core Integration: Enable an entity 👻":
-    translation: "Home Assistant Core Integration: Activer une entité 👻"
+  "Home Assistant Core Integration: Enable an entity":
+    translation: "Home Assistant Core Integration: Activer une entité"
     source: composite
     key: spook.services.homeassistant_enable_entity.name
-  "Home Assistant Core Integration: Enable an integration 👻":
-    translation: "Home Assistant Core Integration: Activer une intégration 👻"
+  "Home Assistant Core Integration: Enable an integration":
+    translation: "Home Assistant Core Integration: Activer une intégration"
     source: composite
     key: spook.services.homeassistant_enable_config_entry.name
-  "Home Assistant Core Integration: Enable polling for updates 👻":
-    translation: "Home Assistant Core Integration: Activer la vérification périodique des mises à jour 👻"
+  "Home Assistant Core Integration: Enable polling for updates":
+    translation: "Home Assistant Core Integration: Activer la vérification périodique des mises à jour"
     source: composite
     key: spook.services.homeassistant_enable_polling.name
-  "Home Assistant Core Integration: Expose an entity to assistants 👻":
-    translation: "Home Assistant Core Integration: Exposer une entité aux assistants 👻"
+  "Home Assistant Core Integration: Expose an entity to assistants":
+    translation: "Home Assistant Core Integration: Exposer une entité aux assistants"
     source: composite
     key: spook.services.homeassistant_expose_entity.name
-  "Home Assistant Core Integration: Get an entity's settings 👻":
-    translation: "Home Assistant Core Integration: Obtenir les paramètres d'une entité 👻"
+  "Home Assistant Core Integration: Get an entity's settings":
+    translation: "Home Assistant Core Integration: Obtenir les paramètres d'une entité"
     source: composite
     key: spook.services.homeassistant_get_entity_registry_entry.name
-  "Home Assistant Core Integration: Hide an entity 👻":
-    translation: "Home Assistant Core Integration: Masquer une entité 👻"
+  "Home Assistant Core Integration: Hide an entity":
+    translation: "Home Assistant Core Integration: Masquer une entité"
     source: composite
     key: spook.services.homeassistant_hide_entity.name
-  "Home Assistant Core Integration: Ignore all currently discovered devices 👻":
-    translation: "Home Assistant Core Integration: Ignorer tous les appareils actuellement découverts 👻"
+  "Home Assistant Core Integration: Ignore all currently discovered devices":
+    translation: "Home Assistant Core Integration: Ignorer tous les appareils actuellement découverts"
     source: composite
     key: spook.services.homeassistant_ignore_all_discovered.name
-  "Home Assistant Core Integration: List all orphaned database entities 👻":
-    translation: "Home Assistant Core Integration: Faire une liste de toutes les entités orphelines de la base de données 👻"
+  "Home Assistant Core Integration: List all orphaned database entities":
+    translation: "Home Assistant Core Integration: Faire une liste de toutes les entités orphelines de la base de données"
     source: composite
     key: spook.services.homeassistant_list_orphaned_database_entities.name
-  "Home Assistant Core Integration: List devices and entities 👻":
-    translation: "Home Assistant Core Integration: Lister les appareils et entités 👻"
+  "Home Assistant Core Integration: List devices and entities":
+    translation: "Home Assistant Core Integration: Lister les appareils et entités"
     source: composite
     key: spook.services.homeassistant_list_devices_and_entities.name
-  "Home Assistant Core Integration: List integrations 👻":
-    translation: "Home Assistant Core Integration: Lister les intégrations 👻"
+  "Home Assistant Core Integration: List integrations":
+    translation: "Home Assistant Core Integration: Lister les intégrations"
     source: composite
     key: spook.services.homeassistant_list_config_entries.name
-  "Home Assistant Core Integration: List sessions 👻":
-    translation: "Home Assistant Core Integration: Lister les sessions 👻"
+  "Home Assistant Core Integration: List sessions":
+    translation: "Home Assistant Core Integration: Lister les sessions"
     source: composite
     key: spook.services.homeassistant_list_sessions.name
-  "Home Assistant Core Integration: List users 👻":
-    translation: "Home Assistant Core Integration: Lister les utilisateurs 👻"
+  "Home Assistant Core Integration: List users":
+    translation: "Home Assistant Core Integration: Lister les utilisateurs"
     source: composite
     key: spook.services.homeassistant_list_users.name
-  "Home Assistant Core Integration: Remove a category from an entity 👻":
-    translation: "Home Assistant Core Integration: Retirer une catégorie d'une entité 👻"
+  "Home Assistant Core Integration: Remove a category from an entity":
+    translation: "Home Assistant Core Integration: Retirer une catégorie d'une entité"
     source: composite
     key: spook.services.homeassistant_remove_category_from_entity.name
-  "Home Assistant Core Integration: Remove a device from an area 👻":
-    translation: "Home Assistant Core Integration: Retirer un appareil d'une pièce 👻"
+  "Home Assistant Core Integration: Remove a device from an area":
+    translation: "Home Assistant Core Integration: Retirer un appareil d'une pièce"
     source: composite
     key: spook.services.homeassistant_remove_device_from_area.name
-  "Home Assistant Core Integration: Remove a label from a device 👻":
-    translation: "Home Assistant Core Integration: Supprimer l'étiquette d'un appareil 👻"
+  "Home Assistant Core Integration: Remove a label from a device":
+    translation: "Home Assistant Core Integration: Supprimer l'étiquette d'un appareil"
     source: composite
     key: spook.services.homeassistant_remove_label_from_device.name
-  "Home Assistant Core Integration: Remove a label from an area 👻":
-    translation: "Home Assistant Core Integration: Supprimer l'étiquette d'une pièce 👻"
+  "Home Assistant Core Integration: Remove a label from an area":
+    translation: "Home Assistant Core Integration: Supprimer l'étiquette d'une pièce"
     source: composite
     key: spook.services.homeassistant_remove_label_from_area.name
-  "Home Assistant Core Integration: Remove a label from an entity 👻":
-    translation: "Home Assistant Core Integration: Supprimer l'étiquette d'une entité 👻"
+  "Home Assistant Core Integration: Remove a label from an entity":
+    translation: "Home Assistant Core Integration: Supprimer l'étiquette d'une entité"
     source: composite
     key: spook.services.homeassistant_remove_label_from_entity.name
-  "Home Assistant Core Integration: Remove an alias from a floor 👻":
-    translation: "Home Assistant Core Integration: Supprimer l'alias d'un étage 👻"
+  "Home Assistant Core Integration: Remove an alias from a floor":
+    translation: "Home Assistant Core Integration: Supprimer l'alias d'un étage"
     source: composite
     key: spook.services.homeassistant_remove_alias_from_floor.name
-  "Home Assistant Core Integration: Remove an alias from an area 👻":
-    translation: "Home Assistant Core Integration: Supprimer l'alias d'une pièce 👻"
+  "Home Assistant Core Integration: Remove an alias from an area":
+    translation: "Home Assistant Core Integration: Supprimer l'alias d'une pièce"
     source: composite
     key: spook.services.homeassistant_remove_alias_from_area.name
-  "Home Assistant Core Integration: Remove an alias from an entity 👻":
-    translation: "Home Assistant Core Integration: Supprimer un alias d'une entité 👻"
+  "Home Assistant Core Integration: Remove an alias from an entity":
+    translation: "Home Assistant Core Integration: Supprimer un alias d'une entité"
     source: composite
     key: spook.services.homeassistant_remove_alias_from_entity.name
-  "Home Assistant Core Integration: Remove an area from a floor 👻":
-    translation: "Home Assistant Core Integration: Retirer une pièce d'un étage 👻"
+  "Home Assistant Core Integration: Remove an area from a floor":
+    translation: "Home Assistant Core Integration: Retirer une pièce d'un étage"
     source: composite
     key: spook.services.homeassistant_remove_area_from_floor.name
-  "Home Assistant Core Integration: Remove an entity from an area 👻":
-    translation: "Home Assistant Core Integration: Retirer une entité d'une pièce 👻"
+  "Home Assistant Core Integration: Remove an entity from an area":
+    translation: "Home Assistant Core Integration: Retirer une entité d'une pièce"
     source: composite
     key: spook.services.homeassistant_remove_entity_from_area.name
-  "Home Assistant Core Integration: Rename an entity 👻":
-    translation: "Home Assistant Core Integration: Renommer une entité 👻"
+  "Home Assistant Core Integration: Rename an entity":
+    translation: "Home Assistant Core Integration: Renommer une entité"
     source: composite
     key: spook.services.homeassistant_rename_entity.name
-  "Home Assistant Core Integration: Restart 👻":
-    translation: "Home Assistant Core Integration: Redémarrer 👻"
+  "Home Assistant Core Integration: Restart":
+    translation: "Home Assistant Core Integration: Redémarrer"
     source: composite
     key: spook.services.homeassistant_restart.name
-  "Home Assistant Core Integration: Search entities 👻":
-    translation: "Home Assistant Core Integration: Rechercher des entités 👻"
+  "Home Assistant Core Integration: Search entities":
+    translation: "Home Assistant Core Integration: Rechercher des entités"
     source: composite
     key: spook.services.homeassistant_search_entities.name
-  "Home Assistant Core Integration: Set a user's language 👻":
-    translation: "Home Assistant Core Integration: Définir la langue d'un utilisateur 👻"
+  "Home Assistant Core Integration: Set a user's language":
+    translation: "Home Assistant Core Integration: Définir la langue d'un utilisateur"
     source: composite
     key: spook.services.homeassistant_set_user_language.name
-  "Home Assistant Core Integration: Set aliases for an entity 👻":
-    translation: "Home Assistant Core Integration: Définir les alias d'une entité 👻"
+  "Home Assistant Core Integration: Set aliases for an entity":
+    translation: "Home Assistant Core Integration: Définir les alias d'une entité"
     source: composite
     key: spook.services.homeassistant_set_entity_aliases.name
-  "Home Assistant Core Integration: Set the icon of an entity 👻":
-    translation: "Home Assistant Core Integration: Définir l'icône d'une entité 👻"
+  "Home Assistant Core Integration: Set the icon of an entity":
+    translation: "Home Assistant Core Integration: Définir l'icône d'une entité"
     source: composite
     key: spook.services.homeassistant_set_entity_icon.name
-  "Home Assistant Core Integration: Set time zone 👻":
-    translation: "Home Assistant Core Integration: Définir le fuseau horaire 👻"
+  "Home Assistant Core Integration: Set time zone":
+    translation: "Home Assistant Core Integration: Définir le fuseau horaire"
     source: composite
     key: spook.services.homeassistant_set_time_zone.name
-  "Home Assistant Core Integration: Set what an entity is shown as 👻":
-    translation: "Home Assistant Core Integration: Définir comment une entité est affichée 👻"
+  "Home Assistant Core Integration: Set what an entity is shown as":
+    translation: "Home Assistant Core Integration: Définir comment une entité est affichée"
     source: composite
     key: spook.services.homeassistant_set_entity_device_class.name
-  "Home Assistant Core Integration: Sets aliases for a floor 👻":
-    translation: "Home Assistant Core Integration: Définir les alias d'un étage 👻"
+  "Home Assistant Core Integration: Sets aliases for a floor":
+    translation: "Home Assistant Core Integration: Définir les alias d'un étage"
     source: composite
     key: spook.services.homeassistant_set_floor_aliases.name
-  "Home Assistant Core Integration: Sets aliases for an area 👻":
-    translation: "Home Assistant Core Integration: Définir les alias d'une pièce 👻"
+  "Home Assistant Core Integration: Sets aliases for an area":
+    translation: "Home Assistant Core Integration: Définir les alias d'une pièce"
     source: composite
     key: spook.services.homeassistant_set_area_aliases.name
-  "Home Assistant Core Integration: Sign out a session 👻":
-    translation: "Home Assistant Core Integration: Déconnecter une session 👻"
+  "Home Assistant Core Integration: Sign out a session":
+    translation: "Home Assistant Core Integration: Déconnecter une session"
     source: composite
     key: spook.services.homeassistant_sign_out_session.name
-  "Home Assistant Core Integration: Sign out a user 👻":
-    translation: "Home Assistant Core Integration: Déconnecter un utilisateur 👻"
+  "Home Assistant Core Integration: Sign out a user":
+    translation: "Home Assistant Core Integration: Déconnecter un utilisateur"
     source: composite
     key: spook.services.homeassistant_sign_out_user.name
-  "Home Assistant Core Integration: Stop exposing an entity to assistants 👻":
-    translation: "Home Assistant Core Integration: Ne plus exposer une entité aux assistants 👻"
+  "Home Assistant Core Integration: Stop exposing an entity to assistants":
+    translation: "Home Assistant Core Integration: Ne plus exposer une entité aux assistants"
     source: composite
     key: spook.services.homeassistant_unexpose_entity.name
-  "Home Assistant Core Integration: Unhide an entity 👻":
-    translation: "Home Assistant Core Integration: Afficher une entité 👻"
+  "Home Assistant Core Integration: Unhide an entity":
+    translation: "Home Assistant Core Integration: Afficher une entité"
     source: composite
     key: spook.services.homeassistant_unhide_entity.name
-  "Home Assistant Core Integration: Update a category 👻":
-    translation: "Home Assistant Core Integration: Mettre à jour une catégorie 👻"
+  "Home Assistant Core Integration: Update a category":
+    translation: "Home Assistant Core Integration: Mettre à jour une catégorie"
     source: composite
     key: spook.services.homeassistant_update_category.name
-  "Home Assistant Core Integration: Update a device 👻":
-    translation: "Home Assistant Core Integration: Mettre à jour un appareil 👻"
+  "Home Assistant Core Integration: Update a device":
+    translation: "Home Assistant Core Integration: Mettre à jour un appareil"
     source: composite
     key: spook.services.homeassistant_update_device.name
-  "Home Assistant Core Integration: Update a floor 👻":
-    translation: "Home Assistant Core Integration: Mettre à jour un étage 👻"
+  "Home Assistant Core Integration: Update a floor":
+    translation: "Home Assistant Core Integration: Mettre à jour un étage"
     source: composite
     key: spook.services.homeassistant_update_floor.name
-  "Home Assistant Core Integration: Update a label 👻":
-    translation: "Home Assistant Core Integration: Mettre à jour une étiquette 👻"
+  "Home Assistant Core Integration: Update a label":
+    translation: "Home Assistant Core Integration: Mettre à jour une étiquette"
     source: composite
     key: spook.services.homeassistant_update_label.name
-  "Home Assistant Core Integration: Update a user 👻":
-    translation: "Home Assistant Core Integration: Mettre à jour un utilisateur 👻"
+  "Home Assistant Core Integration: Update a user":
+    translation: "Home Assistant Core Integration: Mettre à jour un utilisateur"
     source: composite
     key: spook.services.homeassistant_update_user.name
-  "Home Assistant Core Integration: Update an area 👻":
-    translation: "Home Assistant Core Integration: Mettre à jour une pièce 👻"
+  "Home Assistant Core Integration: Update an area":
+    translation: "Home Assistant Core Integration: Mettre à jour une pièce"
     source: composite
     key: spook.services.homeassistant_update_area.name
-  "Home Assistant Core Integration: Update an entity's ID 👻":
-    translation: "Home Assistant Core Integration: Mettre à jour l'ID d'une entité 👻"
+  "Home Assistant Core Integration: Update an entity's ID":
+    translation: "Home Assistant Core Integration: Mettre à jour l'ID d'une entité"
     source: composite
     key: spook.services.homeassistant_update_entity_id.name
-  "Home Assistant Core Integration: Update an integration 👻":
-    translation: "Home Assistant Core Integration: Mettre à jour une intégration 👻"
+  "Home Assistant Core Integration: Update an integration":
+    translation: "Home Assistant Core Integration: Mettre à jour une intégration"
     source: composite
     key: spook.services.homeassistant_update_config_entry.name
-  "Home Assistant Labs: Disable preview feature 👻":
-    translation: "Home Assistant Labs: Désactiver une fonctionnalité en aperçu 👻"
+  "Home Assistant Labs: Disable preview feature":
+    translation: "Home Assistant Labs: Désactiver une fonctionnalité en aperçu"
     source: composite
     key: component.labs.title + spook.services.labs_disable_preview_feature.name
-  "Home Assistant Labs: Enable preview feature 👻":
-    translation: "Home Assistant Labs: Activer une fonctionnalité en aperçu 👻"
+  "Home Assistant Labs: Enable preview feature":
+    translation: "Home Assistant Labs: Activer une fonctionnalité en aperçu"
     source: composite
     key: component.labs.title + spook.services.labs_enable_preview_feature.name
   Home Assistant Link:
@@ -1845,40 +1845,40 @@ labels:
     translation: HTTP
     source: core
     key: component.asuswrt.selector.protocols.options.http
-  "HTTP: List IP bans 👻":
-    translation: "HTTP: Lister les IP bannies 👻"
+  "HTTP: List IP bans":
+    translation: "HTTP: Lister les IP bannies"
     source: composite
     key: spook.services.http_list_bans.name
-  "HTTP: Unban IP address 👻":
-    translation: "HTTP: Débannir une adresse IP 👻"
+  "HTTP: Unban IP address":
+    translation: "HTTP: Débannir une adresse IP"
     source: composite
     key: spook.services.http_unban_ip.name
   Hubs:
     translation: Hubs
     source: spook
     key: spook.config_panel.xray.room.groups.hubs
-  "Humidifier: Decrease humidity 👻":
-    translation: "Humidificateur: Diminuer l'humidité 👻"
+  "Humidifier: Decrease humidity":
+    translation: "Humidificateur: Diminuer l'humidité"
     source: composite
     key: component.humidifier.title + spook.services.humidifier_decrease_humidity.name
-  "Humidifier: Increase humidity 👻":
-    translation: "Humidificateur: Augmenter l'humidité 👻"
+  "Humidifier: Increase humidity":
+    translation: "Humidificateur: Augmenter l'humidité"
     source: composite
     key: component.humidifier.title + spook.services.humidifier_increase_humidity.name
-  "Humidifier: Next mode 👻":
-    translation: "Humidificateur: Mode suivant 👻"
+  "Humidifier: Next mode":
+    translation: "Humidificateur: Mode suivant"
     source: composite
     key: component.humidifier.title + spook.services.humidifier_next_mode.name
-  "Humidifier: Previous mode 👻":
-    translation: "Humidificateur: Mode précédent 👻"
+  "Humidifier: Previous mode":
+    translation: "Humidificateur: Mode précédent"
     source: composite
     key: component.humidifier.title + spook.services.humidifier_previous_mode.name
-  "Humidifier: Turn off for 👻":
-    translation: "Humidificateur: Éteindre pendant 👻"
+  "Humidifier: Turn off for":
+    translation: "Humidificateur: Éteindre pendant"
     source: composite
     key: component.humidifier.title + spook.services.humidifier_turn_off_for.name
-  "Humidifier: Turn on for 👻":
-    translation: "Humidificateur: Allumer pendant 👻"
+  "Humidifier: Turn on for":
+    translation: "Humidificateur: Allumer pendant"
     source: composite
     key: component.humidifier.title + spook.services.humidifier_turn_on_for.name
   HVAC mode:
@@ -1952,132 +1952,132 @@ labels:
     translation: ID d'entité de la bascule
     source: spook
     key: spook.services.input_boolean_create.fields.input_boolean_id.name
-  "Input boolean: Create an input boolean 👻":
-    translation: "Entrée logique: Créer une bascule 👻"
+  "Input boolean: Create an input boolean":
+    translation: "Entrée logique: Créer une bascule"
     source: composite
     key: component.input_boolean.title + spook.services.input_boolean_create.name
-  "Input boolean: Delete an input boolean 👻":
-    translation: "Entrée logique: Supprimer une bascule 👻"
+  "Input boolean: Delete an input boolean":
+    translation: "Entrée logique: Supprimer une bascule"
     source: composite
     key: component.input_boolean.title + spook.services.input_boolean_delete.name
-  "Input boolean: Turn off for 👻":
-    translation: "Entrée logique: Désactiver pendant 👻"
+  "Input boolean: Turn off for":
+    translation: "Entrée logique: Désactiver pendant"
     source: composite
     key: component.input_boolean.title + spook.services.input_boolean_turn_off_for.name
-  "Input boolean: Turn on for 👻":
-    translation: "Entrée logique: Activer pendant 👻"
+  "Input boolean: Turn on for":
+    translation: "Entrée logique: Activer pendant"
     source: composite
     key: component.input_boolean.title + spook.services.input_boolean_turn_on_for.name
-  "Input boolean: Update an input boolean 👻":
-    translation: "Entrée logique: Mettre à jour une bascule 👻"
+  "Input boolean: Update an input boolean":
+    translation: "Entrée logique: Mettre à jour une bascule"
     source: composite
     key: component.input_boolean.title + spook.services.input_boolean_update.name
   Input button entity ID:
     translation: ID d'entité du bouton
     source: spook
     key: spook.services.input_button_create.fields.input_button_id.name
-  "Input button: Create an input button 👻":
-    translation: "Bouton d'entrée: Créer un bouton 👻"
+  "Input button: Create an input button":
+    translation: "Bouton d'entrée: Créer un bouton"
     source: composite
     key: component.input_button.title + spook.services.input_button_create.name
-  "Input button: Delete an input button 👻":
-    translation: "Bouton d'entrée: Supprimer un bouton 👻"
+  "Input button: Delete an input button":
+    translation: "Bouton d'entrée: Supprimer un bouton"
     source: composite
     key: component.input_button.title + spook.services.input_button_delete.name
-  "Input button: Update an input button 👻":
-    translation: "Bouton d'entrée: Mettre à jour un bouton 👻"
+  "Input button: Update an input button":
+    translation: "Bouton d'entrée: Mettre à jour un bouton"
     source: composite
     key: component.input_button.title + spook.services.input_button_update.name
   Input datetime entity ID:
     translation: ID d'entité de l'entrée date et heure
     source: spook
     key: spook.services.input_datetime_create.fields.input_datetime_id.name
-  "Input datetime: Create an input datetime 👻":
-    translation: "Entrée date/heure: Créer une entrée date et heure 👻"
+  "Input datetime: Create an input datetime":
+    translation: "Entrée date/heure: Créer une entrée date et heure"
     source: composite
     key: component.input_datetime.title + spook.services.input_datetime_create.name
-  "Input datetime: Delete an input datetime 👻":
-    translation: "Entrée date/heure: Supprimer une entrée date et heure 👻"
+  "Input datetime: Delete an input datetime":
+    translation: "Entrée date/heure: Supprimer une entrée date et heure"
     source: composite
     key: component.input_datetime.title + spook.services.input_datetime_delete.name
-  "Input datetime: Update an input datetime 👻":
-    translation: "Entrée date/heure: Mettre à jour une entrée date et heure 👻"
+  "Input datetime: Update an input datetime":
+    translation: "Entrée date/heure: Mettre à jour une entrée date et heure"
     source: composite
     key: component.input_datetime.title + spook.services.input_datetime_update.name
   Input number entity ID:
     translation: ID de l'entité d'entrées numériques
     source: spook
     key: spook.services.input_number_create.fields.input_number_id.name
-  "Input number: Create an input number 👻":
-    translation: "Nombre: Créer une entrée numérique 👻"
+  "Input number: Create an input number":
+    translation: "Nombre: Créer une entrée numérique"
     source: composite
     key: component.input_number.title + spook.services.input_number_create.name
-  "Input number: Decrease value 👻":
-    translation: "Nombre: Diminuer la valeur 👻"
+  "Input number: Decrease value":
+    translation: "Nombre: Diminuer la valeur"
     source: composite
     key: component.input_number.title + spook.services.input_number_decrement.name
-  "Input number: Delete an input number 👻":
-    translation: "Nombre: Supprimer une entrée numérique 👻"
+  "Input number: Delete an input number":
+    translation: "Nombre: Supprimer une entrée numérique"
     source: composite
     key: component.input_number.title + spook.services.input_number_delete.name
-  "Input number: Increase value 👻":
-    translation: "Nombre: Augmenter la valeur 👻"
+  "Input number: Increase value":
+    translation: "Nombre: Augmenter la valeur"
     source: composite
     key: component.input_number.title + spook.services.input_number_increment.name
-  "Input number: Set maximum value 👻":
-    translation: "Nombre: Définir la valeur maximale 👻"
+  "Input number: Set maximum value":
+    translation: "Nombre: Définir la valeur maximale"
     source: composite
     key: component.input_number.title + spook.services.input_number_max.name
-  "Input number: Set minimum value 👻":
-    translation: "Nombre: Définir la valeur minimale 👻"
+  "Input number: Set minimum value":
+    translation: "Nombre: Définir la valeur minimale"
     source: composite
     key: component.input_number.title + spook.services.input_number_min.name
-  "Input number: Set range 👻":
-    translation: "Nombre: Définir la plage 👻"
+  "Input number: Set range":
+    translation: "Nombre: Définir la plage"
     source: composite
     key: component.input_number.title + spook.services.input_number_set_range.name
-  "Input number: Update an input number 👻":
-    translation: "Nombre: Mettre à jour une entrée numérique 👻"
+  "Input number: Update an input number":
+    translation: "Nombre: Mettre à jour une entrée numérique"
     source: composite
     key: component.input_number.title + spook.services.input_number_update.name
   Input select entity ID:
     translation: ID d'entité de la liste déroulante
     source: spook
     key: spook.services.input_select_create.fields.input_select_id.name
-  "Input select: Add options 👻":
-    translation: "Liste déroulante: Ajouter des options 👻"
+  "Input select: Add options":
+    translation: "Liste déroulante: Ajouter des options"
     source: composite
     key: component.input_select.title + spook.services.input_select_add_options.name
-  "Input select: Create an input select 👻":
-    translation: "Liste déroulante: Créer une liste déroulante 👻"
+  "Input select: Create an input select":
+    translation: "Liste déroulante: Créer une liste déroulante"
     source: composite
     key: component.input_select.title + spook.services.input_select_create.name
-  "Input select: Delete an input select 👻":
-    translation: "Liste déroulante: Supprimer une liste déroulante 👻"
+  "Input select: Delete an input select":
+    translation: "Liste déroulante: Supprimer une liste déroulante"
     source: composite
     key: component.input_select.title + spook.services.input_select_delete.name
-  "Input select: Remove options 👻":
-    translation: "Liste déroulante: Retirer des options 👻"
+  "Input select: Remove options":
+    translation: "Liste déroulante: Retirer des options"
     source: composite
     key: component.input_select.title + spook.services.input_select_remove_options.name
-  "Input select: Reverse options 👻":
-    translation: "Liste déroulante: Inverser les options 👻"
+  "Input select: Reverse options":
+    translation: "Liste déroulante: Inverser les options"
     source: composite
     key: component.input_select.title + spook.services.input_select_reverse.name
-  "Input select: Select random option 👻":
-    translation: "Liste déroulante: Choisir une option au hasard 👻"
+  "Input select: Select random option":
+    translation: "Liste déroulante: Choisir une option au hasard"
     source: composite
     key: component.input_select.title + spook.services.input_select_random.name
-  "Input select: Shuffle options 👻":
-    translation: "Liste déroulante: Mélanger les options 👻"
+  "Input select: Shuffle options":
+    translation: "Liste déroulante: Mélanger les options"
     source: composite
     key: component.input_select.title + spook.services.input_select_shuffle.name
-  "Input select: Sort options 👻":
-    translation: "Liste déroulante: Trier les options 👻"
+  "Input select: Sort options":
+    translation: "Liste déroulante: Trier les options"
     source: composite
     key: component.input_select.title + spook.services.input_select_sort.name
-  "Input select: Update an input select 👻":
-    translation: "Liste déroulante: Mettre à jour une liste déroulante 👻"
+  "Input select: Update an input select":
+    translation: "Liste déroulante: Mettre à jour une liste déroulante"
     source: composite
     key: component.input_select.title + spook.services.input_select_update.name
   Input sensor:
@@ -2088,16 +2088,16 @@ labels:
     translation: ID d'entité de l'entrée de texte
     source: spook
     key: spook.services.input_text_create.fields.input_text_id.name
-  "Input text: Create an input text 👻":
-    translation: "Saisie de texte: Créer une entrée de texte 👻"
+  "Input text: Create an input text":
+    translation: "Saisie de texte: Créer une entrée de texte"
     source: composite
     key: component.input_text.title + spook.services.input_text_create.name
-  "Input text: Delete an input text 👻":
-    translation: "Saisie de texte: Supprimer une entrée de texte 👻"
+  "Input text: Delete an input text":
+    translation: "Saisie de texte: Supprimer une entrée de texte"
     source: composite
     key: component.input_text.title + spook.services.input_text_delete.name
-  "Input text: Update an input text 👻":
-    translation: "Saisie de texte: Mettre à jour une entrée de texte 👻"
+  "Input text: Update an input text":
+    translation: "Saisie de texte: Mettre à jour une entrée de texte"
     source: composite
     key: component.input_text.title + spook.services.input_text_update.name
   Install:
@@ -2147,8 +2147,8 @@ labels:
     translation: Intervalle
     source: spook
     key: spook_recurring_task.config.step.user.data.interval
-  Inverse 👻:
-    translation: Inverser 👻
+  Inverse:
+    translation: Inverser
     source: spook
     key: spook_inverse.config.step.binary_sensor.title
   Invert:
@@ -2316,60 +2316,60 @@ labels:
     translation: Calque clair
     source: spook
     key: spook.config_panel.icons_page.compose.steps.light
-  "Light: Decrease brightness 👻":
-    translation: "Lumière: Diminuer la luminosité 👻"
+  "Light: Decrease brightness":
+    translation: "Lumière: Diminuer la luminosité"
     source: composite
     key: component.light.title + spook.services.light_decrease_brightness.name
-  "Light: Decrease color temperature 👻":
-    translation: "Lumière: Diminuer la température de couleur 👻"
+  "Light: Decrease color temperature":
+    translation: "Lumière: Diminuer la température de couleur"
     source: composite
     key: component.light.title + spook.services.light_decrease_color_temperature.name
-  "Light: Fade 👻":
-    translation: "Lumière: Variation progressive 👻"
+  "Light: Fade":
+    translation: "Lumière: Variation progressive"
     source: composite
     key: component.light.title + spook.services.light_fade.name
-  "Light: Increase brightness 👻":
-    translation: "Lumière: Augmenter la luminosité 👻"
+  "Light: Increase brightness":
+    translation: "Lumière: Augmenter la luminosité"
     source: composite
     key: component.light.title + spook.services.light_increase_brightness.name
-  "Light: Increase color temperature 👻":
-    translation: "Lumière: Augmenter la température de couleur 👻"
+  "Light: Increase color temperature":
+    translation: "Lumière: Augmenter la température de couleur"
     source: composite
     key: component.light.title + spook.services.light_increase_color_temperature.name
-  "Light: Next effect 👻":
-    translation: "Lumière: Effet suivant 👻"
+  "Light: Next effect":
+    translation: "Lumière: Effet suivant"
     source: composite
     key: component.light.title + spook.services.light_next_effect.name
-  "Light: Previous effect 👻":
-    translation: "Lumière: Effet précédent 👻"
+  "Light: Previous effect":
+    translation: "Lumière: Effet précédent"
     source: composite
     key: component.light.title + spook.services.light_previous_effect.name
-  "Light: Set brightness 👻":
-    translation: "Lumière: Régler la luminosité 👻"
+  "Light: Set brightness":
+    translation: "Lumière: Régler la luminosité"
     source: composite
     key: component.light.title + spook.services.light_set_brightness.name
-  "Light: Set color 👻":
-    translation: "Lumière: Régler la couleur 👻"
+  "Light: Set color":
+    translation: "Lumière: Régler la couleur"
     source: composite
     key: component.light.title + spook.services.light_set_color.name
-  "Light: Set color temperature 👻":
-    translation: "Lumière: Régler la température de couleur 👻"
+  "Light: Set color temperature":
+    translation: "Lumière: Régler la température de couleur"
     source: composite
     key: component.light.title + spook.services.light_set_color_temperature.name
-  "Light: Set effect 👻":
-    translation: "Lumière: Régler l'effet 👻"
+  "Light: Set effect":
+    translation: "Lumière: Régler l'effet"
     source: composite
     key: component.light.title + spook.services.light_set_effect.name
-  "Light: Stop fade 👻":
-    translation: "Lumière: Arrêter la variation 👻"
+  "Light: Stop fade":
+    translation: "Lumière: Arrêter la variation"
     source: composite
     key: component.light.title + spook.services.light_stop_fade.name
-  "Light: Turn off for 👻":
-    translation: "Lumière: Éteindre pendant 👻"
+  "Light: Turn off for":
+    translation: "Lumière: Éteindre pendant"
     source: composite
     key: component.light.title + spook.services.light_turn_off_for.name
-  "Light: Turn on for 👻":
-    translation: "Lumière: Allumer pendant 👻"
+  "Light: Turn on for":
+    translation: "Lumière: Allumer pendant"
     source: composite
     key: component.light.title + spook.services.light_turn_on_for.name
   Lights:
@@ -2400,20 +2400,20 @@ labels:
     translation: Emplacements
     source: spook
     key: spook.services.backup_create_manual.fields.locations.name
-  "Lock: Set default code 👻":
-    translation: "Verrou: Définir le code par défaut 👻"
+  "Lock: Set default code":
+    translation: "Verrou: Définir le code par défaut"
     source: composite
     key: component.lock.title + spook.services.lock_set_default_code.name
   Log level:
     translation: Niveau de journalisation
     source: spook
     key: spook.services.logger_set_integration_level.fields.level.name
-  "Logbook: Get logbook entries 👻":
-    translation: "Logbook: Obtenir les entrées du journal 👻"
+  "Logbook: Get logbook entries":
+    translation: "Logbook: Obtenir les entrées du journal"
     source: composite
     key: spook.services.logbook_get_events.name
-  "Logger: Set integration log level 👻":
-    translation: "Logger: Définir le niveau de journalisation d'une intégration 👻"
+  "Logger: Set integration log level":
+    translation: "Logger: Définir le niveau de journalisation d'une intégration"
     source: composite
     key: spook.services.logger_set_integration_level.name
   Logs:
@@ -2519,64 +2519,64 @@ labels:
     key: spook.config_panel.xray.room.groups.media
     alternatives:
       - Média
-  "Media player: Announce 👻":
-    translation: "Lecteur multimédia: Annoncer 👻"
+  "Media player: Announce":
+    translation: "Lecteur multimédia: Annoncer"
     source: composite
     key: component.media_player.title + spook.services.media_player_announce.name
-  "Media player: Decrease volume 👻":
-    translation: "Lecteur multimédia: Diminuer le volume 👻"
+  "Media player: Decrease volume":
+    translation: "Lecteur multimédia: Diminuer le volume"
     source: composite
     key: component.media_player.title + spook.services.media_player_decrease_volume.name
-  "Media player: Fade volume 👻":
-    translation: "Lecteur multimédia: Variation du volume 👻"
+  "Media player: Fade volume":
+    translation: "Lecteur multimédia: Variation du volume"
     source: composite
     key: component.media_player.title + spook.services.media_player_fade_volume.name
-  "Media player: Increase volume 👻":
-    translation: "Lecteur multimédia: Augmenter le volume 👻"
+  "Media player: Increase volume":
+    translation: "Lecteur multimédia: Augmenter le volume"
     source: composite
     key: component.media_player.title + spook.services.media_player_increase_volume.name
-  "Media player: Next sound mode 👻":
-    translation: "Lecteur multimédia: Mode sonore suivant 👻"
+  "Media player: Next sound mode":
+    translation: "Lecteur multimédia: Mode sonore suivant"
     source: composite
     key: component.media_player.title + spook.services.media_player_next_sound_mode.name
-  "Media player: Next source 👻":
-    translation: "Lecteur multimédia: Source suivante 👻"
+  "Media player: Next source":
+    translation: "Lecteur multimédia: Source suivante"
     source: composite
     key: component.media_player.title + spook.services.media_player_next_source.name
-  "Media player: Previous sound mode 👻":
-    translation: "Lecteur multimédia: Mode sonore précédent 👻"
+  "Media player: Previous sound mode":
+    translation: "Lecteur multimédia: Mode sonore précédent"
     source: composite
     key: component.media_player.title + spook.services.media_player_previous_sound_mode.name
-  "Media player: Previous source 👻":
-    translation: "Lecteur multimédia: Source précédente 👻"
+  "Media player: Previous source":
+    translation: "Lecteur multimédia: Source précédente"
     source: composite
     key: component.media_player.title + spook.services.media_player_previous_source.name
-  "Media player: Seek backward 👻":
-    translation: "Lecteur multimédia: Reculer 👻"
+  "Media player: Seek backward":
+    translation: "Lecteur multimédia: Reculer"
     source: composite
     key: component.media_player.title + spook.services.media_player_seek_backward.name
-  "Media player: Seek forward 👻":
-    translation: "Lecteur multimédia: Avancer 👻"
+  "Media player: Seek forward":
+    translation: "Lecteur multimédia: Avancer"
     source: composite
     key: component.media_player.title + spook.services.media_player_seek_forward.name
-  "Media player: Stop fade volume 👻":
-    translation: "Lecteur multimédia: Arrêter la variation du volume 👻"
+  "Media player: Stop fade volume":
+    translation: "Lecteur multimédia: Arrêter la variation du volume"
     source: composite
     key: component.media_player.title + spook.services.media_player_stop_fade_volume.name
-  "Media player: Turn off for 👻":
-    translation: "Lecteur multimédia: Éteindre pendant 👻"
+  "Media player: Turn off for":
+    translation: "Lecteur multimédia: Éteindre pendant"
     source: composite
     key: component.media_player.title + spook.services.media_player_turn_off_for.name
-  "Media player: Turn on for 👻":
-    translation: "Lecteur multimédia: Allumer pendant 👻"
+  "Media player: Turn on for":
+    translation: "Lecteur multimédia: Allumer pendant"
     source: composite
     key: component.media_player.title + spook.services.media_player_turn_on_for.name
-  "Media source: Delete media 👻":
-    translation: "Media source: Supprimer des médias 👻"
+  "Media source: Delete media":
+    translation: "Media source: Supprimer des médias"
     source: composite
     key: spook.services.media_source_delete_media.name
-  "Media source: List media 👻":
-    translation: "Media source: Lister les médias 👻"
+  "Media source: List media":
+    translation: "Media source: Lister les médias"
     source: composite
     key: spook.services.media_source_list_media.name
   Members:
@@ -2611,8 +2611,8 @@ labels:
     translation: Miroir
     source: spook
     key: spook.config_panel.icons_page.compose.steps.mirror
-  "Mobile App: Ask 👻":
-    translation: "Application mobile: Demander 👻"
+  "Mobile App: Ask":
+    translation: "Application mobile: Demander"
     source: composite
     key: component.mobile_app.title + spook.services.mobile_app_ask.name
   Mode:
@@ -2644,8 +2644,8 @@ labels:
     translation: Les plus urgents
     source: spook
     key: spook.config_panel.repairs.view.urgent
-  "MQTT: Clear retained messages 👻":
-    translation: "MQTT: Vider les messages retenus 👻"
+  "MQTT: Clear retained messages":
+    translation: "MQTT: Vider les messages retenus"
     source: composite
     key: spook.services.mqtt_clear_retained.name
   My items:
@@ -2811,24 +2811,24 @@ labels:
     translation: Nombre
     source: spook
     key: spook_count.config.step.user.data.number
-  "Number: Decrease value 👻":
-    translation: "Nombre: Diminuer la valeur 👻"
+  "Number: Decrease value":
+    translation: "Nombre: Diminuer la valeur"
     source: composite
     key: component.number.title + spook.services.number_decrement.name
-  "Number: Increase value 👻":
-    translation: "Nombre: Augmenter la valeur 👻"
+  "Number: Increase value":
+    translation: "Nombre: Augmenter la valeur"
     source: composite
     key: component.number.title + spook.services.number_increment.name
-  "Number: Set maximum value 👻":
-    translation: "Nombre: Définir la valeur maximale 👻"
+  "Number: Set maximum value":
+    translation: "Nombre: Définir la valeur maximale"
     source: composite
     key: component.number.title + spook.services.number_max.name
-  "Number: Set minimum value 👻":
-    translation: "Nombre: Définir la valeur minimale 👻"
+  "Number: Set minimum value":
+    translation: "Nombre: Définir la valeur minimale"
     source: composite
     key: component.number.title + spook.services.number_min.name
-  "Number: Set unit of measurement 👻":
-    translation: "Nombre: Définir l'unité de mesure 👻"
+  "Number: Set unit of measurement":
+    translation: "Nombre: Définir l'unité de mesure"
     source: composite
     key: component.number.title + spook.services.number_set_unit_of_measurement.name
   off:
@@ -3027,8 +3027,8 @@ labels:
     translation: Persistante
     source: spook
     key: spook.services.repairs_create.fields.persistent.name
-  "Persistent notification: List notifications 👻":
-    translation: "Persistent notification: Lister les notifications 👻"
+  "Persistent notification: List notifications":
+    translation: "Persistent notification: Lister les notifications"
     source: composite
     key: spook.services.persistent_notification_list.name
   Person:
@@ -3039,24 +3039,24 @@ labels:
     translation: ID d'entité de la personne
     source: spook
     key: spook.services.person_create.fields.person_id.name
-  "Person: Add a device tracker 👻":
-    translation: "Personne: Ajouter un dispositif de suivi 👻"
+  "Person: Add a device tracker":
+    translation: "Personne: Ajouter un dispositif de suivi"
     source: composite
     key: component.person.title + spook.services.person_add_device_tracker.name
-  "Person: Create a person 👻":
-    translation: "Personne: Créer une personne 👻"
+  "Person: Create a person":
+    translation: "Personne: Créer une personne"
     source: composite
     key: component.person.title + spook.services.person_create.name
-  "Person: Delete a person 👻":
-    translation: "Personne: Supprimer une personne 👻"
+  "Person: Delete a person":
+    translation: "Personne: Supprimer une personne"
     source: composite
     key: component.person.title + spook.services.person_delete.name
-  "Person: Remove a device tracker 👻":
-    translation: "Personne: Retirer un dispositif de suivi 👻"
+  "Person: Remove a device tracker":
+    translation: "Personne: Retirer un dispositif de suivi"
     source: composite
     key: component.person.title + spook.services.person_remove_device_tracker.name
-  "Person: Update a person 👻":
-    translation: "Personne: Mettre à jour une personne 👻"
+  "Person: Update a person":
+    translation: "Personne: Mettre à jour une personne"
     source: composite
     key: component.person.title + spook.services.person_update.name
   Pick files:
@@ -3135,8 +3135,8 @@ labels:
     translation: Lecture seule
     source: frontend
     key: ui.panel.config.storage.network_mounts.options.read_only.title
-  Read-only copy 👻:
-    translation: Copie en lecture seule 👻
+  Read-only copy:
+    translation: Copie en lecture seule
     source: spook
     key: spook_read_only.config.step.user.title
   Rebuild:
@@ -3151,16 +3151,16 @@ labels:
     translation: Reconnecter
     source: core
     key: component.fritz.entity.button.reconnect.name
-  "Recorder: Import statistics 👻":
-    translation: "Recorder: Importer des statistiques 👻"
+  "Recorder: Import statistics":
+    translation: "Recorder: Importer des statistiques"
     source: composite
     key: spook.services.recorder_import_statistics.name
   Recoverable:
     translation: Récupérable
     source: spook
     key: spook.entity.sensor.happiness_recoverable.name
-  Recurring task 👻:
-    translation: Tâche récurrente 👻
+  Recurring task:
+    translation: Tâche récurrente
     source: spook
     key: spook_recurring_task.config.step.user.title
   Recursive:
@@ -3187,20 +3187,20 @@ labels:
     translation: Temps restant
     source: spook
     key: spook.services.timer_set_remaining.fields.remaining.name
-  "Remote: Next activity 👻":
-    translation: "Télécommande: Activité suivante 👻"
+  "Remote: Next activity":
+    translation: "Télécommande: Activité suivante"
     source: composite
     key: component.remote.title + spook.services.remote_next_activity.name
-  "Remote: Previous activity 👻":
-    translation: "Télécommande: Activité précédente 👻"
+  "Remote: Previous activity":
+    translation: "Télécommande: Activité précédente"
     source: composite
     key: component.remote.title + spook.services.remote_previous_activity.name
-  "Remote: Turn off for 👻":
-    translation: "Télécommande: Éteindre pendant 👻"
+  "Remote: Turn off for":
+    translation: "Télécommande: Éteindre pendant"
     source: composite
     key: component.remote.title + spook.services.remote_turn_off_for.name
-  "Remote: Turn on for 👻":
-    translation: "Télécommande: Allumer pendant 👻"
+  "Remote: Turn on for":
+    translation: "Télécommande: Allumer pendant"
     source: composite
     key: component.remote.title + spook.services.remote_turn_on_for.name
   Remove:
@@ -3281,28 +3281,28 @@ labels:
     source: frontend
     key: ui.panel.config.repairs.caption
     reason: The entry under Settings.
-  "Repairs: Create issue 👻":
-    translation: "Repairs: Créer une correction 👻"
+  "Repairs: Create issue":
+    translation: "Repairs: Créer une correction"
     source: composite
     key: spook.services.repairs_create.name
-  "Repairs: Ignore all issues 👻":
-    translation: "Repairs: Ignorer tous les problèmes 👻"
+  "Repairs: Ignore all issues":
+    translation: "Repairs: Ignorer tous les problèmes"
     source: composite
     key: spook.services.repairs_ignore_all.name
-  "Repairs: List issues 👻":
-    translation: "Repairs: Lister les problèmes 👻"
+  "Repairs: List issues":
+    translation: "Repairs: Lister les problèmes"
     source: composite
     key: spook.services.repairs_list.name
-  "Repairs: Remove issue 👻":
-    translation: "Repairs: Supprimer une correction 👻"
+  "Repairs: Remove issue":
+    translation: "Repairs: Supprimer une correction"
     source: composite
     key: spook.services.repairs_remove.name
-  "Repairs: Snooze issue 👻":
-    translation: "Repairs: Mettre le problème en veille 👻"
+  "Repairs: Snooze issue":
+    translation: "Repairs: Mettre le problème en veille"
     source: composite
     key: spook.services.repairs_snooze.name
-  "Repairs: Unignore all issues 👻":
-    translation: "Repairs: Ne plus ignorer les problèmes 👻"
+  "Repairs: Unignore all issues":
+    translation: "Repairs: Ne plus ignorer les problèmes"
     source: composite
     key: spook.services.repairs_unignore_all.name
   Repeat:
@@ -3392,16 +3392,16 @@ labels:
     translation: Enregistrer
     source: spook
     key: spook.config_panel.icons_page.mine.save
-  "Scene: Forget 👻":
-    translation: "Scène: Oublier 👻"
+  "Scene: Forget":
+    translation: "Scène: Oublier"
     source: composite
     key: component.scene.title + spook.services.scene_forget.name
-  "Scene: Restore 👻":
-    translation: "Scène: Restaurer 👻"
+  "Scene: Restore":
+    translation: "Scène: Restaurer"
     source: composite
     key: component.scene.title + spook.services.scene_restore.name
-  "Scene: Snapshot 👻":
-    translation: "Scène: Instantané 👻"
+  "Scene: Snapshot":
+    translation: "Scène: Instantané"
     source: composite
     key: component.scene.title + spook.services.scene_snapshot.name
   Scenes:
@@ -3417,16 +3417,16 @@ labels:
     translation: ID d'entité de la planification
     source: spook
     key: spook.services.schedule_create.fields.schedule_id.name
-  "Schedule: Create a schedule 👻":
-    translation: "Planification: Créer une planification 👻"
+  "Schedule: Create a schedule":
+    translation: "Planification: Créer une planification"
     source: composite
     key: component.schedule.title + spook.services.schedule_create.name
-  "Schedule: Delete a schedule 👻":
-    translation: "Planification: Supprimer une planification 👻"
+  "Schedule: Delete a schedule":
+    translation: "Planification: Supprimer une planification"
     source: composite
     key: component.schedule.title + spook.services.schedule_delete.name
-  "Schedule: Set the time blocks of a day 👻":
-    translation: "Planification: Définir les blocs horaires d'un jour 👻"
+  "Schedule: Set the time blocks of a day":
+    translation: "Planification: Définir les blocs horaires d'un jour"
     source: composite
     key: component.schedule.title + spook.services.schedule_set_day.name
   Scope:
@@ -3437,24 +3437,24 @@ labels:
     translation: Script démarré
     source: spook
     key: spook.triggers.script_started.name
-  "Script: Cancel scheduled run 👻":
-    translation: "Script: Annuler l'exécution planifiée 👻"
+  "Script: Cancel scheduled run":
+    translation: "Script: Annuler l'exécution planifiée"
     source: composite
     key: component.script.title + spook.services.script_cancel_scheduled_run.name
-  "Script: Get traces 👻":
-    translation: "Script: Obtenir les traces 👻"
+  "Script: Get traces":
+    translation: "Script: Obtenir les traces"
     source: composite
     key: component.script.title + spook.services.script_get_traces.name
-  "Script: List scheduled runs 👻":
-    translation: "Script: Lister les exécutions planifiées 👻"
+  "Script: List scheduled runs":
+    translation: "Script: Lister les exécutions planifiées"
     source: composite
     key: component.script.title + spook.services.script_list_scheduled_runs.name
-  "Script: Run at 👻":
-    translation: "Script: Lancer à 👻"
+  "Script: Run at":
+    translation: "Script: Lancer à"
     source: composite
     key: component.script.title + spook.services.script_run_at.name
-  "Script: Run in 👻":
-    translation: "Script: Lancer dans 👻"
+  "Script: Run in":
+    translation: "Script: Lancer dans"
     source: composite
     key: component.script.title + spook.services.script_run_in.name
   Scripts:
@@ -3492,16 +3492,16 @@ labels:
     translation: Vu par
     source: spook
     key: spook.config_panel.xray.focus.side.seen_by
-  "Select: Select random option 👻":
-    translation: "Sélecteur: Choisir une option au hasard 👻"
+  "Select: Select random option":
+    translation: "Sélecteur: Choisir une option au hasard"
     source: composite
     key: component.select.title + spook.services.select_random.name
-  "Sensor: Set display precision 👻":
-    translation: "Capteur: Définir la précision d'affichage 👻"
+  "Sensor: Set display precision":
+    translation: "Capteur: Définir la précision d'affichage"
     source: composite
     key: component.sensor.title + spook.services.sensor_set_display_precision.name
-  "Sensor: Set unit of measurement 👻":
-    translation: "Capteur: Définir l'unité de mesure 👻"
+  "Sensor: Set unit of measurement":
+    translation: "Capteur: Définir l'unité de mesure"
     source: composite
     key: component.sensor.title + spook.services.sensor_set_unit_of_measurement.name
   Sensors:
@@ -3621,12 +3621,12 @@ labels:
     translation: Connectés
     source: spook
     key: spook.config_panel.shell.tabs.sessions
-  "Siren: Turn off for 👻":
-    translation: "Sirène: Éteindre pendant 👻"
+  "Siren: Turn off for":
+    translation: "Sirène: Éteindre pendant"
     source: composite
     key: component.siren.title + spook.services.siren_turn_off_for.name
-  "Siren: Turn on for 👻":
-    translation: "Sirène: Allumer pendant 👻"
+  "Siren: Turn on for":
+    translation: "Sirène: Allumer pendant"
     source: composite
     key: component.siren.title + spook.services.siren_turn_on_for.name
   Skip:
@@ -3680,16 +3680,16 @@ labels:
     translation: "Spook a emménagé : commencez ici"
     source: spook
     key: spook.issues.welcome.title
-  "Spook: Boo! 👻":
-    translation: "Spook: Boo ! 👻"
+  "Spook: Boo!":
+    translation: "Spook: Boo !"
     source: composite
     key: spook.services.boo.name
-  "Spook: Random fail 👻":
-    translation: "Spook: Échec aléatoire 👻"
+  "Spook: Random fail":
+    translation: "Spook: Échec aléatoire"
     source: composite
     key: spook.services.random_fail.name
-  "Spook: Wait for a condition 👻":
-    translation: "Spook: Attendre une condition 👻"
+  "Spook: Wait for a condition":
+    translation: "Spook: Attendre une condition"
     source: composite
     key: spook.services.wait_for_condition.name
   Spook's state trigger:
@@ -3737,8 +3737,8 @@ labels:
     translation: ID de statistiques
     source: spook
     key: spook.services.recorder_import_statistics.fields.statistic_id.name
-  "Statistics: Set sampling 👻":
-    translation: "Statistiques: Définir l'échantillonnage 👻"
+  "Statistics: Set sampling":
+    translation: "Statistiques: Définir l'échantillonnage"
     source: composite
     key: component.statistics.title + spook.services.statistics_set_sampling.name
   Status:
@@ -3806,12 +3806,12 @@ labels:
     translation: Tout activer
     source: spook
     key: spook.config_panel.rules_page.switch_all_on
-  "Switch: Turn off for 👻":
-    translation: "Interrupteur: Éteindre pendant 👻"
+  "Switch: Turn off for":
+    translation: "Interrupteur: Éteindre pendant"
     source: composite
     key: component.switch.title + spook.services.switch_turn_off_for.name
-  "Switch: Turn on for 👻":
-    translation: "Interrupteur: Allumer pendant 👻"
+  "Switch: Turn on for":
+    translation: "Interrupteur: Allumer pendant"
     source: composite
     key: component.switch.title + spook.services.switch_turn_on_for.name
   Switched off:
@@ -3834,8 +3834,8 @@ labels:
     translation: Informations système
     source: frontend
     key: ui.panel.config.repairs.system_information
-  "System log: List errors and warnings 👻":
-    translation: "System log: Lister les erreurs et avertissements 👻"
+  "System log: List errors and warnings":
+    translation: "System log: Lister les erreurs et avertissements"
     source: composite
     key: spook.services.system_log_list.name
   System options:
@@ -3846,16 +3846,16 @@ labels:
     translation: ID du tag
     source: spook
     key: spook.services.tag_create.fields.tag_id.name
-  "Tag: Create a tag 👻":
-    translation: "Tag: Créer un tag 👻"
+  "Tag: Create a tag":
+    translation: "Tag: Créer un tag"
     source: composite
     key: component.tag.title + spook.services.tag_create.name
-  "Tag: Delete a tag 👻":
-    translation: "Tag: Supprimer un tag 👻"
+  "Tag: Delete a tag":
+    translation: "Tag: Supprimer un tag"
     source: composite
     key: component.tag.title + spook.services.tag_delete.name
-  "Tag: Update a tag 👻":
-    translation: "Tag: Mettre à jour un tag 👻"
+  "Tag: Update a tag":
+    translation: "Tag: Mettre à jour un tag"
     source: composite
     key: component.tag.title + spook.services.tag_update.name
   Tags:
@@ -3956,8 +3956,8 @@ labels:
     translation: Cette session
     source: spook
     key: spook.config_panel.sessions_page.current
-  "Threshold: Set limits 👻":
-    translation: "Threshold: Définir les limites 👻"
+  "Threshold: Set limits":
+    translation: "Threshold: Définir les limites"
     source: composite
     key: spook.services.threshold_set_limits.name
   Time blocks:
@@ -3968,8 +3968,8 @@ labels:
     translation: Constante de temps
     source: spook
     key: spook.services.filter_set_options.fields.time_constant.name
-  Time in state 👻:
-    translation: Temps dans l'état 👻
+  Time in state:
+    translation: Temps dans l'état
     source: spook
     key: spook_time_in_state.config.step.user.title
   Time zone:
@@ -3992,28 +3992,28 @@ labels:
     translation: ID d'entité du minuteur
     source: spook
     key: spook.services.timer_create.fields.timer_id.name
-  "Timer: Create a timer 👻":
-    translation: "Minuteur: Créer un minuteur 👻"
+  "Timer: Create a timer":
+    translation: "Minuteur: Créer un minuteur"
     source: composite
     key: component.timer.title + spook.services.timer_create.name
-  "Timer: Delete a timer 👻":
-    translation: "Minuteur: Supprimer un minuteur 👻"
+  "Timer: Delete a timer":
+    translation: "Minuteur: Supprimer un minuteur"
     source: composite
     key: component.timer.title + spook.services.timer_delete.name
-  "Timer: Set duration 👻":
-    translation: "Minuteur: Définir la durée 👻"
+  "Timer: Set duration":
+    translation: "Minuteur: Définir la durée"
     source: composite
     key: component.timer.title + spook.services.timer_set_duration.name
-  "Timer: Set remaining time 👻":
-    translation: "Minuteur: Définir le temps restant 👻"
+  "Timer: Set remaining time":
+    translation: "Minuteur: Définir le temps restant"
     source: composite
     key: component.timer.title + spook.services.timer_set_remaining.name
-  "Timer: Update a timer 👻":
-    translation: "Minuteur: Mettre à jour un minuteur 👻"
+  "Timer: Update a timer":
+    translation: "Minuteur: Mettre à jour un minuteur"
     source: composite
     key: component.timer.title + spook.services.timer_update.name
-  "Times of the Day: Set times 👻":
-    translation: "Times of the Day: Définir les horaires 👻"
+  "Times of the Day: Set times":
+    translation: "Times of the Day: Définir les horaires"
     source: composite
     key: spook.services.tod_set_times.name
   Timestamp:
@@ -4028,28 +4028,28 @@ labels:
     translation: Vers
     source: spook
     key: spook.triggers.state_changed.fields.to.name
-  "To-do list: Add items 👻":
-    translation: "Liste de tâches: Ajouter des éléments 👻"
+  "To-do list: Add items":
+    translation: "Liste de tâches: Ajouter des éléments"
     source: composite
     key: component.todo.title + spook.services.todo_add_items.name
-  "To-do list: Copy items 👻":
-    translation: "Liste de tâches: Copier des éléments 👻"
+  "To-do list: Copy items":
+    translation: "Liste de tâches: Copier des éléments"
     source: composite
     key: component.todo.title + spook.services.todo_copy_items.name
-  "To-do list: Move item 👻":
-    translation: "Liste de tâches: Déplacer un élément 👻"
+  "To-do list: Move item":
+    translation: "Liste de tâches: Déplacer un élément"
     source: composite
     key: component.todo.title + spook.services.todo_move_item.name
-  "To-do list: Move items 👻":
-    translation: "Liste de tâches: Déplacer des éléments 👻"
+  "To-do list: Move items":
+    translation: "Liste de tâches: Déplacer des éléments"
     source: composite
     key: component.todo.title + spook.services.todo_move_items.name
-  "To-do list: Set items status 👻":
-    translation: "Liste de tâches: Définir le statut des éléments 👻"
+  "To-do list: Set items status":
+    translation: "Liste de tâches: Définir le statut des éléments"
     source: composite
     key: component.todo.title + spook.services.todo_set_items_status.name
-  "To-do list: Shift due 👻":
-    translation: "Liste de tâches: Décaler l'échéance 👻"
+  "To-do list: Shift due":
+    translation: "Liste de tâches: Décaler l'échéance"
     source: composite
     key: component.todo.title + spook.services.todo_shift_due.name
   To-do lists:
@@ -4093,8 +4093,8 @@ labels:
     translation: Transition
     source: spook
     key: spook.services.light_decrease_brightness.fields.transition.name
-  "Trend: Set sampling 👻":
-    translation: "Tendance: Définir l'échantillonnage 👻"
+  "Trend: Set sampling":
+    translation: "Tendance: Définir l'échantillonnage"
     source: composite
     key: component.trend.title + spook.services.trend_set_sampling.name
   Trigger:
@@ -4202,12 +4202,12 @@ labels:
     translation: Mise à jour installée
     source: spook
     key: spook.triggers.update_installed.name
-  "Update: Get release notes 👻":
-    translation: "Mise à jour: Obtenir les notes de version 👻"
+  "Update: Get release notes":
+    translation: "Mise à jour: Obtenir les notes de version"
     source: composite
     key: component.update.title + spook.services.update_get_release_notes.name
-  "Update: Install all updates 👻":
-    translation: "Mise à jour: Installer toutes les mises à jour 👻"
+  "Update: Install all updates":
+    translation: "Mise à jour: Installer toutes les mises à jour"
     source: composite
     key: component.update.title + spook.services.update_install_all.name
   Updates:
@@ -4252,24 +4252,24 @@ labels:
     translation: Utilisateurs
     source: frontend
     key: groups.system-users
-  "Vacuum: Get segments 👻":
-    translation: "Aspirateur: Obtenir les segments 👻"
+  "Vacuum: Get segments":
+    translation: "Aspirateur: Obtenir les segments"
     source: composite
     key: component.vacuum.title + spook.services.vacuum_get_segments.name
-  "Vacuum: Next fan speed 👻":
-    translation: "Aspirateur: Puissance d'aspiration suivante 👻"
+  "Vacuum: Next fan speed":
+    translation: "Aspirateur: Puissance d'aspiration suivante"
     source: composite
     key: component.vacuum.title + spook.services.vacuum_next_fan_speed.name
-  "Vacuum: Previous fan speed 👻":
-    translation: "Aspirateur: Puissance d'aspiration précédente 👻"
+  "Vacuum: Previous fan speed":
+    translation: "Aspirateur: Puissance d'aspiration précédente"
     source: composite
     key: component.vacuum.title + spook.services.vacuum_previous_fan_speed.name
-  "Valve: Decrease position 👻":
-    translation: "Vanne: Diminuer la position 👻"
+  "Valve: Decrease position":
+    translation: "Vanne: Diminuer la position"
     source: composite
     key: component.valve.title + spook.services.valve_decrease_position.name
-  "Valve: Increase position 👻":
-    translation: "Vanne: Augmenter la position 👻"
+  "Valve: Increase position":
+    translation: "Vanne: Augmenter la position"
     source: composite
     key: component.valve.title + spook.services.valve_increase_position.name
   Variables:
@@ -4321,28 +4321,28 @@ labels:
     translation: Chien de garde
     source: spook
     key: spook.triggers.watchdog.name
-  "Water heater: Decrease temperature 👻":
-    translation: "Chauffe-eau: Diminuer la température 👻"
+  "Water heater: Decrease temperature":
+    translation: "Chauffe-eau: Diminuer la température"
     source: composite
     key: component.water_heater.title + spook.services.water_heater_decrease_temperature.name
-  "Water heater: Increase temperature 👻":
-    translation: "Chauffe-eau: Augmenter la température 👻"
+  "Water heater: Increase temperature":
+    translation: "Chauffe-eau: Augmenter la température"
     source: composite
     key: component.water_heater.title + spook.services.water_heater_increase_temperature.name
-  "Water heater: Next operation mode 👻":
-    translation: "Chauffe-eau: Mode de fonctionnement suivant 👻"
+  "Water heater: Next operation mode":
+    translation: "Chauffe-eau: Mode de fonctionnement suivant"
     source: composite
     key: component.water_heater.title + spook.services.water_heater_next_operation_mode.name
-  "Water heater: Previous operation mode 👻":
-    translation: "Chauffe-eau: Mode de fonctionnement précédent 👻"
+  "Water heater: Previous operation mode":
+    translation: "Chauffe-eau: Mode de fonctionnement précédent"
     source: composite
     key: component.water_heater.title + spook.services.water_heater_previous_operation_mode.name
   Weak:
     translation: Faible
     source: spook
     key: spook.config_panel.xray.connections.legend.weak_line
-  "Weather: Set units 👻":
-    translation: "Météo: Définir les unités 👻"
+  "Weather: Set units":
+    translation: "Météo: Définir les unités"
     source: composite
     key: component.weather.title + spook.services.weather_set_units.name
   What Home Assistant says:
@@ -4438,32 +4438,32 @@ labels:
     translation: Votre maison n'a pas encore de pièces
     source: spook
     key: spook.config_panel.xray.empty.title
-  "Z-Wave: Re-interview devices 👻":
-    translation: "Z-Wave: Réinterroger des appareils 👻"
+  "Z-Wave: Re-interview devices":
+    translation: "Z-Wave: Réinterroger des appareils"
     source: composite
     key: spook.services.zwave_js_reinterview_node.name
-  "Z-Wave: Rebuild device routes 👻":
-    translation: "Z-Wave: Reconstruire les routes des appareils 👻"
+  "Z-Wave: Rebuild device routes":
+    translation: "Z-Wave: Reconstruire les routes des appareils"
     source: composite
     key: spook.services.zwave_js_rebuild_node_routes.name
-  "Z-Wave: Rebuild network routes 👻":
-    translation: "Z-Wave: Reconstruire les routes du réseau 👻"
+  "Z-Wave: Rebuild network routes":
+    translation: "Z-Wave: Reconstruire les routes du réseau"
     source: composite
     key: spook.services.zwave_js_rebuild_routes.name
   Zigbee Home Automation:
     translation: Zigbee Home Automation
     source: core
     key: component.homeassistant_connect_zbt2.config.step.zigbee_integration.menu_options.zigbee_integration_zha
-  "Zone: Create a zone 👻":
-    translation: "Zone: Créer une zone 👻"
+  "Zone: Create a zone":
+    translation: "Zone: Créer une zone"
     source: composite
     key: spook.services.zone_create.name
-  "Zone: Delete a zone 👻":
-    translation: "Zone: Supprimer une zone 👻"
+  "Zone: Delete a zone":
+    translation: "Zone: Supprimer une zone"
     source: composite
     key: spook.services.zone_delete.name
-  "Zone: Update a zone 👻":
-    translation: "Zone: Mettre à jour une zone 👻"
+  "Zone: Update a zone":
+    translation: "Zone: Mettre à jour une zone"
     source: composite
     key: spook.services.zone_update.name
 unmatched:
@@ -4710,7 +4710,7 @@ unmatched:
   - label: available
     uses: 1
     first: 13.automate/04.other-features.md
-  - label: Ayu 👻
+  - label: Ayu
     uses: 1
     first: 11.themes/13.ayu-theme.md
   - label: Back at 14:30
@@ -4743,13 +4743,13 @@ unmatched:
   - label: binary sensor
     uses: 3
     first: 05.helpers/02.inverse.md
-  - label: Birthday 👻
+  - label: Birthday
     uses: 1
     first: 11.themes/36.birthday-theme.md
   - label: Blue-yellow
     uses: 1
     first: 11.themes/03.colour-blind-themes.md
-  - label: Blueprint 👻
+  - label: Blueprint
     uses: 1
     first: 11.themes/18.blueprint-theme.md
   - label: boo
@@ -4779,7 +4779,7 @@ unmatched:
   - label: Checks that had their first look
     uses: 2
     first: 01.getting-started/06.troubleshooting.md
-  - label: Christmas 👻
+  - label: Christmas
     uses: 1
     first: 11.themes/22.christmas-theme.md
   - label: Community Impact
@@ -4908,7 +4908,7 @@ unmatched:
   - label: Customizations
     uses: 1
     first: 15.ai-agents/05.connect-antigravity.md
-  - label: Cyberpunk 👻
+  - label: Cyberpunk
     uses: 1
     first: 11.themes/16.cyberpunk-theme.md
   - label: Date set
@@ -5058,19 +5058,19 @@ unmatched:
   - label: display precision
     uses: 1
     first: 04.enhanced-integrations/35.sensor.md
-  - label: Diwali 👻
+  - label: Diwali
     uses: 1
     first: 11.themes/30.diwali-theme.md
   - label: Docs
     uses: 1
     first: 13.automate/01.actions.md
-  - label: Dracula 👻
+  - label: Dracula
     uses: 1
     first: 11.themes/26.dracula-theme.md
   - label: Each item in
     uses: 1
     first: 04.enhanced-integrations/28.recorder.md
-  - label: Easter 👻
+  - label: Easter
     uses: 1
     first: 11.themes/24.easter-theme.md
   - label: Edit a badge
@@ -5109,7 +5109,7 @@ unmatched:
   - label: errors and warnings
     uses: 1
     first: 04.enhanced-integrations/68.system-log.md
-  - label: Everforest 👻
+  - label: Everforest
     uses: 1
     first: 11.themes/12.everforest-theme.md
   - label: Every interval
@@ -5172,7 +5172,7 @@ unmatched:
   - label: Go to YAML mode
     uses: 11
     first: 03.core-extensions/01.integrations.md
-  - label: Gruvbox 👻
+  - label: Gruvbox
     uses: 1
     first: 11.themes/07.gruvbox-theme.md
   - label: Guests
@@ -5181,10 +5181,10 @@ unmatched:
   - label: HACS
     uses: 1
     first: 01.getting-started/07.uninstalling.md
-  - label: Halloween 👻
+  - label: Halloween
     uses: 1
     first: 11.themes/21.halloween-theme.md
-  - label: Hanukkah 👻
+  - label: Hanukkah
     uses: 1
     first: 11.themes/32.hanukkah-theme.md
   - label: Happiness (Spook)
@@ -5199,31 +5199,31 @@ unmatched:
   - label: hide an entity
     uses: 1
     first: 03.core-extensions/07.entities.md
-  - label: Home Assistant Colour Blind Blue-Yellow 👻
+  - label: Home Assistant Colour Blind Blue-Yellow
     uses: 1
     first: 11.themes/03.colour-blind-themes.md
-  - label: Home Assistant Colour Blind Red-Green 👻
+  - label: Home Assistant Colour Blind Red-Green
     uses: 1
     first: 11.themes/03.colour-blind-themes.md
   - label: "Home Assistant Core Integration: Reload config entry"
     uses: 2
     first: 03.core-extensions/01.integrations.md
-  - label: "Home Assistant Core Integration: Turn off for 👻"
+  - label: "Home Assistant Core Integration: Turn off for"
     uses: 1
     first: 03.core-extensions/10.misc.md
-  - label: "Home Assistant Core Integration: Turn on for 👻"
+  - label: "Home Assistant Core Integration: Turn on for"
     uses: 1
     first: 03.core-extensions/10.misc.md
-  - label: Home Assistant Dimmed 👻
+  - label: Home Assistant Dimmed
     uses: 1
     first: 11.themes/04.dimmed-themes.md
-  - label: Home Assistant High Contrast 👻
+  - label: Home Assistant High Contrast
     uses: 1
     first: 11.themes/02.high-contrast-themes.md
   - label: Home Assistant installed as an app
     uses: 1
     first: 12.find-and-fix/03.panel.md
-  - label: Home Assistant Midnight 👻
+  - label: Home Assistant Midnight
     uses: 1
     first: 11.themes/05.midnight-themes.md
   - label: How to use it
@@ -5235,7 +5235,7 @@ unmatched:
   - label: i
     uses: 1
     first: 12.find-and-fix/03.panel.md
-  - label: I am in 👻
+  - label: I am in
     uses: 1
     first: 01.getting-started/02.installation.md
   - label: I understand and want to continue
@@ -5319,13 +5319,13 @@ unmatched:
   - label: Its settings
     uses: 1
     first: 04.enhanced-integrations/64.filter.md
-  - label: Kanagawa 👻
+  - label: Kanagawa
     uses: 1
     first: 11.themes/11.kanagawa-theme.md
   - label: Kind of filter
     uses: 1
     first: 04.enhanced-integrations/64.filter.md
-  - label: King's Day 👻
+  - label: King's Day
     uses: 1
     first: 11.themes/25.kings-day-theme.md
   - label: level
@@ -5376,7 +5376,7 @@ unmatched:
   - label: logbook entries
     uses: 1
     first: 04.enhanced-integrations/75.logbook.md
-  - label: Lunar New Year 👻
+  - label: Lunar New Year
     uses: 1
     first: 11.themes/29.lunar-new-year-theme.md
   - label: Major
@@ -5445,7 +5445,7 @@ unmatched:
   - label: New settings
     uses: 3
     first: 04.enhanced-integrations/04.blueprint.md
-  - label: New Year's Eve 👻
+  - label: New Year's Eve
     uses: 1
     first: 11.themes/23.new-years-eve-theme.md
   - label: next activity
@@ -5484,7 +5484,7 @@ unmatched:
   - label: next swing mode
     uses: 1
     first: 04.enhanced-integrations/06.climate.md
-  - label: Night Owl 👻
+  - label: Night Owl
     uses: 1
     first: 11.themes/14.night-owl-theme.md
   - label: no longer asks
@@ -5496,7 +5496,7 @@ unmatched:
   - label: None of its badges showing
     uses: 1
     first: 10.dashboards/17.badges-card.md
-  - label: Nord 👻
+  - label: Nord
     uses: 1
     first: 11.themes/08.nord-theme.md
   - label: not triggered by a user
@@ -5535,7 +5535,7 @@ unmatched:
   - label: On until 14:30
     uses: 2
     first: 10.dashboards/01.automation-actions.md
-  - label: One Dark 👻
+  - label: One Dark
     uses: 1
     first: 11.themes/28.one-dark-theme.md
   - label: Open my panel
@@ -5562,13 +5562,13 @@ unmatched:
   - label: P
     uses: 1
     first: 10.dashboards/15.time-set.md
-  - label: Paper 👻
+  - label: Paper
     uses: 1
     first: 11.themes/19.paper-theme.md
   - label: Patch
     uses: 1
     first: 01.getting-started/05.updating.md
-  - label: Phosphor 👻
+  - label: Phosphor
     uses: 1
     first: 11.themes/17.phosphor-theme.md
   - label: Picked by hand
@@ -5628,13 +5628,13 @@ unmatched:
   - label: previous swing mode
     uses: 1
     first: 04.enhanced-integrations/06.climate.md
-  - label: Pride 👻
+  - label: Pride
     uses: 1
     first: 11.themes/34.pride-theme.md
   - label: purge
     uses: 1
     first: 04.enhanced-integrations/52.backup.md
-  - label: Ramadan and Eid 👻
+  - label: Ramadan and Eid
     uses: 1
     first: 11.themes/31.ramadan-and-eid-theme.md
   - label: random
@@ -5760,7 +5760,7 @@ unmatched:
   - label: reverse options
     uses: 1
     first: 04.enhanced-integrations/20.input-select.md
-  - label: Rosé Pine 👻
+  - label: Rosé Pine
     uses: 1
     first: 11.themes/27.rose-pine-theme.md
   - label: Routes from
@@ -5895,7 +5895,7 @@ unmatched:
   - label: settles
     uses: 1
     first: 13.automate/04.other-features.md
-  - label: Shades of Purple 👻
+  - label: Shades of Purple
     uses: 1
     first: 11.themes/10.shades-of-purple-theme.md
   - label: shift due
@@ -5949,10 +5949,10 @@ unmatched:
   - label: snooze issue
     uses: 1
     first: 04.enhanced-integrations/29.repairs.md
-  - label: Soft 👻
+  - label: Soft
     uses: 1
     first: 11.themes/20.soft-theme.md
-  - label: Solarized 👻
+  - label: Solarized
     uses: 1
     first: 11.themes/06.solarized-theme.md
   - label: Some makers share an address
@@ -5964,25 +5964,25 @@ unmatched:
   - label: Spook
     uses: 46
     first: 01.getting-started/02.installation.md
-  - label: Spook 👻
+  - label: Spook
     uses: 2
     first: 11.themes/00.themes.md
-  - label: Spook Colour Blind Blue-Yellow 👻
+  - label: Spook Colour Blind Blue-Yellow
     uses: 1
     first: 11.themes/03.colour-blind-themes.md
-  - label: Spook Colour Blind Red-Green 👻
+  - label: Spook Colour Blind Red-Green
     uses: 1
     first: 11.themes/03.colour-blind-themes.md
-  - label: Spook Dimmed 👻
+  - label: Spook Dimmed
     uses: 1
     first: 11.themes/04.dimmed-themes.md
-  - label: Spook High Contrast 👻
+  - label: Spook High Contrast
     uses: 1
     first: 11.themes/02.high-contrast-themes.md
   - label: Spook is in the sidebar,
     uses: 1
     first: 01.getting-started/05.updating.md
-  - label: Spook Midnight 👻
+  - label: Spook Midnight
     uses: 1
     first: 11.themes/05.midnight-themes.md
   - label: Spook settings
@@ -6015,7 +6015,7 @@ unmatched:
   - label: switch
     uses: 1
     first: 05.helpers/02.inverse.md
-  - label: Synthwave 👻
+  - label: Synthwave
     uses: 1
     first: 11.themes/15.synthwave-theme.md
   - label: Tap
@@ -6069,7 +6069,7 @@ unmatched:
   - label: title
     uses: 1
     first: 10.dashboards/04.repairs-card.md
-  - label: Tokyo Night 👻
+  - label: Tokyo Night
     uses: 1
     first: 11.themes/09.tokyo-night-theme.md
   - label: too weak, or failed
@@ -6213,7 +6213,7 @@ unmatched:
   - label: Using the most
     uses: 1
     first: 12.find-and-fix/05.xray.md
-  - label: Valentine's Day 👻
+  - label: Valentine's Day
     uses: 1
     first: 11.themes/33.valentines-day-theme.md
   - label: valve
@@ -6231,7 +6231,7 @@ unmatched:
   - label: watchdog
     uses: 1
     first: 13.automate/04.other-features.md
-  - label: Wedding 👻
+  - label: Wedding
     uses: 1
     first: 11.themes/35.wedding-theme.md
   - label: What an update is going to cost you comes first

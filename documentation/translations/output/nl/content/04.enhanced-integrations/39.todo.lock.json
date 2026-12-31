@@ -41,7 +41,7 @@
       "source": "cd16107f5204fbd0",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "To-do list: Add items 👻": "Takenlijst: Items toevoegen 👻",
+        "To-do list: Add items": "Takenlijst: Items toevoegen",
         "Targets": "Doelen",
         "Items": "Items",
         "Due date": "Vervaldatum",
@@ -67,7 +67,7 @@
       "source": "d982ce02d15fe53c",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "To-do list: Set items status 👻": "Takenlijst: Status van items instellen 👻",
+        "To-do list: Set items status": "Takenlijst: Status van items instellen",
         "Targets": "Doelen",
         "Status": "Status",
         "Completed": "Voltooid",
@@ -92,7 +92,7 @@
       "source": "f549b83b430657e0",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "To-do list: Move item 👻": "Takenlijst: Een item verplaatsen 👻",
+        "To-do list: Move item": "Takenlijst: Een item verplaatsen",
         "Targets": "Doelen",
         "Item": "Item",
         "Position": "Positie",
@@ -118,7 +118,7 @@
       "source": "ba6f8165eb61de15",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "To-do list: Copy items 👻": "Takenlijst: Items kopiëren 👻",
+        "To-do list: Copy items": "Takenlijst: Items kopiëren",
         "Targets": "Doelen",
         "Destination list": "Doellijst",
         "Items": "Items",
@@ -146,7 +146,7 @@
       "source": "644382de55692a7d",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "To-do list: Move items 👻": "Takenlijst: Items verplaatsen 👻",
+        "To-do list: Move items": "Takenlijst: Items verplaatsen",
         "Targets": "Doelen",
         "Destination list": "Doellijst",
         "Items": "Items",
@@ -171,7 +171,7 @@
       "source": "4c9fc5ca6b79541a",
       "glossary": {
         "Add action": "Actie toevoegen",
-        "To-do list: Shift due 👻": "Takenlijst: Vervaldatum verschuiven 👻",
+        "To-do list: Shift due": "Takenlijst: Vervaldatum verschuiven",
         "Targets": "Doelen",
         "Duration": "Duur",
         "Items": "Items",

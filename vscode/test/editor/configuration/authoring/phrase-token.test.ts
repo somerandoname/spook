@@ -9,7 +9,7 @@ function token(raw: string) {
 
 test("replace the whole name but leave delimiters and the slot intact", () => {
   for (const [raw, kind, name] of [
-    ["👻 turn on {⌖room:area_id}", "list", "room"],
+    ["turn on {⌖room:area_id}", "list", "room"],
     ["{room} and <light_⌖name>", "rule", "light_name"],
     ["{ro⌖om:@place}", "list", "room"],
     ["{café-２⌖}", "list", "café-２"],

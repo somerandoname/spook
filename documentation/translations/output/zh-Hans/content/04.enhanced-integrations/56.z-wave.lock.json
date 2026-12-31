@@ -47,7 +47,7 @@
       "glossary": {
         "Rebuild routes": "重建路由",
         "Add action": "添加动作",
-        "Z-Wave: Rebuild device routes 👻": "Z-Wave: 重建设备路由 👻",
+        "Z-Wave: Rebuild device routes": "Z-Wave: 重建设备路由",
         "Save": "保存",
         "Attribute": "属性",
         "Type": "类型",
@@ -93,7 +93,7 @@
         "Rebuild": "重建",
         "Network": "网络",
         "Add action": "添加动作",
-        "Z-Wave: Rebuild network routes 👻": "Z-Wave: 重建网络路由 👻",
+        "Z-Wave: Rebuild network routes": "Z-Wave: 重建网络路由",
         "Save": "保存",
         "Attribute": "属性",
         "Type": "类型",
@@ -133,7 +133,7 @@
       "glossary": {
         "Re-interview": "重新问询",
         "Add action": "添加动作",
-        "Z-Wave: Re-interview devices 👻": "Z-Wave: 重新访谈设备 👻",
+        "Z-Wave: Re-interview devices": "Z-Wave: 重新访谈设备",
         "Save": "保存",
         "Attribute": "属性",
         "Type": "类型",

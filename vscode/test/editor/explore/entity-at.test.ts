@@ -4,7 +4,7 @@ import test from "node:test";
 import { entityUnderCursor } from "../../../src/editor/explore/entity-at.ts";
 
 test("identify the literal at the cursor and ignore misleading action IDs and payloads", () => {
-  const text = `    alias: 👻
+  const text = `    alias:
     sequence:
       - action: light.turn_on # light.comment
         target:

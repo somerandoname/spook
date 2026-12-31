@@ -11,7 +11,7 @@
                     "states": "Biarkan kosong untuk mengetahui sejak kapan sumber berada dalam statusnya saat ini. Isi, misalnya `on`, untuk mengetahui kapan sumber terakhir kali menjadi status itu, yang tetap tidak bergeser meskipun statusnya berubah lagi."
                 },
                 "description": "Pembantu ini menunjukkan sejak kapan sebuah entitas berada dalam statusnya, dan mempertahankannya meskipun Home Assistant dimulai ulang. Entitas yang sesaat tidak tersedia tidak dihitung sebagai perubahan.",
-                "title": "Waktu dalam status 👻"
+                "title": "Waktu dalam status"
             }
         }
     },
@@ -25,9 +25,9 @@
                 "data_description": {
                     "states": "Biarkan kosong untuk mengetahui sejak kapan sumber berada dalam statusnya saat ini. Isi, misalnya `on`, untuk mengetahui kapan sumber terakhir kali menjadi status itu, yang tetap tidak bergeser meskipun statusnya berubah lagi."
                 },
-                "title": "Waktu dalam status 👻"
+                "title": "Waktu dalam status"
             }
         }
     },
-    "title": "Waktu dalam status 👻"
+    "title": "Waktu dalam status"
 }

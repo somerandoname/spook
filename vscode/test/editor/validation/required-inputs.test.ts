@@ -128,7 +128,7 @@ test("leave nonempty flow collections, templates, aliases, lookalikes and existi
 test("linked packages preserve list columns, CRLF and occupied tagged fields", async () => {
   const text = [
     "automation:",
-    "  - alias: Hallway 👻",
+    "  - alias: Hallway",
     "    triggers:",
     "      - trigger: state",
     "        entity_id: !input sensor",

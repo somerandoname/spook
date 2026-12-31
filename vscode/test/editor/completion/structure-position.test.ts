@@ -15,7 +15,7 @@ function cursor(draft: string, kind: DocumentKind = "automation") {
 
 test("complete empty drafts and root keys without duplicating siblings", () => {
   assert.equal(cursor("⌖", "script")?.section, "root");
-  assert.deepEqual(cursor("alias: 👻\r\ntri⌖ggers: []\r\nactions: []"), {
+  assert.deepEqual(cursor("alias:\r\ntri⌖ggers: []\r\nactions: []"), {
     section: "root",
     indent: 0,
     hasValue: true,

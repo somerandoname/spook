@@ -42,7 +42,7 @@
       "source": "0c1d2e452496c1fa",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Water heater: Increase temperature 👻": "Aquecedor de água: Aumentar a temperatura 👻",
+        "Water heater: Increase temperature": "Aquecedor de água: Aumentar a temperatura",
         "Targets": "Alvos",
         "Step": "Passo",
         "Save": "Salvar",
@@ -65,7 +65,7 @@
       "source": "9fb131c3f2b57fec",
       "glossary": {
         "Add action": "Adicionar ação",
-        "Water heater: Decrease temperature 👻": "Aquecedor de água: Diminuir a temperatura 👻",
+        "Water heater: Decrease temperature": "Aquecedor de água: Diminuir a temperatura",
         "Targets": "Alvos",
         "Step": "Passo",
         "Save": "Salvar",
@@ -90,8 +90,8 @@
       "glossary": {
         "Options": "Opções",
         "Add action": "Adicionar ação",
-        "Water heater: Next operation mode 👻": "Aquecedor de água: Próximo modo de operação 👻",
-        "Water heater: Previous operation mode 👻": "Aquecedor de água: Modo de operação anterior 👻",
+        "Water heater: Next operation mode": "Aquecedor de água: Próximo modo de operação",
+        "Water heater: Previous operation mode": "Aquecedor de água: Modo de operação anterior",
         "Targets": "Alvos",
         "Cycle": "Cíclico",
         "Save": "Salvar",

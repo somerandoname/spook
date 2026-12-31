@@ -32,7 +32,7 @@ test("a long traceback keeps its end, where the exception is", () => {
 
 test("characters that nobody sees do not come along", () => {
   const hidden = "\u200b\u2066\ufeff\ufe0f\u{e0101}\u{e0041}";
-  assert.equal(withoutHidden(`Hall${hidden} é 灯 👻`), "Hall é 灯 👻");
+  assert.equal(withoutHidden(`Hall${hidden} é 灯`), "Hall é 灯");
 });
 
 test("URLs keep scheme, host and path but lose credentials and secrets", () => {

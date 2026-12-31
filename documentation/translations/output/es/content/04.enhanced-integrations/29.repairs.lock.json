@@ -121,7 +121,7 @@
       "source": "ad56ee9e690b82f3",
       "glossary": {
         "Add action": "Añadir acción",
-        "Repairs: Create issue 👻": "Repairs: Crear un problema 👻",
+        "Repairs: Create issue": "Repairs: Crear un problema",
         "Title": "Título",
         "Description": "Descripción",
         "Issue ID": "ID de problema",
@@ -174,7 +174,7 @@
       "source": "740384acc606b8ae",
       "glossary": {
         "Add action": "Añadir acción",
-        "Repairs: Ignore all issues 👻": "Repairs: Ignorar todos los problemas 👻",
+        "Repairs: Ignore all issues": "Repairs: Ignorar todos los problemas",
         "Domain": "Dominio",
         "Save": "Guardar",
         "Attribute": "Atributo",
@@ -220,7 +220,7 @@
       "source": "0a974569349f0ba3",
       "glossary": {
         "Add action": "Añadir acción",
-        "Repairs: List issues 👻": "Repairs: Listar problemas 👻",
+        "Repairs: List issues": "Repairs: Listar problemas",
         "Domain": "Dominio",
         "Severity": "Gravedad",
         "Include ignored": "Incluir ignorados",
@@ -265,7 +265,7 @@
       "source": "72fbb029d146fc56",
       "glossary": {
         "Add action": "Añadir acción",
-        "Repairs: Remove issue 👻": "Repairs: Eliminar un problema 👻",
+        "Repairs: Remove issue": "Repairs: Eliminar un problema",
         "Issue ID": "ID de problema",
         "Save": "Guardar",
         "Attribute": "Atributo",
@@ -306,9 +306,9 @@
       "hash": "82a66540b28f86e7",
       "source": "95794cf33780a0b7",
       "glossary": {
-        "Repairs: List issues 👻": "Repairs: Listar problemas 👻",
+        "Repairs: List issues": "Repairs: Listar problemas",
         "Add action": "Añadir acción",
-        "Repairs: Snooze issue 👻": "Repairs: Posponer un problema 👻",
+        "Repairs: Snooze issue": "Repairs: Posponer un problema",
         "Domain": "Dominio",
         "Issue ID": "ID de problema",
         "Duration": "Duración",
@@ -359,7 +359,7 @@
       "source": "b7c2c0316c026170",
       "glossary": {
         "Add action": "Añadir acción",
-        "Repairs: Unignore all issues 👻": "Repairs: Dejar de ignorar todos los problemas 👻",
+        "Repairs: Unignore all issues": "Repairs: Dejar de ignorar todos los problemas",
         "Domain": "Dominio",
         "Save": "Guardar",
         "Attribute": "Atributo",

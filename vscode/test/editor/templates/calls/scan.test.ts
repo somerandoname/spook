@@ -19,7 +19,7 @@ function calls(source: string) {
 }
 
 test("preserve decoded offsets through nested calls, keyword names and collection commas", () => {
-  const text = `👻 {{ outer (
+  const text = `{{ outer (
   inner(1, 'a, b'), [1,2], {'key':(0,1)}, a == b,
   flag = true, next=foo(x = 3),) }}`;
   assert.deepEqual(calls(text), [

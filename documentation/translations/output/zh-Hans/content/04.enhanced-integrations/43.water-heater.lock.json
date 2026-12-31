@@ -42,7 +42,7 @@
       "source": "0c1d2e452496c1fa",
       "glossary": {
         "Add action": "添加动作",
-        "Water heater: Increase temperature 👻": "热水器: 提高温度 👻",
+        "Water heater: Increase temperature": "热水器: 提高温度",
         "Targets": "目标",
         "Step": "步长",
         "Save": "保存",
@@ -80,7 +80,7 @@
       "source": "9fb131c3f2b57fec",
       "glossary": {
         "Add action": "添加动作",
-        "Water heater: Decrease temperature 👻": "热水器: 降低温度 👻",
+        "Water heater: Decrease temperature": "热水器: 降低温度",
         "Targets": "目标",
         "Step": "步长",
         "Save": "保存",
@@ -121,8 +121,8 @@
       "glossary": {
         "Options": "选项",
         "Add action": "添加动作",
-        "Water heater: Next operation mode 👻": "热水器: 下一个运行模式 👻",
-        "Water heater: Previous operation mode 👻": "热水器: 上一个运行模式 👻",
+        "Water heater: Next operation mode": "热水器: 下一个运行模式",
+        "Water heater: Previous operation mode": "热水器: 上一个运行模式",
         "Targets": "目标",
         "Cycle": "循环",
         "Save": "保存",
